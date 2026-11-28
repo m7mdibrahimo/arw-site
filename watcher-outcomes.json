@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/triple-h-told-wwe-talent-ignore-garbage-speculation-bronson-reeds-death-during-backstage-meeting": {
+  "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
+  "retry": false,
+  "at": "2026-11-28T17:56:31.433Z"
+ },
  "https://www.fightful.com/wrestling/wwe-survivor-series-results-11-28-2026-bloodline-vs-946-liv-morgan-vs-becky-lynch-the-rock-john-cena-stephanie-vaquer-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-22T21:16:20.648Z"
- },
- "https://www.ringsidenews.com/eddie-guerreros-daughter-sherilyn-tells-ex-get-lost-he-reappears-following-wrestling-debut": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-22T20:55:33.232Z"
  }
 }
