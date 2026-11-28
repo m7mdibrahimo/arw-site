@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («تنظمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («تنظمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-28T22:57:08.718Z"
+ },
  "https://www.fightful.com/wrestling/the-elegance-brand-poster-reveal-set-for-12-3-tna-impact": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -98,11 +103,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-28T22:45:47.177Z"
- },
- "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-11-28T22:44:13.331Z"
  },
  "https://www.ringsidenews.com/wwe-survivor-series-wargames-results-highlights-key-moments-november-28-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
