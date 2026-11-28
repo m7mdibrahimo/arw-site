@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2325832/aew-roh-mansoor-successful-sami-zayn-wwe-arabic": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-28T17:41:57.869Z"
+ },
  "https://www.fightful.com/wrestling/wwe-survivor-series-results-11-28-2026-bloodline-vs-946-liv-morgan-vs-becky-lynch-the-rock-john-cena-stephanie-vaquer-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -108,11 +113,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-28T17:27:56.962Z"
- },
- "https://www.wrestlinginc.com/2325832/aew-roh-mansoor-successful-sami-zayn-wwe-arabic": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-11-28T17:25:05.726Z"
  },
  "https://www.ringsidenews.com/shady-elnahas-flexes-having-tiffany-stratton-his-girlfriend": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
