@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2325832/aew-roh-mansoor-successful-sami-zayn-wwe-arabic": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-11-28T18:00:41.112Z"
+ },
  "https://www.ringsidenews.com/triple-h-told-wwe-talent-ignore-garbage-speculation-bronson-reeds-death-during-backstage-meeting": {
   "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
   "retry": false,
@@ -113,11 +118,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-28T17:47:31.201Z"
- },
- "https://www.wrestlinginc.com/2325832/aew-roh-mansoor-successful-sami-zayn-wwe-arabic": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T17:41:57.869Z"
  },
  "https://www.ringsidenews.com/shady-elnahas-flexes-having-tiffany-stratton-his-girlfriend": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
