@@ -5948,15 +5948,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض تي ان ايه اكسبلوجن 20.11.2026 مترجم",
-    "lastAttempt": 1795901166933,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1795902052118,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261125211341-njpw-world-tag-league-night-3-25-11-2026": {
     "publishedAt": 1795634923672,
