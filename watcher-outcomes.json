@@ -1,8 +1,13 @@
 {
- "https://www.wrestlinginc.com/2325832/aew-roh-mansoor-successful-sami-zayn-wwe-arabic": {
+ "https://www.wrestlinginc.com/2330062/cm-punk-reflects-rocks-30-wwe-anniversary": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-28T19:03:21.832Z"
+  "at": "2026-11-28T19:11:57.837Z"
+ },
+ "https://www.wrestlinginc.com/2325832/aew-roh-mansoor-successful-sami-zayn-wwe-arabic": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-11-28T19:10:31.693Z"
  },
  "https://www.ringsidenews.com/spoiler-wwe-discussing-major-marvel-crossover-survivor-series-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1883,10 +1888,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-22T22:19:51.724Z"
- },
- "https://www.fightful.com/wrestling/aaa-on-fox-results-11-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-22T22:09:46.854Z"
  }
 }
