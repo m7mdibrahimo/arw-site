@@ -1,5 +1,25 @@
 [
   {
+    "id": 4912779812,
+    "link": "https://www.wrestlinginc.com/2327603/wwe-alexa-bliss-explains-overcame-eating-disorder/",
+    "date": "Sat, 28 Nov 2026 21:00:00 +0000",
+    "date_gmt": "2026-11-28T21:00:00.000Z",
+    "title": {
+      "rendered": "WWE's Alexa Bliss Explains How She Overcame Eating Disorder"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-alexa-bliss-explains-how-she-overcame-eating-disorder/l-intro-1795571707.jpg"
+  },
+  {
+    "id": 4275522374,
+    "link": "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel/",
+    "date": "Sat, 28 Nov 2026 20:58:46 +0000",
+    "date_gmt": "2026-11-28T20:58:46.000Z",
+    "title": {
+      "rendered": "Alisha Edwards And Gail Kim Hold Auction To Support AEW's Rebel"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/alisha-edwards-and-gail-kim-hold-auction-to-support-aews-rebel/l-intro-1795899310.jpg"
+  },
+  {
     "id": 3414026978,
     "link": "https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/",
     "date": "Sat, 28 Nov 2026 20:00:00 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Zilla Fatu Explains How His Mindset Led To WWE NXT Success"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/zilla-fatu-explains-how-his-mindset-led-to-wwe-nxt-success/l-intro-1795806434.jpg"
-  },
-  {
-    "id": 1682445538,
-    "link": "https://www.wrestlinginc.com/2329687/dave-meltzer-rock-moved-considerabe-wwe-survivor-series-tickets/",
-    "date": "Fri, 27 Nov 2026 18:49:45 +0000",
-    "date_gmt": "2026-11-27T18:49:45.000Z",
-    "title": {
-      "rendered": "Dave Meltzer Says The Rock Moved Considerable WWE Survivor Series Tickets"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-says-the-rock-moved-considerable-wwe-survivor-series-tickets/l-intro-1795805263.jpg"
-  },
-  {
-    "id": 3371540298,
-    "link": "https://www.wrestlinginc.com/2328682/wwe-survivor-series-wargames-2026-predictions-winners-matches/",
-    "date": "Fri, 27 Nov 2026 18:00:00 +0000",
-    "date_gmt": "2026-11-27T18:00:00.000Z",
-    "title": {
-      "rendered": "WWE Survivor Series: WarGames 2026 Predictions: Wrestling Inc. Picks The Winners"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-2026-predictions-wrestling-inc-picks-the-winners/l-intro-1795634943.jpg"
   }
 ]
