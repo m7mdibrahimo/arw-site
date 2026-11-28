@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-28T21:15:37.920Z"
+ },
  "https://www.ringsidenews.com/original-plans-team-usa-vs-team-mexico-wwe-survivor-series-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -63,6 +68,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-28T21:13:03.250Z"
+ },
+ "https://www.ringsidenews.com/wwe-survivor-series-wargames-results-highlights-key-moments-november-28-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-28T21:06:02.658Z"
  },
  "https://www.fightful.com/wrestling/chad-gable-addresses-why-he-and-kurt-angle-never-grappled-together-ive-got-nothing-to-prove-to-anybody": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +2003,5 @@
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يرتفعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
   "retry": true,
   "at": "2026-11-23T03:35:09.960Z"
- },
- "https://www.ringsidenews.com/linda-hogan-threatens-possible-lawsuits-lies-following-hulk-hogans-death": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-23T02:05:00.954Z"
  }
 }
