@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-survivor-series-wargames-results-highlights-key-moments-november-28-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-28T20:34:47.006Z"
+ },
  "https://www.fightful.com/wrestling/mjf-to-those-attacking-oba-hes-a-human-being-grow-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-23T01:42:35.979Z"
- },
- "https://www.fightful.com/wrestling/paradigm-pro-50-midlife-crisis-results-11-20": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-23T00:30:33.283Z"
  }
 }
