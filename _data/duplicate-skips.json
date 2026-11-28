@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2314439/queen-aminata-still-aew-tbs-champion-chaotic-three-way-match/": {
-    "matchedFile": "20261112033100-نتائج-عرض-aew-dynamite-collision-11-نوفمبر-2026-أبرز-أحداث-المواجهات-قبل-aew-full-gear.md",
-    "reason": "الخبر الجديد يغطي نفس أحداث عرض AEW Collision بتاريخ 11 نوفمبر ونتائجه بما في ذلك نزال كوين أميناتا، والتي تم نشرها مسبقاً في تقرير النتائج.",
-    "at": "2026-11-12T05:05:06.317Z"
-  },
   "https://www.fightful.com/wrestling/zilla-fatu-if-umaga-had-half-face-paint-its-because-he-was-running-late/": {
     "matchedFile": "20261111160235-السبب-الحقيقي-وراء-ظهور-أوماغا-أحيانا-بنصف-وجه-مرسوم.md",
     "reason": "الخبر الجديد يعيد سرد نفس التصريح الخاص بزيلا فاتو حول سبب ظهور والده أوماغا بطلاء وجه غير مكتمل بسبب التأخير، وهو مكرر حرفيا مع الخبر رقم 1.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261128222814-ام-جيه-اف-يطالب-الجماهير-التي-تلوم-أوبا-فيمي-على-وفاة-برونسون-ريد-بأن-ينمووا-عقولهم.md",
     "reason": "الخبر الجديد يعيد صياغة نفس تصريحات ام جيه اف التي تم تغطيتها بالفعل في الخبر رقم 0، حيث يتناول نفس الرسالة الموجهة للجماهير بخصوص أوبا فيمي ووفاة برونسون ريد.",
     "at": "2026-11-28T20:20:35.387Z"
+  },
+  "https://www.fightful.com/wrestling/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026/": {
+    "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث (عرض Survivor Series: WarGames) وتم نشر تغطية شاملة له بالفعل.",
+    "at": "2026-11-28T20:39:07.399Z"
   }
 }

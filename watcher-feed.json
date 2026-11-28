@@ -1,5 +1,15 @@
 [
   {
+    "id": 341209,
+    "link": "https://www.fightful.com/wrestling/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026/",
+    "date": "2026-11-28T15:30:00",
+    "date_gmt": "2026-11-28T20:30:00",
+    "title": {
+      "rendered": "Watch:  Countdown to WWE Survivor Series: WarGames: Nov. 28, 2026"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/28133832/maxresdefault-140.jpg"
+  },
+  {
     "id": 341214,
     "link": "https://www.fightful.com/wrestling/mjf-to-those-attacking-oba-hes-a-human-being-grow-up/",
     "date": "2026-11-28T14:59:59",
@@ -288,15 +298,5 @@
       "rendered": "Wrestling World Remembers Jermaine Haley (Bronson Reed)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/10143518/WWE-Sunday-Nights-Main-Event-9-6-26-Bronson-Reed-645x370-1.jpg"
-  },
-  {
-    "id": 341128,
-    "link": "https://www.fightful.com/wrestling/wwe-does-10-bell-salute-for-jermaine-haley-bronson-reed-at-house-show/",
-    "date": "2026-11-27T21:30:53",
-    "date_gmt": "2026-11-28T02:30:53",
-    "title": {
-      "rendered": "WWE Does 10-Bell Salute For Jermaine Haley (Bronson Reed) At House Show"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/27192125/Screenshot-2026-11-27-at-7.21.19-PM.png"
   }
 ]
