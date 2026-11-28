@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/spoiler-wwe-discussing-major-marvel-crossover-survivor-series-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-28T19:00:04.235Z"
+ },
  "https://www.ringsidenews.com/tna-impact-viewership-sees-increase-november-19-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-22T22:09:46.854Z"
- },
- "https://www.ringsidenews.com/espn2-adds-wwe-survivor-series-special-thanksgiving-tv-schedule": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-11-22T22:02:20.618Z"
  }
 }
