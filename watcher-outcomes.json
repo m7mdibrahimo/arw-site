@@ -1,18 +1,18 @@
 {
- "https://www.ringsidenews.com/logan-paul-admits-hes-struggling-make-sense-bronson-reeds-death": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T22:18:33.777Z"
- },
  "https://www.ringsidenews.com/original-plans-team-usa-vs-team-mexico-wwe-survivor-series-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، فعل مثنى («يشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-11-28T22:17:11.873Z"
+  "at": "2026-11-28T22:23:07.287Z"
  },
  "https://www.ringsidenews.com/wwe-survivor-series-wargames-results-highlights-key-moments-november-28-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-28T22:16:51.968Z"
+  "at": "2026-11-28T22:22:39.031Z"
+ },
+ "https://www.ringsidenews.com/logan-paul-admits-hes-struggling-make-sense-bronson-reeds-death": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-28T22:18:33.777Z"
  },
  "https://www.fightful.com/wrestling/raquel-rodriguez-pays-tribute-to-bronson-reed-we-lost-a-really-really-good-one": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
