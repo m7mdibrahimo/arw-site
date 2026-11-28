@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/zilla-fatu-if-umaga-had-half-face-paint-its-because-he-was-running-late/": {
-    "matchedFile": "20261111160235-السبب-الحقيقي-وراء-ظهور-أوماغا-أحيانا-بنصف-وجه-مرسوم.md",
-    "reason": "الخبر الجديد يعيد سرد نفس التصريح الخاص بزيلا فاتو حول سبب ظهور والده أوماغا بطلاء وجه غير مكتمل بسبب التأخير، وهو مكرر حرفيا مع الخبر رقم 1.",
-    "at": "2026-11-12T12:06:08.266Z"
-  },
   "https://www.wrestlinginc.com/2314381/aew-full-gear-2026-draws-duds-texas-death-new-level-adam-copeland-okada/": {
     "matchedFile": "20261112054244-ترشيحات-ونسب-الفوز-لمواجهات-عرض-aew-full-gear-2026.md",
     "reason": "الخبر الجديد عبارة عن مقال تحليلي (Draws & Duds) يناقش نفس مباريات ونزالات عرض AEW Full Gear 2026 التي تم تغطيتها مسبقاً في الخبر المنشور.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (عرض Survivor Series: WarGames) وتم نشر تغطية شاملة له بالفعل.",
     "at": "2026-11-28T20:39:07.399Z"
+  },
+  "https://www.ringsidenews.com/wwe-survivor-series-2026-creative-favorites-revealed/": {
+    "matchedFile": "20261128155925-تغيرات-كبيرة-في-أرقام-المراهنات-النهائية-قبل-انطلاق-عرض-wwe-survivor-series-2026.md",
+    "reason": "الخبر الجديد يعيد سرد توقعات نتائج النزالات التي تم ذكرها بالفعل في خبر أرقام المراهنات (الخبر رقم 1)، ولا يقدم تطوراً جديداً أو حدثاً مختلفاً.",
+    "at": "2026-11-28T21:18:46.113Z"
   }
 }
