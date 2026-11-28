@@ -1,5 +1,25 @@
 [
   {
+    "id": 3414026978,
+    "link": "https://www.wrestlinginc.com/2329982/wwe-survivor-series-wargames-november-28-2026/",
+    "date": "Sat, 28 Nov 2026 20:00:00 +0000",
+    "date_gmt": "2026-11-28T20:00:00.000Z",
+    "title": {
+      "rendered": "WWE Survivor Series: WarGames 11/28/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-112826-w-live-updates/l-intro-1795840948.jpg"
+  },
+  {
+    "id": 2960876531,
+    "link": "https://www.wrestlinginc.com/2327658/wwe-aleister-black-tommy-end-biggest-part-career-finished/",
+    "date": "Sat, 28 Nov 2026 20:00:00 +0000",
+    "date_gmt": "2026-11-28T20:00:00.000Z",
+    "title": {
+      "rendered": "Former WWE Star Aleister Black: 'The Biggest Part Of My Career Has Finished'"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-star-aleister-black-the-biggest-part-of-my-career-has-finished/l-intro-1795576075.jpg"
+  },
+  {
     "id": 4044789630,
     "link": "https://www.wrestlinginc.com/2327581/clark-connors-reflects-first-year-aew/",
     "date": "Sat, 28 Nov 2026 19:30:00 +0000",
@@ -178,25 +198,5 @@
       "rendered": "WWE Survivor Series: WarGames 2026 Predictions: Wrestling Inc. Picks The Winners"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-survivor-series-wargames-2026-predictions-wrestling-inc-picks-the-winners/l-intro-1795634943.jpg"
-  },
-  {
-    "id": 4666918237,
-    "link": "https://www.wrestlinginc.com/2329626/ave-melter-provides-health-update-logan-paul-wwe/",
-    "date": "Fri, 27 Nov 2026 17:35:27 +0000",
-    "date_gmt": "2026-11-27T17:35:27.000Z",
-    "title": {
-      "rendered": "Dave Meltzer Provides Health Update On WWE Star Logan Paul"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-provides-health-update-on-wwe-star-logan-paul/l-intro-1795800842.jpg"
-  },
-  {
-    "id": 2986934659,
-    "link": "https://www.wrestlinginc.com/2329625/rj-city-says-toni-storm-ran-ship-timeless-aew/",
-    "date": "Fri, 27 Nov 2026 17:34:48 +0000",
-    "date_gmt": "2026-11-27T17:34:48.000Z",
-    "title": {
-      "rendered": "RJ City Says Toni Storm 'Ran That Ship' During Timeless AEW Run"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/rj-city-says-toni-storm-ran-that-ship-during-timeless-aew-run/l-intro-1795800742.jpg"
   }
 ]
