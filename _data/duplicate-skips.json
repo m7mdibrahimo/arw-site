@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/338670-aew-full-gear-national-championship/": {
-    "matchedFile": "20261112060914-توماسو-تشامبا-يواجه-إيليا-دراغونوف-رسميا-في-عرض-aew-full-gear-2026.md",
-    "reason": "الخبر الجديد يتناول نفس الإعلان عن مواجهة توماسو تشامبا وإيليا دراغونوف في عرض AEW Full Gear، وهو ما تم تغطيته بالفعل في الخبر المنشور.",
-    "at": "2026-11-12T03:14:50.867Z"
-  },
   "https://www.wrestlinginc.com/2314424/tommaso-ciampa-retains-aew-national-title-defend-full-gear-ilja-dragunov/": {
     "matchedFile": "20261112060914-توماسو-تشامبا-يواجه-إيليا-دراغونوف-رسميا-في-عرض-aew-full-gear-2026.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (نزال تشامبا ضد مايك بيلي وتحدي إيليا دراغونوف في عرض AEW Dynamite) الذي تم تغطيته بالفعل في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261128212611-الكشف-عن-النزال-الافتتاحي-لعرض-wwe-survivor-series-2026.md",
     "reason": "الخبر الجديد يتحدث عن ترتيب نزالات عرض Survivor Series 2026، وهو نفس العرض الذي غطاه الخبر المنشور مسبقاً، وتحديد نزال الختام يعتبر تفصيلة إضافية ضمن بطاقة النزالات التي تم ذكرها بالفعل في الخبر السابق.",
     "at": "2026-11-28T18:42:15.368Z"
+  },
+  "https://www.ringsidenews.com/wwe-survivor-series-spoiler-lineup-november-28-2026-full-match-card-backstage-notes-revealed/": {
+    "matchedFile": "20261128212611-الكشف-عن-النزال-الافتتاحي-لعرض-wwe-survivor-series-2026.md",
+    "reason": "الخبر الجديد يكرر استعراض نفس بطاقة النزالات وتفاصيل عرض Survivor Series 2026 المعلنة مسبقاً (نزال WarGames للسيدات، نزال الإقصاء 5 ضد 5، وفقرة جون سينا) دون تقديم تطور جديد حقيقي.",
+    "at": "2026-11-28T18:53:24.979Z"
   }
 }
