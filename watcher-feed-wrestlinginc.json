@@ -1,5 +1,15 @@
 [
   {
+    "id": 4044789630,
+    "link": "https://www.wrestlinginc.com/2327581/clark-connors-reflects-first-year-aew/",
+    "date": "Sat, 28 Nov 2026 19:30:00 +0000",
+    "date_gmt": "2026-11-28T19:30:00.000Z",
+    "title": {
+      "rendered": "Clark Connors Reflects On First Year In AEW"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/clark-connors-reflects-on-first-year-in-aew/l-intro-1795569030.jpg"
+  },
+  {
     "id": 4750611894,
     "link": "https://www.wrestlinginc.com/2330062/cm-punk-reflects-rocks-30-wwe-anniversary/",
     "date": "Sat, 28 Nov 2026 19:04:10 +0000",
@@ -188,15 +198,5 @@
       "rendered": "RJ City Says Toni Storm 'Ran That Ship' During Timeless AEW Run"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/rj-city-says-toni-storm-ran-that-ship-during-timeless-aew-run/l-intro-1795800742.jpg"
-  },
-  {
-    "id": 4752748618,
-    "link": "https://www.wrestlinginc.com/2329620/jacy-jayne-discusses-strategy-second-wwe-war-games-match/",
-    "date": "Fri, 27 Nov 2026 17:26:08 +0000",
-    "date_gmt": "2026-11-27T17:26:08.000Z",
-    "title": {
-      "rendered": "Jacy Jayne Discusses Strategy For Her Second WWE War Games Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/jacy-jayne-discusses-strategy-for-her-second-wwe-war-games-match/l-intro-1795800146.jpg"
   }
 ]
