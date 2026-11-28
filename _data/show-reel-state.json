@@ -5954,7 +5954,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261125211341-njpw-world-tag-league-night-3-25-11-2026": {
     "publishedAt": 1795634923672,
@@ -5980,7 +5981,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض داينامايت 25.11.2026 مترجم",
-    "lastAttempt": 1795909008228,
+    "lastAttempt": 1795909909472,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
