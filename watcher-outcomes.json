@@ -1,8 +1,13 @@
 {
+ "https://www.ringsidenews.com/brock-lesnar-surfaces-rare-public-sighting-away-wwe": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-11-28T14:51:10.072Z"
+ },
  "https://www.ringsidenews.com/mjf-drops-f-bomb-bronson-reeds-death-sparks-ugly-wwe-vs-aew-arguments": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
   "retry": true,
-  "at": "2026-11-28T14:42:05.706Z"
+  "at": "2026-11-28T14:50:33.947Z"
  },
  "https://www.fightful.com/wrestling/chad-gable-on-a-potential-aaa-return-i-will-pick-and-choose-very-carefully-the-time-and-place-for-the-return-i-have-to-go-back": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-22T18:05:55.750Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-live-results-11-21": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-22T17:52:12.924Z"
  }
 }
