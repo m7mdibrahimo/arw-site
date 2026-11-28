@@ -5968,11 +5968,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثالثة) 25.11.2026 مترجم",
-    "lastAttempt": 1795647980165,
+    "lastAttempt": 1795897344845,
     "errors": {
-      "tiktok": "Buffer: TikTok is not allowing this post to publish due to the TikTok account being banned."
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
-    "processing": [],
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
