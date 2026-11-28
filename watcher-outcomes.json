@@ -1,4 +1,19 @@
 {
+ "https://www.ringsidenews.com/original-plans-team-usa-vs-team-mexico-wwe-survivor-series-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-28T21:10:30.513Z"
+ },
+ "https://www.ringsidenews.com/spoiler-wwes-world-title-plans-roman-reigns-survivor-series-2026": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
+  "retry": true,
+  "at": "2026-11-28T21:08:49.952Z"
+ },
+ "https://www.ringsidenews.com/wwe-survivor-series-wargames-results-highlights-key-moments-november-28-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-28T21:06:02.658Z"
+ },
  "https://www.fightful.com/wrestling/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -88,11 +103,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-28T21:00:26.336Z"
- },
- "https://www.ringsidenews.com/spoiler-wwes-world-title-plans-roman-reigns-survivor-series-2026": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
-  "retry": true,
-  "at": "2026-11-28T20:40:23.086Z"
  },
  "https://www.fightful.com/wrestling/wwe-does-10-bell-salute-for-jermaine-haley-bronson-reed-at-house-show": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1988,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-23T02:05:00.954Z"
- },
- "https://www.fightful.com/wrestling/jake-hagers-fiancee-disputes-reports-of-permanent-vision-loss": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-23T02:00:33.627Z"
  }
 }
