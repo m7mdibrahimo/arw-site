@@ -6028,9 +6028,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 24.11.2026 (تعليق عربي)",
-    "lastAttempt": 1795783702406,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1795987735897,
+    "errors": {
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
