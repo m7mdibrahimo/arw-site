@@ -1,4 +1,19 @@
 {
+ "https://www.ringsidenews.com/nick-khan-accused-squeezing-more-money-out-wwe-fans-creatively-bankrupt-product": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T20:32:07.737Z"
+ },
+ "https://www.ringsidenews.com/diamond-dallas-page-reveals-original-plans-his-role-ready-rumble": {
+  "reason": "المراجعة رفضته: اسم دايموند دالاس بيج اتكتب «بايج» (دي بايج المصارعة) — الصح «بيج»",
+  "retry": false,
+  "at": "2026-11-29T20:31:23.457Z"
+ },
+ "https://www.ringsidenews.com/ddp-explains-what-really-happened-backstage-before-david-arquettes-wcw-title-win": {
+  "reason": "المراجعة رفضته: اسم دايموند دالاس بيج اتكتب «بايج» (دي بايج المصارعة) — الصح «بيج»",
+  "retry": false,
+  "at": "2026-11-29T20:30:09.144Z"
+ },
  "https://www.fightful.com/wrestling/raj-dhesi-i-dont-have-nothing-against-content-creators-streamers-entering-the-world-of-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -73,11 +88,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T20:18:18.025Z"
- },
- "https://www.ringsidenews.com/ddp-explains-what-really-happened-backstage-before-david-arquettes-wcw-title-win": {
-  "reason": "المراجعة رفضته: اسم دايموند دالاس بيج اتكتب «بايج» (دي بايج المصارعة) — الصح «بيج»، فعل مثنى («يمزحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-11-29T20:10:40.274Z"
  },
  "https://www.ringsidenews.com/linda-mcmahon-suffered-legitimate-injuries-during-tombstone-segment-kane": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1988,15 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T00:46:10.312Z"
- },
- "https://www.wrestlinginc.com/2326182/wwe-raw-seth-rollins-cm-punk-team-usa-cody-rhodes-fifth-member": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-24T00:42:14.513Z"
- },
- "https://www.wrestlinginc.com/2326142/wwe-raw-ethan-page-rey-fenix-first-mens-intercontinental-title-defense": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-24T00:41:47.476Z"
  }
 }
