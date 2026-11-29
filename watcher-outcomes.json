@@ -1,8 +1,18 @@
 {
- "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.wrestlinginc.com/2330172/wwe-survivor-series-wargames-2026-rock-dwayne-johnson-insinuates-retirement-promo": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T02:53:30.387Z"
+  "at": "2026-11-29T02:59:29.658Z"
+ },
+ "https://www.wrestlinginc.com/2330159/wwe-elimination-chamber-2027-announces-date-venue-february-27-newark-new-jersey": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T02:59:08.771Z"
+ },
+ "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تنظمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T02:59:08.503Z"
  },
  "https://www.fightful.com/wrestling/the-rock-leaves-shades-and-mic-in-ring-at-wwe-survivor-series": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -1988,15 +1998,5 @@
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
   "at": "2026-11-23T13:43:00.621Z"
- },
- "https://www.ringsidenews.com/hulk-hogans-match-worn-boot-iconic-wrestlemania-18-match-sells-insane-price": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-23T13:17:38.122Z"
- },
- "https://www.ringsidenews.com/nikki-bella-got-drunk-wwe-travel-nightmare-brie-bella-put-her-bed": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-11-23T12:40:11.839Z"
  }
 }
