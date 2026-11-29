@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/wwe-survivor-series-war-games-2026/",
+    "title": "عرض سرفايفر سيريس 28.11.2026 مترجم",
+    "subtitle": "WWE Survivor Series War Games (2026)",
+    "image": "/content/images/lhjytm919nrf72r4.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض سرفايفر سيريس مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-smackdown-27-11-2026-تعليق-عربي/",
     "title": "عرض سماك داون 27.11.2026 (تعليق عربي)",
     "subtitle": "WWE Smackdown 27.11.2026 (تعليق عربي)",
@@ -11,9 +22,9 @@
     "description": "عرض سماك داون (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
   },
   {
-    "url": "/shows/roh-on-honorclub-27-11-2026/",
+    "url": "/shows/roh-black-friday-special-27-11-2026/",
     "title": "عرض ار او اتش اون اونر كلوب 27.11.2026 مترجم",
-    "subtitle": "ROH on HonorClub 27.11.2026",
+    "subtitle": "ROH Black Friday Special 27.11.2026",
     "image": "/content/images/lfysph12zhh30dhw.jpg?w=800",
     "federation": "ROH",
     "kind": "show",
