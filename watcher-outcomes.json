@@ -1,4 +1,89 @@
 {
+ "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T13:11:38.654Z"
+ },
+ "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T13:10:38.637Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:07:32.719Z"
+ },
+ "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:07:32.531Z"
+ },
+ "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:07:32.456Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:07:32.334Z"
+ },
+ "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-november-28-2026": {
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
+  "retry": false,
+  "at": "2026-11-29T13:07:32.164Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T13:06:40.758Z"
+ },
+ "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:06:07.393Z"
+ },
+ "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:06:07.274Z"
+ },
+ "https://www.fightful.com/wrestling/drew-mcintyre-remembers-bronson-reed": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:06:07.199Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-honors-bronson-reed-at-survivor-series": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:06:07.036Z"
+ },
+ "https://www.fightful.com/wrestling/the-elegance-brand-poster-reveal-set-for-12-3-tna-impact": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T13:06:06.912Z"
+ },
+ "https://www.fightful.com/wrestling/leading-internal-date-for-2027-wwe-elimination-chamber-ple": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:00:51.159Z"
+ },
+ "https://www.fightful.com/wrestling/roman-reigns-vs-royce-keys-for-wwe-world-title-on-track-to-headline-major-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:00:50.975Z"
+ },
+ "https://www.fightful.com/wrestling/jevon-evans-penta-joins-wwe-john-cena-classic-field": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:00:50.857Z"
+ },
+ "https://www.fightful.com/wrestling/logan-paul-pays-tribute-to-bronson-reed": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T13:00:50.735Z"
+ },
  "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، فعل مثنى («تنظمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
