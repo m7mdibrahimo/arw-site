@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/tna-wrestling-looking-drastically-cut-costs-talent-contract-negotiations-continue": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T19:33:34.834Z"
+ },
+ "https://www.ringsidenews.com/becky-lynch-admits-she-still-cant-find-words-following-bronson-reeds-death": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T19:33:13.193Z"
+ },
  "https://www.wrestlinginc.com/2329820/wwe-diamond-dallas-page-ddp-razor-ramon-scott-hall-takes-credit-aspect-presentation": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
