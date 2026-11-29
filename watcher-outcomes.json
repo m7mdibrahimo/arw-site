@@ -114,6 +114,11 @@
   "retry": true,
   "at": "2026-11-29T06:49:22.821Z"
  },
+ "https://www.ringsidenews.com/roman-reigns-sends-warning-wwe-survivor-series-goes-off-air": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T06:49:22.821Z"
+ },
  "https://www.fightful.com/wrestling/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
