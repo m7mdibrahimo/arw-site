@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/linda-mcmahon-suffered-legitimate-injuries-during-tombstone-segment-kane": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، العنوان العربي بيقول «نزال» والنسخة الإنجليزي بتقول segment (فقرة) — اكتب «فقرة» في العنوان",
+  "retry": true,
+  "at": "2026-11-29T19:53:34.717Z"
+ },
+ "https://www.ringsidenews.com/becky-lynch-admits-she-still-cant-find-words-following-bronson-reeds-death": {
+  "reason": "المراجعة رفضته: صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة، فعل مثنى («يضحكان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T19:52:16.061Z"
+ },
  "https://www.fightful.com/wrestling/austin-theory-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -73,11 +83,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-29T19:33:34.834Z"
- },
- "https://www.ringsidenews.com/becky-lynch-admits-she-still-cant-find-words-following-bronson-reeds-death": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T19:33:13.193Z"
  },
  "https://www.wrestlinginc.com/2329820/wwe-diamond-dallas-page-ddp-razor-ramon-scott-hall-takes-credit-aspect-presentation": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
   "retry": true,
   "at": "2026-11-23T23:14:02.163Z"
- },
- "https://www.wrestlinginc.com/2325810/matt-jeff-hardy-four-years-before-in-ring-retirement": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-23T22:42:17.252Z"
  }
 }
