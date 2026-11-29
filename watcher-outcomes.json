@@ -87,12 +87,17 @@
  "https://www.ringsidenews.com/ex-wwe-star-matt-striker-claims-hitlers-master-race-ideology-merit-paper": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T13:53:42.506Z"
+  "at": "2026-11-29T14:11:29.283Z"
  },
  "https://www.ringsidenews.com/how-wwes-australian-tours-changed-way-fans-watch-wrestling-down-under": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T13:53:22.048Z"
+  "at": "2026-11-29T14:11:09.924Z"
+ },
+ "https://www.ringsidenews.com/ex-wwe-star-matt-striker-claims-hitlers-master-race-ideology-merit-paper": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T13:53:42.506Z"
  },
  "https://www.wrestlinginc.com/2328691/eva-marie-wwe-release-back-wrestling-creative-control": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-23T17:33:14.865Z"
- },
- "https://www.wrestlinginc.com/2324658/aew-wwe-swerve-strickland-triple-h-believes-knew-potential": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-23T17:18:51.673Z"
  }
 }
