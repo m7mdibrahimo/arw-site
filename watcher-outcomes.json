@@ -1,93 +1,93 @@
 {
- "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-11-29T10:17:17.001Z"
- },
  "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Fatal Influence",
   "retry": true,
-  "at": "2026-11-29T10:15:54.976Z"
+  "at": "2026-11-29T10:27:23.541Z"
  },
  "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T10:14:47.216Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T10:25:43.433Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:13:32.446Z"
+  "at": "2026-11-29T10:24:43.950Z"
  },
  "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:13:32.225Z"
+  "at": "2026-11-29T10:24:43.717Z"
  },
  "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:13:32.137Z"
+  "at": "2026-11-29T10:24:43.626Z"
  },
  "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:13:31.998Z"
+  "at": "2026-11-29T10:24:43.482Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-november-28-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-29T10:13:31.806Z"
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، نص الخبر قصير جدًا أو فاضي",
+  "retry": true,
+  "at": "2026-11-29T10:24:43.275Z"
  },
  "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T10:13:07.245Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T10:23:52.298Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:12:11.668Z"
+  "at": "2026-11-29T10:22:31.853Z"
  },
  "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:12:11.528Z"
+  "at": "2026-11-29T10:22:31.711Z"
  },
  "https://www.fightful.com/wrestling/drew-mcintyre-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:12:11.441Z"
+  "at": "2026-11-29T10:22:31.620Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-bronson-reed-at-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:12:11.254Z"
+  "at": "2026-11-29T10:22:31.435Z"
  },
  "https://www.fightful.com/wrestling/the-elegance-brand-poster-reveal-set-for-12-3-tna-impact": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T10:12:11.108Z"
+  "at": "2026-11-29T10:22:31.288Z"
  },
  "https://www.fightful.com/wrestling/leading-internal-date-for-2027-wwe-elimination-chamber-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:10:51.000Z"
+  "at": "2026-11-29T10:21:53.479Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-vs-royce-keys-for-wwe-world-title-on-track-to-headline-major-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:10:50.779Z"
+  "at": "2026-11-29T10:21:53.254Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-penta-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:10:50.630Z"
+  "at": "2026-11-29T10:21:53.107Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-pays-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T10:10:50.483Z"
+  "at": "2026-11-29T10:21:52.959Z"
+ },
+ "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-11-29T10:17:17.001Z"
  },
  "https://www.fightful.com/wrestling/kiana-james-making-aaa-debut-on-12-5": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
