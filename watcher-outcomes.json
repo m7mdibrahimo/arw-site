@@ -1,78 +1,78 @@
 {
- "https://www.wrestlinginc.com/2330232/dave-meltzer-discusses-current-tna-contracts": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يمتلكان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+ "https://www.fightful.com/wrestling/rey-mysterio-says-team-mexico-victory-at-survivor-series-meant-everything-to-the-team-is-tremendously-proud-of-penta": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:56.626Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T16:46:31.505Z"
+  "at": "2026-11-29T16:55:56.537Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-night-six-results-11-29": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:56.451Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-says-getting-to-retire-at-banorte-stadium-is-a-full-circle-moment-for-him": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:56.361Z"
+ },
+ "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:56.093Z"
+ },
+ "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T16:55:55.959Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:30.789Z"
+ },
+ "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:30.566Z"
+ },
+ "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:30.477Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:30.336Z"
+ },
+ "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-november-28-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:30.152Z"
+ },
+ "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:55:29.814Z"
  },
  "https://www.fightful.com/wrestling/tyler-breeze-recalls-conversation-with-stone-cold-steve-austin-about-wrestling-jushin-thunder-liger": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-29T16:52:49.742Z"
  },
- "https://www.fightful.com/wrestling/rey-mysterio-says-team-mexico-victory-at-survivor-series-meant-everything-to-the-team-is-tremendously-proud-of-penta": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:51:39.230Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+ "https://www.wrestlinginc.com/2330232/dave-meltzer-discusses-current-tna-contracts": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يمتلكان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-11-29T16:51:39.148Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-says-getting-to-retire-at-banorte-stadium-is-a-full-circle-moment-for-him": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:51:20.078Z"
- },
- "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:51:19.825Z"
- },
- "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T16:51:19.697Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:44:45.378Z"
- },
- "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:44:45.164Z"
- },
- "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:44:45.084Z"
- },
- "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:44:44.960Z"
- },
- "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-november-28-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:44:44.789Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:44:44.511Z"
+  "at": "2026-11-29T16:46:31.505Z"
  },
  "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T16:44:44.375Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-night-six-results-11-29": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Taisei Nakahara، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-11-29T16:40:42.615Z"
  },
  "https://www.fightful.com/wrestling/the-hardys-name-their-favorite-memories-with-the-rock": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
