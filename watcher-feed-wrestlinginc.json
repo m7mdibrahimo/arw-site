@@ -1,5 +1,15 @@
 [
   {
+    "id": 1638174614,
+    "link": "https://www.wrestlinginc.com/2330183/wwe-rey-mysterio-announces-2027-retirement/",
+    "date": "Sun, 29 Nov 2026 04:03:54 +0000",
+    "date_gmt": "2026-11-29T04:03:54.000Z",
+    "title": {
+      "rendered": "WWE Hall Of Famer Rey Mysterio Announces 2027 Retirement"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-hall-of-famer-rey-mysterio-announces-2027-retirement/l-intro-1795925276.jpg"
+  },
+  {
     "id": 3116091238,
     "link": "https://www.wrestlinginc.com/2330172/wwe-survivor-series-wargames-2026-rock-dwayne-johnson-insinuates-retirement-promo/",
     "date": "Sun, 29 Nov 2026 02:52:10 +0000",
@@ -188,15 +198,5 @@
       "rendered": "CM Punk Reflects On Rock's 30th WWE Anniversary"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/cm-punk-reflects-on-rocks-30th-wwe-anniversary/l-intro-1795892187.jpg"
-  },
-  {
-    "id": 2097057714,
-    "link": "https://www.wrestlinginc.com/2327516/wwe-enzo-amore-john-cena-career-peaked-short-term-team-up-top-star/",
-    "date": "Sat, 28 Nov 2026 18:30:00 +0000",
-    "date_gmt": "2026-11-28T18:30:00.000Z",
-    "title": {
-      "rendered": "Enzo Amore Says WWE Career Peaked During Short-Term Team-Up With Top Star"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/enzo-amore-says-wwe-career-peaked-during-short-term-team-up-with-top-star/l-intro-1795564207.jpg"
   }
 ]
