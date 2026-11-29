@@ -1,11 +1,21 @@
 [
   {
+    "id": 341370,
+    "link": "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city/",
+    "date": "2026-11-28T22:47:52",
+    "date_gmt": "2026-11-29T03:47:52",
+    "title": {
+      "rendered": "Rey Mysterio Announces Retirement Match For June 12, 2027 At Banorte Stadium In Mexico City"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/28224515/HYQ2Kb6XUAAMnYK-1.jpg"
+  },
+  {
     "id": 341354,
     "link": "https://www.fightful.com/wrestling/roman-reigns-to-appear-on-11-30-wwe-raw/",
     "date": "2026-11-28T22:36:43",
     "date_gmt": "2026-11-29T03:36:43",
     "title": {
-      "rendered": "Roman Reigns To Appear On 11/30 WWE Raw"
+      "rendered": "Roman Reigns Appearance, World Tag Title Bout Set For 11/30 WWE Raw"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/28223618/HYQ0Mp-WcAA1GO9.jpeg"
   },
@@ -288,15 +298,5 @@
       "rendered": "WWE Road To Survivor Series Live Event Results (11/27)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/16075502/images-21.jpg"
-  },
-  {
-    "id": 341203,
-    "link": "https://www.fightful.com/wrestling/maxxine-dupri-pays-tribute-to-bronson-reed/",
-    "date": "2026-11-28T12:49:17",
-    "date_gmt": "2026-11-28T17:49:17",
-    "title": {
-      "rendered": "Maxxine Dupri Pays Tribute To Bronson Reed"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/28124758/Heartbroken.-I-wish-I-had-the-words-to-do-you-justice.-I-wish-we-had-one-more-round-of-spades.-I-1.jpg"
   }
 ]
