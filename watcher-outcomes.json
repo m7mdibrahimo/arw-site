@@ -1,93 +1,93 @@
 {
- "https://www.ringsidenews.com/rock-leaves-his-microphone-sunglasses-ring-wwe-survivor-series-return": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-11-29T02:24:49.679Z"
- },
  "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T02:26:31.796Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T02:31:13.527Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:25:44.289Z"
+  "at": "2026-11-29T02:29:00.740Z"
  },
  "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:25:44.147Z"
+  "at": "2026-11-29T02:29:00.615Z"
  },
  "https://www.fightful.com/wrestling/drew-mcintyre-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:25:44.057Z"
+  "at": "2026-11-29T02:29:00.535Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-bronson-reed-at-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:25:43.865Z"
+  "at": "2026-11-29T02:29:00.373Z"
  },
  "https://www.fightful.com/wrestling/the-elegance-brand-poster-reveal-set-for-12-3-tna-impact": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T02:25:43.720Z"
+  "at": "2026-11-29T02:29:00.246Z"
  },
  "https://www.fightful.com/wrestling/leading-internal-date-for-2027-wwe-elimination-chamber-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:30.577Z"
+  "at": "2026-11-29T02:28:41.045Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-vs-royce-keys-for-wwe-world-title-on-track-to-headline-major-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:30.352Z"
+  "at": "2026-11-29T02:28:40.848Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-penta-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:30.211Z"
+  "at": "2026-11-29T02:28:40.724Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-pays-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:30.070Z"
+  "at": "2026-11-29T02:28:40.601Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:29.847Z"
+  "at": "2026-11-29T02:28:40.405Z"
  },
  "https://www.fightful.com/wrestling/mjf-to-those-attacking-oba-hes-a-human-being-grow-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:29.706Z"
+  "at": "2026-11-29T02:28:40.282Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-pays-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:29.479Z"
+  "at": "2026-11-29T02:28:40.083Z"
  },
  "https://www.fightful.com/wrestling/wwe-survivor-series-results-11-28-2026-bloodline-vs-946-liv-morgan-vs-becky-lynch-the-rock-john-cena-stephanie-vaquer-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T02:22:29.331Z"
+  "at": "2026-11-29T02:28:39.955Z"
  },
  "https://www.fightful.com/wrestling/wrestling-personalities-continue-to-pay-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:29.115Z"
+  "at": "2026-11-29T02:28:39.766Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T02:22:28.969Z"
+  "at": "2026-11-29T02:28:39.638Z"
  },
  "https://www.fightful.com/wrestling/jacy-jayne-i-have-a-master-plan-for-wargames-its-going-to-turn-out-perfectly": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T02:22:28.878Z"
+  "at": "2026-11-29T02:28:39.558Z"
+ },
+ "https://www.ringsidenews.com/rock-leaves-his-microphone-sunglasses-ring-wwe-survivor-series-return": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-11-29T02:24:49.679Z"
  },
  "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
