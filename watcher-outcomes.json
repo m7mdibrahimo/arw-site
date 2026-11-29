@@ -7,102 +7,102 @@
  "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-11-29T08:46:54.200Z"
+  "at": "2026-11-29T08:55:41.867Z"
  },
  "https://www.fightful.com/wrestling/kiana-james-making-aaa-debut-on-12-5": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T08:45:46.947Z"
+  "at": "2026-11-29T08:54:46.670Z"
  },
  "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T08:44:46.282Z"
+  "at": "2026-11-29T08:53:42.043Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T08:52:02.288Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-to-appear-on-11-30-wwe-raw": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
-  "at": "2026-11-29T08:42:59.450Z"
+  "at": "2026-11-29T08:52:02.184Z"
  },
  "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:41:10.774Z"
+  "at": "2026-11-29T08:50:51.394Z"
  },
  "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:41:10.693Z"
+  "at": "2026-11-29T08:50:51.320Z"
  },
  "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:41:10.564Z"
+  "at": "2026-11-29T08:50:51.212Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-november-28-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-11-29T08:39:39.652Z"
+  "at": "2026-11-29T08:50:51.020Z"
  },
  "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T08:38:02.111Z"
+  "at": "2026-11-29T08:50:12.238Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:37:15.154Z"
+  "at": "2026-11-29T08:49:18.646Z"
  },
  "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:37:15.027Z"
+  "at": "2026-11-29T08:49:18.542Z"
  },
  "https://www.fightful.com/wrestling/drew-mcintyre-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:37:14.948Z"
+  "at": "2026-11-29T08:49:18.474Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-bronson-reed-at-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:37:14.785Z"
+  "at": "2026-11-29T08:49:18.336Z"
  },
  "https://www.fightful.com/wrestling/the-elegance-brand-poster-reveal-set-for-12-3-tna-impact": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T08:37:14.653Z"
+  "at": "2026-11-29T08:49:18.228Z"
  },
  "https://www.fightful.com/wrestling/leading-internal-date-for-2027-wwe-elimination-chamber-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:36:39.126Z"
+  "at": "2026-11-29T08:48:41.930Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-vs-royce-keys-for-wwe-world-title-on-track-to-headline-major-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:36:38.931Z"
+  "at": "2026-11-29T08:48:41.764Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-penta-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:36:38.803Z"
+  "at": "2026-11-29T08:48:41.660Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-pays-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T08:36:38.675Z"
+  "at": "2026-11-29T08:48:41.556Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-alexa-bliss-is-getting-medically-evaluated-after-wwe-survivor-series": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-29T07:51:38.338Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T07:51:37.967Z"
  },
  "https://www.fightful.com/wrestling/wrestlers-pay-tribute-to-bronson-reed-at-wwe-survivor-series": {
   "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
