@@ -1,11 +1,21 @@
 [
   {
+    "id": 341365,
+    "link": "https://www.fightful.com/wrestling/charlotte-flair-says-alexa-bliss-is-getting-medically-evaluated-after-wwe-survivor-series/",
+    "date": "2026-11-28T22:59:29",
+    "date_gmt": "2026-11-29T03:59:29",
+    "title": {
+      "rendered": "Charlotte Flair Says Alexa Bliss Is Getting Medically Evaluated After WWE Survivor Series"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/11/30100229/Screenshot-2371.png"
+  },
+  {
     "id": 341370,
     "link": "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city/",
     "date": "2026-11-28T22:47:52",
     "date_gmt": "2026-11-29T03:47:52",
     "title": {
-      "rendered": "Rey Mysterio Announces Retirement Match For June 12, 2027 At Banorte Stadium In Mexico City"
+      "rendered": "Rey Mysterio Announces Retirement Match For 2027"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/28224515/HYQ2Kb6XUAAMnYK-1.jpg"
   },
@@ -288,15 +298,5 @@
       "rendered": "TNA iMPACT! Results (11/26): Thanksgiving Special"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/22131329/HXmIaoOWoAEr2L8-1.jpg"
-  },
-  {
-    "id": 341204,
-    "link": "https://www.fightful.com/wrestling/wwe-road-to-survivor-series-live-event-results-11-27/",
-    "date": "2026-11-28T12:54:48",
-    "date_gmt": "2026-11-28T17:54:48",
-    "title": {
-      "rendered": "WWE Road To Survivor Series Live Event Results (11/27)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/16075502/images-21.jpg"
   }
 ]
