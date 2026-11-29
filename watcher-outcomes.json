@@ -1,4 +1,79 @@
 {
+ "https://www.fightful.com/wrestling/raj-dhesi-i-dont-have-nothing-against-content-creators-streamers-entering-the-world-of-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T20:11:13.432Z"
+ },
+ "https://www.fightful.com/wrestling/austin-theory-remembers-bronson-reed": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:09:07.299Z"
+ },
+ "https://www.fightful.com/wrestling/mark-henry-responds-to-royce-keys-interest-in-adding-him-to-946-everybody-needs-counsel-or-a-wise-man": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:09:07.173Z"
+ },
+ "https://www.fightful.com/wrestling/raquel-rodriguez-hopes-to-bring-back-barbed-wire-design-on-her-next-championship": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-11-29T20:09:07.046Z"
+ },
+ "https://www.fightful.com/wrestling/report-oba-femi-meet-and-greet-canceled": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:08:48.831Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-says-team-mexico-victory-at-survivor-series-meant-everything-to-the-team-is-tremendously-proud-of-penta": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:08:48.519Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T20:08:48.439Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-night-six-results-11-29": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:08:48.362Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-says-getting-to-retire-at-banorte-stadium-is-a-full-circle-moment-for-him": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:08:48.282Z"
+ },
+ "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:08:48.042Z"
+ },
+ "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تأهيليان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T20:08:47.923Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:07:42.858Z"
+ },
+ "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:07:42.647Z"
+ },
+ "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:07:42.568Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T20:07:42.434Z"
+ },
  "https://www.ringsidenews.com/ddp-explains-what-really-happened-backstage-before-david-arquettes-wcw-title-win": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، فعل مثنى («يمزحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -1928,10 +2003,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T00:41:47.476Z"
- },
- "https://www.fightful.com/wrestling/big-damo-confirms-progress-will-run-an-all-womens-tournament-next-year": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-23T23:57:51.937Z"
  }
 }
