@@ -99,10 +99,10 @@
   "retry": true,
   "at": "2026-11-29T03:31:22.520Z"
  },
- "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-29T03:18:37.151Z"
+ "https://www.ringsidenews.com/946-destroy-bloodline-brutal-attack-wwe-survivor-series-wargames-match": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T03:31:22.520Z"
  },
  "https://www.wrestlinginc.com/2330172/wwe-survivor-series-wargames-2026-rock-dwayne-johnson-insinuates-retirement-promo": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
