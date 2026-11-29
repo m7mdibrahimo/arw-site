@@ -77,27 +77,27 @@
  "https://www.ringsidenews.com/ddp-explains-what-really-happened-backstage-before-david-arquettes-wcw-title-win": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، فعل مثنى («يمزحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-11-29T20:07:25.496Z"
+  "at": "2026-11-29T20:11:43.683Z"
+ },
+ "https://www.ringsidenews.com/ddp-explains-what-really-happened-backstage-before-david-arquettes-wcw-title-win": {
+  "reason": "المراجعة رفضته: اسم دايموند دالاس بيج اتكتب «بايج» (دي بايج المصارعة) — الصح «بيج»، فعل مثنى («يمزحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T20:10:40.274Z"
+ },
+ "https://www.ringsidenews.com/linda-mcmahon-suffered-legitimate-injuries-during-tombstone-segment-kane": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T20:10:14.401Z"
  },
  "https://www.ringsidenews.com/linda-mcmahon-reveals-what-donald-trump-really-behind-closed-doors": {
   "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
   "retry": false,
   "at": "2026-11-29T20:06:25.073Z"
  },
- "https://www.ringsidenews.com/linda-mcmahon-suffered-legitimate-injuries-during-tombstone-segment-kane": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-11-29T20:05:31.005Z"
- },
  "https://www.ringsidenews.com/linda-mcmahon-reveals-her-role-wwe-talent-contract-negotiations-dealing-wrestler-egos": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-29T20:00:53.015Z"
- },
- "https://www.ringsidenews.com/linda-mcmahon-suffered-legitimate-injuries-during-tombstone-segment-kane": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T19:59:34.209Z"
  },
  "https://www.ringsidenews.com/becky-lynch-admits-she-still-cant-find-words-following-bronson-reeds-death": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
