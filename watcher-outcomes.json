@@ -1,113 +1,118 @@
 {
- "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.fightful.com/wrestling/kiana-james-making-aaa-debut-on-12-5": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:08:36.433Z"
+  "at": "2026-11-29T05:12:41.177Z"
  },
  "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:09:16.798Z"
+  "at": "2026-11-29T05:12:40.493Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-alexa-bliss-is-getting-medically-evaluated-after-wwe-survivor-series": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:09:16.403Z"
+  "at": "2026-11-29T05:12:40.128Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:09:16.061Z"
+  "at": "2026-11-29T05:12:39.812Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-to-appear-on-11-30-wwe-raw": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:09:15.645Z"
+  "at": "2026-11-29T05:12:39.426Z"
  },
  "https://www.fightful.com/wrestling/wrestlers-pay-tribute-to-bronson-reed-at-wwe-survivor-series": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:09:15.264Z"
+  "at": "2026-11-29T05:12:39.054Z"
  },
  "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:09:14.190Z"
+  "at": "2026-11-29T05:12:37.574Z"
  },
  "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:09:14.110Z"
+  "at": "2026-11-29T05:12:37.513Z"
  },
  "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:09:13.985Z"
+  "at": "2026-11-29T05:12:37.416Z"
  },
  "https://www.fightful.com/wrestling/the-rock-leaves-shades-and-mic-in-ring-at-wwe-survivor-series": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:09:13.860Z"
+  "at": "2026-11-29T05:12:37.316Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-november-28-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T05:09:13.407Z"
- },
- "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:08:54.445Z"
+  "at": "2026-11-29T05:12:36.912Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T05:12:35.935Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:53.165Z"
+  "at": "2026-11-29T05:12:24.041Z"
  },
  "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:53.040Z"
+  "at": "2026-11-29T05:12:23.942Z"
  },
  "https://www.fightful.com/wrestling/drew-mcintyre-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:52.961Z"
+  "at": "2026-11-29T05:12:23.881Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-bronson-reed-at-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:52.785Z"
+  "at": "2026-11-29T05:12:23.752Z"
  },
  "https://www.fightful.com/wrestling/the-elegance-brand-poster-reveal-set-for-12-3-tna-impact": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T05:08:52.658Z"
+  "at": "2026-11-29T05:12:23.646Z"
  },
  "https://www.fightful.com/wrestling/leading-internal-date-for-2027-wwe-elimination-chamber-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:48.745Z"
+  "at": "2026-11-29T05:11:45.819Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-vs-royce-keys-for-wwe-world-title-on-track-to-headline-major-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:48.550Z"
+  "at": "2026-11-29T05:11:45.668Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-penta-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:48.426Z"
+  "at": "2026-11-29T05:11:45.571Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-pays-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:48.301Z"
+  "at": "2026-11-29T05:11:45.470Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T05:08:48.097Z"
+  "at": "2026-11-29T05:11:45.306Z"
+ },
+ "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T05:08:36.433Z"
  },
  "https://www.fightful.com/wrestling/mjf-to-those-attacking-oba-hes-a-human-being-grow-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
