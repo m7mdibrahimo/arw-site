@@ -1,13 +1,18 @@
 {
  "https://www.ringsidenews.com/ddp-explains-what-really-happened-backstage-before-david-arquettes-wcw-title-win": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، فعل مثنى («يمزحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-11-29T20:02:30.309Z"
+  "at": "2026-11-29T20:07:25.496Z"
  },
  "https://www.ringsidenews.com/linda-mcmahon-reveals-what-donald-trump-really-behind-closed-doors": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
+  "retry": false,
+  "at": "2026-11-29T20:06:25.073Z"
+ },
+ "https://www.ringsidenews.com/linda-mcmahon-suffered-legitimate-injuries-during-tombstone-segment-kane": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
-  "at": "2026-11-29T20:01:37.984Z"
+  "at": "2026-11-29T20:05:31.005Z"
  },
  "https://www.ringsidenews.com/linda-mcmahon-reveals-her-role-wwe-talent-contract-negotiations-dealing-wrestler-egos": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
