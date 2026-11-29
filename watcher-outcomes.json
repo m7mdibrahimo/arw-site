@@ -2,67 +2,67 @@
  "https://www.fightful.com/wrestling/aalyah-mysterio-i-cant-imagine-a-life-where-im-not-in-the-crowd-watching-my-dad-wrestle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:21:26.249Z"
+  "at": "2026-11-29T22:27:28.924Z"
  },
  "https://www.fightful.com/wrestling/raj-dhesi-i-dont-have-nothing-against-content-creators-streamers-entering-the-world-of-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T22:21:26.019Z"
+  "at": "2026-11-29T22:27:28.745Z"
  },
  "https://www.fightful.com/wrestling/austin-theory-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:20:51.864Z"
+  "at": "2026-11-29T22:26:31.268Z"
  },
  "https://www.fightful.com/wrestling/mark-henry-responds-to-royce-keys-interest-in-adding-him-to-946-everybody-needs-counsel-or-a-wise-man": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:20:51.716Z"
+  "at": "2026-11-29T22:26:31.158Z"
  },
  "https://www.fightful.com/wrestling/raquel-rodriguez-hopes-to-bring-back-barbed-wire-design-on-her-next-championship": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Championship",
   "retry": true,
-  "at": "2026-11-29T22:20:51.569Z"
+  "at": "2026-11-29T22:26:31.047Z"
  },
  "https://www.fightful.com/wrestling/report-oba-femi-meet-and-greet-canceled": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:20:36.805Z"
+  "at": "2026-11-29T22:25:55.774Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-says-team-mexico-victory-at-survivor-series-meant-everything-to-the-team-is-tremendously-proud-of-penta": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:20:36.445Z"
+  "at": "2026-11-29T22:25:55.512Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T22:20:36.353Z"
+  "at": "2026-11-29T22:25:55.444Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-six-results-11-29": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:20:36.264Z"
+  "at": "2026-11-29T22:25:55.378Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-says-getting-to-retire-at-banorte-stadium-is-a-full-circle-moment-for-him": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:20:36.172Z"
+  "at": "2026-11-29T22:25:55.309Z"
  },
  "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:20:35.898Z"
+  "at": "2026-11-29T22:25:55.106Z"
  },
  "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T22:20:35.761Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T22:25:55.007Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T22:20:10.203Z"
+  "at": "2026-11-29T22:23:13.420Z"
  },
  "https://www.wrestlinginc.com/2329807/aew-kasper-brothers-respond-fan-speculation-finishing-move": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («سيواصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
