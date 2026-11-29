@@ -1,19 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2315595/tna-lei-ying-lee-major-update-status/": {
-    "matchedFile": "20261112221540-لي-يينغ-تغادر-اتحاد-tna-وسط-موجة-من-رحيل-المصارعين.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث المتعلق برحيل لي يينغ لي عن اتحاد TNA وتحولها إلى مصارعة بلا عقد مع إجراء محادثات مع اتحادات أخرى، وهو نفس مضمون الخبر المنشور برقم 1 من مصدر آخر.",
-    "at": "2026-11-13T03:54:27.670Z"
-  },
-  "https://www.wrestlinginc.com/2315596/tna-impact-destination-x-ultimate-x-matches-announces-competitors-mens-womens/": {
-    "matchedFile": "20261113051900-تحديد-مصارعات-نزال-ألتيميت-إكس-وإضافة-مواجهة-على-بطولة-tna-العالمية-للفرق-في-عرض-tna-destination-x.md",
-    "reason": "الخبر الجديد يكرر الإعلان عن قائمة المشاركات في نزال ألتيميت إكس للسيدات وتفاصيل العرض التي تم نشرها بالفعل في الخبر رقم 0، كما أن إضافة أسماء المشاركين في نزال الرجال لا تعتبر تطوراً جوهرياً يبرر نشر خبر منفصل عن نفس الحدث.",
-    "at": "2026-11-13T04:10:49.472Z"
-  },
-  "https://www.fightful.com/wrestling/mens-ultimate-x-field-world-x-cup-matches-set-for-tna-destination-x/": {
-    "matchedFile": "20261113051900-تحديد-مصارعات-نزال-ألتيميت-إكس-وإضافة-مواجهة-على-بطولة-tna-العالمية-للفرق-في-عرض-tna-destination-x.md",
-    "reason": "الخبر الجديد يعرض نفس تفاصيل وجدول نزالات عرض TNA Destination X والإعلانات المتعلقة بنزالات ألتيميت إكس وكأس العالم والتي تم تغطيتها بالفعل في الخبر المنشور.",
-    "at": "2026-11-13T04:23:27.391Z"
-  },
   "https://www.ringsidenews.com/wwe-smackdown-preview-november-13-2026-confirmed-matches-start-time-how-watch/": {
     "matchedFile": "20261113051753-تيفاني-ستراتون-تظهر-في-عرض-wwe-smackdown-يوم-13-نوفمبر.md",
     "reason": "الخبر الجديد يغطي نفس الحدث المتعلق بظهور تيفاني ستراتون بصفتها بطلة السيدات الجديدة بعد عرض Crown Jewel، وتفاصيل ظهور جون سينا للترويج لبطولته الكلاسيكية في عرض WWE SmackDown، وهما نفس التفاصيل المذكورة في الخبر رقم 1.",
@@ -2498,5 +2483,20 @@
     "matchedFile": "20261129063321-رومان-رينز-يوجه-تحذيرا-بعد-انتهاء-عرض-wwe-survivor-series.md",
     "reason": "الخبر الجديد يعيد سرد نفس أحداث ما بعد عرض Survivor Series وتصريح رومان رينز 'أراك يوم الاثنين' المذكور بالفعل في الخبر المنشور.",
     "at": "2026-11-29T08:08:33.401Z"
+  },
+  "https://www.wrestlinginc.com/2330183/wwe-rey-mysterio-announces-2027-retirement/": {
+    "matchedFile": "20261129064428-ري-ميستيريو-يعلن-موعد-ومكان-نزاله-الأخير-في-المكسيك.md",
+    "reason": "الخبر الجديد يعيد نفس تفاصيل إعلان ري ميستيريو عن موعد ومكان نزاله الأخير في المكسيك يوم 12 يونيو 2027 في ملعب بانورتي، والتي تم تغطيتها بالفعل في الخبر رقم [0].",
+    "at": "2026-11-29T08:13:00.099Z"
+  },
+  "https://www.wrestlinginc.com/2330186/wwe-survivor-series-wargames-bloodline-946-overcomes-endures-post-match-beatdown/": {
+    "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
+    "reason": "الخبر الجديد يغطي نفس نتائج نزال WarGames للرجال في عرض WWE Survivor Series 2026 والذي تم تغطيته بالفعل في تقرير النتائج المباشرة المنشور سابقاً.",
+    "at": "2026-11-29T08:13:09.628Z"
+  },
+  "https://www.wrestlinginc.com/2330190/wwe-survivor-series-wargames-2026-hated-loved-opinion-review/": {
+    "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
+    "reason": "الخبر الجديد يعتمد على نفس حدث عرض Survivor Series WarGames 2026 ويقدم تقييماً وآراء حول نفس النزالات التي تم تغطيتها بالفعل في تقرير النتائج المباشر.",
+    "at": "2026-11-29T08:13:59.635Z"
   }
 }
