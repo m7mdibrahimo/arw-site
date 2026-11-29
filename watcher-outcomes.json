@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/how-wwes-australian-tours-changed-way-fans-watch-wrestling-down-under": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T14:21:28.635Z"
+ },
  "https://www.fightful.com/wrestling/the-hardys-name-their-favorite-memories-with-the-rock": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، فعل مثنى («يعملان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -88,16 +93,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T14:07:16.989Z"
- },
- "https://www.ringsidenews.com/ex-wwe-star-matt-striker-claims-hitlers-master-race-ideology-merit-paper": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-29T14:11:29.283Z"
- },
- "https://www.ringsidenews.com/how-wwes-australian-tours-changed-way-fans-watch-wrestling-down-under": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T14:11:09.924Z"
  },
  "https://www.ringsidenews.com/ex-wwe-star-matt-striker-claims-hitlers-master-race-ideology-merit-paper": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
