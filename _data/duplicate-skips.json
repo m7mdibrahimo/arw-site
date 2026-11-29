@@ -1,14 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2315575/tna-destination-x-impact-nic-ryan-nemeth-added-match-defend-tag-title/": {
-    "matchedFile": "20261113051900-تحديد-مصارعات-نزال-ألتيميت-إكس-وإضافة-مواجهة-على-بطولة-tna-العالمية-للفرق-في-عرض-tna-destination-x.md",
-    "reason": "الخبر الجديد يتناول نفس الإعلان الخاص بتحويل نزال بطولة TNA العالمية للفرق إلى مواجهة ثلاثية في عرض Destination X، وهو ما تم ذكره بالفعل في الخبر رقم 0.",
-    "at": "2026-11-13T02:57:55.228Z"
-  },
-  "https://www.ringsidenews.com/tiffany-stratton-set-wwe-smackdown-screwing-chelsea-green-crown-jewel/": {
-    "matchedFile": "20261113051753-تيفاني-ستراتون-تظهر-في-عرض-wwe-smackdown-يوم-13-نوفمبر.md",
-    "reason": "الخبر الجديد يعيد نفس تفاصيل ظهور تيفاني ستراتون في عرض سماكداون يوم 13 نوفمبر وهجومها على تشيلسي غرين، وهو نفس الحدث والمحتوى المغطى بالكامل في الخبر المنشور رقم 0 من مصدر آخر دون وجود أي تطور أو خبر جديد حقيقي.",
-    "at": "2026-11-13T03:13:43.519Z"
-  },
   "https://www.wrestlinginc.com/2315595/tna-lei-ying-lee-major-update-status/": {
     "matchedFile": "20261112221540-لي-يينغ-تغادر-اتحاد-tna-وسط-موجة-من-رحيل-المصارعين.md",
     "reason": "الخبر الجديد يغطي نفس الحدث المتعلق برحيل لي يينغ لي عن اتحاد TNA وتحولها إلى مصارعة بلا عقد مع إجراء محادثات مع اتحادات أخرى، وهو نفس مضمون الخبر المنشور برقم 1 من مصدر آخر.",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
     "reason": "الخبر الجديد يتناول نتائج نزال WarGames في عرض Survivor Series، وهو نفس الحدث الذي تمت تغطيته بالفعل في الخبر المنشور رقم 0.",
     "at": "2026-11-29T03:37:54.388Z"
+  },
+  "https://www.ringsidenews.com/footage-surfaces-alexa-bliss-escorted-out-wwe-survivor-series-injury/": {
+    "matchedFile": "20261129024640-أليكسا-بليس-تتعرض-لاحتمال-كسر-في-أنفها-خلال-نزال-wargames-في-عرض-wwe-survivor-series.md",
+    "reason": "الخبر الجديد يمثل تحديثا وتطورا لنفس واقعة إصابة أليكسا بليس في عرض Survivor Series (ظهور لقطات مصورة ومنشفة ملطخة بالدماء)، وهو يعتبر تحديثا طبيا أو تفصيليا لنفس الخبر المنشور برقم 0.",
+    "at": "2026-11-29T08:08:32.377Z"
+  },
+  "https://www.ringsidenews.com/946-trash-wwe-survivor-series-post-show-royce-keys-sends-warning-roman-reigns/": {
+    "matchedFile": "20261129063321-رومان-رينز-يوجه-تحذيرا-بعد-انتهاء-عرض-wwe-survivor-series.md",
+    "reason": "الخبر الجديد يعيد سرد نفس أحداث ما بعد عرض Survivor Series وتصريح رومان رينز 'أراك يوم الاثنين' المذكور بالفعل في الخبر المنشور.",
+    "at": "2026-11-29T08:08:33.401Z"
   }
 }
