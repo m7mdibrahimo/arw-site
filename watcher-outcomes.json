@@ -1,4 +1,29 @@
 {
+ "https://www.wrestlinginc.com/2329849/wwe-wrestlemania-trick-williams-cody-rhodes-hopes-face-top-star": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T21:14:39.749Z"
+ },
+ "https://www.wrestlinginc.com/2329807/aew-kasper-brothers-respond-fan-speculation-finishing-move": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T21:13:07.442Z"
+ },
+ "https://www.wrestlinginc.com/2329834/tna-elayna-black-best-advice-wwe-cm-punk-cora-jade": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T21:08:27.506Z"
+ },
+ "https://www.wrestlinginc.com/2329820/wwe-diamond-dallas-page-ddp-razor-ramon-scott-hall-takes-credit-aspect-presentation": {
+  "reason": "المراجعة رفضته: اسم دايموند دالاس بيج اتكتب «بايج» (دي بايج المصارعة) — الصح «بيج»، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T21:08:01.400Z"
+ },
+ "https://www.wrestlinginc.com/2330232/dave-meltzer-discusses-current-tna-contracts": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T21:07:00.483Z"
+ },
  "https://www.fightful.com/wrestling/raj-dhesi-i-dont-have-nothing-against-content-creators-streamers-entering-the-world-of-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1973,20 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T02:34:47.245Z"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-says-hes-been-slightly-tempted-to-dye-his-buzzcut-pink": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-24T02:29:54.760Z"
- },
- "https://www.fightful.com/wrestling/natalya-says-bayley-was-a-little-pouty-after-she-told-her-she-had-no-guinness-world-records": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-24T01:07:03.288Z"
- },
- "https://www.ringsidenews.com/seth-rollins-returns-wwe-raw-team-usas-final-member-survivor-series": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-24T00:46:10.312Z"
  }
 }
