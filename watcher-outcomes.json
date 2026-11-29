@@ -75,24 +75,14 @@
   "at": "2026-11-29T21:14:02.349Z"
  },
  "https://www.wrestlinginc.com/2329807/aew-kasper-brothers-respond-fan-speculation-finishing-move": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («سيواصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-11-29T21:13:07.442Z"
- },
- "https://www.wrestlinginc.com/2329834/tna-elayna-black-best-advice-wwe-cm-punk-cora-jade": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-29T21:08:27.506Z"
+  "at": "2026-11-29T21:24:40.503Z"
  },
  "https://www.wrestlinginc.com/2329820/wwe-diamond-dallas-page-ddp-razor-ramon-scott-hall-takes-credit-aspect-presentation": {
-  "reason": "المراجعة رفضته: اسم دايموند دالاس بيج اتكتب «بايج» (دي بايج المصارعة) — الصح «بيج»، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-11-29T21:08:01.400Z"
- },
- "https://www.wrestlinginc.com/2330232/dave-meltzer-discusses-current-tna-contracts": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-11-29T21:07:00.483Z"
+  "at": "2026-11-29T21:24:02.867Z"
  },
  "https://www.ringsidenews.com/nick-khan-accused-squeezing-more-money-out-wwe-fans-creatively-bankrupt-product": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
