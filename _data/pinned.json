@@ -11,6 +11,17 @@
     "description": "عرض سرفايفر سيريس مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
+    "url": "/shows/lucha-libre-aaa-28-11-2026/",
+    "title": "عرض ايه ايه ايه 28.11.2026 مترجم",
+    "subtitle": "Lucha Libre AAA 28.11.2026",
+    "image": "/content/images/4hppw4v4w4paegdx.jpg?w=800",
+    "federation": "INDIE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-smackdown-27-11-2026-تعليق-عربي/",
     "title": "عرض سماك داون 27.11.2026 (تعليق عربي)",
     "subtitle": "WWE Smackdown 27.11.2026 (تعليق عربي)",
@@ -108,16 +119,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض الرو مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/lucha-libre-aaa-21-11-2026/",
-    "title": "عرض ايه ايه ايه 21.11.2026 مترجم",
-    "subtitle": "Lucha Libre AAA 21.11.2026",
-    "image": "/content/images/ic2o84y8gfmxjlnk.jpg?w=800",
-    "federation": "INDIE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
