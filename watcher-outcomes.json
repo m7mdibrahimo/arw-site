@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/rock-leaves-his-microphone-sunglasses-ring-wwe-survivor-series-return": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-11-29T02:24:49.679Z"
+ },
  "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-23T12:03:19.729Z"
- },
- "https://www.ringsidenews.com/fired-tna-referee-michael-romo-caught-porn-star-allegations": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-23T11:45:08.051Z"
  }
 }
