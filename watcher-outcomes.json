@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2330232/dave-meltzer-discusses-current-tna-contracts": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يمتلكان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T18:31:16.164Z"
+ },
  "https://www.fightful.com/wrestling/mark-henry-responds-to-royce-keys-interest-in-adding-him-to-946-everybody-needs-counsel-or-a-wise-man": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -68,11 +73,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T18:25:00.927Z"
- },
- "https://www.wrestlinginc.com/2330232/dave-meltzer-discusses-current-tna-contracts": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T18:07:44.351Z"
  },
  "https://www.wrestlinginc.com/2329810/kevin-nash-discusses-close-over-top-wwe-broadcaster-joe-tessitore": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
