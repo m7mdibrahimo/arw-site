@@ -11,6 +11,9 @@ date: 2026-11-29T14:25:35.000+02:00
 duration: 04:11:09
 tags:
   - WWE
+  - WWE Survivor Series
+  - WWE Survivor Series War Games
+  - سرفايفر سيريس
 image: /content/images/lhjytm919nrf72r4.jpg
 servers:
   - url: https://ok.ru/video/18339568487008
@@ -66,4 +69,5 @@ downloads_high: |-
   https://koramaup.com/6q2e
 layout: post-layout.njk
 created_at: 2026-11-29T12:28:12.105Z
+edited_at: 2026-11-29T12:28:39.229Z
 ---
