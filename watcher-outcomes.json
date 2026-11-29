@@ -1,13 +1,8 @@
 {
- "https://www.ringsidenews.com/wwes-wrestlemania-43-plans-roman-reigns-oba-femi-question-following-bronson-reeds-death": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يقيمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («يقيمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-11-29T12:39:03.599Z"
- },
- "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-11-29T12:31:26.701Z"
+  "at": "2026-11-29T12:47:03.220Z"
  },
  "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، فعل مثنى («تأهيليتان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
@@ -69,6 +64,11 @@
   "retry": false,
   "at": "2026-11-29T12:39:18.901Z"
  },
+ "https://www.ringsidenews.com/wwes-wrestlemania-43-plans-roman-reigns-oba-femi-question-following-bronson-reeds-death": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T12:39:03.599Z"
+ },
  "https://www.fightful.com/wrestling/leading-internal-date-for-2027-wwe-elimination-chamber-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -89,15 +89,15 @@
   "retry": false,
   "at": "2026-11-29T12:38:59.057Z"
  },
+ "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T12:31:26.701Z"
+ },
  "https://www.ringsidenews.com/fans-outraged-massive-lines-left-them-missing-womens-wwe-survivor-series-wargames-match": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-29T12:18:50.078Z"
- },
- "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T12:08:20.639Z"
  },
  "https://www.fightful.com/wrestling/kiana-james-making-aaa-debut-on-12-5": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
