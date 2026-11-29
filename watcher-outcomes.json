@@ -1,13 +1,28 @@
 {
- "https://www.ringsidenews.com/linda-mcmahon-suffered-legitimate-injuries-during-tombstone-segment-kane": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، العنوان العربي بيقول «نزال» والنسخة الإنجليزي بتقول segment (فقرة) — اكتب «فقرة» في العنوان",
+ "https://www.ringsidenews.com/ddp-explains-what-really-happened-backstage-before-david-arquettes-wcw-title-win": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T19:53:34.717Z"
+  "at": "2026-11-29T20:02:30.309Z"
+ },
+ "https://www.ringsidenews.com/linda-mcmahon-reveals-what-donald-trump-really-behind-closed-doors": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T20:01:37.984Z"
+ },
+ "https://www.ringsidenews.com/linda-mcmahon-reveals-her-role-wwe-talent-contract-negotiations-dealing-wrestler-egos": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T20:00:53.015Z"
+ },
+ "https://www.ringsidenews.com/linda-mcmahon-suffered-legitimate-injuries-during-tombstone-segment-kane": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T19:59:34.209Z"
  },
  "https://www.ringsidenews.com/becky-lynch-admits-she-still-cant-find-words-following-bronson-reeds-death": {
-  "reason": "المراجعة رفضته: صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة، فعل مثنى («يضحكان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-11-29T19:52:16.061Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T19:58:23.963Z"
  },
  "https://www.fightful.com/wrestling/austin-theory-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1983,20 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-23T23:57:51.937Z"
- },
- "https://www.fightful.com/wrestling/aew-tv-schedule-announced-for-december-three-hour-block-set-for-12-2-and-12-16": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
-  "retry": true,
-  "at": "2026-11-23T23:50:11.276Z"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-says-he-will-rko-andrade-el-idolo-out-of-his-pants-for-jokingly-comparing-him-to-randy-orton": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-23T23:16:13.713Z"
- },
- "https://www.wrestlinginc.com/2326109/wwe-cm-punk-begs-fans-do-not-run-people-street-touch-bad-behavior": {
-  "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
-  "retry": true,
-  "at": "2026-11-23T23:14:02.163Z"
  }
 }
