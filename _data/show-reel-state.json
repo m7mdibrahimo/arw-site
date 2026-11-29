@@ -5979,15 +5979,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض داينامايت 25.11.2026 مترجم",
-    "lastAttempt": 1795978088432,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1795978976056,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261126221723-cmll-concurso-de-fisicoculturismo-mr-and-miss-cmll-25-11-2026": {
     "publishedAt": 1795724766235,
