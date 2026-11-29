@@ -1,5 +1,25 @@
 [
   {
+    "id": 5041507963,
+    "link": "https://www.wrestlinginc.com/2330159/wwe-elimination-chamber-2027-announces-date-venue-february-27-newark-new-jersey/",
+    "date": "Sun, 29 Nov 2026 01:52:30 +0000",
+    "date_gmt": "2026-11-29T01:52:30.000Z",
+    "title": {
+      "rendered": "WWE Announces Elimination Chamber 2027 Date & Venue"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-announces-elimination-chamber-2027-date-venue/l-intro-1795917025.jpg"
+  },
+  {
+    "id": 1097672271,
+    "link": "https://www.wrestlinginc.com/2330157/wwe-survivor-series-wargames-2026-penta-earns-win-team-mexico-return-traditional-match/",
+    "date": "Sun, 29 Nov 2026 01:44:52 +0000",
+    "date_gmt": "2026-11-29T01:44:52.000Z",
+    "title": {
+      "rendered": "Penta Earns Win For Team Mexico In Return Of WWE's Traditional Survivor Series Match"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/penta-earns-win-for-team-mexico-in-return-of-wwes-traditional-survivor-series-match/l-intro-1795917313.jpg"
+  },
+  {
     "id": 1876153199,
     "link": "https://www.wrestlinginc.com/2330143/wwe-survivor-series-wargames-2026-kevin-owens-john-cena-classic-named-final-entrant/",
     "date": "Sun, 29 Nov 2026 00:39:10 +0000",
@@ -178,25 +198,5 @@
       "rendered": "CM Punk Discusses Co-Captaining WWE Survivor Series Team With Cody Rhodes"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/cm-punk-discusses-co-captaining-wwe-survivor-series-team-with-cody-rhodes/l-intro-1795885873.jpg"
-  },
-  {
-    "id": 1306283884,
-    "link": "https://www.wrestlinginc.com/2325832/aew-roh-mansoor-successful-sami-zayn-wwe-arabic/",
-    "date": "Sat, 28 Nov 2026 16:00:00 +0000",
-    "date_gmt": "2026-11-28T16:00:00.000Z",
-    "title": {
-      "rendered": "AEW & ROH Star Didn't Think He Could Be Successful Until He Saw Sami Zayn In WWE"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-roh-star-didnt-think-he-could-be-successful-until-he-saw-sami-zayn-in-wwe/l-intro-1795467190.jpg"
-  },
-  {
-    "id": 3686901500,
-    "link": "https://www.wrestlinginc.com/2325692/wwe-jade-cargill-wnba-aja-wilson-team-up-heel/",
-    "date": "Sat, 28 Nov 2026 15:30:00 +0000",
-    "date_gmt": "2026-11-28T15:30:00.000Z",
-    "title": {
-      "rendered": "WWE's Jade Cargill Names WNBA Player She'd Most Want To Team Up With"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-jade-cargill-names-wnba-player-shed-most-want-to-team-up-with/l-intro-1795464257.jpg"
   }
 ]

@@ -1,14 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/josh-barnett-gives-his-side-of-using-bloodsport-after-matt-riddle/": {
-    "matchedFile": "20261112222542-جوش-بارنيت-يهاجم-مات-ريدل-لادعائه-ابتكار-عرض-bloodsport-ويتهمه-بسرقة-فكرة-فيلم-سينمائي.md",
-    "reason": "الخبر الجديد يعيد سرد نفس التصريحات المتبادلة بين جوش بارنيت ومات ريدل حول ملكية عرض Bloodsport والتي تم تغطيتها بالفعل في الخبرين السابقين.",
-    "at": "2026-11-12T20:51:35.042Z"
-  },
-  "https://www.wrestlinginc.com/2315399/cody-rhodes-john-cena-stunk-up-joint-wwe-wrestlemania/": {
-    "matchedFile": "20261111203700-كودي-رودز-يرد-على-وصف-جون-سينا-لنزال-wrestlemania-41-بأنه-كان-سيئا.md",
-    "reason": "الخبر الجديد يتناول نفس تصريحات جون سينا حول نزال WrestleMania 41 ورد كودي رودز عليها، وهو ما تم تغطيته بالكامل في الخبر رقم 0.",
-    "at": "2026-11-12T21:06:35.066Z"
-  },
   "https://www.ringsidenews.com/ethan-page-accuses-wwe-superstars-lying-fans-about-their-true-motivations/": {
     "matchedFile": "20261113005021-إيثان-بايج-المصارعة-بالنسبة-لي-حاليا-هي-من-أجل-المال-فقط.md",
     "reason": "الخبر الجديد يعيد طرح نفس التصريحات المتعلقة بدوافع إيثان بايج المادية والسياسية في WWE، وهي نفس النقاط الجوهرية التي تناولها الخبر رقم 1 من مقابلة مختلفة.",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261128175501-بينتا-يعلن-أن-فريق-المكسيك-سيهدي-نزال-survivor-series-إلى-برونسون-ريد.md",
     "reason": "الخبر الجديد يتناول نفس الحدث وهو إهداء بينتا وفريق المكسيك نزال Survivor Series لروح برونسون ريد، والخبر المنشور بالفعل يغطي نفس التصريح والحدث.",
     "at": "2026-11-29T01:26:17.332Z"
+  },
+  "https://www.wrestlinginc.com/2330157/wwe-survivor-series-wargames-2026-penta-earns-win-team-mexico-return-traditional-match/": {
+    "matchedFile": "20261129042953-بينتا-يفوز-لصالح-فريق-المكسيك-ويبقى-الناجي-الوحيد-في-عرض-wwe-survivor-series.md",
+    "reason": "الخبر الجديد يعطي تفاصيل نفس نزال فريق المكسيك ضد فريق الولايات المتحدة في Survivor Series والنتيجة التي تم نشرها بالفعل في الخبر السابق.",
+    "at": "2026-11-29T01:59:17.656Z"
+  },
+  "https://www.wrestlinginc.com/2330159/wwe-elimination-chamber-2027-announces-date-venue-february-27-newark-new-jersey/": {
+    "matchedFile": "20261129043814-عرض-wwe-elimination-chamber-2027-يقام-يوم-27-فبراير-في-نيوارك-بولاية-نيو-جيرسي.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث (الإعلان الرسمي عن موعد ومكان Elimination Chamber 2027) الذي تم تغطيته بالفعل في الخبر رقم 1.",
+    "at": "2026-11-29T02:00:09.123Z"
   }
 }
