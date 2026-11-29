@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T07:34:00.714Z"
+ },
  "https://www.ringsidenews.com/roman-reigns-sends-warning-wwe-survivor-series-goes-off-air": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -113,11 +118,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T07:29:17.031Z"
- },
- "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T07:12:36.221Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
