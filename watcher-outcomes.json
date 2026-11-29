@@ -1,23 +1,63 @@
 {
+ "https://www.fightful.com/wrestling/tyler-breeze-recalls-conversation-with-stone-cold-steve-austin-about-wrestling-jushin-thunder-liger": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T16:41:43.219Z"
+ },
  "https://www.fightful.com/wrestling/rey-mysterio-says-team-mexico-victory-at-survivor-series-meant-everything-to-the-team-is-tremendously-proud-of-penta": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T16:32:27.202Z"
+  "at": "2026-11-29T16:40:42.808Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T16:32:27.121Z"
+  "at": "2026-11-29T16:40:42.718Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-six-results-11-29": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Taisei Nakahara، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Taisei Nakahara، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-11-29T16:32:27.045Z"
+  "at": "2026-11-29T16:40:42.615Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-says-getting-to-retire-at-banorte-stadium-is-a-full-circle-moment-for-him": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T16:31:21.678Z"
+  "at": "2026-11-29T16:40:02.275Z"
+ },
+ "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-29T16:38:04.403Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:37:49.221Z"
+ },
+ "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:37:49.000Z"
+ },
+ "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:37:48.913Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:37:48.771Z"
+ },
+ "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:37:02.375Z"
+ },
+ "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-11-29T16:37:02.217Z"
  },
  "https://www.fightful.com/wrestling/the-hardys-name-their-favorite-memories-with-the-rock": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
@@ -29,45 +69,10 @@
   "retry": true,
   "at": "2026-11-29T16:30:21.793Z"
  },
- "https://www.fightful.com/wrestling/takuma-secures-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تمهيديتان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-11-29T16:29:16.605Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:28:43.709Z"
- },
- "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:28:43.513Z"
- },
- "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:28:43.435Z"
- },
- "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:28:43.309Z"
- },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-november-28-2026": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، نص الخبر قصير جدًا أو فاضي",
   "retry": true,
   "at": "2026-11-29T16:28:43.140Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:27:54.656Z"
- },
- "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T16:27:54.529Z"
  },
  "https://www.fightful.com/wrestling/drew-mcintyre-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
