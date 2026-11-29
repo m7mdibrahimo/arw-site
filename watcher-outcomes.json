@@ -1,103 +1,103 @@
 {
- "https://www.fightful.com/wrestling/penta-wins-for-team-mexico-as-sole-survivor-at-wwe-survivor-series": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيتكلم عن Dominik Mysterio (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Rey Mysterio (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Cody Rhodes (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-11-29T01:45:20.885Z"
- },
  "https://www.fightful.com/wrestling/wwe-x-marvel-signature-series-titles-available-for-700": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-29T01:44:18.767Z"
+  "at": "2026-11-29T01:50:32.978Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:43:20.954Z"
+  "at": "2026-11-29T01:49:30.941Z"
  },
  "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:43:20.862Z"
+  "at": "2026-11-29T01:49:30.840Z"
  },
  "https://www.fightful.com/wrestling/drew-mcintyre-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:43:20.804Z"
+  "at": "2026-11-29T01:49:30.778Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-bronson-reed-at-survivor-series": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:43:20.681Z"
+  "at": "2026-11-29T01:49:30.647Z"
  },
  "https://www.fightful.com/wrestling/the-elegance-brand-poster-reveal-set-for-12-3-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-29T01:43:20.585Z"
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T01:49:30.543Z"
  },
  "https://www.fightful.com/wrestling/leading-internal-date-for-2027-wwe-elimination-chamber-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:42:19.901Z"
+  "at": "2026-11-29T01:48:52.603Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-vs-royce-keys-for-wwe-world-title-on-track-to-headline-major-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:42:19.756Z"
+  "at": "2026-11-29T01:48:52.446Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-penta-joins-wwe-john-cena-classic-field": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:42:19.616Z"
+  "at": "2026-11-29T01:48:52.346Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-pays-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:42:19.525Z"
+  "at": "2026-11-29T01:48:52.246Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-wwe-survivor-series-wargames-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:42:19.380Z"
+  "at": "2026-11-29T01:48:52.089Z"
  },
  "https://www.fightful.com/wrestling/mjf-to-those-attacking-oba-hes-a-human-being-grow-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:42:19.287Z"
+  "at": "2026-11-29T01:48:51.988Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-pays-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:42:19.132Z"
+  "at": "2026-11-29T01:48:51.829Z"
  },
  "https://www.fightful.com/wrestling/wwe-survivor-series-results-11-28-2026-bloodline-vs-946-liv-morgan-vs-becky-lynch-the-rock-john-cena-stephanie-vaquer-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T01:42:19.038Z"
+  "at": "2026-11-29T01:48:51.726Z"
  },
  "https://www.fightful.com/wrestling/chris-jericho-i-think-people-dont-realize-how-big-of-a-star-gorgeous-george-was": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-11-29T01:42:18.949Z"
+  "at": "2026-11-29T01:48:51.631Z"
  },
  "https://www.fightful.com/wrestling/wrestling-personalities-continue-to-pay-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:41:56.887Z"
+  "at": "2026-11-29T01:48:32.566Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-29T01:41:56.791Z"
+  "at": "2026-11-29T01:48:32.464Z"
  },
  "https://www.fightful.com/wrestling/jacy-jayne-i-have-a-master-plan-for-wargames-its-going-to-turn-out-perfectly": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:41:56.733Z"
+  "at": "2026-11-29T01:48:32.403Z"
  },
  "https://www.fightful.com/wrestling/wreslers-and-promotions-pay-tribute-to-bronson-reed-at-events-following-his-passing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-29T01:41:56.636Z"
+  "at": "2026-11-29T01:48:32.297Z"
+ },
+ "https://www.fightful.com/wrestling/penta-wins-for-team-mexico-as-sole-survivor-at-wwe-survivor-series": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيتكلم عن Dominik Mysterio (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Rey Mysterio (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Cody Rhodes (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-11-29T01:45:20.885Z"
  },
  "https://www.fightful.com/wrestling/aaa-on-fox-preview-start-time-how-to-watch-location-11-28": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
