@@ -5979,7 +5979,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض داينامايت 25.11.2026 مترجم",
-    "lastAttempt": 1795967509331,
+    "lastAttempt": 1795968405648,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6154,15 +6154,11 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض ايه ايه ايه 28.11.2026 مترجم",
-    "lastAttempt": 1795967512071,
-    "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
-    },
-    "processing": [
-      "instagram_story"
-    ],
+    "lastAttempt": 1795968441793,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
