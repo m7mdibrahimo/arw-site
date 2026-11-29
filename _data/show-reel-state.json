@@ -5979,7 +5979,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض داينامايت 25.11.2026 مترجم",
-    "lastAttempt": 1795964864280,
+    "lastAttempt": 1795965766201,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6146,6 +6146,25 @@
     "lastAttempt": 1795959653100,
     "errors": {},
     "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261129171622-lucha-libre-aaa-28-11-2026": {
+    "publishedAt": 1795965794671,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ايه ايه ايه 28.11.2026 مترجم",
+    "lastAttempt": 1795965808317,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
