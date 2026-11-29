@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تنظمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-29T08:54:17.821Z"
+ },
  "https://www.fightful.com/wrestling/nino-hamburguesa-big-mami-capture-aaa-world-mixed-tag-team-titles": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -88,11 +93,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T08:36:38.675Z"
- },
- "https://www.wrestlinginc.com/2330097/alisha-edwards-gail-kim-hold-auction-support-aew-rebel": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-11-29T08:32:43.009Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-alexa-bliss-is-getting-medically-evaluated-after-wwe-survivor-series": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
