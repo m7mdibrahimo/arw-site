@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/946-destroy-bloodline-brutal-attack-wwe-survivor-series-wargames-match": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T03:31:22.520Z"
+ },
  "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-23T14:09:09.690Z"
- },
- "https://www.ringsidenews.com/jasmin-st-claire-finally-pulls-trigger-long-planned-boob-job": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-23T14:03:30.230Z"
  }
 }
