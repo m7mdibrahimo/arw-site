@@ -5979,7 +5979,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض داينامايت 25.11.2026 مترجم",
-    "lastAttempt": 1795928267172,
+    "lastAttempt": 1795929106030,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6130,9 +6130,9 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الخامسة) 28.11.2026 مترجم",
-    "lastAttempt": 1795928347894,
+    "lastAttempt": 1795929155517,
     "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+      "instagram_story": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا."
     },
     "processing": [
       "instagram_story"
