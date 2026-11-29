@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/roman-reigns-sends-warning-wwe-survivor-series-goes-off-air": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T05:29:48.625Z"
+ },
  "https://www.fightful.com/wrestling/kiana-james-making-aaa-debut-on-12-5": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +123,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T05:05:53.563Z"
- },
- "https://www.ringsidenews.com/roman-reigns-sends-warning-wwe-survivor-series-goes-off-air": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T04:32:36.207Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-pays-tribute-to-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
