@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jimmy-wang-yang-asks-dutch-mantell-his-custom-request-jokes-about-his-adult-content-venture": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-29T22:40:57.121Z"
+ },
  "https://www.fightful.com/wrestling/aalyah-mysterio-i-cant-imagine-a-life-where-im-not-in-the-crowd-watching-my-dad-wrestle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
