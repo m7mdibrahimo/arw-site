@@ -7,27 +7,27 @@
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T13:36:51.787Z"
+  "at": "2026-11-30T13:53:59.108Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-on-leaving-roxanne-perez-behind-at-survivor-series-we-didnt-know-roxy-was-there": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T13:36:51.664Z"
+  "at": "2026-11-30T13:53:59.002Z"
  },
  "https://www.fightful.com/wrestling/kasper-brothers-our-music-is-a-little-steiners-hart-foundation-and-football": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-30T13:36:51.539Z"
+  "at": "2026-11-30T13:53:58.894Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-theres-only-one-show-in-town-for-enzo-amore-and-that-is-the-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T13:36:26.884Z"
+  "at": "2026-11-30T13:41:06.842Z"
  },
  "https://www.fightful.com/wrestling/jbl-says-he-wanted-to-keep-bronco-nima-in-los-perros-del-mal-because-he-was-so-freaking-good": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-30T13:36:26.755Z"
+  "at": "2026-11-30T13:41:06.745Z"
  },
  "https://www.wrestlinginc.com/2330328/rob-van-dam-sabu-wasnt-normal-self-final-match": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -35,39 +35,44 @@
   "at": "2026-11-30T13:35:44.596Z"
  },
  "https://www.fightful.com/wrestling/grant-williams-no-sells-ddt-by-michael-porter-jr-during-nba-scuffle": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-30T13:34:00.097Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-30T13:40:45.812Z"
  },
  "https://www.fightful.com/wrestling/gail-kim-confirms-wwe-offer-after-nxt-producer-trial-run": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T13:33:20.238Z"
+  "at": "2026-11-30T13:39:37.686Z"
  },
  "https://www.fightful.com/wrestling/aalyah-mysterio-i-cant-imagine-a-life-where-im-not-in-the-crowd-watching-my-dad-wrestle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T13:33:20.039Z"
+  "at": "2026-11-30T13:39:37.532Z"
  },
  "https://www.fightful.com/wrestling/raj-dhesi-i-dont-have-nothing-against-content-creators-streamers-entering-the-world-of-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-30T13:33:19.839Z"
+  "at": "2026-11-30T13:39:37.373Z"
  },
  "https://www.fightful.com/wrestling/austin-theory-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T13:32:59.736Z"
+  "at": "2026-11-30T13:39:21.062Z"
  },
  "https://www.fightful.com/wrestling/mark-henry-responds-to-royce-keys-interest-in-adding-him-to-946-everybody-needs-counsel-or-a-wise-man": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T13:32:59.609Z"
+  "at": "2026-11-30T13:39:20.965Z"
  },
  "https://www.fightful.com/wrestling/report-oba-femi-meet-and-greet-canceled": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T13:32:59.410Z"
+  "at": "2026-11-30T13:39:20.810Z"
+ },
+ "https://www.wrestlinginc.com/2330328/rob-van-dam-sabu-wasnt-normal-self-final-match": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-30T13:35:44.596Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-says-team-mexico-victory-at-survivor-series-meant-everything-to-the-team-is-tremendously-proud-of-penta": {
   "reason": "مكرر مع خبر نزل قبل كده",
