@@ -6044,7 +6044,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261127155844-tna-impact-26-11-2026": {
     "publishedAt": 1795788839483,
@@ -6067,7 +6068,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال مارتيس دي غلامور 24.11.2026 مترجم",
-    "lastAttempt": 1796081144696,
+    "lastAttempt": 1796081983043,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6205,7 +6206,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة) 29.11.2026 مترجم",
-    "lastAttempt": 1796081185285,
+    "lastAttempt": 1796081985716,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6222,9 +6223,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ان دبليو ايه باور 28.11.2026 مترجم",
-    "lastAttempt": 1796072685861,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796081986502,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
