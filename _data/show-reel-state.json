@@ -6029,7 +6029,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261127155617-aew-collision-thanksgiving-26-11-2026": {
     "publishedAt": 1795788798328,
@@ -6066,7 +6067,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال مارتيس دي غلامور 24.11.2026 مترجم",
-    "lastAttempt": 1796079408246,
+    "lastAttempt": 1796080248818,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6204,7 +6205,7 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة) 29.11.2026 مترجم",
-    "lastAttempt": 1796079450582,
+    "lastAttempt": 1796080253125,
     "errors": {
       "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
