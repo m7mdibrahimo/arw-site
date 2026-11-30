@@ -14,85 +14,10 @@
   "retry": false,
   "at": "2026-11-30T20:32:40.916Z"
  },
- "https://www.fightful.com/wrestling/tjpws-texas-stampede-ii-tour-streaming-on-myaew-full-cards-announced": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-11-30T20:21:03.443Z"
- },
- "https://www.fightful.com/wrestling/brian-cage-questions-why-hes-in-don-callis-family": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-30T20:20:09.028Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-says-tna-executive-saw-online-promo-and-wanted-it-on-tv": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-30T20:20:08.906Z"
- },
- "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-30T20:19:28.553Z"
- },
- "https://www.fightful.com/wrestling/chelsea-green-names-shania-twain-as-the-celebrity-shed-like-to-team-with": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T20:19:28.449Z"
- },
- "https://www.fightful.com/wrestling/jacy-jayne-recalls-dressing-as-the-undertaker-for-nxt-halloween-battle-royal": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-11-30T20:18:08.411Z"
- },
  "https://www.ringsidenews.com/backstage-update-tna-wrestling-contract-negotiations-several-deals-remain-unfinished": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-30T20:17:23.023Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
-  "retry": false,
-  "at": "2026-11-30T20:17:11.655Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-explains-how-he-changed-his-presentation-after-observing-trick-williams-getting-his-teeth-fixed": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-30T20:17:11.572Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-30T20:16:08.612Z"
- },
- "https://www.fightful.com/wrestling/liv-morgan-on-leaving-roxanne-perez-behind-at-survivor-series-we-didnt-know-roxy-was-there": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-30T20:16:08.517Z"
- },
- "https://www.fightful.com/wrestling/kasper-brothers-our-music-is-a-little-steiners-hart-foundation-and-football": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T20:16:08.414Z"
- },
- "https://www.fightful.com/wrestling/enzo-amore-theres-only-one-show-in-town-for-enzo-amore-and-that-is-the-wwe": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-30T20:15:47.336Z"
- },
- "https://www.fightful.com/wrestling/jbl-says-he-wanted-to-keep-bronco-nima-in-los-perros-del-mal-because-he-was-so-freaking-good": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T20:15:47.229Z"
- },
- "https://www.fightful.com/wrestling/grant-williams-no-sells-ddt-by-michael-porter-jr-during-nba-scuffle": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T20:13:59.985Z"
- },
- "https://www.fightful.com/wrestling/gail-kim-confirms-wwe-offer-after-nxt-producer-trial-run": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-30T20:12:54.449Z"
  },
  "https://www.fightful.com/wrestling/gabe-kidd-to-the-cut-you-aint-got-no-numbers-youre-too-dyslexic-for-it": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
