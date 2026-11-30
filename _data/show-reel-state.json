@@ -6024,15 +6024,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 24.11.2026 (تعليق عربي)",
-    "lastAttempt": 1796071635136,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796072518281,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261127155617-aew-collision-thanksgiving-26-11-2026": {
     "publishedAt": 1795788798328,
@@ -6176,18 +6173,55 @@
     "publishedAt": 1796071659748,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "lastAttempt": 1796071674807,
+    "lastAttempt": 1796072559374,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261130223426-cmll-sabados-de-coliseo-28-11-2026": {
+    "publishedAt": 1796072587762,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال سابادوس دي كوليسيو 28.11.2026 مترجم",
+    "lastAttempt": 1796072600208,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261130223905-njpw-world-tag-league-night-6-29-11-2026": {
+    "publishedAt": 1796072627811,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة) 29.11.2026 مترجم",
+    "lastAttempt": 1796072639287,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261130224554-nwa-powerrr-28-11-2026": {
+    "publishedAt": 1796072670214,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان دبليو ايه باور 28.11.2026 مترجم",
+    "lastAttempt": 1796072685861,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
