@@ -1,5 +1,15 @@
 [
   {
+    "id": 4724848512,
+    "link": "https://www.wrestlinginc.com/2331567/wwe-announces-matches-john-cena-classic/",
+    "date": "Mon, 30 Nov 2026 21:24:25 +0000",
+    "date_gmt": "2026-11-30T21:24:25.000Z",
+    "title": {
+      "rendered": "WWE Announces Matches For John Cena Classic"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-announces-matches-for-john-cena-classic/l-intro-1796073799.jpg"
+  },
+  {
     "id": 4708516039,
     "link": "https://www.wrestlinginc.com/2331405/wwe-judge-approves-settlement-deal-end-shareholder-lawsuit/",
     "date": "Mon, 30 Nov 2026 19:58:12 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW's Kasper Brothers Respond To Fan Speculation Over Their Finishing Move"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-kasper-brothers-respond-to-fan-speculation-over-their-finishing-move/l-intro-1795812440.jpg"
-  },
-  {
-    "id": 1619593560,
-    "link": "https://www.wrestlinginc.com/2330298/jacy-jayne-assesses-fatal-influence-transition-wwe-main-roster/",
-    "date": "Sun, 29 Nov 2026 19:45:10 +0000",
-    "date_gmt": "2026-11-29T19:45:10.000Z",
-    "title": {
-      "rendered": "Jacy Jayne Assesses Fatal Influence's Transition To WWE Main Roster"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/jacy-jayne-assesses-fatal-influences-transition-to-wwe-main-roster/l-intro-1795981401.jpg"
   }
 ]
