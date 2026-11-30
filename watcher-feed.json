@@ -1,5 +1,15 @@
 [
   {
+    "id": 341573,
+    "link": "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed/",
+    "date": "2026-11-30T16:01:41",
+    "date_gmt": "2026-11-30T21:01:41",
+    "title": {
+      "rendered": "Roman Reigns Remembers Bronson Reed"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/30160145/maxresdefault-158.jpg"
+  },
+  {
     "id": 341570,
     "link": "https://www.fightful.com/wrestling/leon-slater-says-wwe-smackdown-was-the-only-time-he-felt-pressure-representing-tna/",
     "date": "2026-11-30T15:43:47",
@@ -288,15 +298,5 @@
       "rendered": "JBL Says He Wanted To Keep Bronco Nima In Los Perros del Mal &#8216;Because He Was So Freaking Good&#8217;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/13113457/Screenshot-533-e1791905744917.png"
-  },
-  {
-    "id": 341483,
-    "link": "https://www.fightful.com/wrestling/grant-williams-no-sells-ddt-by-michael-porter-jr-during-nba-scuffle/",
-    "date": "2026-11-29T18:37:46",
-    "date_gmt": "2026-11-29T23:37:46",
-    "title": {
-      "rendered": "Grant Williams No Sells DDT By Michael Porter Jr. During NBA Scuffle"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/29183620/Screenshot-2026-11-29-at-6.31.10-PM.png"
   }
 ]
