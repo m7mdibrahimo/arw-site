@@ -6008,15 +6008,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض مين ايفنت 25.11.2026 مترجم",
-    "lastAttempt": 1796001613981,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796002435886,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261127135516-wwe-nxt-24-11-2026-تعليق-عربي": {
     "publishedAt": 1795780994325,
