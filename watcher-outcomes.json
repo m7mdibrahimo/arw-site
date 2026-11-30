@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/comedian-parodies-hulk-hogan-kevin-nash-scott-hall-nwo-spoof": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-30T16:58:16.009Z"
+ },
  "https://www.fightful.com/wrestling/letterboxd-preserve-bronson-reeds-account": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T12:03:52.937Z"
- },
- "https://www.fightful.com/wrestling/mlw-promotes-josef-samael-to-evp-of-wrestling-operations": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-24T12:02:52.576Z"
  }
 }
