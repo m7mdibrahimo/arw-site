@@ -44,6 +44,11 @@
   "retry": false,
   "at": "2026-11-30T22:00:59.019Z"
  },
+ "https://www.ringsidenews.com/why-wwe-left-tna-talent-out-john-cena-classic": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-30T22:00:39.442Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
   "retry": false,
@@ -53,6 +58,11 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-30T22:00:22.456Z"
+ },
+ "https://www.ringsidenews.com/daria-rae-wife-toni-berenato-spark-breakup-speculation-major-social-media-changes": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تتشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-30T21:59:22.415Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1998,10 +2008,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T15:05:58.171Z"
- },
- "https://www.ringsidenews.com/reason-triple-h-absent-november-16-wwe-raw": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-24T14:50:28.743Z"
  }
 }
