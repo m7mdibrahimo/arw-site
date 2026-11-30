@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2330415/jacy-jayne-discusses-entry-wwe-john-cena-classic": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-30T15:05:54.654Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T11:34:57.886Z"
- },
- "https://www.fightful.com/wrestling/bandido-vs-konosuke-takeshita-nick-wayne-vs-tommaso-ciampa-among-continental-classic-matches-set-for-11-26-aew-collision": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-11-24T11:01:34.484Z"
  }
 }

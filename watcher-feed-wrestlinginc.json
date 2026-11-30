@@ -1,5 +1,15 @@
 [
   {
+    "id": 3716641082,
+    "link": "https://www.wrestlinginc.com/2330415/jacy-jayne-discusses-entry-wwe-john-cena-classic/",
+    "date": "Mon, 30 Nov 2026 15:00:00 +0000",
+    "date_gmt": "2026-11-30T15:00:00.000Z",
+    "title": {
+      "rendered": "Jacy Jayne Discusses Entry In WWE John Cena Classic"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/jacy-jayne-discusses-entry-in-wwe-john-cena-classic/l-intro-1796023468.jpg"
+  },
+  {
     "id": 4168769328,
     "link": "https://www.wrestlinginc.com/2330409/speedball-mike-bailey-reflects-opening-match-loss-aew-continental-classic/",
     "date": "Mon, 30 Nov 2026 14:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Cody Rhodes Elaborates On 'Complicated' Relationship With WWE Rival The Rock"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/cody-rhodes-elaborates-on-complicated-relationship-with-wwe-rival-the-rock/l-intro-1795810117.jpg"
-  },
-  {
-    "id": 2120281546,
-    "link": "https://www.wrestlinginc.com/2330232/dave-meltzer-discusses-current-tna-contracts/",
-    "date": "Sun, 29 Nov 2026 16:42:10 +0000",
-    "date_gmt": "2026-11-29T16:42:10.000Z",
-    "title": {
-      "rendered": "Dave Meltzer Discusses Current TNA Contracts"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-discusses-current-tna-contracts/l-intro-1795970396.jpg"
   }
 ]
