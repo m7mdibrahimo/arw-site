@@ -2,57 +2,57 @@
  "https://www.fightful.com/wrestling/new-look-at-mjf-in-violent-night-2-wwe-raw-preview-more-fight-size": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: EVOLVE Wrestling",
   "retry": true,
-  "at": "2026-11-30T23:06:56.394Z"
+  "at": "2026-11-30T23:13:24.706Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T23:06:40.770Z"
+  "at": "2026-11-30T23:12:54.016Z"
  },
  "https://www.fightful.com/wrestling/rich-swann-issues-farewell-statement-to-tna": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-30T23:06:40.639Z"
+  "at": "2026-11-30T23:12:53.910Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T23:05:37.500Z"
+  "at": "2026-11-30T23:11:32.855Z"
  },
  "https://www.fightful.com/wrestling/tjpws-texas-stampede-ii-tour-streaming-on-myaew-full-cards-announced": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-30T23:05:37.336Z"
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-11-30T23:11:32.725Z"
  },
  "https://www.fightful.com/wrestling/brian-cage-questions-why-hes-in-don-callis-family": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T23:05:00.833Z"
+  "at": "2026-11-30T23:11:18.975Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-says-tna-executive-saw-online-promo-and-wanted-it-on-tv": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-30T23:05:00.668Z"
+  "at": "2026-11-30T23:11:18.844Z"
  },
  "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T23:04:36.839Z"
+  "at": "2026-11-30T23:10:41.714Z"
  },
  "https://www.fightful.com/wrestling/jacy-jayne-recalls-dressing-as-the-undertaker-for-nxt-halloween-battle-royal": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Championship",
-  "retry": true,
-  "at": "2026-11-30T23:04:36.603Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-30T23:10:41.522Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
   "retry": false,
-  "at": "2026-11-30T23:03:43.770Z"
+  "at": "2026-11-30T23:10:03.218Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-explains-how-he-changed-his-presentation-after-observing-trick-williams-getting-his-teeth-fixed": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-11-30T23:03:43.654Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-30T23:10:03.128Z"
  },
  "https://www.ringsidenews.com/rich-swann-says-goodbye-tna-wrestling-ahead-free-agency": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -62,17 +62,17 @@
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T23:03:28.703Z"
+  "at": "2026-11-30T23:09:34.810Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-on-leaving-roxanne-perez-behind-at-survivor-series-we-didnt-know-roxy-was-there": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T23:03:28.569Z"
+  "at": "2026-11-30T23:09:34.699Z"
  },
  "https://www.fightful.com/wrestling/kasper-brothers-our-music-is-a-little-steiners-hart-foundation-and-football": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-11-30T23:03:28.429Z"
+  "at": "2026-11-30T23:09:34.586Z"
  },
  "https://www.ringsidenews.com/rich-swann-says-goodbye-tna-wrestling-ahead-free-agency": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
