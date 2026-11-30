@@ -6038,9 +6038,9 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض كوليجن 26.11.2026 مترجم",
-    "lastAttempt": 1796048146579,
+    "lastAttempt": 1796073376132,
     "errors": {
-      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
     },
     "processing": [
       "tiktok"
@@ -6176,7 +6176,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "lastAttempt": 1796072559374,
+    "lastAttempt": 1796073378660,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6193,9 +6193,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض سي ام ال ال سابادوس دي كوليسيو 28.11.2026 مترجم",
-    "lastAttempt": 1796072600208,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796073379596,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6220,6 +6224,19 @@
     "instagram_story": false,
     "title": "عرض ان دبليو ايه باور 28.11.2026 مترجم",
     "lastAttempt": 1796072685861,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261130230632-mlw-fusion-thanksgiving-28-11-2026": {
+    "publishedAt": 1796073404033,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ام ال دبليو فيوجن 28.11.2026 مترجم",
+    "lastAttempt": 1796073415016,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
