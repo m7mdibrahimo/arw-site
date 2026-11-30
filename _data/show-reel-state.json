@@ -5999,7 +5999,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261126221936-wwe-main-event-25-11-2026": {
     "publishedAt": 1795725713358,
@@ -6022,7 +6023,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 24.11.2026 (تعليق عربي)",
-    "lastAttempt": 1796007764341,
+    "lastAttempt": 1796008605497,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
