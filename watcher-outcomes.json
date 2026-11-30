@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2331280/tna-looking-cut-costs-contracts-expire": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-30T18:51:16.897Z"
+ },
  "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T13:06:08.189Z"
- },
- "https://www.fightful.com/wrestling/more-details-on-tna-firing-mike-romo": {
-  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
-  "retry": false,
-  "at": "2026-11-24T13:04:41.732Z"
  }
 }
