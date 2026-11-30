@@ -5994,15 +5994,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال سيليكتيفو مستر وميس 25.11.2026 مترجم",
-    "lastAttempt": 1795999929564,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796000750828,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261126221936-wwe-main-event-25-11-2026": {
     "publishedAt": 1795725713358,
