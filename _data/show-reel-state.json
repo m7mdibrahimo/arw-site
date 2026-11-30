@@ -6045,9 +6045,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض كوليجن 26.11.2026 مترجم",
-    "lastAttempt": 1795791453376,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1795998660587,
+    "errors": {
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
