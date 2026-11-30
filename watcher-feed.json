@@ -1,5 +1,15 @@
 [
   {
+    "id": 341559,
+    "link": "https://www.fightful.com/wrestling/matchups-announced-for-john-cena-classic/",
+    "date": "2026-11-30T13:25:12",
+    "date_gmt": "2026-11-30T18:25:12",
+    "title": {
+      "rendered": "Matchups Announced For John Cena Classic"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/30132416/HYZILOuW4AEzjz1.jpeg"
+  },
+  {
     "id": 341555,
     "link": "https://www.fightful.com/wrestling/dave-bautista-batista-featured-in-star-wars-starfighter-trailer/",
     "date": "2026-11-30T13:13:32",
@@ -288,15 +298,5 @@
       "rendered": "CMLL Sábado De Coliseo Results (11/28/2026): Bandido vs. Último Guerrero, Máscara Dorada, Blue Panther, More"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/29160308/image-468.png"
-  },
-  {
-    "id": 341461,
-    "link": "https://www.fightful.com/wrestling/twe-chattanooga-hate-and-jealousy-results-11-14/",
-    "date": "2026-11-29T15:21:49",
-    "date_gmt": "2026-11-29T20:21:49",
-    "title": {
-      "rendered": "TWE Chattanooga Hate And Jealousy Results (11/14)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/29152106/HVgtMnaXQAAJ-Hn.webp"
   }
 ]
