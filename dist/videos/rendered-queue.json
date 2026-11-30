@@ -24360,16 +24360,16 @@
     "renderedAt": 1795999772750
   },
   {
-    "videoUrl": "/videos/reel-20261130223237-cmll-viernes-espectacular-27-1.mp4",
-    "filename": "reel-20261130223237-cmll-viernes-espectacular-27-1.mp4",
-    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "secondaryTitle": "CMLL Viernes Espectacular 27.11.2026",
-    "description": "عرض سي ام ال ال فيرنس اسبكتكيولار مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261130223237-cmll-viernes-espectacular-27-1",
+    "videoUrl": "/videos/reel-20261130223905-njpw-world-tag-league-night-6-.mp4",
+    "filename": "reel-20261130223905-njpw-world-tag-league-night-6-.mp4",
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة) 29.11.2026 مترجم",
+    "secondaryTitle": "NJPW World Tag League Night 6 29.11.2026",
+    "description": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة) مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261130223905-njpw-world-tag-league-night-6-",
     "kind": "show",
-    "slug": "20261130223237-cmll-viernes-espectacular-27-1",
-    "image": "/content/images/vdaju4e4q745o7d8.jpg",
-    "renderedAt": 1796071007216
+    "slug": "20261130223905-njpw-world-tag-league-night-6-",
+    "image": "/content/images/r6qauim2cbb93cmb.jpg",
+    "renderedAt": 1796071507048
   },
   {
     "videoUrl": "/videos/reel-20261127135516-wwe-nxt-24-11-2026-تعليق-عربي.mp4",
@@ -24381,7 +24381,7 @@
     "kind": "show",
     "slug": "20261127135516-wwe-nxt-24-11-2026-تعليق-عربي",
     "image": "/content/images/2sqwuseattyvw853.jpg",
-    "renderedAt": 1796071098501
+    "renderedAt": 1796071582438
   },
   {
     "videoUrl": "/videos/reel-20261127155617-aew-collision-thanksgiving-26-.mp4",
@@ -24393,7 +24393,7 @@
     "kind": "show",
     "slug": "20261127155617-aew-collision-thanksgiving-26-",
     "image": "/content/images/kgx7uzvoc685b9yt.jpg",
-    "renderedAt": 1796071189525
+    "renderedAt": 1796071657902
   },
   {
     "videoUrl": "/videos/reel-20261127155844-tna-impact-26-11-2026.mp4",
@@ -24405,6 +24405,30 @@
     "kind": "show",
     "slug": "20261127155844-tna-impact-26-11-2026",
     "image": "/content/images/v1k27zfhahl7q2z0.jpg",
-    "renderedAt": 1796071279867
+    "renderedAt": 1796071731948
+  },
+  {
+    "videoUrl": "/videos/reel-20261130223237-cmll-viernes-espectacular-27-1.mp4",
+    "filename": "reel-20261130223237-cmll-viernes-espectacular-27-1.mp4",
+    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
+    "secondaryTitle": "CMLL Viernes Espectacular 27.11.2026",
+    "description": "عرض سي ام ال ال فيرنس اسبكتكيولار مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261130223237-cmll-viernes-espectacular-27-1",
+    "kind": "show",
+    "slug": "20261130223237-cmll-viernes-espectacular-27-1",
+    "image": "/content/images/vdaju4e4q745o7d8.jpg",
+    "renderedAt": 1796071805186
+  },
+  {
+    "videoUrl": "/videos/reel-20261130223426-cmll-sabados-de-coliseo-28-11-.mp4",
+    "filename": "reel-20261130223426-cmll-sabados-de-coliseo-28-11-.mp4",
+    "title": "عرض سي ام ال ال سابادوس دي كوليسيو 28.11.2026 مترجم",
+    "secondaryTitle": "CMLL Sabados De Coliseo 28.11.2026",
+    "description": "عرض سي ام ال ال سابادوس دي كوليسيو مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261130223426-cmll-sabados-de-coliseo-28-11-",
+    "kind": "show",
+    "slug": "20261130223426-cmll-sabados-de-coliseo-28-11-",
+    "image": "/content/images/o7oh871q3s3p7u6v.jpg",
+    "renderedAt": 1796071880224
   }
 ]
