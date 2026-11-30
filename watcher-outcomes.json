@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2330765/wwe-raw-november-30-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-30T22:38:01.519Z"
+ },
  "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -23,11 +28,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-30T22:33:03.098Z"
- },
- "https://www.fightful.com/wrestling/jacy-jayne-recalls-dressing-as-the-undertaker-for-nxt-halloween-battle-royal": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-11-30T22:32:04.730Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
@@ -63,11 +63,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-30T22:28:13.151Z"
- },
- "https://www.wrestlinginc.com/2330765/wwe-raw-november-30-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T22:27:58.331Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-names-shania-twain-as-the-celebrity-shed-like-to-team-with": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
