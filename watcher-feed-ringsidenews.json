@@ -1,5 +1,15 @@
 [
   {
+    "id": 802275675,
+    "link": "https://www.ringsidenews.com/full-match-card-wwe-john-cena-classic/",
+    "date": "Mon, 30 Nov 2026 18:52:12 +0000",
+    "date_gmt": "2026-11-30T18:52:12.000Z",
+    "title": {
+      "rendered": "Full Match Card for WWE John Cena Classic"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/11/spoiler-two-more-john-cena-classic-participants-revealed-for-november-13-wwe-smackdown-51.jpg?x42840"
+  },
+  {
     "id": 802275666,
     "link": "https://www.ringsidenews.com/wwe-denies-using-ai-voiceover-bronson-reed-tribute-online-backlash/",
     "date": "Mon, 30 Nov 2026 18:45:32 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Kevin Nash Addresses Potential WWE Return to Deliver One More Jackknife Powerbomb"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/11/kevin-nash-addresses-potential-wwe-return-to-deliver-one-more-jackknife-powerbomb-02.jpg?x42840"
-  },
-  {
-    "id": 802275539,
-    "link": "https://www.ringsidenews.com/alexa-bliss-reveals-her-condition-following-scary-wwe-survivor-series-injury/",
-    "date": "Mon, 30 Nov 2026 13:04:38 +0000",
-    "date_gmt": "2026-11-30T13:04:38.000Z",
-    "title": {
-      "rendered": "Alexa Bliss Reveals Her Condition Following Scary WWE Survivor Series Injury"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/11/alexa-bliss-reveals-her-condition-following-scary-wwe-survivor-series-injury-12.jpg?x42840"
   }
 ]
