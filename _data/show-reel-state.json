@@ -6014,7 +6014,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261127135516-wwe-nxt-24-11-2026-تعليق-عربي": {
     "publishedAt": 1795780994325,
@@ -6023,7 +6024,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 24.11.2026 (تعليق عربي)",
-    "lastAttempt": 1796009503280,
+    "lastAttempt": 1796010402489,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
