@@ -6038,15 +6038,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض كوليجن 26.11.2026 مترجم",
-    "lastAttempt": 1796073376132,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796074253966,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261127155844-tna-impact-26-11-2026": {
     "publishedAt": 1795788839483,
@@ -6174,15 +6171,11 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "lastAttempt": 1796073378660,
-    "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
-    },
-    "processing": [
-      "instagram_story"
-    ],
+    "lastAttempt": 1796074289650,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6193,7 +6186,7 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض سي ام ال ال سابادوس دي كوليسيو 28.11.2026 مترجم",
-    "lastAttempt": 1796073379596,
+    "lastAttempt": 1796074292030,
     "errors": {
       "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
