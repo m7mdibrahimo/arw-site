@@ -5,79 +5,79 @@
   "at": "2026-11-30T16:58:16.009Z"
  },
  "https://www.fightful.com/wrestling/letterboxd-preserve-bronson-reeds-account": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T16:52:36.075Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-30T17:02:24.903Z"
  },
  "https://www.fightful.com/wrestling/jacy-jayne-recalls-dressing-as-the-undertaker-for-nxt-halloween-battle-royal": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-30T16:51:50.119Z"
+  "at": "2026-11-30T17:01:21.584Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
   "retry": false,
-  "at": "2026-11-30T16:51:15.090Z"
+  "at": "2026-11-30T17:00:20.633Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-explains-how-he-changed-his-presentation-after-observing-trick-williams-getting-his-teeth-fixed": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T16:51:14.977Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-11-30T17:00:20.509Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T16:50:15.321Z"
+  "at": "2026-11-30T16:59:37.339Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-on-leaving-roxanne-perez-behind-at-survivor-series-we-didnt-know-roxy-was-there": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T16:50:15.202Z"
+  "at": "2026-11-30T16:59:37.198Z"
  },
  "https://www.fightful.com/wrestling/kasper-brothers-our-music-is-a-little-steiners-hart-foundation-and-football": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
   "retry": true,
-  "at": "2026-11-30T16:50:15.080Z"
+  "at": "2026-11-30T16:59:37.055Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-theres-only-one-show-in-town-for-enzo-amore-and-that-is-the-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T16:48:23.304Z"
+  "at": "2026-11-30T16:58:15.006Z"
  },
  "https://www.fightful.com/wrestling/jbl-says-he-wanted-to-keep-bronco-nima-in-los-perros-del-mal-because-he-was-so-freaking-good": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-30T16:48:23.179Z"
+  "at": "2026-11-30T16:58:14.863Z"
  },
  "https://www.fightful.com/wrestling/grant-williams-no-sells-ddt-by-michael-porter-jr-during-nba-scuffle": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-11-30T16:47:46.377Z"
+  "at": "2026-11-30T16:56:30.701Z"
  },
  "https://www.fightful.com/wrestling/gail-kim-confirms-wwe-offer-after-nxt-producer-trial-run": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T16:47:31.023Z"
+  "at": "2026-11-30T16:55:51.538Z"
  },
  "https://www.fightful.com/wrestling/aalyah-mysterio-i-cant-imagine-a-life-where-im-not-in-the-crowd-watching-my-dad-wrestle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T16:47:30.836Z"
+  "at": "2026-11-30T16:55:51.317Z"
  },
  "https://www.fightful.com/wrestling/raj-dhesi-i-dont-have-nothing-against-content-creators-streamers-entering-the-world-of-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-11-30T16:47:30.646Z"
+  "at": "2026-11-30T16:55:51.091Z"
  },
  "https://www.fightful.com/wrestling/austin-theory-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T16:46:59.053Z"
+  "at": "2026-11-30T16:55:28.305Z"
  },
  "https://www.fightful.com/wrestling/mark-henry-responds-to-royce-keys-interest-in-adding-him-to-946-everybody-needs-counsel-or-a-wise-man": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T16:46:58.929Z"
+  "at": "2026-11-30T16:55:28.163Z"
  },
  "https://www.wrestlinginc.com/2330474/wwe-hofer-kevin-nash-remembers-complicated-legacy-bill-watts": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
