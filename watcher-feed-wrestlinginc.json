@@ -1,5 +1,15 @@
 [
   {
+    "id": 3858892171,
+    "link": "https://www.wrestlinginc.com/2331890/wwe-smackdown-ai-tribute-bronson-reed/",
+    "date": "Tue, 01 Dec 2026 15:30:00 +0000",
+    "date_gmt": "2026-12-01T15:30:00.000Z",
+    "title": {
+      "rendered": "Backstage News On Whether WWE Used AI In SmackDown Tribute To Bronson Reed"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-news-on-whether-wwe-used-ai-in-smackdown-tribute-to-bronson-reed/l-intro-1796112198.jpg"
+  },
+  {
     "id": 4679407996,
     "link": "https://www.wrestlinginc.com/2331864/aew-mick-foley-mental-breakdown-suffered-2025/",
     "date": "Tue, 01 Dec 2026 15:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE Announces Matches For John Cena Classic"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-announces-matches-for-john-cena-classic/l-intro-1796073799.jpg"
-  },
-  {
-    "id": 4708516039,
-    "link": "https://www.wrestlinginc.com/2331405/wwe-judge-approves-settlement-deal-end-shareholder-lawsuit/",
-    "date": "Mon, 30 Nov 2026 19:58:12 +0000",
-    "date_gmt": "2026-11-30T19:58:12.000Z",
-    "title": {
-      "rendered": "Judge Approves Settlement Deal To End WWE Shareholder Lawsuit"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/judge-approves-settlement-deal-to-end-wwe-shareholder-lawsuit/l-intro-1796069237.jpg"
   }
 ]
