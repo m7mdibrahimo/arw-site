@@ -6133,9 +6133,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ار او اتش اون اونر كلوب 27.11.2026 مترجم",
-    "lastAttempt": 1795875688601,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796123442051,
+    "errors": {
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
