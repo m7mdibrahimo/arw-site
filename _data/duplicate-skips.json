@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2317009/aew-full-gear-2026-kazuchika-okada-adam-copeland-international-title/": {
-    "matchedFile": "20261115043731-كازوتشيكا-أوكادا-يهزم-آدم-كوبلاند-ويحتفظ-ببطولة-aew-الدولية-في-عرض-aew-full-gear-2026.md",
-    "reason": "الخبر الجديد يغطي نفس نزال فوز كازوتشيكا أوكادا على آدم كوبلاند والاحتفاظ ببطولة AEW الدولية في عرض Full Gear 2026 والذي تم تغطيته بالفعل في الخبر المنشور.",
-    "at": "2026-11-15T01:55:58.566Z"
-  },
   "https://www.fightful.com/wrestling/aew-full-gear-results-11-14-2026-will-ospreay-vs-kyle-fletcher-texas-death-anarchy-in-the-arena-mercedes-mone-more/": {
     "matchedFile": "20261115023100-نتائج-عرض-aew-full-gear-14-نوفمبر-2026-أبرز-المواجهات-واللحظات-الكبرى.md",
     "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261201160147-خطط-ذا-روك-الأصلية-لعرض-wwe-survivor-series-انهارت-في-اللحظة-الأخيرة.md",
     "reason": "الخبر الجديد يعيد سرد نفس تفاصيل تقرير ديف ميلتزر حول أن ظهور ذا روك لم يكن ضمن الخطط الأصلية وتم ترتيبيها في اللحظات الأخيرة قبل عرض Survivor Series، وهو نفس المحتوى الموجود في الخبر رقم 0.",
     "at": "2026-12-01T18:59:41.327Z"
+  },
+  "https://www.wrestlinginc.com/2332672/wwe-tribute-bronson-reed-raw-legal-issue/": {
+    "matchedFile": "20261201153943-تقارير-اتحاد-wwe-يواجه-أزمة-قانونية-محتملة-بسبب-وفاة-برونسون-ريد.md",
+    "reason": "الخبر الجديد يتناول نفس الواقعة (غياب التكريم في عرض RAW) ونفس السبب المذكور في الخبر المنشور (وجود مشكلة قانونية)، وكلاهما يستند إلى نفس المصدر (Wrestling Observer Radio).",
+    "at": "2026-12-01T19:31:51.933Z"
   }
 }
