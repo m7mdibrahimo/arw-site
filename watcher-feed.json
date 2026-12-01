@@ -1,5 +1,15 @@
 [
   {
+    "id": 341698,
+    "link": "https://www.fightful.com/wrestling/bayley-i-miss-working-with-bianca-belair-i-miss-wrestling-her/",
+    "date": "2026-12-01T11:28:39",
+    "date_gmt": "2026-12-01T16:28:39",
+    "title": {
+      "rendered": "Bayley: I Miss Working With Bianca Belair, I Miss Wrestling Her"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/01112118/234_JEWEL_11052022RF_28079-3d6e2d491e11bd60a05fa7f046c66db6.jpg"
+  },
+  {
     "id": 341691,
     "link": "https://www.fightful.com/mma/rizin-issues-statement-on-passing-of-sho-sekihara/",
     "date": "2026-12-01T11:14:03",
@@ -28,6 +38,16 @@
       "rendered": "Shiloh Hill Wants Matches With Gunther, Oba Femi And Bron Breakker"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/04214345/035_NXT_07282026GD_66853-e1785894241223.jpg"
+  },
+  {
+    "id": 49699,
+    "link": "https://www.fightful.com/wrestling/complete-wwe-roster/",
+    "date": "2026-12-01T10:20:00",
+    "date_gmt": "2026-12-01T15:20:00",
+    "title": {
+      "rendered": "Full WWE Rosters For Raw, Smackdown, &#038; Free Agents"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/11114234/5.png"
   },
   {
     "id": 341679,
@@ -278,25 +298,5 @@
       "rendered": "Bron Breakker Pays Tribute To Jermaine Haley (Bronson Reed)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/08085043/055_SDNME_09062026RW_11282-e1788871866175.jpg"
-  },
-  {
-    "id": 341609,
-    "link": "https://www.fightful.com/wrestling/mike-bailey-the-most-old-school-thing-you-can-do-in-pro-wrestling-is-adapt-to-the-current-market-and-make-money/",
-    "date": "2026-11-30T18:21:28",
-    "date_gmt": "2026-11-30T23:21:28",
-    "title": {
-      "rendered": "Mike Bailey: The Most Old School Thing You Can Do In Pro Wrestling Is Adapt To The Current Market And Make Money"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/10094800/hq720-8.jpg"
-  },
-  {
-    "id": 341606,
-    "link": "https://www.fightful.com/wrestling/new-look-at-mjf-in-violent-night-2-wwe-raw-preview-more-fight-size/",
-    "date": "2026-11-30T18:00:17",
-    "date_gmt": "2026-11-30T23:00:17",
-    "title": {
-      "rendered": "New Look At MJF In &#8216;Violent Night 2&#8217;, WWE Raw Preview, More | Fight Size"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/30173347/HYZkZQ7bwAAXOvg.jpg"
   }
 ]
