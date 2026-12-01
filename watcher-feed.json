@@ -1,5 +1,15 @@
 [
   {
+    "id": 341613,
+    "link": "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/",
+    "date": "2026-11-30T19:35:00",
+    "date_gmt": "2026-12-01T00:35:00",
+    "title": {
+      "rendered": "WWE Raw Results (11/30/2026): Roman Reigns Appears, Iyo Sky vs. Sol Ruca, Penta, 946, Chad Gable, More"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/16222640/CS-063735_Raw_Roman_1920x1080.webp"
+  },
+  {
     "id": 341611,
     "link": "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed/",
     "date": "2026-11-30T19:22:35",
@@ -288,15 +298,5 @@
       "rendered": "Nick Wayne Says He Doesn&#8217;t &#8216;Really Watch Streamers&#8217;: &#8216;I Just Know Some Young Lingo&#8217;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2022/09/27233106/nick_wayne.jpeg"
-  },
-  {
-    "id": 341467,
-    "link": "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30/",
-    "date": "2026-11-30T08:00:00",
-    "date_gmt": "2026-11-30T13:00:00",
-    "title": {
-      "rendered": "WWE Raw Preview, Start Time, How To Watch, Location (11/30)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/30145213/20260825_RAW_Match_Roman_16x9_Monday.jpg"
   }
 ]
