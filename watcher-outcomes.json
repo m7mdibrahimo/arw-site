@@ -1,78 +1,18 @@
 {
- "https://www.fightful.com/wrestling/zayda-steel-says-she-told-nattie-that-if-she-could-shed-train-with-her-every-week": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T20:01:42.173Z"
- },
- "https://www.fightful.com/wrestling/wrestling-management-sim-wrestleverse-2-to-be-released-in-2027": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T20:00:49.312Z"
- },
- "https://www.fightful.com/wrestling/zayda-steel-wants-to-have-more-in-ring-promos-in-ring-of-honor-if-she-becomes-roh-womens-television-champion": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T20:00:18.884Z"
- },
- "https://www.fightful.com/wrestling/mjf-notes-how-wrestling-influenced-his-performance-in-violent-night-2-highlights-fun-he-had-with-stunt-work": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T19:59:25.234Z"
- },
- "https://www.fightful.com/wrestling/shane-taylor-wants-to-challenge-bandido-for-roh-world-title-in-2027-maybe-he-continues-to-duck-me": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T19:58:04.728Z"
- },
- "https://www.fightful.com/wrestling/iyo-sky-says-she-is-totally-fine-after-being-busted-open-on-mondays-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-01T19:57:34.957Z"
- },
- "https://www.fightful.com/wrestling/thunder-rosa-says-she-hasnt-hustled-as-much-since-she-was-on-the-independent-scene-when-it-comes-to-her-new-comic-book": {
+ "https://www.ringsidenews.com/wwe-raw-ranks-10-globally-netflix-november-23-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T19:57:34.816Z"
+  "at": "2026-12-01T20:11:09.118Z"
  },
- "https://www.fightful.com/wrestling/complete-wwe-roster": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Street Profits (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Dragon Lee (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Logan Paul (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Brie Bella (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Fatal Influence (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-01T19:50:28.236Z"
- },
- "https://www.fightful.com/wrestling/shiloh-hill-says-john-cena-has-been-really-invested-in-getting-to-know-all-of-the-wwe-nxt-roster": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-01T19:50:11.244Z"
- },
- "https://www.fightful.com/wrestling/swerve-strickland-compares-indie-wrestling-to-the-comedy-circuit": {
+ "https://www.ringsidenews.com/mark-henrys-son-jacob-says-professional-wrestling-my-future-announcing-oklahoma-sooners-departure": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T19:50:11.097Z"
- },
- "https://www.fightful.com/mma/mirko-cro-cop-returning-to-mma-in-february-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T19:49:19.350Z"
- },
- "https://www.fightful.com/wrestling/chris-jericho-says-it-wasnt-easy-to-get-the-part-of-gorgeous-george-in-the-greatest": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-01T19:48:51.327Z"
- },
- "https://www.fightful.com/wrestling/triple-h-didnt-have-a-last-match-planned-before-heart-issues-never-had-a-last-opponent-in-mind": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-01T19:48:51.187Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-preview-start-time-how-to-watch-location-12-1": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-01T19:48:51.007Z"
+  "at": "2026-12-01T20:10:46.482Z"
  },
  "https://www.ringsidenews.com/shawn-michaels-reveals-how-he-believes-he-could-have-died-during-his-darkest-years": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يجلبان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-01T20:01:16.771Z"
+  "at": "2026-12-01T20:10:19.965Z"
  },
  "https://www.fightful.com/wrestling/zayda-steel-says-she-told-nattie-that-if-she-could-shed-train-with-her-every-week": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2058,15 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T03:06:18.696Z"
- },
- "https://www.fightful.com/wrestling/keagan-garland-to-train-at-pro-wrestling-noah-dojo": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T02:54:53.843Z"
- },
- "https://www.fightful.com/wrestling/nick-wayne-explains-how-his-streamer-gimmick-came-about": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T02:54:52.260Z"
  }
 }
