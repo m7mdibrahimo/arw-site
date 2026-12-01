@@ -2,57 +2,57 @@
  "https://www.fightful.com/wrestling/iyo-sky-says-she-is-totally-fine-after-being-busted-open-on-mondays-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T17:54:26.901Z"
+  "at": "2026-12-01T18:00:13.908Z"
  },
  "https://www.fightful.com/wrestling/thunder-rosa-says-she-hasnt-hustled-as-much-since-she-was-on-the-independent-scene-when-it-comes-to-her-new-comic-book": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T17:54:26.787Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-01T18:00:13.798Z"
  },
  "https://www.fightful.com/wrestling/complete-wwe-roster": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Street Profits (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Dragon Lee (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Logan Paul (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Brie Bella (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Fatal Influence (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T17:53:37.256Z"
+  "at": "2026-12-01T17:59:15.045Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-says-john-cena-has-been-really-invested-in-getting-to-know-all-of-the-wwe-nxt-roster": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T17:53:17.324Z"
+  "at": "2026-12-01T17:58:50.642Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-compares-indie-wrestling-to-the-comedy-circuit": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T17:53:17.213Z"
+  "at": "2026-12-01T17:58:50.528Z"
  },
  "https://www.fightful.com/mma/mirko-cro-cop-returning-to-mma-in-february-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T17:52:16.399Z"
+  "at": "2026-12-01T17:57:21.060Z"
  },
  "https://www.fightful.com/wrestling/chris-jericho-says-it-wasnt-easy-to-get-the-part-of-gorgeous-george-in-the-greatest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T17:51:58.923Z"
+  "at": "2026-12-01T17:57:02.527Z"
  },
  "https://www.fightful.com/wrestling/triple-h-didnt-have-a-last-match-planned-before-heart-issues-never-had-a-last-opponent-in-mind": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T17:51:58.824Z"
+  "at": "2026-12-01T17:57:02.429Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-preview-start-time-how-to-watch-location-12-1": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T17:51:58.694Z"
+  "at": "2026-12-01T17:57:02.300Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T17:51:58.567Z"
+  "at": "2026-12-01T17:57:02.170Z"
  },
  "https://www.fightful.com/wrestling/royce-keys-the-946-lay-out-roman-reigns-to-end-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T17:51:58.308Z"
+  "at": "2026-12-01T17:57:01.908Z"
  },
  "https://www.ringsidenews.com/dewey-foley-accuses-wwe-responsible-bronson-reeds-death-deleted-tweet": {
   "reason": "المراجعة رفضته: كلمة عربية مقطوعة من حرفين («لر») — اكتب الكلمة كاملة",
