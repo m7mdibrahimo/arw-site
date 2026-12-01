@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/shawn-michaels-admits-he-still-struggles-insecurity-wwe-nxt-creative-meetings": {
+  "reason": "المراجعة رفضته: فعل مثنى («يساعدانه») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-01T12:22:43.172Z"
+ },
  "https://www.fightful.com/wrestling/royce-keys-the-946-lay-out-roman-reigns-to-end-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T18:41:15.760Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-11-27-taped-on-11-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-24T18:27:27.534Z"
  }
 }
