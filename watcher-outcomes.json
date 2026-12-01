@@ -1,83 +1,83 @@
 {
  "https://www.fightful.com/wrestling/triple-h-explains-why-he-wore-bike-shorts-in-2003": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-01T14:08:36.441Z"
+  "at": "2026-12-01T14:28:01.648Z"
  },
  "https://www.fightful.com/wrestling/chris-jericho-says-it-wasnt-easy-to-get-the-part-of-gorgeous-george-in-the-greatest": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T14:07:42.485Z"
+  "at": "2026-12-01T14:26:33.014Z"
  },
  "https://www.fightful.com/wrestling/triple-h-didnt-have-a-last-match-planned-before-heart-issues-never-had-a-last-opponent-in-mind": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:07:20.290Z"
+  "at": "2026-12-01T14:22:55.094Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-preview-start-time-how-to-watch-location-12-1": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:07:20.100Z"
+  "at": "2026-12-01T14:22:54.913Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T14:07:19.908Z"
+  "at": "2026-12-01T14:22:54.727Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-seven-results-12-1": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه United Empire، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-01T14:07:19.775Z"
+  "at": "2026-12-01T14:22:54.597Z"
  },
  "https://www.fightful.com/wrestling/royce-keys-the-946-lay-out-roman-reigns-to-end-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:06:49.948Z"
+  "at": "2026-12-01T14:22:34.522Z"
  },
  "https://www.fightful.com/wrestling/chad-gable-challenging-ethan-page-for-intercontinental-championship-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:06:49.809Z"
+  "at": "2026-12-01T14:22:34.380Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-retirement-tour-to-kick-off-on-1-4-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:06:49.628Z"
+  "at": "2026-12-01T14:22:34.198Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:06:49.487Z"
+  "at": "2026-12-01T14:22:34.051Z"
  },
  "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:06:49.397Z"
+  "at": "2026-12-01T14:22:33.960Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:06:49.168Z"
+  "at": "2026-12-01T14:22:33.731Z"
  },
  "https://www.fightful.com/wrestling/rich-swann-issues-farewell-statement-to-tna": {
-  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Schiavone",
   "retry": true,
-  "at": "2026-12-01T14:06:49.018Z"
+  "at": "2026-12-01T14:22:33.581Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:06:02.793Z"
+  "at": "2026-12-01T14:17:04.177Z"
  },
  "https://www.fightful.com/wrestling/tjpws-texas-stampede-ii-tour-streaming-on-myaew-full-cards-announced": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T14:06:02.589Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T14:17:03.973Z"
  },
  "https://www.fightful.com/wrestling/brian-cage-questions-why-hes-in-don-callis-family": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T14:00:32.784Z"
+  "at": "2026-12-01T14:11:27.261Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-says-tna-executive-saw-online-promo-and-wanted-it-on-tv": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
