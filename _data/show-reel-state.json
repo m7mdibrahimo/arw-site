@@ -6103,7 +6103,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261128150734-wwe-smackdown-27-11-2026-تعليق-عربي": {
     "publishedAt": 1795872197591,
@@ -6146,7 +6147,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الخامسة) 28.11.2026 مترجم",
-    "lastAttempt": 1796136405306,
+    "lastAttempt": 1796137307384,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
