@@ -1,83 +1,88 @@
 {
+ "https://www.fightful.com/wrestling/jacy-jayne-talks-hbk-tribute-gear-at-summerslam-says-it-was-made-in-a-week": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-01T16:18:01.605Z"
+ },
  "https://www.fightful.com/wrestling/shiloh-hill-wants-matches-with-gunther-oba-femi-and-bron-breakker": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T16:08:22.882Z"
+  "at": "2026-12-01T16:17:31.166Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-says-john-cena-has-been-really-invested-in-getting-to-know-all-of-the-wwe-nxt-roster": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T16:06:54.636Z"
+  "at": "2026-12-01T16:16:46.329Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-compares-indie-wrestling-to-the-comedy-circuit": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T16:06:54.489Z"
+  "at": "2026-12-01T16:16:46.199Z"
  },
  "https://www.fightful.com/mma/mirko-cro-cop-returning-to-mma-in-february-2027": {
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
-  "at": "2026-12-01T16:04:35.003Z"
+  "at": "2026-12-01T16:14:52.000Z"
  },
  "https://www.fightful.com/wrestling/triple-h-explains-why-he-wore-bike-shorts-in-2003": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، معلومة في الخبر غير موجودة في المصدر: السبيل الوحيد / the only way",
   "retry": true,
-  "at": "2026-12-01T16:02:28.166Z"
+  "at": "2026-12-01T16:14:04.559Z"
  },
  "https://www.fightful.com/wrestling/chris-jericho-says-it-wasnt-easy-to-get-the-part-of-gorgeous-george-in-the-greatest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:55:37.317Z"
+  "at": "2026-12-01T16:13:43.244Z"
  },
  "https://www.fightful.com/wrestling/triple-h-didnt-have-a-last-match-planned-before-heart-issues-never-had-a-last-opponent-in-mind": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:55:37.176Z"
+  "at": "2026-12-01T16:13:43.122Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-preview-start-time-how-to-watch-location-12-1": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:55:36.990Z"
+  "at": "2026-12-01T16:13:42.957Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T15:55:36.801Z"
+  "at": "2026-12-01T16:13:42.794Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-seven-results-12-1": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه United Empire، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-01T15:55:36.670Z"
+  "at": "2026-12-01T16:13:42.681Z"
  },
  "https://www.fightful.com/wrestling/royce-keys-the-946-lay-out-roman-reigns-to-end-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:54:57.238Z"
+  "at": "2026-12-01T16:12:55.772Z"
  },
  "https://www.fightful.com/wrestling/chad-gable-challenging-ethan-page-for-intercontinental-championship-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:54:57.090Z"
+  "at": "2026-12-01T16:12:55.652Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-retirement-tour-to-kick-off-on-1-4-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:54:56.908Z"
+  "at": "2026-12-01T16:12:55.497Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:54:56.766Z"
+  "at": "2026-12-01T16:12:55.376Z"
  },
  "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:54:56.674Z"
+  "at": "2026-12-01T16:12:55.299Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T15:54:56.438Z"
+  "at": "2026-12-01T16:12:55.096Z"
  },
  "https://www.fightful.com/wrestling/rich-swann-issues-farewell-statement-to-tna": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T22:19:33.122Z"
- },
- "https://www.fightful.com/wrestling/john-cena-says-the-final-invitees-to-the-john-cena-classic-will-be-revealed-at-survivor-series-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-24T22:07:24.615Z"
  }
 }
