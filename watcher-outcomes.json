@@ -1,13 +1,68 @@
 {
- "https://www.wrestlinginc.com/2331821/wwe-raw-iyo-sky-sol-ruca-womens-intercontinental-title": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-01T03:14:07.916Z"
- },
  "https://www.fightful.com/wrestling/chad-gable-challenging-ethan-page-for-intercontinental-championship-at-wwe-wrestlepalooza": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-01T03:23:29.128Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-retirement-tour-to-kick-off-on-1-4-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-01T03:23:28.997Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T03:13:23.694Z"
+  "at": "2026-12-01T03:23:28.897Z"
+ },
+ "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-01T03:23:28.402Z"
+ },
+ "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-01T03:23:28.247Z"
+ },
+ "https://www.fightful.com/wrestling/rich-swann-issues-farewell-statement-to-tna": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T03:23:28.149Z"
+ },
+ "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-01T03:23:27.717Z"
+ },
+ "https://www.fightful.com/wrestling/tjpws-texas-stampede-ii-tour-streaming-on-myaew-full-cards-announced": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T03:23:27.590Z"
+ },
+ "https://www.fightful.com/wrestling/brian-cage-questions-why-hes-in-don-callis-family": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-01T03:23:27.142Z"
+ },
+ "https://www.fightful.com/wrestling/leon-slater-says-tna-executive-saw-online-promo-and-wanted-it-on-tv": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T03:23:27.012Z"
+ },
+ "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-01T03:23:25.555Z"
+ },
+ "https://www.fightful.com/wrestling/jacy-jayne-recalls-dressing-as-the-undertaker-for-nxt-halloween-battle-royal": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T03:23:25.357Z"
+ },
+ "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
+  "retry": false,
+  "at": "2026-12-01T03:22:58.904Z"
  },
  "https://www.wrestlinginc.com/2331821/wwe-raw-iyo-sky-sol-ruca-womens-intercontinental-title": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
