@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/grounded-flights-cause-travel-issues-for-wwe-aew-tna-and-convention/": {
-    "matchedFile": "20261115011245-توني-خان-يعلن-عن-تغييرات-في-اللحظات-الأخيرة-لحدث-aew-full-gear-tailgate-brawl.md",
-    "reason": "الخبر الجديد يعيد سرد نفس أزمة الطيران وتأثيرها على عرض AEW Full Gear وتصريحات توني خان التي تم تغطيتها بالفعل في الخبر رقم 0، مع إضافة تفاصيل عامة عن اتحادات أخرى لا تشكل تطوراً جوهرياً للحدث الرئيسي.",
-    "at": "2026-11-14T22:36:15.857Z"
-  },
   "https://www.ringsidenews.com/tony-khan-announces-aew-continental-classic-selection-special-during-nfl-halftime/": {
     "matchedFile": "20261115011929-اتحاد-aew-يكشف-عن-المشاركين-في-بطولة-continental-classic-خلال-استراحة-عرض-monday-night-football.md",
     "reason": "الخبر الجديد يغطي نفس الإعلان الخاص ببطولة Continental Classic وتفاصيل المشاركين وموعد الإعلان، وهي تفاصيل سبق ذكرها في الخبر رقم 1.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261201152724-دليل-مشاهدة-عرض-wwe-nxt-الليلة-النزالات-المعلنة-وموعد-الانطلاق.md",
     "reason": "الخبر الجديد يغطي نفس عرض NXT بتاريخ 1 ديسمبر 2026 ويستعرض نفس قائمة النزالات والفقرات المعلنة مسبقاً في الخبر المنشور، ولا يحتوي على أي تطور جديد أو معلومة إضافية جوهرية.",
     "at": "2026-12-01T13:20:17.732Z"
+  },
+  "https://www.fightful.com/wrestling/triple-h-didnt-have-a-last-match-planned-before-heart-issues-never-had-a-last-opponent-in-mind/": {
+    "matchedFile": "20261201163535-تريبل-إتش-يوضح-كيف-أدت-أزمة-قلبه-إلى-تغيير-خطط-wwe-لمشاركته-في-عرض-wrestlemania.md",
+    "reason": "الخبر الجديد يعيد سرد نفس تصريحات تريبل إتش حول ضغوط فينس مكمان للمشاركة في ريسلمانيا ورفضه لها بسبب حالته الصحية، وهي نفس التفاصيل الواردة في الخبر رقم 0.",
+    "at": "2026-12-01T13:48:19.798Z"
   }
 }
