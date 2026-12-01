@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/tony-khan-announces-aew-continental-classic-selection-special-during-nfl-halftime/": {
-    "matchedFile": "20261115011929-اتحاد-aew-يكشف-عن-المشاركين-في-بطولة-continental-classic-خلال-استراحة-عرض-monday-night-football.md",
-    "reason": "الخبر الجديد يغطي نفس الإعلان الخاص ببطولة Continental Classic وتفاصيل المشاركين وموعد الإعلان، وهي تفاصيل سبق ذكرها في الخبر رقم 1.",
-    "at": "2026-11-14T22:43:02.815Z"
-  },
   "https://www.fightful.com/wrestling/aew-dynamite-and-collision-averages-over-620000-viewers-on-cable-tv/": {
     "matchedFile": "20261114032641-انخفاض-طفيف-في-عدد-مشاهدات-عرض-aew-dynamite-يوم-11-نوفمبر-2026.md",
     "reason": "الخبر الجديد يغطي نفس نتائج عرضي AEW Dynamite وAEW Collision ليوم 11 نوفمبر التي تم تناولها بالفعل في الخبرين [0] و[2]، حيث يجمع الخبر الجديد أرقاماً تم نشرها مسبقاً ولا يقدم تطوراً جديداً أو حدثاً مختلفاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261201163535-تريبل-إتش-يوضح-كيف-أدت-أزمة-قلبه-إلى-تغيير-خطط-wwe-لمشاركته-في-عرض-wrestlemania.md",
     "reason": "الخبر الجديد يعيد سرد نفس تصريحات تريبل إتش حول ضغوط فينس مكمان للمشاركة في ريسلمانيا ورفضه لها بسبب حالته الصحية، وهي نفس التفاصيل الواردة في الخبر رقم 0.",
     "at": "2026-12-01T13:48:19.798Z"
+  },
+  "https://www.wrestlinginc.com/2331858/rock-responds-social-media-criticism-wwe-survivor-series-2026/": {
+    "matchedFile": "20261201064651-ذا-روك-يرد-على-الانتقادات-بوصف-فقرة-wwe-survivor-series-بأنها-بلا-قيمة.md",
+    "reason": "الخبر الجديد يعالج نفس الحدث ونفس التصريحات التي أدلى بها ذا روك رداً على الانتقادات لظهوره في عرض Survivor Series والتي تم نشرها مسبقاً في الخبر رقم [0].",
+    "at": "2026-12-01T14:12:51.742Z"
   }
 }
