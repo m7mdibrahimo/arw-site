@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T22:30:25.608Z"
+ },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-25T08:51:39.465Z"
- },
- "https://www.wrestlinginc.com/2327622/four-way-wwe-nxt-na-contenders-match-set": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T08:35:27.394Z"
  }
 }
