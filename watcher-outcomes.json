@@ -1,73 +1,73 @@
 {
  "https://www.fightful.com/wrestling/los-americanos-bravo-americano-rayo-americano-return-for-first-wwe-raw-bout-since-may": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-01T01:53:21.785Z"
+  "at": "2026-12-01T02:00:39.302Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-retirement-tour-to-kick-off-on-1-4-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-01T01:59:41.679Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T01:49:50.633Z"
+  "at": "2026-12-01T01:59:41.582Z"
  },
  "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T01:49:50.539Z"
+  "at": "2026-12-01T01:59:41.523Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T01:49:50.296Z"
+  "at": "2026-12-01T01:59:41.365Z"
  },
  "https://www.fightful.com/wrestling/rich-swann-issues-farewell-statement-to-tna": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T01:49:50.142Z"
+  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-01T01:59:41.261Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T01:48:40.520Z"
+  "at": "2026-12-01T01:58:44.864Z"
  },
  "https://www.fightful.com/wrestling/tjpws-texas-stampede-ii-tour-streaming-on-myaew-full-cards-announced": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T01:48:40.321Z"
+  "at": "2026-12-01T01:58:44.736Z"
  },
  "https://www.fightful.com/wrestling/brian-cage-questions-why-hes-in-don-callis-family": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T01:47:42.591Z"
+  "at": "2026-12-01T01:57:44.083Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-says-tna-executive-saw-online-promo-and-wanted-it-on-tv": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T01:47:42.388Z"
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-01T01:57:43.941Z"
  },
  "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T01:47:02.025Z"
+  "at": "2026-12-01T01:56:46.059Z"
  },
  "https://www.fightful.com/wrestling/jacy-jayne-recalls-dressing-as-the-undertaker-for-nxt-halloween-battle-royal": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T01:47:01.727Z"
+  "at": "2026-12-01T01:56:45.868Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
   "retry": false,
-  "at": "2026-12-01T01:46:13.779Z"
+  "at": "2026-12-01T01:56:08.862Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-explains-how-he-changed-his-presentation-after-observing-trick-williams-getting-his-teeth-fixed": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-01T01:46:13.627Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-retirement-tour-to-kick-off-on-1-4-wwe-raw": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T01:42:58.908Z"
+  "at": "2026-12-01T01:56:08.766Z"
  },
  "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-november-30-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
