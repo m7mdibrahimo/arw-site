@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/rocks-wrestlemania-43-status-revealed-amid-wwe-backstage-doubts": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T13:13:35.234Z"
+ },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-24T19:03:35.317Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-reveals-advice-she-got-from-john-cena-after-wrestlemania-41": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-24T18:50:17.834Z"
  }
 }
