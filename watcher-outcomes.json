@@ -1,13 +1,13 @@
 {
+ "https://www.ringsidenews.com/shawn-michaels-reveals-how-he-believes-he-could-have-died-during-his-darkest-years": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-01T20:27:49.913Z"
+ },
  "https://www.ringsidenews.com/mark-henrys-son-jacob-says-professional-wrestling-my-future-announcing-oklahoma-sooners-departure": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-01T20:15:04.741Z"
- },
- "https://www.ringsidenews.com/shawn-michaels-reveals-how-he-believes-he-could-have-died-during-his-darkest-years": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يجلبان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-01T20:14:16.626Z"
  },
  "https://www.ringsidenews.com/wwe-raw-ranks-10-globally-netflix-november-23-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
