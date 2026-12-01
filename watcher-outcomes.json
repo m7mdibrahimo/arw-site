@@ -1,13 +1,8 @@
 {
  "https://www.ringsidenews.com/shawn-michaels-reveals-how-he-believes-he-could-have-died-during-his-darkest-years": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يجلبان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-01T19:42:14.117Z"
- },
- "https://www.ringsidenews.com/shawn-michaels-shuts-down-claims-he-wrestled-while-high-during-wwe-career": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T19:35:25.432Z"
+  "at": "2026-12-01T20:01:16.771Z"
  },
  "https://www.fightful.com/wrestling/zayda-steel-says-she-told-nattie-that-if-she-could-shed-train-with-her-every-week": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -23,6 +18,11 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-01T19:41:34.181Z"
+ },
+ "https://www.ringsidenews.com/shawn-michaels-shuts-down-claims-he-wrestled-while-high-during-wwe-career": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T19:35:25.432Z"
  },
  "https://www.fightful.com/wrestling/mjf-notes-how-wrestling-influenced-his-performance-in-violent-night-2-highlights-fun-he-had-with-stunt-work": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
