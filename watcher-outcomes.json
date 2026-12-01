@@ -1,13 +1,13 @@
 {
+ "https://www.wrestlinginc.com/2331859/rich-swann-farewell-tna-confirm-departure": {
+  "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
+  "retry": true,
+  "at": "2026-12-01T15:18:27.701Z"
+ },
  "https://www.ringsidenews.com/why-wwe-no-plans-drop-wargames-survivor-series": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
   "at": "2026-12-01T15:08:46.753Z"
- },
- "https://www.wrestlinginc.com/2331859/rich-swann-farewell-tna-confirm-departure": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T15:06:02.190Z"
  },
  "https://www.fightful.com/mma/mirko-cro-cop-returning-to-mma-in-february-2027": {
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
