@@ -1,8 +1,13 @@
 {
+ "https://www.wrestlinginc.com/2333065/wwe-raw-viewership-ratings-report-november-23-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-11-23)",
+  "retry": false,
+  "at": "2026-12-01T23:00:50.566Z"
+ },
  "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T22:49:51.612Z"
+  "at": "2026-12-01T23:00:50.470Z"
  },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -78,11 +83,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-01T22:38:59.084Z"
- },
- "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T22:30:25.608Z"
  },
  "https://www.fightful.com/wrestling/asuka-shares-thoughts-on-current-wwe-product-wonders-if-its-becoming-harder-to-become-true-star": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1998,10 +1998,5 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: NXT Women's North American Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: NXT North American Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: North American Championship",
   "retry": true,
   "at": "2026-11-25T08:56:05.737Z"
- },
- "https://www.ringsidenews.com/righteous-tna-wrestling-contracts-set-expire-negotiations-continue": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-25T08:51:39.465Z"
  }
 }
