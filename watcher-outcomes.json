@@ -1,8 +1,8 @@
 {
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-november-30-2026": {
+ "https://www.wrestlinginc.com/2330765/wwe-raw-november-30-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T00:53:29.622Z"
+  "at": "2026-12-01T00:58:53.202Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -28,6 +28,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-01T00:53:46.750Z"
+ },
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-november-30-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T00:53:29.622Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -68,11 +73,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-01T00:50:01.005Z"
- },
- "https://www.wrestlinginc.com/2330765/wwe-raw-november-30-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T00:40:06.647Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
