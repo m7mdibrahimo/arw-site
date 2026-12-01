@@ -1,5 +1,25 @@
 [
   {
+    "id": 1912010502,
+    "link": "https://www.wrestlinginc.com/2331821/wwe-raw-iyo-sky-sol-ruca-womens-intercontinental-title/",
+    "date": "Tue, 01 Dec 2026 03:04:37 +0000",
+    "date_gmt": "2026-12-01T03:04:37.000Z",
+    "title": {
+      "rendered": "IYO SKY Defeats Sol Ruca, Retains WWE Women's Intercontinental Title On Raw"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/iyo-sky-defeats-sol-ruca-retains-wwe-womens-intercontinental-title-on-raw/l-intro-1796094205.jpg"
+  },
+  {
+    "id": 3757852781,
+    "link": "https://www.wrestlinginc.com/2331820/wwe-wrestlepalooza-2026-first-match-ethan-page-chad-gable-intercontinental/",
+    "date": "Tue, 01 Dec 2026 02:59:03 +0000",
+    "date_gmt": "2026-12-01T02:59:03.000Z",
+    "title": {
+      "rendered": "First Match Officially Announced For WWE WrestlePalooza 2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/first-match-officially-announced-for-wwe-wrestlepalooza-2026/l-intro-1796093822.jpg"
+  },
+  {
     "id": 3233026132,
     "link": "https://www.wrestlinginc.com/2330333/wwe-mvp-recalls-frightening-flight-experience-european-tour-2000s/",
     "date": "Tue, 01 Dec 2026 02:00:00 +0000",
@@ -95,7 +115,7 @@
     "date": "Mon, 30 Nov 2026 22:00:00 +0000",
     "date_gmt": "2026-11-30T22:00:00.000Z",
     "title": {
-      "rendered": "WWE Raw Results 11/30/26 W/ Live Updates: 946 Vs. Alpha Academy"
+      "rendered": "WWE Raw Results 11/30/26 W/ Live Updates: Women's Intercontinental Championship Match"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-results-113026-w-live-updates/l-intro-1796089304.jpg"
   },
@@ -178,25 +198,5 @@
       "rendered": "WWE HOFer Kevin Nash Remembers Complicated Legacy Of Bill Watts"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-hofer-kevin-nash-remembers-complicated-legacy-of-bill-watts/l-intro-1796031647.jpg"
-  },
-  {
-    "id": 3716641082,
-    "link": "https://www.wrestlinginc.com/2330415/jacy-jayne-discusses-entry-wwe-john-cena-classic/",
-    "date": "Mon, 30 Nov 2026 15:00:00 +0000",
-    "date_gmt": "2026-11-30T15:00:00.000Z",
-    "title": {
-      "rendered": "Jacy Jayne Addresses WWE Raw Segment That Landed Fatal Influence In John Cena Classic"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/jacy-jayne-discusses-entry-in-wwe-john-cena-classic/l-intro-1796067592.jpg"
-  },
-  {
-    "id": 4168769328,
-    "link": "https://www.wrestlinginc.com/2330409/speedball-mike-bailey-reflects-opening-match-loss-aew-continental-classic/",
-    "date": "Mon, 30 Nov 2026 14:30:00 +0000",
-    "date_gmt": "2026-11-30T14:30:00.000Z",
-    "title": {
-      "rendered": "Speedball Mike Bailey Reflects On Opening Match Loss In AEW Continental Classic"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/speedball-mike-bailey-reflects-on-opening-match-loss-in-aew-continental-classic/l-intro-1796022029.jpg"
   }
 ]
