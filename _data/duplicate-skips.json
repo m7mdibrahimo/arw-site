@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/aaa-fox-results-stream-highlights-key-moments-november-14-2026/": {
-    "matchedFile": "20261115053104-ري-ميستيريو-ينفي-اتهامات-الخيانة-في-عرض-aaa-وتعيين-دوريان-رولدان-مديرا-عاما-مؤقتا.md",
-    "reason": "الخبر الجديد يعيد سرد نفس أحداث عرض AAA بتاريخ 15 نوفمبر التي تم تغطيتها بالفعل في الخبر رقم 1، بما في ذلك اتهامات رولدان، رد ميستيريو، وتعيين رولدان مديراً عاماً.",
-    "at": "2026-11-15T03:01:13.449Z"
-  },
   "https://www.fightful.com/wrestling/swerve-strickland-and-new-level-win-texas-deathmatch-to-capture-aew-world-trios-title-at-aew-full-gear/": {
     "matchedFile": "20261115055910-سويرف-ستريكلاند-وفريق-ذا-نيو-ليفل-يفوزون-ببطولة-aew-العالمية-للفرق-الثلاثية-في-نزال-texas-death-ضمن-عرض-aew-full-gear.md",
     "reason": "الخبر الجديد يتطابق كلياً مع الخبر المنشور، حيث يغطي نفس نتيجة نزال Texas Deathmatch وتتويج Swerve Strickland وفريق New Level ببطولة AEW World Trios في عرض AEW Full Gear من مصدر مختلف.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261201212617-جوزيف-تشافيس-نجل-المصارع-تاتانكا-يوقع-عقدا-مع-اتحاد-wwe.md",
     "reason": "الخبر الجديد يتناول نفس واقعة توقيع جوزيف تشافيس مع WWE، وهي نفس المعلومة التي غطاها الخبر المنشور مسبقاً.",
     "at": "2026-12-01T21:50:16.629Z"
+  },
+  "https://www.wrestlinginc.com/2332992/ariel-helwani-wwe-raw-tribute-bronson-reed-legal-issues/": {
+    "matchedFile": "20261201225750-أرييل-حلواني-يتحدث-مع-مسؤولي-wwe-بعد-عدم-ذكر-برونسون-ريد-في-عرض-raw.md",
+    "reason": "الخبر الجديد يعيد سرد نفس تصريحات أرييل حلواني حول تواصله مع مسؤولي WWE لتوضيح سبب غياب تكريم برونسون ريد في عرض RAW، وهي نفس المعلومات الواردة في الخبر رقم 0.",
+    "at": "2026-12-01T22:00:33.098Z"
   }
 }
