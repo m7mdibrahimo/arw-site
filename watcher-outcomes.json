@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/dewey-foley-accuses-wwe-responsible-bronson-reeds-death-deleted-tweet": {
+  "reason": "المراجعة رفضته: كلمة عربية مقطوعة من حرفين («لر») — اكتب الكلمة كاملة",
+  "retry": true,
+  "at": "2026-12-01T17:44:10.453Z"
+ },
  "https://www.fightful.com/wrestling/thunder-rosa-says-she-hasnt-hustled-as-much-since-she-was-on-the-independent-scene-when-it-comes-to-her-new-comic-book": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T00:47:16.076Z"
- },
- "https://www.ringsidenews.com/cm-punk-calls-rock-vs-roman-reigns-wrestlemania-43": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T00:34:29.141Z"
  }
 }
