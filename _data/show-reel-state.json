@@ -6116,9 +6116,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سماك داون 27.11.2026 (تعليق عربي)",
-    "lastAttempt": 1795874000717,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796103047410,
+    "errors": {
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
