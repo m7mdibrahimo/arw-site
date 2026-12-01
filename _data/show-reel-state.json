@@ -6069,7 +6069,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال مارتيس دي غلامور 24.11.2026 مترجم",
-    "lastAttempt": 1796086363435,
+    "lastAttempt": 1796087262154,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6220,7 +6220,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان دبليو ايه باور 28.11.2026 مترجم",
-    "lastAttempt": 1796086408423,
+    "lastAttempt": 1796087264531,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6237,9 +6237,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ام ال دبليو فيوجن 28.11.2026 مترجم",
-    "lastAttempt": 1796073415016,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796087265477,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
