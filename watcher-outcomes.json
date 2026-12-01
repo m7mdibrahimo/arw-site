@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2332325/bronson-reed-passing-wwe-response-survivor-series": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-01T16:59:39.132Z"
+ },
  "https://www.fightful.com/wrestling/bayley-i-miss-working-with-bianca-belair-i-miss-wrestling-her": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T00:16:47.604Z"
- },
- "https://www.ringsidenews.com/former-wwe-star-eugene-hospitalized-london-health-scare": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T00:00:42.215Z"
  }
 }
