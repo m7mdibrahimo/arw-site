@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T23:19:53.095Z"
+ },
  "https://www.fightful.com/wrestling/chaz-warrington-joins-wwe-radio-update-on-wrestling-open-rhode-island-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -83,11 +88,6 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-23)",
   "retry": false,
   "at": "2026-12-01T23:00:50.566Z"
- },
- "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T23:00:50.470Z"
  },
  "https://www.fightful.com/wrestling/asuka-shares-thoughts-on-current-wwe-product-wonders-if-its-becoming-harder-to-become-true-star": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
