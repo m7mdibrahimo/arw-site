@@ -6098,15 +6098,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سماك داون 27.11.2026 مترجم",
-    "lastAttempt": 1796128570368,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796129455877,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261128150734-wwe-smackdown-27-11-2026-تعليق-عربي": {
     "publishedAt": 1795872197591,
