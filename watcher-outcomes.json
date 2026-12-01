@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/dawn-marie-accuses-hardcore-holly-physically-punishing-her-false-backstage-rumors": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T19:03:40.581Z"
+ },
  "https://www.fightful.com/wrestling/zayda-steel-wants-to-have-more-in-ring-promos-in-ring-of-honor-if-she-becomes-roh-womens-television-champion": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T02:09:43.649Z"
- },
- "https://www.ringsidenews.com/x-account-linked-michael-romos-alleged-adult-film-career-goes-offline-following-tna-firing": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T01:35:37.187Z"
  }
 }
