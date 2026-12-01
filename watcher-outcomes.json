@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/shawn-michaels-reveals-how-he-believes-he-could-have-died-during-his-darkest-years": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T19:28:07.549Z"
+ },
+ "https://www.ringsidenews.com/shawn-michaels-shuts-down-claims-he-wrestled-while-high-during-wwe-career": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-01T19:27:36.097Z"
+ },
  "https://www.fightful.com/wrestling/zayda-steel-says-she-told-nattie-that-if-she-could-shed-train-with-her-every-week": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1988,15 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T02:54:52.260Z"
- },
- "https://www.ringsidenews.com/indie-star-kaci-lennox-gets-thanksgiving-spirit-maroon-lingerie-photos": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T02:49:18.265Z"
- },
- "https://www.fightful.com/wrestling/buddy-matthews-rhea-ripley-will-be-back-sooner-rather-than-later": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T02:30:31.574Z"
  }
 }
