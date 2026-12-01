@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/swerve-strickland-and-new-level-win-texas-deathmatch-to-capture-aew-world-trios-title-at-aew-full-gear/": {
-    "matchedFile": "20261115055910-سويرف-ستريكلاند-وفريق-ذا-نيو-ليفل-يفوزون-ببطولة-aew-العالمية-للفرق-الثلاثية-في-نزال-texas-death-ضمن-عرض-aew-full-gear.md",
-    "reason": "الخبر الجديد يتطابق كلياً مع الخبر المنشور، حيث يغطي نفس نتيجة نزال Texas Deathmatch وتتويج Swerve Strickland وفريق New Level ببطولة AEW World Trios في عرض AEW Full Gear من مصدر مختلف.",
-    "at": "2026-11-15T03:08:45.946Z"
-  },
   "https://www.wrestlinginc.com/2317041/aew-full-gear-2026-swerve-strickland-new-level-texas-death-brodido-hangman/": {
     "matchedFile": "20261115055910-سويرف-ستريكلاند-وفريق-ذا-نيو-ليفل-يفوزون-ببطولة-aew-العالمية-للفرق-الثلاثية-في-نزال-texas-death-ضمن-عرض-aew-full-gear.md",
     "reason": "الخبر الجديد يغطي نفس نتيجة نزال بطولة AEW Trios في عرض Full Gear 2026 والفائزين به، وهو مطابق للخبر المنشور بالفعل.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261201225750-أرييل-حلواني-يتحدث-مع-مسؤولي-wwe-بعد-عدم-ذكر-برونسون-ريد-في-عرض-raw.md",
     "reason": "الخبر الجديد يعيد سرد نفس تصريحات أرييل حلواني حول تواصله مع مسؤولي WWE لتوضيح سبب غياب تكريم برونسون ريد في عرض RAW، وهي نفس المعلومات الواردة في الخبر رقم 0.",
     "at": "2026-12-01T22:00:33.098Z"
+  },
+  "https://www.fightful.com/wrestling/asuka-opens-up-about-hiatus-from-wwe-hopes-everyone-is-looking-forward-her-in-ring-return/": {
+    "matchedFile": "20261202004330-أسوكا-تحسم-شائعات-الاعتزال-وتكشف-تفاصيل-عودتها-إلى-حلبات-wwe.md",
+    "reason": "الخبر الجديد يعيد سرد نفس التصريحات المتعلقة بنفي الاعتزال وأسباب الغياب والتدريبات، ولا يقدم تطوراً جديداً جوهرياً يختلف عن الخبر المنشور.",
+    "at": "2026-12-01T22:11:54.640Z"
   }
 }
