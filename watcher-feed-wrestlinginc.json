@@ -1,5 +1,15 @@
 [
   {
+    "id": 1902964333,
+    "link": "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results/",
+    "date": "Tue, 01 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-01T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE NXT Results 12/1/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-12126-w-live-updates/l-intro-1796101239.jpg"
+  },
+  {
     "id": 3329585579,
     "link": "https://www.wrestlinginc.com/2332992/ariel-helwani-wwe-raw-tribute-bronson-reed-legal-issues/",
     "date": "Tue, 01 Dec 2026 21:49:12 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE's Bron Breakker Pens Emotional Tribute To Fallen Vision Stablemate Bronson Reed"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-bron-breakker-pens-emotional-tribute-to-fallen-vision-stablemate-bronson-reed/l-intro-1796087748.jpg"
-  },
-  {
-    "id": 1576439057,
-    "link": "https://www.wrestlinginc.com/2331773/roman-reigns-bloodline-tribute-bronson-reed-wwe-survivor-series/",
-    "date": "Tue, 01 Dec 2026 00:27:06 +0000",
-    "date_gmt": "2026-12-01T00:27:06.000Z",
-    "title": {
-      "rendered": "Roman Reigns, Bloodline Pay Tribute To Bronson Reed Backstage At WWE Survivor Series"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/roman-reigns-bloodline-pay-tribute-to-bronson-reed-backstage-at-wwe-survivor-series/l-intro-1796084753.jpg"
   }
 ]
