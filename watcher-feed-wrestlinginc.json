@@ -1,5 +1,25 @@
 [
   {
+    "id": 3233026132,
+    "link": "https://www.wrestlinginc.com/2330333/wwe-mvp-recalls-frightening-flight-experience-european-tour-2000s/",
+    "date": "Tue, 01 Dec 2026 02:00:00 +0000",
+    "date_gmt": "2026-12-01T02:00:00.000Z",
+    "title": {
+      "rendered": "MVP Recalls Frightening Flight Experience During WWE European Tour In The 2000s"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/mvp-recalls-frightening-flight-experience-during-wwe-european-tour-in-the-2000s/l-intro-1795989420.jpg"
+  },
+  {
+    "id": 4229363504,
+    "link": "https://www.wrestlinginc.com/2331807/wwe-raw-penta-jevon-evans-world-tag-titles-los-americanos-retain/",
+    "date": "Tue, 01 Dec 2026 01:58:24 +0000",
+    "date_gmt": "2026-12-01T01:58:24.000Z",
+    "title": {
+      "rendered": "Penta And Je'Von Evans Retain World Tag Titles Over Los Americanos On WWE Raw"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/penta-and-jevon-evans-retain-world-tag-titles-over-los-americanos-on-wwe-raw/l-intro-1796090177.jpg"
+  },
+  {
     "id": 5111760598,
     "link": "https://www.wrestlinginc.com/2331789/wwe-bron-breakker-emotional-tribute-vision-stablemate-bronson-reed/",
     "date": "Tue, 01 Dec 2026 01:17:12 +0000",
@@ -75,7 +95,7 @@
     "date": "Mon, 30 Nov 2026 22:00:00 +0000",
     "date_gmt": "2026-11-30T22:00:00.000Z",
     "title": {
-      "rendered": "WWE Raw Results 11/30/26 W/ Live Updates: World Tag Title Match"
+      "rendered": "WWE Raw Results 11/30/26 W/ Live Updates: Chad Gable Vs. Big Cass"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-results-113026-w-live-updates/l-intro-1796089304.jpg"
   },
@@ -178,25 +198,5 @@
       "rendered": "Speedball Mike Bailey Reflects On Opening Match Loss In AEW Continental Classic"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/speedball-mike-bailey-reflects-on-opening-match-loss-in-aew-continental-classic/l-intro-1796022029.jpg"
-  },
-  {
-    "id": 4698124968,
-    "link": "https://www.wrestlinginc.com/2330403/tna-impact-viewership-ratings-november-19-2026/",
-    "date": "Mon, 30 Nov 2026 14:00:00 +0000",
-    "date_gmt": "2026-11-30T14:00:00.000Z",
-    "title": {
-      "rendered": "TNA Impact Viewership & Ratings Report 11/19/2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-impact-viewership-ratings-report-11192026/l-intro-1796020510.jpg"
-  },
-  {
-    "id": 2843401953,
-    "link": "https://www.wrestlinginc.com/2330328/rob-van-dam-sabu-wasnt-normal-self-final-match/",
-    "date": "Mon, 30 Nov 2026 13:30:00 +0000",
-    "date_gmt": "2026-11-30T13:30:00.000Z",
-    "title": {
-      "rendered": "Rob Van Dam Says Sabu 'Wasn't His Normal Self' After Final Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/rob-van-dam-says-sabu-wasnt-his-normal-self-after-final-match/l-intro-1795987218.jpg"
   }
 ]
