@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2331859/rich-swann-farewell-tna-confirm-departure": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T15:06:02.190Z"
+ },
  "https://www.fightful.com/mma/mirko-cro-cop-returning-to-mma-in-february-2027": {
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
@@ -73,11 +78,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-01T14:58:53.713Z"
- },
- "https://www.wrestlinginc.com/2331859/rich-swann-farewell-tna-confirm-departure": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T14:43:15.429Z"
  },
  "https://www.fightful.com/wrestling/tjpws-texas-stampede-ii-tour-streaming-on-myaew-full-cards-announced": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
