@@ -1,8 +1,8 @@
 {
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-november-30-2026": {
+ "https://www.wrestlinginc.com/2330765/wwe-raw-november-30-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T00:33:48.561Z"
+  "at": "2026-12-01T00:40:06.647Z"
  },
  "https://www.fightful.com/wrestling/new-look-at-mjf-in-violent-night-2-wwe-raw-preview-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -29,11 +29,6 @@
   "retry": true,
   "at": "2026-12-01T00:34:55.568Z"
  },
- "https://www.wrestlinginc.com/2330765/wwe-raw-november-30-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T00:28:46.100Z"
- },
  "https://www.fightful.com/wrestling/brian-cage-questions-why-hes-in-don-callis-family": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -43,6 +38,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-01T00:34:16.924Z"
+ },
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-november-30-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T00:33:48.561Z"
  },
  "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -68,11 +68,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-01T00:32:31.699Z"
- },
- "https://www.wrestlinginc.com/2330765/wwe-raw-november-30-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T00:28:46.100Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-on-leaving-roxanne-perez-behind-at-survivor-series-we-didnt-know-roxy-was-there": {
   "reason": "مكرر مع خبر نزل قبل كده",
