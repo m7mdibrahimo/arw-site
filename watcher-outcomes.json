@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/shawn-michaels-reveals-how-he-believes-he-could-have-died-during-his-darkest-years": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T20:55:26.367Z"
+ },
  "https://www.fightful.com/wrestling/coyote-vs-acme-wins-best-animated-feature-at-new-york-film-critics-circle-awards": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -73,11 +78,6 @@
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
   "at": "2026-12-01T20:36:36.802Z"
- },
- "https://www.ringsidenews.com/shawn-michaels-reveals-how-he-believes-he-could-have-died-during-his-darkest-years": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يجلبان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-01T20:46:15.725Z"
  },
  "https://www.ringsidenews.com/mark-henrys-son-jacob-says-professional-wrestling-my-future-announcing-oklahoma-sooners-departure": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
