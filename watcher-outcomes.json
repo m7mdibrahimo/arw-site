@@ -7,67 +7,72 @@
  "https://www.fightful.com/wrestling/new-look-at-mjf-in-violent-night-2-wwe-raw-preview-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T00:02:54.020Z"
+  "at": "2026-12-01T00:09:38.373Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:02:08.223Z"
+  "at": "2026-12-01T00:09:15.804Z"
  },
  "https://www.fightful.com/wrestling/rich-swann-issues-farewell-statement-to-tna": {
-  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-01T00:02:08.076Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-01T00:09:15.710Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:01:51.832Z"
+  "at": "2026-12-01T00:07:51.270Z"
  },
  "https://www.fightful.com/wrestling/tjpws-texas-stampede-ii-tour-streaming-on-myaew-full-cards-announced": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T00:01:51.652Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T00:07:51.141Z"
  },
  "https://www.fightful.com/wrestling/brian-cage-questions-why-hes-in-don-callis-family": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:01:11.661Z"
+  "at": "2026-12-01T00:06:49.254Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-says-tna-executive-saw-online-promo-and-wanted-it-on-tv": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T00:01:11.478Z"
+  "at": "2026-12-01T00:06:49.126Z"
  },
  "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:00:50.072Z"
+  "at": "2026-12-01T00:06:33.727Z"
  },
  "https://www.fightful.com/wrestling/jacy-jayne-recalls-dressing-as-the-undertaker-for-nxt-halloween-battle-royal": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T00:00:49.798Z"
+  "at": "2026-12-01T00:06:33.531Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
   "retry": false,
-  "at": "2026-11-30T23:59:54.149Z"
+  "at": "2026-12-01T00:05:15.971Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-explains-how-he-changed-his-presentation-after-observing-trick-williams-getting-his-teeth-fixed": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-30T23:59:54.020Z"
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-01T00:05:15.874Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T23:59:29.842Z"
+  "at": "2026-12-01T00:04:54.485Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-on-leaving-roxanne-perez-behind-at-survivor-series-we-didnt-know-roxy-was-there": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-11-30T23:59:29.688Z"
+  "at": "2026-12-01T00:04:54.379Z"
+ },
+ "https://www.wrestlinginc.com/2330765/wwe-raw-november-30-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-11-30T23:58:42.896Z"
  },
  "https://www.fightful.com/wrestling/mike-bailey-the-most-old-school-thing-you-can-do-in-pro-wrestling-is-adapt-to-the-current-market-and-make-money": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
