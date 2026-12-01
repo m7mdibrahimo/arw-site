@@ -6098,9 +6098,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سماك داون 27.11.2026 مترجم",
-    "lastAttempt": 1795845869562,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796128570368,
+    "errors": {
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
