@@ -7,27 +7,27 @@
  "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T00:54:17.782Z"
+  "at": "2026-12-01T01:00:24.055Z"
  },
  "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:54:17.708Z"
+  "at": "2026-12-01T01:00:23.994Z"
  },
  "https://www.fightful.com/wrestling/new-look-at-mjf-in-violent-night-2-wwe-raw-preview-more-fight-size": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: EVOLVE Wrestling",
   "retry": true,
-  "at": "2026-12-01T00:54:17.542Z"
+  "at": "2026-12-01T01:00:23.869Z"
  },
  "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:53:46.879Z"
+  "at": "2026-12-01T00:59:14.260Z"
  },
  "https://www.fightful.com/wrestling/rich-swann-issues-farewell-statement-to-tna": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
-  "at": "2026-12-01T00:53:46.750Z"
+  "at": "2026-12-01T00:59:14.161Z"
  },
  "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-november-30-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -37,42 +37,47 @@
  "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:52:31.607Z"
+  "at": "2026-12-01T00:58:43.814Z"
  },
  "https://www.fightful.com/wrestling/tjpws-texas-stampede-ii-tour-streaming-on-myaew-full-cards-announced": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T00:52:31.447Z"
+  "at": "2026-12-01T00:58:43.693Z"
  },
  "https://www.fightful.com/wrestling/brian-cage-questions-why-hes-in-don-callis-family": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:51:51.631Z"
+  "at": "2026-12-01T00:58:08.177Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-says-tna-executive-saw-online-promo-and-wanted-it-on-tv": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T00:51:51.469Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-01T00:58:08.057Z"
  },
  "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T00:50:30.604Z"
+  "at": "2026-12-01T00:57:38.093Z"
  },
  "https://www.fightful.com/wrestling/jacy-jayne-recalls-dressing-as-the-undertaker-for-nxt-halloween-battle-royal": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Championship",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T00:50:30.364Z"
+  "at": "2026-12-01T00:57:37.912Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
   "retry": false,
-  "at": "2026-12-01T00:50:01.122Z"
+  "at": "2026-12-01T00:56:27.437Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-explains-how-he-changed-his-presentation-after-observing-trick-williams-getting-his-teeth-fixed": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-01T00:56:27.349Z"
+ },
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-november-30-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-01T00:50:01.005Z"
+  "at": "2026-12-01T00:53:29.622Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-11-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
