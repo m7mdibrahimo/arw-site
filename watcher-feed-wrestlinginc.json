@@ -1,5 +1,15 @@
 [
   {
+    "id": 2377784856,
+    "link": "https://www.wrestlinginc.com/2331904/wwe-royal-rumble-2027-charlotte-flair-looks-ahead-womens/",
+    "date": "Tue, 01 Dec 2026 16:30:00 +0000",
+    "date_gmt": "2026-12-01T16:30:00.000Z",
+    "title": {
+      "rendered": "WWE's Charlotte Flair Looks Ahead To 2027 Women's Royal Rumble"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-charlotte-flair-looks-ahead-to-2027-womens-royal-rumble/l-intro-1796120635.jpg"
+  },
+  {
     "id": 1454630252,
     "link": "https://www.wrestlinginc.com/2332243/wwe-bayley-bronson-reed-wrestling-escape-loss/",
     "date": "Tue, 01 Dec 2026 16:14:46 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Former WWE Star Dave Bautista Confirms Role In Upcoming 'Star Wars: Starfighter'"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-star-dave-bautista-confirms-role-in-upcoming-star-wars-starfighter/l-intro-1796078632.jpg"
-  },
-  {
-    "id": 3326897970,
-    "link": "https://www.wrestlinginc.com/2331682/wwe-stone-cold-steve-austin-reveals-thoughts-one-final-match/",
-    "date": "Mon, 30 Nov 2026 22:22:17 +0000",
-    "date_gmt": "2026-11-30T22:22:17.000Z",
-    "title": {
-      "rendered": "WWE HOFer Stone Cold Steve Austin Reveals Thoughts On Wrestling One Final Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-hofer-stone-cold-steve-austin-reveals-thoughts-on-wrestling-one-final-match/l-intro-1796077036.jpg"
   }
 ]
