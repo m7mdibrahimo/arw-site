@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2331561/wwe-cody-rhodes-rock-dwayne-johnson-tempted-offer-sell-soul": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T13:36:07.777Z"
+ },
  "https://www.ringsidenews.com/dawn-marie-claims-wwe-women-risked-fired-dating-other-wrestlers": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-25T18:04:20.634Z"
- },
- "https://www.fightful.com/wrestling/the-dangerous-new-level-segment-added-to-11-25-aew-dynamite": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T18:01:47.470Z"
  }
 }
