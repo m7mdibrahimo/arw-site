@@ -1,18 +1,13 @@
 {
+ "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
+  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يناقشان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-02T15:55:55.168Z"
+ },
  "https://www.ringsidenews.com/robert-stone-explains-why-december-1-nxt-went-off-air-before-main-event-finished": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Katsuyori Shibata",
   "retry": true,
   "at": "2026-12-02T15:43:18.632Z"
- },
- "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
-  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يناقشان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-02T15:38:22.085Z"
- },
- "https://www.wrestlinginc.com/2333202/bloodline-946-madison-square-garden-wwe-holiday-live-tour": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-02T15:36:49.294Z"
  },
  "https://www.fightful.com/wrestling/stephen-petitpas-passes-away": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -23,6 +18,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T15:38:22.966Z"
+ },
+ "https://www.wrestlinginc.com/2333202/bloodline-946-madison-square-garden-wwe-holiday-live-tour": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-02T15:36:49.294Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-talks-wwe-shop-selling-her-hats-says-she-will-be-debuting-a-holiday-themed-hat-on-fridays-smackdown": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
