@@ -1,5 +1,15 @@
 [
   {
+    "id": 4165944780,
+    "link": "https://www.wrestlinginc.com/2334336/backstage-report-aew-revolution-sofi-stadium-announcement/",
+    "date": "Wed, 02 Dec 2026 22:27:33 +0000",
+    "date_gmt": "2026-12-02T22:27:33.000Z",
+    "title": {
+      "rendered": "Backstage Report On AEW Revolution SoFi Stadium Announcement"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-aew-revolution-sofi-stadium-announcement/l-intro-1796250240.jpg"
+  },
+  {
     "id": 2545060745,
     "link": "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results/",
     "date": "Wed, 02 Dec 2026 22:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE NXT NA Women's Title To Be Defended In 5-Way Elimination Tables Match"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-na-womens-title-to-be-defended-in-5-way-elimination-tables-match/l-intro-1796175773.jpg"
-  },
-  {
-    "id": 1143364387,
-    "link": "https://www.wrestlinginc.com/2333119/wwe-survivor-series-wargames-2026-bully-ray-expresses-confusion-ending/",
-    "date": "Wed, 02 Dec 2026 00:23:55 +0000",
-    "date_gmt": "2026-12-02T00:23:55.000Z",
-    "title": {
-      "rendered": "Bully Ray Expresses Confusion At WWE Survivor Series WarGames Ending"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/bully-ray-expresses-confusion-at-wwe-survivor-series-wargames-ending/l-intro-1796170897.jpg"
   }
 ]

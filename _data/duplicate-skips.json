@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/tna-now-confident-trey-miguel-will-make-destination-x-main-event-travel-nightmare/": {
-    "matchedFile": "20261115184926-تحديث-إيجابي-بشأن-مشاركة-تراي-ميجيل-في-عرض-tna-destination-x-بعد-اقتراب-استبعاده-من-الحدث-الرئيسي.md",
-    "reason": "الخبر الجديد يكرر نفس التحديث الإيجابي بشأن وصول تراي ميجيل الذي تم ذكره في الخبر رقم 2، ولا يقدم تطوراً جديداً جوهرياً يتجاوز ما تم نشره بالفعل.",
-    "at": "2026-11-15T20:24:38.908Z"
-  },
   "https://www.fightful.com/wrestling/indi-hartwell-says-she-cant-make-it-to-tna-destination-x-to-defend-her-knockouts-world-championship/": {
     "matchedFile": "20261115225633-إندي-هارتويل-تؤكد-غيابها-عن-عرض-tna-destination-x-وعدم-دفاعها-عن-بطولة-tna-العالمية-للسيدات.md",
     "reason": "الخبر الجديد يغطي نفس واقعة غياب إندي هارتويل عن عرض TNA Destination X وتصريحها بخصوص ذلك، وهو ما تم تغطيته بالفعل في الخبر المنشور.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261202205622-توني-خان-يؤكد-خطط-إقامة-فعاليات-لـ-roh-خلال-أيام-عرض-aew-revolution-2027.md",
     "reason": "الخبر الجديد يغطي نفس التوقعات والخطط المتعلقة بمشاركة اتحادات مستقلة (مثل GCW) في أسبوع عرض AEW Revolution، وهو ما تم ذكره بالفعل في الخبر رقم 0 حيث أكد توني خان مشاركة اتحادات دولية ومستقلة في ذلك الأسبوع.",
     "at": "2026-12-02T22:27:23.397Z"
+  },
+  "https://www.wrestlinginc.com/2334336/backstage-report-aew-revolution-sofi-stadium-announcement/": {
+    "matchedFile": "20261202203338-توني-خان-يؤكد-أن-أسعار-تذاكر-عرض-aew-revolution-في-ملعب-sofi-stadium-ستكون-في-متناول-الجميع.md",
+    "reason": "الخبر الجديد يعيد تكرار تفاصيل الإعلان عن عرض AEW Revolution في ملعب SoFi Stadium، وتفاصيل أسعار التذاكر، وخطط إقامة فعاليات مصاحبة، وهي معلومات تم تغطيتها بالكامل في الأخبار المنشورة مسبقاً.",
+    "at": "2026-12-02T22:46:38.889Z"
   }
 }
