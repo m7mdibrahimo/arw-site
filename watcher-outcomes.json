@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2333190/wwe-nxt-december-1-2026-3-things-hated-loved-opinion-review": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T05:18:19.493Z"
+ },
  "https://www.fightful.com/wrestling/will-ospreay-my-whole-reason-why-i-wanted-to-sign-with-aew-is-because-of-jon-moxley": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T14:47:08.507Z"
- },
- "https://www.ringsidenews.com/stone-cold-steve-austin-enjoys-no-longer-treated-celebrity": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T13:48:37.103Z"
  }
 }
