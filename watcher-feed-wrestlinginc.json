@@ -1,5 +1,15 @@
 [
   {
+    "id": 2206505504,
+    "link": "https://www.wrestlinginc.com/2334245/aew-talent-react-revolution-2027-sofi-stadium-los-angeles/",
+    "date": "Wed, 02 Dec 2026 21:22:55 +0000",
+    "date_gmt": "2026-12-02T21:22:55.000Z",
+    "title": {
+      "rendered": "AEW Talent React To Announcement Of Revolution 2027 Coming To SoFi Stadium"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-talent-react-to-announcement-of-revolution-2027-coming-to-sofi-stadium/l-intro-1796245736.jpg"
+  },
+  {
     "id": 4499799757,
     "link": "https://www.wrestlinginc.com/2334021/aew-revolution-2027-sofi-stadium-wwe-wrestlemania-weekend/",
     "date": "Wed, 02 Dec 2026 19:44:11 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Death Of Grandson Of AEW's Dustin Rhodes Currently Under Criminal Investigation"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/death-of-grandson-of-aews-dustin-rhodes-currently-under-criminal-investigation/l-intro-1796168714.jpg"
-  },
-  {
-    "id": 2259283279,
-    "link": "https://www.wrestlinginc.com/2333065/wwe-raw-viewership-ratings-report-november-23-2026/",
-    "date": "Tue, 01 Dec 2026 22:54:35 +0000",
-    "date_gmt": "2026-12-01T22:54:35.000Z",
-    "title": {
-      "rendered": "WWE Raw Viewership & Ratings Report, 11/23/2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-viewership-ratings-report-11232026/l-intro-1796165389.jpg"
   }
 ]

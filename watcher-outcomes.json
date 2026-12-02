@@ -14,6 +14,11 @@
   "retry": true,
   "at": "2026-12-02T21:32:46.499Z"
  },
+ "https://www.fightful.com/wrestling/hot-mulligan-pays-tribute-to-jermaine-haley-bronson-reed": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T21:24:15.664Z"
+ },
  "https://www.fightful.com/wrestling/tony-khan-says-pac-would-be-one-of-the-first-names-he-would-consider-for-the-aew-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
