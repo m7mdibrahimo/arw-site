@@ -10,39 +10,39 @@
   "at": "2026-12-02T13:29:39.515Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-says-wwe-superstars-lose-all-inhibition-and-just-have-fun-during-house-shows": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
   "retry": true,
-  "at": "2026-12-02T13:29:17.332Z"
+  "at": "2026-12-02T13:44:38.573Z"
  },
  "https://www.fightful.com/wrestling/wrestling-open-ri-prelude-results-11-30": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه London Lightning، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T13:28:56.163Z"
+  "at": "2026-12-02T13:44:21.193Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T13:24:42.422Z"
+  "at": "2026-12-02T13:43:44.957Z"
  },
  "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T13:24:41.868Z"
+  "at": "2026-12-02T13:43:44.450Z"
  },
  "https://www.fightful.com/wrestling/update-on-cody-rhodes-appearing-at-wwe-wrestlepalooza-john-cena-classic": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T13:24:41.682Z"
+  "at": "2026-12-02T13:43:44.278Z"
  },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T13:24:41.425Z"
+  "at": "2026-12-02T13:43:44.039Z"
  },
  "https://www.fightful.com/wrestling/aew-files-trademark-on-clotheslined-apparel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T13:24:27.066Z"
+  "at": "2026-12-02T13:33:04.668Z"
  },
  "https://www.ringsidenews.com/batista-says-donald-trump-wannabe-dictator-who-wants-look-tough": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
