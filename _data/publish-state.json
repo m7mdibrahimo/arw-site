@@ -1520,21 +1520,21 @@
   "bufferQuota": [
     {
       "window": "15m",
-      "remaining": 149,
-      "resetAt": 1796222014528,
-      "updatedAt": 1796221114528
+      "remaining": 148,
+      "resetAt": 1796222012121,
+      "updatedAt": 1796221122121
     },
     {
       "window": "24h",
-      "remaining": 579,
-      "resetAt": 1796245667528,
-      "updatedAt": 1796221114528
+      "remaining": 578,
+      "resetAt": 1796245664121,
+      "updatedAt": 1796221122121
     },
     {
       "window": "30d",
-      "remaining": 1508,
-      "resetAt": 1797432582528,
-      "updatedAt": 1796221114528
+      "remaining": 1507,
+      "resetAt": 1797432579121,
+      "updatedAt": 1796221122121
     }
   ],
   "videoCooldowns": {
