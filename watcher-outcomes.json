@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/dawn-marie-claims-wwe-women-risked-fired-dating-other-wrestlers": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-02T13:29:39.515Z"
+ },
  "https://www.fightful.com/wrestling/chelsea-green-says-wwe-superstars-lose-all-inhibition-and-just-have-fun-during-house-shows": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T18:01:47.470Z"
- },
- "https://www.fightful.com/wrestling/the-hardys-tna-contracts-are-set-to-expire-soon": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-25T17:44:17.521Z"
  }
 }
