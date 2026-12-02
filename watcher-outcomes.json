@@ -1,13 +1,8 @@
 {
- "https://www.ringsidenews.com/wwe-nxt-results-highlights-key-moments-december-1-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T00:35:01.216Z"
- },
  "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T00:30:56.794Z"
+  "at": "2026-12-02T00:49:59.802Z"
  },
  "https://www.fightful.com/wrestling/chaz-warrington-joins-wwe-radio-update-on-wrestling-open-rhode-island-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -79,15 +74,15 @@
   "retry": true,
   "at": "2026-12-02T00:35:11.994Z"
  },
+ "https://www.ringsidenews.com/wwe-nxt-results-highlights-key-moments-december-1-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T00:35:01.216Z"
+ },
  "https://www.fightful.com/wrestling/iyo-sky-says-she-is-totally-fine-after-being-busted-open-on-mondays-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-02T00:32:34.980Z"
- },
- "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T00:21:53.792Z"
  },
  "https://www.fightful.com/wrestling/stardom-results-11-29-26-momo-watanabe-saya-kamitani-win-2026-goddesses-of-stardom-tag-league": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
