@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/odyssey-jones-defamation-lawsuit-jeopardy-judge-threatens-dismissal": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T15:18:45.715Z"
+ },
  "https://www.ringsidenews.com/wwe-nxt-viewership-sees-slight-drop-november-24-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
@@ -1998,10 +2003,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-25T21:27:28.475Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-11-20-draws-1-2-million-viewers": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-25T21:05:11.834Z"
  }
 }
