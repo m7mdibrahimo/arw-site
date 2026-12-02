@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-viewership-sees-slight-drop-november-24-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
+  "retry": false,
+  "at": "2026-12-02T15:08:30.521Z"
+ },
  "https://www.wrestlinginc.com/2333202/bloodline-946-madison-square-garden-wwe-holiday-live-tour": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-25T21:05:11.834Z"
- },
- "https://www.ringsidenews.com/jacy-jayne-addresses-calls-her-leave-fatal-influence": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T21:03:14.310Z"
  }
 }
