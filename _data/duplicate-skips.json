@@ -1,14 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/sherilyn-guerrero-pays-tribute-to-father-eddie-guerrero-in-in-ring-debut/": {
-    "matchedFile": "20261115072618-شيريلين-غيريرو-ابنة-إيدي-غيريرو-تخوض-أول-نزال-في-مسيرتها-داخل-الحلبة-في-عرض-reality-of-wrestling-fall-fury.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث وهو أول نزال لشيريلين غيريرو في اتحاد Reality of Wrestling وتكريمها لوالدها إيدي غيريرو، وهو نفس الخبر المنشور مسبقاً بنفس التفاصيل الأساسية للنزال.",
-    "at": "2026-11-15T04:59:11.581Z"
-  },
-  "https://www.fightful.com/wrestling/cm-punk-says-he-isnt-retiring-soon-youre-stuck-with-me-for-at-least-five-more-years/": {
-    "matchedFile": "20261115074321-سي-ام-بانك-ينفي-شائعات-الاعتزال-ويؤكد-استمراره-في-حلبات-المصارعة-لخمس-سنوات-أخرى.md",
-    "reason": "الخبر الجديد يعالج نفس الحدث والتصريحات التي أدلى بها سي ام بانك عقب عرض NXT في ديترويت بشأن نفيه لشائعات اعتزاله، وهو مطابق تماماً للخبر المنشور من حيث الواقعة والتصريحات.",
-    "at": "2026-11-15T05:22:44.160Z"
-  },
   "https://www.wrestlinginc.com/2317070/aew-full-gear-2026-the-cut-anarchy-in-the-arena-death-riders-conglomeration/": {
     "matchedFile": "20261115074010-استخدام-أغنية-party-up-للفنان-الراحل-dmx-في-نزال-anarchy-in-the-arena-في-عرض-aew-full-gear-2026.md",
     "reason": "الخبر الجديد يغطي نفس نزال Anarchy in the Arena في عرض AEW Full Gear 2026 ونتيجته، وهي تفاصيل تم تغطيتها بالفعل في الخبر المنشور.",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261202041940-الإعلان-عن-أول-نزال-طاولات-بإقصاء-خماسي-في-تاريخ-عرض-wwe-nxt-tlc.md",
     "reason": "الخبر الجديد يكرر نفس تفاصيل الإعلان عن نزال الطاولات الخماسي على بطولة أمريكا الشمالية للسيدات في عرض NXT TLC وتدخل زاريا واللاتي نافسن عليه والمذكورة بالتفصيل في الخبر المنشور رقم 0",
     "at": "2026-12-02T02:01:08.002Z"
+  },
+  "https://www.wrestlinginc.com/2333163/vanity-project-thrown-triple-threat-tlc-match-wwe-nxt-tag-titles/": {
+    "matchedFile": "20261202050538-إقرار-نزال-ثلاثي-بالسلاسل-على-بطولة-nxt-للفرق-في-عرض-nxt-tlc.md",
+    "reason": "الخبر الجديد يغطي نفس الإعلان عن نزال بطولة NXT للفرق في عرض TLC، ولا يقدم تطوراً جديداً أو تفاصيل إضافية جوهرية تخرجه عن كونه تكراراً لنفس الحدث.",
+    "at": "2026-12-02T03:02:23.227Z"
+  },
+  "https://www.wrestlinginc.com/2333168/thea-hail-set-face-chantel-monroe-wwe-nxt-tlc/": {
+    "matchedFile": "20261202054307-إضافة-نزال-ثيا-هيل-ضد-شانتل-مونرو-إلى-عرض-nxt-tlc.md",
+    "reason": "الخبر الجديد يغطي نفس الإعلان عن نزال ثيا هيل وشانتل مونرو في عرض NXT TLC، ولا يقدم تطوراً جديداً أو تفاصيل إضافية جوهرية لم تكن موجودة في الخبر المنشور مسبقاً.",
+    "at": "2026-12-02T03:02:24.164Z"
   }
 }
