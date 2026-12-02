@@ -1,5 +1,15 @@
 [
   {
+    "id": 1227265550,
+    "link": "https://www.wrestlinginc.com/2333158/wwe-nxt-na-womens-title-defended-5-way-tables-elimination-match/",
+    "date": "Wed, 02 Dec 2026 01:44:32 +0000",
+    "date_gmt": "2026-12-02T01:44:32.000Z",
+    "title": {
+      "rendered": "WWE NXT NA Women's Title To Be Defended In 5-Way Elimination Tables Match"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-na-womens-title-to-be-defended-in-5-way-elimination-tables-match/l-intro-1796175773.jpg"
+  },
+  {
     "id": 1143364387,
     "link": "https://www.wrestlinginc.com/2333119/wwe-survivor-series-wargames-2026-bully-ray-expresses-confusion-ending/",
     "date": "Wed, 02 Dec 2026 00:23:55 +0000",
@@ -188,15 +198,5 @@
       "rendered": "946 Destroy Roman Reigns In Massive Beatdown To Close WWE Raw"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/946-destroy-roman-reigns-in-massive-beatdown-to-close-wwe-raw/l-intro-1796097959.jpg"
-  },
-  {
-    "id": 1912010502,
-    "link": "https://www.wrestlinginc.com/2331821/wwe-raw-iyo-sky-sol-ruca-womens-intercontinental-title/",
-    "date": "Tue, 01 Dec 2026 03:04:37 +0000",
-    "date_gmt": "2026-12-01T03:04:37.000Z",
-    "title": {
-      "rendered": "IYO SKY Defeats Sol Ruca, Retains WWE Women's Intercontinental Title On Raw"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/iyo-sky-defeats-sol-ruca-retains-wwe-womens-intercontinental-title-on-raw/l-intro-1796094205.jpg"
   }
 ]
