@@ -1,13 +1,13 @@
 {
- "https://www.ringsidenews.com/aew-dynamite-preview-december-2-2026-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-02T13:00:14.345Z"
- },
- "https://www.ringsidenews.com/rvd-says-pointing-fingers-bronson-reeds-death-wont-make-things-better": {
+ "https://www.ringsidenews.com/batista-admits-his-tough-guy-ego-led-fights-lot-days-jail": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T12:57:21.693Z"
+  "at": "2026-12-02T13:10:26.290Z"
+ },
+ "https://www.ringsidenews.com/aew-dynamite-preview-december-2-2026-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-02T13:08:18.893Z"
  },
  "https://www.fightful.com/wrestling/wrestling-open-ri-prelude-results-11-30": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -38,6 +38,11 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T12:58:59.727Z"
+ },
+ "https://www.ringsidenews.com/rvd-says-pointing-fingers-bronson-reeds-death-wont-make-things-better": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T12:57:21.693Z"
  },
  "https://www.ringsidenews.com/thea-hail-reveals-boyfriend-harlem-lewis-offered-shave-his-head-during-alopecia-battle": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T16:57:06.490Z"
- },
- "https://www.wrestlinginc.com/2328169/wwe-trick-williams-gunther-comments-controversial-dark-match-victory": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T16:37:52.953Z"
  }
 }
