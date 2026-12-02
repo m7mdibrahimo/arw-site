@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/dustin-rhodes-taking-time-away-aew-grandsons-death": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T14:26:08.875Z"
+ },
+ "https://www.ringsidenews.com/paige-collett-links-daddy-long-neck-jcw-tapings": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T14:18:14.663Z"
+ },
  "https://www.fightful.com/wrestling/chelsea-green-says-without-matt-cardona-she-probably-would-have-skimmed-past-her-wwe-womens-title-win": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -33,11 +43,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-02T14:15:15.618Z"
- },
- "https://www.ringsidenews.com/paige-collett-links-daddy-long-neck-jcw-tapings": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T14:18:14.663Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-says-wwe-superstars-lose-all-inhibition-and-just-have-fun-during-house-shows": {
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-25T19:49:33.303Z"
- },
- "https://www.fightful.com/wrestling/ilja-dragunov-i-feel-like-fighting-brings-out-your-true-face": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T19:44:24.667Z"
  }
 }
