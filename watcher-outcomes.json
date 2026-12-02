@@ -5,74 +5,74 @@
   "at": "2026-12-02T21:43:31.240Z"
  },
  "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Intercontinental Championship",
   "retry": true,
-  "at": "2026-12-02T21:34:32.937Z"
+  "at": "2026-12-02T21:46:27.572Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-11-25-viewership-drops-against-nfl-game-ranks-second-on-cable": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-02T21:33:50.015Z"
+  "at": "2026-12-02T21:45:38.390Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-talks-training-in-the-hart-dungeon-its-dogs-in-there-man": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يبحثان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-02T21:32:46.499Z"
+  "at": "2026-12-02T21:44:57.572Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-pac-would-be-one-of-the-first-names-he-would-consider-for-the-aew-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T21:32:27.586Z"
+  "at": "2026-12-02T21:44:37.807Z"
  },
  "https://www.fightful.com/wrestling/team-mexico-celebration-added-to-12-5-aaa-on-fox": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T21:32:27.378Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T21:44:37.584Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-confirms-roh-will-be-part-of-aew-revolution-weekend": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T21:32:09.660Z"
+  "at": "2026-12-02T21:44:15.596Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-says-his-wwe-id-release-isnt-a-loss-at-all-this-is-a-new-chapter": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T21:32:09.532Z"
+  "at": "2026-12-02T21:44:15.442Z"
  },
  "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T21:31:53.412Z"
+  "at": "2026-12-02T21:43:05.130Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-11-30-2026-sky-team-vs-galeon-fantasma-volador-jr-vs-black-tiger-more": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T21:31:53.237Z"
+  "at": "2026-12-02T21:43:04.943Z"
  },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T21:30:49.228Z"
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-02T21:42:02.958Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-11-24-viewership-drops-remains-over-600000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
-  "at": "2026-12-02T21:29:53.529Z"
+  "at": "2026-12-02T21:41:46.097Z"
  },
  "https://www.fightful.com/wrestling/stephen-petitpas-passes-away": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T21:29:53.311Z"
+  "at": "2026-12-02T21:41:45.843Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-on-her-lucha-underground-match-with-penta-if-you-watch-it-back-he-wrestled-a-broomstick-and-i-was-the-broomstick": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T21:29:53.146Z"
+  "at": "2026-12-02T21:41:45.653Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-talks-wwe-shop-selling-her-hats-says-she-will-be-debuting-a-holiday-themed-hat-on-fridays-smackdown": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-12-02T21:29:18.846Z"
+  "at": "2026-12-02T21:38:17.858Z"
  },
  "https://www.fightful.com/wrestling/hot-mulligan-pays-tribute-to-jermaine-haley-bronson-reed": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
