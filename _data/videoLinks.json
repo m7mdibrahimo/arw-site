@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-01T16:45:53.800Z",
+ "checkedAt": "2026-12-02T14:26:23.743Z",
  "links": {
   "https://ok.ru/videoembed/17533505243744": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-05-10-2026/",
@@ -12892,70 +12892,107 @@
   "https://fembed.co/embed/j_bNxRkUt-HG3": {
    "page": "https://arab-wrestling.com/shows/progress-chapter-200-vendetta-4-29-11-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z",
-   "lastOk": "2026-12-01T16:45:53.800Z"
+   "checked": "2026-12-02T14:26:23.743Z",
+   "lastOk": "2026-12-02T14:26:23.743Z"
   },
   "https://vidmoly.org/embed-nqu8ky08lfmi.html": {
    "page": "https://arab-wrestling.com/shows/progress-chapter-200-vendetta-4-29-11-2026/",
    "status": "ok",
-   "reason": "the video plays",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z",
-   "lastOk": "2026-12-01T16:45:53.800Z"
+   "checked": "2026-12-02T14:26:23.743Z",
+   "lastOk": "2026-12-02T14:26:23.743Z"
   },
   "https://vidtube.one/embed-17yz6ai6dhaa.html": {
    "page": "https://arab-wrestling.com/shows/progress-chapter-200-vendetta-4-29-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z"
+   "checked": "2026-12-02T14:26:23.743Z"
   },
   "https://ok.ru/videoembed/18360419551840": {
    "page": "https://arab-wrestling.com/shows/progress-chapter-200-vendetta-4-29-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z"
+   "checked": "2026-12-02T14:26:23.743Z"
   },
   "https://vidtube.one/embed-6rfl1mwwrzxt.html": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-30-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z"
+   "checked": "2026-12-02T14:26:23.743Z"
   },
   "https://vidmoly.org/embed-huc6umsovsgu.html": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-30-11-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z",
-   "lastOk": "2026-12-01T16:45:53.800Z"
+   "checked": "2026-12-02T14:26:23.743Z",
+   "lastOk": "2026-12-02T14:26:23.743Z"
   },
   "https://hgcloud.to/e/ca5ekesqqblo": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-30-11-2026/",
-   "status": "unknown",
-   "reason": "StreamHG's first source failed and its fallback hadn't come yet ([helpers/jwplayer/api/core-shim]: JW Player Error 232011)",
+   "status": "ok",
+   "reason": "the video plays (after the player's first source failed)",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z",
-   "lastOk": "2026-12-01T11:23:02.465Z"
+   "checked": "2026-12-02T14:26:23.743Z",
+   "lastOk": "2026-12-02T14:26:23.743Z"
   },
   "https://ok.ru/videoembed/18368279349856": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-30-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z"
+   "checked": "2026-12-02T14:26:23.743Z"
   },
   "https://fembed.co/embed/Mh-btGd1A_9pY": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-30-11-2026/",
    "status": "ok",
+   "reason": "the video plays",
+   "strikes": 0,
+   "checked": "2026-12-02T14:26:23.743Z",
+   "lastOk": "2026-12-02T14:26:23.743Z"
+  },
+  "https://vidtube.one/embed-qa65mqylg0va.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-01-12-2026/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-02T14:26:23.743Z"
+  },
+  "https://vidmoly.org/embed-0kk0i3wrk7c9.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-01-12-2026/",
+   "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-01T16:45:53.800Z",
-   "lastOk": "2026-12-01T16:45:53.800Z"
+   "checked": "2026-12-02T14:26:23.743Z",
+   "lastOk": "2026-12-02T14:26:23.743Z"
+  },
+  "https://ok.ru/videoembed/18383346797152": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-01-12-2026/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-02T14:26:23.743Z"
+  },
+  "https://fembed.co/embed/Jq8_Rzr-uBYJ0": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-01-12-2026/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-02T14:26:23.743Z",
+   "lastOk": "2026-12-02T14:26:23.743Z"
+  },
+  "https://hgcloud.to/e/m67g3jdlye62": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-01-12-2026/",
+   "status": "unknown",
+   "reason": "StreamHG's first source failed and its fallback hadn't come yet ([helpers/jwplayer/api/core-shim]: JW Player Error 232011)",
+   "strikes": 0,
+   "checked": "2026-12-02T14:26:23.743Z"
   }
  },
  "broken": [
