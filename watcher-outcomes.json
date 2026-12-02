@@ -12,82 +12,87 @@
  "https://www.fightful.com/wrestling/noam-dar-thought-about-retiring-after-2025-injury": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-02T22:54:30.118Z"
+  "at": "2026-12-02T23:00:03.169Z"
+ },
+ "https://www.fightful.com/wrestling/noam-dar-thought-about-retiring-after-2025-injury": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T23:00:02.423Z"
  },
  "https://www.fightful.com/wrestling/gcw-collective-expected-to-take-place-during-aew-revolution-week": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T22:53:51.301Z"
+  "at": "2026-12-02T23:00:01.874Z"
  },
  "https://www.fightful.com/wrestling/john-cena-says-he-asked-wwe-for-special-ticket-pricing-for-john-cena-classic": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T22:53:51.183Z"
+  "at": "2026-12-02T23:00:01.752Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-aew-revolution-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T22:53:05.849Z"
+  "at": "2026-12-02T23:00:01.161Z"
  },
  "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Intercontinental Championship",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T22:53:05.701Z"
+  "at": "2026-12-02T23:00:01.001Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-11-25-viewership-drops-against-nfl-game-ranks-second-on-cable": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T22:52:53.048Z"
+  "at": "2026-12-02T23:00:00.369Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-talks-training-in-the-hart-dungeon-its-dogs-in-there-man": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T22:51:47.345Z"
+  "at": "2026-12-02T22:59:38.981Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-pac-would-be-one-of-the-first-names-he-would-consider-for-the-aew-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T22:51:26.409Z"
+  "at": "2026-12-02T22:59:17.602Z"
  },
  "https://www.fightful.com/wrestling/team-mexico-celebration-added-to-12-5-aaa-on-fox": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T22:51:26.225Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T22:59:17.399Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-confirms-roh-will-be-part-of-aew-revolution-weekend": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T22:50:47.943Z"
+  "at": "2026-12-02T22:58:19.705Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-says-his-wwe-id-release-isnt-a-loss-at-all-this-is-a-new-chapter": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T22:50:47.822Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T22:58:19.582Z"
  },
  "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T22:50:04.928Z"
+  "at": "2026-12-02T22:58:06.425Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-11-30-2026-sky-team-vs-galeon-fantasma-volador-jr-vs-black-tiger-more": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Pequeño Pierroth، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Pequeño Pierroth، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الرابعة: نزال فرق — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
-  "at": "2026-12-02T22:50:04.779Z"
+  "at": "2026-12-02T22:58:06.259Z"
  },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T22:49:52.016Z"
+  "at": "2026-12-02T22:57:39.849Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-11-24-viewership-drops-remains-over-600000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
-  "at": "2026-12-02T22:49:28.820Z"
+  "at": "2026-12-02T22:57:16.534Z"
  },
  "https://www.fightful.com/wrestling/stephen-petitpas-passes-away": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T22:49:28.615Z"
+  "at": "2026-12-02T22:57:16.321Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-on-her-lucha-underground-match-with-penta-if-you-watch-it-back-he-wrestled-a-broomstick-and-i-was-the-broomstick": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-26T14:38:30.934Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-claims-she-gets-grilled-her-family-why-shes-still-single": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-26T14:30:16.250Z"
  }
 }
