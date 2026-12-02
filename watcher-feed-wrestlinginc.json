@@ -1,5 +1,15 @@
 [
   {
+    "id": 4499799757,
+    "link": "https://www.wrestlinginc.com/2334021/aew-revolution-2027-sofi-stadium-wwe-wrestlemania-weekend/",
+    "date": "Wed, 02 Dec 2026 19:44:11 +0000",
+    "date_gmt": "2026-12-02T19:44:11.000Z",
+    "title": {
+      "rendered": "AEW Announces Revolution 2027 As Stadium Show On Presumed WWE WrestleMania Weekend"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-announces-revolution-2027-as-stadium-show-on-presumed-wwe-wrestlemania-weekend/l-intro-1796240429.jpg"
+  },
+  {
     "id": 1295191621,
     "link": "https://www.wrestlinginc.com/2333817/australia-providing-consular-assistance-family-late-wwe-star-bronson-reed/",
     "date": "Wed, 02 Dec 2026 18:11:08 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE Raw Viewership & Ratings Report, 11/23/2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-viewership-ratings-report-11232026/l-intro-1796165389.jpg"
-  },
-  {
-    "id": 4457629847,
-    "link": "https://www.wrestlinginc.com/2333029/bronson-reed-autopsy-status-wwe-crown-jewel-injury/",
-    "date": "Tue, 01 Dec 2026 22:18:24 +0000",
-    "date_gmt": "2026-12-01T22:18:24.000Z",
-    "title": {
-      "rendered": "Backstage Update On Bronson Reed's Autopsy Status, WWE Crown Jewel Injury Details"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-bronson-reeds-autopsy-status-wwe-crown-jewel-injury-details/l-intro-1796163439.jpg"
   }
 ]
