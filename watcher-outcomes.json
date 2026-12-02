@@ -1,13 +1,18 @@
 {
+ "https://www.ringsidenews.com/batista-says-donald-trump-wannabe-dictator-who-wants-look-tough": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T13:14:23.875Z"
+ },
+ "https://www.ringsidenews.com/aew-dynamite-preview-december-2-2026-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-02T13:13:21.558Z"
+ },
  "https://www.ringsidenews.com/batista-admits-his-tough-guy-ego-led-fights-lot-days-jail": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T13:10:26.290Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-preview-december-2-2026-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-02T13:08:18.893Z"
  },
  "https://www.fightful.com/wrestling/wrestling-open-ri-prelude-results-11-30": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Intercontinental Championship",
   "retry": true,
   "at": "2026-11-25T17:00:22.991Z"
- },
- "https://www.ringsidenews.com/wwe-fined-cm-punk-using-piledriver-john-cena": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T16:57:06.490Z"
  }
 }
