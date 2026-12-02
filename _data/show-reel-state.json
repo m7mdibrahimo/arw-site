@@ -6114,15 +6114,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سماك داون 27.11.2026 (تعليق عربي)",
-    "lastAttempt": 1796204068359,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796204873883,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261128151013-roh-on-honorclub-27-11-2026": {
     "publishedAt": 1795872237062,
