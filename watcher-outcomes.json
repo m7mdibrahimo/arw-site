@@ -1,8 +1,13 @@
 {
- "https://www.ringsidenews.com/john-cena-personally-asked-wwe-special-ticket-pricing-john-cena-classic": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-02T21:54:49.317Z"
+ "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T22:06:42.517Z"
+ },
+ "https://www.wrestlinginc.com/2334245/aew-talent-react-revolution-2027-sofi-stadium-los-angeles": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-02T22:06:42.396Z"
  },
  "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -39,11 +44,6 @@
   "retry": true,
   "at": "2026-12-02T21:56:49.006Z"
  },
- "https://www.wrestlinginc.com/2334245/aew-talent-react-revolution-2027-sofi-stadium-los-angeles": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-02T21:43:31.240Z"
- },
  "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -53,6 +53,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T21:56:18.977Z"
+ },
+ "https://www.ringsidenews.com/john-cena-personally-asked-wwe-special-ticket-pricing-john-cena-classic": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-02T21:54:49.317Z"
  },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -78,11 +83,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T21:49:47.894Z"
- },
- "https://www.wrestlinginc.com/2334245/aew-talent-react-revolution-2027-sofi-stadium-los-angeles": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-02T21:43:31.240Z"
  },
  "https://www.fightful.com/wrestling/hot-mulligan-pays-tribute-to-jermaine-haley-bronson-reed": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1998,10 +1998,5 @@
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
   "at": "2026-11-26T10:56:53.912Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-was-worried-team-usa-vs-team-mexico-would-be-a-minefield-for-getting-canceled": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-11-26T10:34:48.802Z"
  }
 }
