@@ -1,23 +1,8 @@
 {
- "https://www.ringsidenews.com/wwe-nxt-results-highlights-key-moments-december-1-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T00:54:51.275Z"
- },
- "https://www.fightful.com/wrestling/chaz-warrington-joins-wwe-radio-update-on-wrestling-open-rhode-island-more-fight-size": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T00:50:55.029Z"
- },
  "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T00:49:59.802Z"
- },
- "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T01:03:23.960Z"
+  "at": "2026-12-02T01:10:19.599Z"
  },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -74,10 +59,20 @@
   "retry": true,
   "at": "2026-12-02T00:55:12.344Z"
  },
+ "https://www.ringsidenews.com/wwe-nxt-results-highlights-key-moments-december-1-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T00:54:51.275Z"
+ },
  "https://www.fightful.com/wrestling/shane-taylor-wants-to-challenge-bandido-for-roh-world-title-in-2027-maybe-he-continues-to-duck-me": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T00:54:18.980Z"
+ },
+ "https://www.fightful.com/wrestling/chaz-warrington-joins-wwe-radio-update-on-wrestling-open-rhode-island-more-fight-size": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T00:50:55.029Z"
  },
  "https://www.fightful.com/wrestling/zayda-steel-says-she-told-nattie-that-if-she-could-shed-train-with-her-every-week": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
