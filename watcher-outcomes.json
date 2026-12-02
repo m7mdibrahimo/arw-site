@@ -7,70 +7,80 @@
  "https://www.fightful.com/wrestling/chaz-warrington-joins-wwe-radio-update-on-wrestling-open-rhode-island-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T00:40:52.577Z"
+  "at": "2026-12-02T00:50:55.029Z"
  },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T00:40:24.667Z"
+  "at": "2026-12-02T00:48:59.248Z"
  },
  "https://www.fightful.com/wrestling/aew-files-trademark-on-clotheslined-apparel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T00:39:44.920Z"
+  "at": "2026-12-02T00:48:36.284Z"
  },
  "https://www.fightful.com/wrestling/asuka-opens-up-about-hiatus-from-wwe-hopes-everyone-is-looking-forward-her-in-ring-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T00:38:45.102Z"
+  "at": "2026-12-02T00:48:18.846Z"
  },
  "https://www.fightful.com/wrestling/report-wwe-signs-tatankas-son-joseph-chavis": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T00:38:45.039Z"
+  "at": "2026-12-02T00:48:18.760Z"
  },
  "https://www.fightful.com/wrestling/talent-communicated-to-wwe-that-bronson-reed-family-should-be-taken-care-of": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T00:38:44.911Z"
+  "at": "2026-12-02T00:48:18.597Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-11-23-scores-2-2-million-global-views-on-netflix": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T00:38:44.782Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T00:48:18.432Z"
  },
  "https://www.fightful.com/wrestling/mickie-james-says-shes-not-retired-from-in-ring-competition": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T00:38:22.859Z"
+  "at": "2026-12-02T00:47:07.464Z"
  },
  "https://www.fightful.com/wrestling/full-field-announced-for-triple-threat-revolver-on-12-3-tna-impact": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T00:38:22.757Z"
+  "at": "2026-12-02T00:47:07.327Z"
  },
  "https://www.fightful.com/wrestling/shawn-michaels-admits-he-still-struggles-with-insecurity-in-the-creative-room-im-always-on-a-constant-journey": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T00:37:34.639Z"
+  "at": "2026-12-02T00:46:19.300Z"
+ },
+ "https://www.fightful.com/wrestling/wrestling-management-sim-wrestleverse-2-to-be-released-in-2027": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-02T00:45:18.645Z"
+ },
+ "https://www.fightful.com/wrestling/zayda-steel-wants-to-have-more-in-ring-promos-in-ring-of-honor-if-she-becomes-roh-womens-television-champion": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts Television Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts TV Championship",
+  "retry": true,
+  "at": "2026-12-02T00:44:20.545Z"
+ },
+ "https://www.fightful.com/wrestling/shane-taylor-wants-to-challenge-bandido-for-roh-world-title-in-2027-maybe-he-continues-to-duck-me": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T00:43:45.356Z"
+ },
+ "https://www.fightful.com/wrestling/iyo-sky-says-she-is-totally-fine-after-being-busted-open-on-mondays-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T00:43:22.266Z"
  },
  "https://www.fightful.com/wrestling/zayda-steel-says-she-told-nattie-that-if-she-could-shed-train-with-her-every-week": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T00:37:34.525Z"
  },
- "https://www.fightful.com/wrestling/wrestling-management-sim-wrestleverse-2-to-be-released-in-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T00:36:26.088Z"
- },
- "https://www.fightful.com/wrestling/zayda-steel-wants-to-have-more-in-ring-promos-in-ring-of-honor-if-she-becomes-roh-womens-television-champion": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T00:35:31.486Z"
- },
- "https://www.fightful.com/wrestling/shane-taylor-wants-to-challenge-bandido-for-roh-world-title-in-2027-maybe-he-continues-to-duck-me": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.ringsidenews.com/wwe-nxt-results-highlights-key-moments-december-1-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T00:35:11.994Z"
  },
