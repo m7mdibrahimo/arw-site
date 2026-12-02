@@ -6134,7 +6134,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261129064001-njpw-world-tag-league-night-5-28-11-2026": {
     "publishedAt": 1795928297126,
@@ -6157,7 +6158,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سرفايفر سيريس 28.11.2026 مترجم",
-    "lastAttempt": 1796213624324,
+    "lastAttempt": 1796214470735,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
