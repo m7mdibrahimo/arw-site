@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2333202/bloodline-946-madison-square-garden-wwe-holiday-live-tour": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-02T15:24:29.254Z"
+ },
  "https://www.ringsidenews.com/odyssey-jones-defamation-lawsuit-jeopardy-judge-threatens-dismissal": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
