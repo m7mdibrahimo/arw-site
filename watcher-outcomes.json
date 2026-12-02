@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2333202/bloodline-946-madison-square-garden-wwe-holiday-live-tour": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T15:05:18.225Z"
+ },
  "https://www.fightful.com/wrestling/chelsea-green-says-people-pushed-for-iyo-sky-to-also-fall-from-ladder-with-her-for-money-in-the-bank-2024-spot": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Paul Heyman",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T21:03:14.310Z"
- },
- "https://www.fightful.com/wrestling/kendal-grey-wren-sinclair-invited-to-wwe-john-cena-classic": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-25T20:58:20.178Z"
  }
 }
