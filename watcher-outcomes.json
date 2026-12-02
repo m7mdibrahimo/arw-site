@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2334245/aew-talent-react-revolution-2027-sofi-stadium-los-angeles": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-02T21:43:31.240Z"
+ },
  "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -13,11 +18,6 @@
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يبحثان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
   "at": "2026-12-02T21:32:46.499Z"
- },
- "https://www.fightful.com/wrestling/hot-mulligan-pays-tribute-to-jermaine-haley-bronson-reed": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T21:24:15.664Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-pac-would-be-one-of-the-first-names-he-would-consider-for-the-aew-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1998,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-26T10:07:37.139Z"
- },
- "https://www.fightful.com/wrestling/carmelo-anthony-says-john-cena-gifted-him-wwe-us-title-in-2005": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-26T10:02:06.983Z"
  }
 }
