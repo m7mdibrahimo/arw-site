@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2333190/wwe-nxt-december-1-2026-3-things-hated-loved-opinion-review": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T09:16:48.372Z"
+ },
  "https://www.fightful.com/wrestling/nwa-powerrr-results-11-28": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -58,11 +63,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T08:42:55.543Z"
- },
- "https://www.wrestlinginc.com/2333190/wwe-nxt-december-1-2026-3-things-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-02T08:36:32.830Z"
  },
  "https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-1-2026-neon-vs-niebla-roja-barbaro-cavernario-mascara-dorada-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
