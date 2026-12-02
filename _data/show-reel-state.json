@@ -6159,15 +6159,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سرفايفر سيريس 28.11.2026 مترجم",
-    "lastAttempt": 1796221574928,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796222459129,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261129171622-lucha-libre-aaa-28-11-2026": {
     "publishedAt": 1795965794671,
@@ -6284,9 +6281,9 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ان اكس تي 01.12.2026 مترجم",
-    "lastAttempt": 1796221616115,
+    "lastAttempt": 1796222507791,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_reel": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
