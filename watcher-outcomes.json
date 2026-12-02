@@ -2,12 +2,7 @@
  "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
   "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يناقشان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-02T18:32:19.627Z"
- },
- "https://www.ringsidenews.com/tony-khan-explains-how-aew-secures-expensive-licensed-music": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T18:10:25.948Z"
+  "at": "2026-12-02T18:40:50.458Z"
  },
  "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -39,11 +34,6 @@
   "retry": true,
   "at": "2026-12-02T18:26:11.468Z"
  },
- "https://www.ringsidenews.com/tony-khan-claims-he-big-creative-plans-aew-revolution-2027": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T18:04:47.244Z"
- },
  "https://www.fightful.com/wrestling/chelsea-green-talks-wwe-shop-selling-her-hats-says-she-will-be-debuting-a-holiday-themed-hat-on-fridays-smackdown": {
   "reason": "المراجعة رفضته: علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها",
   "retry": true,
@@ -58,6 +48,11 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T18:13:29.498Z"
+ },
+ "https://www.ringsidenews.com/tony-khan-explains-how-aew-secures-expensive-licensed-music": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T18:10:25.948Z"
  },
  "https://www.ringsidenews.com/tony-khan-claims-he-big-creative-plans-aew-revolution-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
