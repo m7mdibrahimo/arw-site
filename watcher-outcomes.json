@@ -1,13 +1,13 @@
 {
+ "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
+  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يناقشان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-02T16:06:52.265Z"
+ },
  "https://www.ringsidenews.com/aew-dynamite-viewership-sees-drop-november-25-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T16:01:16.930Z"
- },
- "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
-  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يناقشان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-02T15:55:55.168Z"
  },
  "https://www.ringsidenews.com/robert-stone-explains-why-december-1-nxt-went-off-air-before-main-event-finished": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Katsuyori Shibata",
