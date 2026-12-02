@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2333190/wwe-nxt-december-1-2026-3-things-hated-loved-opinion-review": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T06:37:29.525Z"
+ },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-1-2026-grayson-waller-daga-zilla-fatu-saquon-shugars-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -73,11 +78,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T06:32:25.720Z"
- },
- "https://www.wrestlinginc.com/2333190/wwe-nxt-december-1-2026-3-things-hated-loved-opinion-review": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T06:16:55.197Z"
  },
  "https://www.fightful.com/wrestling/mickie-james-says-shes-not-retired-from-in-ring-competition": {
   "reason": "مكرر مع خبر نزل قبل كده",
