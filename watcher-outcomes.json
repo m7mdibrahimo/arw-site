@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-dynamite-preview-december-2-2026-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-02T13:00:14.345Z"
+ },
  "https://www.ringsidenews.com/rvd-says-pointing-fingers-bronson-reeds-death-wont-make-things-better": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T16:37:52.953Z"
- },
- "https://www.ringsidenews.com/pro-wrestling-legend-genichiro-tenryu-hospitalized-amid-health-concerns": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-25T16:13:20.418Z"
  }
 }
