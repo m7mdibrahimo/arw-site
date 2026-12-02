@@ -1,4 +1,64 @@
 {
+ "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T03:02:03.555Z"
+ },
+ "https://www.fightful.com/wrestling/update-on-cody-rhodes-appearing-at-wwe-wrestlepalooza-john-cena-classic": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T03:00:55.438Z"
+ },
+ "https://www.fightful.com/wrestling/chaz-warrington-joins-wwe-radio-update-on-wrestling-open-rhode-island-more-fight-size": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T03:00:55.242Z"
+ },
+ "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T02:59:54.077Z"
+ },
+ "https://www.fightful.com/wrestling/aew-files-trademark-on-clotheslined-apparel": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T02:58:55.354Z"
+ },
+ "https://www.fightful.com/wrestling/asuka-opens-up-about-hiatus-from-wwe-hopes-everyone-is-looking-forward-her-in-ring-return": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T02:58:00.323Z"
+ },
+ "https://www.fightful.com/wrestling/report-wwe-signs-tatankas-son-joseph-chavis": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T02:58:00.246Z"
+ },
+ "https://www.fightful.com/wrestling/talent-communicated-to-wwe-that-bronson-reed-family-should-be-taken-care-of": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T02:58:00.086Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-11-23-scores-2-2-million-global-views-on-netflix": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T02:57:59.921Z"
+ },
+ "https://www.fightful.com/wrestling/mickie-james-says-shes-not-retired-from-in-ring-competition": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T02:57:39.634Z"
+ },
+ "https://www.fightful.com/wrestling/full-field-announced-for-triple-threat-revolver-on-12-3-tna-impact": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T02:57:39.499Z"
+ },
+ "https://www.fightful.com/wrestling/shawn-michaels-admits-he-still-struggles-with-insecurity-in-the-creative-room-im-always-on-a-constant-journey": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T02:57:10.897Z"
+ },
  "https://www.wrestlinginc.com/2333163/vanity-project-thrown-triple-threat-tlc-match-wwe-nxt-tag-titles": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
