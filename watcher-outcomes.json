@@ -17,32 +17,37 @@
  "https://www.fightful.com/wrestling/stephen-petitpas-passes-away": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T15:00:00.463Z"
+  "at": "2026-12-02T15:12:59.097Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-on-her-lucha-underground-match-with-penta-if-you-watch-it-back-he-wrestled-a-broomstick-and-i-was-the-broomstick": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T15:00:00.267Z"
+  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-02T15:12:58.935Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-talks-wwe-shop-selling-her-hats-says-she-will-be-debuting-a-holiday-themed-hat-on-fridays-smackdown": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE United States Championship",
-  "retry": true,
-  "at": "2026-12-02T14:58:26.208Z"
- },
- "https://www.fightful.com/wrestling/austin-creed-recalls-getting-chewed-out-for-wearing-vegeta-shirt-no-one-saying-anything-to-ronda-rousey": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T14:57:17.356Z"
+  "at": "2026-12-02T15:12:25.958Z"
+ },
+ "https://www.fightful.com/wrestling/austin-creed-recalls-getting-chewed-out-for-wearing-vegeta-shirt-no-one-saying-anything-to-ronda-rousey": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kofi Kingston",
+  "retry": true,
+  "at": "2026-12-02T15:03:42.645Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T14:56:48.962Z"
+  "at": "2026-12-02T15:03:16.616Z"
  },
  "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T14:56:48.299Z"
+  "at": "2026-12-02T15:03:16.044Z"
+ },
+ "https://www.fightful.com/wrestling/chelsea-green-says-people-pushed-for-iyo-sky-to-also-fall-from-ladder-with-her-for-money-in-the-bank-2024-spot": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Paul Heyman",
+  "retry": true,
+  "at": "2026-12-02T15:00:47.625Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-says-without-matt-cardona-she-probably-would-have-skimmed-past-her-wwe-womens-title-win": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
