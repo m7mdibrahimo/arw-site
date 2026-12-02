@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/robert-stone-explains-why-december-1-nxt-went-off-air-before-main-event-finished": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Katsuyori Shibata",
+  "retry": true,
+  "at": "2026-12-02T15:43:18.632Z"
+ },
  "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
   "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يناقشان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-26T02:33:15.712Z"
- },
- "https://www.fightful.com/wrestling/fatal-4-way-1-contenders-match-grayson-waller-mason-rook-face-to-face-announced-for-12-1-wwe-nxt": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-25T22:09:27.091Z"
  }
 }
