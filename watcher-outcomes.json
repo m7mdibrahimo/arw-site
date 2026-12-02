@@ -1,33 +1,33 @@
 {
  "https://www.fightful.com/wrestling/wrestling-open-ri-prelude-results-11-30": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه London Lightning، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه London Lightning، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-02T12:33:04.374Z"
+  "at": "2026-12-02T12:37:21.594Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T12:31:23.718Z"
+  "at": "2026-12-02T12:36:25.206Z"
  },
  "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T12:30:16.084Z"
+  "at": "2026-12-02T12:36:24.636Z"
  },
  "https://www.fightful.com/wrestling/update-on-cody-rhodes-appearing-at-wwe-wrestlepalooza-john-cena-classic": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T12:30:15.864Z"
+  "at": "2026-12-02T12:36:24.443Z"
  },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
-  "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
-  "retry": true,
-  "at": "2026-12-02T12:30:15.548Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T12:36:24.174Z"
  },
  "https://www.fightful.com/wrestling/aew-files-trademark-on-clotheslined-apparel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T12:29:16.512Z"
+  "at": "2026-12-02T12:35:41.775Z"
  },
  "https://www.fightful.com/wrestling/asuka-opens-up-about-hiatus-from-wwe-hopes-everyone-is-looking-forward-her-in-ring-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
