@@ -7,27 +7,37 @@
  "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
   "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يناقشان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-02T17:01:29.019Z"
+  "at": "2026-12-02T17:14:00.063Z"
+ },
+ "https://www.fightful.com/wrestling/kamaru-usman-we-watch-wwe-on-tv-oh-thats-fake-no-it-aint-fake": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T17:11:29.578Z"
+ },
+ "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-11-30-2026-sky-team-vs-galeon-fantasma-volador-jr-vs-black-tiger-more": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-02T17:10:47.749Z"
  },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T16:59:22.261Z"
+  "at": "2026-12-02T17:08:56.755Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-11-24-viewership-drops-remains-over-600000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
-  "at": "2026-12-02T16:58:19.492Z"
+  "at": "2026-12-02T17:07:58.425Z"
  },
  "https://www.fightful.com/wrestling/stephen-petitpas-passes-away": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T16:58:19.280Z"
+  "at": "2026-12-02T17:07:58.244Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-on-her-lucha-underground-match-with-penta-if-you-watch-it-back-he-wrestled-a-broomstick-and-i-was-the-broomstick": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T16:58:19.123Z"
+  "at": "2026-12-02T17:07:58.112Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-talks-wwe-shop-selling-her-hats-says-she-will-be-debuting-a-holiday-themed-hat-on-fridays-smackdown": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -37,12 +47,17 @@
  "https://www.fightful.com/wrestling/austin-creed-recalls-getting-chewed-out-for-wearing-vegeta-shirt-no-one-saying-anything-to-ronda-rousey": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kofi Kingston",
   "retry": true,
-  "at": "2026-12-02T16:56:18.441Z"
+  "at": "2026-12-02T17:06:06.695Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T16:55:26.927Z"
+  "at": "2026-12-02T17:05:15.025Z"
+ },
+ "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
+  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يناقشان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-02T17:01:29.019Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-11-30-2026-sky-team-vs-galeon-fantasma-volador-jr-vs-black-tiger-more": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Pequeño Pierroth، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
@@ -1993,10 +2008,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-26T07:57:24.072Z"
- },
- "https://www.fightful.com/wrestling/stone-cold-steve-austin-says-he-doesnt-watch-wwe-programming-at-all-anymore": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-26T07:57:23.164Z"
  }
 }
