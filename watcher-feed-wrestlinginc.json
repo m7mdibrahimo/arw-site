@@ -1,5 +1,15 @@
 [
   {
+    "id": 4445094525,
+    "link": "https://www.wrestlinginc.com/2333177/zilla-fatu-earns-wwe-nxt-north-american-title-shot/",
+    "date": "Wed, 02 Dec 2026 03:33:36 +0000",
+    "date_gmt": "2026-12-02T03:33:36.000Z",
+    "title": {
+      "rendered": "Zilla Fatu Earns WWE NXT North American Title Shot"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/zilla-fatu-earns-wwe-nxt-north-american-title-shot/l-intro-1796182335.jpg"
+  },
+  {
     "id": 2997344922,
     "link": "https://www.wrestlinginc.com/2333168/thea-hail-set-face-chantel-monroe-wwe-nxt-tlc/",
     "date": "Wed, 02 Dec 2026 02:49:37 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Rich Swann Bids Farewell To TNA, Confirming Reports Of Imminent Departure"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/rich-swann-bids-farewell-to-tna-confirming-reports-of-imminent-departure/l-intro-1796106062.jpg"
-  },
-  {
-    "id": 2969642367,
-    "link": "https://www.wrestlinginc.com/2331858/rock-responds-social-media-criticism-wwe-survivor-series-2026/",
-    "date": "Tue, 01 Dec 2026 14:00:00 +0000",
-    "date_gmt": "2026-12-01T14:00:00.000Z",
-    "title": {
-      "rendered": "The Rock Responds To Social Media Criticism Of His WWE Survivor Series 2026 Appearance"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/the-rock-responds-to-social-media-criticism-of-his-wwe-survivor-series-2026-appearance/l-intro-1796104422.jpg"
   }
 ]
