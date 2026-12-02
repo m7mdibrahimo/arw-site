@@ -6119,7 +6119,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261128151013-roh-on-honorclub-27-11-2026": {
     "publishedAt": 1795872237062,
@@ -6156,7 +6157,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سرفايفر سيريس 28.11.2026 مترجم",
-    "lastAttempt": 1796211883710,
+    "lastAttempt": 1796212723228,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
