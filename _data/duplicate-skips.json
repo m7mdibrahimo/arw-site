@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/ilja-dragunov-when-i-came-into-aew-i-promised-that-the-landscape-is-about-to-change-why-because-i-am-here/": {
-    "matchedFile": "20261115182338-إيليا-دراغونوف-يؤكد-أن-ذراعه-تكاد-تكون-مكسورة-بعد-عرض-aew-full-gear.md",
-    "reason": "الخبر الجديد يعيد سرد نفس تصريحات إيليا دراغونوف التي وردت في الخبر رقم 0 حول فوزه باللقب وإصابته في عرض AEW Full Gear، معتمداً على نفس المصدر (فيديو AEW).",
-    "at": "2026-11-15T18:03:49.162Z"
-  },
   "https://www.fightful.com/wrestling/aew-posts-toni-storm-teaser-with-play-me-written-on-package/": {
     "matchedFile": "20261115202010-اتحاد-aew-يمهد-لعودة-توني-ستورم-عبر-فيديو-غامض-يحمل-عبارة-play-me.md",
     "reason": "الخبران يتناولان نفس المقطع التشويقي الذي نشره اتحاد AEW بخصوص عودة توني ستورم، ولا يوجد أي تطور جديد في الخبر الثاني يجعله خبراً منفصلاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261202202903-توني-خان-يتحدث-عن-استغلال-إقامة-عرض-wrestlemania-43-في-السعودية.md",
     "reason": "الخبر الجديد يعيد تكرار تصريحات توني خان حول استغلال إقامة عرض WrestleMania 43 في السعودية لملء الفراغ في أمريكا بعرض AEW Revolution 2027 في ملعب SoFi، وهي نفس النقطة التي تم تغطيتها في الخبر رقم 3.",
     "at": "2026-12-02T18:24:02.698Z"
+  },
+  "https://www.fightful.com/wrestling/tony-khan-confirms-roh-will-be-part-of-aew-revolution-weekend/": {
+    "matchedFile": "20261202205622-توني-خان-يؤكد-خطط-إقامة-فعاليات-لـ-roh-خلال-أيام-عرض-aew-revolution-2027.md",
+    "reason": "الخبر الجديد يغطي نفس التصريح الذي أدلى به توني خان لبرنامج TMZ حول إقامة عروض ROH خلال عطلة نهاية أسبوع عرض AEW Revolution في ملعب SoFi Stadium، وهو مطابق للخبر المنشور بالفعل.",
+    "at": "2026-12-02T18:57:42.875Z"
   }
 }
