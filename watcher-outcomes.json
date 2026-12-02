@@ -5,49 +5,49 @@
   "at": "2026-12-02T10:13:22.199Z"
  },
  "https://www.fightful.com/wrestling/nwa-powerrr-results-11-28": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق — اكتب الفائز زي المصدر وبالماضي",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T10:09:28.128Z"
+  "at": "2026-12-02T10:21:18.720Z"
  },
  "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T10:08:25.827Z"
+  "at": "2026-12-02T10:16:39.869Z"
  },
  "https://www.fightful.com/wrestling/update-on-cody-rhodes-appearing-at-wwe-wrestlepalooza-john-cena-classic": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T10:08:25.605Z"
+  "at": "2026-12-02T10:16:39.709Z"
  },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T10:07:21.118Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T10:16:39.487Z"
  },
  "https://www.fightful.com/wrestling/aew-files-trademark-on-clotheslined-apparel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T10:06:22.396Z"
+  "at": "2026-12-02T10:15:40.080Z"
  },
  "https://www.fightful.com/wrestling/asuka-opens-up-about-hiatus-from-wwe-hopes-everyone-is-looking-forward-her-in-ring-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T10:05:22.388Z"
+  "at": "2026-12-02T10:15:19.031Z"
  },
  "https://www.fightful.com/wrestling/report-wwe-signs-tatankas-son-joseph-chavis": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T10:05:22.291Z"
+  "at": "2026-12-02T10:15:18.964Z"
  },
  "https://www.fightful.com/wrestling/talent-communicated-to-wwe-that-bronson-reed-family-should-be-taken-care-of": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T10:05:22.106Z"
+  "at": "2026-12-02T10:15:18.823Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-11-23-scores-2-2-million-global-views-on-netflix": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T10:05:21.917Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T10:15:18.645Z"
  },
  "https://www.fightful.com/wrestling/chaz-warrington-joins-wwe-radio-update-on-wrestling-open-rhode-island-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
