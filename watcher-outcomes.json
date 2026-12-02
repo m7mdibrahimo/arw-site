@@ -1,38 +1,43 @@
 {
+ "https://www.fightful.com/wrestling/triple-h-pranked-chris-jericho-by-making-him-believe-a-protein-bar-was-shit-that-got-on-him-during-a-match": {
+  "reason": "المراجعة رفضته: كلمة مقطوعة بعد «ال» + حرف واحد («أناركي في الأ» بدل «أناركي إن ذا أرينا») — اكتب الكلمة كاملة",
+  "retry": true,
+  "at": "2026-12-02T12:13:22.947Z"
+ },
  "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T12:01:56.900Z"
+  "at": "2026-12-02T12:11:01.275Z"
  },
  "https://www.fightful.com/wrestling/update-on-cody-rhodes-appearing-at-wwe-wrestlepalooza-john-cena-classic": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T12:01:56.699Z"
+  "at": "2026-12-02T12:11:01.113Z"
  },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T12:01:56.423Z"
+  "at": "2026-12-02T12:11:00.897Z"
  },
  "https://www.fightful.com/wrestling/aew-files-trademark-on-clotheslined-apparel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T12:00:55.187Z"
+  "at": "2026-12-02T12:10:25.944Z"
  },
  "https://www.fightful.com/wrestling/asuka-opens-up-about-hiatus-from-wwe-hopes-everyone-is-looking-forward-her-in-ring-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T11:59:54.834Z"
+  "at": "2026-12-02T12:10:06.070Z"
  },
  "https://www.fightful.com/wrestling/report-wwe-signs-tatankas-son-joseph-chavis": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T11:59:54.755Z"
+  "at": "2026-12-02T12:10:06.010Z"
  },
  "https://www.fightful.com/wrestling/talent-communicated-to-wwe-that-bronson-reed-family-should-be-taken-care-of": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T11:59:54.599Z"
+  "at": "2026-12-02T12:10:05.882Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-11-23-scores-2-2-million-global-views-on-netflix": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
   "retry": false,
   "at": "2026-11-25T15:29:51.884Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-says-he-was-going-to-get-time-off-after-wrestlemania-42": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-25T15:23:23.870Z"
  }
 }
