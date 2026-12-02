@@ -6128,15 +6128,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ار او اتش اون اونر كلوب 27.11.2026 مترجم",
-    "lastAttempt": 1796205794211,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796206691181,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261129064001-njpw-world-tag-league-night-5-28-11-2026": {
     "publishedAt": 1795928297126,
