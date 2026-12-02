@@ -1,38 +1,43 @@
 {
- "https://www.wrestlinginc.com/2331561/wwe-cody-rhodes-rock-dwayne-johnson-tempted-offer-sell-soul": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.fightful.com/wrestling/nfl-qb-trevor-lawrence-says-doing-match-for-aew-would-be-a-tough-sell-but-hed-never-completely-close-the-door-on-anything": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz",
   "retry": true,
-  "at": "2026-12-02T13:56:11.712Z"
+  "at": "2026-12-02T14:05:33.339Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-talks-wwe-shop-selling-her-hats-says-she-will-be-debuting-a-holiday-themed-hat-on-fridays-smackdown": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T13:57:28.359Z"
+  "at": "2026-12-02T14:04:44.621Z"
  },
  "https://www.fightful.com/wrestling/austin-creed-recalls-getting-chewed-out-for-wearing-vegeta-shirt-no-one-saying-anything-to-ronda-rousey": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T13:54:58.058Z"
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kofi Kingston",
+  "retry": true,
+  "at": "2026-12-02T14:00:53.163Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-says-wwe-superstars-lose-all-inhibition-and-just-have-fun-during-house-shows": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
   "retry": true,
-  "at": "2026-12-02T13:54:40.791Z"
+  "at": "2026-12-02T14:00:35.079Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T13:52:20.183Z"
+  "at": "2026-12-02T14:00:12.599Z"
  },
  "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T13:52:19.763Z"
+  "at": "2026-12-02T14:00:11.941Z"
  },
  "https://www.fightful.com/wrestling/update-on-cody-rhodes-appearing-at-wwe-wrestlepalooza-john-cena-classic": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T13:52:19.620Z"
+  "at": "2026-12-02T14:00:11.717Z"
+ },
+ "https://www.wrestlinginc.com/2331561/wwe-cody-rhodes-rock-dwayne-johnson-tempted-offer-sell-soul": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T13:56:11.712Z"
  },
  "https://www.fightful.com/wrestling/wrestling-open-ri-prelude-results-11-30": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T18:54:26.591Z"
- },
- "https://www.fightful.com/wrestling/robert-stone-there-is-a-short-list-of-people-that-im-genuinely-happy-to-see-succeed-and-one-of-them-is-chelsea-green": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T18:54:24.377Z"
  }
 }
