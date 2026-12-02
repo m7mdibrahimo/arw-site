@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2333190/wwe-nxt-december-1-2026-3-things-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، المصدر بيتكلم عن Mason Rook (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-02T09:34:48.394Z"
+ },
  "https://www.fightful.com/wrestling/nwa-powerrr-results-11-28": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
@@ -48,11 +53,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T09:27:59.166Z"
- },
- "https://www.wrestlinginc.com/2333190/wwe-nxt-december-1-2026-3-things-hated-loved-opinion-review": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T09:16:48.372Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-my-whole-reason-why-i-wanted-to-sign-with-aew-is-because-of-jon-moxley": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
