@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/rvd-says-pointing-fingers-bronson-reeds-death-wont-make-things-better": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T12:57:21.693Z"
+ },
  "https://www.fightful.com/wrestling/wrestling-open-ri-prelude-results-11-30": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-25T16:13:20.418Z"
- },
- "https://www.fightful.com/wrestling/robert-stone-robbie-e-to-me-is-no-different-than-the-vanity-project-is-now": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T16:05:31.044Z"
  }
 }
