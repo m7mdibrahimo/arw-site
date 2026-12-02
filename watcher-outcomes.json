@@ -5,89 +5,94 @@
   "at": "2026-12-01T23:59:55.159Z"
  },
  "https://www.fightful.com/wrestling/stardom-results-11-29-26-momo-watanabe-saya-kamitani-win-2026-goddesses-of-stardom-tag-league": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، حرف مكتوب مرتين بعد حرف الجر أو الواو («بصصحبة»، «لصصلحهم»، «وررودز») — غلطة كتابة، فعل مثنى («تفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-01T23:46:36.363Z"
+  "at": "2026-12-01T23:59:31.755Z"
  },
  "https://www.fightful.com/wrestling/chaz-warrington-joins-wwe-radio-update-on-wrestling-open-rhode-island-more-fight-size": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T23:46:17.688Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-01T23:58:29.805Z"
  },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
-  "at": "2026-12-01T23:45:14.420Z"
+  "at": "2026-12-01T23:57:28.861Z"
  },
  "https://www.fightful.com/wrestling/aew-files-trademark-on-clotheslined-apparel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T23:45:10.779Z"
+  "at": "2026-12-01T23:56:32.734Z"
  },
  "https://www.fightful.com/wrestling/asuka-opens-up-about-hiatus-from-wwe-hopes-everyone-is-looking-forward-her-in-ring-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T23:44:13.078Z"
+  "at": "2026-12-01T23:55:34.955Z"
  },
  "https://www.fightful.com/wrestling/report-wwe-signs-tatankas-son-joseph-chavis": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T23:44:13.003Z"
+  "at": "2026-12-01T23:55:34.842Z"
  },
  "https://www.fightful.com/wrestling/talent-communicated-to-wwe-that-bronson-reed-family-should-be-taken-care-of": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T23:44:12.853Z"
+  "at": "2026-12-01T23:55:34.632Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-11-23-scores-2-2-million-global-views-on-netflix": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T23:44:12.698Z"
+  "at": "2026-12-01T23:55:34.415Z"
  },
  "https://www.fightful.com/wrestling/mickie-james-says-shes-not-retired-from-in-ring-competition": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T23:43:18.178Z"
+  "at": "2026-12-01T23:54:32.197Z"
  },
  "https://www.fightful.com/wrestling/full-field-announced-for-triple-threat-revolver-on-12-3-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T23:43:18.057Z"
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
+  "retry": true,
+  "at": "2026-12-01T23:54:32.037Z"
  },
  "https://www.fightful.com/wrestling/shawn-michaels-admits-he-still-struggles-with-insecurity-in-the-creative-room-im-always-on-a-constant-journey": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T23:42:21.642Z"
+  "at": "2026-12-01T23:53:30.876Z"
  },
  "https://www.fightful.com/wrestling/zayda-steel-says-she-told-nattie-that-if-she-could-shed-train-with-her-every-week": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T23:42:21.522Z"
+  "at": "2026-12-01T23:53:30.717Z"
  },
  "https://www.fightful.com/wrestling/wrestling-management-sim-wrestleverse-2-to-be-released-in-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-01T23:41:26.677Z"
+  "at": "2026-12-01T23:52:31.235Z"
  },
  "https://www.fightful.com/wrestling/zayda-steel-wants-to-have-more-in-ring-promos-in-ring-of-honor-if-she-becomes-roh-womens-television-champion": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts Television Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts TV Championship",
-  "retry": true,
-  "at": "2026-12-01T23:40:26.587Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-01T23:51:31.481Z"
  },
  "https://www.fightful.com/wrestling/shane-taylor-wants-to-challenge-bandido-for-roh-world-title-in-2027-maybe-he-continues-to-duck-me": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-01T23:39:32.420Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-01T23:50:29.499Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-says-she-is-totally-fine-after-being-busted-open-on-mondays-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-01T23:38:01.871Z"
+  "at": "2026-12-01T23:50:15.520Z"
  },
  "https://www.fightful.com/wrestling/thunder-rosa-says-she-hasnt-hustled-as-much-since-she-was-on-the-independent-scene-when-it-comes-to-her-new-comic-book": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T23:38:01.746Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T23:50:15.343Z"
+ },
+ "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-01T23:39:57.859Z"
  },
  "https://www.wrestlinginc.com/2333065/wwe-raw-viewership-ratings-report-november-23-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-23)",
