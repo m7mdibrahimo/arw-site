@@ -1,48 +1,58 @@
 {
- "https://www.wrestlinginc.com/2331561/wwe-cody-rhodes-rock-dwayne-johnson-tempted-offer-sell-soul": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T13:36:07.777Z"
- },
- "https://www.ringsidenews.com/dawn-marie-claims-wwe-women-risked-fired-dating-other-wrestlers": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+ "https://www.fightful.com/wrestling/chelsea-green-talks-wwe-shop-selling-her-hats-says-she-will-be-debuting-a-holiday-themed-hat-on-fridays-smackdown": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T13:29:39.515Z"
+  "at": "2026-12-02T13:50:33.944Z"
+ },
+ "https://www.fightful.com/wrestling/austin-creed-recalls-getting-chewed-out-for-wearing-vegeta-shirt-no-one-saying-anything-to-ronda-rousey": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kofi Kingston",
+  "retry": true,
+  "at": "2026-12-02T13:49:38.918Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-says-wwe-superstars-lose-all-inhibition-and-just-have-fun-during-house-shows": {
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
   "retry": true,
-  "at": "2026-12-02T13:44:38.573Z"
+  "at": "2026-12-02T13:48:43.221Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T13:47:55.885Z"
+ },
+ "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T13:47:55.336Z"
+ },
+ "https://www.fightful.com/wrestling/update-on-cody-rhodes-appearing-at-wwe-wrestlepalooza-john-cena-classic": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-02T13:47:55.148Z"
  },
  "https://www.fightful.com/wrestling/wrestling-open-ri-prelude-results-11-30": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T13:44:21.193Z"
  },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T13:43:44.957Z"
- },
- "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-02T13:43:44.450Z"
- },
- "https://www.fightful.com/wrestling/update-on-cody-rhodes-appearing-at-wwe-wrestlepalooza-john-cena-classic": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-02T13:43:44.278Z"
- },
  "https://www.fightful.com/wrestling/crowbar-announces-hiatus-from-pro-wrestling-set-to-undergo-total-hip-replacement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T13:43:44.039Z"
  },
+ "https://www.wrestlinginc.com/2331561/wwe-cody-rhodes-rock-dwayne-johnson-tempted-offer-sell-soul": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-02T13:36:07.777Z"
+ },
  "https://www.fightful.com/wrestling/aew-files-trademark-on-clotheslined-apparel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T13:33:04.668Z"
+ },
+ "https://www.ringsidenews.com/dawn-marie-claims-wwe-women-risked-fired-dating-other-wrestlers": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-02T13:29:39.515Z"
  },
  "https://www.ringsidenews.com/batista-says-donald-trump-wannabe-dictator-who-wants-look-tough": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1988,15 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T18:54:24.377Z"
- },
- "https://www.fightful.com/wrestling/myka-lockwood-pins-noam-dar-on-11-24-wwe-nxt": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-25T18:26:10.988Z"
- },
- "https://www.fightful.com/wrestling/kelani-jordan-vs-kendal-grey-in-tlc-match-for-nxt-womens-title-made-official-for-tlc-ple": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-25T18:04:20.634Z"
  }
 }
