@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/paige-collett-links-daddy-long-neck-jcw-tapings": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-02T14:09:58.931Z"
+ },
  "https://www.fightful.com/wrestling/nfl-qb-trevor-lawrence-says-doing-match-for-aew-would-be-a-tough-sell-but-hed-never-completely-close-the-door-on-anything": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-25T18:54:28.398Z"
- },
- "https://www.fightful.com/wrestling/kevin-knight-i-plan-on-putting-yawn-moxley-to-sleep-and-making-my-way-to-becoming-a-new-champion": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-25T18:54:26.591Z"
  }
 }
