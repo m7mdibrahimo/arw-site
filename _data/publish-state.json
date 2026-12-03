@@ -490,7 +490,8 @@
     "httpsarab-wrestlingcomnewsنتائج-عرض-mlw-fusion-26-نوفمبر-عرض-خاص-بمناسبة-عيد-الشكر": 1796259152775,
     "live-start:dynamite-02-12-2026": 1796259630489,
     "https___arab-wrestling_com_news____-_______-_____-__-_____-aew-________-____-_____-__-______": 1796260679209,
-    "httpsarab-wrestlingcomnewsويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite": 1796260706032
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite": 1796260706032,
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين": 1796261006634
   },
   "facebook": {
     "live-start:dynamite-25-11-2026": 1795660032939,
@@ -982,7 +983,8 @@
     "httpsarab-wrestlingcomnewsنتائج-عرض-mlw-fusion-26-نوفمبر-عرض-خاص-بمناسبة-عيد-الشكر": 1796259162148,
     "live-start:dynamite-02-12-2026": 1796259640052,
     "https___arab-wrestling_com_news____-_______-_____-__-_____-aew-________-____-_____-__-______": 1796260679209,
-    "httpsarab-wrestlingcomnewsويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite": 1796260706032
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite": 1796260706032,
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين": 1796261006634
   },
   "instagram": {
     "live-start:dynamite-25-11-2026": 1795660053082,
@@ -1395,7 +1397,8 @@
     "live-start:dynamite-02-12-2026": 1796259657702,
     "httpsarab-wrestlingcomnewsإضافة-احتفالية-فريق-المكسيك-إلى-عرض-aaa-on-fox-في-الخامس-من-ديسمبر": 1796260307034,
     "https___arab-wrestling_com_news____-_______-_____-__-_____-aew-________-____-_____-__-______": 1796260679209,
-    "httpsarab-wrestlingcomnewsويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite": 1796260706032
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite": 1796260706032,
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين": 1796261006634
   },
   "x": {
     "live-start:dynamite-25-11-2026": 1795660071969,
@@ -1498,7 +1501,8 @@
     "https___arab-wrestling_com_news_____-___-___-__-________-___-______-__-___-2025_": 1796253978115,
     "live-start:dynamite-02-12-2026": 1796259679174,
     "https___arab-wrestling_com_news____-_______-_____-__-_____-aew-________-____-_____-__-______": 1796260679209,
-    "httpsarab-wrestlingcomnewsويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite": 1796260706032
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite": 1796260706032,
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين": 1796261006634
   },
   "cooldowns": {
     "facebook": 1789639159562,
@@ -3041,6 +3045,15 @@
       "reason": "show",
       "why": "ai",
       "note": "المنشور يكشف تفاصيل فقرة افتتاحية حدثت في عرض AEW Dynamite الذي أذيع خلال الـ 6 ساعات الماضية."
+    },
+    "httpsarab-wrestlingcomnewsويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين": {
+      "at": 1796261006634,
+      "title": "ويل أوسبراي يتخلى عن بطولة AEW العالمية بسبب إصابة في العين",
+      "url": "/news/ويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين/",
+      "image": "/content/images/hb8z2ad2usgkyhdv.jpg",
+      "reason": "show",
+      "why": "ai",
+      "note": "النص يکشف أحداث عرض AEW Dynamite الذي أذاع في آخر ٦ ساعات ويتضمن تخلي أوسبراي عن لقبه وعودته."
     }
   },
   "byFile": {
