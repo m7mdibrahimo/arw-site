@@ -1,5 +1,35 @@
 [
   {
+    "id": 342110,
+    "link": "https://www.fightful.com/wrestling/tony-khan-on-recent-wrestling-tragedies-some-things-are-bigger-than-work/",
+    "date": "2026-12-03T13:54:09",
+    "date_gmt": "2026-12-03T18:54:09",
+    "title": {
+      "rendered": "Tony Khan On Recent Wrestling Tragedies: Some Things Are Bigger Than Work"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/07/18170406/Screenshot-244.png"
+  },
+  {
+    "id": 342107,
+    "link": "https://www.fightful.com/wrestling/tony-khan-expects-zayda-steel-to-be-big-part-of-aew-roh-for-a-long-time/",
+    "date": "2026-12-03T13:48:16",
+    "date_gmt": "2026-12-03T18:48:16",
+    "title": {
+      "rendered": "Tony Khan Expects Zayda Steel To Be &#8216;Big Part&#8217; Of AEW/ROH For A Long Time"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/05230143/G7ceiv-WsAIygVi.jpeg"
+  },
+  {
+    "id": 342106,
+    "link": "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite/",
+    "date": "2026-12-03T13:42:16",
+    "date_gmt": "2026-12-03T18:42:16",
+    "title": {
+      "rendered": "Tony Khan Says They Learned About Will Ospreay Injury Hours Before AEW Dynamite"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/15015701/Screenshot-600.png"
+  },
+  {
     "id": 342102,
     "link": "https://www.fightful.com/wrestling/tony-khan-thinks-2027-aew-revolution-weekend-is-perfect-place-for-roh-supercard-of-honor/",
     "date": "2026-12-03T13:15:09",
@@ -268,35 +298,5 @@
       "rendered": "Two Continental Classic Matches, More Added To 12/5 AEW Collision"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02230805/Screenshot-2026-12-02-at-11.07.37-PM.png"
-  },
-  {
-    "id": 339831,
-    "link": "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive/",
-    "date": "2026-12-02T23:05:00",
-    "date_gmt": "2026-12-03T04:05:00",
-    "title": {
-      "rendered": "AEW Continental Classic 2026 Standings And Results Archive"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/11/17205504/aew_continental_classic_1.jpg"
-  },
-  {
-    "id": 341990,
-    "link": "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap/",
-    "date": "2026-12-02T23:01:33",
-    "date_gmt": "2026-12-03T04:01:33",
-    "title": {
-      "rendered": "AEW Continental Classic Night Five Recap"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02210036/HYlE7RkXwAMD-HH.jpeg"
-  },
-  {
-    "id": 342020,
-    "link": "https://www.fightful.com/wrestling/kyle-fletcher-to-face-mjf-for-vacant-aew-world-title-in-ladder-match-at-aew-worlds-end/",
-    "date": "2026-12-02T22:13:47",
-    "date_gmt": "2026-12-03T03:13:47",
-    "title": {
-      "rendered": "Kyle Fletcher To Face MJF For Vacant AEW World Title In Ladder Match At AEW Worlds End"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02221323/HYlVtY-XkAAMgc-.jpeg"
   }
 ]
