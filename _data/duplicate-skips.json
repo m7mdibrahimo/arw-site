@@ -1,14 +1,4 @@
 {
-  "https://www.ringsidenews.com/elijah-announces-tna-wrestling-radio-partnership-iheartradio-following-wwes-radio-launch/": {
-    "matchedFile": "20261116014939-tna-wrestling-تطلق-برنامجا-إذاعيا-جديدا-عبر-شراكة-مع-iheartradio.md",
-    "reason": "الخبر الجديد يغطي نفس واقعة إعلان الشراكة بين TNA وiHeartRadio لإطلاق إذاعة TNA Wrestling Radio، وهي نفس الواقعة المغطاة في الخبر المنشور مسبقاً.",
-    "at": "2026-11-15T22:56:44.171Z"
-  },
-  "https://www.ringsidenews.com/wwe-concerned-some-superstars-may-miss-november-16-raw-due-flight-chaos/": {
-    "matchedFile": "20261114051722-هيئة-الطيران-الأمريكية-ترفع-حظر-الطيران-قبل-عروض-wwe-وaew-وtna.md",
-    "reason": "الخبر الجديد يتناول نفس أزمة الطيران وتأثيرها على عروض المصارعة التي تم تغطيتها بالفعل في الخبر رقم 1، حيث أشار الخبر السابق إلى رفع الحظر وتأثيره على الاتحادات الثلاثة، والخبر الجديد يعيد سرد نفس الأزمة مع إضافة تفاصيل حول قلق WWE بشأن عرض RAW القادم.",
-    "at": "2026-11-15T23:24:14.887Z"
-  },
   "https://www.fightful.com/wrestling/tasha-steelz-wins-knockouts-ultimate-x-match-at-tna-destination-x/": {
     "matchedFile": "20261116022120-تاشا-ستيلز-تفوز-بنزال-ألتيميت-إكس-للسيدات-في-عرض-tna-destination-x-2026.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (فوز تاشا ستيلز بنزال ألتيميت إكس في عرض TNA Destination X) الذي تم نشره بالفعل، ولا يقدم أي تطور جديد أو معلومة إضافية جوهرية.",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261203041601-ويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين.md",
     "reason": "الخبران يتحدثان عن نفس الحدث الرئيسي وهو تخلي ويل أوسبراي عن بطولة AEW العالمية في عرض Dynamite بتاريخ 2 ديسمبر، والاختلاف في سبب الإصابة (العين مقابل الرأس) وتفاصيل الرثاء لا يغير من كون الحدث الأساسي هو نفسه.",
     "at": "2026-12-03T01:53:03.069Z"
+  },
+  "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-2-2026/": {
+    "matchedFile": "20261203041601-ويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين.md",
+    "reason": "الخبر الجديد يعيد سرد نفس أحداث افتتاح عرض AEW Dynamite وتخلي ويل أوسبراي عن اللقب، وهي تفاصيل مغطاة بالكامل في الخبر رقم 0.",
+    "at": "2026-12-03T01:59:15.788Z"
+  },
+  "https://www.ringsidenews.com/aew-airs-special-bronson-reed-tribute-video-during-dynamite/": {
+    "matchedFile": "20261203041155-ويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث الخاص بتكريم برونسون ريد في عرض AEW Dynamite وتحديداً لقطة الفيديو التكريمي وكلمات كايل فليتشر وتوقف المعلقين، وهو نفس الحدث المرتبط بتكريم ويل أوسبراي المذكور بالتفصيل في الخبر المنشور رقم [0].",
+    "at": "2026-12-03T01:59:26.624Z"
   }
 }
