@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2317239/ricky-sosa-wins-5-way-elimination-match-tna-world-x-cup/": {
-    "matchedFile": "20261116031846-ريكي-سوسا-يفوز-ببطولة-world-x-cup-لعام-2026-في-عرض-tna-destination-x.md",
-    "reason": "الخبر الجديد يعيد سرد نتائج نزال بطولة World X-Cup في عرض TNA Destination X، وهي نفس الواقعة التي غطاها الخبر رقم 0، مع إضافة تفاصيل ثانوية حول مجريات النزال وتغيير النظام لا تشكل تطوراً جوهرياً جديداً.",
-    "at": "2026-11-16T00:35:34.369Z"
-  },
   "https://www.wrestlinginc.com/2316787/tna-destination-x-november-15-2026-results/": {
     "matchedFile": "20261116003100-نتائج-عرض-tna-destination-x-15-نوفمبر-2026-مواجهة-ليون-سلاتر-وتراي-ميجيل-وأبرز-اللحظات.md",
     "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261203055432-فريق-ذا-براولنج-بيردز-يدافع-عن-لقب-aew-العالمي-للفرق-للسيدات-في-نزال-أسلحة-مفتوحة-بعرض-aew-worlds-end.md",
     "reason": "الخبر الجديد يتناول نفس نزال بطولة AEW للفرق للسيدات في عرض AEW Worlds End الذي تم تغطيته بالفعل في الخبر رقم 0، ولا يقدم أي تطور جديد أو معلومة إضافية جوهرية.",
     "at": "2026-12-03T05:27:21.079Z"
+  },
+  "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap/": {
+    "matchedFile": "20261203071611-تحديث-بطولة-aew-continental-classic-لعام-2026-الليلة-الخامسة-في-عرض-aew-dynamite-وaew-collision.md",
+    "reason": "الخبر الجديد يغطي نفس نتائج نزالات الليلة الخامسة من بطولة AEW Continental Classic التي تم تغطيتها بالفعل في الخبر المنشور.",
+    "at": "2026-12-03T08:52:50.293Z"
   }
 }
