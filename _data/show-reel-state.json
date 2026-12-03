@@ -6208,9 +6208,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال سابادوس دي كوليسيو 28.11.2026 مترجم",
-    "lastAttempt": 1796079449015,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796298400726,
+    "errors": {
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
