@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kyle-fletcher-wins-aew-world-championship-eliminator-match-dynamite": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T04:19:45.383Z"
+ },
  "https://www.fightful.com/wrestling/two-continental-classic-matches-more-added-to-12-5-aew-collision": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-26T18:37:41.554Z"
- },
- "https://www.ringsidenews.com/xia-brookside-celebrates-thanksgiving-stunning-white-underwear-photos": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-26T18:24:51.310Z"
  }
 }
