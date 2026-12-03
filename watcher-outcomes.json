@@ -5,9 +5,9 @@
   "at": "2026-12-03T19:22:24.139Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T19:06:39.176Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T19:26:02.755Z"
  },
  "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -17,27 +17,32 @@
  "https://www.fightful.com/wrestling/342075-mjf-goldberg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T19:03:41.992Z"
+  "at": "2026-12-03T19:25:55.687Z"
  },
  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T19:02:42.192Z"
+  "at": "2026-12-03T19:20:10.997Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-03T19:02:41.979Z"
+  "at": "2026-12-03T19:20:10.812Z"
+ },
+ "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
+  "retry": true,
+  "at": "2026-12-03T19:17:04.451Z"
  },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
+  "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
-  "at": "2026-12-03T18:59:31.700Z"
+  "at": "2026-12-03T19:16:48.133Z"
  },
  "https://www.fightful.com/wrestling/continental-classic-bout-set-for-aew-dynamite-winter-is-coming": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T18:58:56.668Z"
+  "at": "2026-12-03T19:10:57.579Z"
  },
  "https://www.wrestlinginc.com/2335167/joey-janela-announces-11th-edition-eponymous-gcw-spring-break": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
@@ -63,11 +68,6 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-03T18:30:51.999Z"
- },
- "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
-  "retry": true,
-  "at": "2026-12-03T18:27:57.808Z"
  },
  "https://www.ringsidenews.com/tony-khans-roh-final-battle-media-call-highlights-december-3-2026": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
@@ -1968,35 +1968,5 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-11-27T12:59:11.112Z"
- },
- "https://www.ringsidenews.com/gabe-kidd-spends-thanksgiving-random-aew-fans-family-missing-his-flight": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T12:52:42.336Z"
- },
- "https://www.ringsidenews.com/bella-twins-trash-kim-kardashians-148-skims-advent-calendar-disgusting-awful": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T12:25:04.866Z"
- },
- "https://www.wrestlinginc.com/2318609/aew-andrade-el-idolo-wwe-nxt-transition-main-roster": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T12:02:01.929Z"
- },
- "https://www.fightful.com/wrestling/no-holds-barred-match-for-aew-womens-world-title-tbs-title-bout-continental-classic-continues-will-ospreay-returns-on-12-2-three-hour-dynamite-collision": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-27T07:58:43.151Z"
- },
- "https://www.fightful.com/wrestling/wwe-wrestlemania-43-planned-to-air-live": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-27T07:58:42.442Z"
- },
- "https://www.ringsidenews.com/mercedes-mone-defend-aew-womens-world-title-no-holds-barred-match-december-2-dynamite": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-11-27T04:38:54.498Z"
  }
 }
