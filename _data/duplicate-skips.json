@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/details-on-tna-wrestling-radio-on-iheartradio/": {
-    "matchedFile": "20261116014939-tna-wrestling-تطلق-برنامجا-إذاعيا-جديدا-عبر-شراكة-مع-iheartradio.md",
-    "reason": "الخبر الجديد يعيد نفس تفاصيل إطلاق محطة TNA Wrestling Radio عبر منصة iHeartRadio والتي تم الإعلان عنها خلال عرض Destination X، وهو نفس الحدث المعروض في الخبر المنشور مسبقاً.",
-    "at": "2026-11-16T17:37:04.622Z"
-  },
   "https://www.wrestlinginc.com/2317414/tony-khan-mjf-return-aew-full-gear-dynamite/": {
     "matchedFile": "20261115103139-ام-جيه-اف-يظهر-في-عرض-aew-dynamite-يوم-18-نوفمبر.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (عودة ام جيه اف في Full Gear وتأكيد ظهوره في Dynamite) الذي تم تغطيته بالفعل في الخبر رقم 2، ولا يقدم تطوراً جديداً جوهرياً يتجاوز ما تم ذكره.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261203164224-مخاوف-لدى-منظمي-المصارعة-المستقلة-من-رد-فعل-wwe-بسبب-أيام-عرض-aew-revolution-2027.md",
     "reason": "الخبر الجديد يكرر نفس تفاصيل نقاشات WWE لإقامة فعالية لجذب المصارعين الأحرار ومخاوف المنظمين من رد فعل WWE المتعلقة بأسبوع عرض AEW Revolution 2027 المذكورة في الخبر (0).",
     "at": "2026-12-03T15:58:02.662Z"
+  },
+  "https://www.wrestlinginc.com/2334999/aew-pays-on-air-tribute-late-wwe-star-bronson-reed/": {
+    "matchedFile": "20261203045614-اتحاد-aew-يكرم-جيرماين-هالي-برونسون-ريد-بفقرة-فيديو-في-عرض-aew-dynamite.md",
+    "reason": "الخبر الجديد يعيد سرد تفاصيل تكريم برونسون ريد في عرض AEW Dynamite وكلمات ويل أوسبراي وفيديو اتحاد NJPW وشهادات المصارعين، وهو نفس الحدث والتفاصيل التي غطاها الخبر المنشور رقم [0] بالكامل.",
+    "at": "2026-12-03T17:12:56.744Z"
   }
 }
