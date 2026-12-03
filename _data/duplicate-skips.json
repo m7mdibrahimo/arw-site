@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/kc-navarro-wins-mens-ultimate-x-match-at-tna-destination-x-becomes-no-1-contender-to-x-division-title/": {
-    "matchedFile": "20261116040704-كي-سي-نافارو-يفوز-بنزال-ألتيميت-إكس-للرجال-في-عرض-tna-destination-x-2026.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث (فوز كي سي نافارو بنزال ألتيميت إكس في عرض TNA Destination X) الذي تم تغطيته بالفعل في الخبر رقم 0.",
-    "at": "2026-11-16T01:22:54.493Z"
-  },
   "https://www.fightful.com/wrestling/tjp-returns-to-tna-during-ultimate-x-match-at-tna-destination-x/": {
     "matchedFile": "20261116040704-كي-سي-نافارو-يفوز-بنزال-ألتيميت-إكس-للرجال-في-عرض-tna-destination-x-2026.md",
     "reason": "الخبر الجديد يتحدث عن مشاركة تي جيه بي في نزال ألتيميت إكس في عرض TNA Destination X، وهي معلومة تم ذكرها بالفعل وتغطيتها ضمن تفاصيل نتائج النزال في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261203070747-مرسيدس-موني-تحتفظ-ببطولة-aew-العالمية-للسيدات-بفضل-تدخل-فريق-ذا-كات.md",
     "reason": "الخبر الجديد يعيد سرد نتائج عرض AEW Dynamite التي تم تغطيتها بالفعل في الخبر رقم 2، وتحديداً نزال مرسيدس موني ومارينا شافير، بالإضافة إلى نتائج النزالات الأخرى التي تم ذكرها في سياق العرض.",
     "at": "2026-12-03T09:11:53.014Z"
+  },
+  "https://www.wrestlinginc.com/2334529/aew-dynamite-collision-december-2-2026-3-things-hated-loved-opinion-review/": {
+    "matchedFile": "20261203071611-تحديث-بطولة-aew-continental-classic-لعام-2026-الليلة-الخامسة-في-عرض-aew-dynamite-وaew-collision.md",
+    "reason": "الخبر الجديد عبارة عن تقرير مراجعة لنتائج وأحداث عرضي AEW Dynamite وAEW Collision اللذين تمت تغطيتهما مسبقاً في الأخبار المنشورة (مثل الأخبار 0 و1 و2 و3 و4)، حيث يتناول نفس النزالات والأحداث مثل فقرة تكريم برونسون ريد وإصابة ويل أوسبراي.",
+    "at": "2026-12-03T09:41:00.332Z"
   }
 }

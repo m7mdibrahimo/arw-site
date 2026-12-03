@@ -1,5 +1,15 @@
 [
   {
+    "id": 1540365344,
+    "link": "https://www.wrestlinginc.com/2334529/aew-dynamite-collision-december-2-2026-3-things-hated-loved-opinion-review/",
+    "date": "Thu, 03 Dec 2026 09:28:17 +0000",
+    "date_gmt": "2026-12-03T09:28:17.000Z",
+    "title": {
+      "rendered": "AEW Dynamite/Collision - 2/2/2026: 3 Things We Hated & 3 Things We Loved"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamitecollision-222026-3-things-we-hated-3-things-we-loved/l-intro-1796289947.jpg"
+  },
+  {
     "id": 2401780225,
     "link": "https://www.wrestlinginc.com/2334473/young-bucks-defend-aew-world-tag-titles-mcmg-worlds-end/",
     "date": "Thu, 03 Dec 2026 05:32:37 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE's Cody Rhodes & Stephanie McMahon Discuss Use Of AI In Pro Wrestling"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-cody-rhodes-stephanie-mcmahon-discuss-use-of-ai-in-pro-wrestling/l-intro-1796195497.jpg"
-  },
-  {
-    "id": 4350851638,
-    "link": "https://www.wrestlinginc.com/2333202/bloodline-946-madison-square-garden-wwe-holiday-live-tour/",
-    "date": "Wed, 02 Dec 2026 15:00:00 +0000",
-    "date_gmt": "2026-12-02T15:00:00.000Z",
-    "title": {
-      "rendered": "The Bloodline To Battle 946 At Madison Square Garden On WWE's Holiday Live Tour"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/the-bloodline-to-battle-946-at-madison-square-garden-on-wwes-holiday-live-tour/l-intro-1796192632.jpg"
   }
 ]
