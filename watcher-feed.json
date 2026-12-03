@@ -1,5 +1,15 @@
 [
   {
+    "id": 342012,
+    "link": "https://www.fightful.com/wrestling/aew-womens-tag-team-title-bout-set-for-aew-worlds-end/",
+    "date": "2026-12-02T21:29:44",
+    "date_gmt": "2026-12-03T02:29:44",
+    "title": {
+      "rendered": "AEW Women&#8217;s Tag Team Title Bout Set For AEW Worlds End"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02212912/HYlJjldWsAAyLHx.jpeg"
+  },
+  {
     "id": 342002,
     "link": "https://www.fightful.com/wrestling/wwe-evolve-results-12-2/",
     "date": "2026-12-02T21:17:47",
@@ -288,15 +298,5 @@
       "rendered": "Zayda Steel Says The Main Event Of AEW All In Is Now Her Dream Match"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/31153747/Screenshot-404-e1788205095358.png"
-  },
-  {
-    "id": 341900,
-    "link": "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium/",
-    "date": "2026-12-02T12:03:31",
-    "date_gmt": "2026-12-02T17:03:31",
-    "title": {
-      "rendered": "AEW Revolution Set For April 10 at SoFi Stadium"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02120209/HYi32k8XEAArmXj.jpeg"
   }
 ]
