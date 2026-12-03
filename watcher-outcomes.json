@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/why-vince-mcmahon-refused-book-kurt-angle-against-undertaker-wrestlemania": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T22:12:57.749Z"
+ },
  "https://www.fightful.com/wrestling/cutting-the-ropes-why-the-business-i-love-is-no-longer-the-business-i-want-to-be-in": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
