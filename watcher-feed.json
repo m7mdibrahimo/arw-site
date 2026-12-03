@@ -1,5 +1,15 @@
 [
   {
+    "id": 342004,
+    "link": "https://www.fightful.com/wrestling/details-on-injury-to-will-ospreay/",
+    "date": "2026-12-02T21:08:35",
+    "date_gmt": "2026-12-03T02:08:35",
+    "title": {
+      "rendered": "Details On Injury To Will Ospreay"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02210809/HYk5PB3WQAA3aon.jpeg"
+  },
+  {
     "id": 341993,
     "link": "https://www.fightful.com/wrestling/gcw-the-collective-2027-taking-place-april-9th-11th-during-aew-revolution-week-in-los-angeles/",
     "date": "2026-12-02T21:00:58",
@@ -288,15 +298,5 @@
       "rendered": "Kamaru Usman: We Watch WWE On TV &#8216;Oh That&#8217;s Fake&#8217;, No It Ain&#8217;t Fake"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/01/04182943/usman_1.jpg"
-  },
-  {
-    "id": 341841,
-    "link": "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-11-30-2026-sky-team-vs-galeon-fantasma-volador-jr-vs-black-tiger-more/",
-    "date": "2026-12-02T11:30:00",
-    "date_gmt": "2026-12-02T16:30:00",
-    "title": {
-      "rendered": "CMLL Lunes Clásico Results (11/30/2026): Sky Team vs. Galeón Fantasma, Volador Jr. vs. Black Tiger, More"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02004235/image-471.png"
   }
 ]

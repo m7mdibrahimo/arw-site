@@ -1,4 +1,99 @@
 {
+ "https://www.fightful.com/wrestling/details-on-injury-to-will-ospreay": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:25:50.056Z"
+ },
+ "https://www.fightful.com/wrestling/gcw-the-collective-2027-taking-place-april-9th-11th-during-aew-revolution-week-in-los-angeles": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:25:48.586Z"
+ },
+ "https://www.fightful.com/wrestling/aew-pays-tribute-to-jermaine-haley-bronson-reed-with-a-video-package-on-aew-dynamite": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:25:48.020Z"
+ },
+ "https://www.fightful.com/wrestling/produce-x-josh-barnetts-devils-in-the-city-of-angels-set-for-april-9th-2027-in-los-angeles": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:25:45.106Z"
+ },
+ "https://www.fightful.com/wrestling/will-ospreay-pays-tribute-to-jermaine-haley-bronson-reed-on-aew-dynamite": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T02:25:44.564Z"
+ },
+ "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T02:25:44.416Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-results-12-2-2026-mercedes-mone-vs-marina-shafir-will-ospreay-c2-continues-queen-aminata-more": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:25:44.266Z"
+ },
+ "https://www.fightful.com/wrestling/tommy-end-to-challenge-amazing-red-for-hog-crown-jewel-title-at-hog-revelations": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:25:44.174Z"
+ },
+ "https://www.fightful.com/wrestling/kitsune-womens-wrestling-announces-show-for-2027-aew-revolution-weekend": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:25:43.156Z"
+ },
+ "https://www.fightful.com/wrestling/noam-dar-looks-back-on-reaction-he-received-at-2016-wwe-raw-in-scotland-says-he-was-surprised-by-his-pyro": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:23:44.244Z"
+ },
+ "https://www.fightful.com/wrestling/gcw-collective-expected-to-take-place-during-aew-revolution-week": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T02:21:43.440Z"
+ },
+ "https://www.fightful.com/wrestling/more-details-on-aew-revolution-at-sofi-stadium": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T02:21:43.241Z"
+ },
+ "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:21:43.036Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-11-25-viewership-drops-against-nfl-game-ranks-second-on-cable": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-03T02:20:37.611Z"
+ },
+ "https://www.fightful.com/wrestling/marcus-mathers-talks-training-in-the-hart-dungeon-its-dogs-in-there-man": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يبحثان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-03T02:16:58.276Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-pac-would-be-one-of-the-first-names-he-would-consider-for-the-aew-hall-of-fame": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T02:16:07.181Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-confirms-roh-will-be-part-of-aew-revolution-weekend": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T02:16:06.895Z"
+ },
+ "https://www.fightful.com/wrestling/marcus-mathers-says-his-wwe-id-release-isnt-a-loss-at-all-this-is-a-new-chapter": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T02:16:06.736Z"
+ },
+ "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T02:13:56.579Z"
+ },
  "https://www.wrestlinginc.com/2331296/aew-zayda-steel-christopher-daniels-hopes-bring-retired-star-back-mixed-tag-match": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts Television Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts TV Championship",
   "retry": true,
@@ -8,41 +103,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T02:08:32.648Z"
- },
- "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T02:11:00.036Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-results-12-2-2026-mercedes-mone-vs-marina-shafir-will-ospreay-c2-continues-queen-aminata-more": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T02:10:59.947Z"
- },
- "https://www.fightful.com/wrestling/tommy-end-to-challenge-amazing-red-for-hog-crown-jewel-title-at-hog-revelations": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T02:10:59.889Z"
- },
- "https://www.fightful.com/wrestling/kitsune-womens-wrestling-announces-show-for-2027-aew-revolution-weekend": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T02:10:58.819Z"
- },
- "https://www.fightful.com/wrestling/noam-dar-looks-back-on-reaction-he-received-at-2016-wwe-raw-in-scotland-says-he-was-surprised-by-his-pyro": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T02:10:57.287Z"
- },
- "https://www.fightful.com/wrestling/gcw-collective-expected-to-take-place-during-aew-revolution-week": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T02:10:26.536Z"
- },
- "https://www.fightful.com/wrestling/produce-x-josh-barnetts-devils-in-the-city-of-angels-set-for-april-9th-2027-in-los-angeles": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T01:52:59.546Z"
  },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
@@ -1938,15 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-26T17:35:38.008Z"
- },
- "https://www.fightful.com/wrestling/stone-cold-steve-austin-would-give-the-crowd-more-credit-than-he-would-himself-for-what-chants-longevity": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-26T17:35:16.301Z"
- },
- "https://www.ringsidenews.com/grayson-waller-fat-shames-mason-rook-calling-thanksgiving-wrestlemania-big-guys": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-26T16:30:55.084Z"
  }
 }
