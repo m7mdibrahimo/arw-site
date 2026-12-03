@@ -1,5 +1,15 @@
 [
   {
+    "id": 802277264,
+    "link": "https://www.ringsidenews.com/wwe-smackdowns-three-hour-format-gets-new-timeline-2027/",
+    "date": "Thu, 03 Dec 2026 13:06:48 +0000",
+    "date_gmt": "2026-12-03T13:06:48.000Z",
+    "title": {
+      "rendered": "WWE SmackDown’s Three-Hour Format Gets New Timeline for 2027"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2025/01/expected-timeline-for-smackdowns-two-hour-format-return-revealed-33.jpg?x42840"
+  },
+  {
     "id": 802277249,
     "link": "https://www.ringsidenews.com/big-cass-addresses-reuniting-enzo-amore-wwe/",
     "date": "Thu, 03 Dec 2026 12:37:00 +0000",
@@ -138,15 +148,5 @@
       "rendered": "John Cena Personally Asked WWE for Special Ticket Pricing for John Cena Classic"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/john-cena-personally-asked-wwe-for-special-ticket-pricing-for-john-cena-classic-24.jpg?x42840"
-  },
-  {
-    "id": 802276826,
-    "link": "https://www.ringsidenews.com/mjf-says-hed-beat-crap-out-goldberg-potential-match/",
-    "date": "Wed, 02 Dec 2026 20:57:57 +0000",
-    "date_gmt": "2026-12-02T20:57:57.000Z",
-    "title": {
-      "rendered": "MJF Says He’d “Beat the Crap” Out of Goldberg in Potential Match"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/mjf-says-hed-beat-the-crap-out-of-goldberg-in-potential-match-01.jpg?x42840"
   }
 ]
