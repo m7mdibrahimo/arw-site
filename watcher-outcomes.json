@@ -7,102 +7,107 @@
  "https://www.fightful.com/wrestling/fightful-awards-open-for-sponsorship-aew-dynamite-collision-highlights-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T20:18:57.434Z"
+  "at": "2026-12-03T20:33:04.902Z"
+ },
+ "https://www.fightful.com/wrestling/roman-reigns-not-expected-to-return-to-wwe-tv-until-january-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T20:32:12.521Z"
  },
  "https://www.fightful.com/wrestling/grayson-waller-was-considered-for-wwe-wrestlepalooza-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:15:59.407Z"
+  "at": "2026-12-03T20:32:12.361Z"
  },
  "https://www.fightful.com/wrestling/wwe-championship-set-to-be-major-focus-for-wwe-wrestlepalooza-card": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:15:59.266Z"
+  "at": "2026-12-03T20:32:12.237Z"
  },
  "https://www.fightful.com/wrestling/big-cass-explains-what-happened-in-fight-with-briscoes-at-g1-supercard": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-03T20:15:59.120Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T20:32:12.109Z"
  },
  "https://www.fightful.com/wrestling/penta-set-to-be-featured-in-top-spot-on-rey-mysterios-retirement-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ، نص الخبر قصير جدًا أو فاضي",
   "retry": true,
-  "at": "2026-12-03T20:14:46.244Z"
+  "at": "2026-12-03T20:31:22.330Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterios-retirement-show-will-be-branded-as-a-wwe-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:10:36.149Z"
+  "at": "2026-12-03T20:25:57.559Z"
  },
  "https://www.fightful.com/wrestling/dominik-mysterio-widely-expected-to-be-rey-mysterios-final-opponent": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:10:36.004Z"
+  "at": "2026-12-03T20:25:57.446Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-provides-injury-update-on-red-velvet-shes-not-gonna-be-cleared-to-wrestle-in-the-next-several-months": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T20:10:35.858Z"
+  "at": "2026-12-03T20:25:57.331Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-im-very-excited-to-extend-the-invitation-to-all-of-our-tremendous-partners-to-come-be-a-part-of-aew-revolution-week": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:09:39.267Z"
+  "at": "2026-12-03T20:24:18.497Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-on-recent-wrestling-tragedies-some-things-are-bigger-than-work": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:09:39.125Z"
+  "at": "2026-12-03T20:24:18.378Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-expects-zayda-steel-to-be-big-part-of-aew-roh-for-a-long-time": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، اسم في الخبر العربي مختلف عن الإنجليزي: Pure Championship — انقل الاسم أو اللقب كما في المصدر (آش/إم/هيذر باي إليغانس مصارعات مختلفات، و«بيور» لقب غير بطولة السيدات العالمية)",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
-  "at": "2026-12-03T20:09:38.980Z"
+  "at": "2026-12-03T20:24:18.258Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:08:35.828Z"
+  "at": "2026-12-03T20:22:33.152Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-thinks-2027-aew-revolution-weekend-is-perfect-place-for-roh-supercard-of-honor": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:08:35.615Z"
+  "at": "2026-12-03T20:22:32.980Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-i-didnt-lose-the-feeling-of-love-being-the-world-champion-just-lost-some-brain-cells": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:08:35.475Z"
+  "at": "2026-12-03T20:22:32.867Z"
  },
  "https://www.fightful.com/wrestling/cowboy-way-1-called-manders-thomas-shire-appear-as-security-guards-on-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:08:35.343Z"
+  "at": "2026-12-03T20:22:32.761Z"
  },
  "https://www.fightful.com/wrestling/wwe-announces-latest-performance-center-recruiting-class-including-son-of-tatanka": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:08:35.201Z"
+  "at": "2026-12-03T20:22:32.648Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T20:08:35.012Z"
+  "at": "2026-12-03T20:22:32.494Z"
  },
  "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T20:07:25.323Z"
+  "at": "2026-12-03T20:21:37.319Z"
  },
  "https://www.fightful.com/wrestling/342075-mjf-goldberg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T20:05:37.479Z"
+  "at": "2026-12-03T20:21:10.896Z"
  },
- "https://www.fightful.com/wrestling/roman-reigns-not-expected-to-return-to-wwe-tv-until-january-2027": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+ "https://www.ringsidenews.com/antonio-brown-admits-he-used-believe-undertaker-kane-real-brothers": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
-  "at": "2026-12-03T20:02:13.169Z"
+  "at": "2026-12-03T20:02:54.075Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-states-that-aew-will-have-huge-presence-during-2027-nfl-super-bowl-weekend": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
