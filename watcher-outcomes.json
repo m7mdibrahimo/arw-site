@@ -1,18 +1,13 @@
 {
+ "https://www.ringsidenews.com/jon-moxley-sparks-triple-h-diss-speculation-no-selling-pedigree-aew-dynamite": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T13:24:43.341Z"
+ },
  "https://www.ringsidenews.com/wwe-smackdowns-three-hour-format-gets-new-timeline-2027": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-03T13:11:38.847Z"
- },
- "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
-  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-12-03T13:00:44.254Z"
- },
- "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T13:15:11.483Z"
+  "at": "2026-12-03T13:21:52.915Z"
  },
  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2003,15 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-26T23:15:20.624Z"
- },
- "https://www.ringsidenews.com/fired-tna-referee-michael-romo-drawing-interest-multiple-wrestling-promotions": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-26T21:46:46.693Z"
- },
- "https://www.fightful.com/wrestling/cm-punk-says-he-was-fined-for-hitting-john-cena-with-a-piledriver-in-february-2013-match": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-26T20:27:33.749Z"
  }
 }
