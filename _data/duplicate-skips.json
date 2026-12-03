@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2317250/tna-world-champion-leon-slater-overcomes-trey-miguel-destination-x-main-event/": {
-    "matchedFile": "20261116003100-نتائج-عرض-tna-destination-x-15-نوفمبر-2026-مواجهة-ليون-سلاتر-وتراي-ميجيل-وأبرز-اللحظات.md",
-    "reason": "الخبر الجديد يغطي تفاصيل ونتائج الحدث الرئيسي لعرض TNA Destination X، وهو نفس الحدث والنزال الذي تم نشر تقرير نتائج كامل عنه في الخبر رقم 1.",
-    "at": "2026-11-16T02:06:40.674Z"
-  },
   "https://www.ringsidenews.com/mjfs-lawyer-threatens-legal-action-against-woman-he-accidentally-kicked-face-aew-full-gear/": {
     "matchedFile": "20261116050436-المستشار-القانوني-لام-جيه-اف-يصدر-بيانا-رسميا-بشأن-واقعة-المشجعة-في-عرض-aew-full-gear.md",
     "reason": "الخبر الجديد يكرر نفس تفاصيل بيان محامي ام جيه اف (مارك ستيرلينج) بشأن واقعة ركل المشجعة وسخريته من الموقف، وهو ما تم تغطيته مسبقاً في الخبر رقم [0].",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261203070823-إضافة-نزالات-ضمن-بطولة-continental-classic-والمزيد-إلى-عرض-aew-collision-القادم.md",
     "reason": "الخبر الجديد يعلن عن بطاقة نزالات عرض AEW Dynamite Winter Is Coming وتحديداً نزالات بطولة Continental Classic مثل نزال كيفن نايت وأورانج كاسيدي، وهو نفس الإعلان المتعلق بنزالات البطولة لعرض AEW القادم والذي تم تغطيته مسبقاً في الأخبار المنشورة.",
     "at": "2026-12-03T11:04:47.591Z"
+  },
+  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler/": {
+    "matchedFile": "20261203153700-بيج-كاس-يتحدث-عن-إمكانية-التحالف-مجددا-مع-إنزو-أموري-في-wwe.md",
+    "reason": "الخبر الجديد يتناول نفس التصريحات التي أدلى بها بيج كاس في برنامج Insight مع كريس فان فليت بشأن إمكانية لم شمله مع إنزو أموري مستقبلا وركيزه الحالي على مسيرته الفردية، وهو نفس مضمون الخبر المنشور برقم 0 المأخوذ من نفس المقابلة.",
+    "at": "2026-12-03T13:01:08.406Z"
   }
 }
