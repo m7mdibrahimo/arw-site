@@ -1,4 +1,99 @@
 {
+ "https://www.fightful.com/wrestling/noahs-hi69-sidelined-due-to-fractured-right-heel": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T21:36:43.384Z"
+ },
+ "https://www.fightful.com/wrestling/fightful-awards-open-for-sponsorship-aew-dynamite-collision-highlights-more-fight-size": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T21:36:41.366Z"
+ },
+ "https://www.fightful.com/wrestling/roman-reigns-not-expected-to-return-to-wwe-tv-until-january-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:35:04.911Z"
+ },
+ "https://www.fightful.com/wrestling/grayson-waller-was-considered-for-wwe-wrestlepalooza-appearance": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:35:04.732Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-championship-set-to-be-major-focus-for-wwe-wrestlepalooza-card": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:35:04.593Z"
+ },
+ "https://www.fightful.com/wrestling/big-cass-explains-what-happened-in-fight-with-briscoes-at-g1-supercard": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-03T21:35:04.450Z"
+ },
+ "https://www.fightful.com/wrestling/penta-set-to-be-featured-in-top-spot-on-rey-mysterios-retirement-show": {
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ، نص الخبر قصير جدًا أو فاضي",
+  "retry": true,
+  "at": "2026-12-03T21:33:30.766Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterios-retirement-show-will-be-branded-as-a-wwe-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:32:35.797Z"
+ },
+ "https://www.fightful.com/wrestling/dominik-mysterio-widely-expected-to-be-rey-mysterios-final-opponent": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:32:35.654Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-provides-injury-update-on-red-velvet-shes-not-gonna-be-cleared-to-wrestle-in-the-next-several-months": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T21:32:35.512Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-im-very-excited-to-extend-the-invitation-to-all-of-our-tremendous-partners-to-come-be-a-part-of-aew-revolution-week": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:31:41.176Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-on-recent-wrestling-tragedies-some-things-are-bigger-than-work": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:31:41.037Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:31:40.851Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-thinks-2027-aew-revolution-weekend-is-perfect-place-for-roh-supercard-of-honor": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:31:40.641Z"
+ },
+ "https://www.fightful.com/wrestling/will-ospreay-i-didnt-lose-the-feeling-of-love-being-the-world-champion-just-lost-some-brain-cells": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:31:40.503Z"
+ },
+ "https://www.fightful.com/wrestling/cowboy-way-1-called-manders-thomas-shire-appear-as-security-guards-on-aew-dynamite": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:31:40.374Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-announces-latest-performance-center-recruiting-class-including-son-of-tatanka": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T21:31:40.235Z"
+ },
+ "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T21:31:40.053Z"
+ },
+ "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T21:30:46.667Z"
+ },
  "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -13,96 +108,6 @@
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Wagner",
   "retry": true,
   "at": "2026-12-03T21:33:39.910Z"
- },
- "https://www.fightful.com/wrestling/fightful-awards-open-for-sponsorship-aew-dynamite-collision-highlights-more-fight-size": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T21:24:09.553Z"
- },
- "https://www.fightful.com/wrestling/roman-reigns-not-expected-to-return-to-wwe-tv-until-january-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:23:06.966Z"
- },
- "https://www.fightful.com/wrestling/grayson-waller-was-considered-for-wwe-wrestlepalooza-appearance": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:23:06.844Z"
- },
- "https://www.fightful.com/wrestling/wwe-championship-set-to-be-major-focus-for-wwe-wrestlepalooza-card": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:23:06.747Z"
- },
- "https://www.fightful.com/wrestling/big-cass-explains-what-happened-in-fight-with-briscoes-at-g1-supercard": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-03T21:23:06.643Z"
- },
- "https://www.fightful.com/wrestling/penta-set-to-be-featured-in-top-spot-on-rey-mysterios-retirement-show": {
-  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ، نص الخبر قصير جدًا أو فاضي",
-  "retry": true,
-  "at": "2026-12-03T21:22:05.824Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterios-retirement-show-will-be-branded-as-a-wwe-event": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:20:16.841Z"
- },
- "https://www.fightful.com/wrestling/dominik-mysterio-widely-expected-to-be-rey-mysterios-final-opponent": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:20:16.742Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-provides-injury-update-on-red-velvet-shes-not-gonna-be-cleared-to-wrestle-in-the-next-several-months": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T21:20:16.642Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-im-very-excited-to-extend-the-invitation-to-all-of-our-tremendous-partners-to-come-be-a-part-of-aew-revolution-week": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:18:17.183Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-on-recent-wrestling-tragedies-some-things-are-bigger-than-work": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:18:17.084Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:17:20.919Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-thinks-2027-aew-revolution-weekend-is-perfect-place-for-roh-supercard-of-honor": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:17:20.769Z"
- },
- "https://www.fightful.com/wrestling/will-ospreay-i-didnt-lose-the-feeling-of-love-being-the-world-champion-just-lost-some-brain-cells": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:17:20.671Z"
- },
- "https://www.fightful.com/wrestling/cowboy-way-1-called-manders-thomas-shire-appear-as-security-guards-on-aew-dynamite": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:17:20.581Z"
- },
- "https://www.fightful.com/wrestling/wwe-announces-latest-performance-center-recruiting-class-including-son-of-tatanka": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T21:17:20.481Z"
- },
- "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T21:17:20.351Z"
- },
- "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T21:16:36.171Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-expects-zayda-steel-to-be-big-part-of-aew-roh-for-a-long-time": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-27T16:39:28.498Z"
- },
- "https://www.ringsidenews.com/rey-mysterio-reveals-deal-he-made-his-daughter-before-letting-her-wrestle": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T16:31:06.252Z"
  }
 }
