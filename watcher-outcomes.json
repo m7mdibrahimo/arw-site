@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2334444/kyle-fletcher-earns-shot-vacant-aew-world-title": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T03:59:28.135Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-to-face-mjf-for-vacant-aew-world-title-in-ladder-match-at-aew-worlds-end": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -98,11 +103,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-03T03:54:35.271Z"
- },
- "https://www.wrestlinginc.com/2334444/kyle-fletcher-earns-shot-vacant-aew-world-title": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T03:39:50.511Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-says-his-wwe-id-release-isnt-a-loss-at-all-this-is-a-new-chapter": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
