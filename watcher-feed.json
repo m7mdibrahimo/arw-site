@@ -1,5 +1,25 @@
 [
   {
+    "id": 342028,
+    "link": "https://www.fightful.com/wrestling/two-continental-classic-matches-more-added-to-12-5-aew-collision/",
+    "date": "2026-12-02T23:08:23",
+    "date_gmt": "2026-12-03T04:08:23",
+    "title": {
+      "rendered": "Two Continental Classic Matches, More Added To 12/5 AEW Collision"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02230805/Screenshot-2026-12-02-at-11.07.37-PM.png"
+  },
+  {
+    "id": 339831,
+    "link": "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive/",
+    "date": "2026-12-02T23:05:00",
+    "date_gmt": "2026-12-03T04:05:00",
+    "title": {
+      "rendered": "AEW Continental Classic 2026 Standings And Results Archive"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/11/17205504/aew_continental_classic_1.jpg"
+  },
+  {
     "id": 341990,
     "link": "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap/",
     "date": "2026-12-02T23:01:33",
@@ -278,25 +298,5 @@
       "rendered": "Tony Khan Confirms ROH Will Be Part Of AEW Revolution Weekend"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/31235203/Screenshot-408.png"
-  },
-  {
-    "id": 341903,
-    "link": "https://www.fightful.com/wrestling/marcus-mathers-says-his-wwe-id-release-isnt-a-loss-at-all-this-is-a-new-chapter/",
-    "date": "2026-12-02T13:02:35",
-    "date_gmt": "2026-12-02T18:02:35",
-    "title": {
-      "rendered": "Marcus Mathers Says His WWE ID Release &#8216;Isn&#8217;t A Loss At All&#8217;: &#8216;This Is A New Chapter&#8217;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/12150413/843324447_1703105178486293_4971506532942817299_n-e1794513873505.jpg"
-  },
-  {
-    "id": 341908,
-    "link": "https://www.fightful.com/wrestling/myka-lockwood-looks-back-at-nxt-tv-in-ring-debut-that-was-the-best-night-of-my-life/",
-    "date": "2026-12-02T12:48:00",
-    "date_gmt": "2026-12-02T17:48:00",
-    "title": {
-      "rendered": "Myka Lockwood Looks Back At NXT TV In-Ring Debut: &#8220;That Was The Best Night Of My Life&#8221;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/24203218/HX7wyfEXcAAwnbT.jpg"
   }
 ]
