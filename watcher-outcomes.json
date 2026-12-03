@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2334444/kyle-fletcher-earns-shot-vacant-aew-world-title": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T03:39:50.511Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-to-face-mjf-for-vacant-aew-world-title-in-ladder-match-at-aew-worlds-end": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-26T18:12:00.525Z"
- },
- "https://www.fightful.com/wrestling/logan-paul-announced-to-return-to-the-ring-for-wwe-at-december-26th-live-event-at-madison-square-garden": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-26T17:56:18.187Z"
  }
 }
