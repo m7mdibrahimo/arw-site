@@ -6174,15 +6174,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 28.11.2026 مترجم",
-    "lastAttempt": 1796299576203,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796300453507,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261130223237-cmll-viernes-espectacular-27-11-2026": {
     "publishedAt": 1796071659748,
