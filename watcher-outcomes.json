@@ -1,18 +1,13 @@
 {
  "https://www.ringsidenews.com/antonio-brown-admits-he-used-believe-undertaker-kane-real-brothers": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («ويحققان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Wagner",
   "retry": true,
-  "at": "2026-12-03T19:22:24.139Z"
+  "at": "2026-12-03T19:30:23.803Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T19:26:02.755Z"
- },
- "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T19:05:45.927Z"
  },
  "https://www.fightful.com/wrestling/342075-mjf-goldberg": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -43,6 +38,11 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-03T19:10:57.579Z"
+ },
+ "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T19:05:45.927Z"
  },
  "https://www.wrestlinginc.com/2335167/joey-janela-announces-11th-edition-eponymous-gcw-spring-break": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
