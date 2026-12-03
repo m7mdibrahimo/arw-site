@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2316787/tna-destination-x-november-15-2026-results/": {
-    "matchedFile": "20261116003100-نتائج-عرض-tna-destination-x-15-نوفمبر-2026-مواجهة-ليون-سلاتر-وتراي-ميجيل-وأبرز-اللحظات.md",
-    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
-    "at": "2026-11-16T00:54:56.598Z"
-  },
   "https://www.fightful.com/wrestling/kc-navarro-wins-mens-ultimate-x-match-at-tna-destination-x-becomes-no-1-contender-to-x-division-title/": {
     "matchedFile": "20261116040704-كي-سي-نافارو-يفوز-بنزال-ألتيميت-إكس-للرجال-في-عرض-tna-destination-x-2026.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (فوز كي سي نافارو بنزال ألتيميت إكس في عرض TNA Destination X) الذي تم تغطيته بالفعل في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261203071611-تحديث-بطولة-aew-continental-classic-لعام-2026-الليلة-الخامسة-في-عرض-aew-dynamite-وaew-collision.md",
     "reason": "الخبر الجديد يغطي نفس نتائج نزالات الليلة الخامسة من بطولة AEW Continental Classic التي تم تغطيتها بالفعل في الخبر المنشور.",
     "at": "2026-12-03T08:52:50.293Z"
+  },
+  "https://www.fightful.com/wrestling/aew-dynamite-results-12-2-2026-mercedes-mone-vs-marina-shafir-will-ospreay-c2-continues-queen-aminata-more/": {
+    "matchedFile": "20261203070747-مرسيدس-موني-تحتفظ-ببطولة-aew-العالمية-للسيدات-بفضل-تدخل-فريق-ذا-كات.md",
+    "reason": "الخبر الجديد يعيد سرد نتائج عرض AEW Dynamite التي تم تغطيتها بالفعل في الخبر رقم 2، وتحديداً نزال مرسيدس موني ومارينا شافير، بالإضافة إلى نتائج النزالات الأخرى التي تم ذكرها في سياق العرض.",
+    "at": "2026-12-03T09:11:53.014Z"
   }
 }

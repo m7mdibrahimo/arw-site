@@ -5,129 +5,124 @@
   "at": "2026-12-03T09:14:17.386Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، تقرير نتائج بلا أي نتيجة",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T09:01:58.321Z"
+  "at": "2026-12-03T09:16:32.989Z"
  },
  "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
   "retry": true,
-  "at": "2026-12-03T09:01:18.790Z"
+  "at": "2026-12-03T09:16:13.344Z"
  },
  "https://www.fightful.com/wrestling/young-bucks-vs-motor-city-machine-guns-official-for-aew-worlds-end": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-03T08:59:20.437Z"
+  "at": "2026-12-03T09:15:35.194Z"
  },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
-  "at": "2026-12-03T08:55:08.504Z"
+  "at": "2026-12-03T09:15:13.400Z"
  },
  "https://www.fightful.com/wrestling/continental-classic-bout-set-for-aew-dynamite-winter-is-coming": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-03T08:53:52.961Z"
- },
- "https://www.fightful.com/wrestling/two-continental-classic-matches-more-added-to-12-5-aew-collision": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T08:53:31.174Z"
+  "at": "2026-12-03T09:14:35.905Z"
+ },
+ "https://www.fightful.com/wrestling/two-continental-classic-matches-more-added-to-12-5-aew-collision": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-03T09:14:10.085Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T08:52:50.384Z"
+  "at": "2026-12-03T09:13:28.257Z"
+ },
+ "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T09:13:28.180Z"
  },
  "https://www.fightful.com/wrestling/aew-womens-tag-team-title-bout-set-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T08:52:49.446Z"
+  "at": "2026-12-03T09:13:28.022Z"
  },
  "https://www.fightful.com/wrestling/wwe-evolve-results-12-2": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثانية: نزال فردي، الحدث الرئيسي (Main Event): نزال على بطولة WWE EVOLVE للسيدات — اكتب الفائز زي المصدر وبالماضي",
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثانية: نزال فردي، المواجهة الثالثة: بطولة WWE EVOLVE للسيدات — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
-  "at": "2026-12-03T08:52:49.299Z"
+  "at": "2026-12-03T09:13:27.898Z"
  },
  "https://www.fightful.com/wrestling/details-on-injury-to-will-ospreay": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T08:52:22.785Z"
+  "at": "2026-12-03T09:13:05.678Z"
  },
  "https://www.fightful.com/wrestling/gcw-the-collective-2027-taking-place-april-9th-11th-during-aew-revolution-week-in-los-angeles": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T08:52:22.642Z"
+  "at": "2026-12-03T09:13:05.549Z"
  },
  "https://www.fightful.com/wrestling/produce-x-josh-barnetts-devils-in-the-city-of-angels-set-for-april-9th-2027-in-los-angeles": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T08:51:07.787Z"
+  "at": "2026-12-03T09:12:12.366Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-pays-tribute-to-jermaine-haley-bronson-reed-on-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T08:50:22.051Z"
+  "at": "2026-12-03T09:11:53.261Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T08:50:21.903Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-results-12-2-2026-mercedes-mone-vs-marina-shafir-will-ospreay-c2-continues-queen-aminata-more": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T08:50:21.751Z"
+  "at": "2026-12-03T09:11:53.139Z"
  },
  "https://www.fightful.com/wrestling/tommy-end-to-challenge-amazing-red-for-hog-crown-jewel-title-at-hog-revelations": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T08:49:50.582Z"
+  "at": "2026-12-03T09:11:19.495Z"
  },
  "https://www.fightful.com/wrestling/kitsune-womens-wrestling-announces-show-for-2027-aew-revolution-weekend": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T08:49:26.405Z"
+  "at": "2026-12-03T09:11:02.741Z"
  },
  "https://www.fightful.com/wrestling/noam-dar-looks-back-on-reaction-he-received-at-2016-wwe-raw-in-scotland-says-he-was-surprised-by-his-pyro": {
-  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T08:44:19.823Z"
+  "at": "2026-12-03T09:09:36.542Z"
  },
  "https://www.fightful.com/wrestling/gcw-collective-expected-to-take-place-during-aew-revolution-week": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T08:39:11.664Z"
+  "at": "2026-12-03T09:08:17.030Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-aew-revolution-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T08:39:11.473Z"
+  "at": "2026-12-03T09:08:16.870Z"
  },
  "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Intercontinental Championship",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T08:39:11.282Z"
+  "at": "2026-12-03T09:08:16.705Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-11-25-viewership-drops-against-nfl-game-ranks-second-on-cable": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T08:37:31.805Z"
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-03T09:05:42.268Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-talks-training-in-the-hart-dungeon-its-dogs-in-there-man": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T08:36:30.335Z"
+  "at": "2026-12-03T09:04:43.098Z"
  },
  "https://www.wrestlinginc.com/2334457/aew-continental-classic-2026-update-night-5-update-dyamite-collision": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T07:54:45.289Z"
- },
- "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T07:49:31.775Z"
  },
  "https://www.fightful.com/wrestling/aew-pays-tribute-to-jermaine-haley-bronson-reed-with-a-video-package-on-aew-dynamite": {
   "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
