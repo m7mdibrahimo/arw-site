@@ -6189,7 +6189,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "lastAttempt": 1796327684390,
+    "lastAttempt": 1796328589825,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6298,16 +6298,14 @@
     "publishedAt": 1796327714444,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سي ام ال ال دومينغو فاميليار 29.11.2026 مترجم",
-    "lastAttempt": 1796327731093,
+    "lastAttempt": 1796328632554,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
     "reviewPlatforms": [],
@@ -6347,6 +6345,45 @@
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السابعة) 01.12.2026 مترجم",
     "lastAttempt": 1796327852594,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261203214733-tna-xplosion-27-11-2026": {
+    "publishedAt": 1796328660332,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض تي ان ايه اكسبلوجن 27.11.2026 مترجم",
+    "lastAttempt": 1796328671327,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261203215548-aew-dynamite-02-12-2026": {
+    "publishedAt": 1796328693383,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض داينامايت 02.12.2026 مترجم",
+    "lastAttempt": 1796328703303,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261203215959-aew-collision-02-12-2026": {
+    "publishedAt": 1796328730145,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض كوليجن 02.12.2026 مترجم",
+    "lastAttempt": 1796328742167,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
