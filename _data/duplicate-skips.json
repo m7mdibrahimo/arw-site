@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/countdown-to-tna-destination-x-2026-live-and-free-at-5pm-et-on-november-15th/": {
-    "matchedFile": "20261114213816-اتحاد-tna-يؤكد-إقامة-عرض-destination-x-يوم-15-نوفمبر-رغم-أزمة-السفر.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث (عرض TNA Destination X 2026) وموعد إقامته، وتفاصيل البث المجاني لا تعتبر تطوراً جوهرياً يمنع كونه تكراراً لنفس الإعلان.",
-    "at": "2026-11-15T21:42:23.215Z"
-  },
   "https://www.ringsidenews.com/elijah-announces-tna-wrestling-radio-partnership-iheartradio-following-wwes-radio-launch/": {
     "matchedFile": "20261116014939-tna-wrestling-تطلق-برنامجا-إذاعيا-جديدا-عبر-شراكة-مع-iheartradio.md",
     "reason": "الخبر الجديد يغطي نفس واقعة إعلان الشراكة بين TNA وiHeartRadio لإطلاق إذاعة TNA Wrestling Radio، وهي نفس الواقعة المغطاة في الخبر المنشور مسبقاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261203041155-ويل-أوسبراي-يكرم-برونسون-ريد-في-افتتاح-عرض-aew-dynamite.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (تكريم ويل أوسبراي لبرونسون ريد في عرض AEW Dynamite) الذي تم تغطيته بالفعل في الخبر رقم 0، والتفاصيل الإضافية مثل التخلي عن اللقب لا تغير من كون الحدث الرئيسي مكرراً.",
     "at": "2026-12-03T01:36:47.130Z"
+  },
+  "https://www.wrestlinginc.com/2334426/will-ospreay-relinquishes-aew-world-championship-due-injury/": {
+    "matchedFile": "20261203041601-ويل-أوسبراي-يتخلى-عن-بطولة-aew-العالمية-بسبب-إصابة-في-العين.md",
+    "reason": "الخبران يتحدثان عن نفس الحدث الرئيسي وهو تخلي ويل أوسبراي عن بطولة AEW العالمية في عرض Dynamite بتاريخ 2 ديسمبر، والاختلاف في سبب الإصابة (العين مقابل الرأس) وتفاصيل الرثاء لا يغير من كون الحدث الأساسي هو نفسه.",
+    "at": "2026-12-03T01:53:03.069Z"
   }
 }
