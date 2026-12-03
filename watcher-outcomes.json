@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-2-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T00:33:49.536Z"
+ },
  "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-26T15:22:04.690Z"
- },
- "https://www.wrestlinginc.com/2328995/tna-righteous-contract-status-backstage-update": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-26T15:15:25.816Z"
  }
 }
