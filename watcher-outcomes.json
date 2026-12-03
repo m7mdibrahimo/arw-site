@@ -1,8 +1,13 @@
 {
- "https://www.fightful.com/wrestling/produce-x-josh-barnetts-devils-in-the-city-of-angels-set-for-april-9th-2027-in-los-angeles": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+ "https://www.wrestlinginc.com/2331296/aew-zayda-steel-christopher-daniels-hopes-bring-retired-star-back-mixed-tag-match": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts Television Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts TV Championship",
   "retry": true,
-  "at": "2026-12-03T01:52:59.546Z"
+  "at": "2026-12-03T02:08:54.771Z"
+ },
+ "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T02:08:32.648Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -34,45 +39,10 @@
   "retry": false,
   "at": "2026-12-03T01:58:49.464Z"
  },
- "https://www.fightful.com/wrestling/more-details-on-aew-revolution-at-sofi-stadium": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T01:57:46.939Z"
- },
- "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Intercontinental Championship",
+ "https://www.fightful.com/wrestling/produce-x-josh-barnetts-devils-in-the-city-of-angels-set-for-april-9th-2027-in-los-angeles": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T01:57:46.759Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-11-25-viewership-drops-against-nfl-game-ranks-second-on-cable": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T01:56:49.541Z"
- },
- "https://www.fightful.com/wrestling/marcus-mathers-talks-training-in-the-hart-dungeon-its-dogs-in-there-man": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Paul Heyman",
-  "retry": true,
-  "at": "2026-12-03T01:55:51.041Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-pac-would-be-one-of-the-first-names-he-would-consider-for-the-aew-hall-of-fame": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T01:54:52.301Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-confirms-roh-will-be-part-of-aew-revolution-weekend": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T01:54:52.041Z"
- },
- "https://www.fightful.com/wrestling/marcus-mathers-says-his-wwe-id-release-isnt-a-loss-at-all-this-is-a-new-chapter": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T01:54:51.898Z"
- },
- "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T01:53:54.953Z"
+  "at": "2026-12-03T01:52:59.546Z"
  },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
@@ -128,11 +98,6 @@
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Pequeño Pierroth، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
   "at": "2026-12-03T01:46:46.713Z"
- },
- "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T01:45:51.626Z"
  },
  "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-2-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
