@@ -14,65 +14,10 @@
   "retry": true,
   "at": "2026-12-03T19:36:34.430Z"
  },
- "https://www.fightful.com/wrestling/tony-khan-provides-injury-update-on-red-velvet-shes-not-gonna-be-cleared-to-wrestle-in-the-next-several-months": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T19:36:33.775Z"
- },
  "https://www.fightful.com/wrestling/tony-khan-im-very-excited-to-extend-the-invitation-to-all-of-our-tremendous-partners-to-come-be-a-part-of-aew-revolution-week": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T19:36:32.469Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-on-recent-wrestling-tragedies-some-things-are-bigger-than-work": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T19:36:29.430Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-expects-zayda-steel-to-be-big-part-of-aew-roh-for-a-long-time": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T19:36:29.297Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T19:33:06.173Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-thinks-2027-aew-revolution-weekend-is-perfect-place-for-roh-supercard-of-honor": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T19:33:06.052Z"
- },
- "https://www.fightful.com/wrestling/will-ospreay-i-didnt-lose-the-feeling-of-love-being-the-world-champion-just-lost-some-brain-cells": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T19:33:05.931Z"
- },
- "https://www.fightful.com/wrestling/cowboy-way-1-called-manders-thomas-shire-appear-as-security-guards-on-aew-dynamite": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T19:33:05.820Z"
- },
- "https://www.fightful.com/wrestling/wwe-announces-latest-performance-center-recruiting-class-including-son-of-tatanka": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T19:33:05.698Z"
- },
- "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T19:33:05.537Z"
- },
- "https://www.fightful.com/wrestling/342075-mjf-goldberg": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T19:30:54.939Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-3": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T19:30:54.757Z"
  },
  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -98,11 +43,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-03T19:10:57.579Z"
- },
- "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T19:05:45.927Z"
  },
  "https://www.wrestlinginc.com/2335167/joey-janela-announces-11th-edition-eponymous-gcw-spring-break": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
@@ -1983,15 +1923,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-27T14:58:15.106Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-spoilers-for-11-26-taped-on-11-25": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-27T14:44:05.982Z"
- },
- "https://www.ringsidenews.com/original-plans-behind-nick-patricks-nwo-heel-turn": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T14:13:09.364Z"
  }
 }
