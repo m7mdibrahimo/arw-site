@@ -6189,7 +6189,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "lastAttempt": 1796328589825,
+    "lastAttempt": 1796329485785,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6301,7 +6301,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سي ام ال ال دومينغو فاميليار 29.11.2026 مترجم",
-    "lastAttempt": 1796328632554,
+    "lastAttempt": 1796329489089,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6318,9 +6318,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض سي ام ال ال لونيس كلاسيكو 30.11.2026 مترجم",
-    "lastAttempt": 1796327771067,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796329490016,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
