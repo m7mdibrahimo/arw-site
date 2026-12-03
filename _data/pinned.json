@@ -1,5 +1,27 @@
 [
   {
+    "url": "/shows/aew-dynamite-02-12-2026/",
+    "title": "عرض داينامايت 02.12.2026 مترجم",
+    "subtitle": "AEW Dynamite 02.12.2026",
+    "image": "/content/images/r3lai5tp65uj5p9e.jpg?w=800",
+    "federation": "AEW",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/aew-collision-02-12-2026/",
+    "title": "عرض كوليجن 02.12.2026 مترجم",
+    "subtitle": "AEW Collision 02.12.2026",
+    "image": "/content/images/y07b7uh1zk66z81s.jpg?w=800",
+    "federation": "AEW",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض كوليجن مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-raw-30-11-2026/",
     "title": "عرض الرو 30.11.2026 مترجم",
     "subtitle": "WWE RAW 30.11.2026",
@@ -64,49 +86,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض سماك داون مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/aew-collision-thanksgiving-26-11-2026/",
-    "title": "عرض كوليجن 26.11.2026 مترجم",
-    "subtitle": "AEW Collision Thanksgiving 26.11.2026",
-    "image": "/content/images/kgx7uzvoc685b9yt.jpg?w=800",
-    "federation": "AEW",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض كوليجن مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/tna-impact-thanksgiving-special-26-11-2026/",
-    "title": "عرض تي ان ايه امباكت 26.11.2026 مترجم",
-    "subtitle": "TNA iMPACT Thanksgiving Special 26.11.2026",
-    "image": "/content/images/v1k27zfhahl7q2z0.jpg?w=800",
-    "federation": "TNA",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض تي ان ايه امباكت مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/aew-dynamite-thanksgiving-eve-25-11-2026/",
-    "title": "عرض داينامايت 25.11.2026 مترجم",
-    "subtitle": "AEW Dynamite Thanksgiving Eve 25.11.2026",
-    "image": "/content/images/lqimkqdvqd50l22z.jpg?w=800",
-    "federation": "AEW",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-nxt-24-11-2026/",
-    "title": "عرض ان اكس تي 24.11.2026 مترجم",
-    "subtitle": "WWE NXT 24.11.2026",
-    "image": "/content/images/yr5bvzzak9pdiwgb.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ان اكس تي مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
