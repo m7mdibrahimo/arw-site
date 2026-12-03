@@ -1,8 +1,8 @@
 {
  "https://www.wrestlinginc.com/2335167/joey-janela-announces-11th-edition-eponymous-gcw-spring-break": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
-  "retry": true,
-  "at": "2026-12-03T18:44:01.720Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T19:04:50.923Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -24,11 +24,6 @@
   "retry": false,
   "at": "2026-12-03T18:43:33.520Z"
  },
- "https://www.ringsidenews.com/roman-reigns-wwe-status-remainder-2026-revealed": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-03T18:30:51.999Z"
- },
  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -38,11 +33,6 @@
   "reason": "المراجعة رفضته: المواجهة مكتوبة «نزال فرق سداسي» والفائزين أربعة — ٤ ضد ٤ هو «نزال فرق ثماني»، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
   "at": "2026-12-03T18:42:20.552Z"
- },
- "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
-  "retry": true,
-  "at": "2026-12-03T18:27:57.808Z"
  },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
@@ -68,6 +58,11 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-03T18:30:51.999Z"
+ },
+ "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
+  "retry": true,
+  "at": "2026-12-03T18:27:57.808Z"
  },
  "https://www.ringsidenews.com/tony-khans-roh-final-battle-media-call-highlights-december-3-2026": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
