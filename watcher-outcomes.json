@@ -1,8 +1,8 @@
 {
- "https://www.ringsidenews.com/tony-khans-roh-final-battle-media-call-highlights-december-3-2026": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
-  "retry": false,
-  "at": "2026-12-03T18:16:13.014Z"
+ "https://www.ringsidenews.com/roman-reigns-wwe-status-remainder-2026-revealed": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-03T18:30:51.999Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -38,6 +38,11 @@
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
   "retry": true,
   "at": "2026-12-03T18:16:18.811Z"
+ },
+ "https://www.ringsidenews.com/tony-khans-roh-final-battle-media-call-highlights-december-3-2026": {
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
+  "retry": false,
+  "at": "2026-12-03T18:16:13.014Z"
  },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-27T02:34:34.181Z"
- },
- "https://www.fightful.com/wrestling/wwe-womens-tag-team-title-bout-more-added-to-11-27-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-27T01:52:47.321Z"
  }
 }
