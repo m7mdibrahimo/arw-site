@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/deonna-purrazzo-clears-misleading-headlines-about-womens-wrestling-comments/": {
-    "matchedFile": "20261114225444-ديونا-بورازو-تنتقد-اتحاد-aew-لعدم-تطوير-شخصيتها.md",
-    "reason": "الخبر الجديد يعتبر توضيحا وردا مباشرا من ديونا بورازو على الجدل والتصريحات السابقة التي نشرت في الخبر رقم 0.",
-    "at": "2026-11-16T16:34:14.533Z"
-  },
   "https://www.fightful.com/wrestling/details-on-tna-wrestling-radio-on-iheartradio/": {
     "matchedFile": "20261116014939-tna-wrestling-تطلق-برنامجا-إذاعيا-جديدا-عبر-شراكة-مع-iheartradio.md",
     "reason": "الخبر الجديد يعيد نفس تفاصيل إطلاق محطة TNA Wrestling Radio عبر منصة iHeartRadio والتي تم الإعلان عنها خلال عرض Destination X، وهو نفس الحدث المعروض في الخبر المنشور مسبقاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261203045614-اتحاد-aew-يكرم-جيرماين-هالي-برونسون-ريد-بفقرة-فيديو-في-عرض-aew-dynamite.md",
     "reason": "الخبر الجديد يتحدث عن تفاصيل تكريم برونسون ريد في عرض AEW Dynamite وأسباب اختيار يوم الثاني من ديسمبر وعمل فريق الإنتاج على الفيديو، وهي نفس تفاصيل التكريم والفيديو التي تم تغطيتها بالفعل في الخبر رقم [1] والخبر رقم [0].",
     "at": "2026-12-03T15:40:54.449Z"
+  },
+  "https://www.ringsidenews.com/wwe-discussing-plans-keep-free-agents-away-aew-revolution-weekend/": {
+    "matchedFile": "20261203164224-مخاوف-لدى-منظمي-المصارعة-المستقلة-من-رد-فعل-wwe-بسبب-أيام-عرض-aew-revolution-2027.md",
+    "reason": "الخبر الجديد يكرر نفس تفاصيل نقاشات WWE لإقامة فعالية لجذب المصارعين الأحرار ومخاوف المنظمين من رد فعل WWE المتعلقة بأسبوع عرض AEW Revolution 2027 المذكورة في الخبر (0).",
+    "at": "2026-12-03T15:58:02.662Z"
   }
 }
