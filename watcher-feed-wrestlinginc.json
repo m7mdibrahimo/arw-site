@@ -1,5 +1,15 @@
 [
   {
+    "id": 3689221353,
+    "link": "https://www.wrestlinginc.com/2335330/internal-wwe-response-aew-revolution-2027-sofi-stadium-los-angeles/",
+    "date": "Thu, 03 Dec 2026 19:51:15 +0000",
+    "date_gmt": "2026-12-03T19:51:15.000Z",
+    "title": {
+      "rendered": "Backstage News On Internal WWE Response To AEW Revolution 2027 Coming To SoFi Stadium"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-news-on-internal-wwe-response-to-aew-revolution-2027-coming-to-sofi-stadium/l-intro-1796327248.jpg"
+  },
+  {
     "id": 5119800595,
     "link": "https://www.wrestlinginc.com/2335167/joey-janela-announces-11th-edition-eponymous-gcw-spring-break/",
     "date": "Thu, 03 Dec 2026 18:31:14 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Backstage Report On AEW Revolution SoFi Stadium Announcement"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-aew-revolution-sofi-stadium-announcement/l-intro-1796250240.jpg"
-  },
-  {
-    "id": 2545060745,
-    "link": "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results/",
-    "date": "Wed, 02 Dec 2026 22:00:00 +0000",
-    "date_gmt": "2026-12-02T22:00:00.000Z",
-    "title": {
-      "rendered": "AEW Dynamite & Collision Results 12/2/26 W/ Live Updates: AEW Champion Steps Down"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-results-12226-w-live-updates/l-intro-1796183937.jpg"
   }
 ]
