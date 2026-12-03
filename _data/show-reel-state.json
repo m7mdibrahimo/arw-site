@@ -6223,7 +6223,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة) 29.11.2026 مترجم",
-    "lastAttempt": 1796337285267,
+    "lastAttempt": 1796338128844,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6331,7 +6331,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سي ام ال ال مارتيس بوبيولاريس 01.12.2026 مترجم",
-    "lastAttempt": 1796337324823,
+    "lastAttempt": 1796338133263,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6348,9 +6348,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السابعة) 01.12.2026 مترجم",
-    "lastAttempt": 1796327852594,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796338134450,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
