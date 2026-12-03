@@ -1,18 +1,13 @@
 {
  "https://www.ringsidenews.com/kurt-angle-believes-rocks-wwe-retirement-could-bigger-than-john-cenas": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T20:57:00.714Z"
+  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
+  "retry": false,
+  "at": "2026-12-03T21:04:18.019Z"
  },
  "https://www.ringsidenews.com/antonio-brown-admits-he-used-believe-undertaker-kane-real-brothers": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («ويحققان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Wagner",
   "retry": true,
-  "at": "2026-12-03T20:56:03.797Z"
- },
- "https://www.ringsidenews.com/kurt-angle-calls-out-wwe-wasting-baron-corbins-wrestlemania-victory-him": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T20:50:46.421Z"
+  "at": "2026-12-03T21:00:56.740Z"
  },
  "https://www.fightful.com/wrestling/fightful-awards-open-for-sponsorship-aew-dynamite-collision-highlights-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -43,6 +38,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T20:54:27.510Z"
+ },
+ "https://www.ringsidenews.com/kurt-angle-calls-out-wwe-wasting-baron-corbins-wrestlemania-victory-him": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T20:50:46.421Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterios-retirement-show-will-be-branded-as-a-wwe-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
