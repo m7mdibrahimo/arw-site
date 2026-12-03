@@ -5,89 +5,89 @@
   "at": "2026-12-03T00:06:52.614Z"
  },
  "https://www.fightful.com/wrestling/kitsune-womens-wrestling-announces-show-for-2027-aew-revolution-weekend": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T00:00:53.535Z"
+  "at": "2026-12-03T00:14:45.001Z"
  },
  "https://www.fightful.com/wrestling/noam-dar-looks-back-on-reaction-he-received-at-2016-wwe-raw-in-scotland-says-he-was-surprised-by-his-pyro": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T00:00:08.005Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T00:14:44.494Z"
  },
  "https://www.fightful.com/wrestling/gcw-collective-expected-to-take-place-during-aew-revolution-week": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T23:59:48.472Z"
+  "at": "2026-12-03T00:14:22.557Z"
  },
  "https://www.fightful.com/wrestling/john-cena-says-he-asked-wwe-for-special-ticket-pricing-for-john-cena-classic": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T23:59:48.322Z"
+  "at": "2026-12-03T00:14:22.451Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-aew-revolution-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T23:59:02.182Z"
+  "at": "2026-12-03T00:13:19.503Z"
  },
  "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T23:59:01.985Z"
+  "at": "2026-12-03T00:13:19.360Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-11-25-viewership-drops-against-nfl-game-ranks-second-on-cable": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-02T23:58:18.686Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T00:06:37.658Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-talks-training-in-the-hart-dungeon-its-dogs-in-there-man": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: فعل مثنى («يبحثان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-02T23:58:00.462Z"
+  "at": "2026-12-03T00:05:43.002Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-pac-would-be-one-of-the-first-names-he-would-consider-for-the-aew-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T23:56:57.485Z"
+  "at": "2026-12-03T00:04:41.440Z"
  },
  "https://www.fightful.com/wrestling/team-mexico-celebration-added-to-12-5-aaa-on-fox": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T23:56:57.250Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T00:04:41.272Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-confirms-roh-will-be-part-of-aew-revolution-weekend": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T23:56:31.760Z"
+  "at": "2026-12-03T00:03:44.885Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-says-his-wwe-id-release-isnt-a-loss-at-all-this-is-a-new-chapter": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-02T23:56:31.610Z"
+  "at": "2026-12-03T00:03:44.784Z"
  },
  "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T23:55:53.252Z"
+  "at": "2026-12-03T00:03:28.585Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-11-30-2026-sky-team-vs-galeon-fantasma-volador-jr-vs-black-tiger-more": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-02T23:55:53.052Z"
+  "at": "2026-12-03T00:03:28.448Z"
  },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T23:55:28.191Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T00:03:02.761Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-11-24-viewership-drops-remains-over-600000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
-  "at": "2026-12-02T23:55:02.468Z"
+  "at": "2026-12-03T00:02:46.926Z"
  },
  "https://www.fightful.com/wrestling/stephen-petitpas-passes-away": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-02T23:55:02.197Z"
+  "at": "2026-12-03T00:02:46.721Z"
  },
  "https://www.fightful.com/wrestling/noam-dar-thought-about-retiring-after-2025-injury": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
