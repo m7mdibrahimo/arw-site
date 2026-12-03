@@ -1,5 +1,15 @@
 [
   {
+    "id": 5119800595,
+    "link": "https://www.wrestlinginc.com/2335167/joey-janela-announces-11th-edition-eponymous-gcw-spring-break/",
+    "date": "Thu, 03 Dec 2026 18:31:14 +0000",
+    "date_gmt": "2026-12-03T18:31:14.000Z",
+    "title": {
+      "rendered": "Joey Janela Announces 11th Edition Of His Eponymous GCW Spring Break"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/joey-janela-announces-11th-edition-of-his-eponymous-gcw-spring-break/l-intro-1796321886.jpg"
+  },
+  {
     "id": 1486306136,
     "link": "https://www.wrestlinginc.com/2334999/aew-pays-on-air-tribute-late-wwe-star-bronson-reed/",
     "date": "Thu, 03 Dec 2026 16:56:52 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW Dynamite & Collision Results 12/2/26 W/ Live Updates: AEW Champion Steps Down"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-results-12226-w-live-updates/l-intro-1796183937.jpg"
-  },
-  {
-    "id": 2206505504,
-    "link": "https://www.wrestlinginc.com/2334245/aew-talent-react-revolution-2027-sofi-stadium-los-angeles/",
-    "date": "Wed, 02 Dec 2026 21:22:55 +0000",
-    "date_gmt": "2026-12-02T21:22:55.000Z",
-    "title": {
-      "rendered": "AEW Talent React To Announcement Of Revolution 2027 Coming To SoFi Stadium"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-talent-react-to-announcement-of-revolution-2027-coming-to-sofi-stadium/l-intro-1796245736.jpg"
   }
 ]
