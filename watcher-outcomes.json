@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2334457/aew-continental-classic-2026-update-night-5-update-dyamite-collision": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T04:54:44.709Z"
+ },
+ "https://www.wrestlinginc.com/2334444/kyle-fletcher-earns-shot-vacant-aew-world-title": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-03T04:53:58.684Z"
+ },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +128,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-03T04:50:35.002Z"
- },
- "https://www.wrestlinginc.com/2334444/kyle-fletcher-earns-shot-vacant-aew-world-title": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T04:24:03.218Z"
  },
  "https://www.ringsidenews.com/kyle-fletcher-wins-aew-world-championship-eliminator-match-dynamite": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-26T18:49:07.927Z"
- },
- "https://www.ringsidenews.com/paige-collett-accuses-female-wrestler-mark-rejecting-jcws-ring-rat-gimmick": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-26T18:48:18.237Z"
  }
 }
