@@ -79,11 +79,6 @@
   "retry": true,
   "at": "2026-12-03T13:05:59.582Z"
  },
- "https://www.fightful.com/wrestling/noam-dar-looks-back-on-reaction-he-received-at-2016-wwe-raw-in-scotland-says-he-was-surprised-by-his-pyro": {
-  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-03T13:04:47.828Z"
- },
  "https://www.fightful.com/wrestling/gcw-collective-expected-to-take-place-during-aew-revolution-week": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
