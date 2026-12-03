@@ -1540,20 +1540,20 @@
     {
       "window": "15m",
       "remaining": 149,
-      "resetAt": 1796301349724,
-      "updatedAt": 1796300449724
+      "resetAt": 1796314259621,
+      "updatedAt": 1796313359621
     },
     {
       "window": "24h",
-      "remaining": 590,
-      "resetAt": 1796332556724,
-      "updatedAt": 1796300449724
+      "remaining": 589,
+      "resetAt": 1796332560621,
+      "updatedAt": 1796313359621
     },
     {
       "window": "30d",
-      "remaining": 1491,
-      "resetAt": 1797432579724,
-      "updatedAt": 1796300449724
+      "remaining": 1490,
+      "resetAt": 1797432582621,
+      "updatedAt": 1796313359621
     }
   ],
   "videoCooldowns": {
