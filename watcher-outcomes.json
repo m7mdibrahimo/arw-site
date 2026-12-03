@@ -17,72 +17,72 @@
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-3": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T15:00:24.208Z"
+  "at": "2026-12-03T15:12:24.274Z"
  },
  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:59:15.860Z"
+  "at": "2026-12-03T15:09:30.631Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-03T14:59:15.643Z"
+  "at": "2026-12-03T15:09:30.421Z"
  },
  "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
   "retry": true,
-  "at": "2026-12-03T14:57:51.964Z"
+  "at": "2026-12-03T15:07:05.703Z"
  },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
-  "at": "2026-12-03T14:57:14.345Z"
+  "at": "2026-12-03T15:05:44.884Z"
  },
  "https://www.fightful.com/wrestling/continental-classic-bout-set-for-aew-dynamite-winter-is-coming": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:54:39.495Z"
+  "at": "2026-12-03T15:04:57.398Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:54:39.341Z"
+  "at": "2026-12-03T15:04:57.220Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:54:39.264Z"
+  "at": "2026-12-03T15:04:57.132Z"
  },
  "https://www.fightful.com/wrestling/aew-womens-tag-team-title-bout-set-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:54:39.109Z"
+  "at": "2026-12-03T15:04:56.954Z"
  },
  "https://www.fightful.com/wrestling/details-on-injury-to-will-ospreay": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:54:38.954Z"
+  "at": "2026-12-03T15:04:56.778Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-pays-tribute-to-jermaine-haley-bronson-reed-on-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:54:38.727Z"
+  "at": "2026-12-03T15:04:56.507Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:54:38.605Z"
+  "at": "2026-12-03T15:04:56.367Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-2-2026-mercedes-mone-vs-marina-shafir-will-ospreay-c2-continues-queen-aminata-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T14:54:38.480Z"
+  "at": "2026-12-03T15:04:56.224Z"
  },
  "https://www.fightful.com/wrestling/tommy-end-to-challenge-amazing-red-for-hog-crown-jewel-title-at-hog-revelations": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T14:54:38.402Z"
+  "at": "2026-12-03T15:04:56.123Z"
  },
  "https://www.fightful.com/wrestling/kitsune-womens-wrestling-announces-show-for-2027-aew-revolution-weekend": {
   "reason": "مكرر مع خبر نزل قبل كده",
