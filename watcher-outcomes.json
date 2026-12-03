@@ -5,89 +5,89 @@
   "at": "2026-12-03T00:26:54.699Z"
  },
  "https://www.fightful.com/wrestling/kitsune-womens-wrestling-announces-show-for-2027-aew-revolution-weekend": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-03T00:21:12.226Z"
+  "at": "2026-12-03T00:33:30.873Z"
  },
  "https://www.fightful.com/wrestling/noam-dar-looks-back-on-reaction-he-received-at-2016-wwe-raw-in-scotland-says-he-was-surprised-by-his-pyro": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T00:21:11.780Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T00:32:28.365Z"
  },
  "https://www.fightful.com/wrestling/gcw-collective-expected-to-take-place-during-aew-revolution-week": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T00:21:11.059Z"
+  "at": "2026-12-03T00:31:27.753Z"
  },
  "https://www.fightful.com/wrestling/john-cena-says-he-asked-wwe-for-special-ticket-pricing-for-john-cena-classic": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة رفضته: لقب «مورغان» اتكتب بعد كده «مورينا» — اكتبه «مورغان» زي المصدر في الخبر كله، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": true,
-  "at": "2026-12-03T00:21:10.916Z"
+  "at": "2026-12-03T00:31:27.607Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-aew-revolution-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T00:21:10.493Z"
+  "at": "2026-12-03T00:30:27.132Z"
  },
  "https://www.fightful.com/wrestling/lola-vice-i-want-to-earn-things-on-wwe-raw": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Intercontinental Championship",
   "retry": true,
-  "at": "2026-12-03T00:21:10.305Z"
+  "at": "2026-12-03T00:30:26.948Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-11-25-viewership-drops-against-nfl-game-ranks-second-on-cable": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-03T00:21:09.199Z"
+  "at": "2026-12-03T00:29:28.165Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-talks-training-in-the-hart-dungeon-its-dogs-in-there-man": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T00:21:07.625Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T00:28:29.537Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-pac-would-be-one-of-the-first-names-he-would-consider-for-the-aew-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T00:21:06.379Z"
+  "at": "2026-12-03T00:27:30.839Z"
  },
  "https://www.fightful.com/wrestling/team-mexico-celebration-added-to-12-5-aaa-on-fox": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي",
   "retry": true,
-  "at": "2026-12-03T00:21:06.142Z"
+  "at": "2026-12-03T00:27:30.618Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-confirms-roh-will-be-part-of-aew-revolution-weekend": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T00:19:37.928Z"
+  "at": "2026-12-03T00:26:31.319Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-says-his-wwe-id-release-isnt-a-loss-at-all-this-is-a-new-chapter": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T00:19:37.781Z"
+  "at": "2026-12-03T00:26:31.178Z"
  },
  "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T00:19:06.245Z"
+  "at": "2026-12-03T00:25:33.071Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-11-30-2026-sky-team-vs-galeon-fantasma-volador-jr-vs-black-tiger-more": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Pequeño Pierroth، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Pequeño Pierroth، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-03T00:19:06.052Z"
+  "at": "2026-12-03T00:25:32.889Z"
  },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-03T00:17:59.591Z"
+  "at": "2026-12-03T00:24:28.173Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-11-24-viewership-drops-remains-over-600000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
-  "at": "2026-12-03T00:17:34.953Z"
+  "at": "2026-12-03T00:24:03.673Z"
  },
  "https://www.fightful.com/wrestling/stephen-petitpas-passes-away": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T00:17:34.685Z"
+  "at": "2026-12-03T00:24:03.433Z"
  },
  "https://www.fightful.com/wrestling/noam-dar-thought-about-retiring-after-2025-injury": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
