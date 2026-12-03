@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/why-vince-mcmahon-refused-book-kurt-angle-against-undertaker-wrestlemania": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T22:58:25.577Z"
+ },
  "https://www.fightful.com/wrestling/alexa-bliss-further-addresses-injury-at-wwe-survivor-series-wasnt-anyones-fault-stuff-happens": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -108,11 +113,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T22:39:50.027Z"
- },
- "https://www.ringsidenews.com/why-vince-mcmahon-refused-book-kurt-angle-against-undertaker-wrestlemania": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T22:31:16.211Z"
  },
  "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
