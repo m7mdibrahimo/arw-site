@@ -1,5 +1,15 @@
 [
   {
+    "id": 1302695170,
+    "link": "https://www.wrestlinginc.com/2334571/gcw-collective-2027-set-aew-revolution-weekend/",
+    "date": "Thu, 03 Dec 2026 14:30:00 +0000",
+    "date_gmt": "2026-12-03T14:30:00.000Z",
+    "title": {
+      "rendered": "GCW Collective 2027 Set For AEW Revolution Weekend"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/gcw-collective-2027-set-for-aew-revolution-weekend/l-intro-1796297840.jpg"
+  },
+  {
     "id": 3455942969,
     "link": "https://www.wrestlinginc.com/2334564/backstage-update-former-aew-champion-will-ospreay-injury/",
     "date": "Thu, 03 Dec 2026 14:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE CCO Paul 'Triple H' Levesque Explains How He Handles Criticism: 'No One Bats 1.000'"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-cco-paul-triple-h-levesque-explains-how-he-handles-criticism-no-one-bats-1-000/l-intro-1796205057.jpg"
-  },
-  {
-    "id": 4856722030,
-    "link": "https://www.wrestlinginc.com/2333224/aew-mike-bailey-says-orange-cassidy-locked-2026-continental-classic/",
-    "date": "Wed, 02 Dec 2026 16:30:00 +0000",
-    "date_gmt": "2026-12-02T16:30:00.000Z",
-    "title": {
-      "rendered": "AEW's Mike Bailey Says Orange Cassidy Is 'Locked In' In 2026 Continental Classic"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-mike-bailey-says-orange-cassidy-is-locked-in-in-2026-continental-classic/l-intro-1796201046.jpg"
   }
 ]
