@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/fan-claims-he-kicked-out-aew-dynamite-bizarre-dispute": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T12:26:58.666Z"
+ },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-26T19:47:03.244Z"
- },
- "https://www.wrestlinginc.com/2322341/ken-anderson-wwe-prepared-acting": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-26T19:42:12.151Z"
  }
 }
