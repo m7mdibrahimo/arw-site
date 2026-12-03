@@ -1,5 +1,25 @@
 [
   {
+    "id": 341993,
+    "link": "https://www.fightful.com/wrestling/gcw-the-collective-2027-taking-place-april-9th-11th-during-aew-revolution-week-in-los-angeles/",
+    "date": "2026-12-02T21:00:58",
+    "date_gmt": "2026-12-03T02:00:58",
+    "title": {
+      "rendered": "GCW The Collective 2027 Taking Place April 9th-11th During AEW Revolution Week In Los Angeles"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02204900/HYlAp_JXMAA_blu-e1796262583885.jpg"
+  },
+  {
+    "id": 341996,
+    "link": "https://www.fightful.com/wrestling/aew-pays-tribute-to-jermaine-haley-bronson-reed-with-a-video-package-on-aew-dynamite/",
+    "date": "2026-12-02T20:56:14",
+    "date_gmt": "2026-12-03T01:56:14",
+    "title": {
+      "rendered": "AEW Pays Tribute To Jermaine Haley (Bronson Reed) With A Video Package On AEW Dynamite"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02205544/HYlDCNjWoAA4y5X.jpeg"
+  },
+  {
     "id": 341967,
     "link": "https://www.fightful.com/wrestling/produce-x-josh-barnetts-devils-in-the-city-of-angels-set-for-april-9th-2027-in-los-angeles/",
     "date": "2026-12-02T20:43:00",
@@ -278,25 +298,5 @@
       "rendered": "CMLL Lunes Clásico Results (11/30/2026): Sky Team vs. Galeón Fantasma, Volador Jr. vs. Black Tiger, More"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02004235/image-471.png"
-  },
-  {
-    "id": 341896,
-    "link": "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th/",
-    "date": "2026-12-02T11:11:36",
-    "date_gmt": "2026-12-02T16:11:36",
-    "title": {
-      "rendered": "Luis Mante&#8217;s Final Dragongate Match Set For December 27th"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02105339/HYiiOX5bsAApWjS-e1796226839180.jpg"
-  },
-  {
-    "id": 341040,
-    "link": "https://www.fightful.com/wrestling/jacy-jayne-recalls-her-first-wwe-international-tour-very-grateful-i-got-to-do-that/",
-    "date": "2026-12-02T11:00:00",
-    "date_gmt": "2026-12-02T16:00:00",
-    "title": {
-      "rendered": "Jacy Jayne Recalls Her First WWE International Tour, &#8216;Very Grateful I Got To Do That&#8217;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/27111845/maxresdefault-137.jpg"
   }
 ]
