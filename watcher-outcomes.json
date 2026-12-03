@@ -1,83 +1,83 @@
 {
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-3": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
-  "retry": true,
-  "at": "2026-12-03T13:40:04.437Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T13:56:15.377Z"
  },
  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:36:57.248Z"
+  "at": "2026-12-03T13:55:06.073Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
-  "reason": "المراجعة رفضته: المواجهة مكتوبة «نزال فرق سداسي» والفائزين أربعة — ٤ ضد ٤ هو «نزال فرق ثماني»، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-03T13:36:57.106Z"
+  "at": "2026-12-03T13:55:05.915Z"
  },
  "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
   "retry": true,
-  "at": "2026-12-03T13:35:43.961Z"
+  "at": "2026-12-03T13:53:58.642Z"
  },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T13:34:51.849Z"
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
+  "retry": true,
+  "at": "2026-12-03T13:53:28.885Z"
  },
  "https://www.fightful.com/wrestling/continental-classic-bout-set-for-aew-dynamite-winter-is-coming": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:41.148Z"
+  "at": "2026-12-03T13:48:53.084Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:41.029Z"
+  "at": "2026-12-03T13:48:52.954Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:40.969Z"
+  "at": "2026-12-03T13:48:52.894Z"
  },
  "https://www.fightful.com/wrestling/aew-womens-tag-team-title-bout-set-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:40.852Z"
+  "at": "2026-12-03T13:48:52.766Z"
  },
  "https://www.fightful.com/wrestling/details-on-injury-to-will-ospreay": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:40.733Z"
+  "at": "2026-12-03T13:48:52.636Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-pays-tribute-to-jermaine-haley-bronson-reed-on-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:40.563Z"
+  "at": "2026-12-03T13:48:52.448Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:40.469Z"
+  "at": "2026-12-03T13:48:52.347Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-2-2026-mercedes-mone-vs-marina-shafir-will-ospreay-c2-continues-queen-aminata-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:40.373Z"
+  "at": "2026-12-03T13:48:52.240Z"
  },
  "https://www.fightful.com/wrestling/tommy-end-to-challenge-amazing-red-for-hog-crown-jewel-title-at-hog-revelations": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T13:33:40.311Z"
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يملكان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-03T13:48:52.172Z"
  },
  "https://www.fightful.com/wrestling/kitsune-womens-wrestling-announces-show-for-2027-aew-revolution-weekend": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T13:33:12.268Z"
+  "at": "2026-12-03T13:48:21.655Z"
  },
  "https://www.fightful.com/wrestling/noam-dar-looks-back-on-reaction-he-received-at-2016-wwe-raw-in-scotland-says-he-was-surprised-by-his-pyro": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-03T13:33:12.160Z"
+  "at": "2026-12-03T13:48:21.550Z"
  },
  "https://www.ringsidenews.com/jon-moxley-sparks-triple-h-diss-speculation-no-selling-pedigree-aew-dynamite": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
