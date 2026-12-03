@@ -1993,10 +1993,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-27T00:15:55.345Z"
- },
- "https://www.wrestlinginc.com/2322604/wwe-star-charlotte-flair-sings-praises-tatum-paxley-izzi-dame-kelani-jordan-michin": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Stephanie Vaquer، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Stephanie McHare",
-  "retry": true,
-  "at": "2026-11-26T23:55:02.516Z"
  }
 }
