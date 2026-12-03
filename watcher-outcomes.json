@@ -1,63 +1,68 @@
 {
+ "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T17:05:19.522Z"
+ },
  "https://www.fightful.com/wrestling/342075-mjf-goldberg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T16:49:02.989Z"
+  "at": "2026-12-03T17:05:13.538Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-3": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Vanity Project، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Vanity Project، اسم في الخبر العربي مختلف عن الإنجليزي: Heather By Elegance — انقل الاسم أو اللقب كما في المصدر (آش/إم/هيذر باي إليغانس مصارعات مختلفات، و«بيور» لقب غير بطولة السيدات العالمية)",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T16:49:02.759Z"
+  "at": "2026-12-03T17:05:13.352Z"
  },
  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T16:40:24.458Z"
+  "at": "2026-12-03T17:00:39.287Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-03T16:40:24.229Z"
+  "at": "2026-12-03T17:00:39.104Z"
  },
  "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Brian Cage",
   "retry": true,
-  "at": "2026-12-03T16:37:29.952Z"
+  "at": "2026-12-03T16:55:42.434Z"
  },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T16:35:17.655Z"
+  "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
+  "retry": true,
+  "at": "2026-12-03T16:52:50.124Z"
  },
  "https://www.fightful.com/wrestling/continental-classic-bout-set-for-aew-dynamite-winter-is-coming": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T16:34:43.302Z"
+  "at": "2026-12-03T16:51:25.413Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T16:34:43.102Z"
+  "at": "2026-12-03T16:51:25.258Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T16:34:43.005Z"
+  "at": "2026-12-03T16:51:25.183Z"
  },
  "https://www.fightful.com/wrestling/aew-womens-tag-team-title-bout-set-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T16:34:42.809Z"
+  "at": "2026-12-03T16:51:25.030Z"
  },
  "https://www.fightful.com/wrestling/details-on-injury-to-will-ospreay": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T16:34:42.614Z"
+  "at": "2026-12-03T16:51:24.875Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-pays-tribute-to-jermaine-haley-bronson-reed-on-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T16:34:42.315Z"
+  "at": "2026-12-03T16:51:24.643Z"
  },
  "https://www.fightful.com/wrestling/will-ospreay-vacates-aew-world-title-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-27T01:40:02.590Z"
- },
- "https://www.ringsidenews.com/kevin-nash-fires-back-critics-bringing-his-late-son-tristen": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T00:30:44.004Z"
  }
 }
