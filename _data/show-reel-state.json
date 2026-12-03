@@ -6189,7 +6189,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "lastAttempt": 1796326793796,
+    "lastAttempt": 1796327684390,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6289,6 +6289,64 @@
     "instagram_story": true,
     "title": "عرض ان اكس تي 01.12.2026 مترجم",
     "lastAttempt": 1796225937662,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261203213644-cmll-domingo-familiar-29-11-2026": {
+    "publishedAt": 1796327714444,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال دومينغو فاميليار 29.11.2026 مترجم",
+    "lastAttempt": 1796327731093,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261203213931-cmll-lunes-clasico-30-11-2026": {
+    "publishedAt": 1796327758711,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال لونيس كلاسيكو 30.11.2026 مترجم",
+    "lastAttempt": 1796327771067,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261203214253-cmll-martes-populares-01-12-2026": {
+    "publishedAt": 1796327797614,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال مارتيس بوبيولاريس 01.12.2026 مترجم",
+    "lastAttempt": 1796327810012,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261203214600-njpw-world-tag-league-night-7-01-12-2026": {
+    "publishedAt": 1796327840777,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السابعة) 01.12.2026 مترجم",
+    "lastAttempt": 1796327852594,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
