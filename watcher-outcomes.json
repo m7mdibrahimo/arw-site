@@ -99,16 +99,6 @@
   "retry": false,
   "at": "2026-12-03T02:27:53.491Z"
  },
- "https://www.wrestlinginc.com/2331296/aew-zayda-steel-christopher-daniels-hopes-bring-retired-star-back-mixed-tag-match": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts Television Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts TV Championship",
-  "retry": true,
-  "at": "2026-12-03T02:08:54.771Z"
- },
- "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T02:08:32.648Z"
- },
  "https://www.fightful.com/wrestling/luis-mantes-final-dragongate-match-set-for-december-27th": {
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
