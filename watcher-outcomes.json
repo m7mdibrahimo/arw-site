@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-2-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T01:14:27.583Z"
+ },
  "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -88,11 +93,6 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
   "at": "2026-12-03T01:04:21.480Z"
- },
- "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-2-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T00:54:51.329Z"
  },
  "https://www.fightful.com/wrestling/team-mexico-celebration-added-to-12-5-aaa-on-fox": {
   "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي",
