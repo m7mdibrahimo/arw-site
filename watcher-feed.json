@@ -1,5 +1,15 @@
 [
   {
+    "id": 342002,
+    "link": "https://www.fightful.com/wrestling/wwe-evolve-results-12-2/",
+    "date": "2026-12-02T21:17:47",
+    "date_gmt": "2026-12-03T02:17:47",
+    "title": {
+      "rendered": "WWE EVOLVE Results (12/2)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1.jpg"
+  },
+  {
     "id": 342004,
     "link": "https://www.fightful.com/wrestling/details-on-injury-to-will-ospreay/",
     "date": "2026-12-02T21:08:35",
@@ -288,15 +298,5 @@
       "rendered": "AEW Revolution Set For April 10 at SoFi Stadium"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02120209/HYi32k8XEAArmXj.jpeg"
-  },
-  {
-    "id": 341890,
-    "link": "https://www.fightful.com/wrestling/kamaru-usman-we-watch-wwe-on-tv-oh-thats-fake-no-it-aint-fake/",
-    "date": "2026-12-02T11:53:54",
-    "date_gmt": "2026-12-02T16:53:54",
-    "title": {
-      "rendered": "Kamaru Usman: We Watch WWE On TV &#8216;Oh That&#8217;s Fake&#8217;, No It Ain&#8217;t Fake"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/01/04182943/usman_1.jpg"
   }
 ]
