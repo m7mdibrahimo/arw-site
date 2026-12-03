@@ -5,24 +5,24 @@
   "at": "2026-12-03T18:44:01.720Z"
  },
  "https://www.fightful.com/wrestling/logan-paul-featured-on-12-2-pawn-stars-episode": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T18:35:18.057Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T18:51:21.352Z"
  },
  "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T18:35:16.089Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T18:44:58.153Z"
  },
  "https://www.fightful.com/wrestling/342075-mjf-goldberg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T18:35:03.009Z"
+  "at": "2026-12-03T18:43:33.731Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-3": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T18:35:02.840Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T18:43:33.520Z"
  },
  "https://www.ringsidenews.com/roman-reigns-wwe-status-remainder-2026-revealed": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -32,12 +32,12 @@
  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T18:28:44.334Z"
+  "at": "2026-12-03T18:42:20.760Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: المواجهة مكتوبة «نزال فرق سداسي» والفائزين أربعة — ٤ ضد ٤ هو «نزال فرق ثماني»، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-03T18:28:44.153Z"
+  "at": "2026-12-03T18:42:20.552Z"
  },
  "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
@@ -47,22 +47,27 @@
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
-  "at": "2026-12-03T18:25:55.779Z"
+  "at": "2026-12-03T18:40:01.311Z"
  },
  "https://www.fightful.com/wrestling/continental-classic-bout-set-for-aew-dynamite-winter-is-coming": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T18:25:27.877Z"
+  "at": "2026-12-03T18:38:11.903Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T18:25:27.745Z"
+  "at": "2026-12-03T18:38:11.725Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-night-five-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-03T18:25:27.681Z"
+  "at": "2026-12-03T18:38:11.639Z"
+ },
+ "https://www.ringsidenews.com/roman-reigns-wwe-status-remainder-2026-revealed": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-03T18:30:51.999Z"
  },
  "https://www.ringsidenews.com/tony-khans-roh-final-battle-media-call-highlights-december-3-2026": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
