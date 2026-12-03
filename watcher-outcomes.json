@@ -1,8 +1,8 @@
 {
- "https://www.ringsidenews.com/kyle-fletcher-wins-aew-world-championship-eliminator-match-dynamite": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.wrestlinginc.com/2334444/kyle-fletcher-earns-shot-vacant-aew-world-title": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-03T04:19:45.383Z"
+  "at": "2026-12-03T04:24:03.218Z"
  },
  "https://www.fightful.com/wrestling/two-continental-classic-matches-more-added-to-12-5-aew-collision": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -83,6 +83,11 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T04:19:46.030Z"
+ },
+ "https://www.ringsidenews.com/kyle-fletcher-wins-aew-world-championship-eliminator-match-dynamite": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-03T04:19:45.383Z"
  },
  "https://www.fightful.com/wrestling/gcw-collective-expected-to-take-place-during-aew-revolution-week": {
   "reason": "مكرر مع خبر نزل قبل كده",
