@@ -1,18 +1,8 @@
 {
  "https://www.ringsidenews.com/alarming-statistic-emerges-about-bron-breakkers-wwe-win-loss-record-2026": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Heavyweight Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Heavyweight Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
   "retry": true,
-  "at": "2026-12-03T15:13:26.818Z"
- },
- "https://www.ringsidenews.com/big-cass-explains-why-he-returned-wwe-heel": {
-  "reason": "المراجعة رفضته: صيغة مثنى (جعلا/متشابهتان) ممنوعة — «X وY جعلت…» أو «X تشبه Y»",
-  "retry": true,
-  "at": "2026-12-03T15:06:17.089Z"
- },
- "https://www.ringsidenews.com/big-cass-reveals-secret-stand-comedy-venture-outside-wwe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T15:04:59.756Z"
+  "at": "2026-12-03T15:19:54.360Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-3": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -34,10 +24,20 @@
   "retry": true,
   "at": "2026-12-03T15:07:05.703Z"
  },
+ "https://www.ringsidenews.com/big-cass-explains-why-he-returned-wwe-heel": {
+  "reason": "المراجعة رفضته: صيغة مثنى (جعلا/متشابهتان) ممنوعة — «X وY جعلت…» أو «X تشبه Y»",
+  "retry": true,
+  "at": "2026-12-03T15:06:17.089Z"
+ },
  "https://www.fightful.com/wrestling/genichiro-tenryu-discharged-from-hospital": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
   "at": "2026-12-03T15:05:44.884Z"
+ },
+ "https://www.ringsidenews.com/big-cass-reveals-secret-stand-comedy-venture-outside-wwe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-03T15:04:59.756Z"
  },
  "https://www.fightful.com/wrestling/continental-classic-bout-set-for-aew-dynamite-winter-is-coming": {
   "reason": "مكرر مع خبر نزل قبل كده",
