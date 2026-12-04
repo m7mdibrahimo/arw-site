@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: نفس العنوان منشور قبل كده — الخبر مكرر، المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-04T10:45:43.074Z"
+ },
+ "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي، المواجهة الثانية: نزال على بطولة TNA الدولية، الحدث الرئيسي (Main Event): نزال Triple Threat Revolver لتحديد المنافس الأول على بطولة TNA العالمية — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-04T10:44:16.074Z"
+ },
  "https://www.fightful.com/wrestling/wwe-referee-victoria-derrico-undergoes-prk-laser-eye-surgery": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -99,6 +109,11 @@
   "retry": true,
   "at": "2026-12-04T10:10:48.940Z"
  },
+ "https://www.ringsidenews.com/mina-shirakawa-vs-zayda-steel-vacant-roh-womens-television-title-set-final-battle": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T10:02:52.699Z"
+ },
  "https://www.fightful.com/wrestling/roman-reigns-not-expected-to-return-to-wwe-tv-until-january-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -113,21 +128,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T10:01:36.618Z"
- },
- "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: حرف منفرد — كلمة مبتورة (حصل: «ق ليحكم»، «تضرب الح للمرة»)، المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-04T10:29:03.351Z"
- },
- "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T10:28:34.523Z"
- },
- "https://www.ringsidenews.com/mina-shirakawa-vs-zayda-steel-vacant-roh-womens-television-title-set-final-battle": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T10:02:52.699Z"
  },
  "https://www.fightful.com/wrestling/roh-tv-results-12-3-two-qualifying-matches": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
