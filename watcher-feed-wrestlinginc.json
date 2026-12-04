@@ -1,5 +1,15 @@
 [
   {
+    "id": 1676022320,
+    "link": "https://www.wrestlinginc.com/2336016/tna-genesis-2027-25-year-anniversary-tour-announces/",
+    "date": "Fri, 04 Dec 2026 15:19:23 +0000",
+    "date_gmt": "2026-12-04T15:19:23.000Z",
+    "title": {
+      "rendered": "TNA Genesis 2027 Set For TV Special, Company Announces 25-Year Anniversary Tour"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-genesis-2027-set-for-tv-special-company-announces-25-year-anniversary-tour/l-intro-1796397468.jpg"
+  },
+  {
     "id": 3725097525,
     "link": "https://www.wrestlinginc.com/2331599/aew-anthony-bowens-acclaimed-wwe-billy-chuck-reunited/",
     "date": "Fri, 04 Dec 2026 13:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Young Bucks To Defend AEW World Tag Titles Against MCMG"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/young-bucks-to-defend-aew-world-tag-titles-against-mcmg/l-intro-1796275867.jpg"
-  },
-  {
-    "id": 1798921665,
-    "link": "https://www.wrestlinginc.com/2334464/queen-aminata-defends-aew-tbs-title-leading-chaos/",
-    "date": "Thu, 03 Dec 2026 04:42:01 +0000",
-    "date_gmt": "2026-12-03T04:42:01.000Z",
-    "title": {
-      "rendered": "Queen Aminata Defends AEW TBS Title, Leading To Chaos"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/queen-aminata-defends-aew-tbs-title-leading-to-chaos/l-intro-1796272830.jpg"
   }
 ]
