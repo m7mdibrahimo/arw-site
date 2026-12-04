@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T22:42:54.563Z"
+ },
  "https://www.fightful.com/wrestling/roh-final-battle-results-12-4-2026-athena-vs-hyan-survival-of-the-fittest-sky-team-vs-dcf-thekla-deonna-purrazzo-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -123,11 +128,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T22:41:14.250Z"
- },
- "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T22:23:25.028Z"
  },
  "https://www.fightful.com/wrestling/brie-bella-says-she-still-has-three-fractures-that-need-fused": {
   "reason": "مكرر مع خبر نزل قبل كده",
