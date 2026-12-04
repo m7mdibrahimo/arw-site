@@ -1,4 +1,64 @@
 {
+ "https://www.ringsidenews.com/alexa-bliss-lands-role-new-adult-puppet-comedy-movie-fuggedaboudit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:38:45.213Z"
+ },
+ "https://www.ringsidenews.com/mina-shirakawa-vs-zayda-steel-vacant-roh-womens-television-title-set-final-battle": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:38:20.587Z"
+ },
+ "https://www.ringsidenews.com/elegance-brand-breaks-tna-impact-heather-turns-m-elegance": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T08:36:42.682Z"
+ },
+ "https://www.ringsidenews.com/kurt-angle-says-wrestling-through-concussion-led-vince-mcmahon-making-him-wwe-champion": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T08:35:44.996Z"
+ },
+ "https://www.ringsidenews.com/aew-tony-khan-voluntarily-drop-petition-against-ryan-nemeth": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:35:18.171Z"
+ },
+ "https://www.ringsidenews.com/paige-collett-thinks-someone-cast-spell-her-stop-her-getting-laid": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T08:34:52.368Z"
+ },
+ "https://www.ringsidenews.com/alexa-bliss-tells-fans-stop-pointing-fingers-survivor-series-injury": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:34:35.176Z"
+ },
+ "https://www.ringsidenews.com/jey-uso-accused-rude-fan-special-needs-during-airport-encounter": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:33:55.398Z"
+ },
+ "https://www.ringsidenews.com/seth-rollins-lands-nfl-christmas-day-broadcasting-gig-netflix": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:33:27.147Z"
+ },
+ "https://www.ringsidenews.com/wwe-hires-sports-emmy-winner-peter-dibiasi-new-editorial-role": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T08:32:44.127Z"
+ },
+ "https://www.ringsidenews.com/conrad-thompsons-starrcast-could-join-aew-revolution-2027-weekend": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتمتعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-04T08:32:09.389Z"
+ },
+ "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T08:31:00.286Z"
+ },
  "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Leon Slater (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -1938,65 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-28T04:01:52.092Z"
- },
- "https://www.fightful.com/wrestling/aaas-la-parka-scheduled-for-gleats-december-30th-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T04:01:44.680Z"
- },
- "https://www.fightful.com/?p=341130": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T03:16:58.873Z"
- },
- "https://www.fightful.com/wrestling/340871-jacy-jayne-babyface": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-28T03:09:03.222Z"
- },
- "https://www.fightful.com/wrestling/dutch-mantell-discloses-what-is-the-most-money-hes-made-in-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T02:29:30.308Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-night-night-four-results-11-27": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T01:50:30.057Z"
- },
- "https://www.fightful.com/wrestling/roman-reigns-launches-youtube-channel-with-new-vlog-series": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-28T01:34:31.500Z"
- },
- "https://www.ringsidenews.com/wwe-opens-smackdown-tribute-bronson-reed-following-his-passing": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T01:09:36.369Z"
- },
- "https://www.fightful.com/wrestling/parker-boudreaux-on-being-the-first-american-to-sign-with-gleat-it-is-an-honor-i-do-not-take-lightly": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
-  "retry": true,
-  "at": "2026-11-28T00:14:44.309Z"
- },
- "https://www.fightful.com/wrestling/brian-cage-responds-to-claims-that-hes-injury-prone": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-27T23:38:45.013Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-discusses-people-hating-on-ashley-and-not-charlotte-the-wrestlemania-roast": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T22:12:39.209Z"
- },
- "https://www.fightful.com/wrestling/details-about-korakuen-hall-renovations": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T22:01:59.586Z"
- },
- "https://www.fightful.com/wrestling/gabe-kidd-has-thanksgiving-dinner-with-fans-family-in-nebraska": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-27T21:46:22.889Z"
  }
 }
