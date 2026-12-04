@@ -1,13 +1,18 @@
 {
+ "https://www.ringsidenews.com/becky-lynch-celebrates-daughter-rouxs-sixth-birthday-heartfelt-message": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-04T17:45:14.173Z"
+ },
+ "https://www.ringsidenews.com/zelina-vega-malakai-black-battling-pneumonia-canceling-convention-appearances": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يصابان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («يستعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-04T17:44:28.336Z"
+ },
  "https://www.wrestlinginc.com/2336016/tna-genesis-2027-25-year-anniversary-tour-announces": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T17:35:44.843Z"
- },
- "https://www.ringsidenews.com/zelina-vega-malakai-black-battling-pneumonia-canceling-convention-appearances": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يلغيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («يستعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-04T17:26:49.546Z"
  },
  "https://www.fightful.com/wrestling/matt-hardy-says-the-hardys-are-currently-negotiating-new-deals-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -99,21 +104,6 @@
   "retry": false,
   "at": "2026-12-04T17:21:27.598Z"
  },
- "https://www.fightful.com/wrestling/roh-world-tag-team-title-bout-official-for-roh-final-battle": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T17:02:53.628Z"
- },
- "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T17:02:53.564Z"
- },
- "https://www.fightful.com/wrestling/njpws-oleg-boltin-to-be-in-action-for-dragongate-on-12-15": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T17:21:27.501Z"
- },
  "https://www.fightful.com/wrestling/njpws-oleg-boltin-to-be-in-action-for-dragongate-on-12-15": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
@@ -123,6 +113,16 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T17:17:39.574Z"
+ },
+ "https://www.fightful.com/wrestling/roh-world-tag-team-title-bout-official-for-roh-final-battle": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T17:02:53.628Z"
+ },
+ "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T17:02:53.564Z"
  },
  "https://www.ringsidenews.com/paige-claims-wwe-didnt-give-enough-tv-time-nikki-bella-storyline": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
