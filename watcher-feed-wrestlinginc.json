@@ -1,5 +1,15 @@
 [
   {
+    "id": 3036761563,
+    "link": "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results/",
+    "date": "Fri, 04 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-04T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE SmackDown Results 12/4/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-results-12426-w-live-updates/l-intro-1796358940.jpg"
+  },
+  {
     "id": 1496084040,
     "link": "https://www.wrestlinginc.com/2336775/roman-reigns-off-wwe-tv-raw-2026-january-4-946/",
     "date": "Fri, 04 Dec 2026 21:04:45 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Backstage News On Internal WWE Response To AEW Revolution 2027 Coming To SoFi Stadium"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-news-on-internal-wwe-response-to-aew-revolution-2027-coming-to-sofi-stadium/l-intro-1796327248.jpg"
-  },
-  {
-    "id": 5119800595,
-    "link": "https://www.wrestlinginc.com/2335167/joey-janela-announces-11th-edition-eponymous-gcw-spring-break/",
-    "date": "Thu, 03 Dec 2026 18:31:14 +0000",
-    "date_gmt": "2026-12-03T18:31:14.000Z",
-    "title": {
-      "rendered": "Joey Janela Announces 11th Edition Of His Eponymous GCW Spring Break"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/joey-janela-announces-11th-edition-of-his-eponymous-gcw-spring-break/l-intro-1796321886.jpg"
   }
 ]
