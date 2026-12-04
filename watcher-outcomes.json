@@ -124,11 +124,6 @@
   "retry": false,
   "at": "2026-12-04T17:17:39.574Z"
  },
- "https://www.fightful.com/wrestling/roh-world-tag-team-title-bout-official-for-roh-final-battle": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T17:02:53.628Z"
- },
  "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
