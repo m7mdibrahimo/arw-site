@@ -1,5 +1,25 @@
 [
   {
+    "id": 342307,
+    "link": "https://www.fightful.com/wrestling/aaa-date-in-los-angeles-pulled-from-wwe-schedule/",
+    "date": "2026-12-04T15:01:32",
+    "date_gmt": "2026-12-04T20:01:32",
+    "title": {
+      "rendered": "AAA Date In Los Angeles Pulled From WWE Schedule"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/25223758/Screenshot-52-1-e1777171113703.png"
+  },
+  {
+    "id": 342306,
+    "link": "https://www.fightful.com/wrestling/wrestling-bios-says-youtube-channel-could-be-terminated-over-wwe-copyright-strikes/",
+    "date": "2026-12-04T14:57:58",
+    "date_gmt": "2026-12-04T19:57:58",
+    "title": {
+      "rendered": "Wrestling Bios Says YouTube Channel Could Be Terminated Over WWE Copyright Strikes"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04145429/wrestling-bios-youtuber-termination.jpg.avif"
+  },
+  {
     "id": 342300,
     "link": "https://www.fightful.com/wrestling/ric-flair-the-most-money-i-ever-made-wrestling-was-the-850000/",
     "date": "2026-12-04T14:35:19",
@@ -278,25 +298,5 @@
       "rendered": "PROGRESS Chapter 200: Vendetta 4 Results (11/29)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04064248/Polish_20261114_234631083.jpg.webp"
-  },
-  {
-    "id": 342234,
-    "link": "https://www.fightful.com/wrestling/lio-rush-to-face-tjp-at-hog-revelations/",
-    "date": "2026-12-04T06:38:39",
-    "date_gmt": "2026-12-04T11:38:39",
-    "title": {
-      "rendered": "Lio Rush To Face TJP At HOG Revelations"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04063816/Screenshot-2026-12-04-at-6.36.23-AM.png"
-  },
-  {
-    "id": 342224,
-    "link": "https://www.fightful.com/wrestling/wwe-referee-victoria-derrico-undergoes-prk-laser-eye-surgery/",
-    "date": "2026-12-04T00:44:34",
-    "date_gmt": "2026-12-04T05:44:34",
-    "title": {
-      "rendered": "WWE Referee Victoria D&#8217;Errico Undergoes PRK Laser Eye Surgery"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04003614/Screenshot-622-e1796362611287.png"
   }
 ]
