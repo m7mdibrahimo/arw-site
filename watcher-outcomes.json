@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/roh-final-battle-results-highlights-key-moments-december-4-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T23:34:54.678Z"
+ },
  "https://www.fightful.com/wrestling/candice-lerae-requested-to-take-ladder-bump-at-wwe-summerslam-2025-i-love-doing-stuff-like-that-so-much": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-28T23:44:37.656Z"
- },
- "https://www.ringsidenews.com/wwe-survivor-series-wargames-results-highlights-key-moments-november-28-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T23:43:00.147Z"
  }
 }
