@@ -1,8 +1,8 @@
 {
- "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T00:22:58.032Z"
+ "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T00:32:06.422Z"
  },
  "https://www.fightful.com/wrestling/aew-voluntarily-drops-petition-against-ryan-nemeth": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -109,10 +109,10 @@
   "retry": false,
   "at": "2026-12-04T00:24:53.247Z"
  },
- "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T00:12:40.967Z"
+ "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T00:22:58.032Z"
  },
  "https://www.ringsidenews.com/why-vince-mcmahon-refused-book-kurt-angle-against-undertaker-wrestlemania": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
