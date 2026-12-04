@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-04T15:10:35.456Z"
+ },
  "https://www.fightful.com/wrestling/tony-khan-darby-allin-is-a-big-candidate-to-be-jumping-off-very-high-surfaces-and-doing-crazy-stuff-at-sofi-stadium": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -28,6 +33,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T14:58:59.540Z"
+ },
+ "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T14:58:07.097Z"
  },
  "https://www.fightful.com/wrestling/roh-final-battle-2026-preview-start-time-how-to-watch-location-12-4": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1998,10 +2008,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-28T12:52:41.092Z"
- },
- "https://www.ringsidenews.com/spike-dudley-would-reject-wwe-hall-fame-induction-saudi-arabia": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-28T12:48:01.020Z"
  }
 }
