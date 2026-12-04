@@ -1,5 +1,15 @@
 [
   {
+    "id": 342234,
+    "link": "https://www.fightful.com/wrestling/lio-rush-to-face-tjp-at-hog-revelations/",
+    "date": "2026-12-04T06:38:39",
+    "date_gmt": "2026-12-04T11:38:39",
+    "title": {
+      "rendered": "Lio Rush To Face TJP At HOG Revelations"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04063816/Screenshot-2026-12-04-at-6.36.23-AM.png"
+  },
+  {
     "id": 342224,
     "link": "https://www.fightful.com/wrestling/wwe-referee-victoria-derrico-undergoes-prk-laser-eye-surgery/",
     "date": "2026-12-04T00:44:34",
@@ -288,15 +298,5 @@
       "rendered": "Grayson Waller Was Considered For WWE Wrestlepalooza Appearance"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/02070125/maxresdefault-9.jpg"
-  },
-  {
-    "id": 342126,
-    "link": "https://www.fightful.com/wrestling/wwe-championship-set-to-be-major-focus-for-wwe-wrestlepalooza-card/",
-    "date": "2026-12-03T14:32:04",
-    "date_gmt": "2026-12-03T19:32:04",
-    "title": {
-      "rendered": "WWE Championship Set To Be Major Focus For WWE Wrestlepalooza Card"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/15142719/maxresdefault-86.jpg"
   }
 ]

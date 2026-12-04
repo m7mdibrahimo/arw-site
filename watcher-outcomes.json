@@ -10,99 +10,99 @@
   "at": "2026-12-04T11:47:34.790Z"
  },
  "https://www.fightful.com/wrestling/wwe-referee-victoria-derrico-undergoes-prk-laser-eye-surgery": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T11:40:25.420Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T11:54:56.176Z"
  },
  "https://www.fightful.com/wrestling/timothee-chalamet-confirms-he-gave-superkick-to-jason-momoa-in-dune-part-three": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-04T11:39:20.378Z"
+  "at": "2026-12-04T11:54:14.671Z"
  },
  "https://www.fightful.com/wrestling/aj-francis-vs-ricky-sosa-1-contenders-match-the-dollhouse-in-action-more-set-for-12-10-tna-impact": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T11:38:54.736Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T11:53:00.827Z"
  },
  "https://www.fightful.com/wrestling/tna-genesis-2027-set-for-february-4th-final-two-hours-airing-on-amc": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-04T11:38:01.602Z"
+  "at": "2026-12-04T11:52:28.803Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-results-12-3-triple-threat-revolver-headlines": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T11:37:42.008Z"
+  "at": "2026-12-04T11:52:02.026Z"
  },
  "https://www.fightful.com/wrestling/fabian-aichner-attacks-jason-hotch-after-tna-international-title-match-on-thursday-night-impact": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T11:37:41.944Z"
+  "at": "2026-12-04T11:52:01.965Z"
  },
  "https://www.fightful.com/wrestling/roh-world-tag-team-title-bout-official-for-roh-final-battle": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T11:37:41.838Z"
- },
- "https://www.fightful.com/wrestling/njpws-oleg-boltin-to-be-in-action-for-dragongate-on-12-15": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-04T11:37:12.173Z"
+  "at": "2026-12-04T11:52:01.872Z"
+ },
+ "https://www.fightful.com/wrestling/njpws-oleg-boltin-to-be-in-action-for-dragongate-on-12-15": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T11:49:40.312Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-and-beast-mortos-qualify-for-survival-of-the-fittest-at-roh-final-battle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T11:36:46.454Z"
+  "at": "2026-12-04T11:47:59.887Z"
  },
  "https://www.fightful.com/wrestling/mina-shirakawa-to-face-zayda-steel-for-vacant-roh-womens-tv-title-at-final-battle": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts Television Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts TV Championship",
   "retry": true,
-  "at": "2026-12-04T11:36:46.393Z"
+  "at": "2026-12-04T11:47:59.801Z"
  },
  "https://www.fightful.com/wrestling/elegance-brand-splits-on-12-3-tna-impact": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-04T11:34:15.375Z"
+  "at": "2026-12-04T11:46:53.916Z"
  },
  "https://www.fightful.com/wrestling/mystery-wrestling-los-angeles-announced-as-part-of-gcw-the-collective": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
-  "at": "2026-12-04T11:33:46.513Z"
+  "at": "2026-12-04T11:46:04.714Z"
  },
  "https://www.fightful.com/wrestling/sickochella-com-redirects-to-aew-website": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T11:33:22.834Z"
+  "at": "2026-12-04T11:45:00.111Z"
  },
  "https://www.fightful.com/wrestling/mjf-bret-hart-is-maybe-the-most-depressed-professional-wrestling-mind-right-now": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T11:33:22.738Z"
+  "at": "2026-12-04T11:45:00.020Z"
  },
  "https://www.fightful.com/wrestling/aew-voluntarily-drops-petition-against-ryan-nemeth": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T11:33:22.637Z"
+  "at": "2026-12-04T11:44:59.928Z"
  },
  "https://www.fightful.com/wrestling/noahs-hi69-sidelined-due-to-fractured-right-heel": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T11:33:22.422Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T11:44:59.723Z"
  },
  "https://www.fightful.com/wrestling/fightful-awards-open-for-sponsorship-aew-dynamite-collision-highlights-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-04T11:31:40.856Z"
+  "at": "2026-12-04T11:43:56.869Z"
  },
  "https://www.fightful.com/wrestling/roman-reigns-not-expected-to-return-to-wwe-tv-until-january-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T11:31:09.059Z"
+  "at": "2026-12-04T11:42:24.437Z"
  },
  "https://www.fightful.com/wrestling/grayson-waller-was-considered-for-wwe-wrestlepalooza-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T11:31:08.937Z"
+  "at": "2026-12-04T11:42:24.316Z"
  },
  "https://www.fightful.com/wrestling/wwe-championship-set-to-be-major-focus-for-wwe-wrestlepalooza-card": {
   "reason": "مكرر مع خبر نزل قبل كده",
