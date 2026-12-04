@@ -1,123 +1,128 @@
 {
+ "https://www.fightful.com/wrestling/c4-wrestling-last-night-results-11-28": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T22:02:43.729Z"
+ },
  "https://www.fightful.com/wrestling/update-on-nick-dinsmore-eugene-following-hospitalization": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:58:03.967Z"
+  "at": "2026-12-04T22:02:43.331Z"
  },
  "https://www.fightful.com/wrestling/shawn-michaels-invites-timothee-chalamet-to-nxt-tlc-we-can-tune-the-band-together": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:58:03.568Z"
+  "at": "2026-12-04T22:02:42.981Z"
  },
  "https://www.fightful.com/wrestling/sherilyn-guerrero-the-undertaker-reminded-me-and-taught-me-that-theres-no-rush-to-this": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:58:03.134Z"
+  "at": "2026-12-04T22:02:42.595Z"
  },
  "https://www.fightful.com/wrestling/sherilyn-guerrero-wwe-is-the-end-goal-right-now-is-not-the-time": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:57:49.479Z"
+  "at": "2026-12-04T22:02:42.197Z"
  },
  "https://www.fightful.com/wrestling/m-by-elegance-shares-that-she-did-motion-capture-for-chelsea-greens-character-in-wwe-2k": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:57:48.982Z"
+  "at": "2026-12-04T22:02:41.782Z"
  },
  "https://www.fightful.com/wrestling/sherilyn-guerrero-says-rey-mysterio-shared-feedback-following-her-wrestling-debut": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:57:48.581Z"
+  "at": "2026-12-04T22:02:41.361Z"
  },
  "https://www.fightful.com/wrestling/aaa-date-in-los-angeles-pulled-from-wwe-schedule": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:57:48.169Z"
+  "at": "2026-12-04T22:02:40.938Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-the-most-money-i-ever-made-wrestling-was-the-850000": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:57:48.014Z"
+  "at": "2026-12-04T22:02:40.816Z"
  },
  "https://www.fightful.com/wrestling/shopaew-selling-new-foco-bobbleheads-aj-lee-writing-update-more-fight-size": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: EVOLVE Wrestling",
-  "retry": true,
-  "at": "2026-12-04T21:57:47.383Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T22:02:40.287Z"
  },
  "https://www.fightful.com/wrestling/joseph-sawyer-simon-gotch-steve-mack-and-more-wrestlers-share-wrestling-lore-stories": {
-  "reason": "المراجعة رفضته: العنوان فيه «جوزيف ساير» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:57:29.587Z"
+  "at": "2026-12-04T22:02:13.797Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-11-27-viewership-takes-slight-dip-demo-rating-increases": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T21:56:14.712Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T22:02:13.517Z"
  },
  "https://www.fightful.com/wrestling/the-bellas-praise-michin-she-is-a-flawless-performer": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («تشيدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:55:02.010Z"
+  "at": "2026-12-04T22:02:13.151Z"
  },
  "https://www.fightful.com/wrestling/matt-hardy-comments-on-the-hardys-possibly-facing-adam-copeland-christian-cage-at-aew-revolution-2027": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يمتلكان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T21:53:28.657Z"
+  "at": "2026-12-04T22:02:12.903Z"
  },
  "https://www.fightful.com/wrestling/bushwhacker-luke-competes-at-jcw-lunacy": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T21:52:44.993Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T22:02:12.439Z"
  },
  "https://www.fightful.com/wrestling/harley-hudson-details-her-tna-wrestling-goals-in-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T21:51:26.830Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T22:02:11.543Z"
  },
  "https://www.fightful.com/wrestling/steel-city-con-announces-malakai-black-xelina-no-longer-appearing-due-to-pneumonia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:49:32.423Z"
+  "at": "2026-12-04T22:01:50.193Z"
  },
  "https://www.fightful.com/wrestling/wwe-tryout-in-uk-confirmed-for-january-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:49:32.269Z"
+  "at": "2026-12-04T22:01:50.071Z"
  },
  "https://www.fightful.com/wrestling/matt-hardy-says-the-hardys-are-currently-negotiating-new-deals-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-04T21:49:32.151Z"
+  "at": "2026-12-04T22:01:49.975Z"
  },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-2-spirit-of-love": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:49:13.792Z"
+  "at": "2026-12-04T22:01:06.116Z"
  },
  "https://www.fightful.com/wrestling/paige-would-love-to-take-on-behind-the-scenes-role-at-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:49:13.673Z"
+  "at": "2026-12-04T22:01:06.024Z"
  },
  "https://www.fightful.com/wrestling/paige-looks-back-fondly-on-feud-with-nikki-bella-hopefully-we-get-to-do-it-one-more-time-before-she-leaves-or-i-leave": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:49:13.553Z"
+  "at": "2026-12-04T22:01:05.932Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-darby-allin-is-a-big-candidate-to-be-jumping-off-very-high-surfaces-and-doing-crazy-stuff-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:49:13.426Z"
+  "at": "2026-12-04T22:01:05.837Z"
  },
  "https://www.fightful.com/wrestling/brie-bella-says-she-still-has-three-fractures-that-need-fused": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:49:13.269Z"
+  "at": "2026-12-04T22:01:05.716Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-4": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T21:49:13.147Z"
+  "at": "2026-12-04T22:01:05.616Z"
  },
  "https://www.fightful.com/wrestling/amazing-red-would-love-to-take-on-coaching-role-at-tna-but-feels-hed-have-to-scale-back-in-ring-duties-to-focus": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-28T20:28:36.464Z"
- },
- "https://www.wrestlinginc.com/2327658/wwe-aleister-black-tommy-end-biggest-part-career-finished": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T20:13:05.059Z"
  }
 }
