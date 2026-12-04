@@ -24,66 +24,6 @@
   "retry": false,
   "at": "2026-12-04T11:56:03.292Z"
  },
- "https://www.fightful.com/wrestling/wwe-referee-victoria-derrico-undergoes-prk-laser-eye-surgery": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T11:54:56.176Z"
- },
- "https://www.fightful.com/wrestling/timothee-chalamet-confirms-he-gave-superkick-to-jason-momoa-in-dune-part-three": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T11:54:14.671Z"
- },
- "https://www.fightful.com/wrestling/aj-francis-vs-ricky-sosa-1-contenders-match-the-dollhouse-in-action-more-set-for-12-10-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T11:53:00.827Z"
- },
- "https://www.fightful.com/wrestling/tna-genesis-2027-set-for-february-4th-final-two-hours-airing-on-amc": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-04T11:52:28.803Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-results-12-3-triple-threat-revolver-headlines": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T11:52:02.026Z"
- },
- "https://www.fightful.com/wrestling/fabian-aichner-attacks-jason-hotch-after-tna-international-title-match-on-thursday-night-impact": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T11:52:01.965Z"
- },
- "https://www.fightful.com/wrestling/roh-world-tag-team-title-bout-official-for-roh-final-battle": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T11:52:01.872Z"
- },
- "https://www.fightful.com/wrestling/njpws-oleg-boltin-to-be-in-action-for-dragongate-on-12-15": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T11:49:40.312Z"
- },
- "https://www.fightful.com/wrestling/marcus-mathers-and-beast-mortos-qualify-for-survival-of-the-fittest-at-roh-final-battle": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T11:47:59.887Z"
- },
- "https://www.fightful.com/wrestling/mina-shirakawa-to-face-zayda-steel-for-vacant-roh-womens-tv-title-at-final-battle": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts Television Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts TV Championship",
-  "retry": true,
-  "at": "2026-12-04T11:47:59.801Z"
- },
- "https://www.fightful.com/wrestling/elegance-brand-splits-on-12-3-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T11:46:53.916Z"
- },
- "https://www.fightful.com/wrestling/mystery-wrestling-los-angeles-announced-as-part-of-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-04T11:46:04.714Z"
- },
  "https://www.fightful.com/wrestling/fightful-awards-open-for-sponsorship-aew-dynamite-collision-highlights-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1958,20 +1898,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-28T08:04:06.822Z"
- },
- "https://www.fightful.com/wrestling/more-wrestling-personalities-pay-tribute-to-jermaine-haley-bronson-reed": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T07:58:17.818Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-results-11-27-2026-kevin-owens-finn-balor-vs-gunther-sami-zayn-tag-title-match-more": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T07:58:15.121Z"
- },
- "https://www.fightful.com/wrestling/leon-cage-set-for-2027-jersey-j-cup-tna-impact-highlights-more-fight-size": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T06:13:09.349Z"
  }
 }
