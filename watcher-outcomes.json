@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2331511/wwe-steve-austin-donald-trump-looks-back-delivering-stone-cold-stunner": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T03:14:23.999Z"
+ },
+ "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T03:13:57.570Z"
+ },
  "https://www.fightful.com/wrestling/roh-world-tag-team-title-bout-official-for-roh-final-battle": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -119,20 +129,15 @@
   "retry": false,
   "at": "2026-12-04T03:10:20.859Z"
  },
- "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T03:07:10.135Z"
- },
  "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T03:08:34.549Z"
  },
- "https://www.wrestlinginc.com/2331511/wwe-steve-austin-donald-trump-looks-back-delivering-stone-cold-stunner": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T03:03:06.290Z"
+ "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-04T03:07:10.135Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-thinks-2027-aew-revolution-weekend-is-perfect-place-for-roh-supercard-of-honor": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-27T20:30:35.442Z"
- },
- "https://www.wrestlinginc.com/2329756/royce-keys-discusses-wwe-main-roster-debut-ahead-war-games": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-27T20:04:53.552Z"
  }
 }
