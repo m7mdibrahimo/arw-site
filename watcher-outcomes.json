@@ -1,13 +1,18 @@
 {
+ "https://www.ringsidenews.com/ric-flair-says-hed-rather-work-tony-khan-than-deal-wwes-restrictions": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T12:25:24.724Z"
+ },
+ "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
+  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («ينويان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-04T12:18:46.945Z"
+ },
  "https://www.ringsidenews.com/wwe-referee-victoria-derrico-undergoes-eye-surgery-jokes-about-blind-referee": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-04T12:14:53.190Z"
- },
- "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («ينويان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-04T12:13:17.782Z"
  },
  "https://www.ringsidenews.com/nikki-bella-reveals-she-kissed-multiple-men-during-wild-nashville-birthday-celebration": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
