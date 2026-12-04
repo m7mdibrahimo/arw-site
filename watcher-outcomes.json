@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2336278/will-ospreay-injury-vacating-aew-world-title-lost-brain-cells": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "retry": true,
+  "at": "2026-12-04T18:09:00.316Z"
+ },
+ "https://www.wrestlinginc.com/2336016/tna-genesis-2027-25-year-anniversary-tour-announces": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T18:08:10.419Z"
+ },
  "https://www.ringsidenews.com/tna-announces-major-broadcast-change-genesis-2027": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -13,16 +23,6 @@
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
   "at": "2026-12-04T17:45:14.173Z"
- },
- "https://www.fightful.com/wrestling/marcus-mathers-and-beast-mortos-qualify-for-survival-of-the-fittest-at-roh-final-battle": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T17:17:39.574Z"
- },
- "https://www.wrestlinginc.com/2336016/tna-genesis-2027-25-year-anniversary-tour-announces": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T17:35:44.843Z"
  },
  "https://www.fightful.com/wrestling/matt-hardy-says-the-hardys-are-currently-negotiating-new-deals-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1998,10 +1998,5 @@
   "reason": "المراجعة رفضته: كلمة إنجليزية مكتوبة بحروف عربية (dynasty ← سلالة، lineage ← نسب)",
   "retry": false,
   "at": "2026-11-28T15:43:46.764Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-finn-balor-vs-sami-zayn-gunther-cm-punk-appearance-more-added-to-11-27-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-28T15:43:04.873Z"
  }
 }
