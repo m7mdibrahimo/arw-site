@@ -1,13 +1,13 @@
 {
+ "https://www.ringsidenews.com/paige-claims-wwe-didnt-give-enough-tv-time-nikki-bella-storyline": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-04T15:21:29.584Z"
+ },
  "https://www.ringsidenews.com/aew-drops-second-toni-storm-tape-featuring-wild-affair-with-hollywood-legend": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T15:18:22.668Z"
- },
- "https://www.ringsidenews.com/paige-claims-wwe-didnt-give-enough-tv-time-nikki-bella-storyline": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T15:17:06.205Z"
  },
  "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
