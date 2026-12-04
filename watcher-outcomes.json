@@ -99,6 +99,11 @@
   "retry": false,
   "at": "2026-12-04T08:51:38.877Z"
  },
+ "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Joe Alonzo (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-04T08:51:32.782Z"
+ },
  "https://www.fightful.com/wrestling/mystery-wrestling-los-angeles-announced-as-part-of-gcw-the-collective": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
