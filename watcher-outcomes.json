@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/why-vince-mcmahon-refused-book-kurt-angle-against-undertaker-wrestlemania": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T00:07:51.039Z"
+ },
  "https://www.fightful.com/wrestling/aew-voluntarily-drops-petition-against-ryan-nemeth": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -103,11 +108,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T00:01:59.706Z"
- },
- "https://www.ringsidenews.com/why-vince-mcmahon-refused-book-kurt-angle-against-undertaker-wrestlemania": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T23:50:49.396Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-provides-injury-update-on-red-velvet-shes-not-gonna-be-cleared-to-wrestle-in-the-next-several-months": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
