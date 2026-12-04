@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/aew-reveals-full-2026-continental-classic-lineup-gold-blue-leagues/": {
-    "matchedFile": "20261117060831-الإعلان-عن-المشاركين-في-بطولة-aew-continental-classic-لعام-2026.md",
-    "reason": "الخبر الجديد يغطي نفس حدث الإعلان عن المشاركين في بطولة AEW Continental Classic لعام 2026 والمجموعات الذهبية والزرقاء، وهو نفس الخبر المنشور بالفعل في العنصر رقم 0 من مصدر مختلف.",
-    "at": "2026-11-17T11:12:50.023Z"
-  },
   "https://www.ringsidenews.com/matt-riddle-returning-to-fighting-after-12-years-to-box-former-wwe-star/": {
     "matchedFile": "20261117155229-مات-ريدل-يواجه-إدريس-إنوفي-في-نزال-ملاكمة.md",
     "reason": "الخبر الجديد يعالج نفس الحدث تماماً (مواجهة مات ريدل وإدريس إنوفي في Misfits Boxing يوم 18 ديسمبر) مع تفاصيل مكررة ونفس الإعلان من مصدر آخر دون وجود تطور حقيقي جديد.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261204145551-بري-بيلا-تكشف-مستجدات-مقلقة-بشأن-إصابتها-قبل-عرض-wwe-royal-rumble-2027.md",
     "reason": "الخبر الجديد يعيد سرد نفس التصريحات التي أدلت بها بري بيلا في برنامجها حول إصابة كتفها ووضعيات اليوغا، وهي نفس التفاصيل المذكورة في الخبر المنشور مسبقاً.",
     "at": "2026-12-04T13:52:23.096Z"
+  },
+  "https://www.fightful.com/wrestling/tony-khan-darby-allin-is-a-big-candidate-to-be-jumping-off-very-high-surfaces-and-doing-crazy-stuff-at-sofi-stadium/": {
+    "matchedFile": "20261204182316-توني-خان-يكشف-مستجدات-عودة-داربي-ألين-إلى-عروض-aew-بعد-إصابة-blood-guts.md",
+    "reason": "الخبر الجديد يكرر نفس تصريحات توني خان بشأن عودة داربي ألين وإمكانية قيامه بحركات خطيرة في عرض AEW Revolution بملعب SoFi Stadium، وهي نفس المعلومات والتصريحات المذكورة في الخبر المنشور السابق.",
+    "at": "2026-12-04T16:04:44.212Z"
   }
 }
