@@ -109,6 +109,11 @@
   "retry": true,
   "at": "2026-12-04T01:43:52.799Z"
  },
+ "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T01:43:52.799Z"
+ },
  "https://www.fightful.com/wrestling/wwe-announces-latest-performance-center-recruiting-class-including-son-of-tatanka": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
