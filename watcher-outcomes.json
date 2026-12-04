@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T23:21:02.095Z"
+ },
  "https://www.fightful.com/wrestling/candice-lerae-requested-to-take-ladder-bump-at-wwe-summerslam-2025-i-love-doing-stuff-like-that-so-much": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-11-28T23:43:00.147Z"
- },
- "https://www.ringsidenews.com/drew-mcintyre-breaks-silence-bronson-reeds-death": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T23:26:08.986Z"
  }
 }
