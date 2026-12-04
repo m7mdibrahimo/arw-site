@@ -1,5 +1,15 @@
 [
   {
+    "id": 342300,
+    "link": "https://www.fightful.com/wrestling/ric-flair-the-most-money-i-ever-made-wrestling-was-the-850000/",
+    "date": "2026-12-04T14:35:19",
+    "date_gmt": "2026-12-04T19:35:19",
+    "title": {
+      "rendered": "Ric Flair: The Most Money I Ever Made Wrestling Was The $850,000"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/11/27213240/ric_flair_aew_1.jpg"
+  },
+  {
     "id": 342287,
     "link": "https://www.fightful.com/wrestling/shopaew-selling-new-foco-bobbleheads-aj-lee-writing-update-more-fight-size/",
     "date": "2026-12-04T14:00:00",
@@ -288,15 +298,5 @@
       "rendered": "WWE Referee Victoria D&#8217;Errico Undergoes PRK Laser Eye Surgery"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04003614/Screenshot-622-e1796362611287.png"
-  },
-  {
-    "id": 342222,
-    "link": "https://www.fightful.com/wrestling/timothee-chalamet-confirms-he-gave-superkick-to-jason-momoa-in-dune-part-three/",
-    "date": "2026-12-03T23:59:46",
-    "date_gmt": "2026-12-04T04:59:46",
-    "title": {
-      "rendered": "Timothée Chalamet Confirms He Gave Superkick To Jason Momoa In Dune: Part Three"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/02/25160247/Screenshot-163-e1772053406143.png"
   }
 ]
