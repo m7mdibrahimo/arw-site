@@ -109,11 +109,6 @@
   "retry": true,
   "at": "2026-12-04T01:22:36.411Z"
  },
- "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T01:13:00.966Z"
- },
  "https://www.fightful.com/wrestling/wwe-announces-latest-performance-center-recruiting-class-including-son-of-tatanka": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
