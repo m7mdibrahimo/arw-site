@@ -1,5 +1,15 @@
 [
   {
+    "id": 802277834,
+    "link": "https://www.ringsidenews.com/first-matches-announced-december-4-smackdown/",
+    "date": "Fri, 04 Dec 2026 20:33:19 +0000",
+    "date_gmt": "2026-12-04T20:33:19.000Z",
+    "title": {
+      "rendered": "First Matches Announced for December 4 SmackDown"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/06/title-match-revealed-for-june-26-wwe-smackdown-in-london-23.jpg?x42840"
+  },
+  {
     "id": 802277821,
     "link": "https://www.ringsidenews.com/royce-keys-shuts-down-fan-accusing-him-having-bad-knees/",
     "date": "Fri, 04 Dec 2026 20:10:45 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Paige Wants Backstage WWE Role After Her In-Ring Career Ends"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/09/paige-warns-fans-about-fake-social-media-accounts-trying-to-scam-them-31.jpg?x42840"
-  },
-  {
-    "id": 802277701,
-    "link": "https://www.ringsidenews.com/aew-drops-second-toni-storm-tape-featuring-wild-affair-hollywood-legend/",
-    "date": "Fri, 04 Dec 2026 15:14:50 +0000",
-    "date_gmt": "2026-12-04T15:14:50.000Z",
-    "title": {
-      "rendered": "AEW Drops Second Toni Storm Tape Featuring Wild Affair With Hollywood Legend"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aew-drops-second-toni-storm-tape-featuring-wild-affair-with-hollywood-legend-14.jpg?x42840"
   }
 ]
