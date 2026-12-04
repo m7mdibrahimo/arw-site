@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-04T07:38:29.194Z",
+ "checkedAt": "2026-12-04T12:24:39.108Z",
  "links": {
   "https://ok.ru/videoembed/17533505243744": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-05-10-2026/",
@@ -12999,37 +12999,37 @@
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://vidmoly.org/embed-l5iaxwv1utrr.html": {
    "page": "https://arab-wrestling.com/shows/cmll-martes-populares-01-12-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://ok.ru/videoembed/18392011246176": {
    "page": "https://arab-wrestling.com/shows/cmll-martes-populares-01-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://fembed.co/embed/k36_c3-U1f1YB": {
    "page": "https://arab-wrestling.com/shows/cmll-martes-populares-01-12-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://hgcloud.to/e/so4ci7ro6wm3": {
    "page": "https://arab-wrestling.com/shows/cmll-lunes-clasico-30-11-2026/",
    "status": "unknown",
    "reason": "StreamHG's first source failed and its fallback hadn't come yet ([helpers/jwplayer/api/core-shim]: JW Player Error 232011)",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
+   "checked": "2026-12-04T12:24:39.108Z",
    "lastOk": "2026-12-03T22:42:32.881Z"
   },
   "https://ok.ru/videoembed/18392010984032": {
@@ -13037,211 +13037,239 @@
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://hgcloud.to/e/huo818fu0is7": {
    "page": "https://arab-wrestling.com/shows/cmll-martes-populares-01-12-2026/",
    "status": "unknown",
    "reason": "StreamHG's first source failed and its fallback hadn't come yet ([helpers/jwplayer/api/core-shim]: JW Player Error 232011)",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
+   "checked": "2026-12-04T12:24:39.108Z",
    "lastOk": "2026-12-03T20:20:09.189Z"
   },
   "https://vidmoly.org/embed-t1lcbz89iurx.html": {
    "page": "https://arab-wrestling.com/shows/cmll-lunes-clasico-30-11-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://fembed.co/embed/a84V_ul-aTeve": {
    "page": "https://arab-wrestling.com/shows/cmll-lunes-clasico-30-11-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://vidtube.one/embed-6hxq7qrf6qn6.html": {
    "page": "https://arab-wrestling.com/shows/cmll-lunes-clasico-30-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://ok.ru/videoembed/18392011180640": {
    "page": "https://arab-wrestling.com/shows/cmll-domingo-familiar-29-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://vidtube.one/embed-dxr5r6a19piv.html": {
    "page": "https://arab-wrestling.com/shows/cmll-domingo-familiar-29-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://hgcloud.to/e/yx8rhavdi2rx": {
    "page": "https://arab-wrestling.com/shows/cmll-domingo-familiar-29-11-2026/",
    "status": "ok",
-   "reason": "the video plays",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://vidmoly.org/embed-m8h846k0w57a.html": {
    "page": "https://arab-wrestling.com/shows/cmll-domingo-familiar-29-11-2026/",
-   "status": "broken",
-   "reason": "the player says: cannot be played",
-   "strikes": 2,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "since": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-03T22:42:32.881Z"
+   "status": "ok",
+   "reason": "the video plays",
+   "strikes": 0,
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://fembed.co/embed/0P0wz-f1_L9Nk": {
    "page": "https://arab-wrestling.com/shows/cmll-domingo-familiar-29-11-2026/",
    "status": "ok",
    "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://fembed.co/embed/nTh_erj6L-tgA": {
    "page": "https://arab-wrestling.com/shows/aew-collision-02-12-2026/",
    "status": "ok",
    "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://ok.ru/videoembed/18405381507680": {
    "page": "https://arab-wrestling.com/shows/aew-collision-02-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://vidtube.one/embed-1mdhlrypdhwa.html": {
    "page": "https://arab-wrestling.com/shows/aew-collision-02-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://vidtube.one/embed-485nfdzvehwd.html": {
    "page": "https://arab-wrestling.com/shows/aew-dynamite-02-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://ok.ru/videoembed/18405381311072": {
    "page": "https://arab-wrestling.com/shows/aew-dynamite-02-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://hgcloud.to/e/kjy2j3y0kr5p": {
    "page": "https://arab-wrestling.com/shows/aew-dynamite-02-12-2026/",
-   "status": "ok",
-   "reason": "the stream arrives (after the player's first source failed) (second try)",
+   "status": "unknown",
+   "reason": "StreamHG's first source failed and its fallback hadn't come yet ([helpers/jwplayer/api/core-shim]: JW Player Error 232011)",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
+   "checked": "2026-12-04T12:24:39.108Z",
    "lastOk": "2026-12-04T07:38:29.194Z"
   },
   "https://hgcloud.to/e/cx1kwe8l9i20": {
    "page": "https://arab-wrestling.com/shows/aew-collision-02-12-2026/",
    "status": "ok",
-   "reason": "the stream arrives (after the player's first source failed) (second try)",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://hgcloud.to/e/uh754serya1q": {
    "page": "https://arab-wrestling.com/shows/tna-xplosion-27-11-2026/",
-   "status": "unknown",
-   "reason": "StreamHG's first source failed and its fallback hadn't come yet ([helpers/jwplayer/api/core-shim]: JW Player Error 232011)",
+   "status": "ok",
+   "reason": "the stream arrives (after the player's first source failed)",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T04:38:13.418Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://fembed.co/embed/4PG_LFg-Nylfv": {
    "page": "https://arab-wrestling.com/shows/aew-dynamite-02-12-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://ok.ru/videoembed/18392011115104": {
    "page": "https://arab-wrestling.com/shows/tna-xplosion-27-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://vidtube.one/embed-ux67g466yy56.html": {
    "page": "https://arab-wrestling.com/shows/tna-xplosion-27-11-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://hgcloud.to/e/ysm4l8k8hp8c": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-7-01-12-2026/",
-   "status": "unknown",
-   "reason": "StreamHG's first source failed and its fallback hadn't come yet ([helpers/jwplayer/api/core-shim]: JW Player Error 232011)",
+   "status": "ok",
+   "reason": "the stream arrives (after the player's first source failed)",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T04:38:13.418Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://fembed.co/embed/9w17c_iN-ReSI": {
    "page": "https://arab-wrestling.com/shows/tna-xplosion-27-11-2026/",
    "status": "ok",
-   "reason": "the video plays",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://ok.ru/videoembed/18392011311712": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-7-01-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://vidtube.one/embed-gx6nfcnb3kzs.html": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-7-01-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z"
   },
   "https://fembed.co/embed/IV-itVny_fVPn": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-7-01-12-2026/",
    "status": "ok",
-   "reason": "the video plays",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-04T07:38:29.194Z",
-   "lastOk": "2026-12-04T07:38:29.194Z"
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
   },
   "https://vidmoly.me/embed-v.html": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-7-01-12-2026/",
    "status": "broken",
    "reason": "the player says: video not found",
    "strikes": 2,
-   "checked": "2026-12-04T07:38:29.194Z",
+   "checked": "2026-12-04T12:24:39.108Z",
    "since": "2026-12-03T22:42:32.881Z"
+  },
+  "https://fembed.co/embed/6Kq-qlu_AiFVH": {
+   "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-8-02-12-2026/",
+   "status": "ok",
+   "reason": "the video plays",
+   "strikes": 0,
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
+  },
+  "https://hgcloud.to/e/d9z5enpouwl9": {
+   "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-8-02-12-2026/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-04T12:24:39.108Z",
+   "lastOk": "2026-12-04T12:24:39.108Z"
+  },
+  "https://vidtube.one/embed-8a2pfju34aax.html": {
+   "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-8-02-12-2026/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-04T12:24:39.108Z"
+  },
+  "https://ok.ru/videoembed/18407790938720": {
+   "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-8-02-12-2026/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-04T12:24:39.108Z"
   }
  },
  "broken": [
   "https://hgcloud.to/e/drmvd78ysjwh",
   "https://uqload.vc/embed-u1813bj0i3l0.html",
-  "https://vidmoly.me/embed-v.html",
-  "https://vidmoly.org/embed-m8h846k0w57a.html"
+  "https://vidmoly.me/embed-v.html"
  ]
 }
