@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T04:49:54.739Z"
+ },
  "https://www.fightful.com/wrestling/aj-francis-vs-ricky-sosa-1-contenders-match-the-dollhouse-in-action-more-set-for-12-10-tna-impact": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -143,11 +148,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T04:32:49.223Z"
- },
- "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T04:32:29.962Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterios-retirement-show-will-be-branded-as-a-wwe-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
