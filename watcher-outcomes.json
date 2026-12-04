@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T04:35:08.659Z"
+ },
  "https://www.wrestlinginc.com/2331511/wwe-steve-austin-donald-trump-looks-back-delivering-stone-cold-stunner": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -143,11 +148,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T04:24:12.256Z"
- },
- "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T04:10:04.261Z"
  },
  "https://www.fightful.com/wrestling/dominik-mysterio-widely-expected-to-be-rey-mysterios-final-opponent": {
   "reason": "مكرر مع خبر نزل قبل كده",
