@@ -1,5 +1,15 @@
 [
   {
+    "id": 3016026514,
+    "link": "https://www.wrestlinginc.com/2331511/wwe-steve-austin-donald-trump-looks-back-delivering-stone-cold-stunner/",
+    "date": "Fri, 04 Dec 2026 02:00:00 +0000",
+    "date_gmt": "2026-12-04T02:00:00.000Z",
+    "title": {
+      "rendered": "Steve Austin Looks Back On Delivering Stone Cold Stunner To Donald Trump In WWE"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/steve-austin-looks-back-on-delivering-stone-cold-stunner-to-donald-trump-in-wwe/l-intro-1796071944.jpg"
+  },
+  {
     "id": 949649268,
     "link": "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results/",
     "date": "Thu, 03 Dec 2026 23:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW Women's World Tag Champs Set For Falls Count Anywhere Defense"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-womens-world-tag-champs-set-for-falls-count-anywhere-defense/l-intro-1796266343.jpg"
-  },
-  {
-    "id": 4840446921,
-    "link": "https://www.wrestlinginc.com/2331296/aew-zayda-steel-christopher-daniels-hopes-bring-retired-star-back-mixed-tag-match/",
-    "date": "Thu, 03 Dec 2026 02:00:00 +0000",
-    "date_gmt": "2026-12-03T02:00:00.000Z",
-    "title": {
-      "rendered": "Zayda Steel Hopes To Bring Retired AEW Star Back For Mixed Tag Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/zayda-steel-hopes-to-bring-retired-aew-star-back-for-mixed-tag-match/l-intro-1796064753.jpg"
   }
 ]
