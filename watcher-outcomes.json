@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/tony-khan-gives-update-darby-allins-aew-return-blood-guts-injury": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T15:50:16.347Z"
+ },
+ "https://www.ringsidenews.com/paige-claims-wwe-didnt-give-enough-tv-time-nikki-bella-storyline": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T15:47:49.019Z"
+ },
  "https://www.wrestlinginc.com/2336016/tna-genesis-2027-25-year-anniversary-tour-announces": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -8,11 +18,6 @@
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
   "at": "2026-12-04T15:35:26.225Z"
- },
- "https://www.ringsidenews.com/paige-claims-wwe-didnt-give-enough-tv-time-nikki-bella-storyline": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-04T15:21:29.584Z"
  },
  "https://www.ringsidenews.com/aew-drops-second-toni-storm-tape-featuring-wild-affair-with-hollywood-legend": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-11-28T14:51:10.072Z"
- },
- "https://www.ringsidenews.com/mjf-drops-f-bomb-bronson-reeds-death-sparks-ugly-wwe-vs-aew-arguments": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-11-28T14:42:05.706Z"
  }
 }
