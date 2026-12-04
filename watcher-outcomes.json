@@ -79,26 +79,6 @@
   "retry": true,
   "at": "2026-12-04T11:46:04.714Z"
  },
- "https://www.fightful.com/wrestling/sickochella-com-redirects-to-aew-website": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T11:45:00.111Z"
- },
- "https://www.fightful.com/wrestling/mjf-bret-hart-is-maybe-the-most-depressed-professional-wrestling-mind-right-now": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T11:45:00.020Z"
- },
- "https://www.fightful.com/wrestling/aew-voluntarily-drops-petition-against-ryan-nemeth": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T11:44:59.928Z"
- },
- "https://www.fightful.com/wrestling/noahs-hi69-sidelined-due-to-fractured-right-heel": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T11:44:59.723Z"
- },
  "https://www.fightful.com/wrestling/fightful-awards-open-for-sponsorship-aew-dynamite-collision-highlights-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -668,11 +648,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T19:15:23.393Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T18:45:08.951Z"
  },
  "https://www.ringsidenews.com/tony-khan-explains-how-aew-secures-expensive-licensed-music": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
