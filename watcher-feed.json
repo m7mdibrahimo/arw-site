@@ -1,5 +1,35 @@
 [
   {
+    "id": 342287,
+    "link": "https://www.fightful.com/wrestling/shopaew-selling-new-foco-bobbleheads-aj-lee-writing-update-more-fight-size/",
+    "date": "2026-12-04T14:00:00",
+    "date_gmt": "2026-12-04T19:00:00",
+    "title": {
+      "rendered": "ShopAEW Selling New Foco Bobbleheads, AJ Lee Writing Update, More | Fight Size"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04132855/HYobNMZW0AAhXqP-e1796408945166.jpg"
+  },
+  {
+    "id": 342298,
+    "link": "https://www.fightful.com/wrestling/joseph-sawyer-simon-gotch-steve-mack-and-more-wrestlers-share-wrestling-lore-stories/",
+    "date": "2026-12-04T13:59:22",
+    "date_gmt": "2026-12-04T18:59:22",
+    "title": {
+      "rendered": "Joseph Sawyer, Simon Gotch, Steve Mack, And More Wrestlers Share Wrestling Lore Stories"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11193616/Screenshot-2026-10-11-at-7.24.37-PM.png"
+  },
+  {
+    "id": 342296,
+    "link": "https://www.fightful.com/wrestling/wwe-smackdown-11-27-viewership-takes-slight-dip-demo-rating-increases/",
+    "date": "2026-12-04T13:51:02",
+    "date_gmt": "2026-12-04T18:51:02",
+    "title": {
+      "rendered": "WWE SmackDown (11/27) Viewership Takes Slight Dip, Demo Rating Increases"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/06/25192008/smackdown_6.jpg"
+  },
+  {
     "id": 342292,
     "link": "https://www.fightful.com/wrestling/wwe-main-event-results-12-2/",
     "date": "2026-12-04T13:40:34",
@@ -268,35 +298,5 @@
       "rendered": "Timothée Chalamet Confirms He Gave Superkick To Jason Momoa In Dune: Part Three"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/02/25160247/Screenshot-163-e1772053406143.png"
-  },
-  {
-    "id": 342219,
-    "link": "https://www.fightful.com/wrestling/aj-francis-vs-ricky-sosa-1-contenders-match-the-dollhouse-in-action-more-set-for-12-10-tna-impact/",
-    "date": "2026-12-03T23:32:32",
-    "date_gmt": "2026-12-04T04:32:32",
-    "title": {
-      "rendered": "AJ Francis vs. Ricky Sosa #1 Contender&#8217;s Match, The Dollhouse In Action, More Set For 12/10 TNA iMPACT"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/02122859/G7LBws8aUAA4Q2x.jpg"
-  },
-  {
-    "id": 342216,
-    "link": "https://www.fightful.com/wrestling/tna-genesis-2027-set-for-february-4th-final-two-hours-airing-on-amc/",
-    "date": "2026-12-03T23:24:14",
-    "date_gmt": "2026-12-04T04:24:14",
-    "title": {
-      "rendered": "TNA Genesis 2027 Set For February 4th, Final Two Hours Airing On AMC"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/03231612/HYqozu4WcAAWYfZ.jpg"
-  },
-  {
-    "id": 342213,
-    "link": "https://www.fightful.com/mma/ufc-saudi-arabia-adesanya-vs-kopylov-betting-odds-courtesy-of-mybookie/",
-    "date": "2026-12-03T22:47:33",
-    "date_gmt": "2026-12-04T03:47:33",
-    "title": {
-      "rendered": "UFC Saudi Arabia: Adesanya vs. Kopylov Betting Odds Courtesy of MyBookie"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/03224536/Screenshot-2026-12-03-at-10.45.23-PM.png"
   }
 ]
