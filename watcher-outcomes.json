@@ -10,89 +10,94 @@
   "at": "2026-12-04T17:15:07.715Z"
  },
  "https://www.fightful.com/wrestling/matt-hardy-says-the-hardys-are-currently-negotiating-new-deals-with-tna-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T17:15:05.187Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T17:31:54.102Z"
  },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-2-spirit-of-love": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T17:14:16.765Z"
+  "at": "2026-12-04T17:30:40.075Z"
+ },
+ "https://www.fightful.com/wrestling/paige-would-love-to-take-on-behind-the-scenes-role-at-wwe": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-04T17:30:39.981Z"
  },
  "https://www.fightful.com/wrestling/paige-looks-back-fondly-on-feud-with-nikki-bella-hopefully-we-get-to-do-it-one-more-time-before-she-leaves-or-i-leave": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T17:13:02.551Z"
+  "at": "2026-12-04T17:30:39.890Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-darby-allin-is-a-big-candidate-to-be-jumping-off-very-high-surfaces-and-doing-crazy-stuff-at-sofi-stadium": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T17:13:02.442Z"
+  "at": "2026-12-04T17:30:39.794Z"
  },
  "https://www.fightful.com/wrestling/brie-bella-says-she-still-has-three-fractures-that-need-fused": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T17:13:02.299Z"
+  "at": "2026-12-04T17:30:39.672Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-4": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T17:13:02.179Z"
+  "at": "2026-12-04T17:30:39.578Z"
  },
  "https://www.fightful.com/wrestling/amazing-red-would-love-to-take-on-coaching-role-at-tna-but-feels-hed-have-to-scale-back-in-ring-duties-to-focus": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-12-04T17:13:02.069Z"
+  "at": "2026-12-04T17:30:39.478Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T17:12:35.125Z"
+  "at": "2026-12-04T17:29:35.499Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-nine-results-12-4": {
-  "reason": "المراجعة رفضته: أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال فرق، المواجهة الثالثة: نزال فرق، المواجهة الرابعة: نزال فرق، المواجهة الخامسة: نزال ضمن بطولة NJPW World Tag League (المجموعة B)، المواجهة السادسة: نزال ضمن بطولة NJPW World Tag League (المجموعة B)، المواجهة السابعة: نزال ضمن بطولة NJPW World Tag League (المجموعة B) — اكتب الفائز زي المصدر وبالماضي",
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه TMDK، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثانية: نزال فرق، المواجهة الثالثة: نزال فرق، المواجهة الرابعة: نزال فرق، المواجهة الخامسة: نزال ضمن دوري NJPW World Tag League (المجموعة B)، المواجهة السادسة: نزال ضمن دوري NJPW World Tag League (المجموعة B)، المواجهة السابعة: نزال ضمن دوري NJPW World Tag League (المجموعة B)، الحدث الرئيسي (Main Event): نزال ضمن دوري NJPW World Tag League (المجموعة B) — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
-  "at": "2026-12-04T17:12:35.055Z"
+  "at": "2026-12-04T17:29:35.436Z"
  },
  "https://www.fightful.com/wrestling/roh-final-battle-2026-preview-start-time-how-to-watch-location-12-4": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T17:09:21.240Z"
+  "at": "2026-12-04T17:28:09.719Z"
  },
  "https://www.fightful.com/wrestling/lio-rush-to-face-tjp-at-hog-revelations": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T17:09:21.007Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T17:28:09.532Z"
  },
  "https://www.fightful.com/wrestling/wwe-referee-victoria-derrico-undergoes-prk-laser-eye-surgery": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T17:07:43.015Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T17:27:08.227Z"
  },
  "https://www.fightful.com/wrestling/timothee-chalamet-confirms-he-gave-superkick-to-jason-momoa-in-dune-part-three": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T17:07:07.763Z"
+  "at": "2026-12-04T17:25:45.329Z"
  },
  "https://www.fightful.com/wrestling/aj-francis-vs-ricky-sosa-1-contenders-match-the-dollhouse-in-action-more-set-for-12-10-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T17:06:06.870Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T17:24:00.169Z"
  },
  "https://www.fightful.com/wrestling/tna-genesis-2027-set-for-february-4th-final-two-hours-airing-on-amc": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)",
   "retry": true,
-  "at": "2026-12-04T17:03:39.943Z"
+  "at": "2026-12-04T17:22:12.574Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-results-12-3-triple-threat-revolver-headlines": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T17:02:53.835Z"
+  "at": "2026-12-04T17:21:27.657Z"
  },
  "https://www.fightful.com/wrestling/fabian-aichner-attacks-jason-hotch-after-tna-international-title-match-on-thursday-night-impact": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T17:02:53.760Z"
+  "at": "2026-12-04T17:21:27.598Z"
  },
  "https://www.fightful.com/wrestling/roh-world-tag-team-title-bout-official-for-roh-final-battle": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -107,17 +112,17 @@
  "https://www.fightful.com/wrestling/njpws-oleg-boltin-to-be-in-action-for-dragongate-on-12-15": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-04T17:01:04.020Z"
+  "at": "2026-12-04T17:21:27.501Z"
+ },
+ "https://www.fightful.com/wrestling/njpws-oleg-boltin-to-be-in-action-for-dragongate-on-12-15": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-04T17:19:37.630Z"
  },
  "https://www.fightful.com/wrestling/marcus-mathers-and-beast-mortos-qualify-for-survival-of-the-fittest-at-roh-final-battle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-04T16:59:47.813Z"
- },
- "https://www.fightful.com/wrestling/mina-shirakawa-to-face-zayda-steel-for-vacant-roh-womens-tv-title-at-final-battle": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts Television Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: TNA Knockouts TV Championship",
-  "retry": true,
-  "at": "2026-12-04T16:59:47.732Z"
+  "at": "2026-12-04T17:17:39.574Z"
  },
  "https://www.ringsidenews.com/paige-claims-wwe-didnt-give-enough-tv-time-nikki-bella-storyline": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -128,11 +133,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-04T16:31:13.603Z"
- },
- "https://www.fightful.com/wrestling/paige-would-love-to-take-on-behind-the-scenes-role-at-wwe": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T16:31:09.795Z"
  },
  "https://www.fightful.com/wrestling/elegance-brand-splits-on-12-3-tna-impact": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
