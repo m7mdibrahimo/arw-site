@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Leon Slater (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-04T09:12:16.706Z"
+ },
+ "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T09:09:50.103Z"
+ },
  "https://www.fightful.com/wrestling/wwe-referee-victoria-derrico-undergoes-prk-laser-eye-surgery": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -19,6 +29,21 @@
   "retry": true,
   "at": "2026-12-04T08:59:09.366Z"
  },
+ "https://www.ringsidenews.com/alexa-bliss-lands-role-new-adult-puppet-comedy-movie-fuggedaboudit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:58:38.836Z"
+ },
+ "https://www.ringsidenews.com/mina-shirakawa-vs-zayda-steel-vacant-roh-womens-television-title-set-final-battle": {
+  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
+  "retry": true,
+  "at": "2026-12-04T08:58:07.896Z"
+ },
+ "https://www.ringsidenews.com/aew-tony-khan-voluntarily-drop-petition-against-ryan-nemeth": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-04T08:57:33.213Z"
+ },
  "https://www.fightful.com/mma/ufc-saudi-arabia-adesanya-vs-kopylov-betting-odds-courtesy-of-mybookie": {
   "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
   "retry": false,
@@ -28,6 +53,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T08:56:34.688Z"
+ },
+ "https://www.ringsidenews.com/alexa-bliss-tells-fans-stop-pointing-fingers-survivor-series-injury": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: WWE أليكسا بليس — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-04T08:56:31.352Z"
  },
  "https://www.fightful.com/wrestling/alexa-bliss-cast-in-adult-puppet-film-fuggedaboudit": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -79,6 +109,11 @@
   "retry": false,
   "at": "2026-12-04T08:50:50.237Z"
  },
+ "https://www.ringsidenews.com/seth-rollins-lands-nfl-christmas-day-broadcasting-gig-netflix": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:50:14.027Z"
+ },
  "https://www.fightful.com/wrestling/mjf-bret-hart-is-maybe-the-most-depressed-professional-wrestling-mind-right-now": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -124,41 +159,6 @@
   "retry": false,
   "at": "2026-12-04T08:39:13.597Z"
  },
- "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-04T08:52:56.161Z"
- },
- "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Joe Alonzo (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-04T08:51:32.782Z"
- },
- "https://www.ringsidenews.com/alexa-bliss-lands-role-new-adult-puppet-comedy-movie-fuggedaboudit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T08:58:38.836Z"
- },
- "https://www.ringsidenews.com/mina-shirakawa-vs-zayda-steel-vacant-roh-womens-television-title-set-final-battle": {
-  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
-  "retry": true,
-  "at": "2026-12-04T08:58:07.896Z"
- },
- "https://www.ringsidenews.com/aew-tony-khan-voluntarily-drop-petition-against-ryan-nemeth": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-04T08:57:33.213Z"
- },
- "https://www.ringsidenews.com/alexa-bliss-tells-fans-stop-pointing-fingers-survivor-series-injury": {
-  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: WWE أليكسا بليس — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
-  "retry": true,
-  "at": "2026-12-04T08:56:31.352Z"
- },
- "https://www.ringsidenews.com/seth-rollins-lands-nfl-christmas-day-broadcasting-gig-netflix": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T08:50:14.027Z"
- },
  "https://www.ringsidenews.com/elegance-brand-breaks-tna-impact-heather-turns-m-elegance": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -178,11 +178,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T08:33:55.398Z"
- },
- "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Leon Slater (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-04T08:33:21.659Z"
  },
  "https://www.ringsidenews.com/wwe-hires-sports-emmy-winner-peter-dibiasi-new-editorial-role": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
