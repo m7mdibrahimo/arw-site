@@ -1,5 +1,15 @@
 [
   {
+    "id": 2277042004,
+    "link": "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review/",
+    "date": "Fri, 04 Dec 2026 05:00:07 +0000",
+    "date_gmt": "2026-12-04T05:00:07.000Z",
+    "title": {
+      "rendered": "TNA Impact 12/3/2026: 3 Things We Hated & 3 Things We Loved"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-impact-1232026-3-things-we-hated-3-things-we-loved/l-intro-1796359587.jpg"
+  },
+  {
     "id": 4179784499,
     "link": "https://www.wrestlinginc.com/2335741/tna-impact-rich-swann-wins-triple-threat-revolver-earns-title-shot-ahead-exit/",
     "date": "Fri, 04 Dec 2026 04:15:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW Continental Classic 2026 Update: Night 5 - Dynamite/Collision"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-continental-classic-2026-update-night-5-dynamitecollision/l-intro-1796271256.jpg"
-  },
-  {
-    "id": 4277265946,
-    "link": "https://www.wrestlinginc.com/2334452/mercedes-money-retains-aew-womens-world-title-thanks-cut/",
-    "date": "Thu, 03 Dec 2026 04:07:47 +0000",
-    "date_gmt": "2026-12-03T04:07:47.000Z",
-    "title": {
-      "rendered": "Mercedes Mone Retains AEW Women's World Title Thanks To The Cut"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/mercedes-mone-retains-aew-womens-world-title-thanks-to-the-cut/l-intro-1796270762.jpg"
   }
 ]
