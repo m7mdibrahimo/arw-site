@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T23:59:55.564Z"
+ },
  "https://www.fightful.com/wrestling/watch-roh-final-battle-zero-hour-pre-show-12-4-26-san-antonio-tx": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-29T01:25:17.923Z"
- },
- "https://www.fightful.com/wrestling/chad-gable-addresses-why-he-and-kurt-angle-never-grappled-together-ive-got-nothing-to-prove-to-anybody": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T00:27:36.851Z"
  }
 }
