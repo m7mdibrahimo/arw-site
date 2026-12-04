@@ -1,4 +1,24 @@
 {
+ "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Leon Slater (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-04T08:16:13.175Z"
+ },
+ "https://www.wrestlinginc.com/2335741/tna-impact-rich-swann-wins-triple-threat-revolver-earns-title-shot-ahead-exit": {
+  "reason": "المراجعة رفضته: «الفوز بالثلاثة» ترجمة حرفية لـ «won by three count» — الصح «الفوز بالتثبيت» (INCIDENTS #1110)، المصدر بيتكلم عن Eddie Edwards (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-04T08:15:05.172Z"
+ },
+ "https://www.wrestlinginc.com/2335736/tna-impact-jason-hotch-fabian-aichner-defends-international-title-loses-cool": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T08:13:20.491Z"
+ },
+ "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-04T08:10:17.531Z"
+ },
  "https://www.fightful.com/wrestling/wwe-referee-victoria-derrico-undergoes-prk-laser-eye-surgery": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -133,11 +153,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T07:53:55.168Z"
- },
- "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T07:49:00.468Z"
  },
  "https://www.fightful.com/wrestling/big-cass-explains-what-happened-in-fight-with-briscoes-at-g1-supercard": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -1983,15 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-27T21:46:22.889Z"
- },
- "https://www.fightful.com/wrestling/bde-expected-to-leave-tna-when-contract-expires": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: EVOLVE Wrestling",
-  "retry": true,
-  "at": "2026-11-27T21:44:24.139Z"
- },
- "https://www.fightful.com/wrestling/gabby-forza-vs-zoey-serrano-added-to-12-3-tna-impact": {
-  "reason": "المراجعة رفضته: فعل مثنى («تشكلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
-  "retry": true,
-  "at": "2026-11-27T21:43:26.386Z"
  }
 }
