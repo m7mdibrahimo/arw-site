@@ -6223,7 +6223,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة) 29.11.2026 مترجم",
-    "lastAttempt": 1796341725369,
+    "lastAttempt": 1796342570857,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6357,12 +6357,14 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض تي ان ايه اكسبلوجن 27.11.2026 مترجم",
-    "lastAttempt": 1796341764072,
+    "lastAttempt": 1796342619692,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+      "instagram_reel": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel"
+      "instagram_reel",
+      "instagram_story"
     ],
     "reviewPlatforms": [],
     "needsReview": false
