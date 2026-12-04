@@ -134,20 +134,10 @@
   "retry": false,
   "at": "2026-12-04T04:24:12.256Z"
  },
- "https://www.wrestlinginc.com/2331511/wwe-steve-austin-donald-trump-looks-back-delivering-stone-cold-stunner": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T04:15:57.455Z"
- },
  "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T04:10:04.261Z"
- },
- "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T04:08:58.935Z"
  },
  "https://www.fightful.com/wrestling/dominik-mysterio-widely-expected-to-be-rey-mysterios-final-opponent": {
   "reason": "مكرر مع خبر نزل قبل كده",
