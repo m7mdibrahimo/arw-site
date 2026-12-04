@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T01:04:58.665Z"
+ },
  "https://www.fightful.com/wrestling/mjf-bret-hart-is-maybe-the-most-depressed-professional-wrestling-mind-right-now": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -113,11 +118,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T00:43:47.111Z"
- },
- "https://www.ringsidenews.com/kurt-angle-plans-tone-down-his-wild-cameo-videos-offensive-requests": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T00:22:58.032Z"
  },
  "https://www.ringsidenews.com/why-vince-mcmahon-refused-book-kurt-angle-against-undertaker-wrestlemania": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
