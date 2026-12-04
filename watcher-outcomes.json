@@ -1,8 +1,18 @@
 {
- "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+ "https://www.ringsidenews.com/aew-drops-second-toni-storm-tape-featuring-wild-affair-with-hollywood-legend": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T15:10:35.456Z"
+  "at": "2026-12-04T15:18:22.668Z"
+ },
+ "https://www.ringsidenews.com/paige-claims-wwe-didnt-give-enough-tv-time-nikki-bella-storyline": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T15:17:06.205Z"
+ },
+ "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T15:04:55.925Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-darby-allin-is-a-big-candidate-to-be-jumping-off-very-high-surfaces-and-doing-crazy-stuff-at-sofi-stadium": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -34,11 +44,6 @@
   "retry": true,
   "at": "2026-12-04T14:58:59.540Z"
  },
- "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T14:58:07.097Z"
- },
  "https://www.fightful.com/wrestling/roh-final-battle-2026-preview-start-time-how-to-watch-location-12-4": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -68,6 +73,11 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-04T14:50:17.313Z"
+ },
+ "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T14:49:31.300Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-results-12-3-triple-threat-revolver-headlines": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -123,16 +133,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T14:44:38.235Z"
- },
- "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T15:04:55.925Z"
- },
- "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T14:49:31.300Z"
  },
  "https://www.ringsidenews.com/lita-admits-wrestling-fans-annoyed-her-while-she-trying-move-wwe": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1998,15 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-28T13:53:34.855Z"
- },
- "https://www.fightful.com/wrestling/austin-creed-recalls-cutting-a-promo-about-pokemon-go-vince-mcmahon-not-understanding-it": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kofi Kingston",
-  "retry": true,
-  "at": "2026-11-28T13:20:28.702Z"
- },
- "https://www.ringsidenews.com/wwe-donating-bronson-reed-merchandise-proceeds-support-his-wife-children": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-28T12:52:41.092Z"
  }
 }
