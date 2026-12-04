@@ -1898,15 +1898,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-28T10:59:34.908Z"
- },
- "https://www.wrestlinginc.com/2329308/wwe-smackdown-november-27-2026-results": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-11-28T09:47:24.625Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-delivers-speech-on-bronson-reeds-passing-at-wwe-live-event": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-28T09:46:47.056Z"
  }
 }
