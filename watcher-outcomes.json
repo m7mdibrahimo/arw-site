@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/ric-flair-says-wendy-barlow-only-woman-who-came-close-slowing-him-down": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-04T13:54:13.488Z"
+ },
+ "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T13:53:41.221Z"
+ },
  "https://www.wrestlinginc.com/2331599/aew-anthony-bowens-acclaimed-wwe-billy-chuck-reunited": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -13,11 +23,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-04T13:39:00.340Z"
- },
- "https://www.ringsidenews.com/matt-hardy-confirms-he-jeff-hardy-negotiating-new-tna-wrestling-contracts": {
-  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («ينويان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-04T13:37:11.552Z"
  },
  "https://www.ringsidenews.com/ric-flair-says-hed-rather-work-tony-khan-than-deal-wwes-restrictions": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
