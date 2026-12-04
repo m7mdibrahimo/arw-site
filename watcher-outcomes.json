@@ -12,12 +12,27 @@
  "https://www.ringsidenews.com/alexa-bliss-lands-role-new-adult-puppet-comedy-movie-fuggedaboudit": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T08:38:45.213Z"
+  "at": "2026-12-04T08:58:38.836Z"
  },
  "https://www.ringsidenews.com/mina-shirakawa-vs-zayda-steel-vacant-roh-womens-television-title-set-final-battle": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
   "retry": true,
-  "at": "2026-12-04T08:38:20.587Z"
+  "at": "2026-12-04T08:58:07.896Z"
+ },
+ "https://www.ringsidenews.com/aew-tony-khan-voluntarily-drop-petition-against-ryan-nemeth": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-04T08:57:33.213Z"
+ },
+ "https://www.ringsidenews.com/alexa-bliss-tells-fans-stop-pointing-fingers-survivor-series-injury": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: WWE أليكسا بليس — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-04T08:56:31.352Z"
+ },
+ "https://www.ringsidenews.com/seth-rollins-lands-nfl-christmas-day-broadcasting-gig-netflix": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-04T08:50:14.027Z"
  },
  "https://www.ringsidenews.com/elegance-brand-breaks-tna-impact-heather-turns-m-elegance": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -29,30 +44,20 @@
   "retry": false,
   "at": "2026-12-04T08:35:44.996Z"
  },
- "https://www.ringsidenews.com/aew-tony-khan-voluntarily-drop-petition-against-ryan-nemeth": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T08:35:18.171Z"
- },
  "https://www.ringsidenews.com/paige-collett-thinks-someone-cast-spell-her-stop-her-getting-laid": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-04T08:34:52.368Z"
- },
- "https://www.ringsidenews.com/alexa-bliss-tells-fans-stop-pointing-fingers-survivor-series-injury": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T08:34:35.176Z"
  },
  "https://www.ringsidenews.com/jey-uso-accused-rude-fan-special-needs-during-airport-encounter": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T08:33:55.398Z"
  },
- "https://www.ringsidenews.com/seth-rollins-lands-nfl-christmas-day-broadcasting-gig-netflix": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.wrestlinginc.com/2335749/tna-impact-december-3-2026-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mustafa Ali (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Leon Slater (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
-  "at": "2026-12-04T08:33:27.147Z"
+  "at": "2026-12-04T08:33:21.659Z"
  },
  "https://www.ringsidenews.com/wwe-hires-sports-emmy-winner-peter-dibiasi-new-editorial-role": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
