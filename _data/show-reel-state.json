@@ -6189,7 +6189,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "lastAttempt": 1796433702056,
+    "lastAttempt": 1796434601089,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6421,7 +6421,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ايفولف 02.12.2026 مترجم",
-    "lastAttempt": 1796433717810,
+    "lastAttempt": 1796434603793,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6438,9 +6438,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض مين ايفنت 02.12.2026 مترجم",
-    "lastAttempt": 1796431239276,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796434604634,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
