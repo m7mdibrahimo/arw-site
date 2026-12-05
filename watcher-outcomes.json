@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/ric-flair-warns-wwe-could-lose-american-market-wrestlemania-43-saudi-arabia": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T06:47:58.721Z"
+ },
  "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-4-2026-vegas-depredador-vs-rugido-camila-cabello-appears-galeon-fantasma-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -148,11 +153,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T06:45:58.035Z"
- },
- "https://www.ringsidenews.com/ric-flair-warns-wwe-could-lose-american-market-wrestlemania-43-saudi-arabia": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T06:29:28.758Z"
  },
  "https://www.fightful.com/wrestling/triller-tv-effectively-dead-gcws-brett-lauderdale-issues-statement": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
