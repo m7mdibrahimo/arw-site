@@ -1,8 +1,18 @@
 {
- "https://www.ringsidenews.com/paige-calls-fans-obsession-her-spine-bizarre-receiving-strange-poem": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T16:54:37.830Z"
+ "https://www.wrestlinginc.com/2331314/wwe-cm-punk-cody-rhodes-loves-tagging-dislikes-wrestling-against": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T17:18:18.191Z"
+ },
+ "https://www.wrestlinginc.com/2332986/aew-mara-sade-kevin-knight-hopes-form-mixed-tag-team": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-05T17:17:12.160Z"
+ },
+ "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T17:16:08.371Z"
  },
  "https://www.fightful.com/wrestling/melina-names-what-fellow-womens-wrestlers-she-would-want-to-have-on-her-side-in-a-bar-fight": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -14,20 +24,10 @@
   "retry": true,
   "at": "2026-12-05T16:58:43.942Z"
  },
- "https://www.wrestlinginc.com/2332986/aew-mara-sade-kevin-knight-hopes-form-mixed-tag-team": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-05T16:39:49.799Z"
- },
  "https://www.fightful.com/wrestling/melina-names-the-worst-bump-she-took-in-her-career": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T16:58:02.373Z"
- },
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T16:39:27.878Z"
  },
  "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -68,6 +68,11 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T16:55:20.046Z"
+ },
+ "https://www.ringsidenews.com/paige-calls-fans-obsession-her-spine-bizarre-receiving-strange-poem": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-05T16:54:37.830Z"
  },
  "https://www.fightful.com/wrestling/watch-roh-final-battle-post-show-media-scrum-12-4-26-san-antonio-tx": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (297 حرف) أطول بكثير من المصدر (72 حرف) — حشو",
