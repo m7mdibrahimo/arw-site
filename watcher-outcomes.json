@@ -1,18 +1,18 @@
 {
- "https://www.ringsidenews.com/jimmy-korderas-calls-out-content-creators-exploiting-bronson-reeds-death-personal-gain": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-05T18:02:57.084Z"
- },
  "https://www.wrestlinginc.com/2333346/wwe-batista-details-decision-leave-2010-2014": {
   "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»، مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
   "retry": true,
-  "at": "2026-12-05T17:47:10.045Z"
+  "at": "2026-12-05T18:06:20.696Z"
  },
  "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
-  "at": "2026-12-05T17:46:28.760Z"
+  "at": "2026-12-05T18:05:25.870Z"
+ },
+ "https://www.ringsidenews.com/jimmy-korderas-calls-out-content-creators-exploiting-bronson-reeds-death-personal-gain": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-05T18:02:57.084Z"
  },
  "https://www.ringsidenews.com/paul-wight-admits-he-regrets-wrestling-without-knee-pads": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
