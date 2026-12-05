@@ -27,67 +27,72 @@
  "https://www.fightful.com/wrestling/jonathan-gresham-ikuto-hidaka-and-alex-shelley-played-a-huge-role-in-changing-the-way-that-i-thought-about-professional-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-05T20:30:55.982Z"
+  "at": "2026-12-05T20:41:54.094Z"
  },
  "https://www.fightful.com/wrestling/paul-wight-on-aew-revolution-2027-if-i-can-work-myself-a-spot-in-that-show-you-bet-your-bottom-dollar-im-going-to-get-on-it": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:29:55.643Z"
+  "at": "2026-12-05T20:40:53.398Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-doesnt-think-wrestlemania-will-happen-in-saudi-arabia-if-that-happens-theyll-lose-the-american-market-altogether": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:29:55.515Z"
+  "at": "2026-12-05T20:40:53.267Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-looking-back-on-it-now-id-much-rather-work-for-tony-khan-if-i-was-working-right-now": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:29:55.435Z"
+  "at": "2026-12-05T20:40:53.185Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-the-biggest-thing-of-my-career-was-my-retirement-match-with-shawn-michaels": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:29:55.269Z"
+  "at": "2026-12-05T20:40:53.014Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T20:29:55.028Z"
+  "at": "2026-12-05T20:40:52.769Z"
  },
  "https://www.fightful.com/wrestling/melina-names-what-fellow-womens-wrestlers-she-would-want-to-have-on-her-side-in-a-bar-fight": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-05T20:29:54.913Z"
+  "at": "2026-12-05T20:40:52.650Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-preview-start-time-how-to-watch-location-12-5": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-05T20:28:56.555Z"
+  "at": "2026-12-05T20:40:14.286Z"
  },
  "https://www.fightful.com/wrestling/melina-names-the-worst-bump-she-took-in-her-career": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-05T20:27:54.814Z"
+  "at": "2026-12-05T20:39:11.709Z"
  },
  "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:26:55.167Z"
+  "at": "2026-12-05T20:38:08.112Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-preview-start-time-how-to-watch-location-12-5": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:26:54.884Z"
+  "at": "2026-12-05T20:38:07.821Z"
  },
  "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-05T20:26:54.709Z"
+  "at": "2026-12-05T20:38:07.642Z"
  },
  "https://www.fightful.com/wrestling/camila-cabello-makes-appearance-at-cmll": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:26:29.966Z"
+  "at": "2026-12-05T20:37:44.108Z"
+ },
+ "https://www.ringsidenews.com/amazing-red-clarifies-tna-contract-status-amid-reports-new-deal": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T20:24:30.631Z"
  },
  "https://www.fightful.com/wrestling/wrestling-open-results-12-3": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -98,6 +103,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T20:23:39.778Z"
+ },
+ "https://www.ringsidenews.com/vince-russo-explains-why-steve-austin-vs-vince-mcmahon-will-never-topped": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-05T20:23:25.390Z"
  },
  "https://www.fightful.com/uncategorized/wrestling-revolver-season-finale-results-12-3": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
