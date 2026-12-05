@@ -1,13 +1,8 @@
 {
- "https://www.ringsidenews.com/chris-jericho-drags-heckling-fan-onstage-before-having-him-kicked-out-fozzy-show": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T18:30:10.714Z"
- },
- "https://www.ringsidenews.com/jimmy-korderas-calls-out-content-creators-exploiting-bronson-reeds-death-personal-gain": {
-  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Stephanie Vaquer، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Stephanie McHare",
+ "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
+  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي، المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Keith Lee (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
-  "at": "2026-12-05T18:28:20.967Z"
+  "at": "2026-12-05T18:38:32.853Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-looking-back-on-it-now-id-much-rather-work-for-tony-khan-if-i-was-working-right-now": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -39,15 +34,15 @@
   "retry": true,
   "at": "2026-12-05T18:30:34.263Z"
  },
+ "https://www.ringsidenews.com/chris-jericho-drags-heckling-fan-onstage-before-having-him-kicked-out-fozzy-show": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-05T18:30:10.714Z"
+ },
  "https://www.fightful.com/wrestling/melina-names-the-worst-bump-she-took-in-her-career": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T18:29:22.724Z"
- },
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-05T18:18:16.938Z"
  },
  "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -59,55 +54,10 @@
   "retry": false,
   "at": "2026-12-05T18:28:26.432Z"
  },
- "https://www.fightful.com/wrestling/aew-collision-preview-start-time-how-to-watch-location-12-5": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T18:28:05.238Z"
- },
- "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+ "https://www.ringsidenews.com/jimmy-korderas-calls-out-content-creators-exploiting-bronson-reeds-death-personal-gain": {
+  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Stephanie Vaquer، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Stephanie McHare",
   "retry": true,
-  "at": "2026-12-05T18:28:05.072Z"
- },
- "https://www.fightful.com/wrestling/camila-cabello-makes-appearance-at-cmll": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T18:26:55.214Z"
- },
- "https://www.fightful.com/wrestling/steve-maclin-comments-on-his-roh-debut-deonna-purrazzo-also-weighs-in": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Copeland",
-  "retry": true,
-  "at": "2026-12-05T18:26:55.138Z"
- },
- "https://www.fightful.com/wrestling/celebration-of-athena-reaching-four-years-as-roh-womens-world-champion-set-for-12-10-roh-on-honorclub": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T18:26:17.793Z"
- },
- "https://www.fightful.com/wrestling/mark-davis-captures-roh-world-championship-at-final-battle-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T18:25:35.291Z"
- },
- "https://www.fightful.com/wrestling/watch-roh-final-battle-post-show-media-scrum-12-4-26-san-antonio-tx": {
-  "reason": "المراجعة رفضته: المتن (300 حرف) أطول بكثير من المصدر (72 حرف) — حشو",
-  "retry": false,
-  "at": "2026-12-05T18:25:21.192Z"
- },
- "https://www.fightful.com/wrestling/girl-fight-wrestling-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-05T18:25:09.652Z"
- },
- "https://www.fightful.com/wrestling/athena-scores-win-over-hyan-at-roh-final-battle-womens-world-title-reign-continues": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-05T18:24:57.081Z"
- },
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-05T18:18:16.938Z"
+  "at": "2026-12-05T18:28:20.967Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-preview-start-time-how-to-watch-location-12-5": {
   "reason": "مكرر مع خبر نزل قبل كده",
