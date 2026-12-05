@@ -1,5 +1,49 @@
 [
   {
+    "url": "/shows/tna-impact-03-12-2026/",
+    "title": "عرض تي ان ايه امباكت 03.12.2026 مترجم",
+    "subtitle": "TNA iMPACT 03.12.2026",
+    "image": "/content/images/6orsunqe7dwvve78.jpg?w=800",
+    "federation": "TNA",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض تي ان ايه امباكت مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/roh-on-honorclub-03-12-2026/",
+    "title": "عرض ار او اتش اون اونر كلوب 03.12.2026 مترجم",
+    "subtitle": "ROH On HonorClub 03.12.2026",
+    "image": "/content/images/5u1wb2yz7rbg0her.jpg?w=800",
+    "federation": "ROH",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ار او اتش اون اونر كلوب مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/wwe-main-event-02-12-2026/",
+    "title": "عرض مين ايفنت 02.12.2026 مترجم",
+    "subtitle": "WWE Main Event 02.12.2026",
+    "image": "/content/images/iylfnrddct5pi6l6.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض مين ايفنت مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/wwe-evolve-02-12-2026/",
+    "title": "عرض ايفولف 02.12.2026 مترجم",
+    "subtitle": "WWE Evolve 02.12.2026",
+    "image": "/content/images/ylci6gccn9hgnm8a.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ايفولف مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/aew-dynamite-02-12-2026/",
     "title": "عرض داينامايت 02.12.2026 مترجم",
     "subtitle": "AEW Dynamite 02.12.2026",
@@ -64,17 +108,6 @@
     "kindLabel": "عرض",
     "badge": "حصري بتعليق عربي",
     "description": "عرض سماك داون (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/roh-black-friday-special-27-11-2026/",
-    "title": "عرض ار او اتش اون اونر كلوب 27.11.2026 مترجم",
-    "subtitle": "ROH Black Friday Special 27.11.2026",
-    "image": "/content/images/lfysph12zhh30dhw.jpg?w=800",
-    "federation": "ROH",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ار او اتش اون اونر كلوب مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
     "url": "/shows/wwe-smackdown-27-11-2026/",
