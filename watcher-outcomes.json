@@ -24,51 +24,6 @@
   "retry": true,
   "at": "2026-12-05T17:18:18.191Z"
  },
- "https://www.fightful.com/wrestling/melina-names-the-worst-bump-she-took-in-her-career": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T16:58:02.373Z"
- },
- "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T16:57:40.804Z"
- },
- "https://www.fightful.com/wrestling/trick-williams-says-his-first-email-password-was-superstar-i-didnt-even-know-that-was-prophetic-at-the-time": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T16:57:40.684Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-preview-start-time-how-to-watch-location-12-5": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T16:57:11.537Z"
- },
- "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-05T16:57:11.381Z"
- },
- "https://www.fightful.com/wrestling/camila-cabello-makes-appearance-at-cmll": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T16:56:10.434Z"
- },
- "https://www.fightful.com/wrestling/steve-maclin-comments-on-his-roh-debut-deonna-purrazzo-also-weighs-in": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Copeland",
-  "retry": true,
-  "at": "2026-12-05T16:56:10.359Z"
- },
- "https://www.fightful.com/wrestling/celebration-of-athena-reaching-four-years-as-roh-womens-world-champion-set-for-12-10-roh-on-honorclub": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T16:55:48.251Z"
- },
- "https://www.fightful.com/wrestling/mark-davis-captures-roh-world-championship-at-final-battle-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T16:55:20.046Z"
- },
  "https://www.ringsidenews.com/paige-calls-fans-obsession-her-spine-bizarre-receiving-strange-poem": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
