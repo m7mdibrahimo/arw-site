@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T03:24:28.960Z"
+ },
  "https://www.fightful.com/wrestling/mina-shirakawa-becomes-roh-womens-world-tv-champion-at-final-battle-2026": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T03:43:47.248Z"
- },
- "https://www.fightful.com/wrestling/wwe-survivor-series-results-11-28-2026-bloodline-vs-946-liv-morgan-vs-becky-lynch-the-rock-john-cena-stephanie-vaquer-more": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T03:36:34.643Z"
  }
 }
