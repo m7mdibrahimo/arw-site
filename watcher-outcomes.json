@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/ric-flair-claims-lot-people-dont-even-know-who-gunther": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T03:55:12.377Z"
+ },
  "https://www.fightful.com/wrestling/mina-shirakawa-becomes-roh-womens-world-tv-champion-at-final-battle-2026": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -148,11 +153,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T03:45:25.468Z"
- },
- "https://www.ringsidenews.com/ric-flair-claims-lot-people-dont-even-know-who-gunther": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T03:34:55.450Z"
  },
  "https://www.fightful.com/wrestling/shopaew-selling-new-foco-bobbleheads-aj-lee-writing-update-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
