@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/continental-classic-matches-tbs-title-four-way-announced-for-11-18-aew-dynamite/": {
-    "matchedFile": "20261117060831-الإعلان-عن-المشاركين-في-بطولة-aew-continental-classic-لعام-2026.md",
-    "reason": "الخبر الجديد يغطي نفس الإعلان عن مباريات عرض AEW Dynamite بتاريخ 18 نوفمبر، وهو جزء من نفس الحدث (بطولة Continental Classic) الذي تم تغطيته مسبقاً، ولا يضيف تطوراً جوهرياً يغير من طبيعة الخبر المنشور.",
-    "at": "2026-11-18T01:10:35.592Z"
-  },
   "https://www.wrestlinginc.com/2320102/update-aew-anthony-bowens-relationship/": {
     "matchedFile": "20261118021149-تقارير-أنتوني-باوينز-يتجه-للبقاء-مع-اتحاد-aew.md",
     "reason": "الخبر الجديد يعيد نفس تفاصيل موقف أنتوني باوينز وتجديد عقده وبقاءه في اتحاد AEW ومقارنته لماكس كاستر، وهي نفس المعلومات والتفاصيل المذكورة في الخبر المنشور برقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261205151909-تفاصيل-وموعد-انطلاق-عرض-aew-collision-الليلة-والنزالات-المعلنة.md",
     "reason": "الخبر الجديد عبارة عن استعراض (Preview) لنفس عرض AEW Collision وتفاصيل مواعيده والنزالات المعلنة فيه والتي سبق نشرها في الخبر رقم 0.",
     "at": "2026-12-05T13:17:14.522Z"
+  },
+  "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella/": {
+    "matchedFile": "20261205183355-aew-تسجل-علامة-sickochella-التجارية-قبل-عرض-revolution-2027-في-ملعب-sofi-stadium.md",
+    "reason": "الخبر الجديد يتناول نفس واقعة تسجيل العلامة التجارية Sickochella التي تم تغطيتها بالفعل في الخبر رقم 0، ولا يقدم أي تطور جديد أو معلومة إضافية جوهرية.",
+    "at": "2026-12-05T16:22:05.631Z"
   }
 }
