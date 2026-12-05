@@ -1,5 +1,15 @@
 [
   {
+    "id": 342540,
+    "link": "https://www.fightful.com/wrestling/wrestling-open-results-12-3/",
+    "date": "2026-12-05T15:07:33",
+    "date_gmt": "2026-12-05T20:07:33",
+    "title": {
+      "rendered": "Wrestling Open Results (12/3)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05150639/HYpxr3gWYAAvO5y.jpg.webp"
+  },
+  {
     "id": 342538,
     "link": "https://www.fightful.com/mma/ufc-saudi-arabia-adesanya-vs-kopylov-results-12-5/",
     "date": "2026-12-05T14:56:37",
@@ -288,15 +298,5 @@
       "rendered": "Camila Cabello Makes Appearance At CMLL"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05011403/Screenshot-2026-12-05-at-1.09.33-AM.png"
-  },
-  {
-    "id": 342441,
-    "link": "https://www.fightful.com/wrestling/steve-maclin-comments-on-his-roh-debut-deonna-purrazzo-also-weighs-in/",
-    "date": "2026-12-05T01:06:36",
-    "date_gmt": "2026-12-05T06:06:36",
-    "title": {
-      "rendered": "Steve Maclin Comments On His ROH Debut, Deonna Purrazzo Also Weighs In"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05010002/slam-steve-maclin-ready-to-walk-that-aisle-with-deonna-v0-YRRi2Ij-VMGbj_DmkeY0_cu0BpwbqgsKh7EGYYJAJxo.jpg.webp"
   }
 ]
