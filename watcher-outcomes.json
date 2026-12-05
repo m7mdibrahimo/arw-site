@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/dustin-rhodes-confirms-three-year-old-grandson-rowan-laid-rest": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T23:35:23.463Z"
+ },
  "https://www.fightful.com/wrestling/clark-connors-reflects-on-getting-to-wrestle-adam-copeland-and-christian-cage": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -63,11 +68,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T23:32:58.012Z"
- },
- "https://www.ringsidenews.com/dustin-rhodes-confirms-three-year-old-grandson-rowan-laid-rest": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T23:26:26.663Z"
  },
  "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
