@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jimmy-korderas-calls-out-content-creators-exploiting-bronson-reeds-death-personal-gain": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T18:23:01.141Z"
+ },
  "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -78,11 +83,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T18:15:17.572Z"
- },
- "https://www.ringsidenews.com/jimmy-korderas-calls-out-content-creators-exploiting-bronson-reeds-death-personal-gain": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-05T18:02:57.084Z"
  },
  "https://www.fightful.com/wrestling/mark-davis-captures-roh-world-championship-at-final-battle-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
