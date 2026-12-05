@@ -144,11 +144,6 @@
   "retry": true,
   "at": "2026-12-05T01:18:59.880Z"
  },
- "https://www.ringsidenews.com/roh-final-battle-results-highlights-key-moments-december-4-2026": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Premier Athletes (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة السادسة: نزال ثلاثي على بطولة ROH العالمية للتلفزيون — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-05T01:16:08.840Z"
- },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-2-spirit-of-love": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
