@@ -1,18 +1,13 @@
 {
  "https://www.wrestlinginc.com/2332885/aew-zayda-steel-mercedes-mone-started-cry-learning-wrestling-top-star": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T15:49:16.710Z"
- },
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T15:48:46.643Z"
- },
- "https://www.ringsidenews.com/rob-van-dam-nearly-beat-his-movie-director-gift-his-ex-wife": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-05T15:35:10.837Z"
+  "at": "2026-12-05T16:10:45.750Z"
+ },
+ "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-05T16:09:50.516Z"
  },
  "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -118,6 +113,11 @@
   "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
   "retry": false,
   "at": "2026-12-05T15:36:13.810Z"
+ },
+ "https://www.ringsidenews.com/rob-van-dam-nearly-beat-his-movie-director-gift-his-ex-wife": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-05T15:35:10.837Z"
  },
  "https://www.ringsidenews.com/rob-van-dam-accidentally-got-entire-ecw-show-evacuated-while-trying-smoke-weed": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
