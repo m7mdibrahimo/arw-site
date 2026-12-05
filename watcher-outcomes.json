@@ -134,15 +134,10 @@
   "retry": true,
   "at": "2026-12-04T23:59:55.564Z"
  },
- "https://www.ringsidenews.com/gcw-cuts-ties-trillertv-left-owed-significant-amounts-money": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T23:49:57.140Z"
- },
- "https://www.ringsidenews.com/roh-final-battle-results-highlights-key-moments-december-4-2026": {
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-04T23:49:28.823Z"
+  "at": "2026-12-04T23:59:55.564Z"
  },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-2-spirit-of-love": {
   "reason": "مكرر مع خبر نزل قبل كده",
