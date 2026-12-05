@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/ric-flair-warns-wwe-could-lose-american-market-wrestlemania-43-saudi-arabia": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T06:29:28.758Z"
+ },
  "https://www.fightful.com/wrestling/camila-cabello-makes-appearance-at-cmll": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -153,11 +158,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T06:13:54.751Z"
- },
- "https://www.ringsidenews.com/ric-flair-warns-wwe-could-lose-american-market-wrestlemania-43-saudi-arabia": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T06:08:04.618Z"
  },
  "https://www.fightful.com/wrestling/update-on-nick-dinsmore-eugene-following-hospitalization": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
