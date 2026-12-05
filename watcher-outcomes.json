@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T04:32:10.499Z"
+ },
  "https://www.fightful.com/wrestling/tjpw-texas-stampede-ii-results-12-4-26-first-stop-on-the-tour": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -153,11 +158,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T04:13:30.690Z"
- },
- "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T04:10:43.059Z"
  },
  "https://www.fightful.com/wrestling/shopaew-selling-new-foco-bobbleheads-aj-lee-writing-update-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
