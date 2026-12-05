@@ -1,83 +1,83 @@
 {
- "https://www.wrestlinginc.com/2334137/wcw-eric-bischoff-preferred-stay-off-camera": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+ "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community": {
+  "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:50:00.909Z"
- },
- "https://www.wrestlinginc.com/2337133/roh-final-battle-2026-steve-maclin-tna-dalton-castle-outrunners": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T20:49:02.122Z"
- },
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-05T20:48:21.040Z"
+  "at": "2026-12-05T21:00:12.238Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-ikuto-hidaka-and-alex-shelley-played-a-huge-role-in-changing-the-way-that-i-thought-about-professional-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T20:55:10.958Z"
+  "at": "2026-12-05T21:00:12.062Z"
  },
  "https://www.fightful.com/wrestling/paul-wight-on-aew-revolution-2027-if-i-can-work-myself-a-spot-in-that-show-you-bet-your-bottom-dollar-im-going-to-get-on-it": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:53:46.757Z"
+  "at": "2026-12-05T21:00:10.507Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-doesnt-think-wrestlemania-will-happen-in-saudi-arabia-if-that-happens-theyll-lose-the-american-market-altogether": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:53:46.642Z"
+  "at": "2026-12-05T21:00:10.400Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-looking-back-on-it-now-id-much-rather-work-for-tony-khan-if-i-was-working-right-now": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:53:46.569Z"
+  "at": "2026-12-05T21:00:10.334Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-the-biggest-thing-of-my-career-was-my-retirement-match-with-shawn-michaels": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:53:46.418Z"
+  "at": "2026-12-05T21:00:10.195Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T20:53:46.200Z"
+  "at": "2026-12-05T21:00:09.992Z"
  },
  "https://www.fightful.com/wrestling/melina-names-what-fellow-womens-wrestlers-she-would-want-to-have-on-her-side-in-a-bar-fight": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T20:53:46.095Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T21:00:09.891Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-preview-start-time-how-to-watch-location-12-5": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T20:59:40.765Z"
+ },
+ "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
+  "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T20:52:49.048Z"
+  "at": "2026-12-05T20:58:07.503Z"
+ },
+ "https://www.fightful.com/wrestling/aew-collision-preview-start-time-how-to-watch-location-12-5": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-05T20:58:07.267Z"
+ },
+ "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T20:58:07.112Z"
+ },
+ "https://www.fightful.com/wrestling/camila-cabello-makes-appearance-at-cmll": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-05T20:57:37.620Z"
  },
  "https://www.fightful.com/wrestling/melina-names-the-worst-bump-she-took-in-her-career": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T20:51:49.555Z"
  },
- "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T20:50:54.348Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-preview-start-time-how-to-watch-location-12-5": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T20:50:54.090Z"
- },
- "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
+ "https://www.wrestlinginc.com/2334137/wcw-eric-bischoff-preferred-stay-off-camera": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-05T20:50:53.932Z"
+  "at": "2026-12-05T20:50:00.909Z"
  },
- "https://www.fightful.com/wrestling/camila-cabello-makes-appearance-at-cmll": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T20:49:53.803Z"
+ "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-05T20:48:21.040Z"
  },
  "https://www.wrestlinginc.com/2337133/roh-final-battle-2026-steve-maclin-tna-dalton-castle-outrunners": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1998,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-30T13:22:55.611Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-night-six-results-11-29": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-30T13:01:06.277Z"
  }
 }
