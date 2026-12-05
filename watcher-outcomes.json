@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-05T21:08:08.324Z"
+ },
  "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -73,11 +78,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T20:50:00.909Z"
- },
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-05T20:48:21.040Z"
  },
  "https://www.wrestlinginc.com/2337133/roh-final-battle-2026-steve-maclin-tna-dalton-castle-outrunners": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
