@@ -109,11 +109,6 @@
   "retry": true,
   "at": "2026-12-05T15:15:54.031Z"
  },
- "https://www.ringsidenews.com/rob-van-dam-nearly-beat-his-movie-director-gift-his-ex-wife": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T15:10:16.419Z"
- },
  "https://www.ringsidenews.com/rob-van-dam-accidentally-got-entire-ecw-show-evacuated-while-trying-smoke-weed": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
