@@ -1,13 +1,8 @@
 {
- "https://www.ringsidenews.com/vince-russo-says-roman-reigns-should-no-longer-wwes-top-star": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T19:52:27.354Z"
- },
  "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T19:46:55.796Z"
+  "at": "2026-12-05T20:08:54.308Z"
  },
  "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -99,10 +94,10 @@
   "retry": true,
   "at": "2026-12-05T19:54:37.370Z"
  },
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
+ "https://www.ringsidenews.com/vince-russo-says-roman-reigns-should-no-longer-wwes-top-star": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T19:46:55.796Z"
+  "at": "2026-12-05T19:52:27.354Z"
  },
  "https://www.ringsidenews.com/dawn-marie-calls-out-fan-expecting-chyna-level-adult-content-her-onlyfans": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
