@@ -144,11 +144,6 @@
   "retry": false,
   "at": "2026-12-05T02:00:03.444Z"
  },
- "https://www.ringsidenews.com/roh-final-battle-results-highlights-key-moments-december-4-2026": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T01:57:23.175Z"
- },
  "https://www.fightful.com/wrestling/wwe-tryout-in-uk-confirmed-for-january-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
