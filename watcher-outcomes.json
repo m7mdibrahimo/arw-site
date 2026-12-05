@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/gcw-cuts-ties-trillertv-left-owed-significant-amounts-money": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T02:55:49.075Z"
+ },
  "https://www.fightful.com/wrestling/steve-maclin-arrives-to-ring-of-honor-at-final-battle-2026-aligns-with-dalton-castle-the-outrunners": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T02:59:08.771Z"
- },
- "https://www.fightful.com/wrestling/wrestling-personalities-continue-to-pay-tribute-to-bronson-reed": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-11-29T02:49:05.021Z"
  }
 }
