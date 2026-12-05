@@ -114,11 +114,6 @@
   "retry": true,
   "at": "2026-12-05T16:39:27.878Z"
  },
- "https://www.ringsidenews.com/wwe-hall-famer-mr-t-could-get-his-own-statue-chicago": {
-  "reason": "المراجعة رفضته: اسم السلسلة/الفيلم اتترجم للعربي — اكتبه بالإنجليزي زي المصدر: Untold Mr",
-  "retry": true,
-  "at": "2026-12-05T16:25:35.245Z"
- },
  "https://www.wrestlinginc.com/2332885/aew-zayda-steel-mercedes-mone-started-cry-learning-wrestling-top-star": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
