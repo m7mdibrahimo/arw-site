@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/ric-flair-claims-lot-people-dont-even-know-who-gunther": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T03:15:20.064Z"
+ },
  "https://www.fightful.com/wrestling/gofundme-set-up-to-help-support-jermaine-haleys-bronson-reed-family": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
