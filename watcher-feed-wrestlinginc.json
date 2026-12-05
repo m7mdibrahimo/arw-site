@@ -1,5 +1,15 @@
 [
   {
+    "id": 3435876474,
+    "link": "https://www.wrestlinginc.com/2337002/wwe-smackdown-jacy-jayne-tatum-paxley-womens-united-states-title/",
+    "date": "Sat, 05 Dec 2026 02:51:06 +0000",
+    "date_gmt": "2026-12-05T02:51:06.000Z",
+    "title": {
+      "rendered": "Jacy Jayne Defeats Tatum Paxley, Retains WWE Women's United States Title On SmackDown"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/jacy-jayne-defeats-tatum-paxley-retains-wwe-womens-united-states-title-on-smackdown/l-intro-1796438976.jpg"
+  },
+  {
     "id": 4497754906,
     "link": "https://www.wrestlinginc.com/2336999/sami-zayn-tiffany-stratton-defend-titles-former-friends-wwe-wrestlepalooza/",
     "date": "Sat, 05 Dec 2026 02:37:31 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Steve Austin Looks Back On Delivering Stone Cold Stunner To Donald Trump In WWE"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/steve-austin-looks-back-on-delivering-stone-cold-stunner-to-donald-trump-in-wwe/l-intro-1796390383.jpg"
-  },
-  {
-    "id": 949649268,
-    "link": "https://www.wrestlinginc.com/2335524/tna-thursday-night-impact-december-3-2026-results/",
-    "date": "Thu, 03 Dec 2026 23:00:00 +0000",
-    "date_gmt": "2026-12-03T23:00:00.000Z",
-    "title": {
-      "rendered": "TNA Impact Results 12/3/26 W/ Live Updates: Triple Threat Revolver"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-thursday-night-impact-results-12326-w-live-updates/l-intro-1796359154.jpg"
   }
 ]
