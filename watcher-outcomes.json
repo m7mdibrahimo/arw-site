@@ -64,31 +64,6 @@
   "retry": false,
   "at": "2026-12-05T16:54:37.830Z"
  },
- "https://www.fightful.com/wrestling/watch-roh-final-battle-post-show-media-scrum-12-4-26-san-antonio-tx": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (297 حرف) أطول بكثير من المصدر (72 حرف) — حشو",
-  "retry": false,
-  "at": "2026-12-05T16:54:10.903Z"
- },
- "https://www.fightful.com/wrestling/girl-fight-wrestling-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-05T16:53:49.256Z"
- },
- "https://www.fightful.com/wrestling/athena-scores-win-over-hyan-at-roh-final-battle-womens-world-title-reign-continues": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T16:53:22.515Z"
- },
- "https://www.fightful.com/wrestling/mina-shirakawa-becomes-roh-womens-world-tv-champion-at-final-battle-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T16:52:12.088Z"
- },
- "https://www.fightful.com/wrestling/red-velvet-announces-she-is-expecting-child": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T16:51:45.012Z"
- },
  "https://www.fightful.com/wrestling/mercedes-mone-attacks-azm-triangle-of-madness-retains-artist-of-stardom-titles-at-roh-final-battle-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
