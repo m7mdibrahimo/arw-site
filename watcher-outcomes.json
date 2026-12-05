@@ -159,11 +159,6 @@
   "retry": true,
   "at": "2026-12-05T04:21:49.119Z"
  },
- "https://www.ringsidenews.com/ric-flair-claims-lot-people-dont-even-know-who-gunther": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T04:13:30.690Z"
- },
  "https://www.fightful.com/wrestling/shopaew-selling-new-foco-bobbleheads-aj-lee-writing-update-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
