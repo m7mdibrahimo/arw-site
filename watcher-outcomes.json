@@ -1,18 +1,18 @@
 {
- "https://www.ringsidenews.com/wwe-hall-famer-mr-t-could-get-his-own-statue-chicago": {
-  "reason": "المراجعة رفضته: اسم السلسلة/الفيلم اتترجم للعربي — اكتبه بالإنجليزي زي المصدر: Untold Mr",
-  "retry": true,
-  "at": "2026-12-05T16:25:35.245Z"
- },
  "https://www.wrestlinginc.com/2332986/aew-mara-sade-kevin-knight-hopes-form-mixed-tag-team": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
-  "at": "2026-12-05T16:17:14.396Z"
+  "at": "2026-12-05T16:39:49.799Z"
  },
  "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T16:16:46.695Z"
+  "at": "2026-12-05T16:39:27.878Z"
+ },
+ "https://www.ringsidenews.com/wwe-hall-famer-mr-t-could-get-his-own-statue-chicago": {
+  "reason": "المراجعة رفضته: اسم السلسلة/الفيلم اتترجم للعربي — اكتبه بالإنجليزي زي المصدر: Untold Mr",
+  "retry": true,
+  "at": "2026-12-05T16:25:35.245Z"
  },
  "https://www.wrestlinginc.com/2332885/aew-zayda-steel-mercedes-mone-started-cry-learning-wrestling-top-star": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
