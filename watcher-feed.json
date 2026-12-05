@@ -1,5 +1,15 @@
 [
   {
+    "id": 342402,
+    "link": "https://www.fightful.com/wrestling/red-velvet-announces-she-is-expecting-child/",
+    "date": "2026-12-04T22:03:14",
+    "date_gmt": "2026-12-05T03:03:14",
+    "title": {
+      "rendered": "Red Velvet Announces She Is Expecting Child"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04220157/HYvjz8OXsAMnFfi-e1796439742439.png"
+  },
+  {
     "id": 342399,
     "link": "https://www.fightful.com/wrestling/mercedes-mone-attacks-azm-triangle-of-madness-retains-artist-of-stardom-titles-at-roh-final-battle-2026/",
     "date": "2026-12-04T21:55:50",
@@ -58,6 +68,16 @@
       "rendered": "Kevin Owens Challenging Sami Zayn For WWE Championship At WWE Wrestlepalooza"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04210138/HYvXmLMXIAArxrY.jpg"
+  },
+  {
+    "id": 49699,
+    "link": "https://www.fightful.com/wrestling/complete-wwe-roster/",
+    "date": "2026-12-04T21:01:00",
+    "date_gmt": "2026-12-05T02:01:00",
+    "title": {
+      "rendered": "Full WWE Rosters For Raw, Smackdown, &#038; Free Agents"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/11114234/5.png"
   },
   {
     "id": 342369,
@@ -278,25 +298,5 @@
       "rendered": "Joseph Sawyer, Simon Gotch, Steve Mack, And More Wrestlers Share Wrestling Lore Stories"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11193616/Screenshot-2026-10-11-at-7.24.37-PM.png"
-  },
-  {
-    "id": 342296,
-    "link": "https://www.fightful.com/wrestling/wwe-smackdown-11-27-viewership-takes-slight-dip-demo-rating-increases/",
-    "date": "2026-12-04T13:51:02",
-    "date_gmt": "2026-12-04T18:51:02",
-    "title": {
-      "rendered": "WWE SmackDown (11/27) Viewership Takes Slight Dip, Demo Rating Increases"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/06/25192008/smackdown_6.jpg"
-  },
-  {
-    "id": 342292,
-    "link": "https://www.fightful.com/wrestling/wwe-main-event-results-12-2/",
-    "date": "2026-12-04T13:40:34",
-    "date_gmt": "2026-12-04T18:40:34",
-    "title": {
-      "rendered": "WWE Main Event Results (12/2)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04134003/WWE-Main-Event-12-03-26-Naraku-vs-Joe-Hendry.jpg"
   }
 ]
