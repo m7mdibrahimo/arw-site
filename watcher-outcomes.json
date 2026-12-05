@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-hall-famer-mr-t-could-get-his-own-statue-chicago": {
+  "reason": "المراجعة رفضته: اسم السلسلة/الفيلم اتترجم للعربي — اكتبه بالإنجليزي زي المصدر: Untold Mr",
+  "retry": true,
+  "at": "2026-12-05T16:25:35.245Z"
+ },
  "https://www.wrestlinginc.com/2332986/aew-mara-sade-kevin-knight-hopes-form-mixed-tag-team": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
@@ -1898,10 +1903,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-29T20:00:53.015Z"
- },
- "https://www.ringsidenews.com/becky-lynch-admits-she-still-cant-find-words-following-bronson-reeds-death": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-29T19:58:23.963Z"
  }
 }
