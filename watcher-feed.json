@@ -1,5 +1,15 @@
 [
   {
+    "id": 342446,
+    "link": "https://www.fightful.com/wrestling/camila-cabello-makes-appearance-at-cmll/",
+    "date": "2026-12-05T01:14:22",
+    "date_gmt": "2026-12-05T06:14:22",
+    "title": {
+      "rendered": "Camila Cabello Makes Appearance At CMLL"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05011403/Screenshot-2026-12-05-at-1.09.33-AM.png"
+  },
+  {
     "id": 342441,
     "link": "https://www.fightful.com/wrestling/steve-maclin-comments-on-his-roh-debut-deonna-purrazzo-also-weighs-in/",
     "date": "2026-12-05T01:06:36",
@@ -288,15 +298,5 @@
       "rendered": "Triller TV Effectively Dead, GCW&#8217;s Brett Lauderdale Issues Statement"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/15163247/home-trillertv.png"
-  },
-  {
-    "id": 342341,
-    "link": "https://www.fightful.com/wrestling/c4-wrestling-last-night-results-11-28/",
-    "date": "2026-12-04T16:56:11",
-    "date_gmt": "2026-12-04T21:56:11",
-    "title": {
-      "rendered": "C4 Wrestling Last Night Results (11/28)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04165530/HVUdKvtXEAAW_yW.jpg.webp"
   }
 ]
