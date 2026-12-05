@@ -1,113 +1,113 @@
 {
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-05T10:26:32.903Z"
- },
  "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T10:31:38.027Z"
+  "at": "2026-12-05T10:44:40.825Z"
  },
  "https://www.fightful.com/wrestling/camila-cabello-makes-appearance-at-cmll": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T10:30:06.846Z"
+  "at": "2026-12-05T10:43:53.638Z"
  },
  "https://www.fightful.com/wrestling/steve-maclin-comments-on-his-roh-debut-deonna-purrazzo-also-weighs-in": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Copeland",
   "retry": true,
-  "at": "2026-12-05T10:30:06.781Z"
+  "at": "2026-12-05T10:43:53.575Z"
  },
  "https://www.fightful.com/wrestling/celebration-of-athena-reaching-four-years-as-roh-womens-world-champion-set-for-12-10-roh-on-honorclub": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T10:22:52.766Z"
+  "at": "2026-12-05T10:43:28.879Z"
  },
  "https://www.fightful.com/wrestling/mark-davis-captures-roh-world-championship-at-final-battle-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-05T10:19:35.501Z"
+  "at": "2026-12-05T10:42:18.490Z"
  },
  "https://www.fightful.com/wrestling/watch-roh-final-battle-post-show-media-scrum-12-4-26-san-antonio-tx": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T10:18:56.028Z"
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (298 حرف) أطول بكثير من المصدر (72 حرف) — حشو",
+  "retry": false,
+  "at": "2026-12-05T10:41:29.173Z"
  },
  "https://www.fightful.com/wrestling/girl-fight-wrestling-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T10:17:35.303Z"
+  "at": "2026-12-05T10:40:48.211Z"
  },
  "https://www.fightful.com/wrestling/athena-scores-win-over-hyan-at-roh-final-battle-womens-world-title-reign-continues": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-05T10:17:09.687Z"
+  "at": "2026-12-05T10:39:43.865Z"
  },
  "https://www.fightful.com/wrestling/mina-shirakawa-becomes-roh-womens-world-tv-champion-at-final-battle-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T10:16:04.224Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-05T10:39:22.482Z"
+ },
+ "https://www.fightful.com/wrestling/red-velvet-announces-she-is-expecting-child": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-05T10:38:56.452Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-attacks-azm-triangle-of-madness-retains-artist-of-stardom-titles-at-roh-final-battle-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T10:13:10.035Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T10:38:56.349Z"
  },
  "https://www.fightful.com/wrestling/steve-maclin-arrives-to-ring-of-honor-at-final-battle-2026-aligns-with-dalton-castle-the-outrunners": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T10:12:39.221Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T10:37:41.106Z"
  },
  "https://www.fightful.com/wrestling/gunther-vs-the-demon-finn-balor-set-for-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T10:09:50.656Z"
+  "at": "2026-12-05T10:36:47.976Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-alexa-bliss-is-out-indefinitely-will-fill-in-for-her-as-womens-tag-team-champion": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T10:09:50.567Z"
+  "at": "2026-12-05T10:36:47.875Z"
  },
  "https://www.fightful.com/boxing/bare-knuckle-boxer-janusz-magdon-passes-away": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T10:09:50.474Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T10:36:47.768Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-challenging-sami-zayn-for-wwe-championship-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T10:08:49.506Z"
+  "at": "2026-12-05T10:36:05.179Z"
  },
  "https://www.fightful.com/wrestling/complete-wwe-roster": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Street Profits (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Alexa Bliss (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Dragon Lee (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Logan Paul (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Brie Bella (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Fatal Influence (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Charlotte Flair (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Street Profits (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Tatum Paxley (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Alexa Bliss (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Dragon Lee (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Logan Paul (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Brie Bella (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Fatal Influence (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": true,
-  "at": "2026-12-05T10:08:49.408Z"
+  "at": "2026-12-05T10:36:05.077Z"
  },
  "https://www.fightful.com/wrestling/tiffany-stratton-to-defend-wwe-womens-title-against-chelsea-green-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T10:06:04.567Z"
+  "at": "2026-12-05T10:35:44.039Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-captures-roh-world-tv-title-at-final-battle-after-lio-rush-charles-crowley-distract-action-andretti": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T10:06:04.471Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T10:35:43.934Z"
  },
  "https://www.fightful.com/wrestling/watch-roh-final-battle-zero-hour-pre-show-12-4-26-san-antonio-tx": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (251 حرف) أطول بكثير من المصدر (69 حرف) — حشو",
-  "retry": false,
-  "at": "2026-12-05T10:05:02.172Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T10:35:04.799Z"
  },
  "https://www.fightful.com/wrestling/candice-lerae-confirms-wwe-producer-role-details-her-remaining-in-ring-goals": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-05T10:04:38.138Z"
+  "at": "2026-12-05T10:34:04.966Z"
  },
- "https://www.fightful.com/wrestling/red-velvet-announces-she-is-expecting-child": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T09:56:27.311Z"
+ "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-05T10:26:32.903Z"
  },
  "https://www.fightful.com/wrestling/lil-yachty-vs-damian-priest-made-official-for-12-11-wwe-smackdown": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
