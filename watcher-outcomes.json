@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T04:50:14.183Z"
+ },
  "https://www.fightful.com/wrestling/athena-scores-win-over-hyan-at-roh-final-battle-womens-world-title-reign-continues": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -148,11 +153,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-05T04:47:29.472Z"
- },
- "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T04:32:10.499Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-the-most-money-i-ever-made-wrestling-was-the-850000": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
