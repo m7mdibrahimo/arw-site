@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/bronson-reed-honored-memorial-australia-following-his-death": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-05T14:52:45.220Z"
+ },
  "https://www.ringsidenews.com/luke-hawx-claims-he-drugged-stripped-naked-during-brutal-wrestling-locker-room-hazing": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-29T16:55:29.814Z"
- },
- "https://www.fightful.com/wrestling/tyler-breeze-recalls-conversation-with-stone-cold-steve-austin-about-wrestling-jushin-thunder-liger": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T16:52:49.742Z"
  }
 }
