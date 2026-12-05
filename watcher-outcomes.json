@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/paul-wight-admits-he-regrets-wrestling-without-knee-pads": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-05T17:31:40.128Z"
+ },
  "https://www.wrestlinginc.com/2332986/aew-mara-sade-kevin-knight-hopes-form-mixed-tag-team": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -13,11 +18,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T17:18:18.191Z"
- },
- "https://www.fightful.com/wrestling/gunther-vs-the-demon-finn-balor-set-for-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T16:46:49.974Z"
  },
  "https://www.fightful.com/wrestling/melina-names-the-worst-bump-she-took-in-her-career": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
