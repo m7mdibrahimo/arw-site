@@ -1,8 +1,13 @@
 {
- "https://www.ringsidenews.com/roh-final-battle-results-highlights-key-moments-december-4-2026": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+ "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T02:40:03.652Z"
+  "at": "2026-12-05T02:44:44.420Z"
+ },
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T02:44:01.402Z"
  },
  "https://www.fightful.com/wrestling/steve-maclin-arrives-to-ring-of-honor-at-final-battle-2026-aligns-with-dalton-castle-the-outrunners": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -144,15 +149,10 @@
   "retry": true,
   "at": "2026-12-05T02:40:14.485Z"
  },
- "https://www.wrestlinginc.com/2336977/remembering-bronson-reed-5-great-matches-wwe-jonah-rock-jermaine-haley": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.ringsidenews.com/roh-final-battle-results-highlights-key-moments-december-4-2026": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-05T02:24:49.825Z"
- },
- "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T02:24:26.239Z"
+  "at": "2026-12-05T02:40:03.652Z"
  },
  "https://www.fightful.com/wrestling/bushwhacker-luke-competes-at-jcw-lunacy": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
