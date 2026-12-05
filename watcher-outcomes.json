@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335743/wwe-smackdown-december-4-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-05T06:50:27.301Z"
+ },
  "https://www.ringsidenews.com/ric-flair-warns-wwe-could-lose-american-market-wrestlemania-43-saudi-arabia": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-29T13:30:55.632Z"
- },
- "https://www.ringsidenews.com/wwes-wrestlemania-43-plans-roman-reigns-oba-femi-question-following-bronson-reeds-death": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-29T12:39:03.599Z"
  }
 }
