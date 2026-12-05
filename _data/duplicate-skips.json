@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/wwe-nxt-results-highlights-key-moments-november-17-2026/": {
-    "matchedFile": "20261118031500-نتائج-عرض-wwe-nxt-17-نوفمبر-2026-مواجهة-كيلاني-جوردان-وكيندال-غراي-ومشاركة-زيلا-فاتو-وتوني-دي-أنجيلو.md",
-    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
-    "at": "2026-11-18T02:13:29.554Z"
-  },
   "https://www.wrestlinginc.com/2320134/njpw-signs-grandson-wwe-hofer-antonio-inoki/": {
     "matchedFile": "20261118034419-حفيد-أنطونيو-إينوكي-ناوتو-إينوكي-ينضم-إلى-njpw.md",
     "reason": "الخبر الجديد يغطي نفس واقعة انضمام ناوتو إينوكي لاتحاد NJPW، والتفاصيل الإضافية (مثل تاريخ الاختبار وتفاصيل التدريب) تعتبر معلومات تكميلية لنفس الحدث وليست تطوراً جوهرياً جديداً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261205202527-بول-وايت-يلمح-إلى-إمكانية-العودة-إلى-الحلبة-في-عرض-aew-revolution-2027.md",
     "reason": "الخبر الجديد يتناول نفس التصريح الذي أدلى به بول وايت حول رغبته في المشاركة في عرض AEW Revolution 2027، وهو ما تم تغطيته بالفعل في الخبر المنشور.",
     "at": "2026-12-05T18:32:07.023Z"
+  },
+  "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community/": {
+    "matchedFile": "20261205201406-بول-وايت-يتحدث-عن-وفاة-برونسون-ريد-وتكريم-aew-لنجم-wwe.md",
+    "reason": "الخبر الجديد يعيد سرد نفس التصريحات التي أدلى بها بول وايت حول وفاة زملائه في عالم المصارعة، وهي نفس الواقعة والمحتوى المذكور في الخبر رقم 0.",
+    "at": "2026-12-05T19:29:13.673Z"
   }
 }
