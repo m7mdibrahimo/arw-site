@@ -1,13 +1,13 @@
 {
+ "https://www.ringsidenews.com/dustin-rhodes-confirms-three-year-old-grandson-rowan-laid-rest": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:15:27.693Z"
+ },
  "https://www.wrestlinginc.com/2335529/wwe-roman-reigns-glimpse-mindset-before-match": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T00:04:18.326Z"
- },
- "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T00:03:56.249Z"
  },
  "https://www.fightful.com/wrestling/clark-connors-reflects-on-getting-to-wrestle-adam-copeland-and-christian-cage": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -68,6 +68,11 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-06T00:03:57.336Z"
+ },
+ "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:03:56.249Z"
  },
  "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-30T14:33:22.491Z"
- },
- "https://www.wrestlinginc.com/2330403/tna-impact-viewership-ratings-november-19-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
-  "retry": false,
-  "at": "2026-11-30T14:04:49.687Z"
  }
 }
