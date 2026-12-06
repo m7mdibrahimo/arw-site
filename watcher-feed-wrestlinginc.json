@@ -1,15 +1,5 @@
 [
   {
-    "id": 1556612599,
-    "link": "https://www.wrestlinginc.com/2333162/wwe-cm-punk-talks-offering-guidance-younger-stars/",
-    "date": "Sun, 06 Dec 2026 18:00:00 +0000",
-    "date_gmt": "2026-12-06T18:00:00.000Z",
-    "title": {
-      "rendered": "CM Punk Talks Offering Guidance To Younger WWE Stars"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/cm-punk-talks-offering-guidance-to-younger-wwe-stars/l-intro-1796177955.jpg"
-  },
-  {
     "id": 1089360512,
     "link": "https://www.wrestlinginc.com/2337322/aew-continental-classic-2026-update-night-6-collision-december-5/",
     "date": "Sun, 06 Dec 2026 17:57:49 +0000",
@@ -198,5 +188,15 @@
       "rendered": "Former ROH Women's World TV Champ Red Velvet Announces Pregnancy At Final Battle 2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/former-roh-womens-world-tv-champ-red-velvet-announces-pregnancy-at-final-battle-2026/l-intro-1796495417.jpg"
+  },
+  {
+    "id": 2405811847,
+    "link": "https://www.wrestlinginc.com/2333846/wwe-stone-cold-steve-austin-thoughts-what-chants-catching-on-fans/",
+    "date": "Sat, 05 Dec 2026 18:30:00 +0000",
+    "date_gmt": "2026-12-05T18:30:00.000Z",
+    "title": {
+      "rendered": "Stone Cold Steve Austin Shares Thoughts On 'What?' Chants Catching On With Fans"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/stone-cold-steve-austin-shares-thoughts-on-what-chants-catching-on-with-fans/l-intro-1796235841.jpg"
   }
 ]
