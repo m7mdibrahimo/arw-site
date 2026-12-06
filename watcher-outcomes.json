@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mjf-blames-covid-19-pandemic-rise-social-media-toxicity": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T23:21:50.976Z"
+ },
  "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-01T16:32:03.307Z"
- },
- "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-01T16:32:03.226Z"
  }
 }
