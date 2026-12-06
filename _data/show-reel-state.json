@@ -6189,7 +6189,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 27.11.2026 مترجم",
-    "lastAttempt": 1796565702916,
+    "lastAttempt": 1796566547300,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6512,11 +6512,13 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض كوليجن 05.12.2026 مترجم",
-    "lastAttempt": 1796563133677,
+    "lastAttempt": 1796566550160,
     "errors": {
-      "instagram_story": "GitHub read failed: 504 error code: 504\n"
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
-    "processing": [],
+    "processing": [
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
