@@ -1,13 +1,8 @@
 {
- "https://www.ringsidenews.com/tommaso-ciampa-already-dealing-knee-issues-before-suffering-broken-nose-aew": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: John Cena",
-  "retry": true,
-  "at": "2026-12-06T21:48:47.515Z"
- },
- "https://www.ringsidenews.com/mjf-addresses-eventually-leaving-professional-wrestling-hollywood": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-06T21:58:24.549Z"
+ "https://www.ringsidenews.com/sunil-singh-makes-ring-return-just-three-months-suffering-collapsed-lung": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T22:04:54.713Z"
  },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -83,6 +78,11 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-06T21:50:14.812Z"
+ },
+ "https://www.ringsidenews.com/tommaso-ciampa-already-dealing-knee-issues-before-suffering-broken-nose-aew": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: John Cena",
+  "retry": true,
+  "at": "2026-12-06T21:48:47.515Z"
  },
  "https://www.ringsidenews.com/mjf-addresses-eventually-leaving-professional-wrestling-hollywood": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
@@ -1998,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-01T16:18:01.605Z"
- },
- "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-01T16:12:55.096Z"
  }
 }
