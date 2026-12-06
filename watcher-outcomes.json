@@ -89,10 +89,15 @@
   "retry": true,
   "at": "2026-12-06T18:52:03.612Z"
  },
- "https://www.wrestlinginc.com/2333162/wwe-cm-punk-talks-offering-guidance-younger-stars": {
+ "https://www.ringsidenews.com/mercedes-mone-hints-snoop-dogg-appearance-aew-revolution-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T18:20:09.482Z"
+  "at": "2026-12-06T18:34:03.626Z"
+ },
+ "https://www.fightful.com/wrestling/decibel-secures-spot-in-fatal-4-way-1-contenders-match-at-aaa-guerra-de-titanes": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T18:23:33.725Z"
  },
  "https://www.ringsidenews.com/tommaso-ciampa-set-undergo-surgery-completely-shattering-his-nose": {
   "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
