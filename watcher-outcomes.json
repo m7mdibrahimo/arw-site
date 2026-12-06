@@ -1,58 +1,68 @@
 {
+ "https://www.fightful.com/wrestling/jonathan-gresham-the-sleeper-is-very-effective-i-think-the-way-its-utilized-in-wrestling-makes-me-people-dump-on-it": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T18:03:37.143Z"
+ },
+ "https://www.fightful.com/wrestling/lucha-libre-aaa-results-12-5": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T18:03:01.827Z"
+ },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:58:29.933Z"
+  "at": "2026-12-06T18:03:01.757Z"
  },
  "https://www.fightful.com/wrestling/la-knight-would-like-to-have-an-actual-run-as-a-tag-team-with-solo-sikoa": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:58:29.815Z"
+  "at": "2026-12-06T18:03:01.607Z"
  },
  "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:58:29.724Z"
+  "at": "2026-12-06T18:03:01.494Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T17:58:29.602Z"
+  "at": "2026-12-06T18:03:01.350Z"
  },
  "https://www.fightful.com/wrestling/la-knight-says-he-understands-the-thought-process-behind-wwe-unreal-feels-it-can-be-detrimental-to-recent-storylines": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:58:29.518Z"
+  "at": "2026-12-06T18:03:01.248Z"
  },
  "https://www.fightful.com/wrestling/the-rock-penta-is-doing-an-amazing-job": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:58:29.420Z"
+  "at": "2026-12-06T18:03:01.133Z"
  },
  "https://www.fightful.com/wrestling/sheamus-says-his-mohawk-required-a-lot-of-maintenance": {
-  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
-  "retry": true,
-  "at": "2026-12-06T17:58:29.320Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T18:03:01.018Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: «لصالح» من غير ضمير قبل «ضد/على» أو قبل علامة ترقيم («حسم النزال لصالح ضد منافسه»، «حسمه ري فينيكس لصالح،») — اكتب «لصالحه …» أو شيل «لصالح» (INCIDENTS #1208)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-06T17:57:50.862Z"
+  "at": "2026-12-06T18:02:45.943Z"
  },
  "https://www.fightful.com/wrestling/decibel-secures-spot-in-fatal-4-way-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-06T17:57:33.278Z"
+  "at": "2026-12-06T18:02:06.742Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:57:17.538Z"
+  "at": "2026-12-06T18:01:49.565Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-5-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T17:57:17.399Z"
+  "at": "2026-12-06T18:01:49.421Z"
  },
  "https://www.ringsidenews.com/tommaso-ciampa-set-undergo-surgery-completely-shattering-his-nose": {
   "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
@@ -1988,15 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-01T06:21:38.053Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-11-19-viewership-back-above-200000-viewers": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-11-19)",
-  "retry": false,
-  "at": "2026-12-01T03:46:46.053Z"
- },
- "https://www.wrestlinginc.com/2331821/wwe-raw-iyo-sky-sol-ruca-womens-intercontinental-title": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T03:10:54.655Z"
  }
 }
