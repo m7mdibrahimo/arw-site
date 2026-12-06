@@ -1,48 +1,53 @@
 {
+ "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-06T16:39:38.143Z"
+ },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T16:34:59.614Z"
+  "at": "2026-12-06T16:39:38.013Z"
  },
  "https://www.fightful.com/wrestling/la-knight-says-he-understands-the-thought-process-behind-wwe-unreal-feels-it-can-be-detrimental-to-recent-storylines": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T16:34:59.489Z"
+  "at": "2026-12-06T16:39:37.920Z"
  },
  "https://www.fightful.com/wrestling/the-rock-penta-is-doing-an-amazing-job": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T16:34:59.351Z"
+  "at": "2026-12-06T16:39:37.816Z"
  },
  "https://www.fightful.com/wrestling/sheamus-says-his-mohawk-required-a-lot-of-maintenance": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-06T16:34:59.212Z"
+  "at": "2026-12-06T16:39:37.705Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T16:33:57.041Z"
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-06T16:38:38.077Z"
  },
  "https://www.fightful.com/wrestling/decibel-secures-spot-in-fatal-4-way-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-06T16:33:16.038Z"
+  "at": "2026-12-06T16:38:02.392Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T16:33:02.040Z"
+  "at": "2026-12-06T16:37:44.431Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-5-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T16:33:01.861Z"
+  "at": "2026-12-06T16:37:44.306Z"
  },
  "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T16:32:32.559Z"
+  "at": "2026-12-06T16:37:16.155Z"
  },
  "https://www.fightful.com/wrestling/matt-jackson-says-the-young-bucks-were-babies-when-they-faced-the-motor-city-machine-guns-in-tna": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
@@ -1988,10 +1993,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-01T02:20:14.461Z"
- },
- "https://www.wrestlinginc.com/2331807/wwe-raw-penta-jevon-evans-world-tag-titles-los-americanos-retain": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T02:14:06.545Z"
  }
 }
