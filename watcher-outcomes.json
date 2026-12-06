@@ -1,18 +1,8 @@
 {
  "https://www.ringsidenews.com/david-otunga-explains-why-aew-dropping-ryan-nemeth-court-case-actually-win": {
-  "reason": "المراجعة رفضته: فعل مثنى («تتعلقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-06T20:09:21.985Z"
- },
- "https://www.wrestlinginc.com/2336459/aew-mick-foley-retirement-plan-mind": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، صيغة مثنى (جعلا/متشابهتان) ممنوعة — «X وY جعلت…» أو «X تشبه Y»",
-  "retry": true,
-  "at": "2026-12-06T20:07:14.511Z"
- },
- "https://www.wrestlinginc.com/2334000/wwe-batista-deacon-looks-back-original-character-lost": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T20:06:35.405Z"
+  "at": "2026-12-06T20:12:17.157Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -33,6 +23,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T20:07:22.610Z"
+ },
+ "https://www.wrestlinginc.com/2336459/aew-mick-foley-retirement-plan-mind": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، صيغة مثنى (جعلا/متشابهتان) ممنوعة — «X وY جعلت…» أو «X تشبه Y»",
+  "retry": true,
+  "at": "2026-12-06T20:07:14.511Z"
  },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
