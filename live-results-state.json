@@ -1,4 +1,13 @@
 {
+  "20261206191116-نتائج-عرض-njpw-world-tag-league-6-ديسمبر-2026-فوز-دنجرس-تيكرز-في-الحدث-الرئيسي.md": {
+    "lastSeenHash": "7033528d7c369b1d4fd762dc0bba4a1e28e47ba3",
+    "lastChangeAt": 1796574584643,
+    "lastRegenAt": 0,
+    "rewrites": 0,
+    "generatedResults": 8,
+    "generatedHash": "7033528d7c369b1d4fd762dc0bba4a1e28e47ba3",
+    "generatedLength": 1261
+  },
   "20261206170218-نتائج-عرض-roh-tv-5-ديسمبر-2026.md": {
     "lastSeenHash": "1d3e3ab439b3b6851a057c742f0e4057048196ac",
     "lastChangeAt": 1796569224935,
@@ -7,14 +16,5 @@
     "generatedResults": 16,
     "generatedHash": "1d3e3ab439b3b6851a057c742f0e4057048196ac",
     "generatedLength": 977
-  },
-  "20261206034000-نتائج-عرض-aew-collision-5-ديسمبر-2026-فوز-نيك-واين-في-الحدث-الرئيسي.md": {
-    "lastSeenHash": "0c08b57bea24e578aad1e1f24efa288fc1a4b591",
-    "lastChangeAt": 1796545685587,
-    "lastRegenAt": 0,
-    "rewrites": 0,
-    "generatedResults": 8,
-    "generatedHash": "0c08b57bea24e578aad1e1f24efa288fc1a4b591",
-    "generatedLength": 1800
   }
 }
