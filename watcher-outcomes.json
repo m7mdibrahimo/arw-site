@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/young-bucks-explain-why-criticism-their-flips-kicks-wrestling-style-doesnt-matter": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T03:54:23.248Z"
+ },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -98,11 +103,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T03:39:26.707Z"
- },
- "https://www.ringsidenews.com/young-bucks-explain-why-criticism-their-flips-kicks-wrestling-style-doesnt-matter": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T03:33:23.748Z"
  },
  "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
   "reason": "مكرر مع خبر نزل قبل كده",
