@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/tommaso-ciampa-already-dealing-knee-issues-before-suffering-broken-nose-aew": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: John Cena",
+  "retry": true,
+  "at": "2026-12-06T21:48:47.515Z"
+ },
  "https://www.ringsidenews.com/mjf-addresses-eventually-leaving-professional-wrestling-hollywood": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-01T16:12:55.096Z"
- },
- "https://www.fightful.com/wrestling/rich-swann-issues-farewell-statement-to-tna": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-01T15:54:56.279Z"
  }
 }
