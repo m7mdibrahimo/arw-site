@@ -1,15 +1,5 @@
 [
   {
-    "id": 3030673061,
-    "link": "https://www.wrestlinginc.com/2335939/sherilyn-guerrero-thoughts-in-ring-debut/",
-    "date": "Sun, 06 Dec 2026 22:00:00 +0000",
-    "date_gmt": "2026-12-06T22:00:00.000Z",
-    "title": {
-      "rendered": "Sherilyn Guerrero Shares Thoughts On In-Ring Debut"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/sherilyn-guerrero-shares-thoughts-on-in-ring-debut/l-intro-1796394192.jpg"
-  },
-  {
     "id": 1715803508,
     "link": "https://www.wrestlinginc.com/2337378/aew-tommaso-ciampa-provides-update-c2-ending-injury/",
     "date": "Sun, 06 Dec 2026 21:43:39 +0000",
@@ -198,5 +188,15 @@
       "rendered": "Adam Priest Wins ROH Men's World Television Championship At Final Battle 2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/adam-priest-wins-roh-mens-world-television-championship-at-final-battle-2026/l-intro-1796567916.jpg"
+  },
+  {
+    "id": 4908702392,
+    "link": "https://www.wrestlinginc.com/2335594/aew-zayda-steel-believes-industry-benefit-old-school-mentality-wrestlers-court/",
+    "date": "Sun, 06 Dec 2026 14:00:00 +0000",
+    "date_gmt": "2026-12-06T14:00:00.000Z",
+    "title": {
+      "rendered": "AEW's Zayda Steel Believes The Industry Would Benefit From Old-School Mentality"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-zayda-steel-believes-the-industry-would-benefit-from-old-school-mentality/l-intro-1796334491.jpg"
   }
 ]
