@@ -54,11 +54,6 @@
   "retry": true,
   "at": "2026-12-06T16:17:55.840Z"
  },
- "https://www.ringsidenews.com/sheamus-admits-his-infamous-wwe-mohawk-pain-maintain": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-06T16:11:14.222Z"
- },
  "https://www.fightful.com/wrestling/jonathan-gresham-ikuto-hidaka-and-alex-shelley-played-a-huge-role-in-changing-the-way-that-i-thought-about-professional-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
