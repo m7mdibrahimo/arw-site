@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/tommaso-ciampa-set-undergo-surgery-completely-shattering-his-nose": {
+  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-06T18:08:47.485Z"
+ },
  "https://www.fightful.com/wrestling/jonathan-gresham-the-sleeper-is-very-effective-i-think-the-way-its-utilized-in-wrestling-makes-me-people-dump-on-it": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -63,11 +68,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T18:01:49.421Z"
- },
- "https://www.ringsidenews.com/tommaso-ciampa-set-undergo-surgery-completely-shattering-his-nose": {
-  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
-  "retry": true,
-  "at": "2026-12-06T17:52:18.995Z"
  },
  "https://www.wrestlinginc.com/2332751/wwe-mick-foley-vince-mcmahon-zelina-vega-sent-angry-text-wrestler-wasnt-tribute-show-september-11": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
