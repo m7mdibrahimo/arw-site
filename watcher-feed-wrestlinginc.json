@@ -1,5 +1,15 @@
 [
   {
+    "id": 1089360512,
+    "link": "https://www.wrestlinginc.com/2337322/aew-continental-classic-2026-update-night-6-collision-december-5/",
+    "date": "Sun, 06 Dec 2026 17:57:49 +0000",
+    "date_gmt": "2026-12-06T17:57:49.000Z",
+    "title": {
+      "rendered": "AEW Continental Classic 2026 Update: Night 6 - Collision 12/5"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-continental-classic-2026-update-night-6-collision-125/l-intro-1796579719.jpg"
+  },
+  {
     "id": 3828483938,
     "link": "https://www.wrestlinginc.com/2337316/update-steve-maclin-aew-contract/",
     "date": "Sun, 06 Dec 2026 17:37:11 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Stone Cold Steve Austin Shares Thoughts On 'What?' Chants Catching On With Fans"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/stone-cold-steve-austin-shares-thoughts-on-what-chants-catching-on-with-fans/l-intro-1796235841.jpg"
-  },
-  {
-    "id": 1883193783,
-    "link": "https://www.wrestlinginc.com/2333630/mark-henry-pulls-back-curtain-racial-class-issues-wwe/",
-    "date": "Sat, 05 Dec 2026 18:00:00 +0000",
-    "date_gmt": "2026-12-05T18:00:00.000Z",
-    "title": {
-      "rendered": "Mark Henry Pulls Back The Curtain On 'Racial And Class Issues' In WWE"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/mark-henry-pulls-back-the-curtain-on-racial-and-class-issues-in-wwe/l-intro-1796229620.jpg"
   }
 ]
