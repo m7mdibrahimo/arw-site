@@ -1,88 +1,88 @@
 {
- "https://www.ringsidenews.com/sunil-singh-makes-ring-return-just-three-months-suffering-collapsed-lung": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T22:04:54.713Z"
+ "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T22:16:48.822Z"
  },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T22:07:20.515Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T22:16:16.948Z"
  },
  "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T22:06:41.731Z"
+  "at": "2026-12-06T22:13:45.799Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:05:56.721Z"
+  "at": "2026-12-06T22:11:52.954Z"
  },
  "https://www.fightful.com/wrestling/two-matches-contract-signing-segment-set-for-12-7-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:05:56.643Z"
+  "at": "2026-12-06T22:11:52.876Z"
  },
  "https://www.fightful.com/wrestling/bruno-mars-attends-cmll-event": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-12-06T22:05:56.482Z"
+  "at": "2026-12-06T22:11:52.713Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-the-sleeper-is-very-effective-i-think-the-way-its-utilized-in-wrestling-makes-me-people-dump-on-it": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-06T22:01:57.990Z"
+  "at": "2026-12-06T22:10:57.575Z"
  },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:01:24.160Z"
+  "at": "2026-12-06T22:10:42.868Z"
  },
  "https://www.fightful.com/wrestling/la-knight-would-like-to-have-an-actual-run-as-a-tag-team-with-solo-sikoa": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:01:24.004Z"
+  "at": "2026-12-06T22:10:42.714Z"
  },
  "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:01:23.876Z"
+  "at": "2026-12-06T22:10:42.593Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T22:01:23.711Z"
+  "at": "2026-12-06T22:10:42.439Z"
  },
  "https://www.fightful.com/wrestling/la-knight-says-he-understands-the-thought-process-behind-wwe-unreal-feels-it-can-be-detrimental-to-recent-storylines": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:01:23.601Z"
+  "at": "2026-12-06T22:10:42.329Z"
  },
  "https://www.fightful.com/wrestling/the-rock-penta-is-doing-an-amazing-job": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:01:23.481Z"
+  "at": "2026-12-06T22:10:42.210Z"
  },
  "https://www.fightful.com/wrestling/sheamus-says-his-mohawk-required-a-lot-of-maintenance": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-06T22:01:23.357Z"
+  "at": "2026-12-06T22:10:42.084Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:01:02.812Z"
+  "at": "2026-12-06T22:10:21.194Z"
  },
  "https://www.fightful.com/wrestling/decibel-secures-spot-in-fatal-4-way-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T22:01:02.690Z"
+  "at": "2026-12-06T22:10:21.073Z"
  },
- "https://www.ringsidenews.com/tommaso-ciampa-already-dealing-knee-issues-before-suffering-broken-nose-aew": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: John Cena",
-  "retry": true,
-  "at": "2026-12-06T21:48:47.515Z"
+ "https://www.ringsidenews.com/sunil-singh-makes-ring-return-just-three-months-suffering-collapsed-lung": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T22:04:54.713Z"
  },
  "https://www.ringsidenews.com/tommaso-ciampa-already-dealing-knee-issues-before-suffering-broken-nose-aew": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: John Cena",
@@ -1998,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-01T16:29:40.424Z"
- },
- "https://www.fightful.com/wrestling/jacy-jayne-talks-hbk-tribute-gear-at-summerslam-says-it-was-made-in-a-week": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T16:18:01.605Z"
  }
 }
