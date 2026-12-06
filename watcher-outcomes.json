@@ -12,57 +12,57 @@
  "https://www.fightful.com/wrestling/wwe-talent-name-which-other-wrestlers-theme-songs-theyd-use-if-given-the-chance": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-06T17:16:05.025Z"
+  "at": "2026-12-06T17:25:10.107Z"
  },
  "https://www.fightful.com/wrestling/la-knight-would-like-to-have-an-actual-run-as-a-tag-team-with-solo-sikoa": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:15:39.440Z"
+  "at": "2026-12-06T17:23:19.079Z"
  },
  "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:15:39.348Z"
+  "at": "2026-12-06T17:23:18.960Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T17:15:39.233Z"
+  "at": "2026-12-06T17:23:18.806Z"
  },
  "https://www.fightful.com/wrestling/la-knight-says-he-understands-the-thought-process-behind-wwe-unreal-feels-it-can-be-detrimental-to-recent-storylines": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:15:39.152Z"
+  "at": "2026-12-06T17:23:18.698Z"
  },
  "https://www.fightful.com/wrestling/the-rock-penta-is-doing-an-amazing-job": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:15:39.062Z"
+  "at": "2026-12-06T17:23:18.579Z"
  },
  "https://www.fightful.com/wrestling/sheamus-says-his-mohawk-required-a-lot-of-maintenance": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T17:15:38.966Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T17:23:18.451Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-06T17:14:42.191Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T17:22:54.409Z"
  },
  "https://www.fightful.com/wrestling/decibel-secures-spot-in-fatal-4-way-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-06T17:12:48.035Z"
+  "at": "2026-12-06T17:19:41.160Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T17:12:33.440Z"
+  "at": "2026-12-06T17:18:46.143Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-5-2026": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (270 حرف) أطول بكثير من المصدر (47 حرف) — حشو",
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-12-06T17:12:33.324Z"
+  "at": "2026-12-06T17:18:45.985Z"
  },
  "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community": {
   "reason": "مكرر مع خبر نزل قبل كده",
