@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/chelsea-green-says-she-fears-bad-crowd-reaction-more-than-getting-injured-wwe": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-06T21:06:46.774Z"
+ },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
   "at": "2026-12-01T15:08:46.753Z"
- },
- "https://www.fightful.com/wrestling/roman-reigns-remembers-bronson-reed": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-01T15:07:07.391Z"
  }
 }
