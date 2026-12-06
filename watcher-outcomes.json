@@ -1,8 +1,18 @@
 {
+ "https://www.ringsidenews.com/ex-wwe-star-makes-roh-debut-during-television-tapings": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T13:10:13.723Z"
+ },
+ "https://www.ringsidenews.com/disabled-navy-veteran-calls-wwe-petty-company-blocks-video-his-moment-rock": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T13:08:48.283Z"
+ },
  "https://www.ringsidenews.com/jonathan-gresham-calls-out-racist-abuse-targeting-his-wife-jordynne-grace": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
-  "at": "2026-12-06T12:50:44.220Z"
+  "at": "2026-12-06T13:07:13.422Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
