@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2026-12-06T08:39:59.430Z"
+ },
  "https://www.ringsidenews.com/aew-collision-results-highlights-key-moments-december-5-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -8,11 +13,6 @@
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، صيغة مثنى (مجنونان/مستعدان/قضياه/أمضيا…) ممنوعة — اجمع («مجانين»، «قضوها») أو أعد صياغة الجملة («الوقت الذي قضته معه»)",
   "retry": true,
   "at": "2026-12-06T08:27:54.435Z"
- },
- "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Adam Copeland (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-06T08:19:56.177Z"
  },
  "https://www.ringsidenews.com/absent-aew-star-shuts-down-injury-speculation": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
