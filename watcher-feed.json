@@ -1,5 +1,15 @@
 [
   {
+    "id": 342660,
+    "link": "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-5/",
+    "date": "2026-12-06T15:35:04",
+    "date_gmt": "2026-12-06T20:35:04",
+    "title": {
+      "rendered": "WWE Holiday Live Tour Results (12/5)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04065310/HYq3lMFW8AAl-UT.png"
+  },
+  {
     "id": 342657,
     "link": "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective/",
     "date": "2026-12-06T15:25:03",
@@ -288,15 +298,5 @@
       "rendered": "AEW Continental Classic 2026 Standings And Results Archive"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/11/17205504/aew_continental_classic_1.jpg"
-  },
-  {
-    "id": 342565,
-    "link": "https://www.fightful.com/wrestling/darby-allin-and-steven-borden-return-on-12-5-aew-collision/",
-    "date": "2026-12-05T21:15:41",
-    "date_gmt": "2026-12-06T02:15:41",
-    "title": {
-      "rendered": "Darby Allin And Steven Borden Return On 12/5 AEW Collision"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05211506/HY0hdlBXEAAw_tD.jpg"
   }
 ]
