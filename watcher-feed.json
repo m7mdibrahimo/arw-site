@@ -1,5 +1,15 @@
 [
   {
+    "id": 342634,
+    "link": "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health/",
+    "date": "2026-12-06T12:38:00",
+    "date_gmt": "2026-12-06T17:38:00",
+    "title": {
+      "rendered": "Nick Dinsmore’s (Eugene) Family Provides Update On His Health"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/24150738/Screenshot-604.png"
+  },
+  {
     "id": 342615,
     "link": "https://www.fightful.com/wrestling/wwe-talent-name-which-other-wrestlers-theme-songs-theyd-use-if-given-the-chance/",
     "date": "2026-12-06T11:55:48",
@@ -288,15 +298,5 @@
       "rendered": "Wrestling Open Results (12/3)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05150639/HYpxr3gWYAAvO5y.jpg.webp"
-  },
-  {
-    "id": 342538,
-    "link": "https://www.fightful.com/mma/ufc-saudi-arabia-adesanya-vs-kopylov-results-12-5/",
-    "date": "2026-12-05T14:56:37",
-    "date_gmt": "2026-12-05T19:56:37",
-    "title": {
-      "rendered": "UFC Saudi Arabia: Adesanya vs. Kopylov Results (12/5)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/03224536/Screenshot-2026-12-03-at-10.45.23-PM.png"
   }
 ]
