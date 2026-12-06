@@ -15,54 +15,59 @@
   "at": "2026-12-06T13:07:13.422Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T12:54:50.957Z"
+  "at": "2026-12-06T13:14:36.758Z"
  },
  "https://www.fightful.com/wrestling/decibel-secures-spot-in-fatal-4-way-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T12:54:30.147Z"
+  "at": "2026-12-06T13:10:07.125Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-5-2026": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-12-06T12:53:21.949Z"
+  "at": "2026-12-06T13:07:15.875Z"
  },
  "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T12:52:43.265Z"
+  "at": "2026-12-06T13:05:28.386Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-ikuto-hidaka-and-alex-shelley-played-a-huge-role-in-changing-the-way-that-i-thought-about-professional-wrestling": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-06T12:52:43.059Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T13:05:28.227Z"
  },
  "https://www.fightful.com/wrestling/paul-wight-on-aew-revolution-2027-if-i-can-work-myself-a-spot-in-that-show-you-bet-your-bottom-dollar-im-going-to-get-on-it": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T12:52:02.611Z"
+  "at": "2026-12-06T13:02:03.594Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-doesnt-think-wrestlemania-will-happen-in-saudi-arabia-if-that-happens-theyll-lose-the-american-market-altogether": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T12:52:02.473Z"
+  "at": "2026-12-06T13:02:03.496Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-looking-back-on-it-now-id-much-rather-work-for-tony-khan-if-i-was-working-right-now": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T12:52:02.393Z"
+  "at": "2026-12-06T13:02:03.433Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-the-biggest-thing-of-my-career-was-my-retirement-match-with-shawn-michaels": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-06T12:52:02.226Z"
+  "at": "2026-12-06T13:02:03.306Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T12:52:01.966Z"
+  "at": "2026-12-06T13:02:03.113Z"
+ },
+ "https://www.ringsidenews.com/jonathan-gresham-calls-out-racist-abuse-targeting-his-wife-jordynne-grace": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-06T12:50:44.220Z"
  },
  "https://www.fightful.com/wrestling/lita-recalls-learning-her-wwe-ring-name-by-watching-sunday-night-heat": {
   "reason": "المراجعة رفضته: علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها",
