@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/david-otunga-explains-why-aew-dropping-ryan-nemeth-court-case-actually-win": {
+  "reason": "المراجعة رفضته: فعل مثنى («تتعلقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-06T20:09:21.985Z"
+ },
  "https://www.wrestlinginc.com/2336459/aew-mick-foley-retirement-plan-mind": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، صيغة مثنى (جعلا/متشابهتان) ممنوعة — «X وY جعلت…» أو «X تشبه Y»",
   "retry": true,
@@ -1998,10 +2003,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-01T14:11:27.261Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-says-tna-executive-saw-online-promo-and-wanted-it-on-tv": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T13:50:57.665Z"
  }
 }
