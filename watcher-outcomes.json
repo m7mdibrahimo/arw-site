@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/bruno-mars-spotted-cmll-wrestling-event-mexico-city": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T23:57:56.213Z"
+ },
  "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-01T16:57:07.597Z"
- },
- "https://www.fightful.com/wrestling/shiloh-hill-wants-matches-with-gunther-oba-femi-and-bron-breakker": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-01T16:40:12.129Z"
  }
 }
