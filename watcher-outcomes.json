@@ -1,8 +1,13 @@
 {
- "https://www.ringsidenews.com/david-otunga-explains-why-aew-dropping-ryan-nemeth-court-case-actually-win": {
-  "reason": "المراجعة رفضته: فعل مثنى («تتعلقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+ "https://www.ringsidenews.com/ddp-says-wcw-booking-committee-didnt-see-him-top-star-before-iconic-nwo-segment": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T20:32:15.425Z"
+  "at": "2026-12-06T20:38:30.447Z"
+ },
+ "https://www.ringsidenews.com/david-otunga-explains-why-aew-dropping-ryan-nemeth-court-case-actually-win": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T20:37:45.077Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -73,11 +78,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-06T20:30:16.573Z"
- },
- "https://www.wrestlinginc.com/2334000/wwe-batista-deacon-looks-back-original-character-lost": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T20:24:28.711Z"
  },
  "https://www.wrestlinginc.com/2334000/wwe-batista-deacon-looks-back-original-character-lost": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
