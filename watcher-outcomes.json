@@ -1,13 +1,23 @@
 {
- "https://www.wrestlinginc.com/2335594/aew-zayda-steel-believes-industry-benefit-old-school-mentality-wrestlers-court": {
+ "https://www.ringsidenews.com/jordynne-grace-shows-off-insane-gym-progress-ahead-bodybuilding-competition": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T14:20:09.190Z"
+  "at": "2026-12-06T14:30:57.700Z"
+ },
+ "https://www.ringsidenews.com/rvd-surprised-kane-survived-wwe-without-playing-backstage-political-games": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T14:27:51.153Z"
  },
  "https://www.fightful.com/wrestling/roh-tv-spoilers-taped-on-12-5": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T14:22:01.764Z"
+ },
+ "https://www.wrestlinginc.com/2335594/aew-zayda-steel-believes-industry-benefit-old-school-mentality-wrestlers-court": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T14:20:09.190Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -1988,15 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-11-30T22:30:37.410Z"
- },
- "https://www.fightful.com/wrestling/swerve-strickland-wwe-has-gotten-a-lot-better-with-using-black-talent": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T22:28:13.151Z"
- },
- "https://www.fightful.com/wrestling/chelsea-green-names-shania-twain-as-the-celebrity-shed-like-to-team-with": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-30T22:01:20.197Z"
  }
 }
