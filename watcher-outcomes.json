@@ -99,6 +99,11 @@
   "retry": true,
   "at": "2026-12-06T07:22:06.561Z"
  },
+ "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T07:22:06.561Z"
+ },
  "https://www.fightful.com/wrestling/melina-names-what-fellow-womens-wrestlers-she-would-want-to-have-on-her-side-in-a-bar-fight": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
