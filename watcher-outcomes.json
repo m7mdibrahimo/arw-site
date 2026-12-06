@@ -1,8 +1,8 @@
 {
- "https://www.ringsidenews.com/young-bucks-explain-why-criticism-their-flips-kicks-wrestling-style-doesnt-matter": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T03:33:23.748Z"
+  "at": "2026-12-06T03:39:42.204Z"
  },
  "https://www.fightful.com/wrestling/mixed-mayhem-in-mexico-mjf-and-kyle-fletcher-added-to-aew-dynamite-winter-is-coming": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -89,10 +89,10 @@
   "retry": true,
   "at": "2026-12-06T03:33:28.703Z"
  },
- "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+ "https://www.ringsidenews.com/young-bucks-explain-why-criticism-their-flips-kicks-wrestling-style-doesnt-matter": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-06T03:20:02.853Z"
+  "at": "2026-12-06T03:33:23.748Z"
  },
  "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
   "reason": "مكرر مع خبر نزل قبل كده",
