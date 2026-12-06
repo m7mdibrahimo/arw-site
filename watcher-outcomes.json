@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T02:01:01.339Z"
+ },
  "https://www.fightful.com/wrestling/steve-maclin-has-signed-full-time-multi-year-contract-with-aew": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -83,11 +88,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-06T01:44:39.750Z"
- },
- "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T01:40:30.652Z"
  },
  "https://www.ringsidenews.com/dustin-rhodes-confirms-three-year-old-grandson-rowan-laid-rest": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
