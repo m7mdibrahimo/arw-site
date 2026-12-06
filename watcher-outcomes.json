@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2334000/wwe-batista-deacon-looks-back-original-character-lost": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T19:39:10.316Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -68,11 +73,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-06T19:36:46.614Z"
- },
- "https://www.wrestlinginc.com/2334000/wwe-batista-deacon-looks-back-original-character-lost": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («ليفاثان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-06T19:21:28.849Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-results-12-5": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال ثلاثي في بطولة الكروزرويت، المواجهة الثانية: نزال شوارع — اكتب الفائز زي المصدر وبالماضي",
