@@ -59,11 +59,6 @@
   "retry": false,
   "at": "2026-12-06T15:17:19.884Z"
  },
- "https://www.wrestlinginc.com/2337267/roh-final-battle-2026-adam-priest-mens-world-television-championship": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-06T15:06:35.606Z"
- },
  "https://www.fightful.com/wrestling/roh-tv-spoilers-taped-on-12-5": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
