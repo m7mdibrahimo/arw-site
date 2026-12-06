@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2335594/aew-zayda-steel-believes-industry-benefit-old-school-mentality-wrestlers-court": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T14:36:22.885Z"
+ },
  "https://www.ringsidenews.com/jordynne-grace-shows-off-insane-gym-progress-ahead-bodybuilding-competition": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -13,11 +18,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T14:22:01.764Z"
- },
- "https://www.wrestlinginc.com/2335594/aew-zayda-steel-believes-industry-benefit-old-school-mentality-wrestlers-court": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T14:20:09.190Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
