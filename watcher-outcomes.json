@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/two-matches-title-contract-signing-december-7-wwe-raw": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-06T18:38:43.916Z"
+ },
  "https://www.ringsidenews.com/mercedes-mone-hints-snoop-dogg-appearance-aew-revolution-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Wagner",
   "retry": true,
   "at": "2026-12-01T08:48:24.364Z"
- },
- "https://www.fightful.com/wrestling/the-rock-responds-to-criticism-that-wwe-survivor-series-segment-was-a-nothing-burger": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T07:56:21.293Z"
  }
 }
