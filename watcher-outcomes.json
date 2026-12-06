@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2335703/tna-jeff-hardy-nearly-starred-reality-tv-series": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T08:05:28.668Z"
+ },
+ "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Adam Copeland (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-06T08:00:49.774Z"
+ },
  "https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-6-2026-blue-panther-neon-fieras-del-ring-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -98,11 +108,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T07:48:07.081Z"
- },
- "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T07:40:34.706Z"
  },
  "https://www.fightful.com/wrestling/melina-names-what-fellow-womens-wrestlers-she-would-want-to-have-on-her-side-in-a-bar-fight": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-11-30T20:17:23.023Z"
- },
- "https://www.fightful.com/wrestling/gabe-kidd-to-the-cut-you-aint-got-no-numbers-youre-too-dyslexic-for-it": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T18:55:38.337Z"
  }
 }
