@@ -1,5 +1,15 @@
 [
   {
+    "id": 342606,
+    "link": "https://www.fightful.com/wrestling/sheamus-says-his-mohawk-required-a-lot-of-maintenance/",
+    "date": "2026-12-06T10:22:53",
+    "date_gmt": "2026-12-06T15:22:53",
+    "title": {
+      "rendered": "Sheamus Says His Mohawk Required &#8216;A Lot Of Maintenance&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/06102258/maxresdefault-29.jpg"
+  },
+  {
     "id": 342604,
     "link": "https://www.fightful.com/wrestling/sheamus-meeting-fans-and-being-involved-with-the-fans-is-the-most-important-thing/",
     "date": "2026-12-06T10:00:15",
@@ -288,15 +298,5 @@
       "rendered": "Ric Flair Says He &#8216;Hated&#8217; Gunther Beating John Cena: Why Would Gunther Beat John Cena? He Still Isn’t Over"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/13220752/G8GRmKoXIAQTs2M.jpeg"
-  },
-  {
-    "id": 342497,
-    "link": "https://www.fightful.com/wrestling/ric-flair-the-biggest-thing-of-my-career-was-my-retirement-match-with-shawn-michaels/",
-    "date": "2026-12-05T12:08:21",
-    "date_gmt": "2026-12-05T17:08:21",
-    "title": {
-      "rendered": "Ric Flair: The Biggest Thing Of My Career Was My Retirement Match With Shawn Michaels"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05120454/images-7.jpg"
   }
 ]
