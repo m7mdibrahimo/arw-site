@@ -1,5 +1,15 @@
 [
   {
+    "id": 342548,
+    "link": "https://www.fightful.com/wrestling/aew-collision-results-12-5-2026-mercedes-mone-vs-azm-c2-continues-persephone-more/",
+    "date": "2026-12-05T19:40:00",
+    "date_gmt": "2026-12-06T00:40:00",
+    "title": {
+      "rendered": "AEW Collision Results (12/5/2026): Mercedes Moné vs. AZM, C2 Continues, Persephone, More"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05193517/image-475.png"
+  },
+  {
     "id": 342475,
     "link": "https://www.fightful.com/wrestling/clark-connors-reflects-on-getting-to-wrestle-adam-copeland-and-christian-cage/",
     "date": "2026-12-05T17:01:00",
@@ -288,15 +298,5 @@
       "rendered": "Mark Davis Opens Up About Using Jermaine Haley&#8217;s &#8216;Tsunami&#8217; Finisher To Win ROH World Championship"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05014050/Screenshot-629.png"
-  },
-  {
-    "id": 342447,
-    "link": "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-4-2026-vegas-depredador-vs-rugido-camila-cabello-appears-galeon-fantasma-more/",
-    "date": "2026-12-05T01:30:00",
-    "date_gmt": "2026-12-05T06:30:00",
-    "title": {
-      "rendered": "CMLL Viernes Espectacular Results (12/4/2026): Vegas Depredador vs. Rugido, Camila Cabello Appears, Galeón Fantasma, More"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/05012031/image-474.png"
   }
 ]

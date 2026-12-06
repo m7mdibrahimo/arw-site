@@ -1,4 +1,74 @@
 {
+ "https://www.fightful.com/wrestling/aew-collision-results-12-5-2026-mercedes-mone-vs-azm-c2-continues-persephone-more": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:44:35.738Z"
+ },
+ "https://www.fightful.com/wrestling/clark-connors-reflects-on-getting-to-wrestle-adam-copeland-and-christian-cage": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:44:35.666Z"
+ },
+ "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-06T00:44:35.246Z"
+ },
+ "https://www.fightful.com/wrestling/jonathan-gresham-ikuto-hidaka-and-alex-shelley-played-a-huge-role-in-changing-the-way-that-i-thought-about-professional-wrestling": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:44:35.060Z"
+ },
+ "https://www.fightful.com/wrestling/paul-wight-on-aew-revolution-2027-if-i-can-work-myself-a-spot-in-that-show-you-bet-your-bottom-dollar-im-going-to-get-on-it": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-06T00:44:34.485Z"
+ },
+ "https://www.fightful.com/wrestling/ric-flair-doesnt-think-wrestlemania-will-happen-in-saudi-arabia-if-that-happens-theyll-lose-the-american-market-altogether": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-06T00:44:34.368Z"
+ },
+ "https://www.fightful.com/wrestling/ric-flair-looking-back-on-it-now-id-much-rather-work-for-tony-khan-if-i-was-working-right-now": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-06T00:44:34.295Z"
+ },
+ "https://www.fightful.com/wrestling/ric-flair-the-biggest-thing-of-my-career-was-my-retirement-match-with-shawn-michaels": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-06T00:44:34.140Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:44:33.922Z"
+ },
+ "https://www.fightful.com/wrestling/melina-names-what-fellow-womens-wrestlers-she-would-want-to-have-on-her-side-in-a-bar-fight": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:44:33.817Z"
+ },
+ "https://www.fightful.com/wrestling/lucha-libre-aaa-preview-start-time-how-to-watch-location-12-5": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:44:32.897Z"
+ },
+ "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-06T00:44:16.664Z"
+ },
+ "https://www.fightful.com/wrestling/aew-collision-preview-start-time-how-to-watch-location-12-5": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-06T00:44:16.403Z"
+ },
+ "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T00:44:16.238Z"
+ },
  "https://www.wrestlinginc.com/2335529/wwe-roman-reigns-glimpse-mindset-before-match": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -13,71 +83,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T00:38:36.202Z"
- },
- "https://www.fightful.com/wrestling/clark-connors-reflects-on-getting-to-wrestle-adam-copeland-and-christian-cage": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T00:04:13.480Z"
- },
- "https://www.fightful.com/wrestling/paul-wight-when-tragedy-happens-we-all-pull-together-on-that-even-if-its-someone-thats-not-in-our-promotion-but-theyre-still-part-of-our-family-of-the-wrestling-community": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T00:04:12.998Z"
- },
- "https://www.fightful.com/wrestling/jonathan-gresham-ikuto-hidaka-and-alex-shelley-played-a-huge-role-in-changing-the-way-that-i-thought-about-professional-wrestling": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T00:04:12.813Z"
- },
- "https://www.fightful.com/wrestling/paul-wight-on-aew-revolution-2027-if-i-can-work-myself-a-spot-in-that-show-you-bet-your-bottom-dollar-im-going-to-get-on-it": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T00:04:12.236Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-doesnt-think-wrestlemania-will-happen-in-saudi-arabia-if-that-happens-theyll-lose-the-american-market-altogether": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T00:04:12.118Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-looking-back-on-it-now-id-much-rather-work-for-tony-khan-if-i-was-working-right-now": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T00:04:12.044Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-the-biggest-thing-of-my-career-was-my-retirement-match-with-shawn-michaels": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T00:04:11.890Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T00:04:11.671Z"
- },
- "https://www.fightful.com/wrestling/melina-names-what-fellow-womens-wrestlers-she-would-want-to-have-on-her-side-in-a-bar-fight": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T00:04:11.565Z"
- },
- "https://www.fightful.com/wrestling/lucha-libre-aaa-preview-start-time-how-to-watch-location-12-5": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T00:04:10.550Z"
- },
- "https://www.fightful.com/wrestling/aew-file-to-trademark-sickochella": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T00:03:57.599Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-preview-start-time-how-to-watch-location-12-5": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T00:03:57.336Z"
- },
- "https://www.fightful.com/wrestling/mark-davis-opens-up-about-using-jermaine-haleys-tsunami-finisher-to-win-roh-world-championship": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T23:53:58.877Z"
  },
  "https://www.ringsidenews.com/paige-collett-celebrates-krampusnacht-revealing-devil-themed-photos": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-11-30T15:05:54.654Z"
- },
- "https://www.ringsidenews.com/leila-grey-stuns-white-bikini-during-thailand-getaway": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-11-30T14:33:22.491Z"
  }
 }
