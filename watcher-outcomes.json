@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/chelsea-green-looks-completely-done-matt-cardonas-gratitude-era-during-steak-dinner": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T17:25:13.890Z"
+ },
  "https://www.wrestlinginc.com/2335702/aew-wwe-kofi-vince-mcmahon-drunken-prank-fighting": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
   "retry": true,
   "at": "2026-12-01T02:23:54.661Z"
- },
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-november-30-2026": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
-  "retry": true,
-  "at": "2026-12-01T02:22:57.278Z"
  }
 }
