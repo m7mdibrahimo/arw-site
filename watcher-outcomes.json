@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2337287/roh-final-battle-2026-mina-shirakawa-womens-television-championship": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T15:33:47.904Z"
+ },
+ "https://www.wrestlinginc.com/2337267/roh-final-battle-2026-adam-priest-mens-world-television-championship": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-06T15:32:25.296Z"
+ },
  "https://www.fightful.com/wrestling/sheamus-says-his-mohawk-required-a-lot-of-maintenance": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1988,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-01T00:17:27.668Z"
- },
- "https://www.fightful.com/wrestling/mike-bailey-the-most-old-school-thing-you-can-do-in-pro-wrestling-is-adapt-to-the-current-market-and-make-money": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-11-30T23:38:53.625Z"
  }
 }
