@@ -1,14 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/myka-lockwood-to-be-sole-woman-in-eight-person-tag-bout-womens-north-american-title-match-set-for-11-24-wwe-nxt/": {
-    "matchedFile": "20261118054742-اتحاد-wwe-يعلن-عن-ثلاثة-نزالات-لعرض-wwe-nxt-يوم-24-نوفمبر-يتضمن-نزالا-على-بطولة.md",
-    "reason": "",
-    "at": "2026-11-18T03:11:49.172Z"
-  },
-  "https://www.wrestlinginc.com/2318773/wwe-nxt-november-17-2026-results/": {
-    "matchedFile": "20261118031500-نتائج-عرض-wwe-nxt-17-نوفمبر-2026-مواجهة-كيلاني-جوردان-وكيندال-غراي-ومشاركة-زيلا-فاتو-وتوني-دي-أنجيلو.md",
-    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
-    "at": "2026-11-18T03:27:50.761Z"
-  },
   "https://www.wrestlinginc.com/2320135/more-nxt-stars-added-wwe-john-cena-classic/": {
     "matchedFile": "20261118042104-جون-سينا-يدعو-إيزي-دايم-للمشاركة-في-بطولة-جون-سينا-الكلاسيكية-في-عرض-wwe-nxt.md",
     "reason": "الخبر الجديد يجمع بين خبرين تم نشرهما بالفعل (الخبر 0 والخبر 1) حول دعوة إيزي دايم وشايلو هيل للمشاركة في البطولة، ولا يقدم أي تطور جديد أو معلومة إضافية لم تكن موجودة في الأخبار السابقة.",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261206034000-نتائج-عرض-aew-collision-5-ديسمبر-2026-فوز-نيك-واين-في-الحدث-الرئيسي.md",
     "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
     "at": "2026-12-06T08:39:59.441Z"
+  },
+  "https://www.ringsidenews.com/steve-maclin-signs-multi-year-contract-aew-roh-final-battle-debut/": {
+    "matchedFile": "20261206044453-ستيف-ماكلين-يوقع-عقدا-لعدة-سنوات-وبدوام-كامل-مع-اتحاد-aew.md",
+    "reason": "الخبر الجديد يكرر نفس تفاصيل توقيع ستيف ماكلين عقداً لعدة سنوات مع AEW بعد ظهوره في ROH Final Battle والمفاوضات التي تلت نزاله ضد آدم كوبلاند، وهو نفس الخبر المنشور مسبقاً دون وجود أي تطورات جديدة.",
+    "at": "2026-12-06T08:47:05.808Z"
+  },
+  "https://www.ringsidenews.com/aew-collision-results-highlights-key-moments-december-5-2026/": {
+    "matchedFile": "20261206034000-نتائج-عرض-aew-collision-5-ديسمبر-2026-فوز-نيك-واين-في-الحدث-الرئيسي.md",
+    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
+    "at": "2026-12-06T08:47:05.933Z"
   }
 }
