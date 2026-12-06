@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2334000/wwe-batista-deacon-looks-back-original-character-lost": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («ليفاثان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-06T19:21:28.849Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
