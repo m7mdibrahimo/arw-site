@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/aew-dynamite-preview-start-time-how-to-watch-location-11-18/": {
-    "matchedFile": "20261118150542-عرض-aew-dynamite-الليلة-نزالات-بطولة-continental-classic-ومشاركة-ام-جيه-اف.md",
-    "reason": "الخبر الجديد عبارة عن معاينة (Preview) لنفس عرض AEW Dynamite ونفس النزالات والفعاليات المذكورة في الخبر المنشور بالفعل، حيث يتطابقان في جدول النزالات والمشاركين (مثل مواجهات Continental Classic ومشاركة ام جيه اف ونزال بطولة TBS) وتعد تفاصيل إضافية لنفس الحدث.",
-    "at": "2026-11-18T13:03:14.699Z"
-  },
   "https://www.ringsidenews.com/charlotte-flair-working-wwe-acting-coach-pursue-more-roles/": {
     "matchedFile": "20261118154055-شارلوت-فلير-أعمل-بجد-كبير-مع-مدرب-التمثيل-الخاص-بي-في-wwe.md",
     "reason": "الخبر الجديد يتناول نفس التصريح الذي أدلت به شارلوت فلير حول عملها مع مدرب التمثيل في WWE ونفس المقابلة (The Screen Chatter)، وهو مطابق للخبر المنشور.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261206161543-ال-ايه-نايت-يحذر-wwe-من-أن-مسلسل-unreal-قد-يضر-بقصص-العروض.md",
     "reason": "الخبر الجديد يعيد نفس تصريحات LA Knight عن مسلسل WWE: Unreal وشبيهه بعرض السحر والحفاظ على الغموض، وهو نفس المحتوى المذكور تماماً في الخبر المنشور.",
     "at": "2026-12-06T16:27:13.905Z"
+  },
+  "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed/": {
+    "matchedFile": "20261206180433-ما-الذي-قد-تواجهه-wwe-إذا-أدت-وفاة-برونسون-ريد-إلى-دعوى-قضائية.md",
+    "reason": "الخبر الجديد يتناول نفس القضية القانونية واحتمالية مقاضاة WWE بسبب وفاة برونسون ريد ورأي محامية trial attorney Amber Wilson، وهو ما يغطي نفس الحدث والتفاصيل التي تناولها الخبر المنشور بالفعل.",
+    "at": "2026-12-06T16:35:00.747Z"
   }
 }
