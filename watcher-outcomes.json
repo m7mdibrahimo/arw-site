@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/dustin-rhodes-confirms-three-year-old-grandson-rowan-laid-rest": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-06T01:13:18.448Z"
+ },
  "https://www.fightful.com/wrestling/aew-collision-results-12-5-2026-mercedes-mone-vs-azm-c2-continues-persephone-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
