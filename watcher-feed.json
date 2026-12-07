@@ -1,5 +1,15 @@
 [
   {
+    "id": 342787,
+    "link": "https://www.fightful.com/wrestling/wwe-announces-seven-new-live-events/",
+    "date": "2026-12-07T12:58:01",
+    "date_gmt": "2026-12-07T17:58:01",
+    "title": {
+      "rendered": "WWE Announces Seven New Live Events"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/06/25190119/wwe_110.png?v=20261207175801"
+  },
+  {
     "id": 342775,
     "link": "https://www.fightful.com/wrestling/kyle-fletcher-i-do-want-to-get-my-neck-tattooed-at-some-point-i-think-thats-number-one-on-the-list-now/",
     "date": "2026-12-07T12:32:35",
@@ -288,15 +298,5 @@
       "rendered": "PWS Destruction Results (12/5)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/06180156/Screenshot-2026-12-06-at-6.00.57-PM.png"
-  },
-  {
-    "id": 342676,
-    "link": "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser/",
-    "date": "2026-12-06T16:15:46",
-    "date_gmt": "2026-12-06T21:15:46",
-    "title": {
-      "rendered": "Kidd Bandit Retires Again After Raising Over $2,000 For Funny Bone Fundraiser"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/09232000/HT9XG8rbkAAuTCa-1.jpg"
   }
 ]
