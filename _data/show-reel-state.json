@@ -6279,15 +6279,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض الرو 30.11.2026 مترجم",
-    "lastAttempt": 1796681001919,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796681816155,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261202161500-wwe-nxt-01-12-2026": {
     "publishedAt": 1796221602451,
@@ -6586,7 +6583,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 04.12.2026 مترجم",
-    "lastAttempt": 1796681095021,
+    "lastAttempt": 1796681819304,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
