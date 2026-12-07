@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/gcw-boss-brett-lauderdale-mocks-claims-wwe-backlash-aew-revolution-weekend": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T16:26:19.923Z"
+ },
  "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T02:38:42.986Z"
- },
- "https://www.fightful.com/wrestling/zayda-steel-wants-to-have-more-in-ring-promos-in-ring-of-honor-if-she-becomes-roh-womens-television-champion": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T02:04:56.199Z"
  }
 }
