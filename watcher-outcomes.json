@@ -2,12 +2,7 @@
  "https://www.ringsidenews.com/independent-wrestling-promoters-unfazed-potential-wwe-backlash-aew-revolution-weekend": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-07T01:11:14.872Z"
- },
- "https://www.wrestlinginc.com/2337391/aew-revolution-2027-wwe-wrestlemania-dave-meltzer-assesses-decision-run-against": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T01:04:53.980Z"
+  "at": "2026-12-07T01:16:58.452Z"
  },
  "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -43,6 +38,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T01:12:37.106Z"
+ },
+ "https://www.wrestlinginc.com/2337391/aew-revolution-2027-wwe-wrestlemania-dave-meltzer-assesses-decision-run-against": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T01:04:53.980Z"
  },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
