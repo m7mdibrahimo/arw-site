@@ -6231,15 +6231,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان دبليو ايه باور 28.11.2026 مترجم",
-    "lastAttempt": 1796646015586,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796646895672,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261130230632-mlw-fusion-thanksgiving-28-11-2026": {
     "publishedAt": 1796073404033,
@@ -6520,7 +6517,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1796646055861,
+    "lastAttempt": 1796646899972,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6537,9 +6534,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ام ال دبليو فيوجن 05.12.2026 مترجم",
-    "lastAttempt": 1796645176023,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796646900980,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
