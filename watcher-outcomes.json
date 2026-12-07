@@ -1,78 +1,78 @@
 {
- "https://www.wrestlinginc.com/2336757/wwe-natalya-doesnt-believe-anyone-will-break-world-record-set": {
-  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
+ "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-12-07T11:44:01.549Z"
+  "at": "2026-12-07T12:21:10.508Z"
  },
  "https://www.fightful.com/wrestling/mjf-names-his-top-five-jewish-holiday-foods": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW ام جيه اف — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
   "retry": true,
-  "at": "2026-12-07T11:51:53.332Z"
+  "at": "2026-12-07T12:14:57.176Z"
  },
  "https://www.fightful.com/wrestling/aew-had-been-hopeful-will-ospreay-would-be-cleared-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:50:45.865Z"
+  "at": "2026-12-07T12:01:42.055Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-tv-spoilers-taped-on-12-5": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:50:45.656Z"
+  "at": "2026-12-07T12:01:41.941Z"
  },
  "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T11:50:45.514Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T12:01:41.855Z"
  },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T11:50:26.903Z"
+  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
+  "retry": false,
+  "at": "2026-12-07T11:59:13.064Z"
  },
  "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
-  "at": "2026-12-07T11:48:52.768Z"
+  "at": "2026-12-07T11:57:46.566Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:46:23.389Z"
+  "at": "2026-12-07T11:56:39.187Z"
  },
  "https://www.fightful.com/wrestling/two-matches-contract-signing-segment-set-for-12-7-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:46:23.292Z"
+  "at": "2026-12-07T11:56:39.127Z"
  },
  "https://www.fightful.com/wrestling/bruno-mars-attends-cmll-event": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-12-07T11:46:23.084Z"
+  "at": "2026-12-07T11:56:39.000Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-the-sleeper-is-very-effective-i-think-the-way-its-utilized-in-wrestling-makes-me-people-dump-on-it": {
-  "reason": "المراجعة رفضته: اسم المصدر اتمسح وسابله جملة مكسورة («تقارير صحفية» مكررة) — لازم تتكتب من غير الاسم",
-  "retry": true,
-  "at": "2026-12-07T11:44:00.254Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T11:55:54.513Z"
  },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:41:11.545Z"
+  "at": "2026-12-07T11:54:28.529Z"
  },
  "https://www.fightful.com/wrestling/la-knight-would-like-to-have-an-actual-run-as-a-tag-team-with-solo-sikoa": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:41:11.334Z"
+  "at": "2026-12-07T11:54:28.421Z"
  },
  "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:41:11.164Z"
+  "at": "2026-12-07T11:54:28.334Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-07T11:41:10.959Z"
+  "at": "2026-12-07T11:54:28.211Z"
  },
  "https://www.fightful.com/wrestling/la-knight-says-he-understands-the-thought-process-behind-wwe-unreal-feels-it-can-be-detrimental-to-recent-storylines": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1998,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-01T19:35:25.432Z"
- },
- "https://www.fightful.com/wrestling/izzi-dame-says-she-teared-up-watching-thea-hail-shave-her-head-on-nxt": {
-  "reason": "المراجعة رفضته: صيغة مثنى («كفاي/يداه/تبدآن») ممنوعة — اكتب «يدي» أو «بدأ العرق يتصبب من يدي»",
-  "retry": true,
-  "at": "2026-12-01T19:19:56.799Z"
  }
 }
