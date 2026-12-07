@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwes-reaction-aew-stadium-stampede-airing-during-2026-college-football-holiday-bowl": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T21:53:17.749Z"
+ },
  "https://www.ringsidenews.com/vince-russo-announces-jcw-return-nearly-three-months-walking-away": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-02T12:21:27.149Z"
- },
- "https://www.fightful.com/wrestling/triple-h-pranked-chris-jericho-by-making-him-believe-a-protein-bar-was-shit-that-got-on-him-during-a-match": {
-  "reason": "المراجعة رفضته: كلمة مقطوعة بعد «ال» + حرف واحد («أناركي في الأ» بدل «أناركي إن ذا أرينا») — اكتب الكلمة كاملة",
-  "retry": true,
-  "at": "2026-12-02T12:13:22.947Z"
  }
 }
