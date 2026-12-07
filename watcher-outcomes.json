@@ -1,13 +1,13 @@
 {
+ "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
+  "reason": "المراجعة رفضته: فعل مثنى («تنافسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-07T21:31:43.171Z"
+ },
  "https://www.ringsidenews.com/ddp-explains-how-wwes-undertaker-stalker-storyline-ended-his-wrestling-career": {
   "reason": "المراجعة رفضته: اسم دايموند دالاس بيج اتكتب «بايج» (دي بايج المصارعة) — الصح «بيج»",
   "retry": false,
   "at": "2026-12-07T21:29:07.240Z"
- },
- "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T21:28:36.822Z"
  },
  "https://www.fightful.com/wrestling/thunder-rosa-talks-aew-revolution-2027-says-she-wants-to-finally-wrestle-in-los-angeles-for-aew": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
