@@ -1,5 +1,25 @@
 [
   {
+    "id": 342774,
+    "link": "https://www.fightful.com/wrestling/kyle-fletcher-my-birthday-is-on-christmas-eve-i-am-basically-jesus/",
+    "date": "2026-12-07T12:10:19",
+    "date_gmt": "2026-12-07T17:10:19",
+    "title": {
+      "rendered": "Kyle Fletcher: My Birthday Is On Christmas Eve, I Am Basically Jesus"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/07110143/Screenshot-2026-12-07-160126.png"
+  },
+  {
+    "id": 327090,
+    "link": "https://www.fightful.com/wrestling/jonathan-gresham-the-homogenization-of-pro-wrestling-is-really-taking-over-everywhere/",
+    "date": "2026-12-07T12:00:00",
+    "date_gmt": "2026-12-07T17:00:00",
+    "title": {
+      "rendered": "Jonathan Gresham: The Homogenization Of Pro Wrestling Is Really Taking Over Everywhere"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2029/09/07153241/maxresdefault-37.jpg"
+  },
+  {
     "id": 342773,
     "link": "https://www.fightful.com/wrestling/aew-collision-11-26-draws-over-300000-viewers-on-thanksgiving-night/",
     "date": "2026-12-07T11:26:58",
@@ -278,25 +298,5 @@
       "rendered": "MJF Recalls Meeting John Cena For The First Time While Doing Extra Work For WWE, Cena Commenting On His Outfit"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/02/24150640/gbhfrq0xmaacbzv_1.jpg"
-  },
-  {
-    "id": 342663,
-    "link": "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class/",
-    "date": "2026-12-06T15:41:21",
-    "date_gmt": "2026-12-06T20:41:21",
-    "title": {
-      "rendered": "Kalisto Recalls Being Part Of The First WWE Performance Center Class"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/02/04203439/kalisto.jpg"
-  },
-  {
-    "id": 342660,
-    "link": "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-5/",
-    "date": "2026-12-06T15:35:04",
-    "date_gmt": "2026-12-06T20:35:04",
-    "title": {
-      "rendered": "WWE Holiday Live Tour Results (12/5)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04065310/HYq3lMFW8AAl-UT.png"
   }
 ]
