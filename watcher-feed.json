@@ -1,5 +1,35 @@
 [
   {
+    "id": 342722,
+    "link": "https://www.fightful.com/wrestling/john-cena-theres-never-been-a-better-time-to-be-a-performer/",
+    "date": "2026-12-06T22:17:31",
+    "date_gmt": "2026-12-07T03:17:31",
+    "title": {
+      "rendered": "John Cena: There’s Never Been A Better Time To Be A Performer"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/03123049/HWKPSqoXgAA2KVb.jpeg"
+  },
+  {
+    "id": 342720,
+    "link": "https://www.fightful.com/wrestling/mlw-fusion-results-12-5-opera-cup-winner-crowned/",
+    "date": "2026-12-06T22:11:55",
+    "date_gmt": "2026-12-07T03:11:55",
+    "title": {
+      "rendered": "MLW Fusion Results (12/5): Opera Cup Winner Crowned"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26.jpg"
+  },
+  {
+    "id": 342715,
+    "link": "https://www.fightful.com/wrestling/john-cena-names-shawn-michaels-as-one-of-his-favorite-tag-team-partners/",
+    "date": "2026-12-06T22:03:18",
+    "date_gmt": "2026-12-07T03:03:18",
+    "title": {
+      "rendered": "John Cena Names Shawn Michaels As One Of His Favorite Tag Team Partners"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/06220017/624336209_1820601652207342_6713941902676821871_n.jpg"
+  },
+  {
     "id": 342711,
     "link": "https://www.fightful.com/wrestling/john-cena-explains-what-inspired-him-to-pitch-john-cena-classic-to-the-creative/",
     "date": "2026-12-06T21:53:04",
@@ -268,35 +298,5 @@
       "rendered": "The Rock: Penta Is Doing An Amazing Job"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/30224654/maxresdefault-161.jpg"
-  },
-  {
-    "id": 342606,
-    "link": "https://www.fightful.com/wrestling/sheamus-says-his-mohawk-required-a-lot-of-maintenance/",
-    "date": "2026-12-06T10:22:53",
-    "date_gmt": "2026-12-06T15:22:53",
-    "title": {
-      "rendered": "Sheamus Says His Mohawk Required &#8216;A Lot Of Maintenance&#8217;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/06102258/maxresdefault-29.jpg"
-  },
-  {
-    "id": 342604,
-    "link": "https://www.fightful.com/wrestling/sheamus-meeting-fans-and-being-involved-with-the-fans-is-the-most-important-thing/",
-    "date": "2026-12-06T10:00:15",
-    "date_gmt": "2026-12-06T15:00:15",
-    "title": {
-      "rendered": "Sheamus: Meeting Fans And Being Involved With The Fans Is The Most Important Thing"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/02/04210124/wwe-sheamus3-e1726593659160.jpg"
-  },
-  {
-    "id": 342601,
-    "link": "https://www.fightful.com/wrestling/matt-jackson-says-the-young-bucks-were-babies-when-they-faced-the-motor-city-machine-guns-in-tna/",
-    "date": "2026-12-06T09:26:31",
-    "date_gmt": "2026-12-06T14:26:31",
-    "title": {
-      "rendered": "Matt Jackson Says The Young Bucks &#8216;Were Babies&#8217; When They Faced The Motor City Machine Guns In TNA"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/06092634/maxresdefault-28.jpg"
   }
 ]
