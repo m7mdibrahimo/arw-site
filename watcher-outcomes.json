@@ -14,21 +14,6 @@
   "retry": false,
   "at": "2026-12-07T18:52:54.394Z"
  },
- "https://www.fightful.com/wrestling/kyle-fletcher-i-do-want-to-get-my-neck-tattooed-at-some-point-i-think-thats-number-one-on-the-list-now": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T18:46:54.479Z"
- },
- "https://www.fightful.com/wrestling/jonathan-gresham-the-homogenization-of-pro-wrestling-is-really-taking-over-everywhere": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T18:45:39.347Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-11-26-draws-over-300000-viewers-on-thanksgiving-night": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T18:45:10.217Z"
- },
  "https://www.ringsidenews.com/mark-shapiro-defends-wwe-wrestlers-real-athletes-while-discussing-physical-risks": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Bronson Reed (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -38,16 +23,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T17:58:54.172Z"
- },
- "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T17:58:51.622Z"
- },
- "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T17:58:50.378Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-tv-spoilers-taped-on-12-5": {
   "reason": "مكرر مع خبر نزل قبل كده",
