@@ -1,8 +1,13 @@
 {
- "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («تنافسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («تدخلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+ "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
+  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
   "retry": true,
-  "at": "2026-12-07T19:38:05.079Z"
+  "at": "2026-12-07T19:49:26.194Z"
+ },
+ "https://www.wrestlinginc.com/2338402/aew-hangman-adam-page-continental-classic-working-injury-broken-nose": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Jay White (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-07T19:48:39.612Z"
  },
  "https://www.fightful.com/wrestling/wwe-wrestlepaloozas-first-hour-to-air-on-espn-and-espn-app": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -69,15 +74,15 @@
   "retry": true,
   "at": "2026-12-07T19:39:22.086Z"
  },
+ "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («تنافسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («تدخلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": true,
+  "at": "2026-12-07T19:38:05.079Z"
+ },
  "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-07T19:37:53.974Z"
- },
- "https://www.wrestlinginc.com/2338402/aew-hangman-adam-page-continental-classic-working-injury-broken-nose": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-07T19:12:37.884Z"
  },
  "https://www.ringsidenews.com/mvp-refuses-excuse-bill-watts-racism-despite-his-contributions-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T08:43:57.600Z"
- },
- "https://www.fightful.com/wrestling/jacob-henry-son-of-mark-henry-entering-transfer-portal-says-wrestling-is-his-future": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T08:42:55.543Z"
  }
 }
