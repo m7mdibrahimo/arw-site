@@ -1,13 +1,13 @@
 {
- "https://www.wrestlinginc.com/2338015/triller-tv-effectively-dead-gcw-statement-brett-lauderdale-fite-flipps": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+ "https://www.ringsidenews.com/rey-mysterio-set-final-madison-square-garden-match-ahead-wwe-retirement-tour": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-07T16:45:15.960Z"
+  "at": "2026-12-07T17:03:15.764Z"
  },
- "https://www.wrestlinginc.com/2338005/aews-tony-khan-roh-supercard-of-honor-will-run-in-la-alongside-revolution": {
-  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-07T16:43:26.496Z"
+ "https://www.ringsidenews.com/mark-shapiro-says-tko-will-pull-out-middle-east-events-if-conditions-become-unsafe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T16:57:03.013Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-11-26-draws-over-300000-viewers-on-thanksgiving-night": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -44,6 +44,11 @@
   "retry": true,
   "at": "2026-12-07T16:45:16.537Z"
  },
+ "https://www.wrestlinginc.com/2338015/triller-tv-effectively-dead-gcw-statement-brett-lauderdale-fite-flipps": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T16:45:15.960Z"
+ },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-legacy-rise-results-12-6-iron-man-match-headlines": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -58,6 +63,11 @@
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يمثلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
   "at": "2026-12-07T16:45:11.246Z"
+ },
+ "https://www.wrestlinginc.com/2338005/aews-tony-khan-roh-supercard-of-honor-will-run-in-la-alongside-revolution": {
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-07T16:43:26.496Z"
  },
  "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -88,11 +98,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-07T16:40:58.470Z"
- },
- "https://www.ringsidenews.com/gcw-boss-brett-lauderdale-mocks-claims-wwe-backlash-aew-revolution-weekend": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T16:26:19.923Z"
  },
  "https://www.ringsidenews.com/gcw-boss-brett-lauderdale-mocks-claims-wwe-backlash-aew-revolution-weekend": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1993,15 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-02T03:12:43.878Z"
- },
- "https://www.wrestlinginc.com/2333163/vanity-project-thrown-triple-threat-tlc-match-wwe-nxt-tag-titles": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T02:52:50.193Z"
- },
- "https://www.fightful.com/wrestling/triple-threat-tlc-match-for-nxt-tag-team-titles-made-official-for-nxt-tlc": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T02:40:28.236Z"
  }
 }
