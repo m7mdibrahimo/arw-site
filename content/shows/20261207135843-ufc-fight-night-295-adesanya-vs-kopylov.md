@@ -15,23 +15,24 @@ tags:
   - يو اف سي فايت نايت
 image: /content/images/j1kipeh3xtbohxa1.jpg
 servers:
-  - url: https://ok.ru/video/18457865357920
-  - url: https://vidmoly.me/v/ei2b3jkk41xj
-  - url: https://vidtube.one/u91hru5tza8n.html
-  - url: https://fembed.co/embed/AGrak-Aax_SYz
+  - url: https://ok.ru/video/18464511036000
+  - url: https://vidmoly.me/v/h8t2px5bp9h6
+  - url: https://vidtube.one/ch6vkr29o6ke.html
+  - url: https://fembed.co/embed/nNYp-DHU_EtuK
 downloads_medium: |-
-  https://1fichier.com/?jqps6e3qkxvh4fkt89am
-  https://gofile.io/d/w5gnllV7
-  https://buzzheavier.com/5tk5c1rmjmow
-  https://vikingfile.com/f/ISTH8lOAit
-  https://dailyuploads.net/fezpr9q6hktd
-  https://send.now/y0gig3xbwfah
-  https://megaup.net/13f7a390b5e2af036e349e1a1e771c89/UFC.Fight.Night.295.Adesanya.vs.Kopylov_720p.mp4
-  https://vidtube.one/u91hru5tza8n.html
-  https://pixeldrain.com/u/3apNjAHh
-  https://vidmoly.me/v/ei2b3jkk41xj
-  https://koramaup.com/j1g1
-  https://1cloudfile.com/2SNx4
+  https://1fichier.com/?h1bppp8ltlxzvknqzqv6
+  https://gofile.io/d/dX0OAHVs
+  https://buzzheavier.com/mlsuxp7tyz0f
+  https://vikingfile.com/f/QzjnAOoUnl
+  https://dailyuploads.net/whrjntt43wul
+  https://send.now/v2edtd4on90f
+  https://megaup.net/bf74b9234ed0086a2cc9d31bfbcf6dd0/UFC.Fight.Night.295.Adesanya.vs.Kopylov_720p.mp4
+  https://vidtube.one/ch6vkr29o6ke.html
+  https://pixeldrain.com/u/a1tFYG4R
+  https://vidmoly.me/v/h8t2px5bp9h6
+  https://koramaup.com/ndrR
+  https://1cloudfile.com/3yL81
 layout: post-layout.njk
 created_at: 2026-12-07T11:58:44.557Z
+edited_at: 2026-12-07T21:41:27.272Z
 ---
