@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-planning-more-special-events-similar-john-cena-classic": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-07T17:09:47.164Z"
+ },
  "https://www.ringsidenews.com/rey-mysterio-set-final-madison-square-garden-match-ahead-wwe-retirement-tour": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T04:05:55.151Z"
- },
- "https://www.fightful.com/wrestling/shawn-michaels-admits-he-still-struggles-with-insecurity-in-the-creative-room-im-always-on-a-constant-journey": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-02T03:12:43.878Z"
  }
 }
