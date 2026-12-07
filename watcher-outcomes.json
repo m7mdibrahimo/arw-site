@@ -1,73 +1,78 @@
 {
- "https://www.ringsidenews.com/independent-wrestling-promoters-unfazed-potential-wwe-backlash-aew-revolution-weekend": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T01:53:13.053Z"
+ "https://www.fightful.com/wrestling/lucha-libre-aaa-tv-spoilers-taped-on-12-5": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T01:59:18.680Z"
  },
  "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-07T01:53:50.606Z"
+  "at": "2026-12-07T01:59:18.588Z"
  },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T01:51:57.513Z"
+  "at": "2026-12-07T01:58:40.078Z"
  },
  "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
-  "at": "2026-12-07T01:51:40.952Z"
+  "at": "2026-12-07T01:58:18.572Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T01:50:29.175Z"
+  "at": "2026-12-07T01:57:26.763Z"
  },
  "https://www.fightful.com/wrestling/two-matches-contract-signing-segment-set-for-12-7-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T01:50:29.096Z"
+  "at": "2026-12-07T01:57:26.704Z"
  },
  "https://www.fightful.com/wrestling/bruno-mars-attends-cmll-event": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T01:50:28.926Z"
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
+  "retry": false,
+  "at": "2026-12-07T01:57:26.582Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-the-sleeper-is-very-effective-i-think-the-way-its-utilized-in-wrestling-makes-me-people-dump-on-it": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T01:50:03.954Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T01:57:13.356Z"
  },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T01:49:18.000Z"
+  "at": "2026-12-07T01:56:42.402Z"
  },
  "https://www.fightful.com/wrestling/la-knight-would-like-to-have-an-actual-run-as-a-tag-team-with-solo-sikoa": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T01:49:17.844Z"
+  "at": "2026-12-07T01:56:42.283Z"
  },
  "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T01:49:17.724Z"
+  "at": "2026-12-07T01:56:42.193Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-07T01:49:17.563Z"
+  "at": "2026-12-07T01:56:42.075Z"
  },
  "https://www.fightful.com/wrestling/la-knight-says-he-understands-the-thought-process-behind-wwe-unreal-feels-it-can-be-detrimental-to-recent-storylines": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T01:49:17.453Z"
+  "at": "2026-12-07T01:56:41.990Z"
  },
  "https://www.fightful.com/wrestling/the-rock-penta-is-doing-an-amazing-job": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T01:49:17.330Z"
+  "at": "2026-12-07T01:56:41.898Z"
+ },
+ "https://www.ringsidenews.com/independent-wrestling-promoters-unfazed-potential-wwe-backlash-aew-revolution-weekend": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T01:53:13.053Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
