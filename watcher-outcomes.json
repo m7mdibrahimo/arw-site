@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mark-shapiro-names-oba-femi-others-key-companys-future": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bronson Reed (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-07T17:17:07.906Z"
+ },
  "https://www.ringsidenews.com/wwe-planning-more-special-events-similar-john-cena-classic": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T04:10:59.660Z"
- },
- "https://www.fightful.com/wrestling/jacob-henry-son-of-mark-henry-entering-transfer-portal-says-wrestling-is-her-future": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T04:05:55.151Z"
  }
 }
