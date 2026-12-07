@@ -6217,15 +6217,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة) 29.11.2026 مترجم",
-    "lastAttempt": 1796644219318,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796645097884,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261130224554-nwa-powerrr-28-11-2026": {
     "publishedAt": 1796072670214,
@@ -6507,6 +6504,38 @@
     "instagram_story": true,
     "title": "عرض كوليجن 05.12.2026 مترجم",
     "lastAttempt": 1796567482419,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261207135021-lucha-libre-aaa-05-12-2026": {
+    "publishedAt": 1796645123879,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
+    "lastAttempt": 1796645137930,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261207135206-mlw-fusion-05-12-2026": {
+    "publishedAt": 1796645163083,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ام ال دبليو فيوجن 05.12.2026 مترجم",
+    "lastAttempt": 1796645176023,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
