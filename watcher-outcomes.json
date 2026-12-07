@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/dustin-rhodes-terri-runnels-3-year-old-grandson-fatally-shot-inside-florida-home": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T23:23:59.706Z"
+ },
+ "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-07T23:23:01.518Z"
+ },
  "https://www.fightful.com/wrestling/izzy-moreno-putting-career-on-the-line-against-kylie-rae": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -103,11 +113,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T22:59:56.810Z"
- },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T22:55:50.343Z"
  },
  "https://www.fightful.com/wrestling/ulka-sasaki-returns-to-noah-from-us-excursion-with-nxt": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
   "at": "2026-12-02T13:29:39.515Z"
- },
- "https://www.ringsidenews.com/batista-says-donald-trump-wannabe-dictator-who-wants-look-tough": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T13:14:23.875Z"
  }
 }
