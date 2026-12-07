@@ -6260,15 +6260,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض بروجريس شابتر 200 فينديتا 4 29.11.2026 مترجم",
-    "lastAttempt": 1796649498618,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796650321139,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261201130952-wwe-raw-30-11-2026": {
     "publishedAt": 1796125002752,
@@ -6532,7 +6529,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ام ال دبليو فيوجن 05.12.2026 مترجم",
-    "lastAttempt": 1796649543121,
+    "lastAttempt": 1796650325595,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6549,9 +6546,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة العاشرة) 05.12.2026 مترجم",
-    "lastAttempt": 1796646092298,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796650326788,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
