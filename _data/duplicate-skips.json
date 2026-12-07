@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/aew-dynamite-results-highlights-key-moments-november-18-2026/": {
-    "matchedFile": "20261119063659-ملخص-الليلة-الأولى-من-بطولة-aew-continental-classic-لعام-2026.md",
-    "reason": "الخبر الجديد يغطي نفس نتائج نزالات عرض AEW Dynamite بتاريخ 18 نوفمبر 2026 التي تم نشرها بالفعل في الخبر رقم 0.",
-    "at": "2026-11-19T04:13:22.310Z"
-  },
   "https://www.wrestlinginc.com/2321437/aew-dynamite-november-18-2026-3-things-hated-loved-opinion-review/": {
     "matchedFile": "20261119063659-ملخص-الليلة-الأولى-من-بطولة-aew-continental-classic-لعام-2026.md",
     "reason": "الخبر الجديد يغطي نفس أحداث الليلة الأولى من بطولة AEW Continental Classic التي أقيمت في عرض 18 نوفمبر 2026 وتم تغطيتها مسبقاً في الخبر رقم 2.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261207152426-تحديد-موعد-نزال-stadium-stampede-الخاص-باتحاد-aew-في-مباراة-holiday-bowl-لكرة-القدم-الأمريكية-عام-2026.md",
     "reason": "الخبر الجديد يعالج نفس الحدث المتعلق بنزال Stadium Stampede الخاص باتحاد AEW في مباراة Holiday Bowl، والتفاصيل المضافة مثل البث على شبكة CW وتداخلها مع WWE NXT تعتبر تفاصيل إضافية لنفس الحدث وليست تطوراً جديداً مستقلاً بذاته.",
     "at": "2026-12-07T20:51:29.496Z"
+  },
+  "https://www.ringsidenews.com/spoiler-unadvertised-match-revealed-december-7-wwe-raw/": {
+    "matchedFile": "20261207233535-تقارير-سيث-رولينز-يفتتح-عرض-wwe-raw-الليلة.md",
+    "reason": "الخبر الجديد يغطي نفس العرض (WWE RAW في توليدو) ويضيف تفصيلة صغيرة (نزال إضافي) ضمن قائمة نزالات العرض التي تم ذكر معظمها بالفعل في الخبر المنشور، وهو ما يندرج تحت بند تفصيلة صغيرة زيادة على نفس الإعلان.",
+    "at": "2026-12-07T21:10:52.412Z"
   }
 }
