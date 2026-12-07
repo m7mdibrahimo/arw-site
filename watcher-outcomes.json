@@ -1,8 +1,13 @@
 {
- "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.ringsidenews.com/mark-shapiro-defends-wwe-wrestlers-real-athletes-while-discussing-physical-risks": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bronson Reed (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
-  "at": "2026-12-07T18:08:52.336Z"
+  "at": "2026-12-07T18:33:09.694Z"
+ },
+ "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
+  "reason": "المراجعة رفضته: فعل مثنى («تنافسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-07T18:31:20.727Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-do-want-to-get-my-neck-tattooed-at-some-point-i-think-thats-number-one-on-the-list-now": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
