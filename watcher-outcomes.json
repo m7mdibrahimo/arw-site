@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-savage-response-man-who-says-she-isnt-thick-enough": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T14:26:02.980Z"
+ },
  "https://www.ringsidenews.com/la-knight-admits-he-gets-weird-dms-social-media": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-01T22:13:57.239Z"
- },
- "https://www.fightful.com/wrestling/asuka-thinks-iyo-sky-is-thriving-but-wants-to-see-a-more-edgy-side": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T22:12:53.430Z"
  }
 }
