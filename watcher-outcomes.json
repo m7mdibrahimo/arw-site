@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/indie-wrestler-cha-cha-charlie-accused-harassing-female-fan-repeated-sexual-remarks": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T12:29:20.032Z"
+ },
  "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-01T20:11:09.118Z"
- },
- "https://www.ringsidenews.com/shawn-michaels-shuts-down-claims-he-wrestled-while-high-during-wwe-career": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T19:35:25.432Z"
  }
 }
