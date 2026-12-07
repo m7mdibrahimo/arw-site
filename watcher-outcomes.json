@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/several-tna-stars-receive-new-contracts-amid-looming-free-agency": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T14:49:47.089Z"
+ },
  "https://www.wrestlinginc.com/2337729/rey-mysterio-wwe-retirement-final-opponent-dominik-aaa": {
   "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، معلومة في الخبر غير موجودة في المصدر: مرشح بارز / candidate",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T00:37:34.525Z"
- },
- "https://www.fightful.com/wrestling/stardom-results-11-29-26-momo-watanabe-saya-kamitani-win-2026-goddesses-of-stardom-tag-league": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-01T23:59:31.755Z"
  }
 }
