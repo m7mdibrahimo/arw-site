@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/independent-wrestling-promoters-unfazed-potential-wwe-backlash-aew-revolution-weekend": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T02:11:20.863Z"
+ },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-tv-spoilers-taped-on-12-5": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -68,11 +73,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-07T02:01:57.895Z"
- },
- "https://www.ringsidenews.com/independent-wrestling-promoters-unfazed-potential-wwe-backlash-aew-revolution-weekend": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T01:53:13.053Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
