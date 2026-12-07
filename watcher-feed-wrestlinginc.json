@@ -1,5 +1,15 @@
 [
   {
+    "id": 4676781450,
+    "link": "https://www.wrestlinginc.com/2337739/wwe-raw-december-7-2026-results/",
+    "date": "Mon, 07 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-07T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE Raw Results 12/7/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-results-12726-w-live-updates/l-intro-1796653630.jpg"
+  },
+  {
     "id": 1642044114,
     "link": "https://www.wrestlinginc.com/2338635/wwe-nxt-grayson-waller-bronson-reed-tribute-backstage-details/",
     "date": "Mon, 07 Dec 2026 20:59:34 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW's Tommaso Ciampa Provides Update After C2-Ending Injury"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-tommaso-ciampa-provides-update-after-c2-ending-injury/l-intro-1796593300.jpg"
-  },
-  {
-    "id": 1598493298,
-    "link": "https://www.wrestlinginc.com/2334900/aew-wwe-kofi-austin-creed-new-day-desire-break-stereotypes/",
-    "date": "Sun, 06 Dec 2026 21:00:00 +0000",
-    "date_gmt": "2026-12-06T21:00:00.000Z",
-    "title": {
-      "rendered": "AEW's Kofi & Austin Creed Recall Desire To Break Stereotypes With New Day In WWE"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-kofi-austin-creed-recall-desire-to-break-stereotypes-with-new-day-in-wwe/l-intro-1796313937.jpg"
   }
 ]
