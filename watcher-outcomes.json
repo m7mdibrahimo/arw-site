@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T20:50:48.743Z"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-6": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -83,11 +88,6 @@
   "reason": "المراجعة رفضته: فعل مثنى («سيقدمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
   "at": "2026-12-07T20:27:59.001Z"
- },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Deonna Purrazzo",
-  "retry": true,
-  "at": "2026-12-07T20:27:32.273Z"
  },
  "https://www.wrestlinginc.com/2338402/aew-hangman-adam-page-continental-classic-working-injury-broken-nose": {
   "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW آدم بيدج — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
