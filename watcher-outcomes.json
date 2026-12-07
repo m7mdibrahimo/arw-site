@@ -1,13 +1,8 @@
 {
- "https://www.ringsidenews.com/kayla-braxton-savage-response-man-who-says-she-isnt-thick-enough": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T14:26:02.980Z"
- },
- "https://www.ringsidenews.com/la-knight-admits-he-gets-weird-dms-social-media": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+ "https://www.wrestlinginc.com/2337729/rey-mysterio-wwe-retirement-final-opponent-dominik-aaa": {
+  "reason": "المراجعة رفضته: معلومة في الخبر غير موجودة في المصدر: مرشح بارز / candidate",
   "retry": true,
-  "at": "2026-12-07T14:29:51.653Z"
+  "at": "2026-12-07T14:39:41.799Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-needs-a-one-on-one-match-with-rey-mysterio-before-he-retires": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -93,6 +88,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T14:29:34.805Z"
+ },
+ "https://www.ringsidenews.com/kayla-braxton-savage-response-man-who-says-she-isnt-thick-enough": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T14:26:02.980Z"
  },
  "https://www.ringsidenews.com/la-knight-admits-he-gets-weird-dms-social-media": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -1998,15 +1998,5 @@
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
   "at": "2026-12-01T23:59:31.755Z"
- },
- "https://www.wrestlinginc.com/2333065/wwe-raw-viewership-ratings-report-november-23-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-11-23)",
-  "retry": false,
-  "at": "2026-12-01T23:00:50.566Z"
- },
- "https://www.fightful.com/wrestling/asuka-shares-thoughts-on-current-wwe-product-wonders-if-its-becoming-harder-to-become-true-star": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-01T22:13:57.239Z"
  }
 }
