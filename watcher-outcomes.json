@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2338005/aews-tony-khan-roh-supercard-of-honor-will-run-in-la-alongside-revolution": {
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-07T17:41:19.611Z"
+ },
  "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تنافسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («تشكلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
@@ -33,11 +38,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T16:45:15.960Z"
- },
- "https://www.wrestlinginc.com/2338005/aews-tony-khan-roh-supercard-of-honor-will-run-in-la-alongside-revolution": {
-  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-07T16:43:26.496Z"
  },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
