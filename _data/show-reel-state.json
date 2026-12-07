@@ -6296,7 +6296,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 01.12.2026 مترجم",
-    "lastAttempt": 1796659007219,
+    "lastAttempt": 1796659853253,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6558,15 +6558,11 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الحادية عشر) 06.12.2026 مترجم",
-    "lastAttempt": 1796659011609,
-    "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
-    },
-    "processing": [
-      "instagram_story"
-    ],
+    "lastAttempt": 1796659870535,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6577,7 +6573,7 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض يو اف سي فايت نايت 05.12.2026 مترجم",
-    "lastAttempt": 1796659012778,
+    "lastAttempt": 1796659872107,
     "errors": {
       "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
