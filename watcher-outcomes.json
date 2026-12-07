@@ -84,6 +84,11 @@
   "retry": false,
   "at": "2026-12-07T16:26:19.923Z"
  },
+ "https://www.ringsidenews.com/gcw-boss-brett-lauderdale-mocks-claims-wwe-backlash-aew-revolution-weekend": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T16:26:19.923Z"
+ },
  "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
