@@ -1,83 +1,83 @@
 {
- "https://www.ringsidenews.com/bruno-mars-spotted-cmll-wrestling-event-mexico-city": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T23:57:56.213Z"
- },
  "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-07T00:05:04.216Z"
+  "at": "2026-12-07T00:09:14.076Z"
  },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T00:03:49.484Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T00:08:55.318Z"
  },
  "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-07T00:02:50.660Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T00:07:59.761Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:02:40.149Z"
+  "at": "2026-12-07T00:07:27.840Z"
  },
  "https://www.fightful.com/wrestling/two-matches-contract-signing-segment-set-for-12-7-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:02:40.060Z"
+  "at": "2026-12-07T00:07:27.778Z"
  },
  "https://www.fightful.com/wrestling/bruno-mars-attends-cmll-event": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-12-07T00:02:39.875Z"
+  "at": "2026-12-07T00:07:27.655Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-the-sleeper-is-very-effective-i-think-the-way-its-utilized-in-wrestling-makes-me-people-dump-on-it": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تحظيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-07T00:02:20.202Z"
+  "at": "2026-12-07T00:07:11.851Z"
  },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:00:37.885Z"
+  "at": "2026-12-07T00:06:55.078Z"
  },
  "https://www.fightful.com/wrestling/la-knight-would-like-to-have-an-actual-run-as-a-tag-team-with-solo-sikoa": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:00:37.705Z"
+  "at": "2026-12-07T00:06:54.956Z"
  },
  "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:00:37.566Z"
+  "at": "2026-12-07T00:06:54.862Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-07T00:00:37.373Z"
+  "at": "2026-12-07T00:06:54.741Z"
  },
  "https://www.fightful.com/wrestling/la-knight-says-he-understands-the-thought-process-behind-wwe-unreal-feels-it-can-be-detrimental-to-recent-storylines": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:00:37.234Z"
+  "at": "2026-12-07T00:06:54.657Z"
  },
  "https://www.fightful.com/wrestling/the-rock-penta-is-doing-an-amazing-job": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:00:37.096Z"
+  "at": "2026-12-07T00:06:54.563Z"
  },
  "https://www.fightful.com/wrestling/aaa-mega-championship-rematch-added-to-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:00:36.709Z"
+  "at": "2026-12-07T00:06:54.302Z"
  },
  "https://www.fightful.com/wrestling/decibel-secures-spot-in-fatal-4-way-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T00:00:36.562Z"
+  "at": "2026-12-07T00:06:54.206Z"
+ },
+ "https://www.ringsidenews.com/bruno-mars-spotted-cmll-wrestling-event-mexico-city": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-06T23:57:56.213Z"
  },
  "https://www.ringsidenews.com/mjf-reveals-accidental-inspiration-behind-his-famous-catchphrase": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
