@@ -1,23 +1,18 @@
 {
+ "https://www.wrestlinginc.com/2337729/rey-mysterio-wwe-retirement-final-opponent-dominik-aaa": {
+  "reason": "المراجعة رفضته: معلومة في الخبر غير موجودة في المصدر: مرشح بارز / candidate",
+  "retry": true,
+  "at": "2026-12-07T15:02:46.172Z"
+ },
  "https://www.ringsidenews.com/several-tna-stars-receive-new-contracts-amid-looming-free-agency": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-07T14:49:47.089Z"
  },
- "https://www.wrestlinginc.com/2337729/rey-mysterio-wwe-retirement-final-opponent-dominik-aaa": {
-  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، معلومة في الخبر غير موجودة في المصدر: مرشح بارز / candidate",
-  "retry": true,
-  "at": "2026-12-07T14:44:23.725Z"
- },
  "https://www.fightful.com/wrestling/jevon-evans-needs-a-one-on-one-match-with-rey-mysterio-before-he-retires": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T14:29:50.725Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-savage-response-man-who-says-she-isnt-thick-enough": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T14:26:02.980Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-savage-response-man-who-says-she-isnt-thick-enough": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
