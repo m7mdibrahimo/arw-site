@@ -1,5 +1,15 @@
 [
   {
+    "id": 1305598718,
+    "link": "https://www.wrestlinginc.com/2338760/wwe-new-performance-center-rookie-class-second-generation-tatanka/",
+    "date": "Mon, 07 Dec 2026 22:10:43 +0000",
+    "date_gmt": "2026-12-07T22:10:43.000Z",
+    "title": {
+      "rendered": "WWE Announces New Performance Center Rookie Class, Including Second Generation Talent"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-announces-new-performance-center-rookie-class-including-second-generation-talent/l-intro-1796681334.jpg"
+  },
+  {
     "id": 4676781450,
     "link": "https://www.wrestlinginc.com/2337739/wwe-raw-december-7-2026-results/",
     "date": "Mon, 07 Dec 2026 22:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Sherilyn Guerrero Shares Thoughts On In-Ring Debut"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/sherilyn-guerrero-shares-thoughts-on-in-ring-debut/l-intro-1796394192.jpg"
-  },
-  {
-    "id": 1715803508,
-    "link": "https://www.wrestlinginc.com/2337378/aew-tommaso-ciampa-provides-update-c2-ending-injury/",
-    "date": "Sun, 06 Dec 2026 21:43:39 +0000",
-    "date_gmt": "2026-12-06T21:43:39.000Z",
-    "title": {
-      "rendered": "AEW's Tommaso Ciampa Provides Update After C2-Ending Injury"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-tommaso-ciampa-provides-update-after-c2-ending-injury/l-intro-1796593300.jpg"
   }
 ]
