@@ -1,5 +1,35 @@
 [
   {
+    "id": 3243014814,
+    "link": "https://www.wrestlinginc.com/2338185/wwe-maxxine-dupri-forbes-2027-30-under-30/",
+    "date": "Mon, 07 Dec 2026 17:52:38 +0000",
+    "date_gmt": "2026-12-07T17:52:38.000Z",
+    "title": {
+      "rendered": "WWE's Maxxine Dupri Makes Forbes' 2027 30 Under 30 List"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-maxxine-dupri-makes-forbes-2027-30-under-30-list/l-intro-1796665642.jpg"
+  },
+  {
+    "id": 1427593616,
+    "link": "https://www.wrestlinginc.com/2338184/aew-onion-holiday-bowl-stadium-stampede/",
+    "date": "Mon, 07 Dec 2026 17:52:37 +0000",
+    "date_gmt": "2026-12-07T17:52:37.000Z",
+    "title": {
+      "rendered": "AEW To Bring Stadium Stampede Match To Onion Holiday Bowl"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-to-bring-stadium-stampede-match-to-onion-holiday-bowl/l-intro-1796665548.jpg"
+  },
+  {
+    "id": 3829414455,
+    "link": "https://www.wrestlinginc.com/2338156/gcw-brett-lauderdale-aew-revolution-2027-sofi-stadium/",
+    "date": "Mon, 07 Dec 2026 17:38:56 +0000",
+    "date_gmt": "2026-12-07T17:38:56.000Z",
+    "title": {
+      "rendered": "GCW Promoter Predicts Massive Turnout For AEW Revolution 2027 At SoFi Stadium"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/gcw-promoter-predicts-massive-turnout-for-aew-revolution-2027-at-sofi-stadium/l-intro-1796664984.jpg"
+  },
+  {
     "id": 5096082792,
     "link": "https://www.wrestlinginc.com/2338149/tko-wwe-mark-shapiro-jermaine-haley-bronson-reed-sends-email-saudi-arabia-trip-no-mention/",
     "date": "Mon, 07 Dec 2026 17:36:28 +0000",
@@ -168,35 +198,5 @@
       "rendered": "Former WWE & TNA Star Launches GoFundMe To Support Family Of The Late Bronson Reed"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-tna-star-launches-gofundme-to-support-family-of-the-late-bronson-reed/l-intro-1796584058.jpg"
-  },
-  {
-    "id": 2983590322,
-    "link": "https://www.wrestlinginc.com/2337334/mercedes-mone-retains-aew-womens-title-collision/",
-    "date": "Sun, 06 Dec 2026 18:31:56 +0000",
-    "date_gmt": "2026-12-06T18:31:56.000Z",
-    "title": {
-      "rendered": "Mercedes Mone Retains AEW Women's Title On Collision"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/mercedes-mone-retains-aew-womens-title-on-collision/l-intro-1796581808.jpg"
-  },
-  {
-    "id": 1584199897,
-    "link": "https://www.wrestlinginc.com/2334000/wwe-batista-deacon-looks-back-original-character-lost/",
-    "date": "Sun, 06 Dec 2026 18:30:00 +0000",
-    "date_gmt": "2026-12-06T18:30:00.000Z",
-    "title": {
-      "rendered": "WWE HOFer Batista Looks Back At Original Deacon Character: 'I Was Kind Of Lost'"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-hofer-batista-looks-back-at-original-deacon-character-i-was-kind-of-lost/l-intro-1796239924.jpg"
-  },
-  {
-    "id": 1556612599,
-    "link": "https://www.wrestlinginc.com/2333162/wwe-cm-punk-talks-offering-guidance-younger-stars/",
-    "date": "Sun, 06 Dec 2026 18:00:00 +0000",
-    "date_gmt": "2026-12-06T18:00:00.000Z",
-    "title": {
-      "rendered": "CM Punk Talks Offering Guidance To Younger WWE Stars"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/cm-punk-talks-offering-guidance-to-younger-wwe-stars/l-intro-1796177955.jpg"
   }
 ]
