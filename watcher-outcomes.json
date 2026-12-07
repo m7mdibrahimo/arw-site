@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/vince-russo-announces-jcw-return-nearly-three-months-walking-away": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T21:43:09.746Z"
+ },
  "https://www.fightful.com/wrestling/thunder-rosa-on-persephone-her-youth-hunger-talent-and-natural-charisma-allow-her-to-flourish-the-way-that-she-does": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: كلمة مقطوعة بعد «ال» + حرف واحد («أناركي في الأ» بدل «أناركي إن ذا أرينا») — اكتب الكلمة كاملة",
   "retry": true,
   "at": "2026-12-02T12:13:22.947Z"
- },
- "https://www.fightful.com/wrestling/talent-communicated-to-wwe-that-bronson-reed-family-should-be-taken-care-of": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-02T12:10:05.882Z"
  }
 }
