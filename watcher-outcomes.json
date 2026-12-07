@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T22:49:45.650Z"
+ },
  "https://www.fightful.com/wrestling/gunther-comments-on-possibly-retiring-the-rock-or-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -88,11 +93,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-07T22:39:03.285Z"
- },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T22:29:25.341Z"
  },
  "https://www.fightful.com/wrestling/ulka-sasaki-returns-to-noah-from-us-excursion-with-nxt": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
