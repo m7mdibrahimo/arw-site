@@ -6231,9 +6231,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان دبليو ايه باور 28.11.2026 مترجم",
-    "lastAttempt": 1796088197172,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796646015586,
+    "errors": {
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6513,16 +6517,14 @@
     "publishedAt": 1796645123879,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1796645137930,
+    "lastAttempt": 1796646055861,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
     "reviewPlatforms": [],
@@ -6536,6 +6538,45 @@
     "instagram_story": false,
     "title": "عرض ام ال دبليو فيوجن 05.12.2026 مترجم",
     "lastAttempt": 1796645176023,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261207135546-njpw-world-tag-league-night-10-05-12-2026": {
+    "publishedAt": 1796646082305,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة العاشرة) 05.12.2026 مترجم",
+    "lastAttempt": 1796646092298,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261207135556-njpw-world-tag-league-night-11-06-12-2026": {
+    "publishedAt": 1796646118910,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الحادية عشر) 06.12.2026 مترجم",
+    "lastAttempt": 1796646130488,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261207135843-ufc-fight-night-295-adesanya-vs-kopylov": {
+    "publishedAt": 1796646157697,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض يو اف سي فايت نايت 05.12.2026 مترجم",
+    "lastAttempt": 1796646168351,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
