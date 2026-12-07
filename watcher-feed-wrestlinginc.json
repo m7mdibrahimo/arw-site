@@ -1,5 +1,15 @@
 [
   {
+    "id": 1230241526,
+    "link": "https://www.wrestlinginc.com/2336757/wwe-natalya-doesnt-believe-anyone-will-break-world-record-set/",
+    "date": "Mon, 07 Dec 2026 04:59:00 +0000",
+    "date_gmt": "2026-12-07T04:59:00.000Z",
+    "title": {
+      "rendered": "WWE's Natalya Doesn't Believe Anyone Will Break World Record She Set"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-natalya-doesnt-believe-anyone-will-break-world-record-she-set/l-intro-1796417755.jpg"
+  },
+  {
     "id": 2805876471,
     "link": "https://www.wrestlinginc.com/2337397/aew-all-in-2027-dave-meltzer-speculates-venue-rogers-centre-toronto-ontario-canada/",
     "date": "Mon, 07 Dec 2026 01:22:55 +0000",
@@ -7,7 +17,7 @@
     "title": {
       "rendered": "Dave Meltzer Speculates On Venue For AEW All In 2027"
     },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-speculates-on-venue-for-aew-all-in-2027/l-intro-1796606407.jpg"
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-speculates-on-venue-for-aew-all-in-2027/l-intro-1796649701.jpg"
   },
   {
     "id": 3699139967,
@@ -17,7 +27,7 @@
     "title": {
       "rendered": "Dave Meltzer Assesses Decision To Run AEW Revolution Against WWE WrestleMania"
     },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-assesses-decision-to-run-aew-revolution-against-wwe-wrestlemania/l-intro-1796604362.jpg"
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-assesses-decision-to-run-aew-revolution-against-wwe-wrestlemania/l-intro-1796649326.jpg"
   },
   {
     "id": 3030673061,
@@ -188,15 +198,5 @@
       "rendered": "Tommaso Ciampa Injured, Out Of AEW Continental Classic"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/tommaso-ciampa-injured-out-of-aew-continental-classic/l-intro-1796572111.jpg"
-  },
-  {
-    "id": 2610699791,
-    "link": "https://www.wrestlinginc.com/2336135/wwe-jade-cargill-identifies-one-thing-wont-do-tacks/",
-    "date": "Sun, 06 Dec 2026 15:30:00 +0000",
-    "date_gmt": "2026-12-06T15:30:00.000Z",
-    "title": {
-      "rendered": "Jade Cargill Identifies The One Thing She Won't Do In WWE"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/jade-cargill-identifies-the-one-thing-she-wont-do-in-wwe/l-intro-1796401429.jpg"
   }
 ]
