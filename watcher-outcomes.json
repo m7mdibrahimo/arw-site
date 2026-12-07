@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T18:08:52.336Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-do-want-to-get-my-neck-tattooed-at-some-point-i-think-thats-number-one-on-the-list-now": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -83,16 +88,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-07T17:46:03.139Z"
- },
- "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تنافسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
-  "retry": true,
-  "at": "2026-12-07T18:01:37.588Z"
- },
- "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
-  "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": true,
-  "at": "2026-12-07T17:59:35.345Z"
  },
  "https://www.ringsidenews.com/mark-shapiro-names-oba-femi-others-key-companys-future": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Bronson Reed (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
