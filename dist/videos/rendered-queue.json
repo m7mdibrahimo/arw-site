@@ -25212,16 +25212,16 @@
     "renderedAt": 1796645388944
   },
   {
-    "videoUrl": "/videos/reel-20261207135843-ufc-fight-night-295-adesanya-v.mp4",
-    "filename": "reel-20261207135843-ufc-fight-night-295-adesanya-v.mp4",
-    "title": "عرض يو اف سي فايت نايت 05.12.2026 مترجم",
-    "secondaryTitle": "UFC Fight Night 295: Adesanya vs. Kopylov",
-    "description": "عرض يو اف سي فايت نايت مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261207135843-ufc-fight-night-295-adesanya-v",
+    "videoUrl": "/videos/reel-20261207234304-cmll-viernes-espectacular-04-1.mp4",
+    "filename": "reel-20261207234304-cmll-viernes-espectacular-04-1.mp4",
+    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 04.12.2026 مترجم",
+    "secondaryTitle": "CMLL Viernes Espectacular 04.12.2026",
+    "description": "عرض سي ام ال ال فيرنس اسبكتكيولار مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261207234304-cmll-viernes-espectacular-04-1",
     "kind": "show",
-    "slug": "20261207135843-ufc-fight-night-295-adesanya-v",
-    "image": "/content/images/j1kipeh3xtbohxa1.jpg",
-    "renderedAt": 1796679912780
+    "slug": "20261207234304-cmll-viernes-espectacular-04-1",
+    "image": "/content/images/w6benj3iidzhsc8h.jpg",
+    "renderedAt": 1796680452785
   },
   {
     "videoUrl": "/videos/reel-20261025192311-aaa-heroes-inmortales-week-24-.mp4",
@@ -25233,7 +25233,7 @@
     "kind": "show",
     "slug": "20261025192311-aaa-heroes-inmortales-week-24-",
     "image": "/content/images/73t7dmxfarjg13yl.jpg",
-    "renderedAt": 1796679984683
+    "renderedAt": 1796680554664
   },
   {
     "videoUrl": "/videos/reel-20261201130952-wwe-raw-30-11-2026.mp4",
@@ -25245,7 +25245,7 @@
     "kind": "show",
     "slug": "20261201130952-wwe-raw-30-11-2026",
     "image": "/content/images/aeigxotd20pj0jiw.jpg",
-    "renderedAt": 1796680055650
+    "renderedAt": 1796680657143
   },
   {
     "videoUrl": "/videos/reel-20261204141022-njpw-world-tag-league-night-8-.mp4",
@@ -25257,6 +25257,6 @@
     "kind": "show",
     "slug": "20261204141022-njpw-world-tag-league-night-8-",
     "image": "/content/images/dhwap4bya4gjbd1b.jpg",
-    "renderedAt": 1796680127386
+    "renderedAt": 1796680760473
   }
 ]
