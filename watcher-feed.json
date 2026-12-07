@@ -1,5 +1,15 @@
 [
   {
+    "id": 342806,
+    "link": "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-6/",
+    "date": "2026-12-07T15:30:20",
+    "date_gmt": "2026-12-07T20:30:20",
+    "title": {
+      "rendered": "WWE Holiday Live Tour Results (12/6)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04065310/HYq3lMFW8AAl-UT.png"
+  },
+  {
     "id": 342800,
     "link": "https://www.fightful.com/wrestling/penta-expresses-mixed-feelings-if-he-were-rey-mysterios-last-opponent/",
     "date": "2026-12-07T14:58:03",
@@ -288,15 +298,5 @@
       "rendered": "MLW Fusion Results (12/5): Opera Cup Winner Crowned"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/02161708/Fusion-26.jpg"
-  },
-  {
-    "id": 342715,
-    "link": "https://www.fightful.com/wrestling/john-cena-names-shawn-michaels-as-one-of-his-favorite-tag-team-partners/",
-    "date": "2026-12-06T22:03:18",
-    "date_gmt": "2026-12-07T03:03:18",
-    "title": {
-      "rendered": "John Cena Names Shawn Michaels As One Of His Favorite Tag Team Partners"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/06220017/624336209_1820601652207342_6713941902676821871_n.jpg"
   }
 ]

@@ -1,4 +1,74 @@
 {
+ "https://www.fightful.com/wrestling/wwe-wrestlepaloozas-first-hour-to-air-on-espn-and-espn-app": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T20:36:16.044Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-to-wrestle-last-match-at-madison-square-garden-on-december-26": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T20:36:15.927Z"
+ },
+ "https://www.fightful.com/wrestling/kyle-fletcher-i-do-want-to-get-my-neck-tattooed-at-some-point-i-think-thats-number-one-on-the-list-now": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T20:36:15.773Z"
+ },
+ "https://www.fightful.com/wrestling/jonathan-gresham-the-homogenization-of-pro-wrestling-is-really-taking-over-everywhere": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T20:36:06.967Z"
+ },
+ "https://www.fightful.com/wrestling/aew-collision-11-26-draws-over-300000-viewers-on-thanksgiving-night": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T20:35:13.408Z"
+ },
+ "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T20:34:37.221Z"
+ },
+ "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T20:34:37.131Z"
+ },
+ "https://www.fightful.com/wrestling/santino-marella-reflects-on-making-his-pro-wrestling-debut-on-the-same-day-as-owen-harts-passing": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T20:34:37.034Z"
+ },
+ "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T20:34:05.855Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-7": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T20:34:05.755Z"
+ },
+ "https://www.fightful.com/wrestling/pro-wrestling-noah-legacy-rise-results-12-6-iron-man-match-headlines": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Atsushi Kotoge، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثانية: نزال ضمن دوري NEO Green Boys، المواجهة الثالثة: نزال فرق، المواجهة الرابعة: نزال فرق، المواجهة الخامسة: نزال فرق، المواجهة السادسة: بطولة GHC200، الحدث الرئيسي (Main Event): نزال الرجل الحديدي لمدة 60 دقيقة لتحديد المنافس الأول على بطولة GHC للوزن الثقيل — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-07T20:34:05.595Z"
+ },
+ "https://www.fightful.com/wrestling/masatora-yasuda-sidelined-due-to-shoulder-injury": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T20:33:36.434Z"
+ },
+ "https://www.fightful.com/wrestling/ulka-sasaki-returns-to-noah-from-us-excursion-with-nxt": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T20:32:58.095Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T20:32:17.575Z"
+ },
  "https://www.wrestlinginc.com/2338522/aew-wwe-nxt-onion-holiday-bowl-cw-stadium-stampede-air": {
   "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
   "retry": true,
