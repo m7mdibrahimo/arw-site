@@ -1,4 +1,19 @@
 {
+ "https://www.wrestlinginc.com/2338522/aew-wwe-nxt-onion-holiday-bowl-cw-stadium-stampede-air": {
+  "reason": "المراجعة رفضته: فعل مثنى («سيقدمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-07T20:27:59.001Z"
+ },
+ "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Deonna Purrazzo",
+  "retry": true,
+  "at": "2026-12-07T20:27:32.273Z"
+ },
+ "https://www.wrestlinginc.com/2338402/aew-hangman-adam-page-continental-classic-working-injury-broken-nose": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW آدم بيدج — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-07T20:27:06.864Z"
+ },
  "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
   "reason": "المراجعة رفضته: فعل مثنى («تنافسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -59,20 +74,10 @@
   "retry": true,
   "at": "2026-12-07T20:10:30.305Z"
  },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T20:09:19.428Z"
- },
  "https://www.fightful.com/wrestling/masatora-yasuda-sidelined-due-to-shoulder-injury": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Yushin Hatazawa",
   "retry": true,
   "at": "2026-12-07T20:08:47.894Z"
- },
- "https://www.wrestlinginc.com/2338402/aew-hangman-adam-page-continental-classic-working-injury-broken-nose": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-07T20:08:24.617Z"
  },
  "https://www.fightful.com/wrestling/ulka-sasaki-returns-to-noah-from-us-excursion-with-nxt": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T09:56:58.469Z"
- },
- "https://www.fightful.com/wrestling/will-ospreay-my-whole-reason-why-i-wanted-to-sign-with-aew-is-because-of-jon-moxley": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T08:43:57.600Z"
  }
 }
