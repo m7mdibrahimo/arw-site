@@ -6279,9 +6279,9 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض الرو 30.11.2026 مترجم",
-    "lastAttempt": 1796639815974,
+    "lastAttempt": 1796681001919,
     "errors": {
-      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
     },
     "processing": [
       "tiktok"
@@ -6576,6 +6576,23 @@
     "lastAttempt": 1796665107881,
     "errors": {},
     "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261207234304-cmll-viernes-espectacular-04-12-2026": {
+    "publishedAt": 1796681026428,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": true,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 04.12.2026 مترجم",
+    "lastAttempt": 1796681095021,
+    "errors": {
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
