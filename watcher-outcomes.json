@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2336757/wwe-natalya-doesnt-believe-anyone-will-break-world-record-set": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T11:30:00.122Z"
+ },
  "https://www.fightful.com/wrestling/mjf-names-his-top-five-jewish-holiday-foods": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -73,11 +78,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-07T11:08:45.560Z"
- },
- "https://www.wrestlinginc.com/2336757/wwe-natalya-doesnt-believe-anyone-will-break-world-record-set": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Steven Borden",
-  "retry": true,
-  "at": "2026-12-07T10:05:14.457Z"
  },
  "https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-6-2026-mistico-templario-vs-hechicero-difunto-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
