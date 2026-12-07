@@ -1,24 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive/": {
-    "matchedFile": "20261117060831-الإعلان-عن-المشاركين-في-بطولة-aew-continental-classic-لعام-2026.md",
-    "reason": "الخبر الجديد يعيد سرد تفاصيل انطلاق البطولة وقواعدها والمشاركين فيها، وهي معلومات تم تغطيتها بالفعل في الأخبار المنشورة مسبقاً.",
-    "at": "2026-11-19T02:57:56.725Z"
-  },
-  "https://www.ringsidenews.com/mjf-challenges-will-ospreay-title-vs-title-match-aew-worlds-end/": {
-    "matchedFile": "20261119052334-ام-جيه-اف-يتحدى-ويل-أوسبراي-في-نزال-على-نسختي-البطولة-ضمن-عرض-aew-worlds-end.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث (تحدي ام جيه اف لويل أوسبراي في عرض AEW Worlds End) الذي تم نشره بالفعل في الخبر رقم 0، ولا يحتوي على أي تطورات جديدة أو تفاصيل إضافية جوهرية.",
-    "at": "2026-11-19T03:25:25.027Z"
-  },
-  "https://www.wrestlinginc.com/2321422/don-callis-offers-first-challenger-aew-national-champion-ilja-dragunov/": {
-    "matchedFile": "20261119061732-نزال-على-بطولة-aew-الوطنية-ونزالات-في-بطولة-continental-classic-في-عرض-aew-collision-القادم.md",
-    "reason": "الخبر الجديد يكرر نفس تفاصيل إعلان مباراة إيليا دراغونوف وإل كلون على بطولة AEW الوطنية في عرض AEW Collision والتي تم ذكرها مسبقاً في الخبر المنشور رقم 0.",
-    "at": "2026-11-19T03:32:12.486Z"
-  },
-  "https://www.wrestlinginc.com/2321430/queen-aminata-aew-tbs-title-dynamite-four-way/": {
-    "matchedFile": "20261119004702-الإعلان-عن-احتفال-مرسيدس-موني-بتتويجها-في-عرض-aew-dynamite-الليلة.md",
-    "reason": "الخبر الجديد يغطي نتيجة نزال تم الإعلان عنه مسبقاً في الخبر رقم 0 ضمن نفس العرض، وتفاصيل النزال المذكورة هي مجرد سرد لأحداث النزال الذي تم الإعلان عن إقامته بالفعل.",
-    "at": "2026-11-19T03:34:54.362Z"
-  },
   "https://www.fightful.com/wrestling/hechicero-challenges-zack-sabre-jr-for-wrestle-kingdom-21/": {
     "matchedFile": "20261118052701-زاك-سيبر-جونيور-يخطط-للدفاع-عن-بطولة-cmll-العالمية-للوزن-الثقيل-في-عرض-njpw-wrestle-kingdom-21.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (تحدي زاك سيبر جونيور في Wrestle Kingdom 21) الذي تم تناوله في الخبر السابق، وتحدي هيتشيسيرو يعتبر تفصيلة إضافية حول نفس النزال المرتقب وليس تطوراً جوهرياً يغير من طبيعة الخبر.",
@@ -2498,5 +2478,25 @@
     "matchedFile": "20261207195450-wwe-يعيد-إحياء-المزيد-من-العروض-المحلية-مستخدما-خطط-فينس-مكمان.md",
     "reason": "الخبر الجديد مأخوذ من نفس المؤتمر (مؤتمر UBS للإعلام والاتصالات) ويتناول تصريحات مارك شابيرو حول هوامش أرباح WWE وUFC، وهو نفس السياق والحدث الذي تم تغطيته في الخبر رقم 0 ورقم 1 ورقم 3 من نفس المؤتمر.",
     "at": "2026-12-07T18:33:30.537Z"
+  },
+  "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date/": {
+    "matchedFile": "20261207160720-توماسو-تشامبا-يغيب-عن-عرض-مستقل-قادم-بسبب-كسر-في-أنفه.md",
+    "reason": "الخبر الجديد يغطي نفس إعلان غياب توماسو تشامبا عن عرض اتحاد House of Glory يوم 11 ديسمبر بسبب الإصابة، وهو مطابق تماماً لما تم نشره في الخبر رقم [0].",
+    "at": "2026-12-07T19:00:25.242Z"
+  },
+  "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley/": {
+    "matchedFile": "20261207175716-مارك-شابيرو-يتجاهل-ذكر-برونسون-ريد-في-رسالة-داخلية-حول-فعاليات-السعودية.md",
+    "reason": "الخبر الجديد يتناول نفس رسالة مارك شابيرو وتجاهله لذكر برونسون ريد والتي تم نشرها بالفعل في الخبر رقم [0].",
+    "at": "2026-12-07T19:01:22.266Z"
+  },
+  "https://www.fightful.com/wrestling/rey-mysterio-to-wrestle-last-match-at-madison-square-garden-on-december-26/": {
+    "matchedFile": "20261207195510-ري-ميستيريو-يستعد-لنزاله-الأخير-في-ماديسون-سكوير-جاردن-ضمن-جولة-اعتزاله-مع-wwe.md",
+    "reason": "الخبر الجديد يكرر نفس إعلان مشاركة ري ميستيريو للمرة الأخيرة في ماديسون سكوير جاردن يوم 26 ديسمبر ضمن جولة الاعتزاله، وهو نفس الحدث المذكور بالتفصيل في الخبر المنشور رقم 0.",
+    "at": "2026-12-07T19:06:29.530Z"
+  },
+  "https://www.fightful.com/wrestling/wwe-wrestlepaloozas-first-hour-to-air-on-espn-and-espn-app/": {
+    "matchedFile": "20261207212445-قناة-espn-تعيد-البث-المشترك-للساعة-الأولى-من-عروض-wwe-الكبرى-في-عرض-wrestlepalooza-2026.md",
+    "reason": "الخبر الجديد يتناول نفس إعلان بث الساعة الأولى من عرض WWE Wrestlepalooza على قناة ESPN وتطبيقها في أستراليا يوم 12 ديسمبر، وهو نفس الحدث والتفاصيل المذكورة في الخبر المنشور.",
+    "at": "2026-12-07T19:08:19.629Z"
   }
 }
