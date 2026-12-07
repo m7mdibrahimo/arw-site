@@ -1,4 +1,84 @@
 {
+ "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T16:18:16.411Z"
+ },
+ "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T16:18:13.968Z"
+ },
+ "https://www.fightful.com/wrestling/santino-marella-reflects-on-making-his-pro-wrestling-debut-on-the-same-day-as-owen-harts-passing": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T16:17:59.311Z"
+ },
+ "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T16:17:24.464Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-7": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T16:17:24.372Z"
+ },
+ "https://www.fightful.com/wrestling/jevon-evans-reflects-on-growing-up-watching-penta-in-lucha-underground": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T16:17:24.274Z"
+ },
+ "https://www.fightful.com/wrestling/pro-wrestling-noah-legacy-rise-results-12-6-iron-man-match-headlines": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Atsushi Kotoge، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "retry": true,
+  "at": "2026-12-07T16:15:58.905Z"
+ },
+ "https://www.fightful.com/wrestling/masatora-yasuda-sidelined-due-to-shoulder-injury": {
+  "reason": "المراجعة رفضته: لقب «ناجاتا» اتكتب بعد كده «ناجاساكي» — اكتبه «ناجاتا» زي المصدر في الخبر كله",
+  "retry": true,
+  "at": "2026-12-07T16:12:56.554Z"
+ },
+ "https://www.fightful.com/wrestling/ulka-sasaki-returns-to-noah-from-us-excursion-with-nxt": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T16:10:33.974Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T16:08:07.376Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-names-his-top-five-jewish-holiday-foods": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW ام جيه اف — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-07T16:08:07.151Z"
+ },
+ "https://www.fightful.com/wrestling/aew-had-been-hopeful-will-ospreay-would-be-cleared-for-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T16:06:00.844Z"
+ },
+ "https://www.fightful.com/wrestling/lucha-libre-aaa-tv-spoilers-taped-on-12-5": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T16:06:00.717Z"
+ },
+ "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T16:06:00.627Z"
+ },
+ "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T16:04:26.561Z"
+ },
+ "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-07T16:01:37.582Z"
+ },
  "https://www.ringsidenews.com/jimmy-wang-yang-says-hes-still-got-it-having-sex-krissy-vaine-three-times-this-week": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -9,85 +89,10 @@
   "retry": false,
   "at": "2026-12-07T15:42:02.345Z"
  },
- "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T15:33:06.346Z"
- },
- "https://www.wrestlinginc.com/2337729/rey-mysterio-wwe-retirement-final-opponent-dominik-aaa": {
-  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، معلومة في الخبر غير موجودة في المصدر: مرشح بارز / candidate",
-  "retry": true,
-  "at": "2026-12-07T15:32:57.862Z"
- },
- "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-07T15:27:50.349Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-7": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-07T15:27:50.257Z"
- },
- "https://www.fightful.com/wrestling/jevon-evans-reflects-on-growing-up-watching-penta-in-lucha-underground": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T15:27:50.160Z"
- },
- "https://www.fightful.com/wrestling/pro-wrestling-noah-legacy-rise-results-12-6-iron-man-match-headlines": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T15:27:45.734Z"
- },
- "https://www.fightful.com/wrestling/masatora-yasuda-sidelined-due-to-shoulder-injury": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T15:27:21.776Z"
- },
- "https://www.fightful.com/wrestling/ulka-sasaki-returns-to-noah-from-us-excursion-with-nxt": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-07T15:25:42.301Z"
- },
- "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-07T15:24:04.404Z"
- },
- "https://www.fightful.com/wrestling/mjf-names-his-top-five-jewish-holiday-foods": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T15:24:04.176Z"
- },
- "https://www.fightful.com/wrestling/aew-had-been-hopeful-will-ospreay-would-be-cleared-for-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-07T15:23:05.898Z"
- },
- "https://www.fightful.com/wrestling/lucha-libre-aaa-tv-spoilers-taped-on-12-5": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-07T15:23:05.774Z"
- },
- "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T15:23:05.683Z"
- },
  "https://www.wrestlinginc.com/2337729/rey-mysterio-wwe-retirement-final-opponent-dominik-aaa": {
   "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، معلومة في الخبر غير موجودة في المصدر: مرشح بارز / candidate",
   "retry": true,
   "at": "2026-12-07T15:22:56.165Z"
- },
- "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-07T15:20:08.242Z"
- },
- "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-07T15:14:03.514Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T02:04:56.199Z"
- },
- "https://www.wrestlinginc.com/2331848/wwe-nxt-december-1-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T01:29:49.303Z"
  }
 }
