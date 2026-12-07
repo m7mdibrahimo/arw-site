@@ -1,83 +1,93 @@
 {
- "https://www.wrestlinginc.com/2337315/wwe-nxt-star-thea-hail-boyfriends-support": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: NXT Women's North American Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: NXT North American Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: North American Championship",
-  "retry": true,
-  "at": "2026-12-07T13:42:00.672Z"
+ "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T14:04:09.945Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-7": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T14:04:09.813Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-reflects-on-growing-up-watching-penta-in-lucha-underground": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-07T13:49:49.483Z"
+  "at": "2026-12-07T14:04:09.677Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-noah-legacy-rise-results-12-6-iron-man-match-headlines": {
-  "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Atsushi Kotoge، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Atsushi Kotoge، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-07T13:48:37.137Z"
+  "at": "2026-12-07T14:03:08.849Z"
  },
  "https://www.fightful.com/wrestling/masatora-yasuda-sidelined-due-to-shoulder-injury": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T13:48:02.207Z"
+  "at": "2026-12-07T14:01:17.144Z"
  },
  "https://www.fightful.com/wrestling/ulka-sasaki-returns-to-noah-from-us-excursion-with-nxt": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T13:45:40.275Z"
+  "at": "2026-12-07T14:00:27.165Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-07T13:59:16.175Z"
  },
  "https://www.fightful.com/wrestling/mjf-names-his-top-five-jewish-holiday-foods": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T13:43:12.281Z"
+  "at": "2026-12-07T13:59:15.850Z"
  },
  "https://www.fightful.com/wrestling/aew-had-been-hopeful-will-ospreay-would-be-cleared-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T13:41:07.688Z"
+  "at": "2026-12-07T13:58:13.127Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-tv-spoilers-taped-on-12-5": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T13:41:07.518Z"
+  "at": "2026-12-07T13:58:12.956Z"
  },
  "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T13:41:07.398Z"
+  "at": "2026-12-07T13:58:12.837Z"
  },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T13:40:00.008Z"
+  "at": "2026-12-07T13:57:05.405Z"
  },
  "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
-  "at": "2026-12-07T13:38:56.193Z"
+  "at": "2026-12-07T13:55:55.530Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T13:38:19.710Z"
+  "at": "2026-12-07T13:54:19.374Z"
  },
  "https://www.fightful.com/wrestling/two-matches-contract-signing-segment-set-for-12-7-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T13:38:19.628Z"
+  "at": "2026-12-07T13:54:19.287Z"
  },
  "https://www.fightful.com/wrestling/bruno-mars-attends-cmll-event": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-12-07T13:38:19.450Z"
+  "at": "2026-12-07T13:54:19.113Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-the-sleeper-is-very-effective-i-think-the-way-its-utilized-in-wrestling-makes-me-people-dump-on-it": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T13:36:12.529Z"
+  "at": "2026-12-07T13:53:17.789Z"
  },
- "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
-  "retry": false,
-  "at": "2026-12-07T13:25:59.326Z"
+ "https://www.wrestlinginc.com/2337315/wwe-nxt-star-thea-hail-boyfriends-support": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: NXT Women's North American Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: NXT North American Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: North American Championship",
+  "retry": true,
+  "at": "2026-12-07T13:42:00.672Z"
  },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
