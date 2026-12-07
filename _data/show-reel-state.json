@@ -6203,15 +6203,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال سابادوس دي كوليسيو 28.11.2026 مترجم",
-    "lastAttempt": 1796642538996,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796643352172,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261130223905-njpw-world-tag-league-night-6-29-11-2026": {
     "publishedAt": 1796072627811,
