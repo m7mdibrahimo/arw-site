@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/spoiler-unadvertised-match-revealed-december-7-wwe-raw": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T21:07:22.469Z"
+ },
+ "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
+  "reason": "المراجعة رفضته: فعل أو اسم مثنى (يتحديان/كمالكين/كشريكين…) ممنوع — اكتب «ضد» أو «يواجه» أو اذكر الاسمين بفعل جمع، فعل مثنى («تسعيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
+  "retry": true,
+  "at": "2026-12-07T21:04:47.307Z"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-6": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -1988,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T10:21:18.720Z"
- },
- "https://www.wrestlinginc.com/2333190/wwe-nxt-december-1-2026-3-things-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-02T10:13:22.199Z"
  }
 }
