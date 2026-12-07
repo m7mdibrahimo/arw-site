@@ -79,11 +79,6 @@
   "retry": false,
   "at": "2026-12-07T20:45:14.586Z"
  },
- "https://www.ringsidenews.com/two-other-cities-competing-orlando-wwes-new-100-million-performance-center": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T20:40:10.406Z"
- },
  "https://www.wrestlinginc.com/2338522/aew-wwe-nxt-onion-holiday-bowl-cw-stadium-stampede-air": {
   "reason": "المراجعة رفضته: فعل مثنى («سيقدمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
