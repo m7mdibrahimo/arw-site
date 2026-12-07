@@ -1,8 +1,8 @@
 {
  "https://www.wrestlinginc.com/2336757/wwe-natalya-doesnt-believe-anyone-will-break-world-record-set": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T11:30:00.122Z"
+  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
+  "retry": false,
+  "at": "2026-12-07T11:44:01.549Z"
  },
  "https://www.fightful.com/wrestling/mjf-names-his-top-five-jewish-holiday-foods": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
