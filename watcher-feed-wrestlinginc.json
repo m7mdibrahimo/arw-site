@@ -1,5 +1,15 @@
 [
   {
+    "id": 1180184859,
+    "link": "https://www.wrestlinginc.com/2338852/wwe-cruz-montana-candid-upcoming-msg-match/",
+    "date": "Mon, 07 Dec 2026 23:44:16 +0000",
+    "date_gmt": "2026-12-07T23:44:16.000Z",
+    "title": {
+      "rendered": "WWE's Cruz Montana Gets Candid About Upcoming MSG Match"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-cruz-montana-gets-candid-about-upcoming-msg-match/l-intro-1796682527.jpg"
+  },
+  {
     "id": 1888187720,
     "link": "https://www.wrestlinginc.com/2338833/wwe-wrestlepalooza-2026-espn-first-hour-broadcast/",
     "date": "Mon, 07 Dec 2026 23:07:48 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Dave Meltzer Speculates On Venue For AEW All In 2027"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-speculates-on-venue-for-aew-all-in-2027/l-intro-1796649701.jpg"
-  },
-  {
-    "id": 3699139967,
-    "link": "https://www.wrestlinginc.com/2337391/aew-revolution-2027-wwe-wrestlemania-dave-meltzer-assesses-decision-run-against/",
-    "date": "Mon, 07 Dec 2026 00:48:54 +0000",
-    "date_gmt": "2026-12-07T00:48:54.000Z",
-    "title": {
-      "rendered": "Dave Meltzer Assesses Decision To Run AEW Revolution Against WWE WrestleMania"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-assesses-decision-to-run-aew-revolution-against-wwe-wrestlemania/l-intro-1796649326.jpg"
   }
 ]
