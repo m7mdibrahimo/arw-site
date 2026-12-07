@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2338015/triller-tv-effectively-dead-gcw-statement-brett-lauderdale-fite-flipps": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-07T16:45:15.960Z"
+ },
+ "https://www.wrestlinginc.com/2338005/aews-tony-khan-roh-supercard-of-honor-will-run-in-la-alongside-revolution": {
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-07T16:43:26.496Z"
+ },
  "https://www.fightful.com/wrestling/aew-collision-11-26-draws-over-300000-viewers-on-thanksgiving-night": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,15 +2003,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T02:40:28.236Z"
- },
- "https://www.fightful.com/wrestling/mason-rook-reveals-that-before-his-return-a-doctor-told-him-he-may-never-wrestle-again": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T02:40:27.886Z"
- },
- "https://www.fightful.com/wrestling/grayson-waller-pays-tribute-to-jermaine-haley-bronson-reed-on-wwe-nxt": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T02:40:15.277Z"
  }
 }
