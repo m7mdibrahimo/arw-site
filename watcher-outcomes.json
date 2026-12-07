@@ -12,72 +12,72 @@
  "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-12-07T12:21:10.508Z"
+  "at": "2026-12-07T12:49:41.113Z"
  },
  "https://www.fightful.com/wrestling/mjf-names-his-top-five-jewish-holiday-foods": {
-  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW ام جيه اف — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
-  "retry": true,
-  "at": "2026-12-07T12:14:57.176Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T12:48:29.425Z"
  },
  "https://www.fightful.com/wrestling/aew-had-been-hopeful-will-ospreay-would-be-cleared-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T12:01:42.055Z"
+  "at": "2026-12-07T12:46:25.707Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-tv-spoilers-taped-on-12-5": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T12:01:41.941Z"
+  "at": "2026-12-07T12:46:25.532Z"
  },
  "https://www.fightful.com/wrestling/kidd-bandit-retires-again-after-raising-over-2000-for-funny-bones-fundraiser": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T12:01:41.855Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-07T12:46:25.410Z"
  },
  "https://www.fightful.com/wrestling/kalisto-recalls-being-part-of-the-first-wwe-performance-center-class": {
-  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T11:59:13.064Z"
+  "at": "2026-12-07T12:45:52.024Z"
  },
  "https://www.fightful.com/wrestling/defy-wrestling-added-to-gcw-the-collective": {
   "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
-  "at": "2026-12-07T11:57:46.566Z"
+  "at": "2026-12-07T12:31:41.741Z"
  },
  "https://www.fightful.com/wrestling/the-rock-reflects-on-wwe-survivor-series-wargames-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:56:39.187Z"
+  "at": "2026-12-07T12:30:04.831Z"
  },
  "https://www.fightful.com/wrestling/two-matches-contract-signing-segment-set-for-12-7-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:56:39.127Z"
+  "at": "2026-12-07T12:30:04.750Z"
  },
  "https://www.fightful.com/wrestling/bruno-mars-attends-cmll-event": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-12-07T11:56:39.000Z"
+  "at": "2026-12-07T12:30:04.579Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-the-sleeper-is-very-effective-i-think-the-way-its-utilized-in-wrestling-makes-me-people-dump-on-it": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-07T11:55:54.513Z"
+  "at": "2026-12-07T12:28:03.118Z"
  },
  "https://www.fightful.com/wrestling/nick-dinsmores-eugene-family-provides-update-on-his-health": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:54:28.529Z"
+  "at": "2026-12-07T12:25:28.015Z"
  },
  "https://www.fightful.com/wrestling/la-knight-would-like-to-have-an-actual-run-as-a-tag-team-with-solo-sikoa": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:54:28.421Z"
+  "at": "2026-12-07T12:25:27.845Z"
  },
  "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-07T11:54:28.334Z"
+  "at": "2026-12-07T12:25:27.708Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
