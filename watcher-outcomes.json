@@ -104,21 +104,6 @@
   "retry": true,
   "at": "2026-12-08T18:59:17.350Z"
  },
- "https://www.fightful.com/boxing/dana-white-says-donald-trump-will-sign-muhammad-ali-american-boxing-revival-act-bill-at-white-house": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-08T18:58:35.334Z"
- },
- "https://www.fightful.com/wrestling/stephanie-vaquer-vs-bayley-set-for-12-14-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T18:57:48.464Z"
- },
- "https://www.fightful.com/wrestling/seth-rollins-teaming-with-mystery-partner-to-face-the-946-at-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T18:57:48.365Z"
- },
  "https://www.fightful.com/wrestling/low-ki-to-retire-in-2028": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1978,5 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-03T09:40:19.778Z"
- },
- "https://www.fightful.com/wrestling/two-continental-classic-matches-more-added-to-12-5-aew-collision": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-03T09:14:10.085Z"
  }
 }
