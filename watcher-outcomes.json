@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T07:14:35.551Z"
+ },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,16 +123,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T07:07:36.524Z"
- },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T06:54:44.245Z"
- },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T06:54:44.245Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-11-26-draws-over-300000-viewers-on-thanksgiving-night": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
