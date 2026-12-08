@@ -109,11 +109,6 @@
   "retry": true,
   "at": "2026-12-08T02:13:37.330Z"
  },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T01:48:01.990Z"
- },
  "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
