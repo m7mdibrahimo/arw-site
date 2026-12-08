@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/the-rocks-wwe-return-announcement-surprised-many-people-at-wwe-hq/": {
-    "matchedFile": "20261118212013-ذا-روك-يعلن-حضوره-عرض-wwe-survivor-series-2026.md",
-    "reason": "الخبر الجديد يغطي نفس واقعة إعلان ذا روك عن حضوره لعرض Survivor Series 2026 عبر برنامج بات ماك أفي، وهي تفاصيل مكررة تم تناولها بالفعل في الخبر رقم 1.",
-    "at": "2026-11-19T18:34:36.233Z"
-  },
   "https://www.wrestlinginc.com/2322124/tna-ash-by-elegance-dana-brooke-wwe-pregnancy-crohns-disease/": {
     "matchedFile": "20261118035630-آش-باي-إليغانس-تعلن-حملها-في-الأسبوع-32-بعد-فقدان-جنين-ومعاناة-صحية-قاسية.md",
     "reason": "الخبر الجديد يعيد سرد نفس تفاصيل رحلة آش باي إليغانس الصحية وحملها وتشخيص مرض كرون التي تم تغطيتها بالفعل في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261208162134-عودة-عرض-wrestlemania-وroyal-rumble-إلى-أورلاندو-ضمن-صفقة-ضخمة-مع-tko.md",
     "reason": "الخبر الجديد ينقل نفس الإعلان الرسمي عن الشراكة بين TKO وولاية فلوريدا وبناء مركز الأداء الجديد وتفاصيله بنفس المعطيات المذكورة في الخبر رقم [0].",
     "at": "2026-12-08T14:25:17.321Z"
+  },
+  "https://www.ringsidenews.com/triple-h-reacts-wwes-new-100-million-performance-center-announcement/": {
+    "matchedFile": "20261208162134-عودة-عرض-wrestlemania-وroyal-rumble-إلى-أورلاندو-ضمن-صفقة-ضخمة-مع-tko.md",
+    "reason": "الخبر الجديد يغطي نفس إعلان مركز أداء WWE الجديد بقيمة 100 مليون دولار وتصريحات تريبل إتش بشأنه، وهو نفس الحدث والتفاصيل التي تم تناولها بالفعل في الخبر رقم 1.",
+    "at": "2026-12-08T14:40:42.893Z"
   }
 }
