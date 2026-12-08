@@ -1,4 +1,44 @@
 {
+ "https://www.ringsidenews.com/wwe-wrestlepalooza-espn-match-plans-changed-following-inaccurate-report": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T08:16:58.049Z"
+ },
+ "https://www.ringsidenews.com/number-one-contenders-match-announced-next-weeks-wwe-raw": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T08:16:05.583Z"
+ },
+ "https://www.ringsidenews.com/spoiler-major-wwe-wrestlepalooza-match-set-air-espn": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-08T08:13:51.492Z"
+ },
+ "https://www.ringsidenews.com/wwes-100-million-performance-center-gets-approval-orlando-city-council": {
+  "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": true,
+  "at": "2026-12-08T08:13:22.340Z"
+ },
+ "https://www.ringsidenews.com/former-wwe-star-heidenreich-facing-financial-struggles-gofundme-launched": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T08:11:41.130Z"
+ },
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-7-2026": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Liv Morgan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-08T08:11:10.941Z"
+ },
+ "https://www.ringsidenews.com/terri-runnels-dui-arrest-listing-uncovered-flying-under-radar": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T08:09:50.466Z"
+ },
+ "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Saquon Shugars",
+  "retry": true,
+  "at": "2026-12-08T08:07:49.482Z"
+ },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -123,11 +163,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T07:53:09.697Z"
- },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T07:48:06.520Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-11-26-draws-over-300000-viewers-on-thanksgiving-night": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -1963,40 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T17:11:29.578Z"
- },
- "https://www.fightful.com/wrestling/jacy-jayne-recalls-her-first-wwe-international-tour-very-grateful-i-got-to-do-that": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T16:09:44.491Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-viewership-sees-drop-november-25-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T16:01:16.930Z"
- },
- "https://www.ringsidenews.com/robert-stone-explains-why-december-1-nxt-went-off-air-before-main-event-finished": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Katsuyori Shibata",
-  "retry": true,
-  "at": "2026-12-02T15:43:18.632Z"
- },
- "https://www.wrestlinginc.com/2333202/bloodline-946-madison-square-garden-wwe-holiday-live-tour": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-02T15:36:49.294Z"
- },
- "https://www.fightful.com/wrestling/fatal-5-way-tables-elimination-match-for-womens-north-american-title-announced-for-nxt-tlc": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-02T15:26:48.751Z"
- },
- "https://www.ringsidenews.com/odyssey-jones-defamation-lawsuit-jeopardy-judge-threatens-dismissal": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T15:18:45.715Z"
- },
- "https://www.ringsidenews.com/wwe-nxt-viewership-sees-slight-drop-november-24-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
-  "retry": false,
-  "at": "2026-12-02T15:08:30.521Z"
  }
 }
