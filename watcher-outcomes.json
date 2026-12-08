@@ -107,7 +107,12 @@
  "https://www.ringsidenews.com/mercedes-mones-ex-husband-sarath-ton-welcomes-baby-girl-new-wife": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-08T14:25:17.715Z"
+  "at": "2026-12-08T14:33:46.288Z"
+ },
+ "https://www.ringsidenews.com/mercedes-mones-ex-husband-sarath-ton-welcomes-baby-girl-new-wife": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T14:31:49.909Z"
  },
  "https://www.ringsidenews.com/wwe-wrestlemania-royal-rumble-coming-orlando-part-massive-tko-deal": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
