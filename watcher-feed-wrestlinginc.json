@@ -1,5 +1,25 @@
 [
   {
+    "id": 4269321395,
+    "link": "https://www.wrestlinginc.com/2339987/wwe-dave-meltzer-bronson-reed-thoughts-lawsuit/",
+    "date": "Tue, 08 Dec 2026 20:08:52 +0000",
+    "date_gmt": "2026-12-08T20:08:52.000Z",
+    "title": {
+      "rendered": "Dave Meltzer Shares Thoughts On Possible Lawsuit Against WWE Regarding Bronson Reed"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-shares-thoughts-on-possible-lawsuit-against-wwe-regarding-bronson-reed/l-intro-1796760379.jpg"
+  },
+  {
+    "id": 1291340684,
+    "link": "https://www.wrestlinginc.com/2339971/aew-revolution-2027-weekend-kitsune-womens-wrestling-event/",
+    "date": "Tue, 08 Dec 2026 20:03:22 +0000",
+    "date_gmt": "2026-12-08T20:03:22.000Z",
+    "title": {
+      "rendered": "Independent Women's Wrestling Promotion Announces AEW Revolution 2027 Weekend Event"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/independent-womens-wrestling-promotion-announces-aew-revolution-2027-weekend-event/l-intro-1796760551.jpg"
+  },
+  {
     "id": 1825604762,
     "link": "https://www.wrestlinginc.com/2339869/aew-voluntarily-drops-petition-tna-ryan-nemeth-lawsuit/",
     "date": "Tue, 08 Dec 2026 19:30:52 +0000",
@@ -178,25 +198,5 @@
       "rendered": "First Hour Of WWE Wrestlepalooza To Broadcast On ESPN"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/first-hour-of-wwe-wrestlepalooza-to-broadcast-on-espn/l-intro-1796684432.jpg"
-  },
-  {
-    "id": 1305598718,
-    "link": "https://www.wrestlinginc.com/2338760/wwe-new-performance-center-rookie-class-second-generation-tatanka/",
-    "date": "Mon, 07 Dec 2026 22:10:43 +0000",
-    "date_gmt": "2026-12-07T22:10:43.000Z",
-    "title": {
-      "rendered": "WWE Announces New Performance Center Rookie Class, Including Second Generation Talent"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-announces-new-performance-center-rookie-class-including-second-generation-talent/l-intro-1796681334.jpg"
-  },
-  {
-    "id": 4676781450,
-    "link": "https://www.wrestlinginc.com/2337739/wwe-raw-december-7-2026-results/",
-    "date": "Mon, 07 Dec 2026 22:00:00 +0000",
-    "date_gmt": "2026-12-07T22:00:00.000Z",
-    "title": {
-      "rendered": "WWE Raw Results 12/7/26 W/ Live Updates: 946 Beat Down Seth Rollins, Win Main Event Tag Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-results-12726-w-live-updates/l-intro-1796701984.jpg"
   }
 ]
