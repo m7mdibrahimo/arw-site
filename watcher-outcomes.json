@@ -1,18 +1,13 @@
 {
  "https://www.ringsidenews.com/mjf-claims-aew-surpassed-wcw-nitro-says-its-bitter-pill-eric-bischoff-swallow": {
-  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع، المصدر بيتكلم عن Randy Savage (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T19:10:45.343Z"
+  "at": "2026-12-08T19:24:29.013Z"
  },
  "https://www.ringsidenews.com/ex-wwe-star-low-ki-plans-retire-pro-wrestling-2028": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-08T19:09:33.493Z"
- },
- "https://www.ringsidenews.com/gunther-takes-aim-wwe-wrestlers-who-treat-promos-rap-battles": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-08T19:07:13.095Z"
  },
  "https://www.fightful.com/wrestling/mjf-on-will-ospreay-i-literally-concussed-his-brains-out-of-his-skull-im-proud-of-it-hes-never-gonna-wrestle-again": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -58,6 +53,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T19:07:58.456Z"
+ },
+ "https://www.ringsidenews.com/gunther-takes-aim-wwe-wrestlers-who-treat-promos-rap-battles": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T19:07:13.095Z"
  },
  "https://www.fightful.com/wrestling/chris-sabin-says-motor-city-machine-guns-vs-the-young-bucks-at-aew-worlds-end-means-everything": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
