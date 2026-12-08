@@ -1903,15 +1903,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T03:17:39.606Z"
- },
- "https://www.wrestlinginc.com/2333182/aew-dynamite-collision-december-2-2026-results": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T03:08:40.176Z"
- },
- "https://www.fightful.com/wrestling/aew-revolution-set-for-april-10-at-sofi-stadium": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T02:27:53.491Z"
  }
 }
