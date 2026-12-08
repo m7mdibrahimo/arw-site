@@ -1,5 +1,25 @@
 [
   {
+    "id": 802279539,
+    "link": "https://www.ringsidenews.com/wwe-nxt-preview-december-8-2026-confirmed-matches-start-time-how-watch/",
+    "date": "Tue, 08 Dec 2026 12:29:47 +0000",
+    "date_gmt": "2026-12-08T12:29:47.000Z",
+    "title": {
+      "rendered": "WWE NXT Preview for December 8, 2026: Confirmed Matches, Start Time and How to Watch"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-nxt-preview-for-december-8-2026-confirmed-matches-start-time-and-how-to-watch-17.jpg?x88355"
+  },
+  {
+    "id": 802279522,
+    "link": "https://www.ringsidenews.com/nikki-bella-admits-she-deliberately-uses-gaslighting-get-under-wwe-fans-skin/",
+    "date": "Tue, 08 Dec 2026 12:25:00 +0000",
+    "date_gmt": "2026-12-08T12:25:00.000Z",
+    "title": {
+      "rendered": "Nikki Bella Admits She Deliberately Uses Gaslighting to Get Under WWE Fans’ Skin"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/nikki-bella-admits-she-deliberately-uses-gaslighting-to-get-under-wwe-fans-skin-55.jpg?x88355"
+  },
+  {
     "id": 802279516,
     "link": "https://www.ringsidenews.com/nikki-bella-addresses-fans-blaming-her-ruining-relationship-john-cena/",
     "date": "Tue, 08 Dec 2026 12:19:02 +0000",
@@ -128,25 +148,5 @@
       "rendered": "WWE RAW Results, Highlights and Key Moments for December 7, 2026"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-raw-preview-for-december-7-2026-confirmed-matches-start-time-and-how-to-watch-39.jpg?x88355"
-  },
-  {
-    "id": 802279261,
-    "link": "https://www.ringsidenews.com/terri-runnels-dui-arrest-listing-uncovered-flying-under-radar/",
-    "date": "Mon, 07 Dec 2026 23:38:09 +0000",
-    "date_gmt": "2026-12-07T23:38:09.000Z",
-    "title": {
-      "rendered": "Terri Runnels’ DUI Arrest Listing Uncovered After Flying Under the Radar"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/terri-runnels-dui-arrest-listing-uncovered-after-flying-under-the-radar-54.jpg?x88355"
-  },
-  {
-    "id": 802279253,
-    "link": "https://www.ringsidenews.com/dustin-rhodes-terri-runnels-3-year-old-grandson-fatally-shot-inside-florida-home/",
-    "date": "Mon, 07 Dec 2026 23:00:04 +0000",
-    "date_gmt": "2026-12-07T23:00:04.000Z",
-    "title": {
-      "rendered": "Dustin Rhodes and Terri Runnels’ 3-Year-Old Grandson Fatally Shot Inside Florida Home"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/dustin-rhodes-and-terri-runnels-3-year-old-grandson-fatally-shot-inside-florida-home-36.jpg?x88355"
   }
 ]

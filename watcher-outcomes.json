@@ -1,23 +1,18 @@
 {
- "https://www.ringsidenews.com/nikki-bella-addresses-fans-blaming-her-ruining-relationship-john-cena": {
+ "https://www.ringsidenews.com/wwe-nxt-preview-december-8-2026-confirmed-matches-start-time-how-watch": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T12:24:53.055Z"
+  "at": "2026-12-08T12:59:04.714Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-roasts-man-who-says-shes-pushing-40-without-husband-kids": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
   "retry": true,
-  "at": "2026-12-08T12:23:27.321Z"
+  "at": "2026-12-08T12:49:30.084Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-12-results-12-8": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T12:39:52.997Z"
- },
- "https://www.ringsidenews.com/alarming-statistic-emerges-about-gunthers-wwe-win-loss-record-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T12:14:09.859Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -63,6 +58,11 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-08T12:25:14.423Z"
+ },
+ "https://www.ringsidenews.com/nikki-bella-addresses-fans-blaming-her-ruining-relationship-john-cena": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T12:24:53.055Z"
  },
  "https://www.fightful.com/wrestling/gunther-doesnt-think-about-his-retirement-scenario-theres-a-good-chance-i-will-just-disappear-at-some-point": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1998,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T18:10:25.948Z"
- },
- "https://www.ringsidenews.com/tony-khan-claims-he-big-creative-plans-aew-revolution-2027": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T18:04:47.244Z"
  }
 }
