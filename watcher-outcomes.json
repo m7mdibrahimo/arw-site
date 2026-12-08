@@ -119,11 +119,6 @@
   "retry": false,
   "at": "2026-12-08T03:29:34.359Z"
  },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T03:12:01.981Z"
- },
  "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
