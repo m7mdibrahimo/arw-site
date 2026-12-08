@@ -1,103 +1,108 @@
 {
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الأولى: نزال فرق",
   "retry": true,
-  "at": "2026-12-08T10:09:34.948Z"
+  "at": "2026-12-08T10:40:23.320Z"
  },
  "https://www.fightful.com/wrestling/nwa-powerrr-results-12-5-heath-wins-gold": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T10:06:37.913Z"
+  "at": "2026-12-08T10:37:45.797Z"
  },
  "https://www.fightful.com/boxing/dana-white-says-donald-trump-will-sign-muhammad-ali-american-boxing-revival-act-bill-at-white-house": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T09:58:27.986Z"
+  "at": "2026-12-08T10:37:02.342Z"
  },
  "https://www.fightful.com/wrestling/stephanie-vaquer-vs-bayley-set-for-12-14-wwe-raw": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T09:56:21.608Z"
+  "at": "2026-12-08T10:36:05.063Z"
  },
- "https://www.fightful.com/wrestling/orlando-city-council-approves-tax-incentives-for-100-million-wwe-performance-center": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T09:54:37.765Z"
+ "https://www.fightful.com/wrestling/seth-rollins-teaming-with-mystery-partner-to-face-the-946-at-wwe-wrestlepalooza": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T10:35:20.876Z"
  },
  "https://www.fightful.com/wrestling/the-hardys-to-defend-hog-tag-team-titles-at-hog-revelations": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-08T09:53:56.137Z"
+  "at": "2026-12-08T10:30:37.919Z"
+ },
+ "https://www.fightful.com/wrestling/royce-keys-steals-world-heavyweight-title-the-946-attacks-seth-rollins-on-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T10:24:51.645Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-7-2026-sol-ruca-vs-lyra-valkyria-bayley-stephanie-vaquer-vs-judgment-day-more": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T09:52:22.877Z"
+  "at": "2026-12-08T10:24:51.467Z"
  },
  "https://www.fightful.com/wrestling/trailer-released-for-dynamite-kid-movie": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T09:51:50.799Z"
+  "at": "2026-12-08T10:24:20.602Z"
  },
  "https://www.fightful.com/wrestling/gunther-doesnt-think-about-his-retirement-scenario-theres-a-good-chance-i-will-just-disappear-at-some-point": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T09:47:37.443Z"
+  "at": "2026-12-08T10:23:54.904Z"
  },
  "https://www.fightful.com/wrestling/izzy-moreno-putting-career-on-the-line-against-kylie-rae": {
-  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T09:47:37.342Z"
+  "at": "2026-12-08T10:23:54.765Z"
  },
  "https://www.fightful.com/wrestling/blcksmth-united-empire-tracksuit-now-available-for-pre-order-wwe-raw-preview-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-08T09:46:55.105Z"
+  "at": "2026-12-08T10:22:38.083Z"
  },
  "https://www.fightful.com/wrestling/gunther-comments-on-possibly-retiring-the-rock-or-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T09:44:50.236Z"
+  "at": "2026-12-08T10:21:57.108Z"
  },
  "https://www.fightful.com/wrestling/mlw-signs-colton-theron-vaught": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-08T09:44:50.138Z"
+  "at": "2026-12-08T10:21:56.971Z"
  },
  "https://www.fightful.com/wrestling/report-wwe-worlds-collide-doomsday-to-be-archived-on-disney": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T09:43:50.971Z"
+  "at": "2026-12-08T10:20:30.556Z"
  },
  "https://www.fightful.com/wrestling/thunder-rosa-on-persephone-her-youth-hunger-talent-and-natural-charisma-allow-her-to-flourish-the-way-that-she-does": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T09:43:50.875Z"
+  "at": "2026-12-08T10:20:30.412Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-6": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T09:42:44.874Z"
+  "at": "2026-12-08T10:15:14.890Z"
  },
  "https://www.fightful.com/wrestling/wwe-wrestlepaloozas-first-hour-to-air-on-espn-and-espn-app": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T09:42:44.756Z"
+  "at": "2026-12-08T10:15:14.729Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-to-wrestle-last-match-at-madison-square-garden-on-december-26": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T09:42:44.629Z"
+  "at": "2026-12-08T10:15:14.547Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-do-want-to-get-my-neck-tattooed-at-some-point-i-think-thats-number-one-on-the-list-now": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-08T09:42:44.467Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T10:15:14.316Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-the-homogenization-of-pro-wrestling-is-really-taking-over-everywhere": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-08T09:41:44.876Z"
+  "at": "2026-12-08T10:13:49.394Z"
  },
  "https://www.ringsidenews.com/number-one-contenders-match-announced-next-weeks-wwe-raw": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -108,6 +113,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T10:07:59.932Z"
+ },
+ "https://www.fightful.com/wrestling/orlando-city-council-approves-tax-incentives-for-100-million-wwe-performance-center": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T09:54:37.765Z"
  },
  "https://www.ringsidenews.com/wwe-wrestlepalooza-espn-match-plans-changed-following-inaccurate-report": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -148,16 +158,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T08:09:50.466Z"
- },
- "https://www.fightful.com/wrestling/seth-rollins-teaming-with-mystery-partner-to-face-the-946-at-wwe-wrestlepalooza": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T07:58:01.266Z"
- },
- "https://www.fightful.com/wrestling/royce-keys-steals-world-heavyweight-title-the-946-attacks-seth-rollins-on-wwe-raw": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T07:58:00.482Z"
  },
  "https://www.fightful.com/wrestling/thunder-rosa-talks-aew-revolution-2027-says-she-wants-to-finally-wrestle-in-los-angeles-for-aew": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
