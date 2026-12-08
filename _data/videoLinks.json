@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T22:07:14.464Z",
+ "checkedAt": "2026-12-08T13:45:22.395Z",
  "links": {
   "https://ok.ru/videoembed/17533505243744": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-05-10-2026/",
@@ -13495,7 +13495,7 @@
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://fembed.co/embed/AGrak-Aax_SYz": {
    "page": "https://arab-wrestling.com/shows/ufc-fight-night-295-adesanya-vs-kopylov/",
@@ -13524,133 +13524,155 @@
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://vidtube.one/embed-g3uqgfw623g7.html": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-10-05-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://fembed.co/embed/x_7rMH-uvFZKE": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-10-05-12-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z",
-   "lastOk": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z",
+   "lastOk": "2026-12-08T13:45:22.395Z"
   },
   "https://ok.ru/videoembed/18457865423456": {
    "page": "https://arab-wrestling.com/shows/mlw-fusion-05-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://vidtube.one/embed-q2mohmnamgms.html": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-11-06-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://fembed.co/embed/j2E_XZg-2EsNZ": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-11-06-12-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z",
-   "lastOk": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z",
+   "lastOk": "2026-12-08T13:45:22.395Z"
   },
   "https://hgcloud.to/e/fjn26doa70mt": {
    "page": "https://arab-wrestling.com/shows/njpw-world-tag-league-night-10-05-12-2026/",
    "status": "ok",
-   "reason": "the video plays (after the player's first source failed)",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z",
-   "lastOk": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z",
+   "lastOk": "2026-12-08T13:45:22.395Z"
   },
   "https://vidtube.one/embed-9obdzwpdlm6g.html": {
    "page": "https://arab-wrestling.com/shows/mlw-fusion-05-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://fembed.co/embed/EYp9a_g-9zyrK": {
    "page": "https://arab-wrestling.com/shows/mlw-fusion-05-12-2026/",
    "status": "ok",
-   "reason": "the video plays",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z",
-   "lastOk": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z",
+   "lastOk": "2026-12-08T13:45:22.395Z"
   },
   "https://ok.ru/videoembed/18457865161312": {
    "page": "https://arab-wrestling.com/shows/lucha-libre-aaa-05-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://vidtube.one/embed-neum9dg2dm4t.html": {
    "page": "https://arab-wrestling.com/shows/lucha-libre-aaa-05-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://fembed.co/embed/z4jv_wioJ-EY8": {
    "page": "https://arab-wrestling.com/shows/lucha-libre-aaa-05-12-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z",
-   "lastOk": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z",
+   "lastOk": "2026-12-08T13:45:22.395Z"
   },
   "https://ok.ru/videoembed/18464511036000": {
    "page": "https://arab-wrestling.com/shows/ufc-fight-night-295-adesanya-vs-kopylov/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://fembed.co/embed/z-gp8s_W4MXFX": {
    "page": "https://arab-wrestling.com/shows/cmll-viernes-espectacular-04-12-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z",
-   "lastOk": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z",
+   "lastOk": "2026-12-08T13:45:22.395Z"
   },
   "https://vidtube.one/embed-y5348qjby7mx.html": {
    "page": "https://arab-wrestling.com/shows/cmll-viernes-espectacular-04-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://ok.ru/videoembed/18464510970464": {
    "page": "https://arab-wrestling.com/shows/cmll-viernes-espectacular-04-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://vidtube.one/embed-ch6vkr29o6ke.html": {
    "page": "https://arab-wrestling.com/shows/ufc-fight-night-295-adesanya-vs-kopylov/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z"
   },
   "https://fembed.co/embed/nNYp-DHU_EtuK": {
    "page": "https://arab-wrestling.com/shows/ufc-fight-night-295-adesanya-vs-kopylov/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-07T22:07:14.464Z",
-   "lastOk": "2026-12-07T22:07:14.464Z"
+   "checked": "2026-12-08T13:45:22.395Z",
+   "lastOk": "2026-12-08T13:45:22.395Z"
+  },
+  "https://fembed.co/embed/NoPjOvD-Eq_4W": {
+   "page": "https://arab-wrestling.com/shows/wwe-raw-07-12-2026/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-08T13:45:22.395Z",
+   "lastOk": "2026-12-08T13:45:22.395Z"
+  },
+  "https://vidtube.one/embed-ckfq92tehgf7.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-raw-07-12-2026/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-08T13:45:22.395Z"
+  },
+  "https://ok.ru/videoembed/18473914141280": {
+   "page": "https://arab-wrestling.com/shows/wwe-raw-07-12-2026/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-08T13:45:22.395Z"
   }
  },
  "broken": [
