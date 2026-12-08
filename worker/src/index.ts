@@ -392,7 +392,7 @@ type PublishState = {
   tiktokToken?: TikTokToken;
 };
 
-type HeldEntry = { at: number; title: string; url: string; image?: string; reason: "result" | "return" | "show"; why?: "title" | "lead" | "ai" | "flag" | "old" | "debut"; lead?: string; note?: string; releasedAt?: number; dismissedAt?: number; by?: string };
+type HeldEntry = { at: number; title: string; url: string; image?: string; reason: "result" | "return" | "show"; why?: "title" | "lead" | "ai" | "flag" | "old" | "debut"; lead?: string; endAt?: number; note?: string; releasedAt?: number; dismissedAt?: number; by?: string };
 
 /** The content file behind a feed item («./content/news/2026…-x.md» → «2026…-x»): its lasting identity. */
 export function contentFileId(item: { inputPath?: string } | null | undefined): string {
@@ -2036,14 +2036,15 @@ export function mentionsReturned(text: unknown, names: string[]): boolean {
 /** The distinctive words of the shows whose results report («نتائج عرض …») was still being updated in the last `hours`:
  *  «AEW WrestleDream» → wrestledream. A story naming one of them can't be called «old» (the spoiler shield). */
 export function recentEventWords(items: any[], now = Date.now(), hours = 12): string[] {
-  const generic = new Set(["live", "night", "show", "results", "special", "edition", "episode", "updates", "with", "from", "wrestling", "championship"]);
+  // three-letter shows count too: «raw», «nxt» were never read, so a fresh RAW was invisible here (INCIDENTS #1573)
+  const generic = new Set(["live", "night", "show", "results", "special", "edition", "episode", "updates", "with", "from", "wrestling", "championship", "wwe", "aew", "the", "and", "vs"]);
   const out = new Set<string>();
   for (const it of items || []) {
     const title = String(it?.title || "");
     if (!/^نتائج\s+(?:عرض|حلقة)/.test(title)) continue;
     const at = Math.max(Date.parse(it?.date || "") || 0, Date.parse(it?.published_at || "") || 0);
     if (!(now - at < hours * 3600_000)) continue;
-    for (const w of title.toLowerCase().match(/[a-z][a-z'-]{3,}/g) || []) if (!generic.has(w)) out.add(w);
+    for (const w of title.toLowerCase().match(/[a-z][a-z'-]{2,}/g) || []) if (!generic.has(w)) out.add(w);
   }
   return [...out];
 }
@@ -2243,8 +2244,11 @@ export function isResultsArticle(title: string = ""): boolean {
  * RAW debut stayed off social for hours after #159 (INCIDENTS #174). A title/lead hold is re-read
  * with the current word rules; an AI hold stands until the story itself says it isn't a spoiler.
  */
-export function stillSpoiler(h: { why?: string; title?: string; lead?: string }, item?: any): boolean {
+export function stillSpoiler(h: { why?: string; title?: string; lead?: string }, item?: any, recent?: string[]): boolean {
   if (item?.social_spoiler === true) return true; // the meaning check still says spoiler
+  // the meaning check read the whole story and found no spoiler, and it names no show that ended in the last 6 hours:
+  // words alone («لن يعود», «الفائزين», a result from a show 10 days old) never hold it (owner 2026-12-09, INCIDENTS #1573)
+  if (recent && h.why !== "debut" && item?.social_spoiler === false && !namesRecentEvent(`${h.title || ""} ${h.lead || ""}`, recent)) return false;
   // The meaning check now says the event is old (an edit, or the age fix in #223): the words don't hold it
   if (item?.social_spoiler === false && item?.social_spoiler_age === "old") return false;
   if (h.why === "title") return isSingleMatchSpoiler(String(h.title || ""), "");
@@ -2567,8 +2571,9 @@ export async function runWatcherPoll(env: Env): Promise<void> {
   {
     const nowMs = Date.now();
     const byKey = new Map(items.map((it: any) => [sanitizeKey(normalizeArticleUrl(env.SITE_ORIGIN + (it.url || ""))), it]));
+    const recent6 = recentEventWords(items, nowMs, 6);
     const due = Object.entries(state.held || {}).filter(([k, h]) => h && !h.releasedAt && !h.dismissedAt
-      && nowMs - h.at < 36 * 3600_000 && (nowMs - h.at >= HOLD_RELEASE_MS || !stillSpoiler(h, byKey.get(k))));
+      && nowMs - h.at < 36 * 3600_000 && (nowMs >= holdUntil(h) || !stillSpoiler(h, byKey.get(k), recent6)));
     if (due.length) {
       state.released = state.released || {};
       for (const [k, h] of due) {
@@ -2576,7 +2581,7 @@ export async function runWatcherPoll(env: Env): Promise<void> {
         for (const p of ["telegram", "facebook", "instagram", "x"] as const) delete state[p][k];
         for (const d of Object.keys(state.deferrals || {})) if (d.endsWith(`:${k}`)) delete state.deferrals![d];
         h.releasedAt = nowMs;
-        h.by = nowMs - h.at >= HOLD_RELEASE_MS ? "تلقائي بعد ١٨ ساعة" : "تلقائي: القاعدة اللي حجزته اتصلحت";
+        h.by = nowMs >= holdUntil(h) ? (h.reason === "return" ? "تلقائي بعد ١٨ ساعة" : "تلقائي بعد ٦ ساعات من نهاية العرض") : "تلقائي: مفيهوش حرق";
       }
       const w = await githubWriteState(env, state, currentSha, `social shield: release ${due.length} held stor${due.length === 1 ? "y" : "ies"} after 18 hours`).catch(() => ({ ok: false }));
       if (!w.ok) return; // someone else wrote first: next minute reads the fresh state
@@ -2712,6 +2717,7 @@ export async function runWatcherPoll(env: Env): Promise<void> {
     .slice(0, MAX_EXPENSIVE_PER_TICK);
 
   const recentEvents = recentEventWords(items);
+  const recentEvents6 = recentEventWords(items, Date.now(), 6);
   const recentReturns = returnedNames(items, state.held);
   let channelHtml: string | undefined;
   for (const { item, freshFrom, key, tgDone, fbDone, igDone, xDone } of toProcess) {
@@ -2742,6 +2748,10 @@ export async function runWatcherPoll(env: Env): Promise<void> {
       // clean stories (a tribute, a medical clearance, a match announcement) off social
       // (INCIDENTS #104). A flagged story is held only when that opening gives something away.
       let why: HeldEntry["why"] | "" = isSingleMatchSpoiler(item.title, "") ? "title" : "";
+      // The meaning check found nothing and the story names no show that ended in the last 6 hours: a word match alone
+      // («لن يعود» in a quote, a result from a show 10 days old, «الفائزين والخاسرين») holds nothing (INCIDENTS #1573)
+      const judgedClean = item.social_spoiler === false && !namesRecentEvent(`${item.title || ""} ${item.headline || ""} ${item.description || ""}`, recentEvents6);
+      if (judgedClean) why = "";
       // The title's words say «result» but the meaning check read the finished text and found the
       // event is over a week old («… when he won the AEW title» — last April): not a spoiler.
       // Only this exact, stated reason overrules the words (INCIDENTS #107).
@@ -2756,7 +2766,7 @@ export async function runWatcherPoll(env: Env): Promise<void> {
       // Second opinion written with the story: an AI read of the finished title + opening for
       // what they mean (word lists always miss a phrasing). Either one saying «spoils» holds it.
       if (!why && item.social_spoiler === true) why = "ai";
-      if (!why && !statedOld && item.single_match_result === true) {
+      if (!why && !statedOld && !judgedClean && item.single_match_result === true) {
         lead = String(item.headline || item.description || "");
         if (!lead) {
           try { const r = await fetch(cacheBust(env.SITE_ORIGIN + (item.url || "")), { headers: { "Cache-Control": "no-cache" } }); if (r.ok) lead = extractSnippetFromHtml(await r.text()); } catch { /* next minute */ }
@@ -2775,7 +2785,7 @@ export async function runWatcherPoll(env: Env): Promise<void> {
         state.held = state.held || {};
         // Only a story that reached no platform yet is «held»; one already out (a title edited
         // into a spoiler later) is just stopped from going further.
-        if (!reachedAny) state.held[key] = { at: now, title: String(item.title || "").slice(0, 240), url: String(item.url || ""), image: item.image || "", reason: why === "debut" ? "return" : why === "ai" ? (item.social_spoiler_kind === "return" ? "return" : item.social_spoiler_kind === "show" ? "show" : "result") : spoilerReason(why === "title" ? item.title : lead), why, ...(lead ? { lead: lead.slice(0, 240) } : {}), ...(item.social_spoiler_note ? { note: String(item.social_spoiler_note).slice(0, 200) } : {}) };
+        if (!reachedAny) state.held[key] = { at: now, title: String(item.title || "").slice(0, 240), url: String(item.url || ""), image: item.image || "", reason: why === "debut" ? "return" : why === "ai" ? (item.social_spoiler_kind === "return" ? "return" : item.social_spoiler_kind === "show" ? "show" : "result") : spoilerReason(why === "title" ? item.title : lead), why, ...(lead ? { lead: lead.slice(0, 240) } : {}), ...(showEndFor(`${item.title || ""} ${lead} ${item.social_spoiler_note || ""}`, items, now) ? { endAt: showEndFor(`${item.title || ""} ${lead} ${item.social_spoiler_note || ""}`, items, now) } : {}), ...(item.social_spoiler_note ? { note: String(item.social_spoiler_note).slice(0, 200) } : {}) };
         for (const [k, h] of Object.entries(state.held)) if (now - (h?.at || 0) > 7 * 86400_000) delete state.held[k];
         await githubWriteState(env, state, currentSha, `social shield: skip single-match spoiler ${key}`).catch(() => {});
         continue;
@@ -3033,6 +3043,27 @@ async function studioOverview(env: Env, body: any) {
 const HELD_WINDOW_MS = 24 * 3600_000;
 /** The owner: a hold lasts 18 hours (12 from 2 Oct — INCIDENTS #215, #230; 18 since 11 Oct — #422). */
 const HOLD_RELEASE_MS = 18 * 3600_000;
+/** The owner's two durations (INCIDENTS #1573): a return or debut is held 18 hours; a result or something that happened
+ *  on a show is a spoiler for 6 hours from the end of that show (its results report's last update), then it goes out.
+ *  Holds kept a RAW result off social for 19 hours. */
+const SPOILER_AFTER_SHOW_MS = 6 * 3600_000;
+export function holdUntil(h: { at: number; reason?: string; endAt?: number }): number {
+  if (h.reason === "return") return h.at + HOLD_RELEASE_MS;
+  return Math.min(h.at + HOLD_RELEASE_MS, (Number(h.endAt) || h.at) + SPOILER_AFTER_SHOW_MS);
+}
+/** When the show a story talks about ended: the newest update of a results report («نتائج عرض …») from the last
+ *  12 hours whose show the text names; 0 when it names none. */
+export function showEndFor(text: unknown, items: any[], now = Date.now()): number {
+  let end = 0;
+  for (const it of items || []) {
+    const title = String(it?.title || "");
+    if (!/^نتائج\s+(?:عرض|حلقة)/.test(title)) continue;
+    const at = Math.max(Date.parse(it?.date || "") || 0, Date.parse(it?.published_at || "") || 0, Date.parse(it?.updated_at || "") || 0);
+    if (!(now - at < 12 * 3600_000) || at <= end) continue;
+    if (namesRecentEvent(text, recentEventWords([it], now, 12))) end = at;
+  }
+  return end;
+}
 async function studioHeld(env: Env) {
   const stateFile = await readRepoFile(env, env.GITHUB_STATE_PATH);
   const state: any = stateFile ? JSON.parse(stateFile.content) : {};
@@ -3043,7 +3074,7 @@ async function studioHeld(env: Env) {
     .filter(([, h]) => h && now - (h.releasedAt || h.dismissedAt || h.at) < HELD_WINDOW_MS)
     .map(([key, h]) => {
       const after = (p: string) => (h.releasedAt && Number(state[p]?.[key]) > h.releasedAt ? Number(state[p][key]) : 0);
-      return { ...h, key, sent: h.releasedAt ? { telegram: after("telegram"), facebook: after("facebook"), instagram: after("instagram") } : null };
+      return { ...h, key, until: holdUntil(h), sent: h.releasedAt ? { telegram: after("telegram"), facebook: after("facebook"), instagram: after("instagram") } : null };
     })
     .sort((a, b) => (b.at || 0) - (a.at || 0));
   return { success: true, items };

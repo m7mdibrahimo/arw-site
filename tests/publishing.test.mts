@@ -1621,7 +1621,8 @@ test('an old result named in the title (last April) goes out when the meaning ch
   for (let i = 0; i < 4; i++) await runWatcherPoll({ ...env, GITHUB_REPO: 'repo-old', SITE_ORIGIN: 'https://site.test', GITHUB_STATE_PATH: '_data/publish-state.json' } as any);
   const after = JSON.parse(Buffer.from(database.records.get(file)!.content, 'base64').toString());
   assert.ok(!after.held?.['httpssitetestnewsold-win'], 'stated over a week old: not held');
-  assert.equal(after.held?.httpssitetestnewsunsure?.why, 'title', 'the words win when the check does not say «old»');
+  // since INCIDENTS #1573 a «no spoiler» verdict stands unless the story names a show that ended in the last 6 hours
+  assert.ok(!after.held?.httpssitetestnewsunsure, 'the check found no spoiler and no fresh show is named: not held');
   assert.equal(after.held?.['httpssitetestnewsno-verdict']?.why, 'title', 'no verdict: the words decide');
 });
 
@@ -1640,8 +1641,9 @@ test('«ة» glued to the next word gets its space back', () => {
   assert.equal(autoFix('المصارعة الحرة وجماعة'), 'المصارعة الحرة وجماعة', 'correct text untouched');
 });
 
-test('a held story goes out on its own 18 hours after the hold — unless the owner chose «سيبه»', async t => {
-  // Owner's rule, 2026-09-29; 12 hours since 2026-09-30 (INCIDENTS #157); 6 hours since 2026-10-02 (#215); 18 hours since 2026-10-11 (#422)
+test('a held story goes out on its own — a result 6 hours after its show, a return 18 hours — unless the owner chose «سيبه»', async t => {
+  // Owner's rule, 2026-09-29; 12 hours since 2026-09-30 (INCIDENTS #157); 6 hours since 2026-10-02 (#215); 18 hours since 2026-10-11 (#422);
+  // a result/show spoiler 6 hours from the show's end, a debut/return 18 hours (owner 2026-10-18, INCIDENTS #1573)
   const database = ledger();
   const hours = (h: number) => new Date(Date.now() - h * 3600_000).toISOString();
   const items = [
@@ -1654,7 +1656,7 @@ test('a held story goes out on its own 18 hours after the hold — unless the ow
   const state: any = { telegram: {}, facebook: {}, instagram: {}, x: {}, cooldowns: {}, held: {} };
   for (const [k, h] of [[keys.a, 19], [keys.b, 16], [keys.c, 25]] as [string, number][]) {
     for (const p of ['telegram', 'facebook', 'instagram', 'x']) state[p][k] = stamp(h);
-    state.held[k] = { at: stamp(h), title: 'فلان يهزم علان في عرض RAW', url: '/news/x/', reason: 'result', why: 'title' };
+    state.held[k] = { at: stamp(h), title: 'فلان يهزم علان في عرض RAW', url: '/news/x/', reason: 'return', why: 'title' };
   }
   state.held[keys.c].dismissedAt = stamp(20);
   const file = '/repos/owner/repo-24h/contents/_data/publish-state.json';
@@ -1671,8 +1673,37 @@ test('a held story goes out on its own 18 hours after the hold — unless the ow
   assert.ok(after.held[keys.a].releasedAt && after.released[keys.a], 'held 19h ago: released');
   assert.equal(after.held[keys.a].by, 'تلقائي بعد ١٨ ساعة');
   assert.ok(opened.some(p => p.startsWith('/news/held-25h')), 'and on its way to the platforms');
-  assert.ok(!after.held[keys.b].releasedAt, 'held 16h ago (past the old 12h): still held');
+  assert.ok(!after.held[keys.b].releasedAt, 'a return held 16h ago: still held');
   assert.ok(!after.held[keys.c].releasedAt, 'the owner kept it off: stays off');
+});
+
+test('a result hold ends 6 hours after its show ended, not 18 hours after the hold (INCIDENTS #1573)', async t => {
+  const database = ledger();
+  const hours = (h: number) => new Date(Date.now() - h * 3600_000).toISOString();
+  const items = [
+    { url: '/news/after-show/', title: 'فلان يهزم علان في عرض RAW', description: 'تفاصيل', kind: 'news', date: hours(8), published_at: hours(8) },
+    { url: '/news/fresh-show/', title: 'فلان يهزم علان في عرض NXT', description: 'تفاصيل', kind: 'news', date: hours(3), published_at: hours(3) },
+  ];
+  const stamp = (h: number) => Date.now() - h * 3600_000;
+  const a = 'httpssitetestnewsafter-show', b = 'httpssitetestnewsfresh-show';
+  const state: any = { telegram: {}, facebook: {}, instagram: {}, x: {}, cooldowns: {}, held: {} };
+  for (const [k, h, end] of [[a, 8, 7], [b, 3, 2]] as [string, number, number][]) {
+    for (const p of ['telegram', 'facebook', 'instagram', 'x']) state[p][k] = stamp(h);
+    state.held[k] = { at: stamp(h), endAt: stamp(end), title: 'فلان يهزم علان', url: '/news/x/', reason: 'result', why: 'title' };
+  }
+  const file = '/repos/owner/repo-6h/contents/_data/publish-state.json';
+  database.records.set(file, { sha: 'initial', content: Buffer.from(JSON.stringify(state)).toString('base64') });
+  t.mock.method(globalThis, 'fetch', async (input: any, init: any) => {
+    const url = String(input);
+    if (url.startsWith('https://site.test/watcher-recent-content.json')) return Response.json(items);
+    if (url.startsWith('https://site.test/')) return new Response('', { status: 404 });
+    return database.fetch(input, init);
+  });
+  for (let i = 0; i < 3; i++) await runWatcherPoll({ ...env, GITHUB_REPO: 'repo-6h', SITE_ORIGIN: 'https://site.test', GITHUB_STATE_PATH: '_data/publish-state.json' } as any);
+  const after = JSON.parse(Buffer.from(database.records.get(file)!.content, 'base64').toString());
+  assert.ok(after.held[a].releasedAt, 'the show ended 7 hours ago: out');
+  assert.equal(after.held[a].by, 'تلقائي بعد ٦ ساعات من نهاية العرض');
+  assert.ok(!after.held[b].releasedAt, 'the show ended 2 hours ago: still held');
 });
 
 test('the writer notes why a source story did not become an article, for the panel', () => {

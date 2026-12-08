@@ -2929,6 +2929,16 @@ function statedMonthDays(text: string): { m: number; d: number }[] {
   return out.filter(x => x.d >= 1 && x.d <= 31);
 }
 
+/** What makes something that happened on a show a spoiler: a result, a title changing hands, a return or debut, or a
+ *  surprise — an attack, a betrayal, an injury. A match made for a coming show, a tournament's rules, a card or an
+ *  interview are not (owner 2026-12-09: «بيحجب اخبار عادية جدا مفهاش اي حاجة», INCIDENTS #1573). */
+export function showSurprise(sourceTitle: string, arabicLead: string): boolean {
+  const en = (sourceTitle || "").toLowerCase();
+  if (/\b(?:attack(?:s|ed)?|assault(?:s|ed)?|ambush(?:es|ed)?|betray(?:s|ed)?|turns? on|turned on|heel turn|face turn|returns?|returned|debut(?:s|ed)?|surprise|injur(?:y|ed|es)|wins?|won|defeats?|defeated|beats?|retains?|retained|captures?|captured|new champion|pins?|pinned|eliminat(?:es|ed))\b/.test(en)) return true;
+  const ar = arabicLead || "";
+  return /(?<![\u0621-\u064A])(?:و|ف)?(?:يهاجم|تهاجم|يهاجمون|هاجم|هاجمت|هاجموا|هجوم|اعتداء|يعتدي|تعتدي|ينقلب|تنقلب|انقلب|انقلبت|خيانة|يخون|تخون|خان|يغدر|غدر|يعود|تعود|عودة|عاد|عادت|ظهور|يظهر|تظهر|ظهر|ظهرت|يفوز|تفوز|فاز|فازت|يهزم|تهزم|هزم|هزمت|يحتفظ|تحتفظ|احتفظ|احتفظت|يخسر|تخسر|خسر|خسرت|ينتزع|تنتزع|انتزع|يتوج|تتوج|تتويج|توج|بطل جديد|بطلة جديدة|يثبت|تثبت|ثبت|إصابة|يصاب|تصاب|أصيب|أصيبت|يقصي|تقصي|أقصى)(?![\u0621-\u064A])/.test(ar);
+}
+
 /**
  * Something that happened ON a show that aired in the last 24 hours — a match made during it, a
  * contract signing, an attack, an appearance — is a spoiler of that show, not only a result: «Big
@@ -3119,9 +3129,9 @@ ${shows.length ? `العروض اللي اتذاعت في آخر ٦ ساعات (
 اعتبره حرق (spoils = true) لو النص اللي هيتنشر (العنوان أو أول الخبر) يكشف بأي صياغة، صريحة أو ضمنية، حدث حصل في آخر ٦ ساعات:
 - مين فاز أو خسر في نزال، أو احتفظ بلقب أو خسره أو فاز بيه، أو تأهل أو خرج، أو إن النزال اتوقف أو انتهى بشكل معين (kind = "result").
 - إن مصارع رجع أو ظهر لأول مرة أو عمل ظهور مفاجئ في عرض (kind = "return").
-- أي حاجة حصلت جوه عرض اتذاع في آخر ٦ ساعات: نزال اتعلن أو عقد اتوقّع خلال العرض، هجوم، مواجهة، فقرة، ظهور، مين هيتحدى مين على لقب (kind = "show"). مثال: «إضافة نزال إلى موني إن ذا بانك خلال عرض رو» أو «أوبا فيمي يواجه برونسون ريد بعد توقيع العقد في رو هذا الأسبوع» = حرق لو رو اتذاع في آخر ٦ ساعات.
+- مفاجأة حصلت جوه عرض اتذاع في آخر ٦ ساعات وبتكشف اللي حصل فيه: هجوم، أو خيانة أو انقلاب، أو إصابة في العرض، أو ظهور مفاجئ (kind = "show"). مثال: «فريق ذا 946 يهاجم سيث رولينز في رو» = حرق لو رو اتذاع في آخر ٦ ساعات. (صاحب الموقع، ديسمبر ٢٠٢٦: الحجب للحرق الحقيقي بس — إعلان نزال جاي حتى لو اتعلن جوه العرض، أو قواعد بطولة، أو شكل العرض، أو مين هيواجه مين في عرض جاي = مش حرق.)
 
-مش حرق (spoils = false): أي حدث عدّى عليه أكتر من ٦ ساعات، أو إعلان نزال جاي اتعلن بره العروض (بيان أو موقع رسمي أو سوشيال قبل العرض)، أو معاينة لعرض لسه ماتذاعش، أو توقعات، أو تصريحات ومقابلات من غير نتيجة، أو إصابات وحالة صحية، أو تعاقدات ورحيل، أو وفاة وتأبين، أو كواليس، أو نسب مشاهدة، أو عودة لسه محصلتش (بيتمنى، ممكن، هل هيرجع)، أو خبر عن تقرير نتائج كامل لعرض.
+مش حرق (spoils = false): أي حدث عدّى عليه أكتر من ٦ ساعات، أو إعلان نزال أو عرض جاي (حتى لو اتعلن جوه عرض الليلة)، أو قواعد بطولة أو شكلها، أو كلام مصارع عن عرض قديم، أو معاينة لعرض لسه ماتذاعش، أو توقعات، أو تصريحات ومقابلات من غير نتيجة، أو إصابات وحالة صحية، أو تعاقدات ورحيل، أو وفاة وتأبين، أو كواليس، أو نسب مشاهدة، أو عودة لسه محصلتش (بيتمنى، ممكن، هل هيرجع)، أو خبر عن تقرير نتائج كامل لعرض.
 
 قول كمان الحدث اللي بيتكلم عنه النص (النزال أو العودة أو اللي حصل في العرض) حصل إمتى: "recent" لو في آخر ٦ ساعات أو مش واضح، "old" لو واضح إنه عدّى عليه أكتر من ٦ ساعات (تاريخ أو يوم أو شهر في النص، أو «الأسبوع اللي فات»، أو إن المصدر نفسه نشر بعد العرض بأكتر من يوم)، "none" لو مفيش نزال ولا عودة في النص أصلًا.
 
@@ -5214,7 +5224,10 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // show's name and a fixed line only, never a result — the owner's call (INCIDENTS #168).
   let socialVerdict = isShowResultsArticle(rawTitle, plainText) || isTapingSpoiler(rawTitle, rewritten.title) ? null : await judgeSocialSpoiler(rewritten.title, finalBody, rawTitle, postDateGmtForSocial).catch(() => null);
   // Something that happened on a show that just aired is held whatever the model said (INCIDENTS #114)
-  if (!isShowResultsArticle(rawTitle, plainText) && !socialVerdict?.spoils && happenedOnRecentShow(rawTitle, `${rewritten.title} ${socialOpening(finalBody)}`)) {
+  // …only a real spoiler: a result, a return or a surprise (attack, betrayal, injury); a match made for a coming show,
+  // a tournament's rules or an interview held normal stories for a whole day (owner 2026-12-09, INCIDENTS #1573)
+  if (!isShowResultsArticle(rawTitle, plainText) && !socialVerdict?.spoils && happenedOnRecentShow(rawTitle, `${rewritten.title} ${socialOpening(finalBody)}`)
+      && showSurprise(rawTitle, `${rewritten.title} ${socialOpening(finalBody)}`)) {
     socialVerdict = { spoils: true, kind: "show", age: "recent", note: "حصل جوه عرض اتذاع في آخر ٦ ساعات، فهو حرق من العرض" };
   }
   if (socialVerdict) console.log(`[Watcher] Social check: ${socialVerdict.spoils ? `🛡️ spoils (${socialVerdict.kind})` : "clean"} — ${socialVerdict.note}`);
