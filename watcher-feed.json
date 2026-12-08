@@ -1,5 +1,15 @@
 [
   {
+    "id": 342879,
+    "link": "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more/",
+    "date": "2026-12-08T01:50:00",
+    "date_gmt": "2026-12-08T06:50:00",
+    "title": {
+      "rendered": "CMLL Lunes Clásico Results (12/7/2026): Sky Team vs. Soberano Jr. &amp; Yutani, Villano III Jr., More"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08014333/image-481-scaled.png"
+  },
+  {
     "id": 342857,
     "link": "https://www.fightful.com/wrestling/nwa-powerrr-results-12-5-heath-wins-gold/",
     "date": "2026-12-07T23:30:00",
@@ -288,15 +298,5 @@
       "rendered": "Jonathan Gresham: The Homogenization Of Pro Wrestling Is Really Taking Over Everywhere"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2029/09/07153241/maxresdefault-37.jpg"
-  },
-  {
-    "id": 342773,
-    "link": "https://www.fightful.com/wrestling/aew-collision-11-26-draws-over-300000-viewers-on-thanksgiving-night/",
-    "date": "2026-12-07T11:26:58",
-    "date_gmt": "2026-12-07T16:26:58",
-    "title": {
-      "rendered": "AEW Collision (11/26) Draws Over 300,000 Viewers On Thanksgiving Night"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04215146/01-aew-collision-new-logo-2024-696x421-1.jpg"
   }
 ]
