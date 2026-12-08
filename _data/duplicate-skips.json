@@ -1,14 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2322232/the-rock-wwe-survivor-series-2026-surprise-interally-stamford/": {
-    "matchedFile": "20261119211547-ديف-ميلتزر-يوضح-تفاصيل-مشاركة-ذا-روك-في-عرض-wwe-survivor-series.md",
-    "reason": "الخبر الجديد يعيد تدوير معلومات عودة ذا روك إلى Survivor Series وتفاصيل تصريحات ديف ميلتزر عبر برنامج Wrestling Observer Radio وكواليس عدم خوضه نزالاً، وهي تفاصيل سبق نشرها في الخبر [1].",
-    "at": "2026-11-19T19:34:46.092Z"
-  },
-  "https://www.wrestlinginc.com/2322318/roman-reigns-pushed-oba-femi-brock-lesnar-main-event-wwe-summerslam/": {
-    "matchedFile": "20261119183137-رومان-رينز-يضغط-على-wwe-لتغيير-الحدث-الرئيسي-لعرض-summerslam-رغم-المقاومة-في-الكواليس.md",
-    "reason": "الخبر الجديد يعيد سرد نفس تفاصيل تدخل رومان رينز في ترتيب نزالات SummerSlam ومواجهة أوبا فيمي وبروك ليسنر التي تم تناولها بالفعل في الخبر رقم 0، ولا يقدم تطوراً جديداً جوهرياً.",
-    "at": "2026-11-19T20:25:15.803Z"
-  },
   "https://www.ringsidenews.com/jeff-hardy-reveals-plans-to-take-several-months-off-wrestling-due-to-neck-problems/": {
     "matchedFile": "20261119172201-جيف-هاردي-إصابة-رقبتي-ألم-مزعج-لا-يريد-أن-يختفي.md",
     "reason": "الخبر الجديد يعيد تكرار نفس التصريحات عن إصابة الرقبة وآلامها والخوف من تفاقمها والتي تم ذكرها في الخبر المنشور برقم 1 المأخوذ من نفس المقابلة (بودكاست Insight مع كريس فان فليت).",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261208014636-عرض-wwe-worlds-collide-doomsday-من-المتوقع-بثه-عبر-منصة-disney.md",
     "reason": "الخبر الجديد يعالج نفس الحدث المتعلق ببث عرض WWE Worlds Collide على منصة Disney+ وESPN، وهو تكرار لنفس تفاصيل الخبر المنشور مسبقاً مع اختلاف طفيف في المصدر ولا يمثل تطوراً جديداً حقيقياً.",
     "at": "2026-12-08T18:16:34.397Z"
+  },
+  "https://www.fightful.com/wrestling/al-snow-announces-wwe-legends-deal/": {
+    "matchedFile": "20261208195253-آل-سنو-يوقع-عقدا-مع-wwe-ضمن-فئة-الأساطير.md",
+    "reason": "الخبر الجديد يتناول نفس واقعة توقيع آل سنو لعقد الأساطير مع WWE التي تم تغطيتها بالفعل في الخبر رقم 0، ولا يحتوي على أي تطور جديد أو تفاصيل إضافية جوهرية.",
+    "at": "2026-12-08T18:36:38.549Z"
+  },
+  "https://www.fightful.com/wrestling/torrie-wilson-explains-why-it-was-difficult-to-say-no-to-wwe-creative-in-her-era/": {
+    "matchedFile": "20261208175126-توري-ويلسون-تكشف-سبب-صعوبة-رفض-مصارعات-wwe-للفقرات-المثيرة-للجدل.md",
+    "reason": "الخبر الجديد يتناول نفس التصريحات التي أدلت بها توري ويلسون في نفس المقابلة (Going Ringside) حول صعوبة رفض أفكار فريق الكتابة، وهو ما تم تغطيته بالفعل في الخبر المنشور.",
+    "at": "2026-12-08T18:36:54.209Z"
   }
 }
