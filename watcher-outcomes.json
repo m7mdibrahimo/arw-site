@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/eric-bischoff-says-wcw-could-have-one-first-victims-cancel-culture": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T16:05:53.793Z"
+ },
  "https://www.wrestlinginc.com/2339318/aew-wwe-tony-khan-bronson-reed-tribute-some-things-bigger-work": {
   "reason": "المراجعة رفضته: صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
   "at": "2026-12-03T01:39:07.612Z"
- },
- "https://www.fightful.com/wrestling/team-mexico-celebration-added-to-12-5-aaa-on-fox": {
-  "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي",
-  "retry": true,
-  "at": "2026-12-03T00:27:30.618Z"
  }
 }
