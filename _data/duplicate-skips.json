@@ -1,14 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/report-anthem-considering-cutting-back-on-number-of-tna-ppvs-for-2027/": {
-    "matchedFile": "20261119204701-اتحاد-tna-يلغي-عرض-فاينال-ريزوليوشن-2026-وسط-دراسة-شركة-anthem-تقليص-جدول-عروض-الدفع-مقابل-المشاهدة.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث والمعلومات الواردة في الخبر المنشور (إلغاء عرض فاينال ريزوليوشن ونقاشات تقليص عروض 2027)، ولا يقدم أي تطور جديد أو معلومة إضافية جوهرية.",
-    "at": "2026-11-19T18:24:55.177Z"
-  },
-  "https://www.fightful.com/wrestling/jeff-hardy-im-manifesting-a-feud-with-cm-punk/": {
-    "matchedFile": "20261119151226-جيف-هاردي-يريد-خوض-عداوة-جديدة-ضد-سي-ام-بانك-في-wwe.md",
-    "reason": "الخبر الجديد يتناول نفس التصريح الذي أدلى به جيف هاردي في بودكاست Insight مع كريس فان فليت، وهو نفس المصدر والحدث المذكور في الخبر المنشور مسبقاً.",
-    "at": "2026-11-19T18:28:37.131Z"
-  },
   "https://www.fightful.com/wrestling/the-rocks-wwe-return-announcement-surprised-many-people-at-wwe-hq/": {
     "matchedFile": "20261118212013-ذا-روك-يعلن-حضوره-عرض-wwe-survivor-series-2026.md",
     "reason": "الخبر الجديد يغطي نفس واقعة إعلان ذا روك عن حضوره لعرض Survivor Series 2026 عبر برنامج بات ماك أفي، وهي تفاصيل مكررة تم تناولها بالفعل في الخبر رقم 1.",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261207212445-قناة-espn-تعيد-البث-المشترك-للساعة-الأولى-من-عروض-wwe-الكبرى-في-عرض-wrestlepalooza-2026.md",
     "reason": "الخبر الجديد يكرر تفاصيل بث عرض WrestlePalooza عبر ESPN وقائمة النزالات التي تم الإعلان عنها مسبقاً في الأخبار المنشورة، ولا يقدم تطوراً جديداً جوهرياً.",
     "at": "2026-12-08T12:40:52.602Z"
+  },
+  "https://www.fightful.com/wrestling/wwe-nxt-preview-start-time-how-to-watch-location-12-8/": {
+    "matchedFile": "20261208152947-تفاصيل-وموعد-انطلاق-وقائمة-نزالات-عرض-wwe-nxt-الليلة.md",
+    "reason": "الخبر الجديد يغطي نفس قائمة نزالات عرض WWE NXT بتاريخ 8 ديسمبر 2026 التي تم الإعلان عنها بالفعل في الخبر المنشور، ولا يحتوي على أي تطورات جديدة أو إضافات جوهرية.",
+    "at": "2026-12-08T14:13:49.621Z"
+  },
+  "https://www.fightful.com/wrestling/tko-announces-long-term-florida-partnership-and-new-state-of-the-art-wwe-peformance-center/": {
+    "matchedFile": "20261208162134-عودة-عرض-wrestlemania-وroyal-rumble-إلى-أورلاندو-ضمن-صفقة-ضخمة-مع-tko.md",
+    "reason": "الخبر الجديد ينقل نفس الإعلان الرسمي عن الشراكة بين TKO وولاية فلوريدا وبناء مركز الأداء الجديد وتفاصيله بنفس المعطيات المذكورة في الخبر رقم [0].",
+    "at": "2026-12-08T14:25:17.321Z"
   }
 }

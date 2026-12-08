@@ -1,4 +1,109 @@
 {
+ "https://www.fightful.com/wrestling/shotzi-blackheart-the-tna-knockouts-division-has-always-brought-an-extra-spicy-flavor": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T14:25:21.568Z"
+ },
+ "https://www.fightful.com/wrestling/la-knight-on-what-he-learned-from-working-during-the-covid-19-pandemic-it-helps-you-get-more-comfortable-in-crowd-lulls": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T14:25:20.124Z"
+ },
+ "https://www.fightful.com/wrestling/marvelous-x-west-coast-pro-dreamwave-added-to-gcw-the-collective": {
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-08T14:13:43.403Z"
+ },
+ "https://www.fightful.com/wrestling/two-title-matches-set-for-espn-first-hour-of-wwe-wrestlepalooza": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T14:12:14.357Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T14:12:14.243Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-night-12-results-12-8": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه HOUSE OF TORTURE، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق سداسي، المواجهة الثانية: نزال فرق سداسي، المواجهة الثالثة: نزال فرق سداسي، المواجهة الرابعة: نزال فرق سداسي — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-08T14:12:14.174Z"
+ },
+ "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
+  "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الأولى: نزال فرق",
+  "retry": true,
+  "at": "2026-12-08T14:10:49.128Z"
+ },
+ "https://www.fightful.com/boxing/dana-white-says-donald-trump-will-sign-muhammad-ali-american-boxing-revival-act-bill-at-white-house": {
+  "reason": "المراجعة رفضته: علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها",
+  "retry": true,
+  "at": "2026-12-08T14:09:09.231Z"
+ },
+ "https://www.fightful.com/wrestling/stephanie-vaquer-vs-bayley-set-for-12-14-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T14:06:59.470Z"
+ },
+ "https://www.fightful.com/wrestling/seth-rollins-teaming-with-mystery-partner-to-face-the-946-at-wwe-wrestlepalooza": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T14:06:59.358Z"
+ },
+ "https://www.fightful.com/wrestling/the-hardys-to-defend-hog-tag-team-titles-at-hog-revelations": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mane Event (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-08T14:06:59.211Z"
+ },
+ "https://www.fightful.com/wrestling/royce-keys-steals-world-heavyweight-title-the-946-attacks-seth-rollins-on-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T14:06:09.711Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-7-2026-sol-ruca-vs-lyra-valkyria-bayley-stephanie-vaquer-vs-judgment-day-more": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Chad Gable (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Ethan Page (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): الحدث الرئيسي (Main Event): نزال فرق عشاري",
+  "retry": true,
+  "at": "2026-12-08T14:06:09.561Z"
+ },
+ "https://www.fightful.com/wrestling/trailer-released-for-dynamite-kid-movie": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T14:04:57.283Z"
+ },
+ "https://www.fightful.com/wrestling/gunther-doesnt-think-about-his-retirement-scenario-theres-a-good-chance-i-will-just-disappear-at-some-point": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T14:03:51.668Z"
+ },
+ "https://www.fightful.com/wrestling/izzy-moreno-putting-career-on-the-line-against-kylie-rae": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-08T14:03:51.550Z"
+ },
+ "https://www.fightful.com/wrestling/gunther-comments-on-possibly-retiring-the-rock-or-rey-mysterio": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T14:02:27.960Z"
+ },
+ "https://www.fightful.com/wrestling/mlw-signs-colton-theron-vaught": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T14:02:27.842Z"
+ },
+ "https://www.fightful.com/wrestling/report-wwe-worlds-collide-doomsday-to-be-archived-on-disney": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T13:58:51.565Z"
+ },
+ "https://www.fightful.com/wrestling/thunder-rosa-on-persephone-her-youth-hunger-talent-and-natural-charisma-allow-her-to-flourish-the-way-that-she-does": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T13:58:51.450Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-6": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T13:57:54.394Z"
+ },
  "https://www.ringsidenews.com/mercedes-mones-ex-husband-sarath-ton-welcomes-baby-girl-new-wife": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
