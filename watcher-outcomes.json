@@ -10,44 +10,44 @@
   "at": "2026-12-08T08:33:56.947Z"
  },
  "https://www.ringsidenews.com/wwe-wrestlepalooza-espn-match-plans-changed-following-inaccurate-report": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-08T08:16:58.049Z"
+  "at": "2026-12-08T08:43:17.646Z"
  },
  "https://www.ringsidenews.com/number-one-contenders-match-announced-next-weeks-wwe-raw": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T08:16:05.583Z"
+  "at": "2026-12-08T08:42:57.271Z"
+ },
+ "https://www.ringsidenews.com/wwes-100-million-performance-center-gets-approval-orlando-city-council": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-08T08:31:32.056Z"
+ },
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-7-2026": {
+  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي، صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».، المصدر بيتكلم عن Jackie Redmond (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Seth Rollins (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Je'Von Evans (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Jaida Parker (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Adam Pearce (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Dragon Lee (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Chad Gable (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Rey Fenix (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Ethan Page (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-08T08:30:28.801Z"
+ },
+ "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
+  "reason": "المراجعة رفضته: فعل مثنى («يتواجدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Saquon Shugars",
+  "retry": true,
+  "at": "2026-12-08T08:28:25.883Z"
  },
  "https://www.ringsidenews.com/spoiler-major-wwe-wrestlepalooza-match-set-air-espn": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-08T08:13:51.492Z"
  },
- "https://www.ringsidenews.com/wwes-100-million-performance-center-gets-approval-orlando-city-council": {
-  "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": true,
-  "at": "2026-12-08T08:13:22.340Z"
- },
  "https://www.ringsidenews.com/former-wwe-star-heidenreich-facing-financial-struggles-gofundme-launched": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-08T08:11:41.130Z"
  },
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-7-2026": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Liv Morgan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-08T08:11:10.941Z"
- },
  "https://www.ringsidenews.com/terri-runnels-dui-arrest-listing-uncovered-flying-under-radar": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T08:09:50.466Z"
- },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Saquon Shugars",
-  "retry": true,
-  "at": "2026-12-08T08:07:49.482Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
