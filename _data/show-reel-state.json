@@ -6310,9 +6310,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال دومينغو فاميليار 29.11.2026 مترجم",
-    "lastAttempt": 1796332094363,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796688086291,
+    "errors": {
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
