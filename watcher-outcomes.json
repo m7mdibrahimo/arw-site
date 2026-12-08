@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T03:12:01.981Z"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-teaming-with-mystery-partner-to-face-the-946-at-wwe-wrestlepalooza": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -123,11 +128,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T02:54:35.039Z"
- },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T02:46:17.462Z"
  },
  "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
