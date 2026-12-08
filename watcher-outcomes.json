@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-viewership-sees-drop-december-1-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T15:01:10.001Z"
+ },
  "https://www.ringsidenews.com/mercedes-mones-ex-husband-sarath-ton-welcomes-baby-girl-new-wife": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-02T22:49:28.459Z"
- },
- "https://www.ringsidenews.com/john-cena-personally-asked-wwe-special-ticket-pricing-john-cena-classic": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-02T21:54:49.317Z"
  }
 }
