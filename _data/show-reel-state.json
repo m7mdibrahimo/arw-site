@@ -6294,7 +6294,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 01.12.2026 مترجم",
-    "lastAttempt": 1796743124425,
+    "lastAttempt": 1796744027610,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6599,15 +6599,11 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض الرو 07.12.2026 مترجم",
-    "lastAttempt": 1796743129497,
-    "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
-    },
-    "processing": [
-      "instagram_story"
-    ],
+    "lastAttempt": 1796744044524,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
