@@ -12,57 +12,112 @@
  "https://www.fightful.com/wrestling/wwe-raw-11-30-fails-to-chart-globally-on-netflix-ranks-ninth-in-the-us": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T20:40:23.682Z"
+  "at": "2026-12-08T20:51:53.454Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-and-collision-averages-518000-viewers-for-nearly-four-hour-broadcast": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T20:40:23.206Z"
+  "at": "2026-12-08T20:51:53.034Z"
  },
  "https://www.fightful.com/wrestling/mjf-i-will-always-credit-cody-rhodes-for-me-being-in-the-position-that-i-am-in-today": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T20:40:22.645Z"
+  "at": "2026-12-08T20:51:52.546Z"
  },
  "https://www.fightful.com/mma/dana-white-says-he-called-barack-obama-to-apologize-for-comments-made-by-josh-hokit-about-michelle-obama": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T20:40:22.076Z"
+  "at": "2026-12-08T20:51:52.082Z"
  },
  "https://www.fightful.com/wrestling/mjf-is-still-not-over-brodie-lee-jrs-kendo-stick-shot-the-second-that-kid-turns-18-hes-done": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T20:40:21.581Z"
+  "at": "2026-12-08T20:51:51.414Z"
  },
  "https://www.fightful.com/wrestling/kc-navarro-says-he-was-nervous-before-winning-ultimate-x-not-a-heights-guy": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T20:40:21.138Z"
+  "at": "2026-12-08T20:51:50.982Z"
  },
  "https://www.fightful.com/wrestling/scott-damore-recalls-dixie-carter-not-giving-blessing-for-glow-relaunch-on-spiketv": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T20:40:20.475Z"
+  "at": "2026-12-08T20:51:50.186Z"
  },
  "https://www.fightful.com/wrestling/mjf-doesnt-think-aew-putting-revolution-against-wwe-wrestlemania-43-is-a-spiteful-move-its-for-the-fans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T20:40:19.441Z"
+  "at": "2026-12-08T20:51:35.007Z"
  },
  "https://www.fightful.com/wrestling/torrie-wilson-explains-why-it-was-difficult-to-say-no-to-wwe-creative-in-her-era": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T20:40:19.313Z"
+  "at": "2026-12-08T20:51:34.917Z"
  },
  "https://www.fightful.com/wrestling/al-snow-announces-wwe-legends-deal": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-08T20:40:19.186Z"
+  "at": "2026-12-08T20:51:34.824Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-viewership-12-1-drops-demo-rating-increases": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T20:40:19.055Z"
+  "at": "2026-12-08T20:51:34.726Z"
+ },
+ "https://www.fightful.com/wrestling/jevon-evans-message-on-his-topps-wrestlemania-patch-trading-card-aye-dont-sell-this": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T20:48:28.025Z"
+ },
+ "https://www.fightful.com/wrestling/matt-jackson-alex-shelley-said-he-thinks-that-weve-wrestled-100-times-i-dont-know-if-thats-true-but-its-been-a-lot": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-08T20:47:09.062Z"
+ },
+ "https://www.fightful.com/wrestling/chris-sabin-says-motor-city-machine-guns-vs-the-young-bucks-at-aew-worlds-end-means-everything": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-08T20:46:14.978Z"
+ },
+ "https://www.fightful.com/wrestling/mybookie-betting-odds-for-wwe-wrestlepalooza": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T20:43:59.492Z"
+ },
+ "https://www.fightful.com/wrestling/jinsei-shinzaki-trying-to-set-world-record-as-oldest-wrestler-to-hit-a-firebird-splash": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T20:43:59.374Z"
+ },
+ "https://www.fightful.com/wrestling/shotzi-blackheart-the-tna-knockouts-division-has-always-brought-an-extra-spicy-flavor": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T20:43:31.552Z"
+ },
+ "https://www.fightful.com/wrestling/tko-announces-long-term-florida-partnership-and-new-state-of-the-art-wwe-peformance-center": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T20:42:59.203Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-preview-start-time-how-to-watch-location-12-8": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T20:42:59.083Z"
+ },
+ "https://www.fightful.com/wrestling/marvelous-x-west-coast-pro-dreamwave-added-to-gcw-the-collective": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T20:42:58.984Z"
+ },
+ "https://www.fightful.com/wrestling/two-title-matches-set-for-espn-first-hour-of-wwe-wrestlepalooza": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-08T20:42:34.699Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T20:42:34.599Z"
  },
  "https://www.fightful.com/wrestling/torrie-wilson-recalls-disc-in-her-spine-completely-collapsing-and-resulting-surgery-falling-into-the-wrestling-industry": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
