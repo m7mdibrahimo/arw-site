@@ -5,14 +5,14 @@ import { showSurprise } from "../scripts/fightful-watcher.ts";
 
 const H = 3600_000;
 
-test("#1573 a match made for a coming show, rules or a quote is not a show spoiler; an attack or a win is", () => {
+test("#1574 a match made for a coming show, rules or a quote is not a show spoiler; an attack or a win is", () => {
   assert.equal(showSurprise("Seth Rollins Set To Face The 946 With Mystery Partner At WWE Wrestlepalooza 2026", "سيث رولينز يواجه فريق ذا 946 برفقة شريك مجهول في عرض WWE Wrestlepalooza 2026"), false);
   assert.equal(showSurprise("WWE Reveals Rules For John Cena Classic", "اتحاد WWE يكشف عن قواعد بطولة جون سينا الكلاسيكية"), false);
   assert.equal(showSurprise("Seth Rollins Attacked By Royce Keys And The 946 During WWE Raw", "رويس كيز وفريق ذا 946 يهاجمون سيث رولينز في عرض WWE RAW"), true);
   assert.equal(showSurprise("", "رويس كيز يثبت ري فينيكس وفريق ذا 946 يفوز بالنزال الرئيسي"), true);
 });
 
-test("#1573 a story the meaning check called clean is not held on words when it names no fresh show", () => {
+test("#1574 a story the meaning check called clean is not held on words when it names no fresh show", () => {
   const now = Date.parse("2026-12-08T23:00:00Z");
   const items = [{ title: "نتائج عرض WWE RAW 7 ديسمبر 2026", date: "2026-12-08T04:30:00Z" }];
   const recent = recentEventWords(items, now, 6);
@@ -27,14 +27,14 @@ test("#1573 a story the meaning check called clean is not held on words when it 
   assert.equal(stillSpoiler({ why: "title", title: "هانجمان يفوز في عرض AEW WrestleDream" }, { social_spoiler: false }, fresh), true);
 });
 
-test("#1573 a result is held 6 hours from the show's end, a return 18 hours", () => {
+test("#1574 a result is held 6 hours from the show's end, a return 18 hours", () => {
   const at = Date.parse("2026-12-08T08:25:00Z"), end = Date.parse("2026-12-08T04:30:00Z");
   assert.equal(holdUntil({ at, reason: "result", endAt: end }), end + 6 * H);
   assert.equal(holdUntil({ at, reason: "show" }), at + 6 * H);
   assert.equal(holdUntil({ at, reason: "return", endAt: end }), at + 18 * H);
 });
 
-test("#1573 the show's end is its results report's last update", () => {
+test("#1574 the show's end is its results report's last update", () => {
   const now = Date.parse("2026-12-08T09:00:00Z");
   const items = [{ title: "نتائج عرض WWE RAW 7 ديسمبر 2026", date: "2026-12-08T04:30:00Z" }, { title: "نتائج عرض AEW Dynamite", date: "2026-12-08T03:00:00Z" }];
   assert.equal(showEndFor("رويس كيز يثبت ري فينيكس في عرض WWE RAW", items, now), Date.parse("2026-12-08T04:30:00Z"));

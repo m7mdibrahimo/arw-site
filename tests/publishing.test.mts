@@ -1621,7 +1621,7 @@ test('an old result named in the title (last April) goes out when the meaning ch
   for (let i = 0; i < 4; i++) await runWatcherPoll({ ...env, GITHUB_REPO: 'repo-old', SITE_ORIGIN: 'https://site.test', GITHUB_STATE_PATH: '_data/publish-state.json' } as any);
   const after = JSON.parse(Buffer.from(database.records.get(file)!.content, 'base64').toString());
   assert.ok(!after.held?.['httpssitetestnewsold-win'], 'stated over a week old: not held');
-  // since INCIDENTS #1573 a «no spoiler» verdict stands unless the story names a show that ended in the last 6 hours
+  // since INCIDENTS #1574 a «no spoiler» verdict stands unless the story names a show that ended in the last 6 hours
   assert.ok(!after.held?.httpssitetestnewsunsure, 'the check found no spoiler and no fresh show is named: not held');
   assert.equal(after.held?.['httpssitetestnewsno-verdict']?.why, 'title', 'no verdict: the words decide');
 });
@@ -1643,7 +1643,7 @@ test('«ة» glued to the next word gets its space back', () => {
 
 test('a held story goes out on its own — a result 6 hours after its show, a return 18 hours — unless the owner chose «سيبه»', async t => {
   // Owner's rule, 2026-09-29; 12 hours since 2026-09-30 (INCIDENTS #157); 6 hours since 2026-10-02 (#215); 18 hours since 2026-10-11 (#422);
-  // a result/show spoiler 6 hours from the show's end, a debut/return 18 hours (owner 2026-10-18, INCIDENTS #1573)
+  // a result/show spoiler 6 hours from the show's end, a debut/return 18 hours (owner 2026-10-18, INCIDENTS #1574)
   const database = ledger();
   const hours = (h: number) => new Date(Date.now() - h * 3600_000).toISOString();
   const items = [
@@ -1677,7 +1677,7 @@ test('a held story goes out on its own — a result 6 hours after its show, a re
   assert.ok(!after.held[keys.c].releasedAt, 'the owner kept it off: stays off');
 });
 
-test('a result hold ends 6 hours after its show ended, not 18 hours after the hold (INCIDENTS #1573)', async t => {
+test('a result hold ends 6 hours after its show ended, not 18 hours after the hold (INCIDENTS #1574)', async t => {
   const database = ledger();
   const hours = (h: number) => new Date(Date.now() - h * 3600_000).toISOString();
   const items = [

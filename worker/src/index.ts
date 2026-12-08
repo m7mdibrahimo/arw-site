@@ -2036,7 +2036,7 @@ export function mentionsReturned(text: unknown, names: string[]): boolean {
 /** The distinctive words of the shows whose results report («نتائج عرض …») was still being updated in the last `hours`:
  *  «AEW WrestleDream» → wrestledream. A story naming one of them can't be called «old» (the spoiler shield). */
 export function recentEventWords(items: any[], now = Date.now(), hours = 12): string[] {
-  // three-letter shows count too: «raw», «nxt» were never read, so a fresh RAW was invisible here (INCIDENTS #1573)
+  // three-letter shows count too: «raw», «nxt» were never read, so a fresh RAW was invisible here (INCIDENTS #1574)
   const generic = new Set(["live", "night", "show", "results", "special", "edition", "episode", "updates", "with", "from", "wrestling", "championship", "wwe", "aew", "the", "and", "vs"]);
   const out = new Set<string>();
   for (const it of items || []) {
@@ -2247,7 +2247,7 @@ export function isResultsArticle(title: string = ""): boolean {
 export function stillSpoiler(h: { why?: string; title?: string; lead?: string }, item?: any, recent?: string[]): boolean {
   if (item?.social_spoiler === true) return true; // the meaning check still says spoiler
   // the meaning check read the whole story and found no spoiler, and it names no show that ended in the last 6 hours:
-  // words alone («لن يعود», «الفائزين», a result from a show 10 days old) never hold it (owner 2026-12-09, INCIDENTS #1573)
+  // words alone («لن يعود», «الفائزين», a result from a show 10 days old) never hold it (owner 2026-12-09, INCIDENTS #1574)
   if (recent && h.why !== "debut" && item?.social_spoiler === false && !namesRecentEvent(`${h.title || ""} ${h.lead || ""}`, recent)) return false;
   // The meaning check now says the event is old (an edit, or the age fix in #223): the words don't hold it
   if (item?.social_spoiler === false && item?.social_spoiler_age === "old") return false;
@@ -2749,7 +2749,7 @@ export async function runWatcherPoll(env: Env): Promise<void> {
       // (INCIDENTS #104). A flagged story is held only when that opening gives something away.
       let why: HeldEntry["why"] | "" = isSingleMatchSpoiler(item.title, "") ? "title" : "";
       // The meaning check found nothing and the story names no show that ended in the last 6 hours: a word match alone
-      // («لن يعود» in a quote, a result from a show 10 days old, «الفائزين والخاسرين») holds nothing (INCIDENTS #1573)
+      // («لن يعود» in a quote, a result from a show 10 days old, «الفائزين والخاسرين») holds nothing (INCIDENTS #1574)
       const judgedClean = item.social_spoiler === false && !namesRecentEvent(`${item.title || ""} ${item.headline || ""} ${item.description || ""}`, recentEvents6);
       if (judgedClean) why = "";
       // The title's words say «result» but the meaning check read the finished text and found the
@@ -3043,7 +3043,7 @@ async function studioOverview(env: Env, body: any) {
 const HELD_WINDOW_MS = 24 * 3600_000;
 /** The owner: a hold lasts 18 hours (12 from 2 Oct — INCIDENTS #215, #230; 18 since 11 Oct — #422). */
 const HOLD_RELEASE_MS = 18 * 3600_000;
-/** The owner's two durations (INCIDENTS #1573): a return or debut is held 18 hours; a result or something that happened
+/** The owner's two durations (INCIDENTS #1574): a return or debut is held 18 hours; a result or something that happened
  *  on a show is a spoiler for 6 hours from the end of that show (its results report's last update), then it goes out.
  *  Holds kept a RAW result off social for 19 hours. */
 const SPOILER_AFTER_SHOW_MS = 6 * 3600_000;

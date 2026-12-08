@@ -2931,7 +2931,7 @@ function statedMonthDays(text: string): { m: number; d: number }[] {
 
 /** What makes something that happened on a show a spoiler: a result, a title changing hands, a return or debut, or a
  *  surprise — an attack, a betrayal, an injury. A match made for a coming show, a tournament's rules, a card or an
- *  interview are not (owner 2026-12-09: «بيحجب اخبار عادية جدا مفهاش اي حاجة», INCIDENTS #1573). */
+ *  interview are not (owner 2026-12-09: «بيحجب اخبار عادية جدا مفهاش اي حاجة», INCIDENTS #1574). */
 export function showSurprise(sourceTitle: string, arabicLead: string): boolean {
   const en = (sourceTitle || "").toLowerCase();
   if (/\b(?:attack(?:s|ed)?|assault(?:s|ed)?|ambush(?:es|ed)?|betray(?:s|ed)?|turns? on|turned on|heel turn|face turn|returns?|returned|debut(?:s|ed)?|surprise|injur(?:y|ed|es)|wins?|won|defeats?|defeated|beats?|retains?|retained|captures?|captured|new champion|pins?|pinned|eliminat(?:es|ed))\b/.test(en)) return true;
@@ -5225,7 +5225,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   let socialVerdict = isShowResultsArticle(rawTitle, plainText) || isTapingSpoiler(rawTitle, rewritten.title) ? null : await judgeSocialSpoiler(rewritten.title, finalBody, rawTitle, postDateGmtForSocial).catch(() => null);
   // Something that happened on a show that just aired is held whatever the model said (INCIDENTS #114)
   // …only a real spoiler: a result, a return or a surprise (attack, betrayal, injury); a match made for a coming show,
-  // a tournament's rules or an interview held normal stories for a whole day (owner 2026-12-09, INCIDENTS #1573)
+  // a tournament's rules or an interview held normal stories for a whole day (owner 2026-12-09, INCIDENTS #1574)
   if (!isShowResultsArticle(rawTitle, plainText) && !socialVerdict?.spoils && happenedOnRecentShow(rawTitle, `${rewritten.title} ${socialOpening(finalBody)}`)
       && showSurprise(rawTitle, `${rewritten.title} ${socialOpening(finalBody)}`)) {
     socialVerdict = { spoils: true, kind: "show", age: "recent", note: "حصل جوه عرض اتذاع في آخر ٦ ساعات، فهو حرق من العرض" };
