@@ -104,11 +104,6 @@
   "retry": true,
   "at": "2026-12-08T01:34:48.358Z"
  },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T01:17:17.564Z"
- },
  "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
