@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/wwe-raw-07-12-2026/",
+    "title": "عرض الرو 07.12.2026 مترجم",
+    "subtitle": "WWE RAW 07.12.2026",
+    "image": "/content/images/dbxlrebdjcjk2k44.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض الرو مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/aew-collision-05-12-2026/",
     "title": "عرض كوليجن 05.12.2026 مترجم",
     "subtitle": "AEW Collision 05.12.2026",
@@ -97,38 +108,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض كوليجن مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-raw-30-11-2026/",
-    "title": "عرض الرو 30.11.2026 مترجم",
-    "subtitle": "WWE RAW 30.11.2026",
-    "image": "/content/images/aeigxotd20pj0jiw.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض الرو مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-survivor-series-war-games-2026/",
-    "title": "عرض سرفايفر سيريس 28.11.2026 مترجم",
-    "subtitle": "WWE Survivor Series War Games (2026)",
-    "image": "/content/images/lhjytm919nrf72r4.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض سرفايفر سيريس مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/lucha-libre-aaa-28-11-2026/",
-    "title": "عرض ايه ايه ايه 28.11.2026 مترجم",
-    "subtitle": "Lucha Libre AAA 28.11.2026",
-    "image": "/content/images/4hppw4v4w4paegdx.jpg?w=800",
-    "federation": "INDIE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
