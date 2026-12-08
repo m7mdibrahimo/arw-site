@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/nikki-bella-claims-wwe-told-her-brie-they-needed-boob-jobs-during-diva-search-tryout": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T23:12:50.090Z"
+ },
  "https://www.fightful.com/wrestling/lio-rush-announces-new-album-wwe-raw-highlights-more-fight-size": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +123,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-08T22:59:38.520Z"
- },
- "https://www.ringsidenews.com/nikki-bella-claims-wwe-told-her-brie-they-needed-boob-jobs-during-diva-search-tryout": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T22:52:07.546Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
