@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mercedes-mones-ex-husband-sarath-ton-welcomes-baby-girl-new-wife": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T14:54:46.553Z"
+ },
  "https://www.fightful.com/wrestling/chris-jericho-i-still-do-enjoy-wrestling-and-i-can-still-contribute-at-a-fairly-high-level-and-we-saw-that-with-the-nick-wayne-angle": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,16 +123,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-08T14:33:23.436Z"
- },
- "https://www.ringsidenews.com/mercedes-mones-ex-husband-sarath-ton-welcomes-baby-girl-new-wife": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-08T14:33:46.288Z"
- },
- "https://www.ringsidenews.com/mercedes-mones-ex-husband-sarath-ton-welcomes-baby-girl-new-wife": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T14:31:49.909Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-6": {
   "reason": "مكرر مع خبر نزل قبل كده",
