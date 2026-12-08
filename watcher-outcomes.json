@@ -39,16 +39,6 @@
   "retry": false,
   "at": "2026-12-08T19:07:13.095Z"
  },
- "https://www.fightful.com/wrestling/jinsei-shinzaki-trying-to-set-world-record-as-oldest-wrestler-to-hit-a-firebird-splash": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-08T19:07:13.095Z"
- },
- "https://www.fightful.com/wrestling/chris-sabin-says-motor-city-machine-guns-vs-the-young-bucks-at-aew-worlds-end-means-everything": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-08T19:04:57.298Z"
- },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1908,20 +1898,5 @@
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثانية: نزال فردي، الحدث الرئيسي (Main Event): بطولة WWE EVOLVE — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
   "at": "2026-12-03T12:02:08.558Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-11-25-viewership-drops-against-nfl-game-ranks-second-on-cable": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T11:54:00.961Z"
- },
- "https://www.fightful.com/wrestling/marcus-mathers-talks-training-in-the-hart-dungeon-its-dogs-in-there-man": {
-  "reason": "المراجعة رفضته: فعل مثنى («يبحثان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-03T11:52:11.236Z"
- },
- "https://www.fightful.com/wrestling/young-bucks-vs-motor-city-machine-guns-official-for-aew-worlds-end": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T09:51:05.530Z"
  }
 }

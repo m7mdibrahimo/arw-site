@@ -1,5 +1,25 @@
 [
   {
+    "id": 342960,
+    "link": "https://www.fightful.com/wrestling/aew-dynamite-and-collision-averages-518000-viewers-for-nearly-four-hour-broadcast/",
+    "date": "2026-12-08T14:59:53",
+    "date_gmt": "2026-12-08T19:59:53",
+    "title": {
+      "rendered": "AEW Dynamite And Collision Averages 518,000 Viewers For Nearly Four-Hour Broadcast"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08145958/maxresdefault-39.jpg"
+  },
+  {
+    "id": 342953,
+    "link": "https://www.fightful.com/wrestling/mjf-i-will-always-credit-cody-rhodes-for-me-being-in-the-position-that-i-am-in-today/",
+    "date": "2026-12-08T14:44:53",
+    "date_gmt": "2026-12-08T19:44:53",
+    "title": {
+      "rendered": "MJF: I Will Always Credit Cody Rhodes For Me Being In The Position That I Am In Today"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2022/09/27232902/mjf_cody_rhodes.jpg"
+  },
+  {
     "id": 342949,
     "link": "https://www.fightful.com/mma/dana-white-says-he-called-barack-obama-to-apologize-for-comments-made-by-josh-hokit-about-michelle-obama/",
     "date": "2026-12-08T14:23:11",
@@ -278,25 +298,5 @@
       "rendered": "NJPW World Tag League Night 12 Results (12/8)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08065210/cardmaker-image-14.jpg"
-  },
-  {
-    "id": 342879,
-    "link": "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more/",
-    "date": "2026-12-08T01:50:00",
-    "date_gmt": "2026-12-08T06:50:00",
-    "title": {
-      "rendered": "CMLL Lunes Clásico Results (12/7/2026): Sky Team vs. Soberano Jr. &amp; Yutani, Villano III Jr., More"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08014333/image-481-scaled.png"
-  },
-  {
-    "id": 342857,
-    "link": "https://www.fightful.com/wrestling/nwa-powerrr-results-12-5-heath-wins-gold/",
-    "date": "2026-12-07T23:30:00",
-    "date_gmt": "2026-12-08T04:30:00",
-    "title": {
-      "rendered": "NWA Powerrr Results (12/5): Heath Wins Gold"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/07223643/Screenshot-2026-05-07-at-10.36.28-PM.png"
   }
 ]
