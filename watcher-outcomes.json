@@ -1,8 +1,8 @@
 {
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+ "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T03:12:01.981Z"
+  "at": "2026-12-08T03:15:26.486Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-teaming-with-mystery-partner-to-face-the-946-at-wwe-wrestlepalooza": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -38,6 +38,11 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T03:12:02.341Z"
+ },
+ "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T03:12:01.981Z"
  },
  "https://www.fightful.com/wrestling/gunther-doesnt-think-about-his-retirement-scenario-theres-a-good-chance-i-will-just-disappear-at-some-point": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -123,11 +128,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T02:57:29.642Z"
- },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T02:54:35.039Z"
  },
  "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
