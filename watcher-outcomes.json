@@ -124,11 +124,6 @@
   "retry": true,
   "at": "2026-12-08T06:28:33.020Z"
  },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T06:14:59.732Z"
- },
  "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
