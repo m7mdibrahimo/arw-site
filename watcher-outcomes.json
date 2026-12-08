@@ -114,11 +114,6 @@
   "retry": false,
   "at": "2026-12-08T00:11:12.840Z"
  },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T23:54:13.083Z"
- },
  "https://www.ringsidenews.com/dustin-rhodes-terri-runnels-3-year-old-grandson-fatally-shot-inside-florida-home": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
