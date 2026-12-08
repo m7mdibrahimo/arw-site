@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/current-frontrunner-host-wwe-royal-rumble-2028-revealed/": {
-    "matchedFile": "20261119214726-مسؤولو-wwe-يعتقدون-أن-ملعب-camping-world-stadium-في-أورلاندو-هو-المرشح-الأبرز-لاستضافة-عرض-royal-rumble-2028.md",
-    "reason": "الخبر الجديد يتناول نفس الحدث (استضافة أورلاندو لعرض Royal Rumble 2028) ونفس التفاصيل الأساسية المذكورة في الخبر المنشور، ولا يقدم تطوراً جديداً جوهرياً.",
-    "at": "2026-11-19T19:23:34.102Z"
-  },
   "https://www.wrestlinginc.com/2322232/the-rock-wwe-survivor-series-2026-surprise-interally-stamford/": {
     "matchedFile": "20261119211547-ديف-ميلتزر-يوضح-تفاصيل-مشاركة-ذا-روك-في-عرض-wwe-survivor-series.md",
     "reason": "الخبر الجديد يعيد تدوير معلومات عودة ذا روك إلى Survivor Series وتفاصيل تصريحات ديف ميلتزر عبر برنامج Wrestling Observer Radio وكواليس عدم خوضه نزالاً، وهي تفاصيل سبق نشرها في الخبر [1].",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261208184441-ام-جيه-اف-يوضح-لماذا-لن-يتعاون-اتحاد-wwe-واتحاد-aew-معا-أبدا.md",
     "reason": "الخبر الجديد يتناول نفس تصريحات MJF في بودكاست دان سودر والتي تم تغطيتها بالفعل في الخبر رقم 0 بما في ذلك واقعة هتاف الجماهير باسمه أمام تريبل إتش وتجاهل الأخير لها.",
     "at": "2026-12-08T18:00:16.052Z"
+  },
+  "https://www.wrestlinginc.com/2339683/www-worlds-collide-doomsday-disney-plus-espn-avengers/": {
+    "matchedFile": "20261208014636-عرض-wwe-worlds-collide-doomsday-من-المتوقع-بثه-عبر-منصة-disney.md",
+    "reason": "الخبر الجديد يعالج نفس الحدث المتعلق ببث عرض WWE Worlds Collide على منصة Disney+ وESPN، وهو تكرار لنفس تفاصيل الخبر المنشور مسبقاً مع اختلاف طفيف في المصدر ولا يمثل تطوراً جديداً حقيقياً.",
+    "at": "2026-12-08T18:16:34.397Z"
   }
 }

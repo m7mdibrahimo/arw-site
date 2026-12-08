@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2339661/wwe-jeff-jarrett-seth-rollins-presentation-undermines-talent": {
+  "reason": "المراجعة رفضته: فعل مثنى («ينعكسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-08T18:16:20.676Z"
+ },
+ "https://www.wrestlinginc.com/2339472/bully-ray-theory-the-rock-aligned-946-wwe-royce-keys": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T18:14:58.756Z"
+ },
  "https://www.ringsidenews.com/mjf-says-wwe-sanitized-claims-aew-listens-fans-better-than-any-other-wrestling-company": {
   "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
   "retry": true,
@@ -18,11 +28,6 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
   "at": "2026-12-08T17:56:16.717Z"
- },
- "https://www.wrestlinginc.com/2339472/bully-ray-theory-the-rock-aligned-946-wwe-royce-keys": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T17:40:11.538Z"
  },
  "https://www.ringsidenews.com/eric-bischoff-says-wcw-could-have-one-first-victims-cancel-culture": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
