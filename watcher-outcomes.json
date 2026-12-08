@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2339318/aew-wwe-tony-khan-bronson-reed-tribute-some-things-bigger-work": {
+  "reason": "المراجعة رفضته: صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».",
+  "retry": true,
+  "at": "2026-12-08T15:58:14.062Z"
+ },
  "https://www.ringsidenews.com/aew-collision-viewership-sees-increase-december-2-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي",
   "retry": true,
   "at": "2026-12-03T00:27:30.618Z"
- },
- "https://www.fightful.com/wrestling/stephen-petitpas-passes-away": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T00:24:03.433Z"
  }
 }
