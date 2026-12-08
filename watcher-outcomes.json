@@ -1,4 +1,34 @@
 {
+ "https://www.ringsidenews.com/dixie-carter-blocked-planned-glow-wrestling-revival-spike-tv": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T18:28:26.661Z"
+ },
+ "https://www.ringsidenews.com/tj-wilson-kicked-people-out-dungeon-their-behavior": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يمثلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-08T18:27:59.792Z"
+ },
+ "https://www.ringsidenews.com/mjf-says-he-only-talks-about-wwe-because-interviewers-keep-asking-him-about-it": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T18:27:30.201Z"
+ },
+ "https://www.ringsidenews.com/mjf-claims-aew-surpassed-wcw-nitro-says-its-bitter-pill-eric-bischoff-swallow": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Randy Savage (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-08T18:25:19.830Z"
+ },
+ "https://www.ringsidenews.com/aj-styles-doesnt-appear-impressed-trying-white-claw-first-time": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T18:23:09.112Z"
+ },
+ "https://www.ringsidenews.com/ex-wwe-star-low-ki-plans-retire-pro-wrestling-2028": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-08T18:21:26.959Z"
+ },
  "https://www.wrestlinginc.com/2339661/wwe-jeff-jarrett-seth-rollins-presentation-undermines-talent": {
   "reason": "المراجعة رفضته: فعل مثنى («ينعكسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -10,34 +40,14 @@
   "at": "2026-12-08T18:14:58.756Z"
  },
  "https://www.ringsidenews.com/mjf-says-wwe-sanitized-claims-aew-listens-fans-better-than-any-other-wrestling-company": {
-  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
-  "retry": true,
-  "at": "2026-12-08T18:17:34.207Z"
- },
- "https://www.ringsidenews.com/mjf-says-wwe-sanitized-claims-aew-listens-fans-better-than-any-other-wrestling-company": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T18:09:09.650Z"
- },
- "https://www.ringsidenews.com/aj-styles-doesnt-appear-impressed-trying-white-claw-first-time": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-08T18:08:10.090Z"
- },
- "https://www.ringsidenews.com/ex-wwe-star-low-ki-plans-retire-pro-wrestling-2028": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-08T18:05:56.247Z"
  },
  "https://www.ringsidenews.com/al-snow-signs-wwe-legends-deal": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T17:56:52.256Z"
- },
- "https://www.ringsidenews.com/ex-wwe-star-low-ki-plans-retire-pro-wrestling-2028": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-08T17:56:16.717Z"
  },
  "https://www.ringsidenews.com/eric-bischoff-says-wcw-could-have-one-first-victims-cancel-culture": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
