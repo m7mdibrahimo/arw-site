@@ -24,16 +24,6 @@
   "retry": true,
   "at": "2026-12-08T12:59:04.714Z"
  },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-night-12-results-12-8": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T12:39:52.997Z"
- },
- "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T12:38:05.081Z"
- },
  "https://www.fightful.com/wrestling/nwa-powerrr-results-12-5-heath-wins-gold": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1898,35 +1888,5 @@
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kofi Kingston",
   "retry": true,
   "at": "2026-12-02T21:18:05.606Z"
- },
- "https://www.ringsidenews.com/mjf-says-hed-beat-crap-out-goldberg-potential-match": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T21:01:31.595Z"
- },
- "https://www.fightful.com/wrestling/maya-world-recalls-pulling-over-to-the-side-of-the-road-to-cry-when-she-was-offered-an-aew-contract": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T20:58:08.505Z"
- },
- "https://www.fightful.com/wrestling/myka-lockwood-looks-back-at-nxt-tv-in-ring-debut-that-was-the-best-night-of-my-life": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-02T20:55:13.555Z"
- },
- "https://www.wrestlinginc.com/2333208/wwe-cody-rhodes-stephanie-mcmahon-discuss-ai-wrestling": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T20:10:45.850Z"
- },
- "https://www.fightful.com/wrestling/thunder-rosa-recounts-being-part-of-aew-rebel-heart-dynamite-it-was-a-beautiful-moment": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T19:36:49.622Z"
- },
- "https://www.fightful.com/wrestling/thunder-rosa-was-paid-3000-for-combate-americas-mma-fight": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T19:35:37.760Z"
  }
 }
