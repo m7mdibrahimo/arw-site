@@ -2398,7 +2398,13 @@ ${articleSummary.slice(0, 3000)}
             console.log(`  [${idx + 1}] (${c.angle}): "${c.title}"`);
           });
         }
-        const winningRaw = parsed.champion_title || parsed.best_title;
+        let winningRaw = parsed.champion_title || parsed.best_title;
+        // «أسطورة WWE يلمح…» won while two candidates named JBL (2026-11-30, INCIDENTS #1572): a champion with a
+        // headline-only mistake gives way to the first candidate without one
+        if (winningRaw && headlineFlaws(winningRaw).length && Array.isArray(parsed.candidates)) {
+          const clean = parsed.candidates.map(c => String(c?.title || "").trim()).find(c => c.length > 10 && !headlineFlaws(c).length);
+          if (clean) { console.log(`[Watcher] ↪️ Champion headline has ${headlineFlaws(winningRaw).join(", ")} — using "${clean}"`); winningRaw = clean; }
+        }
         if (winningRaw && winningRaw.trim().length > 10) {
           let winner = cleanHeadlineClichés(sanitizeWrestlingTerms(winningRaw.trim()), postDate, originalTitle);
           if (isResultsPost) {
@@ -2418,6 +2424,12 @@ ${articleSummary.slice(0, 3000)}
     finalTitle = sanitizeResultsTitleSpoilers(finalTitle);
   }
   return finalTitle;
+}
+
+/** Mistakes a headline has on its own, whatever the story says (INCIDENTS #1572). */
+const HEADLINE_ONLY_CODES = ["vague_title_subject", "title_vague_topic", "title_cliche", "title_verbal_noun_passive", "mangled_date"];
+export function headlineFlaws(title: string): string[] {
+  return checkArticle(title, "", []).filter(i => HEADLINE_ONLY_CODES.includes(i.code)).map(i => i.code);
 }
 
 // Format markdown to ensure clean spacing between lines and match sections

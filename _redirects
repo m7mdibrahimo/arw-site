@@ -629,6 +629,10 @@ http://arab-wrestling.pages.dev/* https://arab-wrestling.com/:splat 301!
 /library/cmll/ /federation/indie/ 301!
 /library/tna-tna-bound-for-glory/* /library/tna-bound-for-glory/:splat 301!
 /library/revpro-anniversary-shows/ /library/revpro/ 301!
+# the Arabic-commentary programs' old «مدبلج للعربي» names: Google still sent people to the RAW one (INCIDENTS #1572)
+/library/wwe-raw-مدبلج-للعربي/* /library/wwe-raw-تعليق-للعربي/:splat 301!
+/library/wwe-smackdown-مدبلج-للعربي/* /library/wwe-smackdown-تعليق-عربي/:splat 301!
+/library/wwe-nxt-مدبلج-للعربي/* /library/wwe-nxt-تعليق-عربي/:splat 301!
 /en/library/revpro-anniversary-shows/ /en/library/revpro/ 301!
 /shows/njpw-g1-climax-36-final-2016/ /shows/njpw-g1-climax-36-final-2026/ 301!
 /en/shows/njpw-g1-climax-36-final-2016/ /en/shows/njpw-g1-climax-36-final-2026/ 301!

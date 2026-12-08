@@ -104,10 +104,25 @@ async function pruneReels(env: Env): Promise<number> {
   return gone;
 }
 
+/** A stored file, read through R2's passing hiccups: R2 answered «internal error (10001)» for a minute on 7 Dec 2026 and
+ *  102 pictures failed for visitors (INCIDENTS #1572). One more try, then the backup bucket, which holds every picture
+ *  the site uses; null only when the file truly isn't there. */
+export async function readStored(env: Env, key: string, opts: R2GetOptions = {}): Promise<R2ObjectBody | R2Object | null> {
+  let failed: unknown = null;
+  for (let i = 0; i < 2 && env.MEDIA; i++) {
+    try { return await env.MEDIA.get(key, opts); } catch (e) { failed = e; await new Promise(r => setTimeout(r, 150)); }
+  }
+  if (env.MEDIA_BACKUP && key.startsWith("content/images/")) {
+    try { const b = await env.MEDIA_BACKUP.get(key, opts); if (b) return b; } catch {}
+  }
+  if (failed) throw failed;
+  return null;
+}
+
 /** The original, from R2 or (first time) the repo — the same two places as a plain request */
 async function original(key: string, env: Env, ctx: ExecutionContext): Promise<{ buf: ArrayBuffer; type: string } | null> {
   if (env.MEDIA) {
-    const obj = await env.MEDIA.get(key);
+    const obj = await readStored(env, key) as R2ObjectBody | null;
     if (obj) return { buf: await obj.arrayBuffer(), type: obj.httpMetadata?.contentType || typeOf(key) };
   }
   const res = await fetch(`${env.REPO_RAW.replace(/\/$/, "")}/${key.split("/").map(encodeURIComponent).join("/")}`, { cache: "no-store" });
@@ -273,7 +288,7 @@ export default {
 
     // 1. R2 (ranges for video seeking)
     if (env.MEDIA) {
-      const obj = await env.MEDIA.get(key, range ? { range: req.headers } : {});
+      const obj = await readStored(env, key, range ? { range: req.headers } : {});
       if (obj) {
         const h = headersFor(key, { ETag: obj.httpEtag });
         if (obj.httpMetadata?.contentType) h.set("Content-Type", obj.httpMetadata.contentType);

@@ -66,8 +66,33 @@ export async function ensureLocal(repoPath: string, root = process.cwd()): Promi
   } catch { return false; }
 }
 
+/** Every «content/images/<name>» some text file of this checkout names (tracked or new). */
+export function referencedPictures(root = process.cwd()): Set<string> {
+  let out = "";
+  try {
+    out = execSync(`git grep --untracked -I -h -o -E "content/images/[A-Za-z0-9._-]+" -- . ":(exclude)node_modules" ":(exclude)_site" ":(exclude)dist"`, { cwd: root, encoding: "utf8", maxBuffer: 1 << 30, stdio: ["ignore", "pipe", "ignore"] });
+  } catch { out = ""; }
+  return new Set(out.split("\n").filter(Boolean));
+}
+
+/** The new pictures worth storing: only those a story, show or data file uses. The bots download a story's picture
+ *  before deciding whether to publish it; a story they then skip (not important, a duplicate, retry next run) left
+ *  its picture behind, and every run stored it — 46,000 unused pictures, 3 GB in two weeks (INCIDENTS #1572).
+ *  Reels (dist/videos) are not pictures and are always stored. */
+export function picturesToStore(files: string[], used: Set<string>): { store: string[]; unused: string[] } {
+  const store: string[] = [], unused: string[] = [];
+  for (const f of files) {
+    const p = f.replace(/^\.?\//, "");
+    if (p.startsWith("content/images/") && !used.has(p)) unused.push(f);
+    else store.push(f);
+  }
+  return { store, unused };
+}
+
 async function sync(root = process.cwd()) {
-  const files = newLocalMedia(root);
+  const { store: files, unused } = picturesToStore(newLocalMedia(root), referencedPictures(root));
+  for (const f of unused) { try { fs.unlinkSync(path.join(root, f)); } catch {} }
+  if (unused.length) console.log(`[media] ${unused.length} downloaded picture(s) no story uses — not stored`);
   let stored = 0;
   const kept: string[] = [];
   for (const f of files) {

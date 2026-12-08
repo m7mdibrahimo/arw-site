@@ -80,9 +80,18 @@ export function hashedAssets(html) {
 async function oidcToken() {
   const url = process.env.ACTIONS_ID_TOKEN_REQUEST_URL, bearer = process.env.ACTIONS_ID_TOKEN_REQUEST_TOKEN;
   if (!url || !bearer) throw new Error("no OIDC token (the workflow needs permissions: id-token: write)");
-  const r = await fetch(`${url}&audience=${AUDIENCE}`, { headers: { Authorization: `bearer ${bearer}` } });
-  if (!r.ok) throw new Error(`OIDC ${r.status}`);
-  return (await r.json()).value;
+  // GitHub's token service answers 5xx for a moment now and then (OIDC 503, INCIDENTS #1572): try again before failing
+  let status = 0;
+  for (let i = 0; i < 5; i++) {
+    try {
+      const r = await fetch(`${url}&audience=${AUDIENCE}`, { headers: { Authorization: `bearer ${bearer}` } });
+      if (r.ok) return (await r.json()).value;
+      status = r.status;
+      if (status < 500 && status !== 429) break;
+    } catch (e) { status = 0; }
+    await new Promise(res => setTimeout(res, 3000 * (i + 1)));
+  }
+  throw new Error(`OIDC ${status}`);
 }
 
 async function send() {
