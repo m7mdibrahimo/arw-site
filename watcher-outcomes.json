@@ -29,46 +29,6 @@
   "retry": true,
   "at": "2026-12-08T19:09:12.361Z"
  },
- "https://www.fightful.com/wrestling/scott-damore-recalls-dixie-carter-not-giving-blessing-for-glow-relaunch-on-spiketv": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T19:09:11.781Z"
- },
- "https://www.fightful.com/wrestling/mjf-doesnt-think-aew-putting-revolution-against-wwe-wrestlemania-43-is-a-spiteful-move-its-for-the-fans": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T19:09:11.111Z"
- },
- "https://www.fightful.com/wrestling/torrie-wilson-explains-why-it-was-difficult-to-say-no-to-wwe-creative-in-her-era": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T19:09:10.077Z"
- },
- "https://www.fightful.com/wrestling/al-snow-announces-wwe-legends-deal": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T19:09:09.979Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-viewership-12-1-drops-demo-rating-increases": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T19:09:09.868Z"
- },
- "https://www.fightful.com/wrestling/torrie-wilson-recalls-disc-in-her-spine-completely-collapsing-and-resulting-surgery-falling-into-the-wrestling-industry": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T19:09:06.251Z"
- },
- "https://www.fightful.com/wrestling/jevon-evans-message-on-his-topps-wrestlemania-patch-trading-card-aye-dont-sell-this": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T19:08:58.730Z"
- },
- "https://www.fightful.com/wrestling/matt-jackson-alex-shelley-said-he-thinks-that-weve-wrestled-100-times-i-dont-know-if-thats-true-but-its-been-a-lot": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T19:07:58.456Z"
- },
  "https://www.ringsidenews.com/gunther-takes-aim-wwe-wrestlers-who-treat-promos-rap-battles": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1958,10 +1918,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T09:51:05.530Z"
- },
- "https://www.wrestlinginc.com/2334473/young-bucks-defend-aew-world-tag-titles-mcmg-worlds-end": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-03T09:40:19.778Z"
  }
 }
