@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-wrestlemania-royal-rumble-coming-orlando-part-massive-tko-deal": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T13:27:58.297Z"
+ },
  "https://www.ringsidenews.com/wwe-partners-minnesota-vikings-owners-new-100-million-performance-center": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T19:35:37.760Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-jon-moxley-had-the-idea-to-use-party-up-by-dmx-for-anarchy-in-the-arena": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-02T19:15:23.393Z"
  }
 }
