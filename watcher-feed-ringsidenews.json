@@ -1,5 +1,15 @@
 [
   {
+    "id": 802279348,
+    "link": "https://www.ringsidenews.com/wwes-100-million-performance-center-gets-approval-orlando-city-council/",
+    "date": "Tue, 08 Dec 2026 02:27:23 +0000",
+    "date_gmt": "2026-12-08T02:27:23.000Z",
+    "title": {
+      "rendered": "WWE’s $100 Million Performance Center Gets Approval From Orlando City Council"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2024/06/erik-spotted-at-wwe-performance-center-amidst-injury-hiatus-23.jpg?x88355"
+  },
+  {
     "id": 802279347,
     "link": "https://www.ringsidenews.com/seth-rollins-attacked-royce-keys-946-during-wwe-raw/",
     "date": "Tue, 08 Dec 2026 01:50:45 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Spoiler: Unadvertised Match Revealed for December 7 WWE RAW"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/10/spoiler-closing-match-for-october-5-wwe-raw-revealed-02.jpg?x88355"
-  },
-  {
-    "id": 802279206,
-    "link": "https://www.ringsidenews.com/spoiler-opening-segment-december-7-wwe-raw-revealed/",
-    "date": "Mon, 07 Dec 2026 20:35:35 +0000",
-    "date_gmt": "2026-12-07T20:35:35.000Z",
-    "title": {
-      "rendered": "Spoiler: Opening Segment for December 7 WWE RAW Revealed"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/11/spoiler-absent-wwe-star-spotted-arriving-at-raw-in-brooklyn-09.jpg?x88355"
   }
 ]
