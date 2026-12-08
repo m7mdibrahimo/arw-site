@@ -1,33 +1,28 @@
 {
+ "https://www.ringsidenews.com/mjf-says-wwe-sanitized-claims-aew-listens-fans-better-than-any-other-wrestling-company": {
+  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
+  "retry": true,
+  "at": "2026-12-08T17:58:30.167Z"
+ },
  "https://www.ringsidenews.com/aj-styles-doesnt-appear-impressed-trying-white-claw-first-time": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T17:46:05.317Z"
+  "at": "2026-12-08T17:57:43.715Z"
  },
  "https://www.ringsidenews.com/al-snow-signs-wwe-legends-deal": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T17:39:49.207Z"
+  "at": "2026-12-08T17:56:52.256Z"
  },
  "https://www.ringsidenews.com/ex-wwe-star-low-ki-plans-retire-pro-wrestling-2028": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
-  "at": "2026-12-08T17:38:05.019Z"
+  "at": "2026-12-08T17:56:16.717Z"
  },
  "https://www.wrestlinginc.com/2339472/bully-ray-theory-the-rock-aligned-946-wwe-royce-keys": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T17:40:11.538Z"
- },
- "https://www.ringsidenews.com/al-snow-signs-wwe-legends-deal": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T17:23:37.084Z"
- },
- "https://www.ringsidenews.com/ex-wwe-star-low-ki-plans-retire-pro-wrestling-2028": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T17:23:10.610Z"
  },
  "https://www.ringsidenews.com/eric-bischoff-says-wcw-could-have-one-first-victims-cancel-culture": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
