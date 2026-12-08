@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T00:58:26.505Z"
+ },
  "https://www.fightful.com/wrestling/report-dustin-rhodes-terri-runnels-grandson-died-due-to-gunshot": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -98,11 +103,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T00:56:12.411Z"
- },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T00:34:53.571Z"
  },
  "https://www.fightful.com/wrestling/onion-ceo-says-aew-will-do-stadium-stampede-match-at-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
