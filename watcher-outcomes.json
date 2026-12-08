@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T23:24:35.402Z"
+ },
  "https://www.fightful.com/wrestling/lio-rush-announces-new-album-wwe-raw-highlights-more-fight-size": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -123,11 +128,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-08T22:59:38.520Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T22:37:40.852Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-preview-start-time-how-to-watch-location-12-8": {
   "reason": "مكرر مع خبر نزل قبل كده",
