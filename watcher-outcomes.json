@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/cha-cha-charlie-claims-sexual-harassment-messages-taken-out-context-accuses-fan-character-assassination": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T21:21:31.562Z"
+ },
+ "https://www.ringsidenews.com/nikki-bella-claims-wwe-told-her-brie-they-needed-boob-jobs-during-diva-search-tryout": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-08T21:20:16.844Z"
+ },
  "https://www.fightful.com/wrestling/update-on-tiffany-nieves-status-with-the-nwa": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +2003,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T13:24:43.341Z"
- },
- "https://www.ringsidenews.com/wwe-smackdowns-three-hour-format-gets-new-timeline-2027": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-03T13:21:52.915Z"
  }
 }
