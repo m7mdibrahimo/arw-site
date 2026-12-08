@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T04:30:06.036Z"
+ },
  "https://www.fightful.com/boxing/dana-white-says-donald-trump-will-sign-muhammad-ali-american-boxing-revival-act-bill-at-white-house": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +123,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T04:25:11.066Z"
- },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T04:11:31.982Z"
  },
  "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley": {
   "reason": "مكرر مع خبر نزل قبل كده",
