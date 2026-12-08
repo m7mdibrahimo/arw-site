@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T00:19:52.755Z"
+ },
  "https://www.fightful.com/wrestling/trailer-released-for-dynamite-kid-movie": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -98,11 +103,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-08T00:11:12.840Z"
- },
- "https://www.ringsidenews.com/nxt-stars-spotted-backstage-ahead-december-7-wwe-raw": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Saquon Shugars",
-  "retry": true,
-  "at": "2026-12-08T00:04:03.792Z"
  },
  "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
