@@ -1,4 +1,19 @@
 {
+ "https://www.ringsidenews.com/gunther-takes-aim-wwe-wrestlers-who-treat-promos-rap-battles": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-08T19:07:13.095Z"
+ },
+ "https://www.ringsidenews.com/mjf-claims-aew-surpassed-wcw-nitro-says-its-bitter-pill-eric-bischoff-swallow": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T19:06:46.762Z"
+ },
+ "https://www.ringsidenews.com/ex-wwe-star-low-ki-plans-retire-pro-wrestling-2028": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («سيمثلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-08T19:04:48.907Z"
+ },
  "https://www.fightful.com/wrestling/mjf-on-will-ospreay-i-literally-concussed-his-brains-out-of-his-skull-im-proud-of-it-hes-never-gonna-wrestle-again": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
