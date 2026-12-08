@@ -40,6 +40,9 @@ jobs:
           git add -A content/news
           git commit -q -m "chore(news): stories older than a month deleted ($N) — INCIDENTS #1481"
           for i in {1..8}; do
+            # only the deleted stories matter: anything else npm left changed (package-lock.json) blocked every
+            # «pull --rebase» and, when the merge fallback failed too, the whole push (INCIDENTS #1572)
+            git reset -q --hard HEAD
             git pull --rebase -X theirs origin main || (git rebase --abort 2>/dev/null || true; git pull -X theirs --no-edit origin main) || true
             # a story another bot touched meanwhile is still expired: delete again what came back
             npx tsx scripts/expire-news.ts --out /tmp/expired-again.json >/dev/null
