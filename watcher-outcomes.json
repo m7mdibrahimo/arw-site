@@ -1,18 +1,23 @@
 {
- "https://www.ringsidenews.com/alarming-statistic-emerges-about-gunthers-wwe-win-loss-record-2026": {
+ "https://www.ringsidenews.com/nikki-bella-addresses-fans-blaming-her-ruining-relationship-john-cena": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-08T12:14:09.859Z"
+  "at": "2026-12-08T12:24:53.055Z"
  },
- "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
-  "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الأولى: نزال فرق",
+ "https://www.ringsidenews.com/kayla-braxton-roasts-man-who-says-shes-pushing-40-without-husband-kids": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
   "retry": true,
-  "at": "2026-12-08T12:15:47.830Z"
+  "at": "2026-12-08T12:23:27.321Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-12-results-12-8": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T12:15:47.771Z"
+ },
+ "https://www.ringsidenews.com/alarming-statistic-emerges-about-gunthers-wwe-win-loss-record-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T12:14:09.859Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-7-2026-sky-team-vs-soberano-jr-yutani-villano-iii-jr-more": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,15 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-02T18:04:47.244Z"
- },
- "https://www.ringsidenews.com/aew-revolution-2027-likely-take-place-same-day-wwe-wrestlemania-43": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («يترددان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-02T17:32:16.386Z"
- },
- "https://www.ringsidenews.com/aew-revolution-2027-date-location-venue-revealed": {
-  "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
-  "retry": true,
-  "at": "2026-12-02T17:12:49.319Z"
  }
 }
