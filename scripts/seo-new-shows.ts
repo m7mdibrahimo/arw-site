@@ -108,14 +108,20 @@ async function indexNow(urls: string[]): Promise<string> {
 /** Pages worth a direct notice to Google: a show, a recap, a nostalgia episode — the pages people search for the hour
  *  they come out. The sitemap alone left a show out of Google for hours while other sites were already there (owner
  *  2026-10-11, INCIDENTS #428). Library and other pages keep the sitemap. */
+// A show's own «بث مباشر» page (/live/raw-30-11-2026/) is searched the hour the show airs too — «عرض سيرفايفر سيريس 2026
+// بث مباشر» brought /live/survivor-series-28-11-2026/ 412 clicks — but it only had the sitemap, and /live/raw-30-11-2026/
+// and /live/smackdown-27-11-2026/ were still «unknown to Google» 9–11 days later (INCIDENTS #1573). The program pages
+// (/live/raw/) are permanent and keep the sitemap.
+export const LIVE_SHOW_PAGE = /^https:\/\/arab-wrestling\.com\/live\/[^/]+-\d{2}-\d{2}-\d{4}\/$/;
 export function indexingCandidates(urls: string[]): string[] {
-  return urls.filter(u => /^https:\/\/arab-wrestling\.com\/(?:shows|recaps|nostalgia)\/[^/]+\/$/.test(u)).slice(0, 50);
+  return urls.filter(u => /^https:\/\/arab-wrestling\.com\/(?:shows|recaps|nostalgia)\/[^/]+\/$/.test(u) || LIVE_SHOW_PAGE.test(u)).slice(0, 50);
 }
 
 /** A program's library page Google found in the sitemap but never crawled after 3 days (INCIDENTS #724): it gets the same one-time
  *  direct notice a show gets, a few per run, oldest first. Head/sitemap are fine for these — Google just hasn't come.
  *  A page that got the notice and is still not crawled a week later gets it again: one notice is not a promise, and the
- *  library pages that got theirs on 2026-10-20 were never looked at again while they sat unindexed (2026-10-27). */
+ *  library pages that got theirs on 2026-10-20 were never looked at again while they sat unindexed (2026-10-27).
+ *  A show's live page (LIVE_SHOW_PAGE) Google still doesn't know after 3 days gets the same (INCIDENTS #1573). */
 export const DIRECT_RETRY_MS = 7 * 24 * H;
 // `listed` is checked BEFORE the cut to `max`: filtering after it let /library/njpw/, /roh/, /cmll/ (redirects since
 // INCIDENTS #433, out of the sitemap, so never noticed) take the 5 places on every run, and /library/njpw-special-events/
@@ -123,7 +129,7 @@ export const DIRECT_RETRY_MS = 7 * 24 * H;
 export function stuckLibraryPages(pages: Record<string, Page>, now: number, max = 5, listed: (u: string) => boolean = () => true): string[] {
   const noticeAge = (p: Page) => (p.directAt ? Date.parse(p.directAt) : 0); // 0 = never noticed, goes first
   return Object.entries(pages)
-    .filter(([u, p]) => /^https:\/\/arab-wrestling\.com\/library\/[^/]+\/$/.test(u) && listed(u) && !p.indexedAt && !p.crawledAt && !!p.inspected
+    .filter(([u, p]) => (/^https:\/\/arab-wrestling\.com\/library\/[^/]+\/$/.test(u) || LIVE_SHOW_PAGE.test(u)) && listed(u) && !p.indexedAt && !p.crawledAt && !!p.inspected
       && now - Date.parse(p.firstSeen) > 72 * H
       && (!p.directAt || now - Date.parse(p.directAt) > DIRECT_RETRY_MS))
     .sort((a, b) => (noticeAge(a[1]) - noticeAge(b[1])) || (Date.parse(a[1].firstSeen) - Date.parse(b[1].firstSeen)))

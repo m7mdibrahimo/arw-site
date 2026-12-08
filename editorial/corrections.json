@@ -1,6 +1,13 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+  {"wrong":"وبدو أنه","right":"وبدا أنه","note":"فعل «بدا» اتكتب «بدو» (جولة 2026-12-09، INCIDENTS #1573)"},
+  {"wrong":"قبضانهم","right":"قبضاتهم","note":"جمع قبضة (جولة 2026-12-09، INCIDENTS #1573)"},
+  {"wrong":"ميكروفونو","right":"ميكروفونه","note":"هاء الضمير اتكتبت واو (جولة 2026-12-09، INCIDENTS #1573)"},
+  {"wrong":"يخطو قدمه","right":"تطأ قدمه","note":"التعبير الصحيح «لن تطأ قدمه» (جولة 2026-12-09، INCIDENTS #1573)"},
+  {"wrong":"تفوقه الذكائي","right":"ذكائه","note":"«الذكائي» مش كلمة (جولة 2026-12-09، INCIDENTS #1573)"},
+  {"wrong":"واناتاليا","right":"وناتاليا","note":"ألف زيادة بعد الواو (جولة 2026-12-09، INCIDENTS #1573)"},
+  {"wrong":"الاجراءات","right":"الإجراءات","note":"همزة ناقصة (جولة 2026-12-09، INCIDENTS #1573)"},
   {"wrong":"الثمنينيات","right":"الثمانينيات","note":"ألف ناقصة (خبر تشاد غيبل 2026-11-27، INCIDENTS #1570)"},
   {"wrong":"الثمنينات","right":"الثمانينيات","note":"ألف ناقصة (INCIDENTS #1570)"},
   {"wrong":"هل يزال","right":"هل لا يزال","note":"«يزال» من غير نفي غلط (خبر تشاد غيبل 2026-11-27، INCIDENTS #1570)"},
