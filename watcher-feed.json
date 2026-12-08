@@ -1,5 +1,15 @@
 [
   {
+    "id": 342843,
+    "link": "https://www.fightful.com/wrestling/trailer-released-for-dynamite-kid-movie/",
+    "date": "2026-12-07T19:11:25",
+    "date_gmt": "2026-12-08T00:11:25",
+    "title": {
+      "rendered": "Trailer Released For &#8216;Dynamite Kid&#8217; Movie"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2018/12/28024536/dynamite-kid_1.jpg"
+  },
+  {
     "id": 342844,
     "link": "https://www.fightful.com/wrestling/gunther-doesnt-think-about-his-retirement-scenario-theres-a-good-chance-i-will-just-disappear-at-some-point/",
     "date": "2026-12-07T18:32:33",
@@ -288,15 +298,5 @@
       "rendered": "Onion CEO Says AEW Will Do Stadium Stampede Match At Holiday Bowl"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/03153410/i-2.jpeg"
-  },
-  {
-    "id": 342662,
-    "link": "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-7/",
-    "date": "2026-12-07T08:00:00",
-    "date_gmt": "2026-12-07T13:00:00",
-    "title": {
-      "rendered": "WWE Raw Preview, Start Time, How To Watch, Location (12/7)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10.jpg"
   }
 ]
