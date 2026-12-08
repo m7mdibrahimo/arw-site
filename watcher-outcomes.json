@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-08T04:06:32.075Z"
+ },
  "https://www.fightful.com/boxing/dana-white-says-donald-trump-will-sign-muhammad-ali-american-boxing-revival-act-bill-at-white-house": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -113,11 +118,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T04:04:16.219Z"
- },
- "https://www.wrestlinginc.com/2338439/wwe-duke-hudson-hanson-tribute-video-bronson-reed-jonah": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T03:46:20.625Z"
  },
  "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley": {
   "reason": "مكرر مع خبر نزل قبل كده",
