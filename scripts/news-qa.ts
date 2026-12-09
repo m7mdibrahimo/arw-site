@@ -422,6 +422,10 @@ export function titleVagueTopic(title: string): string | null {
   // frontrunner) behind «doubt about settling the candidate» (INCIDENTS #1449).
   const doubt = t.match(/(?<![ء-ي])[تي]شكك\s+في\s+حسم(?![ء-ي])|(?<![ء-ي])حسم\s+(?:هوية\s+)?المرشح(?![ء-ي])/);
   if (doubt) return doubt[0];
+  // «أوبا فيمي: الوضع الحالي لعودته إلى WWE وسط غيابه عن الشاشة» read like a quote and named only a topic; the news
+  // was that WWE has no return date or plans for him (INCIDENTS #1594).
+  const colonStatus = t.match(/^[^:]{3,40}:\s*((?:الوضع|آخر\s+(?:المستجدات|التطورات))(?![ء-ي])[^:]*)$/);
+  if (colonStatus && !/(?<![ء-ي])(?:[وف]?[يت][ء-ي]{2,}|قد|سي[ء-ي]{3,}|لا|لم|لن)(?![ء-ي])/.test(colonStatus[1])) return t;
   const topic = /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
