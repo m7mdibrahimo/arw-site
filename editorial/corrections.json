@@ -1,6 +1,9 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+  {"wrong":"مذيع الحلبة المخضرم جيم روس","right":"المعلق المخضرم جيم روس","note":"جيم روس معلق (commentator/announcer) مش مذيع حلبة (جولة 2026-12-09، INCIDENTS #1586)"},
+  {"wrong":"مذيع الحلبة جيم روس","right":"المعلق جيم روس","note":"جيم روس معلق مش مذيع حلبة (جولة 2026-12-09، INCIDENTS #1586)"},
+  {"wrong":"الموهبة السعودي","right":"الموهبة السعودية","note":"«الموهبة» مؤنثة والصفة تتبعها (جولة 2026-12-09، INCIDENTS #1586)"},
   {"wrong":"وبدو أنه","right":"وبدا أنه","note":"فعل «بدا» اتكتب «بدو» (جولة 2026-12-09، INCIDENTS #1573)"},
   {"wrong":"قبضانهم","right":"قبضاتهم","note":"جمع قبضة (جولة 2026-12-09، INCIDENTS #1573)"},
   {"wrong":"ميكروفونو","right":"ميكروفونه","note":"هاء الضمير اتكتبت واو (جولة 2026-12-09، INCIDENTS #1573)"},

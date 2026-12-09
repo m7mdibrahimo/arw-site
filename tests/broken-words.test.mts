@@ -1205,3 +1205,9 @@ test('the «نزال … المثير» correction keeps «المثير للجد
   assert.ok(out.includes('نزال البطولة المثير للجدل'));
   assert.ok(!out.includes('نزال السلالم الحماسي'));
 });
+
+// INCIDENTS #1586: Jim Ross called «مذيع الحلبة» (he is a commentator) and «الموهبة السعودي».
+test('corrections fix Jim Ross role and «الموهبة» agreement (INCIDENTS #1586)', () => {
+  assert.equal(applyCorrections('لتكريم مذيع الحلبة المخضرم جيم روس'), 'لتكريم المعلق المخضرم جيم روس');
+  assert.equal(applyCorrections('ليخوض الموهبة السعودي فهد التويجري'), 'ليخوض الموهبة السعودية فهد التويجري');
+});
