@@ -37,7 +37,7 @@ module.exports = {
   // every click was «اوفر», a wait of minutes felt like none; «في الموقع كله … بذكاء»). A plain link opened by
   // assets/sx.js, not the network's pop-under script: that one would run in the site's own pages (INCIDENTS #48). The
   // real pop-under runs on the waiting page (ads-frame/public/go.html).
-  pop: { url: "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", every: 3, seconds: 30 },
+  pop: { url: "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", every: 1, seconds: 5 }, // owner: «اكسب مهما كان التمن» — every click; 5 s only so a double tap opens one
   // the players (owner: «حتي في المشغلات نفسها اعلانات بوب اب»): a server opens the pop (above), and every play or
   // server shows an ad for `wait` seconds first (assets/sx.js)
   player: { wait: 5, preroll: true },

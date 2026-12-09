@@ -11,15 +11,17 @@ const require = createRequire(import.meta.url);
 const nunjucks = require('nunjucks');
 
 const env = new nunjucks.Environment(new nunjucks.FileSystemLoader(new URL('../_includes', import.meta.url).pathname));
-function run(member: any) {
+function run(member: any, search = '', view?: string) {
   const html = env.render('theme-init.njk', { ads: { scripts: [{ src: 'https://ads.example/net.js', attrs: { 'data-zone': '7' } }] } });
   const added: any[] = [];
   const classes = new Set<string>();
   const store: Record<string, string> = member ? { 'arw-member': JSON.stringify({ token: 't', member }) } : {};
+  if (view) store['arw-ads-view'] = view;
   const el = () => ({ attrs: {} as any, setAttribute(k: string, v: string) { this.attrs[k] = v; } });
   const ctx: any = {
-    localStorage: { getItem: (k: string) => store[k] ?? null },
-    document: { cookie: '', documentElement: { classList: { add: (c: string) => classes.add(c), contains: (c: string) => classes.has(c) } }, createElement: () => el(), head: { appendChild: (x: any) => { if (!String(x.src || '').startsWith('/assets/snow.js')) added.push(x); } } }, // the winter snow is for everyone, not an ad
+    localStorage: { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; }, removeItem: (k: string) => { delete store[k]; } },
+    location: { search },
+    document: { cookie: '', documentElement: { classList: { add: (c: string) => classes.add(c), contains: (c: string) => classes.has(c) } }, createElement: () => el(), head: { appendChild: (x: any) => { if (!String(x.src || '').startsWith('/assets/')) added.push(x); } } }, // the network scripts only (the site's own files — the snow, the frames' loader — are counted elsewhere)
     Date,
   };
   ctx.window = ctx;
@@ -37,6 +39,11 @@ test('a member with the membership gets no ad scripts and no ad spots; everyone 
   assert.equal(run(null).added.length, 1);
   assert.equal(run({ username: 'c', premium: Date.now() - 1000 }).added.length, 1);
   assert.equal(run({ username: 'site', official: true }).added.length, 0);
+  // «?ads=on»: the owner's browser, signed in to the site's account, sees the site as a visitor does for a day
+  assert.equal(run({ username: 'site', official: true }, '?ads=on').show, true);
+  assert.equal(run({ username: 'site', official: true }, '', String(Date.now() + 1000)).show, true);
+  assert.equal(run({ username: 'site', official: true }, '', String(Date.now() - 1000)).show, false, 'a day later it ends');
+  assert.equal(run({ username: 'site', official: true }, '?ads=off', String(Date.now() + 1000)).show, false);
   // the spots, hidden for them from the first paint: the site's own and the usual networks'
   for (const sel of ['html.arw-is-prem .arw-ad', 'html.arw-is-prem [data-arw-ad]', 'html.arw-is-prem ins.adsbygoogle', 'html.arw-is-prem [id^="div-gpt-ad"]']) assert.ok(prem.html.includes(sel), sel);
   const none = env.render('theme-init.njk', { ads: { scripts: [] } });
@@ -186,7 +193,7 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
   assert.ok(lockJs.includes('أيقونة الدرع'));
   assert.match(lockJs, /setInterval\(function\(\)\{if\(on&&!ok\(\)\)lock\(\);\},1000\)/, 'hidden or removed, it comes back');
   // what it does on a visitor's page: a blocked address locks; an address that only times out never does
-  const run = (path: string, ua: string, blocked: boolean | 'network-only', baitHidden: boolean) => new Promise<boolean>((resolve) => {
+  const run = (path: string, ua: string, blocked: boolean | 'network-only', baitHidden: boolean, open: Function = Function.prototype.bind.call(Math.max, null)) => new Promise<boolean>((resolve) => {
     let locked = false;
     const docEl = { classList: { add: (c: string) => { if (c === 'arw-blk') locked = true; }, contains: () => locked }, appendChild() {} };
     const mk = () => ({ style: {}, setAttribute() {}, className: '', isConnected: true, offsetHeight: baitHidden ? 0 : 24, offsetParent: baitHidden ? null : {}, parentNode: { removeChild() {} }, querySelector: () => ({}), getBoundingClientRect: () => ({ width: 2000, height: 2000 }) });
@@ -197,7 +204,7 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
       getComputedStyle: () => ({ display: 'block', visibility: 'visible', opacity: '1' }),
       setTimeout: (f: Function, ms: number) => { setImmediate(f as any); return 1; }, clearTimeout() {}, setInterval: () => 1, Promise, Math, Number,
     };
-    ctx.window = ctx; ctx.arwShowAds = () => true; ctx.arwAdsCfg = { frame: ads.frame, social: ads.social };
+    ctx.window = ctx; ctx.open = open; ctx.arwShowAds = () => true; ctx.arwAdsCfg = { frame: ads.frame, social: ads.social };
     vm.runInNewContext(lockJs, ctx);
     setTimeout(() => resolve(locked), 400); // room for the retry under a busy test run
   });
@@ -206,7 +213,12 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
     run('/news/x/', chrome, true, false), run('/news/x/', chrome, false, true), run('/news/x/', chrome, false, false),
     run('/premium/', chrome, true, true), run('/news/x/', 'Mozilla/5.0 (compatible; Googlebot/2.1)', true, true),
     run('/news/x/', 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) Safari/604.1', 'network-only', false),
-  ]).then(([netBlocked, baitHidden, clean, premiumPage, googlebot, phoneFilter]) => {
+    // a pop-up blocker extension (Poper Blocker: «newWindowOpenFn» in place of window.open), and an app's own browser
+    run('/news/x/', chrome, false, false, function newWindowOpenFn() { return null; }),
+    run('/news/x/', 'Mozilla/5.0 (Linux; Android 14; wv) Chrome/131 Mobile Safari/537.36 [FBAN/EMA;FBAV/450.0]', false, false, function wrapped() { return null; }),
+  ]).then(([netBlocked, baitHidden, clean, premiumPage, googlebot, phoneFilter, popBlocker, inApp]) => {
+    assert.equal(popBlocker, true, 'a pop-up blocker extension: locked');
+    assert.equal(inApp, false, 'an app\'s own browser that wraps window.open: nothing');
     assert.equal(netBlocked, true, 'the ad addresses blocked: locked');
     assert.equal(baitHidden, true, 'the bait hidden: locked');
     assert.equal(clean, false, 'no blocker: nothing');
