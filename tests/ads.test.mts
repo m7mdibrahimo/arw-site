@@ -125,6 +125,10 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
   assert.match(lockJs, /premium\|account\|studio\|privacy\|terms/);
   assert.match(lockJs, /bot\|crawl\|spider/);
   assert.match(lockJs, /\/premium\//, 'the lock offers the membership');
+  // it says which it found: a blocker in the browser (often built in, a shield by the address bar), or the phone or network
+  assert.match(lockJs, /if\(a\[0\]\)return 'b';/);
+  assert.match(lockJs, /R==='n'\?'<p>جهازك أو شبكتك يمنع/);
+  assert.ok(lockJs.includes('أيقونة الدرع'));
   assert.match(lockJs, /setInterval\(function\(\)\{if\(on&&!ok\(\)\)lock\(\);\},1000\)/, 'hidden or removed, it comes back');
   // what it does on a visitor's page: a blocked address locks; an address that only times out never does
   const run = (path: string, ua: string, blocked: boolean | 'network-only', baitHidden: boolean) => new Promise<boolean>((resolve) => {
