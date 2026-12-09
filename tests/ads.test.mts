@@ -36,7 +36,10 @@ test('a member with the membership gets no ad scripts and no ad spots; everyone 
   assert.equal(run({ username: 'site', official: true }).added.length, 0);
   // the spots, hidden for them from the first paint: the site's own and the usual networks'
   for (const sel of ['html.arw-is-prem .arw-ad', 'html.arw-is-prem [data-arw-ad]', 'html.arw-is-prem ins.adsbygoogle', 'html.arw-is-prem [id^="div-gpt-ad"]']) assert.ok(prem.html.includes(sel), sel);
-  // no ads today: nothing is loaded for anyone
-  const none = env.render('theme-init.njk', { ads: require('../_data/ads.js') });
+  // the site's real list (AdSense since 2026-12-09) goes through the same gate, and only Google's address is in it
+  const real = env.render('theme-init.njk', { ads: require('../_data/ads.js') });
+  assert.match(real, /if\(window\.arwShowAds\(\)\)\{\[\{"src":"https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-1552505596639481"/);
+  for (const a of require('../_data/ads.js').scripts) assert.match(a.src, /^https:\/\/pagead2\.googlesyndication\.com\//, 'no pop-under or redirect network (INCIDENTS #48)');
+  const none = env.render('theme-init.njk', { ads: { scripts: [] } });
   assert.doesNotMatch(none, /arwShowAds\(\)\)\{\[/);
 });

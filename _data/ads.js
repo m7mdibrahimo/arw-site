@@ -9,6 +9,9 @@
 // A visitor and a free member see ads as everyone does; the membership's end brings them back, renewing takes them away.
 module.exports = {
   scripts: [
-    // { src: "https://…", attrs: { "data-…": "…" } },
+    // Google AdSense, the owner's account (ads.txt). Back on 2026-12-09 for the re-review — the owner wants a monthly
+    // income from the site («عايز يدخل فلوس للموقع … ولو هتعمل اعلانات عايزها مش موجودة للمشتركيين»). Auto ads place
+    // themselves; Google, never a pop-under/redirect network (INCIDENTS #48: Adsterra sent visitors to a betting site).
+    { src: "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1552505596639481", attrs: { crossorigin: "anonymous" } },
   ],
 };
