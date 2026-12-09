@@ -1,18 +1,18 @@
 {
  "https://www.ringsidenews.com/vince-russo-pulls-out-december-19-jcw-return": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T19:04:53.434Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T19:20:08.755Z"
  },
  "https://www.ringsidenews.com/conrad-thompson-seemingly-suggests-tna-wrestlings-hardy-boyz-announcement-misleading": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T19:03:56.088Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T19:18:21.680Z"
  },
  "https://www.ringsidenews.com/backstage-details-hardys-staying-tna-wrestling-false-departure-report": {
-  "reason": "المراجعة رفضته: فعل مثنى («سيبقيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-09T19:02:20.939Z"
+  "at": "2026-12-09T19:16:54.795Z"
  },
  "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
