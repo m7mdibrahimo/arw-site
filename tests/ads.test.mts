@@ -66,7 +66,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   // the pop, the social bar and the waiting page are set, with an address on the network or the frame host only
   assert.match(ads.pop.url, /^https:\/\//); assert.ok(ads.pop.minutes >= 5);
   assert.match(ads.social, /^[a-f0-9]{32}$/);
-  assert.equal(ads.go, 'https://ads.arab-wrestling.com/go');
+  assert.equal(ads.go, '/go/');
   // the players: a pop on play, and a page's first play waits behind an ad it can always get past
   assert.ok(ads.player.pop >= 1 && ads.player.wait >= 3 && ads.player.wait <= 10);
   assert.match(sx, /if \(!t \|\| !e\.isTrusted\) return;/, 'the play it starts afterwards isn\'t stopped again');
@@ -81,13 +81,14 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
 
 function goPage(hash: string) {
   // the waiting page's own lines, run on a page that has only what they use
-  const html = fs.readFileSync(path.join(__dirname, '../ads-frame/public/go.html'), 'utf8');
-  const code = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).join('\n');
+  const html = fs.readFileSync(path.join(__dirname, '../pages/go.njk'), 'utf8');
+  const code = html.match(/<script id="arw-go-js">([\s\S]*?)<\/script>/)![1];
+  assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
   const els: Record<string, any> = {};
-  const el = (id: string) => (els[id] ||= { id, textContent: '', innerHTML: '', href: '#', style: {}, classList: { add(c: string) { (this as any).list = [...((this as any).list || []), c]; } }, querySelector: () => el(id + '>bdi'), appendChild() {}, setAttribute() {} });
+  const el = (id: string) => (els[id] ||= { id, textContent: '', innerHTML: '', href: '#', style: {}, classList: { add(c: string) { (this as any).list = [...((this as any).list || []), c]; } }, querySelector: () => el(id + '>bdi'), appendChild() {}, setAttribute() {}, addEventListener() {}, getAttribute() { return (this as any).href; } });
   const timers: Function[] = [];
   const ctx: any = {
-    location: { hash, origin: 'https://ads.arab-wrestling.com' }, URLSearchParams, URL, atob: (x: string) => Buffer.from(x, 'base64').toString('binary'),
+    location: { hash, origin: 'https://arab-wrestling.com' }, URLSearchParams, URL, atob: (x: string) => Buffer.from(x, 'base64').toString('binary'),
     document: { body: el('body'), title: '', visibilityState: 'visible', getElementById: el, querySelector: (q: string) => el(q), querySelectorAll: () => [], createElement: () => el('x' + Math.random()) },
     window: { innerWidth: 1200, addEventListener() {} }, setInterval: (f: Function) => { timers.push(f); return 1; }, clearInterval() {}, Math,
   };
@@ -98,23 +99,19 @@ const enc = (u: string) => Buffer.from(u, 'binary').toString('base64').split('')
 
 test('the waiting page: the link shows only after the wait, and only a web address ever becomes the button (owner 2026-12-09)', () => {
   const g = goPage('#d=' + encodeURIComponent(enc('https://example-host.com/file/abc')) + '&t=' + encodeURIComponent('عرض رو') + '&b=' + encodeURIComponent('/shows/raw/'));
-  assert.equal(g.els.title.textContent, 'عرض رو');
-  assert.equal(g.els['#host bdi'].textContent, 'example-host.com');
-  assert.equal(g.els.back.href, 'https://arab-wrestling.com/shows/raw/');
-  assert.equal((g.els.go?.href ?? '#'), '#', 'no link before the wait');
+  assert.equal(g.els.goTitle.textContent, 'عرض رو');
+  assert.equal(g.els['#goHost bdi'].textContent, 'example-host.com');
+  assert.equal((g.els.goBtn?.href ?? '#'), '#', 'no link before the wait');
   for (let i = 0; i < 9; i++) g.tick();
-  assert.equal((g.els.go?.href ?? '#'), '#');
+  assert.equal((g.els.goBtn?.href ?? '#'), '#');
   g.tick();
-  assert.equal((g.els.go?.href ?? '#'), 'https://example-host.com/file/abc');
+  assert.equal((g.els.goBtn?.href ?? '#'), 'https://example-host.com/file/abc');
   for (const bad of ['javascript:alert(1)', 'data:text/html,x', '//evil.com/x', '']) {
     const b = goPage('#d=' + encodeURIComponent(enc(bad)));
-    assert.deepEqual(b.els.body.classList.list, ['is-bad'], bad);
+    assert.deepEqual(b.els.goRoot.classList.list, ['go-is-bad'], bad);
     for (let i = 0; i < 12; i++) b.tick();
-    assert.equal((b.els.go?.href ?? '#'), '#', bad);
+    assert.equal((b.els.goBtn?.href ?? '#'), '#', bad);
   }
-  // «back» only ever leads into the site itself
-  const o = goPage('#d=' + encodeURIComponent(enc('https://h.com/f')) + '&b=' + encodeURIComponent('//evil.com'));
-  assert.equal(o.els.back?.href ?? '#', '#');
 });
 
 test('the ad-blocker lock: never for «العضوية المميزة», crawlers, or the pages that sell the membership (owner 2026-12-09)', () => {

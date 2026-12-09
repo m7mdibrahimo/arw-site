@@ -105,7 +105,7 @@
     if (!P) return;
     document.addEventListener('click', function (e) {
       var t = e.target;
-      if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.dl-site-card,a[href^="/premium"],a[href^="/account"],' + PLAYER)) return;
+      if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.arw-go,.dl-site-card,a[href^="/premium"],a[href^="/account"],' + PLAYER)) return;
       popNow('arw-pop', Number(P.minutes) || 15);
     }, true);
   }

@@ -30,6 +30,6 @@ module.exports = {
   // the social bar (owner: «في حاجة اسمها سوشيال بار فعلها»), in a frame pinned to the screen's corner (ads-frame/public/s.html)
   social: "8291ecddee8e87591bb64ca43b1dfd7a",
   // the waiting page before a download link (owner: «روابط التحميل … صفحة شبه ادفلاي … بشكل تلقائي»): a free visitor's
-  // download card opens it (assets/post-player.js); «العضوية المميزة» goes straight to the file
-  go: "https://ads.arab-wrestling.com/go",
+  // download card opens it (pages/go.njk, assets/post-player.js); «العضوية المميزة» goes straight to the file
+  go: "/go/",
 };
