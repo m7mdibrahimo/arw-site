@@ -897,7 +897,7 @@
       a.innerHTML = m2 ? '<span class="arw-acct-in">' + memberAvatar(m2) + '</span>' : USER_IC;
       crowned(a, m2);
       document.documentElement.classList.toggle('arw-in', !!m2);
-      document.documentElement.classList.toggle('arw-is-prem', isPremium(m2));
+      document.documentElement.classList.toggle('arw-is-prem', isPremium(m2) && !(window.arwAdsView && m2 && m2.official));
     });
   }
 
@@ -1069,7 +1069,7 @@
     function apply(m) {
       var on = !!(m && (m.official || Number(m.premium) > Date.now()));
       var st = document.getElementById('arw-prem-hide');
-      document.documentElement.classList.toggle('arw-is-prem', on);
+      document.documentElement.classList.toggle('arw-is-prem', on && !(window.arwAdsView && m && m.official));
       if (on && !st) { st = document.createElement('style'); st.id = 'arw-prem-hide'; st.textContent = '.premium-btn{display:none !important}'; document.head.appendChild(st); }
       else if (!on && st) st.remove();
       crowned(document.querySelector('#navMenu .arw-acct-btn.is-in'), m);

@@ -110,6 +110,7 @@
   var mem = null;
   function popNow(server) {
     var P = C.pop;
+    if (!window.arwShowAds()) return false; // the membership began during this visit: no more pops, from this moment
     if (!P || !/^https:\/\//.test(P.url || '')) return false;
     var now = Date.now(), every = Math.max(1, Number(P.every) || 3), gap = Math.max(0, Number(P.seconds) || 0) * 1e3;
     var st = mem || { t: 0, c: 0 };
@@ -175,7 +176,7 @@
       var t = e.target && e.target.closest && e.target.closest(PLAYER);
       if (!t || !e.isTrusted) return;
       popNow(true);
-      if (gate || Q.preroll === false) return;
+      if (gate || Q.preroll === false || !window.arwShowAds()) return;
       e.preventDefault(); e.stopImmediatePropagation();
       preroll(t);
     }, true);

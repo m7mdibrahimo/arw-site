@@ -44,6 +44,13 @@ test('a member with the membership gets no ad scripts and no ad spots; everyone 
   assert.equal(run({ username: 'site', official: true }, '', String(Date.now() + 1000)).show, true);
   assert.equal(run({ username: 'site', official: true }, '', String(Date.now() - 1000)).show, false, 'a day later it ends');
   assert.equal(run({ username: 'site', official: true }, '?ads=off', String(Date.now() + 1000)).show, false);
+  // a member with «العضوية المميزة» never: not from a shared link with ?ads=on, not from a stored switch
+  assert.equal(run({ username: 'p', premium: Date.now() + 86400e3 }, '?ads=on').show, false);
+  assert.equal(run({ username: 'p', premium: Date.now() + 86400e3 }, '', String(Date.now() + 1000)).show, false);
+  // and if it begins mid-visit, the pop and the box before the show stop at once
+  const sxjs = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
+  assert.ok(sxjs.includes("if (!window.arwShowAds()) return false; // the membership began"));
+  assert.ok(sxjs.includes("if (gate || Q.preroll === false || !window.arwShowAds()) return;"));
   // the spots, hidden for them from the first paint: the site's own and the usual networks'
   for (const sel of ['html.arw-is-prem .arw-ad', 'html.arw-is-prem [data-arw-ad]', 'html.arw-is-prem ins.adsbygoogle', 'html.arw-is-prem [id^="div-gpt-ad"]']) assert.ok(prem.html.includes(sel), sel);
   const none = env.render('theme-init.njk', { ads: { scripts: [] } });
@@ -85,7 +92,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   assert.ok(ads.player.wait >= 3 && ads.player.wait <= 10);
   assert.match(sx, /if \(!t \|\| !e\.isTrusted\) return;/, 'the play it starts afterwards isn\'t stopped again');
   assert.match(sx, /target\.click\(\)/);
-  assert.match(sx, /if \(gate \|\| Q\.preroll === false\) return;/, 'every server, one box at a time');
+  assert.match(sx, /if \(gate \|\| Q\.preroll === false \|\| !window\.arwShowAds\(\)\) return;/, 'every server, one box at a time');
   assert.ok(!/shown = true/.test(sx), 'not only the first play');
   // the page loads it only for those who see ads, and not on the membership's own pages
   const init = env.render('theme-init.njk', { ads });
@@ -121,7 +128,7 @@ test('the pop: the first click of a visit, then every third click and every serv
   const opened: number[] = [];
   const mk = (S: Record<string, string>) => ({ getItem: (k: string) => S[k] ?? null, setItem: (k: string, v: string) => { S[k] = v; } });
   const load = () => new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', src + 'return popNow;')(
-    { pop: { url: 'https://ad.example/x', every: 3, seconds: 30 } }, { open: () => opened.push(now) }, mk(store), mk(sess), { now: () => now });
+    { pop: { url: 'https://ad.example/x', every: 3, seconds: 30 } }, { open: () => opened.push(now), arwShowAds: () => true }, mk(store), mk(sess), { now: () => now });
   let popNow = load();
   const click = (server = false) => { now += 15e3; return popNow(server); };
   assert.equal(click(), true, 'the very first click');
@@ -191,7 +198,7 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
   assert.match(lockJs, /if\(a\[0\]\)return 'b';/);
   assert.match(lockJs, /R==='n'\?'<p>جهازك أو شبكتك يمنع/);
   assert.ok(lockJs.includes('أيقونة الدرع'));
-  assert.match(lockJs, /setInterval\(function\(\)\{if\(on&&!ok\(\)\)lock\(\);\},1000\)/, 'hidden or removed, it comes back');
+  assert.match(lockJs, /setInterval\(function\(\)\{if\(on&&!W\.arwShowAds\(\)\)\{free\(\);return;\}if\(on&&!ok\(\)\)lock\(\);\},1000\)/, 'hidden or removed, it comes back — unless the membership began meanwhile');
   // what it does on a visitor's page: a blocked address locks; an address that only times out never does
   const run = (path: string, ua: string, blocked: boolean | 'network-only', baitHidden: boolean, open: Function = Function.prototype.bind.call(Math.max, null)) => new Promise<boolean>((resolve) => {
     let locked = false;
