@@ -61,7 +61,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   const ads = require('../_data/ads.js');
   assert.equal(ads.frame, 'https://ads.arab-wrestling.com');
   // the one exception the owner chose (2026-12-09, INCIDENTS #1581): Ezoic's own scripts, and nothing else
-  for (const s of ads.scripts) assert.match(s.src, /^https:\/\/(cmp\.gatekeeperconsent\.com|the\.gatekeeperconsent\.com|www\.ezojs\.com|ezoicanalytics\.com)\//, s.src);
+  for (const s of ads.scripts) assert.match(s.src, /^https:\/\/(cmp\.gatekeeperconsent\.com|the\.gatekeeperconsent\.com|www\.ezojs\.com|ezoicanalytics\.com|nap5k\.com)\//, s.src);
   assert.equal(ads.scripts[0].async, false, 'the privacy scripts come first, in order');
   const spots: any[] = [];
   for (const s of Object.values(ads.slots) as any[]) for (const x of (s.desktop || s.mobile) ? [s.desktop, s.mobile] : [s]) spots.push(x);

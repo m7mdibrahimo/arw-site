@@ -18,6 +18,10 @@ module.exports = {
     { src: "https://the.gatekeeperconsent.com/cmp.min.js", attrs: { "data-cfasync": "false" }, async: false },
     { src: "https://www.ezojs.com/ezoic/sa.min.js" },
     { src: "https://ezoicanalytics.com/analytics.js", async: false },
+    // Monetag's In-Page Push box, the Arabic ads heelzity.cc shows (owner 2026-12-09: «نعم، ضيفه», told first that it is
+    // the network's script in our pages, INCIDENTS #48). Zone 12458289 on site 3614220 (verified by the meta tag in
+    // theme-init). Never for «العضوية المميزة», like the rest of this list.
+    { src: "https://nap5k.com/tag.min.js", attrs: { "data-zone": "12458289" } },
   ],
   ezoic: true,
   // The ad spots in a page (owner 2026-12-09: «اعمل اي حاجة المهم يدخلي فلوس … ولو عايز تحط كذا شركة اعلانات حط عادي»):
