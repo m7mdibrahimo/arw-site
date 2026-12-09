@@ -2525,6 +2525,22 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("tiktokuOJmqoSFpXuJX6VMj9SICyoMTCTvK3H0.txt");
   eleventyConfig.addPassthroughCopy("tiktokB3tgkt0dNmlKDHhe0BRwvie3TesB9SZT.txt");
   eleventyConfig.addPassthroughCopy("ads.txt");
+  // Ezoic's sellers (docs.ezoic.com/docs/ezoicads/adstxt, «Automated Updates»): its ads.txt manager's list for the site,
+  // added under the site's own lines on every build — the builds run many times a day, so it stays current. A build
+  // that can't reach it, or gets anything but a list, keeps the site's own lines as they are. INCIDENTS #1581.
+  eleventyConfig.on("eleventy.after", async ({ dir }) => {
+    const out = path.join((dir && dir.output) || "_site", "ads.txt");
+    if (!fs.existsSync(out)) return;
+    try {
+      const r = await fetch("https://srv.adstxtmanager.com/19390/arab-wrestling.com", { redirect: "follow", signal: AbortSignal.timeout(8000) });
+      if (!r.ok) return;
+      const lines = (await r.text()).split(/\r?\n/).map((l) => l.trim()).filter((l) => /^[a-z0-9.-]+\s*,\s*[^,]+,\s*(DIRECT|RESELLER)\b/i.test(l) || /^(#|[A-Z]+=)/i.test(l));
+      if (lines.filter((l) => !l.startsWith("#")).length < 3) return;
+      const own = fs.readFileSync(out, "utf8").trim();
+      const have = new Set(own.split(/\r?\n/).map((l) => l.trim().toLowerCase()));
+      fs.writeFileSync(out, own + "\n" + lines.filter((l) => !have.has(l.toLowerCase())).join("\n") + "\n");
+    } catch (e) {}
+  });
   if (fs.existsSync("_headers")) {
     eleventyConfig.addPassthroughCopy("_headers");
   }

@@ -3,9 +3,10 @@
 <script>(function(){var t=null;try{t=localStorage.getItem('arw-theme');}catch(e){}if(t!=='dark'&&t!=='light'){try{var m=document.cookie.match(/(?:^|; )arw-theme=([^;]*)/);if(m)t=decodeURIComponent(m[1]);}catch(e){}}var d=document.documentElement;if(t==='dark')d.classList.add('arw-dark');d.classList.add('arw-am-on');window.arwShowAds=function(){return !d.classList.contains('arw-is-prem');};try{var s=JSON.parse(localStorage.getItem('arw-member')||'null'),m=s&&s.token&&s.member;if(m){d.classList.add('arw-in');if(Number(localStorage.getItem('arw-cw-n'))>0)d.classList.add('arw-has-cw');}if(m&&(m.official||Number(m.premium)>Date.now()))d.classList.add('arw-is-prem');}catch(e){}})();</script>
 {# No ads for a member with «العضوية المميزة» (owner 2026-10-15: «مش هيكون عنده اعلانات … هيتصفح الموقع بدون اي اعلانات»):
    any ad the site ever shows goes in an element with class «arw-ad» (or data-arw-ad), which is never shown to them,
-   and any ad script is loaded only when window.arwShowAds() says so. #}
+   and any ad script is loaded only when window.arwShowAds() says so. A script marked async:false keeps its place in
+   the order (Ezoic's privacy scripts must run before its header script). #}
 {%- if ads and ads.scripts and ads.scripts.length %}
-<script>if(window.arwShowAds()){[{% for a in ads.scripts %}{{ a | dump | safe }}{% if not loop.last %},{% endif %}{% endfor %}].forEach(function(a){var x=document.createElement('script');x.async=true;x.src=a.src;var t=a.attrs||{};for(var k in t)x.setAttribute(k,t[k]);document.head.appendChild(x);});}</script>
+<script>if(window.arwShowAds()){ {% if ads.ezoic %}window.ezstandalone=window.ezstandalone||{};window.ezstandalone.cmd=window.ezstandalone.cmd||[];{% endif %}[{% for a in ads.scripts %}{{ a | dump | safe }}{% if not loop.last %},{% endif %}{% endfor %}].forEach(function(a){var x=document.createElement('script');x.async=a.async!==false;x.src=a.src;var t=a.attrs||{};for(var k in t)x.setAttribute(k,t[k]);document.head.appendChild(x);});}</script>
 {%- endif %}
 {%- if ads and ads.frame %}
 {#- The site's ads on every page (assets/sx.js, INCIDENTS #1578): frames on ads.arab-wrestling.com, the social bar and

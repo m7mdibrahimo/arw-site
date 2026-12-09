@@ -12340,3 +12340,13 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 - **Cause:** vidmoly's share links became `vidmoly.me/v/ID`. The player-link rule in `lib/embed.cjs` (and its copy in `assets/post-player.js`) knew only `/ID` and `/w/ID`, so it read «v» as the video's id. Every such server became `vidmoly.me/embed-v.html`, the link checker found «video not found» there and listed it in `_data/videoLinks.json` «broken», and `playableServers` hid it. Twenty shows since mid-October lost their vidmoly server.
 - **Also:** `vidmoly.me/embed-ID.html` itself redirects to a wrong address (`vidmoly.biz/embed-embed-ID.html`); `vidmoly.org/embed-ID.html` plays the same file and allows framing.
 - **Fix:** any vidmoly domain and `/ID`, `/w/ID`, `/v/ID` or `/embed-ID` now becomes `vidmoly.org/embed-ID.html`, in both copies. tests/video-hosts.test.mts checks the cases, and its drift test keeps the two copies equal.
+
+## #1580 — the ad-blocker lock locked a member with no blocker, in every browser on an iPhone (2026-12-09)
+- **Member:** «يظهر لي اشعار باستمرار من عدة متصفحات عن اغلاق مانع الاعلانات … لا يوجود عندي تطبيق للمانع … ايفون 15».
+- **Cause:** one probe address out of reach was enough to lock. A carrier, a country's filter, a private DNS or a VPN that keeps the ad network's address away is not a blocker the visitor chose, and it reaches every browser on the phone.
+- **Fix:** the addresses lock only when every one is out of reach; a blocker in the browser still locks by the bait. The lock says what to do with no blocker (iPhone: VPN and device management, or another network) and links members to sign in. tests/ads.test.mts runs the phone case. The owner's reply went to the member by email.
+
+## #1581 — Ezoic's scripts in the site's pages, by the owner's choice (2026-12-09)
+- **Owner:** «اعمل إيزويك», after being told it puts an ad network's own script in the site's pages, the thing #48 kept out.
+- **What:** `_data/ads.js` `scripts` holds Ezoic's privacy scripts (in order, `async:false`), its header script and analytics; theme-init loads them only when `window.arwShowAds()` is true, so never for «العضوية المميزة», and sets `window.ezstandalone.cmd` first. The build adds Ezoic's ads.txt manager list under the site's own ads.txt lines (eleventy.config.js), keeping the own lines when the list can't be had.
+- **Watch:** #48's betting redirect came from an in-page network. If any page starts sending visitors elsewhere, empty `ads.scripts` first. Ad placements come after Ezoic approves the site (Incubator).
