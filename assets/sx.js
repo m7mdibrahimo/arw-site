@@ -47,7 +47,13 @@
       if (el.firstChild) return;
       var name = el.getAttribute('data-arw-ad'), s = S[name];
       if (!s) return;
-      if (s.desktop || s.mobile) { var vw = window.innerWidth; s = (vw < 760 ? (vw >= 480 && s.tablet) || s.mobile : s.desktop) || s.desktop || s.mobile; }
+      // the biggest of the slot's sizes that fits the room it really has, so a banner is never squeezed and cut on a
+      // phone (owner 2026-12-09: «الاعلانات … مش مظبوطة علي الموبيل خالص»)
+      if (s.desktop || s.mobile) {
+        var room = Math.min(el.clientWidth ? el.clientWidth - 24 : 1e4, document.documentElement.clientWidth || 1e4, window.innerWidth || 1e4);
+        var all = [s.desktop, s.tablet, s.mobile].filter(Boolean).sort(function (a, b) { return (b.w || 0) - (a.w || 0); });
+        s = all.filter(function (u) { return !u.w || u.w <= room; })[0] || all[all.length - 1];
+      }
       if (!s || !s.k) return;
       var id = name + '-' + (n++);
       var f = document.createElement('iframe');
@@ -71,6 +77,14 @@
     sb.className = 'arw-sb'; sb.title = 'إعلان'; sb.setAttribute('scrolling', 'no'); sb.setAttribute('frameborder', '0');
     sb.src = F + '/s?k=' + C.social;
     document.body.appendChild(sb);
+    lift(); window.addEventListener('resize', lift); setTimeout(lift, 1500);
+  }
+  // on a phone the site's menu sits at the bottom of the screen: the box goes just above it, not behind it
+  function lift() {
+    if (!sb) return;
+    var nav = document.querySelector('.arw-bottom-nav'), b = 0;
+    if (nav && getComputedStyle(nav).display !== 'none') b = Math.max(0, Math.round(window.innerHeight - nav.getBoundingClientRect().top));
+    sb.style.bottom = b + 'px';
   }
 
   window.addEventListener('message', function (e) {

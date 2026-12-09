@@ -13,7 +13,7 @@
     the pop — loaded only when window.arwShowAds() is true, never for «العضوية المميزة», and not on the pages a visitor
     goes to for the membership itself. The file has a plain name: ad blockers block anything called «ads». -#}
 <script>window.arwAdsCfg={{ {"frame": ads.frame, "slots": ads.slots, "pop": ads.pop, "social": ads.social, "rails": ads.rails, "go": ads.go, "player": ads.player} | dump | safe }};
-if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|studio)(\/|$)/.test(location.pathname)){var x=document.createElement('script');x.async=true;x.src='/assets/sx.js?v=20261209j';document.head.appendChild(x);}</script>
+if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|studio)(\/|$)/.test(location.pathname)){var x=document.createElement('script');x.async=true;x.src='/assets/sx.js?v=20261209k';document.head.appendChild(x);}</script>
 {#- No browsing with an ad blocker (owner 2026-12-09: «ممنوع استخدام مانع الاعلانات تماما حتي لو حصل تحايل باي اضافة
     برده يكتشفها بكل الطرق … ميعرفش يستخدم الموقع من غيره»). It sits here, inline, because a blocker can drop a file
     by its name but not a page's own lines. Three checks, any one is enough: a bait box with the class names blockers

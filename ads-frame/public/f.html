@@ -1,7 +1,11 @@
 <!doctype html>
 <html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>إعلان</title>
-<style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}body{display:flex;justify-content:center;align-items:flex-start}</style>
+<style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}body{display:flex;justify-content:center;align-items:flex-start}
+/* the native unit stacks its four ads one under another on a narrow screen — 1,300px of a phone's page (owner
+   2026-12-09: «مش مظبوطة علي الموبيل خالص»): two by two instead, about 400px */
+@media (max-width:600px){[class$="__stand"]{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
+[class$="__bn-container"],[class$="__bn"]{width:auto!important;min-width:0!important;max-width:none!important}}</style>
 </head><body>
 <script>
 // One ad of arab-wrestling.com, inside its own frame on ads.arab-wrestling.com (INCIDENTS #48 / ads-frame/README.md).

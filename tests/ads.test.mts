@@ -133,6 +133,17 @@ test('the pop: the first click of a visit, then every third click and every serv
   assert.ok(sx.includes('.arw-pr,') && sx.includes('[aria-label=\"إغلاق\"]'), 'never from a close button or the box before the show');
 });
 
+test('on a phone: banners fit the room, the native ad two by two, the corner box above the menu (owner 2026-12-09)', () => {
+  const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
+  assert.match(sx, /return !u\.w \|\| u\.w <= room;/);
+  assert.match(sx, /sb\.style\.bottom = b \+ 'px';/);
+  const f = fs.readFileSync(path.join(__dirname, '../ads-frame/public/f.html'), 'utf8');
+  assert.match(f, /@media \(max-width:600px\)\{\[class\$="__stand"\]\{display:grid!important;grid-template-columns:1fr 1fr/);
+  // every slot that has sizes has one a 360px phone can hold
+  const ads = require('../_data/ads.js');
+  for (const [name, s] of Object.entries<any>(ads.slots)) if (s.desktop || s.mobile) assert.ok([s.desktop, s.tablet, s.mobile].some((u: any) => u && u.w <= 336), name);
+});
+
 test('the winter snow: on every page in its season, light, never taking a tap (owner 2026-12-09)', () => {
   const snow = fs.readFileSync(path.join(__dirname, '../assets/snow.js'), 'utf8');
   assert.match(snow, /pointer-events:none/);
