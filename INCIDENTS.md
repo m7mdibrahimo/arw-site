@@ -12300,3 +12300,11 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 **Why:** the subscription page let anyone pick the currency and defaulted to pounds unless the browser was English/French/German (so every Arabic browser abroad got pounds), and `/premium/checkout` returned whichever link the page asked for.
 
 **Fix:** the visitor's Cloudflare country decides (`poundsOk`/`countryOf` in worker/src/premium.ts): in Egypt both currencies, anywhere else dollars only, whatever the page sends; the page asks `GET /premium/where` and, outside Egypt, hides the currency switch and the pound price. The panel's activation form says when the member signed up outside Egypt (a pound link passed by hand still opens on Fawaterk, and the owner activates by hand). New prices (owner): 75 / 200 / 700 pounds and 3 / 8 / 28 dollars for a month / 3 months / a year, on the site and on the six Fawaterk links.
+
+## #1576 — ads back on the site, each in its own frame (2026-12-09)
+
+**The owner:** «اعمل اي حاجة المهم يدخلي فلوس … ولو عايز تحط كذا شركة اعلانات حط عادي». AdSense still refuses the site («محتوى منخفض القيمة»), so its script left again.
+
+**Why frames:** in September an Adsterra ad in the page itself sent phones to a betting site on its own (#48); a sandboxed frame was refused by Adsterra. A frame on *another address* without sandbox is served normally, and browsers don't let it move the visitor's page without a tap.
+
+**What:** `ads-frame/` → **ads.arab-wrestling.com** (Worker `arw-ads`, static files only: `f?t=b|n&k=<key>`, only Adsterra's script address and a 32-letter key, `frame-ancestors` arab-wrestling.com, noindex). `_data/ads.js` slots (top 728×90 / 320×50 on phones, inline 300×250, native) and `_includes/ads-run.njk` put the frames in every story and show page — never for «العضوية المميزة» (`window.arwShowAds`, and `.arw-ad` hidden for them). The four Adsterra units were resubmitted and are active. Test: tests/ads.test.mts.

@@ -1,0 +1,5 @@
+/*
+  Content-Security-Policy: frame-ancestors https://arab-wrestling.com https://www.arab-wrestling.com
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: public, max-age=3600
+  Referrer-Policy: strict-origin-when-cross-origin

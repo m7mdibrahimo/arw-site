@@ -638,6 +638,7 @@
     {% endif %}
     {% endif %}
 
+    <div class="arw-ad" data-arw-ad="top"></div>
     <div class="post-body">
       {{ content | autoLinkWrestlingStars | autoEmbedSocials | safe }}
       {%- if gallery and gallery.length %}
@@ -650,6 +651,8 @@
       {%- endif %}
 
     </div>
+
+    <div class="arw-ad" data-arw-ad="inline"></div>
 
     {% if source_url %}
     <p class="post-source reveal">المصدر: <a href="{{ source_url }}" target="_blank" rel="noopener noreferrer nofollow">{{ source_url | sourceName }}</a></p>
@@ -682,6 +685,8 @@
     {% endif %}
 
     {% include "comments.njk" %}
+
+    <div class="arw-ad" data-arw-ad="native"></div>
 
     {% set relatedPosts = page.url | getRelatedPosts(tags, federation, collections.allContent, 4, program_name, event_date or page.date) %}
     {% if relatedPosts and relatedPosts.length %}
@@ -831,6 +836,7 @@
 <script src="{{ asset('/assets/post-player.js') }}"></script>
 <script src="{{ asset('/assets/post-theme.js') }}"></script>
 <script src="/assets/features.js?v=20261015n" defer></script>
+{% include "ads-run.njk" %}
 <script src="{{ asset('/assets/comments.js') }}" defer></script>
 <script>
 (function(){

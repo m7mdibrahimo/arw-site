@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>إعلان</title>
+<style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}body{display:flex;justify-content:center;align-items:flex-start}</style>
+</head><body>
+<script>
+// One ad of arab-wrestling.com, inside its own frame on ads.arab-wrestling.com (INCIDENTS #48 / ads-frame/README.md).
+// A frame on another address can't move the visitor's page without a tap: an ad that tries (the September
+// redirect to a betting site) stays inside this box. Only Adsterra's own address, and only a known key format.
+(function () {
+  var q = new URLSearchParams(location.search), k = q.get('k') || '', t = q.get('t') || 'b';
+  var w = parseInt(q.get('w'), 10) || 0, h = parseInt(q.get('h'), 10) || 0;
+  if (!/^[a-f0-9]{32}$/.test(k)) return;
+  var HOST = 'https://czernik.org/';
+  function tell() {
+    try { parent.postMessage({ arwAd: q.get('id') || '', h: Math.ceil(document.body.scrollHeight) }, 'https://arab-wrestling.com'); } catch (e) {}
+  }
+  if (t === 'n') {
+    var c = document.createElement('div'); c.id = 'container-' + k; c.style.width = '100%'; document.body.appendChild(c);
+    var s = document.createElement('script'); s.async = true; s.setAttribute('data-cfasync', 'false'); s.src = HOST + '21/' + k;
+    document.body.appendChild(s);
+    if (window.ResizeObserver) new ResizeObserver(tell).observe(document.body);
+    setInterval(tell, 2000); tell();
+  } else {
+    if (!w || !h || w > 970 || h > 600) return;
+    window.atOptions = { key: k, format: 'iframe', height: h, width: w, params: {} };
+    var b = document.createElement('script'); b.setAttribute('data-cfasync', 'false'); b.src = HOST + '22/' + k;
+    document.body.appendChild(b);
+  }
+})();
+</script>
+</body></html>

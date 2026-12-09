@@ -8,10 +8,16 @@
 //   • a script written by hand anywhere else: wrap it in  if (window.arwShowAds && window.arwShowAds()) { … }
 // A visitor and a free member see ads as everyone does; the membership's end brings them back, renewing takes them away.
 module.exports = {
-  scripts: [
-    // Google AdSense, the owner's account (ads.txt). Back on 2026-12-09 for the re-review — the owner wants a monthly
-    // income from the site («عايز يدخل فلوس للموقع … ولو هتعمل اعلانات عايزها مش موجودة للمشتركيين»). Auto ads place
-    // themselves; Google, never a pop-under/redirect network (INCIDENTS #48: Adsterra sent visitors to a betting site).
-    { src: "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1552505596639481", attrs: { crossorigin: "anonymous" } },
-  ],
+  // AdSense refused the site («محتوى منخفض القيمة»), so its script left again on 2026-12-09.
+  scripts: [],
+  // The ad spots in a page (owner 2026-12-09: «اعمل اي حاجة المهم يدخلي فلوس … ولو عايز تحط كذا شركة اعلانات حط عادي»):
+  // each is a frame on ads.arab-wrestling.com (ads-frame/README.md), so an ad can never move the visitor's page — the
+  // September Adsterra ad that sent phones to a betting site (INCIDENTS #48) stays stuck in its box. _includes/ads-run.njk
+  // puts the frames in, never for «العضوية المميزة». A spot: t "b" banner (w×h) or "n" native; mobile under 760px wide.
+  frame: "https://ads.arab-wrestling.com",
+  slots: {
+    top: { desktop: { t: "b", k: "0836abe965fa39f9315540184f58b5a8", w: 728, h: 90 }, mobile: { t: "b", k: "dda1cc4188deb500aa99df5341c8d852", w: 320, h: 50 } },
+    inline: { t: "b", k: "9ac40c2e2e5f5c809304a0eea96dbdff", w: 300, h: 250 },
+    native: { t: "n", k: "f94fa42d357de8273771731d9656f234" },
+  },
 };

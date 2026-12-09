@@ -4,6 +4,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import vm from 'node:vm';
+import fs from 'node:fs';
+import path from 'node:path';
+const __dirname = path.dirname(new URL(import.meta.url).pathname);
 const require = createRequire(import.meta.url);
 const nunjucks = require('nunjucks');
 
@@ -36,10 +39,27 @@ test('a member with the membership gets no ad scripts and no ad spots; everyone 
   assert.equal(run({ username: 'site', official: true }).added.length, 0);
   // the spots, hidden for them from the first paint: the site's own and the usual networks'
   for (const sel of ['html.arw-is-prem .arw-ad', 'html.arw-is-prem [data-arw-ad]', 'html.arw-is-prem ins.adsbygoogle', 'html.arw-is-prem [id^="div-gpt-ad"]']) assert.ok(prem.html.includes(sel), sel);
-  // the site's real list (AdSense since 2026-12-09) goes through the same gate, and only Google's address is in it
-  const real = env.render('theme-init.njk', { ads: require('../_data/ads.js') });
-  assert.match(real, /if\(window\.arwShowAds\(\)\)\{\[\{"src":"https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=ca-pub-1552505596639481"/);
-  for (const a of require('../_data/ads.js').scripts) assert.match(a.src, /^https:\/\/pagead2\.googlesyndication\.com\//, 'no pop-under or redirect network (INCIDENTS #48)');
   const none = env.render('theme-init.njk', { ads: { scripts: [] } });
   assert.doesNotMatch(none, /arwShowAds\(\)\)\{\[/);
+});
+
+
+test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية المميزة», never an ad script in the page (owner 2026-12-09)', () => {
+  // INCIDENTS #48: an Adsterra ad in the page itself sent phones to a betting site; in a frame on another address it can't
+  const ads = require('../_data/ads.js');
+  assert.equal(ads.frame, 'https://ads.arab-wrestling.com');
+  assert.deepEqual(ads.scripts, [], 'no ad network script runs in the site\'s own pages');
+  const spots: any[] = [];
+  for (const s of Object.values(ads.slots) as any[]) for (const x of (s.desktop || s.mobile) ? [s.desktop, s.mobile] : [s]) spots.push(x);
+  for (const x of spots) { assert.match(x.k, /^[a-f0-9]{32}$/); assert.ok(x.t === 'n' || (x.w > 0 && x.h > 0)); }
+  const html = env.render('ads-run.njk', { ads });
+  assert.match(html, /if\(!window\.arwShowAds\|\|!window\.arwShowAds\(\)\)return;/, 'members with the membership get nothing');
+  assert.match(html, /createElement\('iframe'\)/);
+  assert.doesNotMatch(html, /czernik|adsterra|<script[^>]+src=/i, 'the network is only ever inside the frame');
+  const frame = fs.readFileSync(path.join(__dirname, '../ads-frame/public/f.html'), 'utf8');
+  assert.match(frame, /\/\^\[a-f0-9\]\{32\}\$\//, 'the frame takes only a key');
+  assert.match(fs.readFileSync(path.join(__dirname, '../ads-frame/public/_headers'), 'utf8'), /frame-ancestors https:\/\/arab-wrestling\.com/);
+  const layout = fs.readFileSync(path.join(__dirname, '../_includes/post-layout.njk'), 'utf8');
+  for (const name of ['top', 'inline', 'native']) assert.ok(layout.includes(`data-arw-ad="${name}"`), name);
+  assert.ok(layout.includes('{% include "ads-run.njk" %}'));
 });

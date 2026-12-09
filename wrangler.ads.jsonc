@@ -1,0 +1,7 @@
+// The site's ad frames on ads.arab-wrestling.com (ads-frame/README.md). Static files only: no Worker code, no cost.
+{
+  "name": "arw-ads",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./ads-frame/public" },
+  "routes": [{ "pattern": "ads.arab-wrestling.com", "custom_domain": true }]
+}
