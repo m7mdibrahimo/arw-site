@@ -61,7 +61,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   const ads = require('../_data/ads.js');
   assert.equal(ads.frame, 'https://ads.arab-wrestling.com');
   // the one exception the owner chose (2026-12-09, INCIDENTS #1581): Ezoic's own scripts, and nothing else
-  for (const s of ads.scripts) assert.match(s.src, /^https:\/\/(cmp\.gatekeeperconsent\.com|the\.gatekeeperconsent\.com|www\.ezojs\.com|ezoicanalytics\.com|nap5k\.com)\//, s.src);
+  for (const s of ads.scripts) assert.match(s.src, /^https:\/\/(cmp\.gatekeeperconsent\.com|the\.gatekeeperconsent\.com|www\.ezojs\.com|ezoicanalytics\.com)\//, s.src);
   assert.equal(ads.scripts[0].async, false, 'the privacy scripts come first, in order');
   const spots: any[] = [];
   for (const s of Object.values({ ...ads.slots, ...ads.slotsOff }) as any[]) for (const x of (s.desktop || s.mobile) ? [s.desktop, s.mobile] : [s]) spots.push(x);
@@ -83,7 +83,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   assert.deepEqual(ads.slots, {}, 'banners off: they earned nothing (2026-12-09)'); assert.equal(ads.slotsOff.strip.desktop.w, 468); assert.equal(ads.slotsOff.top.tablet.w, 468);
   assert.equal(ads.rails, undefined); assert.deepEqual([ads.railsOff.tall.h, ads.railsOff.short.h], [600, 300]);
   for (const u of [ads.railsOff.tall, ads.railsOff.short, ads.slotsOff.strip.desktop]) assert.match(u.k, /^[a-f0-9]{32}$/);
-  assert.match(ads.pop.url, /^https:\/\//); for (const u of ads.pop.urls) assert.match(u, /^https:\/\//); assert.ok(ads.pop.urls.length >= 2, 'Adsterra and Monetag take turns'); assert.ok(ads.pop.every >= 1 && ads.pop.every <= 5 && ads.pop.seconds <= 60);
+  assert.match(ads.pop.url, /^https:\/\//); for (const u of ads.pop.urls) assert.match(u, /^https:\/\//); assert.ok(ads.pop.urls.length >= 1); assert.ok(ads.pop.every >= 1 && ads.pop.every <= 5 && ads.pop.seconds <= 60);
   assert.match(ads.social, /^[a-f0-9]{32}$/);
   assert.equal(ads.go, '/go/');
   // the players: a pop on play, and every play or server waits behind an ad it can always get past (owner 2026-12-09)
