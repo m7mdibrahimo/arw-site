@@ -139,11 +139,6 @@
   "retry": true,
   "at": "2026-12-09T01:28:55.974Z"
  },
- "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T01:20:00.359Z"
- },
  "https://www.fightful.com/wrestling/mybookie-betting-odds-for-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
