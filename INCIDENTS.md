@@ -12308,3 +12308,9 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 **Why frames:** in September an Adsterra ad in the page itself sent phones to a betting site on its own (#48); a sandboxed frame was refused by Adsterra. A frame on *another address* without sandbox is served normally, and browsers don't let it move the visitor's page without a tap.
 
 **What:** `ads-frame/` → **ads.arab-wrestling.com** (Worker `arw-ads`, static files only: `f?t=b|n&k=<key>`, only Adsterra's script address and a 32-letter key, `frame-ancestors` arab-wrestling.com, noindex). `_data/ads.js` slots (top 728×90 / 320×50 on phones, inline 300×250, native) and `_includes/ads-run.njk` put the frames in every story and show page — never for «العضوية المميزة» (`window.arwShowAds`, and `.arw-ad` hidden for them). The four Adsterra units were resubmitted and are active. Test: tests/ads.test.mts.
+
+## #1577 — one price per country: Egyptians never see dollars, no one else sees pounds (2026-12-09)
+
+**The owner:** «السعر ال بالجنية يظهر للمصرين فقط وميظهرش ليهم اللينك او السعر ال بالدولار خالص … لا المصريين عارفين سعر الاشتراك بالدولار كام ولا الغير مصريين عارفين سعره بالجنية كام». After #1575 the pages still carried both prices (hidden by script, readable in the source and in `/premium/mine`), and Egyptians could switch to dollars.
+
+**Fix:** no price is in any page or script any more (premium page, its meta, the account page, assets/premium.js). The worker sends one currency, decided by the visitor's country from the IP (`currencyOf`, Cloudflare's country): `GET /premium/where` → that currency's three prices only (`offersFor`); `/premium/mine` the same; `/premium/checkout` ignores whatever the page asks and returns only that currency's Fawaterk link. The currency switch is gone. A visitor on a VPN is priced by the VPN's country.

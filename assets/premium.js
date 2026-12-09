@@ -7,9 +7,10 @@
   if (!root) return;
   var API = root.getAttribute('data-api');
   var EN = document.documentElement.lang === 'en', HOME = EN ? '/en' : '';
-  // the plans (worker/src/premium.ts OFFERS): a longer one costs less a month
-  var OFFERS = { m1: { EGP: 75, USD: 3, months: 1, for: 'شهر' }, m3: { EGP: 200, USD: 8, months: 3, for: '3 شهور' }, m12: { EGP: 700, USD: 28, months: 12, for: 'سنة كاملة' } };
-  var CUR = { EGP: 'جنيه', USD: 'دولار' };
+  // the plans: the worker sends the prices in this visitor's currency only (pounds in Egypt, dollars elsewhere — the owner,
+  // 2026-12-09: «لا المصريين عارفين سعر الاشتراك بالدولار كام ولا الغير مصريين عارفين سعره بالجنية كام»); none is in this file
+  var MONTHS_OF = { m1: 1, m3: 3, m12: 12 }, FOR = { m1: 'شهر', m3: '3 شهور', m12: 'سنة كاملة' };
+  var OFFERS = null, UNIT = '';
   var plan = 'm1';
   var MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
   var KINDS = { nostalgia: 'نوستالجيا', series: 'سلسلة', show: 'عرض قديم', other: 'طلب آخر' };
@@ -32,44 +33,33 @@
   function date(ms) { var d = new Date(ms); return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
   function daysLeft(ms) { return Math.max(0, Math.ceil((ms - Date.now()) / 864e5)); }
 
-  // the price, in the chosen currency
-  var cur = 'EGP';
-  try { if (/^(en|fr|de)/i.test(navigator.language) && !/EG/i.test(navigator.language)) cur = 'USD'; } catch (e) {}
-  function setCur(c) {
-    cur = c;
-    $$('.pm-cur button').forEach(function (b) { var on = b.getAttribute('data-cur') === c; b.classList.toggle('is-on', on); b.setAttribute('aria-checked', String(on)); });
-    drawPlan();
-  }
+  // the price, in this visitor's own currency (GET /premium/where)
   function drawPlan() {
-    var o = OFFERS[plan];
+    if (!OFFERS) return;
+    var o = OFFERS[plan], months = MONTHS_OF[plan];
     $$('.pm-plan-opt').forEach(function (b) {
-      var p = OFFERS[b.getAttribute('data-plan')], on = b.getAttribute('data-plan') === plan;
+      var id = b.getAttribute('data-plan'), on = id === plan;
       b.classList.toggle('is-on', on); b.setAttribute('aria-checked', String(on));
-      $('.pm-po-price i', b).textContent = p[cur];
-      $('.pm-po-price small', b).textContent = CUR[cur];
+      $('.pm-po-price i', b).textContent = OFFERS[id].price;
+      $('.pm-po-price small', b).textContent = UNIT;
     });
-    $('.pm-amount-n').textContent = o[cur];
-    $('.pm-amount-c').textContent = CUR[cur];
-    $('.pm-amount-for').textContent = '/ ' + (EN ? (o.months === 1 ? 'month' : o.months === 3 ? '3 months' : 'full year') : o.for);
-    var per = Math.round((o[cur] / o.months) * 100) / 100;
-    $('.pm-per-month').textContent = o.months > 1 ? (EN ? 'That is ' + per + ' ' + (cur === 'USD' ? 'USD' : 'EGP') + ' a month' : 'يعني ' + per + ' ' + CUR[cur] + ' في الشهر بدلا من ' + OFFERS.m1[cur]) : '';
+    $('.pm-amount-n').textContent = o.price;
+    $('.pm-amount-c').textContent = UNIT;
+    $('.pm-amount-for').textContent = '/ ' + (EN ? (months === 1 ? 'month' : months === 3 ? '3 months' : 'full year') : FOR[plan]);
+    var per = Math.round((o.price / months) * 100) / 100;
+    $('.pm-per-month').textContent = months > 1 ? (EN ? 'That is ' + per + ' a month' : 'يعني ' + per + ' ' + UNIT + ' في الشهر بدلا من ' + OFFERS.m1.price) : '';
+    var line = $('.pm-price-line');
+    if (line) { $('.pm-pl-n', line).textContent = OFFERS.m1.price + ' ' + UNIT; line.hidden = false; }
+    root.classList.add('pm-priced');
   }
   $$('.pm-plan-opt').forEach(function (b) { b.addEventListener('click', function () { plan = b.getAttribute('data-plan'); drawPlan(); }); });
-  $$('.pm-cur button').forEach(function (b) { b.addEventListener('click', function () { setCur(b.getAttribute('data-cur')); }); });
-  setCur(cur);
-  // pounds are for visitors in Egypt (worker/src/premium.ts poundsOk): anyone else sees and pays dollars only; the choice
-  // stays hidden until the worker answers, and comes back if it can't (the worker charges by country anyway)
-  var curBox = $('.pm-cur');
-  if (curBox) curBox.style.display = 'none';
-  function onlyDollars() {
-    setCur('USD');
-    Array.prototype.forEach.call(document.querySelectorAll('.pm-pl-egp'), function (e) { e.style.display = 'none'; });
+  function loadPrice(tries) {
+    api('/premium/where').then(function (d) {
+      if (!d || !d.ok || !d.offers) throw 0;
+      OFFERS = d.offers; UNIT = d.unit || ''; drawPlan();
+    }).catch(function () { if (tries < 4) setTimeout(function () { loadPrice(tries + 1); }, 1500 * (tries + 1)); });
   }
-  api('/premium/where').then(function (d) {
-    if (d && d.ok && !d.both) { onlyDollars(); return; }
-    if (curBox) curBox.style.display = '';
-    if (d && d.ok && d.both && cur !== 'EGP') setCur('EGP');
-  }).catch(function () { if (curBox) curBox.style.display = ''; });
+  loadPrice(0);
 
   function flash(kind, text, spin) {
     var f = $('.pm-flash');
@@ -123,7 +113,7 @@
     var b = this;
     if (!session) { location.href = HOME + '/account/?new&back=' + encodeURIComponent(HOME + '/premium/#subscribe'); return; }
     b.disabled = true;
-    api('/premium/checkout', { currency: cur, plan: plan, en: EN }).then(function (d) {
+    api('/premium/checkout', { plan: plan, en: EN }).then(function (d) {
       b.disabled = false;
       if (d.status === 401) { location.href = HOME + '/account/?back=' + encodeURIComponent(HOME + '/premium/#subscribe'); return; }
       if (!d.ok || !d.url) { flash('bad', srv(d.error) || 'تعذر فتح صفحة الدفع، حاول مرة أخرى.'); return; }

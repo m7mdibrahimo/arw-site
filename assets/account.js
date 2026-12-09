@@ -328,6 +328,16 @@
 
   // «اشتراكي» (owner 2026-10-15: «تفاصيل الاشتراك … ابتدا امتي وهينتهي امتي والسجل الدفع … زر اعادة الاشتراك»)
   var subLoaded = false;
+  // the plan's price in this visitor's currency only — pounds in Egypt, dollars elsewhere (worker /premium/where): the page has none
+  (function () {
+    var line = document.querySelector('.acct-plan-price');
+    if (!line) return;
+    fetch(API.replace(/\/members$/, '/premium/where'), { credentials: 'omit' }).then(function (r) { return r.json(); }).then(function (d) {
+      if (!d || !d.ok || !d.offers) return;
+      line.querySelector('.acct-plan-n').textContent = d.offers.m1.price + ' ' + (d.unit || '');
+      line.hidden = false;
+    }).catch(function () {});
+  })();
   function day(ms) { var d = new Date(ms); return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
   function subFail(t) { subLoaded = false; $('.acct-sub-title').textContent = t; $('.acct-sub-note').textContent = 'أعد تحميل الصفحة بعد قليل.'; }
   function sub() {

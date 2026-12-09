@@ -45,9 +45,6 @@ html.arw-dark .pm-flash.is-ok{ color:#4ade80; }
 .pm-plan-head{ text-align:center; }
 .pm-plan-crown{ width:54px; height:54px; margin:0 auto 8px; border-radius:18px; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, var(--pm-gold-2), var(--pm-gold)); color:#3b2600; }
 .pm-plan h2{ margin:0 0 12px; font:900 22px 'Cairo',sans-serif; color:var(--ink); }
-.pm-cur{ display:inline-flex; padding:4px; border-radius:12px; background:var(--bg); border:1px solid var(--line); gap:4px; }
-.pm-cur button{ border:0; border-radius:9px; padding:7px 14px; background:transparent; color:var(--muted); font:800 13.5px 'Cairo',sans-serif; cursor:pointer; }
-.pm-cur button.is-on{ background:var(--card); color:var(--ink); box-shadow:0 2px 8px rgba(0,0,0,.08); }
 .pm-amount{ margin:14px 0 4px; color:var(--ink); }
 .pm-amount-n{ font:900 52px/1 'Cairo',sans-serif; color:var(--pm-gold-ink); }
 .pm-amount-c{ font:800 18px 'Cairo',sans-serif; }
@@ -170,3 +167,7 @@ html.arw-dark .pm-flash.is-ok{ color:#4ade80; }
 .pm-how-ig{ background:linear-gradient(45deg, #f09433, #dc2743 55%, #bc1888); }
 .pm-how.is-hi{ animation:pm-how-hi 1.6s ease; }
 @keyframes pm-how-hi{ 0%,40%{ box-shadow:0 0 0 4px color-mix(in srgb, var(--pm-gold) 55%, transparent); } 100%{ box-shadow:none; } }
+
+/* the prices come from the worker in the visitor's own currency (assets/premium.js loadPrice): their room is kept meanwhile */
+.pm-page:not(.pm-priced) .pm-po-price, .pm-page:not(.pm-priced) .pm-amount{ visibility:hidden; }
+.pm-price-line[hidden], .acct-plan-price[hidden]{ display:none !important; }

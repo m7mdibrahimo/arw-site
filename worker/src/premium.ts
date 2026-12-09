@@ -39,12 +39,20 @@ export const LINKS: Record<OfferId, { EGP: string; USD: string }> = {
   m3: { EGP: "https://app.fawaterk.com/invoices/item/16788/alaadoy-almmyz-3-shhor-gny-msry", USD: "https://app.fawaterk.com/invoices/item/16790/alaadoy-almmyz-3-shhor-dolar-amryky" },
   m12: { EGP: "https://app.fawaterk.com/invoices/item/16789/alaadoy-almmyz-sn-gny-msry", USD: "https://app.fawaterk.com/invoices/item/16791/alaadoy-almmyz-sn-dolar-amryky" },
 };
-/** The pound price is for people in Egypt (owner 2026-12-09: «في ناس مش مصريين كتير … بيفتحوا لينك الجنية المصري بدل
- *  الدولار عشان يدفعوا بالجنية ويوفروا»): members in Saudi Arabia, Oman… had paid in pounds, the page offered them the
- *  choice and the worker took whatever it was asked. Now the visitor's country (Cloudflare's) decides: in Egypt both
- *  currencies, anywhere else dollars only — whatever the page sends. No country at all (a test, no Cloudflare): both. */
+/** One price per country (owner 2026-12-09: «في ناس مش مصريين كتير … بيفتحوا لينك الجنية المصري بدل الدولار عشان يدفعوا
+ *  بالجنية ويوفروا», then «السعر ال بالجنية يظهر للمصرين فقط … لا المصريين عارفين سعر الاشتراك بالدولار كام ولا الغير مصريين
+ *  عارفين سعره بالجنية كام»): the visitor's country (Cloudflare's, from the IP) decides — Egypt: pounds, prices and links,
+ *  and nothing in dollars; anywhere else: dollars only. The pages carry no price at all; the worker sends one currency.
+ *  No country at all (a test, no Cloudflare): pounds. */
 export const countryOf = (request: Request): string => String((request as any).cf?.country || "").toUpperCase();
 export const poundsOk = (country: string): boolean => country === "" || country === "EG";
+/** The plans in one currency only — what a visitor is ever sent (owner 2026-12-09: «كل واحد يظهرله السعر واللينك علي حسب دولته») */
+export function offersFor(currency: "EGP" | "USD") {
+  const out: Record<string, { price: number; days: number }> = {};
+  for (const id of Object.keys(OFFERS) as OfferId[]) out[id] = { price: OFFERS[id][currency], days: OFFERS[id].days };
+  return out;
+}
+export const currencyOf = (request: Request): "EGP" | "USD" => poundsOk(countryOf(request)) ? "EGP" : "USD";
 export const TRIAL_DAYS = 3;
 /** A member may try the membership free once: never premium before, never paid (an invoice left unpaid doesn't count),
  *  not the site's account */
@@ -271,8 +279,8 @@ export async function handlePremium(request: Request, env: PremiumEnv, url: URL,
 
   // the subscription page asks which currencies this visitor may pay in (the answer differs by country: never cached)
   if (path === "/premium/where" && request.method === "GET") {
-    const ok = poundsOk(countryOf(request));
-    return new Response(JSON.stringify({ ok: true, currency: ok ? "EGP" : "USD", both: ok }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, no-store", ...CORS } });
+    const cur = currencyOf(request);
+    return new Response(JSON.stringify({ ok: true, currency: cur, unit: cur === "EGP" ? "جنيه" : "دولار", offers: offersFor(cur) }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, no-store", ...CORS } });
   }
 
   const me: any = await memberOf(request, env as any, now);
@@ -323,12 +331,11 @@ export async function handlePremium(request: Request, env: PremiumEnv, url: URL,
       at: p.paid_at || p.created, paid: p.status === "paid", currency: p.currency, amount: isGift(p.granted_by) || p.granted_by === "trial" ? 0 : p.amount,
       method: p.method || "", reference: p.reference || "", days: Number(p.days) || DAYS, gift: isGift(p.granted_by), trial: p.granted_by === "trial",
     }));
-    return reply({ ok: true, official: !!me.official, until: premiumOf(me, now), since: Number(me.premium_since) || 0, days: DAYS, plans: { EGP: PLANS.EGP.price, USD: PLANS.USD.price }, offers: OFFERS, trial: await trialOpen(db, me), payments: items });
+    return reply({ ok: true, official: !!me.official, until: premiumOf(me, now), since: Number(me.premium_since) || 0, days: DAYS, currency: currencyOf(request), offers: offersFor(currencyOf(request)), trial: await trialOpen(db, me), payments: items });
   }
 
   if (path === "/premium/checkout" && request.method === "POST") {
-    const asked = String(body.currency || "EGP").toUpperCase() === "USD" ? "USD" : "EGP";
-    const currency = poundsOk(countryOf(request)) ? asked : "USD"; // outside Egypt: dollars, whatever was asked
+    const currency = currencyOf(request); // Egypt: pounds only; anywhere else: dollars only — whatever the page sends
     const offerId: OfferId = (Object.keys(OFFERS) as OfferId[]).includes(body.plan) ? body.plan : "m1";
     const offer = OFFERS[offerId];
     const plan = { price: offer[currency], link: LINKS[offerId][currency] };

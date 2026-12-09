@@ -4,6 +4,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DatabaseSync } from 'node:sqlite';
 import { createHmac } from 'node:crypto';
+import fs from 'node:fs';
 import { handleMembers } from '../worker/src/members';
 import { handleComments } from '../worker/src/comments';
 import { handlePremium, studioPremium, studioPremiumGrant, studioPremiumKind, studioPremiumRequest, studioPremiumMedia, showLinks, contentKey, premiumNotifications, PLANS, OFFERS, runPremiumReminders } from '../worker/src/premium';
@@ -26,7 +27,10 @@ async function member(e: any, username = 'kareem_10') {
   return (await r.json() as any) as { token: string; member: any };
 }
 const call = async (e: any, path: string, body?: any, token = '', now?: number) => {
-  const r = await handlePremium(new Request(`https://w${path}`, { method: body ? 'POST' : 'GET', body: body ? JSON.stringify(body) : undefined, headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) } }), e, new URL(`https://w${path}`), now);
+  const req = new Request(`https://w${path}`, { method: body ? 'POST' : 'GET', body: body ? JSON.stringify(body) : undefined, headers: { 'Content-Type': 'application/json', ...(token ? { Authorization: `Bearer ${token}` } : {}) } });
+  // the currency is the visitor's country's (Cloudflare's, INCIDENTS #1575): a test «in dollars» is a visitor outside Egypt
+  if (body?.currency) (req as any).cf = { country: String(body.currency).toUpperCase() === 'USD' ? 'SA' : 'EG' };
+  const r = await handlePremium(req, e, new URL(`https://w${path}`), now);
   return { status: r.status, body: await r.json() as any };
 };
 const me = async (e: any, token: string) => (await (await handleMembers(new Request('https://w/members/me', { headers: { Authorization: `Bearer ${token}` } }), e, new URL('https://w/members/me'))).json() as any).member;
@@ -720,4 +724,18 @@ test('pounds are for visitors in Egypt: anyone else is charged in dollars, whate
   assert.equal(poundsOk(''), true, 'no Cloudflare country (a test): both');
   const r = new Request('https://w/premium/where'); (r as any).cf = { country: 'sa' };
   assert.equal(countryOf(r), 'SA');
+});
+
+
+test('one price per country: Egypt is sent pounds only, anyone else dollars only — the prices and the link (owner 2026-12-09)', async () => {
+  const { offersFor, currencyOf, OFFERS } = await import('../worker/src/premium');
+  const at = (country: string) => { const r = new Request('https://w/premium/where'); (r as any).cf = { country }; return r; };
+  assert.equal(currencyOf(at('EG')), 'EGP');
+  for (const c of ['SA', 'AE', 'US', 'XX']) assert.equal(currencyOf(at(c)), 'USD', c);
+  const eg = JSON.stringify(offersFor('EGP')), us = JSON.stringify(offersFor('USD'));
+  assert.deepEqual(JSON.parse(eg).m1, { price: OFFERS.m1.EGP, days: 30 });
+  assert.ok(!eg.includes(`"price":${OFFERS.m1.USD},`) && !us.includes(`"price":${OFFERS.m1.EGP},`), 'never the other currency');
+  // the pages carry no price at all: the worker sends it
+  const page = fs.readFileSync(new URL('../pages/premium.njk', import.meta.url), 'utf8') + fs.readFileSync(new URL('../assets/premium.js', import.meta.url), 'utf8') + fs.readFileSync(new URL('../pages/account.njk', import.meta.url), 'utf8');
+  for (const n of ['75 جنيه', '3 دولار', 'دولار أمريكي', 'EGP: 75', 'USD: 3']) assert.ok(!page.includes(n), n);
 });
