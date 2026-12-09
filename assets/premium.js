@@ -65,7 +65,7 @@
       $('.pm-po-was', b).textContent = m > 1 ? OFFERS.m1.price : '';
       if (m > 1) {
         var saved = OFFERS.m1.price * m - OFFERS[id].price;
-        $('em', b).textContent = m >= 12 && freeMonths(id) ? freeMonths(id) : (saved > 0 ? 'وفر ' + saved + ' ' + UNIT : '');
+        $('em', b).textContent = m >= 12 && freeMonths(id) ? freeMonths(id) : (saved === 1 && UNIT === 'دولار' ? 'وفر دولارًا' : saved > 0 ? 'وفر ' + saved + ' ' + UNIT : '');
       }
     });
     var was = OFFERS.m1.price * months;
