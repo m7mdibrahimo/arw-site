@@ -47,7 +47,8 @@ h1{font-size:22px;line-height:1.6;margin:12px 0 4px}
   <a class="back" href="https://arab-wrestling.com/" id="back">العودة إلى الموقع</a>
 </div></header>
 <div class="wrap">
-  <div class="spot" data-s="top"></div>
+  <div class="spot"><span class="spot-l">إعلان</span><script data-cfasync="false">window.atOptions = window.innerWidth < 760 ? { key: 'dda1cc4188deb500aa99df5341c8d852', format: 'iframe', height: 50, width: 320, params: {} } : { key: '0836abe965fa39f9315540184f58b5a8', format: 'iframe', height: 90, width: 728, params: {} };
+document.write('<scr' + 'ipt data-cfasync="false" src="https://czernik.org/22/' + window.atOptions.key + '"></scr' + 'ipt>');</script></div>
   <main class="card" id="card">
     <span class="kicker">رابط التحميل</span>
     <h1 id="title">جاري تجهيز رابط التحميل</h1>
@@ -63,12 +64,12 @@ h1{font-size:22px;line-height:1.6;margin:12px 0 4px}
     <p class="note">ينقلك الزر إلى موقع التحميل نفسه، ولا يحمّل أي شيء على جهازك من هذه الصفحة.</p>
     <div class="bad"><h1>هذا الرابط غير صالح</h1><p class="host">ارجع إلى صفحة العرض واختر رابط التحميل مرة أخرى.</p></div>
   </main>
-  <div class="spot" data-s="inline"></div>
+  <div class="spot"><span class="spot-l">إعلان</span><script data-cfasync="false">window.atOptions = { key: '9ac40c2e2e5f5c809304a0eea96dbdff', format: 'iframe', height: 250, width: 300, params: {} };</script><script data-cfasync="false" src="https://czernik.org/22/9ac40c2e2e5f5c809304a0eea96dbdff"></script></div>
   <a class="prem" href="https://arab-wrestling.com/premium/">
     <span><b>حمّل بدون انتظار وبدون إعلانات</b><small>مع العضوية المميزة: تحميل مباشر وسريع، وكل العروض قبل الجميع.</small></span>
     <span class="go2">اشترك</span>
   </a>
-  <div class="spot" data-s="native"></div>
+  <div class="spot"><span class="spot-l">إعلان</span><script async data-cfasync="false" src="https://czernik.org/21/f94fa42d357de8273771731d9656f234"></script><div id="container-f94fa42d357de8273771731d9656f234"></div></div>
 </div>
 <script>
 (function () {
@@ -100,27 +101,8 @@ h1{font-size:22px;line-height:1.6;margin:12px 0 4px}
       }
     }, 1000);
   }
-  // the ads: the same frames as the site's (f.html); top is 728×90 on a computer, 320×50 on a phone
-  var M = window.innerWidth < 760;
-  var A = {
-    top: M ? { t: 'b', k: 'dda1cc4188deb500aa99df5341c8d852', w: 320, h: 50 } : { t: 'b', k: '0836abe965fa39f9315540184f58b5a8', w: 728, h: 90 },
-    inline: { t: 'b', k: '9ac40c2e2e5f5c809304a0eea96dbdff', w: 300, h: 250 },
-    native: { t: 'n', k: 'f94fa42d357de8273771731d9656f234' }
-  };
-  document.querySelectorAll('.spot[data-s]').forEach(function (el) {
-    var s = A[el.getAttribute('data-s')], id = 'go-' + el.getAttribute('data-s');
-    var f = document.createElement('iframe');
-    f.src = '/f?t=' + s.t + '&k=' + s.k + (s.w ? '&w=' + s.w + '&h=' + s.h : '') + '&id=' + id;
-    f.title = 'إعلان'; f.setAttribute('scrolling', 'no'); f.id = id;
-    f.style.cssText = s.w ? 'width:' + s.w + 'px;height:' + s.h + 'px' : 'width:100%;height:0';
-    var tag = document.createElement('span'); tag.className = 'spot-l'; tag.textContent = 'إعلان';
-    el.appendChild(tag); el.appendChild(f);
-  });
-  window.addEventListener('message', function (e) {
-    if (e.origin !== location.origin || !e.data || !e.data.arwAd) return;
-    var f = document.getElementById(e.data.arwAd), h = Number(e.data.h) || 0;
-    if (f && h > 0 && h < 1500) f.style.height = h + 'px';
-  });
+  // the ads are in the page itself (this page is on the ads host, away from the site): a frame of this same host
+  // was dropped by some blockers, the page's own scripts are not
 })();
 </script>
 <script data-cfasync="false" src="https://czernik.org/14/8291ecddee8e87591bb64ca43b1dfd7a"></script>

@@ -99,7 +99,7 @@
     window.open(P.url, '_blank', 'noopener');
     return true;
   }
-  var PLAYER = '#wdPoster,.srv-row:not(.is-locked):not(.is-prem),.lv-srv[data-play]';
+  var PLAYER = '#wdPoster,#lvPoster,.srv-row:not(.is-locked):not(.is-prem),.lv-srv[data-play]';
   function pop() {
     var P = C.pop;
     if (!P) return;
