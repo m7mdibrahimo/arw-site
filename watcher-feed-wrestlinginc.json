@@ -1,11 +1,21 @@
 [
   {
+    "id": 2452476175,
+    "link": "https://www.wrestlinginc.com/2338505/wwe-jade-cargill-looks-back-start-pro-wrestling/",
+    "date": "Wed, 09 Dec 2026 02:00:00 +0000",
+    "date_gmt": "2026-12-09T02:00:00.000Z",
+    "title": {
+      "rendered": "WWE's Jade Cargill Looks Back On Her Start In Pro Wrestling"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-jade-cargill-looks-back-on-her-start-in-pro-wrestling/l-intro-1796673971.jpg"
+  },
+  {
     "id": 1031553710,
     "link": "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results/",
     "date": "Tue, 08 Dec 2026 23:52:10 +0000",
     "date_gmt": "2026-12-08T23:52:10.000Z",
     "title": {
-      "rendered": "WWE NXT Results 12/8/26 W/ Live Updates: Tony D'Angelo Vs. Myles Borne"
+      "rendered": "WWE NXT Results 12/8/26 W/ Live Updates: DarkState Vs. Birthright"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-12126-w-live-updates/l-intro-1796773831.jpg"
   },
@@ -188,15 +198,5 @@
       "rendered": "Seth Rollins To Take On 946 Alongside Mystery Partner At WWE Wrestlepalooza 2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/seth-rollins-to-take-on-946-alongside-mystery-partner-at-wwe-wrestlepalooza-2026/l-intro-1796699950.jpg"
-  },
-  {
-    "id": 1786044335,
-    "link": "https://www.wrestlinginc.com/2337382/wwe-sherilyn-guerrero-names-stars-inspired-wrestle/",
-    "date": "Tue, 08 Dec 2026 02:00:00 +0000",
-    "date_gmt": "2026-12-08T02:00:00.000Z",
-    "title": {
-      "rendered": "Sherilyn Guerrero Names WWE Stars Who Inspired Her To Wrestle"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/sherilyn-guerrero-names-wwe-stars-who-inspired-her-to-wrestle/l-intro-1796596917.jpg"
   }
 ]
