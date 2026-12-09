@@ -1460,6 +1460,10 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   // «بطولة/لقب» and never says WHICH championship — the reader learns nothing. Name it (INCIDENTS #1394).
   const bareTitle = /(?<![\u0621-\u064A])(?:على|ب|في)\s+(?:بطولة|لقب)\s*$/.exec((title || "").trim());
   if (bareTitle) issues.push({ code: "title_vague_topic", severity: "error", field: "title", message: "العنوان بيخلص بـ«على بطولة» من غير اسم البطولة — اكتب أي بطولة («على بطولة أمريكا الشمالية للسيدات»)", excerpt: bareTitle[0] });
+  // «صديق تيفاني ستراتون يوشم شعار WWE في عرض WWE» (INCIDENTS #1583): a headline ending on «في عرض WWE»
+  // names no show — the promotion alone is not a show. Name the show («في عرض WWE RAW») or drop the phrase.
+  const bareShow = /(?<![ء-ي])(?:في|خلال|ضمن)\s+(?:عرض|عروض)\s+(?:WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|GCW|MLW)\s*$/.exec((title || "").trim());
+  if (bareShow) issues.push({ code: "title_vague_topic", severity: "error", field: "title", message: "العنوان بيخلص بـ«في عرض WWE» من غير اسم العرض — اسم الاتحاد مش عرض: اكتب العرض («في عرض WWE RAW») أو احذف العبارة", excerpt: bareShow[0] });
   const missingPrep = titleMissingPreposition(title || "");
   const champsOnly = titleChampionsWithoutName(title || "");
   if (champsOnly) issues.push({ code: "title_champions_no_name", severity: "error", field: "title", message: "العنوان بيذكر صاحب الكلام بلقبه بس («أبطال AEW العالمي للفرق:») — اكتب اسمه («ذا يانغ باكس:»)", excerpt: champsOnly });
