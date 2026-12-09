@@ -6309,7 +6309,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال دومينغو فاميليار 29.11.2026 مترجم",
-    "lastAttempt": 1796823107292,
+    "lastAttempt": 1796824002515,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6606,6 +6606,25 @@
     "lastAttempt": 1796744044524,
     "errors": {},
     "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261209153336-wwe-nxt-08-12-2026": {
+    "publishedAt": 1796824030748,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان اكس تي 08.12.2026 مترجم",
+    "lastAttempt": 1796824043566,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
