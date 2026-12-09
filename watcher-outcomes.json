@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/danny-limelight-faces-cheating-insinuation-wrestling-promoter-brings-secret-about-his-wife": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T22:41:23.166Z"
+ },
  "https://www.fightful.com/wrestling/343140-orange-cassidy-dua-lipa": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T09:17:37.822Z"
- },
- "https://www.fightful.com/wrestling/cutting-the-ropes-why-the-business-i-love-is-no-longer-the-business-i-want-to-be-in": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T09:11:31.492Z"
  }
 }
