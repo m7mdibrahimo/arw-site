@@ -1,5 +1,15 @@
 [
   {
+    "id": 343113,
+    "link": "https://www.fightful.com/wrestling/la-knight-when-this-ride-is-over-its-over/",
+    "date": "2026-12-09T15:28:01",
+    "date_gmt": "2026-12-09T20:28:01",
+    "title": {
+      "rendered": "LA Knight: When This Ride Is Over, It&#8217;s Over"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/10220028/HUTfgFwWsAACBai.jpeg"
+  },
+  {
     "id": 343107,
     "link": "https://www.fightful.com/wrestling/a24-deathmatch-documentary-to-premiere-at-2027-sundance-film-festival-jimmy-lloyd-rina-yamashita-more-set-to-star/",
     "date": "2026-12-09T14:26:18",
@@ -288,15 +298,5 @@
       "rendered": "WWE Pays Tribute To Jermaine Haley (Bronson Reed) At Live Event In Australia"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/27204406/HYLKEf-WQAA_s0f.jpg"
-  },
-  {
-    "id": 343032,
-    "link": "https://www.fightful.com/wrestling/darkstate-challenging-perros-del-mal-for-aaa-world-trios-titles-at-nxt-tlc/",
-    "date": "2026-12-08T21:32:24",
-    "date_gmt": "2026-12-09T02:32:24",
-    "title": {
-      "rendered": "DarkState Challenging Perros del Mal For AAA World Trios Titles At NXT TLC"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/31213113/HWAKHg6WEAEAzDB.jpg"
   }
 ]
