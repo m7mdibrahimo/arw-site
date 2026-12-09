@@ -6328,9 +6328,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال لونيس كلاسيكو 30.11.2026 مترجم",
-    "lastAttempt": 1796335592212,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796799283563,
+    "errors": {
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
