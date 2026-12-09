@@ -139,3 +139,18 @@ test('render: the show page\'s server list puts the pasted links in as players, 
   // the daily host check never marks GoFile as «can't be framed»: its pages are linked, not framed
   assert.match(fs.readFileSync('scripts/check-video-hosts.ts', 'utf-8'), /playerKind\(embed\) === "page"\) continue;/);
 });
+
+test('every vidmoly link plays from vidmoly.org/embed-ID.html (the owner\'s vidmoly.me/v/ID links were hidden, 2026-12-09)', () => {
+  const cases: [string, string][] = [
+    // VidMoly's share links are vidmoly.me/v/ID: «v» was once read as the id (vidmoly.me/embed-v.html, hidden from twenty
+    // shows), and vidmoly.me's own player address redirects to a wrong one — every vidmoly link plays on vidmoly.org
+    ['https://vidmoly.me/v/73geome5c1aw', 'https://vidmoly.org/embed-73geome5c1aw.html'],
+    ['https://vidmoly.me/w/73geome5c1aw', 'https://vidmoly.org/embed-73geome5c1aw.html'],
+    ['https://vidmoly.me/embed-73geome5c1aw.html', 'https://vidmoly.org/embed-73geome5c1aw.html'],
+    ['https://vidmoly.org/embed-w0urkiswo86e.html', 'https://vidmoly.org/embed-w0urkiswo86e.html'],
+    ['https://vidmoly.to/w0urkiswo86e.html', 'https://vidmoly.org/embed-w0urkiswo86e.html'],
+  ];
+  for (const [from, to] of cases) assert.equal(toEmbedUrl(from), to, from);
+  // the bug's own shape: two different shows' servers never collapse into one player link
+  assert.notEqual(toEmbedUrl('https://vidmoly.me/v/aaaaaaaaaaaa'), toEmbedUrl('https://vidmoly.me/v/bbbbbbbbbbbb'));
+});

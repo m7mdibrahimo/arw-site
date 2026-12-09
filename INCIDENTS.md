@@ -12334,3 +12334,9 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
   - The lock never applies to members, crawlers or link previews, or on premium/account/about/privacy/terms/contact/dmca/support/apps.
 - **Found while testing:** the owner's own Chrome blocks the network's addresses. Generic cosmetic filters hide `.ad` and `.ad-tag`, so the waiting page uses neutral class names.
 - **Players (same day, owner: «حتي في المشغلات نفسها اعلانات بوب اب»):** pressing play or a server (show pages, the live page) opens the pop, at most every 3 minutes on its own count. A page's first play shows an ad box for 5 seconds (counting only while in front), then «شاهد العرض الآن» starts the very play asked for. The page's own clicks pass through: only a trusted click is held. The general pop leaves player clicks to this one, so one press never opens two tabs.
+
+## #1579 — the vidmoly server missing from the latest shows (2026-12-09)
+- **Owner:** «بضيف سيرفرات كذا سيرفر … في سيرفر منهم مش بيظهر في سيرفرات المشاهدة علي الموقع … في اخر العروض».
+- **Cause:** vidmoly's share links became `vidmoly.me/v/ID`. The player-link rule in `lib/embed.cjs` (and its copy in `assets/post-player.js`) knew only `/ID` and `/w/ID`, so it read «v» as the video's id. Every such server became `vidmoly.me/embed-v.html`, the link checker found «video not found» there and listed it in `_data/videoLinks.json` «broken», and `playableServers` hid it. Twenty shows since mid-October lost their vidmoly server.
+- **Also:** `vidmoly.me/embed-ID.html` itself redirects to a wrong address (`vidmoly.biz/embed-embed-ID.html`); `vidmoly.org/embed-ID.html` plays the same file and allows framing.
+- **Fix:** any vidmoly domain and `/ID`, `/w/ID`, `/v/ID` or `/embed-ID` now becomes `vidmoly.org/embed-ID.html`, in both copies. tests/video-hosts.test.mts checks the cases, and its drift test keeps the two copies equal.
