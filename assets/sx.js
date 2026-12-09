@@ -12,6 +12,7 @@
   function css() {
     var s = document.createElement('style');
     s.textContent = '.arw-ad{margin:20px auto;padding:0 12px;text-align:center;overflow:hidden;clear:both;box-sizing:border-box}' +
+      '.grid-12>.arw-ad,.lib-grid>.arw-ad{grid-column:1/-1!important;width:100%!important;max-width:none!important;margin:8px 0}' +
       '.arw-ad:empty{display:none}.arw-ad-tag{display:block;font-size:11px;line-height:1.4;margin:0 0 6px;color:var(--muted,#6b7280)}' +
       '.arw-ad-tag a{color:#b7790f;font-weight:800;text-decoration:none}html.arw-dark .arw-ad-tag a{color:#ffd25a}' +
       '.arw-sb{position:fixed;left:0;bottom:0;z-index:900;border:0;width:400px;max-width:100vw;height:200px;' +
@@ -71,7 +72,6 @@
       box.setAttribute('data-arw-more', '1');
       for (var i = 6, k = 0; i < cards.length; i += 6) {
         var d = spot(['native', 'strip', 'inline'][k++ % 3]);
-        d.style.gridColumn = '1 / -1'; d.style.width = '100%';
         box.insertBefore(d, cards[i]);
       }
     }
