@@ -1,38 +1,53 @@
 {
- "https://www.fightful.com/wrestling/a24-deathmatch-documentary-to-premiere-at-2027-sundance-film-festival-jimmy-lloyd-rina-yamashita-more-set-to-star": {
-  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+ "https://www.fightful.com/wrestling/andrade-el-idolo-returning-to-cmll-at-arena-coliseo": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T21:14:41.466Z"
+  "at": "2026-12-09T21:23:08.163Z"
+ },
+ "https://www.fightful.com/wrestling/action-wrestling-bangers-only-7-results-12-4": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T21:23:07.634Z"
+ },
+ "https://www.fightful.com/wrestling/la-knight-when-this-ride-is-over-its-over": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T21:23:07.006Z"
+ },
+ "https://www.fightful.com/wrestling/a24-deathmatch-documentary-to-premiere-at-2027-sundance-film-festival-jimmy-lloyd-rina-yamashita-more-set-to-star": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T21:23:06.864Z"
  },
  "https://www.fightful.com/wrestling/road-dogg-reveals-his-mount-rushmore-of-professional-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T21:13:27.175Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T21:23:06.181Z"
  },
  "https://www.fightful.com/wrestling/road-dogg-reveals-his-favorite-part-of-wrestling-in-wwe": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T21:12:45.361Z"
+  "at": "2026-12-09T21:23:05.656Z"
  },
  "https://www.fightful.com/boxing/tyson-fury-vs-anthony-joshua-betting-odds-courtesy-of-mybookie": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T21:10:42.252Z"
+  "at": "2026-12-09T21:23:05.084Z"
  },
  "https://www.fightful.com/wrestling/tna-wrestling-announces-the-hardys-will-remain-with-the-promotion-in-2027": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T21:09:34.615Z"
+  "at": "2026-12-09T21:23:04.290Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-eve-expands-training-programming-with-kay-lee-ray-new-opportunities-in-japan": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T21:08:32.729Z"
+  "at": "2026-12-09T21:23:03.183Z"
  },
  "https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T21:07:16.038Z"
+  "at": "2026-12-09T21:23:02.111Z"
  },
  "https://www.ringsidenews.com/wrestling-fan-claims-kayla-braxton-got-him-fired-little-caesars": {
   "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
@@ -42,37 +57,37 @@
  "https://www.fightful.com/wrestling/kayla-becker-kayla-braxton-feels-she-was-scapegoated-by-wwe-during-covid-details-lack-of-support-while-getting-death-threats": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-09T21:05:34.383Z"
+  "at": "2026-12-09T21:22:13.410Z"
  },
  "https://www.fightful.com/wrestling/jacy-jayne-pulled-from-six-woman-tag-match-at-wwe-melbourne-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-09T21:05:34.267Z"
+  "at": "2026-12-09T21:22:13.267Z"
  },
  "https://www.fightful.com/wrestling/kc-navarro-discusses-appearing-on-subwaymania-it-was-so-much-fun-i-would-do-it-again": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-09T21:05:34.149Z"
+  "at": "2026-12-09T21:22:13.121Z"
  },
  "https://www.fightful.com/wrestling/rhea-ripley-mocks-fake-injury-update-and-pregnancy-claim": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-09T21:03:59.545Z"
+  "at": "2026-12-09T21:20:31.616Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-12-3-viewership-drops-below-200000-viewers": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-09T21:03:59.425Z"
+  "at": "2026-12-09T21:20:31.470Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-preview-start-time-how-to-watch-location-12-9": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-09T21:02:55.084Z"
+  "at": "2026-12-09T21:19:41.756Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T21:02:54.897Z"
+  "at": "2026-12-09T21:19:41.516Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه HOUSE OF TORTURE، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
@@ -83,11 +98,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T21:02:03.555Z"
- },
- "https://www.fightful.com/wrestling/la-knight-when-this-ride-is-over-its-over": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T20:58:15.682Z"
  },
  "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,15 +2003,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T08:50:14.027Z"
- },
- "https://www.ringsidenews.com/elegance-brand-breaks-tna-impact-heather-turns-m-elegance": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T08:36:42.682Z"
- },
- "https://www.ringsidenews.com/kurt-angle-says-wrestling-through-concussion-led-vince-mcmahon-making-him-wwe-champion": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T08:35:44.996Z"
  }
 }
