@@ -49,11 +49,6 @@
   "retry": true,
   "at": "2026-12-09T21:23:02.111Z"
  },
- "https://www.ringsidenews.com/wrestling-fan-claims-kayla-braxton-got-him-fired-little-caesars": {
-  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
-  "retry": false,
-  "at": "2026-12-09T20:49:14.246Z"
- },
  "https://www.fightful.com/wrestling/kayla-becker-kayla-braxton-feels-she-was-scapegoated-by-wwe-during-covid-details-lack-of-support-while-getting-death-threats": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
