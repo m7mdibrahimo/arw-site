@@ -87,17 +87,24 @@
     if (f && hh > 0 && hh < 1500) f.style.height = hh + 'px';
   });
 
-  // the pop: a click opens the network's link in a new tab, then not again for C.pop.minutes (0: every click) —
-  // never from a form field, an ad, or a download link (that one goes through the waiting page, which has its own)
+  // the pop, everywhere but measured (owner 2026-12-09: «عايز الاعلانات المنبثقة علي الموقع كله في اي مكان بس مش
+  // عايزها بشكل اوفر … عشان الزائر ميهربش اتعامل معاها بذكاء»): a click opens the network's link in a new tab, then
+  // not again for `minutes` — one clock for every pop, so a server's pop and a page's pop never come seconds apart —
+  // and the more a visitor has had today, the longer the wait: ×1 for the first three, ×2 for the next three, ×4 after,
+  // so a newcomer brings the money and a regular who stays all evening isn't driven off. A new day starts over.
+  // Never from a form field, an ad (the box before the show included), a close button, or a download link (that one
+  // goes through the waiting page, which has its own).
   var mem = {};
   function popNow(key, minutes) {
     var P = C.pop;
     if (!P || !/^https:\/\//.test(P.url || '')) return false;
-    var last = mem[key] || 0;
-    try { last = Math.max(last, Number(localStorage.getItem(key)) || 0); } catch (x) {}
-    if (Date.now() - last < minutes * 6e4) return false;
-    mem[key] = Date.now();
-    try { localStorage.setItem(key, String(mem[key])); } catch (x) {}
+    var now = Date.now(), day = new Date(now).toDateString(), st = { d: day, n: 0, t: 0 };
+    try { var o = JSON.parse(localStorage.getItem('arw-pop-st') || 'null'); if (o) { st.t = Number(o.t) || 0; if (o.d === day) st.n = Number(o.n) || 0; } } catch (x) {}
+    st.t = Math.max(st.t, mem.t || 0); st.n = Math.max(st.n, mem.d === day ? mem.n || 0 : 0);
+    var gap = minutes * Math.min(4, Math.pow(2, Math.floor(st.n / 3)));
+    if (now - st.t < gap * 6e4) return false;
+    st.n++; st.t = now; mem = { t: now, n: st.n, d: day };
+    try { localStorage.setItem('arw-pop-st', JSON.stringify(st)); } catch (x) {}
     window.open(P.url, '_blank', 'noopener');
     return true;
   }
@@ -107,7 +114,7 @@
     if (!P) return;
     document.addEventListener('click', function (e) {
       var t = e.target;
-      if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.arw-go,.dl-site-card,a[href^="/premium"],a[href^="/account"],' + PLAYER)) return;
+      if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.arw-rail,.arw-pr,.arw-go,.dl-site-card,a[href^="/premium"],a[href^="/account"],.arw-inv-x,.arw-inv-later,[aria-label="إغلاق"],[aria-label="Close"],' + PLAYER)) return;
       popNow('arw-pop', P.minutes != null ? Number(P.minutes) || 0 : 15);
     }, true);
   }

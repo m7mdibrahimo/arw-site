@@ -107,6 +107,37 @@ function goPage(hash: string) {
 }
 const enc = (u: string) => Buffer.from(u, 'binary').toString('base64').split('').reverse().join('');
 
+test('the pop: one clock for every pop, a longer wait the more a visitor has had today (owner 2026-12-09: «بذكاء»)', () => {
+  const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
+  const src = sx.slice(sx.indexOf('  var mem = {};'), sx.indexOf('  var PLAYER ='));
+  const store: Record<string, string> = {};
+  let now = Date.parse('2026-12-10T18:00:00');
+  const opened: string[] = [];
+  const RealDate = Date;
+  const FakeDate: any = function (x?: any) { return new RealDate(x ?? now); };
+  FakeDate.now = () => now;
+  const popNow = new Function('C', 'window', 'localStorage', 'Date', src + 'return popNow;')(
+    { pop: { url: 'https://ad.example/x' } }, { open: (u: string) => opened.push(u) },
+    { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; } }, FakeDate);
+  const min = 6e4;
+  assert.equal(popNow('arw-pop', 2), true, 'the first click');
+  now += 1 * min; assert.equal(popNow('arw-pop-p', 1), true, 'a server a minute later');
+  now += 30e3; assert.equal(popNow('arw-pop', 2), false, 'one clock: not seconds after the server\'s');
+  now += 2 * min; assert.equal(popNow('arw-pop', 2), true, 'the third');
+  now += 2 * min; assert.equal(popNow('arw-pop', 2), false, 'after three, twice the wait');
+  now += 2 * min; assert.equal(popNow('arw-pop', 2), true);
+  now += 4 * min; assert.equal(popNow('arw-pop', 2), true);
+  now += 4 * min; assert.equal(popNow('arw-pop', 2), true, 'the sixth');
+  now += 4 * min; assert.equal(popNow('arw-pop', 2), false, 'after six, four times');
+  now += 4 * min; assert.equal(popNow('arw-pop', 2), true);
+  now += 8 * min; assert.equal(popNow('arw-pop', 2), true, 'never more than four times');
+  now = Date.parse('2026-12-11T18:00:00'); assert.equal(popNow('arw-pop', 2), true);
+  now += 2 * min; assert.equal(popNow('arw-pop', 2), true, 'a new day starts over');
+  assert.equal(opened.length, 10);
+  // never from a close button or the box before the show
+  assert.ok(sx.includes('.arw-pr,') && sx.includes('[aria-label=\"إغلاق\"]'));
+});
+
 test('the waiting page: the link shows only after the wait, and only a web address ever becomes the button (owner 2026-12-09)', () => {
   const g = goPage('#d=' + encodeURIComponent(enc('https://example-host.com/file/abc')) + '&t=' + encodeURIComponent('عرض رو') + '&b=' + encodeURIComponent('/shows/raw/'));
   assert.equal(g.els.goTitle.textContent, 'عرض رو');
