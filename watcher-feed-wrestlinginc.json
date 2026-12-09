@@ -1,5 +1,15 @@
 [
   {
+    "id": 1765820000,
+    "link": "https://www.wrestlinginc.com/2341322/wwe-nxt-viewership-ratings-november-24-2026/",
+    "date": "Wed, 09 Dec 2026 19:35:50 +0000",
+    "date_gmt": "2026-12-09T19:35:50.000Z",
+    "title": {
+      "rendered": "WWE NXT Viewership & Ratings Report: 11/24/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-viewership-ratings-report-11242026/l-intro-1796844653.jpg"
+  },
+  {
     "id": 2500802717,
     "link": "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report/",
     "date": "Wed, 09 Dec 2026 18:51:27 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Dave Meltzer Shares Thoughts On Possible Lawsuit Against WWE Regarding Bronson Reed"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-shares-thoughts-on-possible-lawsuit-against-wwe-regarding-bronson-reed/l-intro-1796760379.jpg"
-  },
-  {
-    "id": 1291340684,
-    "link": "https://www.wrestlinginc.com/2339971/aew-revolution-2027-weekend-kitsune-womens-wrestling-event/",
-    "date": "Tue, 08 Dec 2026 20:03:22 +0000",
-    "date_gmt": "2026-12-08T20:03:22.000Z",
-    "title": {
-      "rendered": "Independent Women's Wrestling Promotion Announces AEW Revolution 2027 Weekend Event"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/independent-womens-wrestling-promotion-announces-aew-revolution-2027-weekend-event/l-intro-1796760551.jpg"
   }
 ]
