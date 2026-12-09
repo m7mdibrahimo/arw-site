@@ -328,9 +328,17 @@ export function fixHeadlessResults(text: string): string {
     (m, stars) => { const n = i++; return /^\*+المواجهة/.test(m) && n < MATCH_ORDINALS.length ? `${stars}المواجهة ${MATCH_ORDINALS[n]}` : m; });
 }
 
+/** An Arabic nickname or phrase between straight/curly single quotes («تشانينج 'ستاكس' لورينزو»,
+ *  «شعر ب 'غضب بسيط'») — the source's ‘Stacks’ copied as is. Arabic uses «»; a lone ب/ل/ك before it
+ *  goes inside the marks («بغضب بسيط»). INCIDENTS #1584. Idempotent. */
+export function fixArabicSingleQuotes(text: string): string {
+  return String(text).replace(/(?<=[ء-ي]) (?:([بلك]) )?['‘]([ء-ي][ء-ي ]{0,40}[ء-ي]|[ء-ي])['’](?=[\s،.؛:!؟)]|$)/g,
+    (_m, pre: string | undefined, inner: string) => ` «${pre || ""}${inner}»`);
+}
+
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
-  let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(decodeHtmlEntities(text))))))))));
+  let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))));
   for (const c of withLamAlefForms(corrections)) {
     out = out.replace(correctionRegex(c), (m, prefix = "", ...rest) => {
       // a regex rule may carry named parts over: «نكوص (?<who>…) ب(?<what>وعده)» → «تراجع $<who> عن $<what>» (INCIDENTS #1261)
