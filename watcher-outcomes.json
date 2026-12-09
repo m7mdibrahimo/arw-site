@@ -1,4 +1,84 @@
 {
+ "https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T12:58:20.911Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T12:57:10.349Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه HOUSE OF TORTURE، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "retry": true,
+  "at": "2026-12-09T12:57:10.276Z"
+ },
+ "https://www.fightful.com/wrestling/report-the-hardy-boys-and-tna-to-part-ways": {
+  "reason": "المراجعة رفضته: فعل مثنى («يتجهان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-09T12:56:22.998Z"
+ },
+ "https://www.fightful.com/wrestling/darkstate-challenging-perros-del-mal-for-aaa-world-trios-titles-at-nxt-tlc": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T12:54:42.551Z"
+ },
+ "https://www.fightful.com/wrestling/effys-big-gay-brunch-12-added-to-gcw-the-collective": {
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-09T12:54:42.395Z"
+ },
+ "https://www.fightful.com/wrestling/tna-has-made-new-contract-offer-to-trey-miguel": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T12:53:21.952Z"
+ },
+ "https://www.fightful.com/wrestling/b3cca-performs-hot-bod-in-front-of-undertaker-michelle-mccool-at-lodestone-reunion": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T12:52:24.728Z"
+ },
+ "https://www.fightful.com/wrestling/cha-cha-charlie-issues-statement-about-sexual-harassment-allegations": {
+  "reason": "المراجعة رفضته: اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي",
+  "retry": true,
+  "at": "2026-12-09T12:51:24.932Z"
+ },
+ "https://www.fightful.com/wrestling/charli-evans-on-everett-connors-retiring-he-just-felt-like-it-was-time": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T12:51:02.506Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-holiday-live-tour-results-12-5-rusev-competes": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Romeo Moreno، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "retry": true,
+  "at": "2026-12-09T12:49:08.822Z"
+ },
+ "https://www.fightful.com/wrestling/update-on-tiffany-nieves-status-with-the-nwa": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T12:48:09.875Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-11-30-fails-to-chart-globally-on-netflix-ranks-ninth-in-the-us": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T12:47:10.731Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-and-collision-averages-518000-viewers-for-nearly-four-hour-broadcast": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يحققان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-09T12:46:07.026Z"
+ },
+ "https://www.fightful.com/mma/dana-white-says-he-called-barack-obama-to-apologize-for-comments-made-by-josh-hokit-about-michelle-obama": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T12:44:10.841Z"
+ },
+ "https://www.fightful.com/wrestling/kc-navarro-says-he-was-nervous-before-winning-ultimate-x-not-a-heights-guy": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T12:43:33.563Z"
+ },
  "https://www.wrestlinginc.com/2340452/wwe-nxt-december-8-2026-hated-loved-opinion-review": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Wren Sinclair (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kendal Grey (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Izzi Dame (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -158,11 +238,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T20:40:17.181Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T20:31:57.392Z"
  },
  "https://www.ringsidenews.com/nikki-bella-admits-some-wwe-superstars-legitimately-hate-each-other-backstage": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",

@@ -1,5 +1,35 @@
 [
   {
+    "id": 343050,
+    "link": "https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/",
+    "date": "2026-12-09T07:37:39",
+    "date_gmt": "2026-12-09T12:37:39",
+    "title": {
+      "rendered": "WWE Live From Melbourne, Australia Results (12/9)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg"
+  },
+  {
+    "id": 340442,
+    "link": "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive/",
+    "date": "2026-12-09T07:30:00",
+    "date_gmt": "2026-12-09T12:30:00",
+    "title": {
+      "rendered": "NJPW World Tag League 2026 Standings And Results Archive"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/08093301/Untitled-Design-1.jpg"
+  },
+  {
+    "id": 343046,
+    "link": "https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9/",
+    "date": "2026-12-09T07:27:16",
+    "date_gmt": "2026-12-09T12:27:16",
+    "title": {
+      "rendered": "NJPW World Tag League Night 13 Results (12/9)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09072648/cardmaker-image2-10.jpg"
+  },
+  {
     "id": 343043,
     "link": "https://www.fightful.com/wrestling/report-the-hardy-boys-and-tna-to-part-ways/",
     "date": "2026-12-09T07:14:33",
@@ -268,35 +298,5 @@
       "rendered": "MJF On Will Ospreay: I Literally Concussed His Brains Out Of His Skull, I&#8217;m Proud Of It. He&#8217;s Never Gonna Wrestle Again"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/07/08085945/Screenshot-2026-07-08-135929.png"
-  },
-  {
-    "id": 342945,
-    "link": "https://www.fightful.com/wrestling/scott-damore-recalls-dixie-carter-not-giving-blessing-for-glow-relaunch-on-spiketv/",
-    "date": "2026-12-08T13:43:53",
-    "date_gmt": "2026-12-08T18:43:53",
-    "title": {
-      "rendered": "Scott D&#8217;Amore Recalls Dixie Carter Not Giving Blessing For GLOW Relaunch On SpikeTV"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08134246/Screenshot-2026-12-08-at-1.42.33-PM.png"
-  },
-  {
-    "id": 342942,
-    "link": "https://www.fightful.com/wrestling/mjf-doesnt-think-aew-putting-revolution-against-wwe-wrestlemania-43-is-a-spiteful-move-its-for-the-fans/",
-    "date": "2026-12-08T13:30:33",
-    "date_gmt": "2026-12-08T18:30:33",
-    "title": {
-      "rendered": "MJF Doesn&#8217;t Think AEW Putting Revolution Against WWE WrestleMania 43 Is A Spiteful Move, &#8216;Its For The Fans&#8217;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/12203639/HPj_RznWIAA1KkJ.jpg"
-  },
-  {
-    "id": 342932,
-    "link": "https://www.fightful.com/wrestling/torrie-wilson-explains-why-it-was-difficult-to-say-no-to-wwe-creative-in-her-era/",
-    "date": "2026-12-08T13:05:46",
-    "date_gmt": "2026-12-08T18:05:46",
-    "title": {
-      "rendered": "Torrie Wilson Explains Why It Was Difficult To Say No To WWE Creative In Her Era"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/11/27213413/009_torriewilson_03312023ca_1136-db72f0b78f36e6b927ce16524e9f5786.jpg"
   }
 ]
