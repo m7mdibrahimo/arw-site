@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T00:56:36.974Z"
+ },
  "https://www.fightful.com/wrestling/tna-has-made-new-contract-offer-to-trey-miguel": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -133,11 +138,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T00:41:04.919Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T00:35:43.517Z"
  },
  "https://www.fightful.com/wrestling/shotzi-blackheart-the-tna-knockouts-division-has-always-brought-an-extra-spicy-flavor": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
