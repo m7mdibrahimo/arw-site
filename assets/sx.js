@@ -113,9 +113,11 @@
   }
 
   // the players (owner 2026-12-09: «حتي في المشغلات نفسها اعلانات بوب اب»): pressing play or a server opens the pop
-  // (its own count, every C.player.pop minutes), and the first play on a page shows an ad first — a box in front of the
-  // page with a banner and a few seconds' count, then «شاهد العرض الآن», whose press starts the very play that was asked
-  var shown = false, gate = null;
+  // (its own count, every C.player.pop minutes), and every play or server shows an ad first (owner 2026-12-09: «لما يضغط
+  // الزائر علي اي سيرفر مشاهدة مش بس اول واحدة يظهر نفس ال بيظهر في السيرفر الاول») — a box in front of the page with a
+  // banner and a few seconds' count, then «شاهد العرض الآن», whose press starts the very play that was asked (that press
+  // is the page's own click, not the visitor's, so it never opens the box again)
+  var gate = null;
   function preroll(target) {
     var secs = Math.max(3, Number(C.player && C.player.wait) || 5);
     var s = S.inline || {};
@@ -150,8 +152,7 @@
       var t = e.target && e.target.closest && e.target.closest(PLAYER);
       if (!t || !e.isTrusted) return;
       popNow('arw-pop-p', Q.pop != null ? Number(Q.pop) || 0 : 3);
-      if (shown || Q.preroll === false) return;
-      shown = true;
+      if (gate || Q.preroll === false) return;
       e.preventDefault(); e.stopImmediatePropagation();
       preroll(t);
     }, true);

@@ -70,10 +70,12 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   { const sxjs = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8'); assert.ok(sxjs.includes("P.minutes != null ? Number(P.minutes) || 0 : 15"), '0 is every click, not the old default'); }
   assert.match(ads.social, /^[a-f0-9]{32}$/);
   assert.equal(ads.go, '/go/');
-  // the players: a pop on play, and a page's first play waits behind an ad it can always get past
+  // the players: a pop on play, and every play or server waits behind an ad it can always get past (owner 2026-12-09)
   assert.ok(ads.player.pop >= 0 && ads.player.wait >= 3 && ads.player.wait <= 10);
   assert.match(sx, /if \(!t \|\| !e\.isTrusted\) return;/, 'the play it starts afterwards isn\'t stopped again');
   assert.match(sx, /target\.click\(\)/);
+  assert.match(sx, /if \(gate \|\| Q\.preroll === false\) return;/, 'every server, one box at a time');
+  assert.ok(!/shown = true/.test(sx), 'not only the first play');
   // the page loads it only for those who see ads, and not on the membership's own pages
   const init = env.render('theme-init.njk', { ads });
   assert.match(init, /window\.arwAdsCfg=\{/);
