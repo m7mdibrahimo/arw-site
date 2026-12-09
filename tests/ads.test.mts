@@ -64,7 +64,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   for (const s of ads.scripts) assert.match(s.src, /^https:\/\/(cmp\.gatekeeperconsent\.com|the\.gatekeeperconsent\.com|www\.ezojs\.com|ezoicanalytics\.com|nap5k\.com)\//, s.src);
   assert.equal(ads.scripts[0].async, false, 'the privacy scripts come first, in order');
   const spots: any[] = [];
-  for (const s of Object.values(ads.slots) as any[]) for (const x of (s.desktop || s.mobile) ? [s.desktop, s.mobile] : [s]) spots.push(x);
+  for (const s of Object.values({ ...ads.slots, ...ads.slotsOff }) as any[]) for (const x of (s.desktop || s.mobile) ? [s.desktop, s.mobile] : [s]) spots.push(x);
   for (const x of spots) { assert.match(x.k, /^[a-f0-9]{32}$/); assert.ok(x.t === 'n' || (x.w > 0 && x.h > 0)); }
   const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
   assert.match(sx, /if \(!C \|\| !C\.frame \|\| !window\.arwShowAds \|\| !window\.arwShowAds\(\)\) return;/, 'members with the membership get nothing');
@@ -80,9 +80,9 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   // the pop, the social bar and the waiting page are set, with an address on the network or the frame host only
   // the 468×60, 160×300 and 160×600 units (owner 2026-12-09: «فعلهم»): a strip between sections, the top spot on a
   // tablet, and the side banners on a wide screen — frames on the ads host like every other ad
-  assert.equal(ads.slots.strip.desktop.w, 468); assert.equal(ads.slots.top.tablet.w, 468);
-  assert.deepEqual([ads.rails.tall.h, ads.rails.short.h], [600, 300]);
-  for (const u of [ads.rails.tall, ads.rails.short, ads.slots.strip.desktop]) assert.match(u.k, /^[a-f0-9]{32}$/);
+  assert.deepEqual(ads.slots, {}, 'banners off: they earned nothing (2026-12-09)'); assert.equal(ads.slotsOff.strip.desktop.w, 468); assert.equal(ads.slotsOff.top.tablet.w, 468);
+  assert.equal(ads.rails, undefined); assert.deepEqual([ads.railsOff.tall.h, ads.railsOff.short.h], [600, 300]);
+  for (const u of [ads.railsOff.tall, ads.railsOff.short, ads.slotsOff.strip.desktop]) assert.match(u.k, /^[a-f0-9]{32}$/);
   assert.match(ads.pop.url, /^https:\/\//); for (const u of ads.pop.urls) assert.match(u, /^https:\/\//); assert.ok(ads.pop.urls.length >= 2, 'Adsterra and Monetag take turns'); assert.ok(ads.pop.every >= 1 && ads.pop.every <= 5 && ads.pop.seconds <= 60);
   assert.match(ads.social, /^[a-f0-9]{32}$/);
   assert.equal(ads.go, '/go/');
@@ -159,7 +159,7 @@ test('on a phone: banners fit the room, the native ad two by two, the corner box
   assert.match(f, /@media \(max-width:600px\)\{\[class\$="__stand"\]\{display:grid!important;grid-template-columns:1fr 1fr/);
   // every slot that has sizes has one a 360px phone can hold
   const ads = require('../_data/ads.js');
-  for (const [name, s] of Object.entries<any>(ads.slots)) if (s.desktop || s.mobile) assert.ok([s.desktop, s.tablet, s.mobile].some((u: any) => u && u.w <= 336), name);
+  for (const [name, s] of Object.entries<any>(ads.slotsOff)) if (s.desktop || s.mobile) assert.ok([s.desktop, s.tablet, s.mobile].some((u: any) => u && u.w <= 336), name);
 });
 
 test('the winter snow: on every page in its season, light, never taking a tap (owner 2026-12-09)', () => {

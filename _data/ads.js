@@ -29,7 +29,11 @@ module.exports = {
   // September Adsterra ad that sent phones to a betting site (INCIDENTS #48) stays stuck in its box. assets/sx.js
   // puts the frames in, never for «العضوية المميزة». A spot: t "b" banner (w×h) or "n" native; mobile under 760px wide.
   frame: "https://ads.arab-wrestling.com",
-  slots: {
+  // OFF since 2026-12-09 (owner: «انا عايز ال يدخلي فلوس وخلاص»): Adsterra's first day, all banners and the native
+  // unit together made about $0.01 of $0.71 from ~11,800 views (CPM ≈ $0.001), while the pop made $0.64. They only
+  // slowed pages and crowded them. The keys stay in slotsOff/railsOff; move them back to slots/rails to turn them on.
+  slots: {},
+  slotsOff: {
     top: { desktop: { t: "b", k: "0836abe965fa39f9315540184f58b5a8", w: 728, h: 90 }, tablet: { t: "b", k: "4cad106df846729536a062dd62a53adf", w: 468, h: 60 }, mobile: { t: "b", k: "dda1cc4188deb500aa99df5341c8d852", w: 320, h: 50 } },
     // a strip between a page's sections, every third place (owner 2026-12-09: the 468×60, 160×300 and 160×600 units, «فعلهم»)
     strip: { desktop: { t: "b", k: "4cad106df846729536a062dd62a53adf", w: 468, h: 60 }, mobile: { t: "b", k: "dda1cc4188deb500aa99df5341c8d852", w: 320, h: 50 } },
@@ -46,17 +50,18 @@ module.exports = {
     // the networks take turns, one pop each (owner 2026-12-09: «نفسي تكون عندي زيها» of heelzity.cc, which runs Monetag
     // and shows Arabic ads to Egypt): Adsterra's direct link, then Monetag's — each opens its own best-paying ad
     urls: ["https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
-    every: 2, seconds: 5,
-  }, // every second click (owner 2026-12-09, «اعمل ده»: every click could drive visitors off); the first click of a visit and
-     // every server press still open one; 5 s only so a double tap opens one
+    every: 1, seconds: 5,
+  }, // every click again (owner 2026-12-09: «انا عايز ال يدخلي فلوس وخلاص» — the pop is ~90% of the money); 5 s only so a
+     // double tap opens one. If visitors fall at the week review, go back to every: 2
   // the players (owner: «حتي في المشغلات نفسها اعلانات بوب اب»): a server opens the pop (above), and every play or
   // server shows an ad for `wait` seconds first (assets/sx.js)
-  player: { wait: 5, preroll: true },
+  // preroll off with the banners (2026-12-09): its 300×250 earned nothing and only made the visitor wait
+  player: { wait: 5, preroll: false },
   // the social bar (owner: «في حاجة اسمها سوشيال بار فعلها»), in a frame pinned to the screen's corner (ads-frame/public/s.html)
   social: "8291ecddee8e87591bb64ca43b1dfd7a",
   // the side banners on a wide screen, beside the page in its empty margins: 160×600 when the screen is tall enough,
   // 160×300 when not; never over the page's own content (assets/sx.js looks under them first), never on a phone
-  rails: { tall: { k: "13d4564c8e56567da9a2544db9524e8f", w: 160, h: 600 }, short: { k: "af856bdea528e8ca4d94c8d6146a1826", w: 160, h: 300 } },
+  railsOff: { tall: { k: "13d4564c8e56567da9a2544db9524e8f", w: 160, h: 600 }, short: { k: "af856bdea528e8ca4d94c8d6146a1826", w: 160, h: 300 } },
   // the waiting page before a download link (owner: «روابط التحميل … صفحة شبه ادفلاي … بشكل تلقائي»): a free visitor's
   // download card opens it (pages/go.njk, assets/post-player.js); «العضوية المميزة» goes straight to the file
   go: "/go/",
