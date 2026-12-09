@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T23:11:03.172Z"
+ },
  "https://www.wrestlinginc.com/2338949/aew-dynamite-winter-is-coming-december-9-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -103,6 +108,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T23:09:57.238Z"
+ },
+ "https://www.ringsidenews.com/danny-limelight-faces-cheating-insinuation-wrestling-promoter-brings-secret-about-his-wife": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T23:03:00.927Z"
  },
  "https://www.ringsidenews.com/danny-limelight-faces-cheating-insinuation-wrestling-promoter-brings-secret-about-his-wife": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
