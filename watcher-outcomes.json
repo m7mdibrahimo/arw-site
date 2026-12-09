@@ -1,4 +1,19 @@
 {
+ "https://www.wrestlinginc.com/2340452/wwe-nxt-december-8-2026-hated-loved-opinion-review": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:15:05.779Z"
+ },
+ "https://www.wrestlinginc.com/2338505/wwe-jade-cargill-looks-back-start-pro-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T08:08:32.969Z"
+ },
+ "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:08:08.125Z"
+ },
  "https://www.fightful.com/wrestling/darkstate-challenging-perros-del-mal-for-aaa-world-trios-titles-at-nxt-tlc": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -143,11 +158,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T07:56:34.927Z"
- },
- "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:45:38.734Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -1988,15 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-03T19:29:50.797Z"
- },
- "https://www.fightful.com/wrestling/pro-wrestling-noah-results-11-28-26-daiki-odashima-wins-jr-grand-prix-tournament": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Naomichi Marufuji، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-12-03T19:29:50.593Z"
- },
- "https://www.fightful.com/wrestling/joey-janelas-spring-break-11-announced-for-april-9": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
-  "retry": true,
-  "at": "2026-12-03T19:17:04.451Z"
  }
 }
