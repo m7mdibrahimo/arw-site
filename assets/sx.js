@@ -87,22 +87,82 @@
 
   // the pop: the visitor's first click opens the network's link in a new tab, then not again for C.pop.minutes —
   // never from a form field, an ad, or a download link (that one goes through the waiting page, which has its own)
+  var mem = {};
+  function popNow(key, minutes) {
+    var P = C.pop;
+    if (!P || !/^https:\/\//.test(P.url || '')) return false;
+    var last = mem[key] || 0;
+    try { last = Math.max(last, Number(localStorage.getItem(key)) || 0); } catch (x) {}
+    if (Date.now() - last < minutes * 6e4) return false;
+    mem[key] = Date.now();
+    try { localStorage.setItem(key, String(mem[key])); } catch (x) {}
+    window.open(P.url, '_blank', 'noopener');
+    return true;
+  }
+  var PLAYER = '#wdPoster,.srv-row:not(.is-locked):not(.is-prem),.lv-srv[data-play]';
   function pop() {
     var P = C.pop;
-    if (!P || !/^https:\/\//.test(P.url || '')) return;
-    var KEY = 'arw-pop', gap = (Number(P.minutes) || 15) * 6e4, mem = 0;
+    if (!P) return;
     document.addEventListener('click', function (e) {
-      var last = mem;
-      try { last = Math.max(last, Number(localStorage.getItem(KEY)) || 0); } catch (x) {}
-      if (Date.now() - last < gap) return;
       var t = e.target;
-      if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.dl-site-card,a[href^="/premium"],a[href^="/account"]')) return;
-      mem = Date.now();
-      try { localStorage.setItem(KEY, String(mem)); } catch (x) {}
-      window.open(P.url, '_blank', 'noopener');
+      if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.dl-site-card,a[href^="/premium"],a[href^="/account"],' + PLAYER)) return;
+      popNow('arw-pop', Number(P.minutes) || 15);
     }, true);
   }
 
-  function go() { css(); place(); fill(); social(); pop(); }
+  // the players (owner 2026-12-09: «حتي في المشغلات نفسها اعلانات بوب اب»): pressing play or a server opens the pop
+  // (its own count, every C.player.pop minutes), and the first play on a page shows an ad first — a box in front of the
+  // page with a banner and a few seconds' count, then «شاهد العرض الآن», whose press starts the very play that was asked
+  var shown = false, gate = null;
+  function preroll(target) {
+    var secs = Math.max(3, Number(C.player && C.player.wait) || 5);
+    var s = S.inline || {};
+    gate = document.createElement('div');
+    gate.className = 'arw-pr'; gate.setAttribute('role', 'dialog'); gate.setAttribute('aria-modal', 'true'); gate.setAttribute('aria-label', 'إعلان قبل العرض');
+    gate.innerHTML = '<div class="arw-pr-in"><span class="arw-pr-k">إعلان</span><div class="arw-pr-ad"></div>' +
+      '<p class="arw-pr-t">يبدأ العرض بعد <b>' + secs + '</b> ثوانٍ</p><button type="button" class="arw-pr-go" hidden>شاهد العرض الآن</button>' +
+      '<a class="arw-pr-pm" href="/premium/">شاهد بدون إعلانات مع العضوية المميزة</a></div>';
+    if (s.k) {
+      var f = document.createElement('iframe');
+      f.src = F + '/f?t=b&k=' + s.k + '&w=' + s.w + '&h=' + s.h + '&id=preroll';
+      f.title = 'إعلان'; f.setAttribute('scrolling', 'no'); f.setAttribute('frameborder', '0');
+      f.style.cssText = 'border:0;display:block;margin:0 auto;max-width:100%;width:' + s.w + 'px;height:' + s.h + 'px';
+      gate.querySelector('.arw-pr-ad').appendChild(f);
+    }
+    document.body.appendChild(gate);
+    var b = gate.querySelector('.arw-pr-t b'), go = gate.querySelector('.arw-pr-go'), left = secs;
+    var tick = setInterval(function () {
+      if (document.visibilityState === 'hidden') return;
+      left--; b.textContent = left;
+      if (left <= 0) { clearInterval(tick); gate.querySelector('.arw-pr-t').hidden = true; go.hidden = false; go.focus(); }
+    }, 1000);
+    go.addEventListener('click', function () {
+      if (gate && gate.parentNode) gate.parentNode.removeChild(gate);
+      gate = null;
+      target.click();
+    });
+  }
+  function players() {
+    var Q = C.player || {};
+    document.addEventListener('click', function (e) {
+      var t = e.target && e.target.closest && e.target.closest(PLAYER);
+      if (!t || !e.isTrusted) return;
+      popNow('arw-pop-p', Number(Q.pop) || 3);
+      if (shown || Q.preroll === false) return;
+      shown = true;
+      e.preventDefault(); e.stopImmediatePropagation();
+      preroll(t);
+    }, true);
+    var st = document.createElement('style');
+    st.textContent = '.arw-pr{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(10,12,16,.82)}' +
+      '.arw-pr-in{width:100%;max-width:380px;background:var(--card,#fff);color:var(--ink,#16181d);border-radius:16px;padding:16px;text-align:center;box-sizing:border-box}' +
+      'html.arw-dark .arw-pr-in{background:#141922;color:#eef1f5}' +
+      '.arw-pr-k{display:block;font-size:12px;opacity:.6;margin:0 0 8px}.arw-pr-ad{min-height:250px}' +
+      '.arw-pr-t{margin:12px 0 0;font-size:15px}.arw-pr-go{display:block;width:100%;margin:12px 0 0;padding:13px;border:0;border-radius:12px;background:#0d9488;color:#fff;font:inherit;font-size:16px;font-weight:800;cursor:pointer}' +
+      '.arw-pr-go[hidden],.arw-pr-t[hidden]{display:none}.arw-pr-pm{display:inline-block;margin-top:12px;font-size:13px;color:#0d9488;font-weight:700}';
+    document.head.appendChild(st);
+  }
+
+  function go() { css(); place(); fill(); social(); pop(); players(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();

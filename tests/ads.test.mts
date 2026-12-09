@@ -67,6 +67,10 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   assert.match(ads.pop.url, /^https:\/\//); assert.ok(ads.pop.minutes >= 5);
   assert.match(ads.social, /^[a-f0-9]{32}$/);
   assert.equal(ads.go, 'https://ads.arab-wrestling.com/go');
+  // the players: a pop on play, and a page's first play waits behind an ad it can always get past
+  assert.ok(ads.player.pop >= 1 && ads.player.wait >= 3 && ads.player.wait <= 10);
+  assert.match(sx, /if \(!t \|\| !e\.isTrusted\) return;/, 'the play it starts afterwards isn\'t stopped again');
+  assert.match(sx, /target\.click\(\)/);
   // the page loads it only for those who see ads, and not on the membership's own pages
   const init = env.render('theme-init.njk', { ads });
   assert.match(init, /window\.arwAdsCfg=\{/);
