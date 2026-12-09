@@ -39,14 +39,12 @@ test('a member with the membership gets no ad scripts and no ad spots; everyone 
   assert.equal(run(null).added.length, 1);
   assert.equal(run({ username: 'c', premium: Date.now() - 1000 }).added.length, 1);
   assert.equal(run({ username: 'site', official: true }).added.length, 0);
-  // «?ads=on»: the owner's browser, signed in to the site's account, sees the site as a visitor does for a day
+  // «?ads=on»: the site's own account sees that one page as a visitor does; the next page is its own again
   assert.equal(run({ username: 'site', official: true }, '?ads=on').show, true);
-  assert.equal(run({ username: 'site', official: true }, '', String(Date.now() + 1000)).show, true);
-  assert.equal(run({ username: 'site', official: true }, '', String(Date.now() - 1000)).show, false, 'a day later it ends');
-  assert.equal(run({ username: 'site', official: true }, '?ads=off', String(Date.now() + 1000)).show, false);
+  assert.equal(run({ username: 'site', official: true }, '', String(Date.now() + 864e5)).show, false, 'an old 24-hour switch counts for nothing');
   // a member with «العضوية المميزة» never: not from a shared link with ?ads=on, not from a stored switch
   assert.equal(run({ username: 'p', premium: Date.now() + 86400e3 }, '?ads=on').show, false);
-  assert.equal(run({ username: 'p', premium: Date.now() + 86400e3 }, '', String(Date.now() + 1000)).show, false);
+
   // and if it begins mid-visit, the pop and the box before the show stop at once
   const sxjs = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
   assert.ok(sxjs.includes("if (!window.arwShowAds()) return false; // the membership began"));
