@@ -1,4 +1,99 @@
 {
+ "https://www.fightful.com/wrestling/road-dogg-reveals-his-mount-rushmore-of-professional-wrestling": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:26:12.580Z"
+ },
+ "https://www.fightful.com/wrestling/road-dogg-reveals-his-favorite-part-of-wrestling-in-wwe": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:26:11.948Z"
+ },
+ "https://www.fightful.com/wrestling/randy-orton-recounts-first-time-seeing-brock-lesnar-in-ovw": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:26:11.362Z"
+ },
+ "https://www.fightful.com/wrestling/hangman-page-i-begrudgingly-at-times-have-a-tremendous-amount-of-respect-for-mox-and-the-things-hes-done-in-aew": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:26:10.634Z"
+ },
+ "https://www.fightful.com/boxing/tyson-fury-vs-anthony-joshua-betting-odds-courtesy-of-mybookie": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:25:34.571Z"
+ },
+ "https://www.fightful.com/wrestling/hangman-page-believes-his-current-theme-music-is-extremely-cool-notes-another-orville-peck-song-he-considered": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:24:55.026Z"
+ },
+ "https://www.fightful.com/wrestling/tna-wrestling-announces-the-hardys-will-remain-with-the-promotion-in-2027": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:24:27.281Z"
+ },
+ "https://www.fightful.com/wrestling/pro-wrestling-eve-expands-training-programming-with-kay-lee-ray-new-opportunities-in-japan": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-09T19:23:52.267Z"
+ },
+ "https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:23:35.293Z"
+ },
+ "https://www.fightful.com/wrestling/kayla-becker-kayla-braxton-feels-she-was-scapegoated-by-wwe-during-covid-details-lack-of-support-while-getting-death-threats": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T19:21:58.232Z"
+ },
+ "https://www.fightful.com/wrestling/jacy-jayne-pulled-from-six-woman-tag-match-at-wwe-melbourne-live-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T19:21:58.087Z"
+ },
+ "https://www.fightful.com/wrestling/kc-navarro-discusses-appearing-on-subwaymania-it-was-so-much-fun-i-would-do-it-again": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:21:57.937Z"
+ },
+ "https://www.fightful.com/wrestling/rhea-ripley-mocks-fake-injury-update-and-pregnancy-claim": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T19:21:25.921Z"
+ },
+ "https://www.fightful.com/wrestling/tna-impact-12-3-viewership-drops-below-200000-viewers": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:21:25.762Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-preview-start-time-how-to-watch-location-12-9": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T19:20:09.590Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T19:20:09.357Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه HOUSE OF TORTURE، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق سداسي، المواجهة الثانية: نزال فرق سداسي، المواجهة الثالثة: نزال فرق سداسي، المواجهة الرابعة: نزال فرق سداسي، المواجهة الخامسة: نزال ضمن بطولة World Tag League (المجموعة B)، المواجهة السادسة: نزال ضمن بطولة World Tag League (المجموعة B)، المواجهة السابعة: نزال ضمن بطولة World Tag League (المجموعة B)، الحدث الرئيسي (Main Event): نزال ضمن بطولة World Tag League (المجموعة B) — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-09T19:20:09.268Z"
+ },
+ "https://www.fightful.com/wrestling/report-the-hardy-boys-and-tna-to-part-ways": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يستعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-09T19:19:00.722Z"
+ },
+ "https://www.fightful.com/wrestling/darkstate-challenging-perros-del-mal-for-aaa-world-trios-titles-at-nxt-tlc": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T19:17:12.970Z"
+ },
  "https://www.ringsidenews.com/vince-russo-pulls-out-december-19-jcw-return": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
