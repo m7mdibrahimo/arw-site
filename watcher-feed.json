@@ -1,5 +1,15 @@
 [
   {
+    "id": 343136,
+    "link": "https://www.fightful.com/wrestling/orange-cassidy-we-can-send-people-to-space-but-we-cant-figure-out-how-to-make-in-ring-padding-feel-better/",
+    "date": "2026-12-09T17:04:02",
+    "date_gmt": "2026-12-09T22:04:02",
+    "title": {
+      "rendered": "Orange Cassidy: We Can Send People To Space But We Can&#8217;t Figure Out How To Make In-Ring Padding Feel Better?"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/01/27211053/orange-cassidy.jpg"
+  },
+  {
     "id": 343135,
     "link": "https://www.fightful.com/wrestling/cody-rhodes-to-face-baron-corbin-on-12-11-wwe-smackdown/",
     "date": "2026-12-09T16:51:46",
@@ -288,15 +298,5 @@
       "rendered": "Trish Stratus: Myself And Tiffany Stratton Have Really Good Chemistry"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/18222453/083_EVOLUTION_07132025CK_18494-8f243bdcd9d6a6aea7e4b4633d983c1b.jpg"
-  },
-  {
-    "id": 343050,
-    "link": "https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9/",
-    "date": "2026-12-09T07:37:39",
-    "date_gmt": "2026-12-09T12:37:39",
-    "title": {
-      "rendered": "WWE Live From Melbourne, Australia Results (12/9)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/11190617/CS-067447_LVE_Australia__New_Zealand_Live_Tour_EDIT_1920x1080.jpg"
   }
 ]
