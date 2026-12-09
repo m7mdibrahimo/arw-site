@@ -34,75 +34,10 @@
   "retry": false,
   "at": "2026-12-09T13:38:17.656Z"
  },
- "https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-09T13:20:14.084Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T13:14:24.355Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه HOUSE OF TORTURE، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-12-09T13:14:24.271Z"
- },
- "https://www.fightful.com/wrestling/report-the-hardy-boys-and-tna-to-part-ways": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يستعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-09T13:13:27.483Z"
- },
- "https://www.fightful.com/wrestling/darkstate-challenging-perros-del-mal-for-aaa-world-trios-titles-at-nxt-tlc": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-09T13:12:23.268Z"
- },
- "https://www.fightful.com/wrestling/effys-big-gay-brunch-12-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-09T13:12:23.080Z"
- },
  "https://www.ringsidenews.com/backstage-reaction-report-hardys-leaving-tna": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-09T13:11:29.629Z"
- },
- "https://www.fightful.com/wrestling/tna-has-made-new-contract-offer-to-trey-miguel": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T13:10:29.097Z"
- },
- "https://www.fightful.com/wrestling/b3cca-performs-hot-bod-in-front-of-undertaker-michelle-mccool-at-lodestone-reunion": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
-  "retry": false,
-  "at": "2026-12-09T13:09:27.612Z"
- },
- "https://www.fightful.com/wrestling/cha-cha-charlie-issues-statement-about-sexual-harassment-allegations": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
-  "retry": true,
-  "at": "2026-12-09T13:08:25.808Z"
- },
- "https://www.fightful.com/wrestling/charli-evans-on-everett-connors-retiring-he-just-felt-like-it-was-time": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T13:07:24.169Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-holiday-live-tour-results-12-5-rusev-competes": {
-  "reason": "المراجعة رفضته: اسمين مصارعين جنب بعض من غير «و» («بين أوستن آريز لابرون كوزون») — اكتب «بين أوستن آريز ولابرون كوزون»، تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Romeo Moreno، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-12-09T13:06:42.533Z"
- },
- "https://www.fightful.com/wrestling/update-on-tiffany-nieves-status-with-the-nwa": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T13:05:56.630Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-11-30-fails-to-chart-globally-on-netflix-ranks-ninth-in-the-us": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T13:04:23.905Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-and-collision-averages-518000-viewers-for-nearly-four-hour-broadcast": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، فعل مثنى («يحققان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
@@ -1968,35 +1903,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-03T22:39:50.027Z"
- },
- "https://www.fightful.com/wrestling/dragongate-enters-partnership-with-dxcn-pro-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T22:14:40.239Z"
- },
- "https://www.ringsidenews.com/antonio-brown-admits-he-used-believe-undertaker-kane-real-brothers": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T21:57:06.414Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-expects-zayda-steel-to-be-big-part-of-aew-roh-for-a-long-time": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T21:10:17.076Z"
- },
- "https://www.ringsidenews.com/kurt-angle-believes-rocks-wwe-retirement-could-bigger-than-john-cenas": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-03T21:06:58.671Z"
- },
- "https://www.ringsidenews.com/kurt-angle-calls-out-wwe-wasting-baron-corbins-wrestlemania-victory-him": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-03T20:50:46.421Z"
- },
- "https://www.fightful.com/wrestling/342075-mjf-goldberg": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-03T20:21:10.896Z"
  }
 }

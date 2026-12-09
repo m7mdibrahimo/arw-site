@@ -1,5 +1,45 @@
 [
   {
+    "id": 343062,
+    "link": "https://www.fightful.com/wrestling/tna-impact-12-3-viewership-drops-below-200000-viewers/",
+    "date": "2026-12-09T09:26:04",
+    "date_gmt": "2026-12-09T14:26:04",
+    "title": {
+      "rendered": "TNA iMPACT! (12/3) Viewership Drops Below 200,000 Viewers"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09092607/maxresdefault-42.jpg"
+  },
+  {
+    "id": 343053,
+    "link": "https://www.fightful.com/wrestling/chris-jericho-says-he-once-did-an-interview-in-saddam-husseins-palace-that-was-pretty-weird/",
+    "date": "2026-12-09T09:22:23",
+    "date_gmt": "2026-12-09T14:22:23",
+    "title": {
+      "rendered": "Chris Jericho Says He Once Did An Interview In Saddam Hussein&#8217;s Palace: &#8216;That Was Pretty Weird&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/09/07065008/chris_jericho_10.jpg"
+  },
+  {
+    "id": 343055,
+    "link": "https://www.fightful.com/wrestling/chris-jericho-its-a-lot-harder-to-work-in-front-of-a-small-crowd-than-it-is-to-work-in-front-of-70000-people/",
+    "date": "2026-12-09T09:01:40",
+    "date_gmt": "2026-12-09T14:01:40",
+    "title": {
+      "rendered": "Chris Jericho: It&#8217;s A Lot Harder To Work In Front Of A Small Crowd Than It Is To Work In Front Of 70,000 People"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/10/27213935/chris_jericho_7.jpg"
+  },
+  {
+    "id": 343051,
+    "link": "https://www.fightful.com/wrestling/trish-stratus-im-a-big-fan-of-liv-morgan-shes-just-a-little-sht/",
+    "date": "2026-12-09T08:06:23",
+    "date_gmt": "2026-12-09T13:06:23",
+    "title": {
+      "rendered": "Trish Stratus: I&#8217;m A Big Fan of Liv Morgan, She&#8217;s Just A Little Sh*t"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/07/29004415/Screenshot-270-e1785300294933.png"
+  },
+  {
     "id": 342981,
     "link": "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-preview-start-time-how-to-watch-location-12-9/",
     "date": "2026-12-09T08:00:00",
@@ -258,45 +298,5 @@
       "rendered": "WWE Raw (11/30) Fails To Chart Globally On Netflix, Ranks Ninth In The US"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08151730/maxresdefault-40.jpg"
-  },
-  {
-    "id": 342960,
-    "link": "https://www.fightful.com/wrestling/aew-dynamite-and-collision-averages-518000-viewers-for-nearly-four-hour-broadcast/",
-    "date": "2026-12-08T14:59:53",
-    "date_gmt": "2026-12-08T19:59:53",
-    "title": {
-      "rendered": "AEW Dynamite And Collision Averages 518,000 Viewers For Nearly Four-Hour Broadcast"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/08145958/maxresdefault-39.jpg"
-  },
-  {
-    "id": 342953,
-    "link": "https://www.fightful.com/wrestling/mjf-i-will-always-credit-cody-rhodes-for-me-being-in-the-position-that-i-am-in-today/",
-    "date": "2026-12-08T14:44:53",
-    "date_gmt": "2026-12-08T19:44:53",
-    "title": {
-      "rendered": "MJF: I Will Always Credit Cody Rhodes For Me Being In The Position That I Am In Today"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2022/09/27232902/mjf_cody_rhodes.jpg"
-  },
-  {
-    "id": 342949,
-    "link": "https://www.fightful.com/mma/dana-white-says-he-called-barack-obama-to-apologize-for-comments-made-by-josh-hokit-about-michelle-obama/",
-    "date": "2026-12-08T14:23:11",
-    "date_gmt": "2026-12-08T19:23:11",
-    "title": {
-      "rendered": "Dana White Says He Called Barack Obama To Apologize For Comments Made By Josh Hokit About Michelle Obama"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/07/08030359/danawhite304.jpg"
-  },
-  {
-    "id": 342950,
-    "link": "https://www.fightful.com/wrestling/mjf-is-still-not-over-brodie-lee-jrs-kendo-stick-shot-the-second-that-kid-turns-18-hes-done/",
-    "date": "2026-12-08T14:18:14",
-    "date_gmt": "2026-12-08T19:18:14",
-    "title": {
-      "rendered": "MJF Is Still Not Over Brodie Lee Jr&#8217;s Kendo Stick Shot: The Second That Kid Turns 18, He&#8217;s Done"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/07/02132350/Screenshot-210.png"
   }
 ]
