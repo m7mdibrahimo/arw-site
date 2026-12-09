@@ -7,12 +7,22 @@
  "https://www.ringsidenews.com/backstage-details-hardys-staying-tna-wrestling-false-departure-report": {
   "reason": "المراجعة رفضته: علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، فعل أو اسم مثنى (يتحديان/كمالكين/كشريكين…) ممنوع — اكتب «ضد» أو «يواجه» أو اذكر الاسمين بفعل جمع، فعل مثنى («سيقومان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Copeland",
   "retry": true,
-  "at": "2026-12-09T18:48:18.561Z"
+  "at": "2026-12-09T18:58:45.915Z"
+ },
+ "https://www.ringsidenews.com/conrad-thompson-seemingly-suggests-tna-wrestlings-hardy-boyz-announcement-misleading": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T18:57:07.002Z"
+ },
+ "https://www.ringsidenews.com/backstage-details-hardys-staying-tna-wrestling-false-departure-report": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Copeland",
+  "retry": true,
+  "at": "2026-12-09T18:54:57.826Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-using-copyright-claims-wipe-content-google-search-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T18:46:07.742Z"
+  "at": "2026-12-09T18:50:36.264Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-rips-tko-ignoring-bronson-reed-saudi-arabia-statement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
