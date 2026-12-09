@@ -1,13 +1,18 @@
 {
+ "https://www.ringsidenews.com/la-knight-plans-disappear-wrestling-wwe-career-ends": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T16:12:37.995Z"
+ },
  "https://www.ringsidenews.com/kayla-braxton-using-copyright-claims-wipe-content-google-search-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T16:01:12.907Z"
+  "at": "2026-12-09T16:08:05.532Z"
  },
  "https://www.ringsidenews.com/chad-gable-furious-aj-styles-going-behind-his-back-triple-h-injury": {
-  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-09T16:01:12.855Z"
+  "at": "2026-12-09T16:08:05.471Z"
  },
  "https://www.fightful.com/wrestling/kc-navarro-discusses-appearing-on-subwaymania-it-was-so-much-fun-i-would-do-it-again": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz",
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T01:53:25.946Z"
- },
- "https://www.fightful.com/wrestling/wwe-announces-latest-performance-center-recruiting-class-including-son-of-tatanka": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T00:43:47.111Z"
  }
 }
