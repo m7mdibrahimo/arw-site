@@ -186,7 +186,7 @@
           if (e.closest('.arw-rail')) continue;
           if (e === document.documentElement || e === document.body || e.tagName === 'MAIN') break;
           var r = e.getBoundingClientRect();
-          if (r.width >= window.innerWidth - 4 && !/^(IMG|VIDEO|IFRAME|A|BUTTON|P|H[1-6]|SPAN|LI)$/.test(e.tagName)) continue;
+          if (r.width >= document.documentElement.clientWidth - 4 && !/^(IMG|VIDEO|IFRAME|A|BUTTON|P|H[1-6]|SPAN|LI)$/.test(e.tagName)) continue;
           return false;
         }
       }
@@ -194,7 +194,7 @@
     }
     function lay() {
       busy = false;
-      var W = window.innerWidth, H = window.innerHeight, u = H >= 720 ? R.tall : R.short;
+      var W = document.documentElement.clientWidth, H = window.innerHeight, u = H >= 720 ? R.tall : R.short;
       ['left', 'right'].forEach(function (side) {
         var d = box[side] || (box[side] = make(side));
         if (W < 1200) { d.style.display = 'none'; return; }
