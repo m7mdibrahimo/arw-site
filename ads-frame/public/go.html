@@ -54,7 +54,7 @@ h1{font-size:22px;line-height:1.6;margin:12px 0 4px}
     <p class="host" id="host"></p>
     <div class="wait">
       <div class="num"><svg viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="35" r="32" id="ring"/></svg><span id="n">10</span></div>
-      <p>يجهز رابط التحميل خلال <b id="n2">10</b> ثوانٍ<br>ابق في هذه الصفحة حتى يظهر الزر</p>
+      <p>يجهز رابط التحميل خلال ثوانٍ قليلة<br>ابق في هذه الصفحة حتى يظهر الزر</p>
     </div>
     <a class="go" id="go" href="#" rel="noreferrer nofollow">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -80,7 +80,7 @@ h1{font-size:22px;line-height:1.6;margin:12px 0 4px}
   try { host = new URL(url).hostname.replace(/^www\./, ''); } catch (e) { ok = false; }
   if (!ok) { document.body.classList.add('is-bad'); }
   else {
-    var t = (q.get('t') || '').slice(0, 160);
+    var t = (q.get('t') || '').replace(/\s+/g, ' ').trim().slice(0, 160);
     if (t) { document.getElementById('title').textContent = t; document.title = 'تحميل ' + t + ' | عرب راسلنج'; }
     document.getElementById('host').innerHTML = 'الملف على موقع <bdi></bdi>';
     document.querySelector('#host bdi').textContent = host;
@@ -92,7 +92,6 @@ h1{font-size:22px;line-height:1.6;margin:12px 0 4px}
       if (document.visibilityState === 'hidden') return; // the wait counts only while the page is in front
       left--;
       document.getElementById('n').textContent = left;
-      document.getElementById('n2').textContent = left;
       ring.style.strokeDashoffset = L * (1 - left / WAIT);
       if (left <= 0) {
         clearInterval(tick);

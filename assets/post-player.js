@@ -18,7 +18,7 @@
       var C = window.arwAdsCfg;
       if (url && /^https?:\/\//i.test(url) && C && C.go && window.arwShowAds && window.arwShowAds()) {
         var h1 = document.querySelector('h1');
-        url = C.go + '#d=' + encodeURIComponent(card.dataset.dl) + '&t=' + encodeURIComponent(((h1 && h1.textContent) || '').trim().slice(0, 160)) + '&b=' + encodeURIComponent(location.pathname);
+        url = C.go + '#d=' + encodeURIComponent(card.dataset.dl) + '&t=' + encodeURIComponent(((h1 && h1.textContent) || '').replace(/\s+/g, ' ').trim().slice(0, 160)) + '&b=' + encodeURIComponent(location.pathname);
       }
       if (url) {
         card.href = url;
