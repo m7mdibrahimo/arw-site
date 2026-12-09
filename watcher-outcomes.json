@@ -34,70 +34,10 @@
   "retry": true,
   "at": "2026-12-09T16:08:05.471Z"
  },
- "https://www.fightful.com/wrestling/chris-jericho-its-a-lot-harder-to-work-in-front-of-a-small-crowd-than-it-is-to-work-in-front-of-70000-people": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T16:06:04.483Z"
- },
  "https://www.fightful.com/wrestling/trish-stratus-im-a-big-fan-of-liv-morgan-shes-just-a-little-sht": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T16:05:40.128Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-preview-start-time-how-to-watch-location-12-9": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-09T16:05:15.029Z"
- },
- "https://www.fightful.com/wrestling/trish-stratus-myself-and-tiffany-stratton-have-really-good-chemistry": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T16:05:14.894Z"
- },
- "https://www.fightful.com/wrestling/wwe-live-from-melbourne-australia-results-12-9": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T16:03:46.742Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T16:03:29.634Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-night-13-results-12-9": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T16:03:29.553Z"
- },
- "https://www.fightful.com/wrestling/report-the-hardy-boys-and-tna-to-part-ways": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يستعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-09T16:03:06.303Z"
- },
- "https://www.fightful.com/wrestling/darkstate-challenging-perros-del-mal-for-aaa-world-trios-titles-at-nxt-tlc": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-09T16:02:49.335Z"
- },
- "https://www.fightful.com/wrestling/effys-big-gay-brunch-12-added-to-gcw-the-collective": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T16:02:49.154Z"
- },
- "https://www.fightful.com/wrestling/tna-has-made-new-contract-offer-to-trey-miguel": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T16:01:24.247Z"
- },
- "https://www.fightful.com/wrestling/b3cca-performs-hot-bod-in-front-of-undertaker-michelle-mccool-at-lodestone-reunion": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-09T16:00:40.259Z"
- },
- "https://www.fightful.com/wrestling/cha-cha-charlie-issues-statement-about-sexual-harassment-allegations": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T15:59:43.365Z"
  },
  "https://www.fightful.com/wrestling/charli-evans-on-everett-connors-retiring-he-just-felt-like-it-was-time": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1968,25 +1908,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T03:45:53.518Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-im-very-excited-to-extend-the-invitation-to-all-of-our-tremendous-partners-to-come-be-a-part-of-aew-revolution-week": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T03:26:17.878Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-on-recent-wrestling-tragedies-some-things-are-bigger-than-work": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T03:22:12.968Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T03:07:10.135Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-thinks-2027-aew-revolution-weekend-is-perfect-place-for-roh-supercard-of-honor": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T02:50:07.765Z"
  }
 }
