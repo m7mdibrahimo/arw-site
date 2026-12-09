@@ -44,6 +44,10 @@ export function payHistory(list) {
 const PERIODS = [[1, 'يوم'], [3, '3 أيام'], [7, 'أسبوع'], [30, 'شهر'], [90, '3 شهور'], [180, '6 شهور'], [365, 'سنة']];
 const UNITS = [[1, 'يوم'], [7, 'أسبوع'], [30, 'شهر'], [365, 'سنة']];
 const ymd = (ms) => { const d = new Date(ms); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+// the pound price is for members in Egypt (worker/src/premium.ts poundsOk, owner 2026-12-09): a member from anywhere else
+// who paid in pounds paid less than their price — said where the owner records the payment
+const abroad = (m) => !!m && /^[A-Z]{2}$/.test(String(m.country || '')) && m.country !== 'EG' && m.country !== 'XX';
+const countryAr = (c) => { try { return new Intl.DisplayNames(['ar'], { type: 'region' }).of(c) || 'بره مصر'; } catch (e) { return 'بره مصر'; } };
 export function premiumPicker(box, m, onDone) {
   const name = m.display || m.username;
   const active = Number(m.premium_until) > Date.now();
@@ -60,7 +64,8 @@ export function premiumPicker(box, m, onDone) {
       <span class="pg-lbl">نوع الاشتراك</span>
       <div class="chips pg-kinds"><button type="button" class="chip" data-kind="paid">دفع</button><button type="button" class="chip" data-kind="gift">هدية من الموقع</button></div>
       <div class="pg-pay" data-pg="pay" hidden>
-        <label><span>المبلغ</span><span class="pg-row"><input class="input" type="number" min="0" step="any" inputmode="decimal" data-pg="amount" placeholder="مثلا 50"><select class="input" data-pg="cur"><option value="EGP">جنيه</option><option value="USD">دولار</option></select></span></label>
+        ${abroad(m) ? html`<p class="small pg-abroad">العضو ده من ${countryAr(m.country)}، يعني سعره بالدولار (3 دولار في الشهر). لو دفع بالجنيه يبقى دفع أقل من سعره.</p>` : ''}
+        <label><span>المبلغ</span><span class="pg-row"><input class="input" type="number" min="0" step="any" inputmode="decimal" data-pg="amount" placeholder="مثلا 75"><select class="input" data-pg="cur"><option value="EGP">جنيه</option><option value="USD">دولار</option></select></span></label>
         <label><span>دفع إزاي</span><input class="input" data-pg="method" maxlength="40" placeholder="فودافون كاش، إنستاباي…" list="pg-methods"><datalist id="pg-methods"><option value="فودافون كاش"><option value="إنستاباي"><option value="تحويل بنكي"><option value="اتصالات كاش"><option value="أورنج كاش"></datalist></label>
         <label><span>رقم العملية (لو موجود)</span><input class="input" data-pg="ref" maxlength="60" dir="ltr"></label>
       </div>
@@ -131,7 +136,7 @@ export function wirePayHistory(root, onDone) {
     const toPaid = b.dataset.to === 'paid';
     let p = { kind: 'gift' };
     if (toPaid) {
-      const ok = await dialog({ title: 'كان اشتراك مدفوع', body: html`<div class="pg-pay"><label><span>المبلغ</span><span class="pg-row"><input class="input" type="number" min="0" step="any" inputmode="decimal" id="pgs-amount" placeholder="مثلا 50"><select class="input" id="pgs-cur"><option value="EGP">جنيه</option><option value="USD">دولار</option></select></span></label><label><span>دفع إزاي</span><input class="input" id="pgs-method" maxlength="40" placeholder="فودافون كاش، إنستاباي…"></label></div><p class="muted small">المشترك هيشوفه «اشتراك مدفوع» بدل «هدية من الموقع».</p>`, confirm: 'احفظ' });
+      const ok = await dialog({ title: 'كان اشتراك مدفوع', body: html`<div class="pg-pay"><label><span>المبلغ</span><span class="pg-row"><input class="input" type="number" min="0" step="any" inputmode="decimal" id="pgs-amount" placeholder="مثلا 75"><select class="input" id="pgs-cur"><option value="EGP">جنيه</option><option value="USD">دولار</option></select></span></label><label><span>دفع إزاي</span><input class="input" id="pgs-method" maxlength="40" placeholder="فودافون كاش، إنستاباي…"></label></div><p class="muted small">المشترك هيشوفه «اشتراك مدفوع» بدل «هدية من الموقع».</p>`, confirm: 'احفظ' });
       if (!ok) return;
       p = { kind: 'paid', amount: Number(($('#pgs-amount') || {}).value) || 0, currency: ($('#pgs-cur') || {}).value || 'EGP', method: (($('#pgs-method') || {}).value || '').trim() };
     } else {
@@ -153,7 +158,7 @@ export async function renderPremium(page) {
     <div class="wrap page-in">
       <div class="page-title">
         <div><h1>العضوية المميزة</h1>
-          <p class="muted">50 جنيه أو 1 دولار في الشهر · ${d.live ? 'بتتفعّل لوحدها أول ما فواتيرك تأكد إن المتابع دفع' : 'إنت اللي بتفعّلها بإيدك بعد ما المتابع يدفع'} · كل تجديد بيزوّد على اللي فاضل</p></div>
+          <p class="muted">75 جنيه في مصر أو 3 دولار بره مصر في الشهر · ${d.live ? 'بتتفعّل لوحدها أول ما فواتيرك تأكد إن المتابع دفع' : 'إنت اللي بتفعّلها بإيدك بعد ما المتابع يدفع'} · كل تجديد بيزوّد على اللي فاضل</p></div>
         <a class="btn" href="/premium/" target="_blank" rel="noopener">${icon('globe')}افتح صفحة العضوية</a>
       </div>
       ${d.live ? '' : html`<div class="alert pr-alert">${icon('alert')}<div><b>التفعيل يدوي، بإيدك إنت بس.</b> زرار الاشتراك في الموقع بيفتح لينكات الدفع بتاعتك على فواتيرك (شهر، 3 شهور، سنة)، والمتابع بيبعتلك سكرين شوت الدفع والإيميل بتاعه على فيسبوك أو إنستجرام، وإنت بتفعّله من هنا تحت بعد ما تتأكد إن الفلوس وصلت. مفيش تجربة مجانية.</div></div>`}

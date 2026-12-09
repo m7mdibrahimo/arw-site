@@ -1301,3 +1301,4 @@ button.pager-num, button.pager-step { border: 0; font: inherit; font-weight: 800
 .lv-a-new #n-other { display: grid; gap: 12px; }
 .lv-a-new #n-other[hidden] { display: none; }
 @media (max-width: 700px) { .lv-a-grid { grid-template-columns: 1fr; } .lv-a-ed { padding: 4px 10px 16px; } }
+.pg-abroad { flex: 1 1 100%; margin: 0; color: #b4541a; font-weight: 700; }

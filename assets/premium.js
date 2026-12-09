@@ -8,7 +8,7 @@
   var API = root.getAttribute('data-api');
   var EN = document.documentElement.lang === 'en', HOME = EN ? '/en' : '';
   // the plans (worker/src/premium.ts OFFERS): a longer one costs less a month
-  var OFFERS = { m1: { EGP: 50, USD: 1, months: 1, for: 'شهر' }, m3: { EGP: 135, USD: 2.5, months: 3, for: '3 شهور' }, m12: { EGP: 450, USD: 9, months: 12, for: 'سنة كاملة' } };
+  var OFFERS = { m1: { EGP: 75, USD: 3, months: 1, for: 'شهر' }, m3: { EGP: 200, USD: 8, months: 3, for: '3 شهور' }, m12: { EGP: 700, USD: 28, months: 12, for: 'سنة كاملة' } };
   var CUR = { EGP: 'جنيه', USD: 'دولار' };
   var plan = 'm1';
   var MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
@@ -57,6 +57,19 @@
   $$('.pm-plan-opt').forEach(function (b) { b.addEventListener('click', function () { plan = b.getAttribute('data-plan'); drawPlan(); }); });
   $$('.pm-cur button').forEach(function (b) { b.addEventListener('click', function () { setCur(b.getAttribute('data-cur')); }); });
   setCur(cur);
+  // pounds are for visitors in Egypt (worker/src/premium.ts poundsOk): anyone else sees and pays dollars only; the choice
+  // stays hidden until the worker answers, and comes back if it can't (the worker charges by country anyway)
+  var curBox = $('.pm-cur');
+  if (curBox) curBox.style.display = 'none';
+  function onlyDollars() {
+    setCur('USD');
+    Array.prototype.forEach.call(document.querySelectorAll('.pm-pl-egp'), function (e) { e.style.display = 'none'; });
+  }
+  api('/premium/where').then(function (d) {
+    if (d && d.ok && !d.both) { onlyDollars(); return; }
+    if (curBox) curBox.style.display = '';
+    if (d && d.ok && d.both && cur !== 'EGP') setCur('EGP');
+  }).catch(function () { if (curBox) curBox.style.display = ''; });
 
   function flash(kind, text, spin) {
     var f = $('.pm-flash');

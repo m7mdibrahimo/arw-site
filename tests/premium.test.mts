@@ -47,8 +47,8 @@ function fawaterk() {
 test('without the Fawaterk key yet: the fixed links for each currency (the panel turns the membership on)', async () => {
   const e = env();
   const s = await member(e);
-  assert.equal(PLANS.EGP.price, 50);
-  assert.equal(PLANS.USD.price, 1);
+  assert.equal(PLANS.EGP.price, 75);
+  assert.equal(PLANS.USD.price, 3);
   const r = await call(e, '/premium/checkout', { currency: 'USD' }, s.token);
   assert.equal(r.body.manual, true);
   assert.equal(r.body.url, PLANS.USD.link);
@@ -63,7 +63,7 @@ test('a payment turns the membership on at once (the page asks Fawaterk), once p
     const c = await call(e, '/premium/checkout', { currency: 'EGP' }, s.token);
     assert.equal(c.body.url, 'https://app.fawaterk.com/link/1000');
     assert.equal(f.made[0].auth, 'Bearer fk_test');
-    assert.equal(f.made[0].b.cartTotal, '50');
+    assert.equal(f.made[0].b.cartTotal, '75');
     assert.equal(f.made[0].b.currency, 'EGP');
     assert.equal(f.made[0].b.customer.email, 'kareem_10@example.com');
     assert.equal(JSON.parse(f.made[0].b.payLoad).member, s.member.id);
@@ -82,7 +82,7 @@ test('a payment turns the membership on at once (the page asks Fawaterk), once p
     assert.equal(m.blue, true);
     // renewing early adds a month to what is left
     await call(e, '/premium/checkout', { currency: 'USD' }, s.token);
-    assert.equal(f.made[1].b.cartTotal, '1');
+    assert.equal(f.made[1].b.cartTotal, '3');
     f.paid.add('1001');
     assert.ok(Math.abs((await call(e, '/premium/check', {}, s.token, t0 + 2000)).body.premium - (until + 30 * 864e5)) < 5000);
   } finally { f.restore(); }
@@ -115,11 +115,11 @@ test('the webhook only says «go and ask»: paid when Fawaterk, asked, says paid
     await call(e, '/premium/checkout', { currency: 'EGP' }, s.token);
     f.paid.add('1001'); f.asked['1001'] = { total: 5, currency: 'EGP' };
     assert.equal((await hook('1001')).body.paid, false);
-    f.asked['1001'] = { total: 50, currency: 'USD' };
+    f.asked['1001'] = { total: 75, currency: 'USD' };
     assert.equal((await hook('1001')).body.paid, false);
     assert.equal((await me(e, s.token)).premium, until);
     // in full: counted; and the hourly sweep finds one the webhook missed
-    f.asked['1001'] = { total: 50, currency: 'EGP' };
+    f.asked['1001'] = { total: 75, currency: 'EGP' };
     const { sweepPending } = await import('../worker/src/premium');
     assert.equal(await sweepPending(e), 1);
     assert.ok((await me(e, s.token)).premium > until);
@@ -423,12 +423,12 @@ test('longer plans: 3 months or a year, cheaper a month, the right days credited
     const until = (await call(e, '/premium/check', {}, s.token, t0)).body.premium;
     assert.ok(Math.abs(until - (t0 + 365 * 864e5)) < 5000);
     await call(e, '/premium/checkout', { currency: 'USD', plan: 'm3' }, s.token);
-    assert.equal(f.made[1].b.cartTotal, '2.5');
+    assert.equal(f.made[1].b.cartTotal, '8');
     f.paid.add('1001');
     assert.ok(Math.abs((await call(e, '/premium/check', {}, s.token, t0 + 1000)).body.premium - (until + 90 * 864e5)) < 5000);
     // an unknown plan is a month
     await call(e, '/premium/checkout', { currency: 'EGP', plan: 'forever' }, s.token);
-    assert.equal(f.made[2].b.cartTotal, '50');
+    assert.equal(f.made[2].b.cartTotal, '75');
   } finally { f.restore(); }
   // without Fawaterk's key, each plan opens its own fixed link (the owner's, 2026-10-15)
   const e2 = env();
@@ -705,9 +705,19 @@ test('Fawaterk v3 (the OAuth client): a hosted transaction, paid only when getTr
     // a dollar payment that Fawaterk reports in pounds, its original in financial_breakdown; told by the form-encoded webhook
     const u = await call(e, '/premium/checkout', { currency: 'USD' }, s.token);
     assert.equal(u.body.url, 'https://app.fawaterk.com/ts/ik-1');
-    tx['ik-1'] = { paid: 1, status_text: 'paid', total: 49, currency: 'EGP', financial_breakdown: { original_amount: 1, original_currency: 'USD' } };
+    tx['ik-1'] = { paid: 1, status_text: 'paid', total: 74, currency: 'EGP', financial_breakdown: { original_amount: 3, original_currency: 'USD' } };
     const r = await handlePremium(new Request('https://w/premium/webhook', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'transaction_key=ik-1&status=paid&payment_method=Card' }), e, new URL('https://w/premium/webhook'));
     assert.equal((await r.json() as any).paid, true);
     assert.ok((await me(e, s.token)).premium > until + 29 * 86_400_000);
   } finally { globalThis.fetch = real; }
+});
+
+
+test('pounds are for visitors in Egypt: anyone else is charged in dollars, whatever the page asks (owner 2026-12-09, INCIDENTS #1575)', async () => {
+  const { poundsOk, countryOf } = await import('../worker/src/premium');
+  assert.equal(poundsOk('EG'), true);
+  for (const c of ['SA', 'OM', 'NL', 'XX', 'T1']) assert.equal(poundsOk(c), false, c);
+  assert.equal(poundsOk(''), true, 'no Cloudflare country (a test): both');
+  const r = new Request('https://w/premium/where'); (r as any).cf = { country: 'sa' };
+  assert.equal(countryOf(r), 'SA');
 });

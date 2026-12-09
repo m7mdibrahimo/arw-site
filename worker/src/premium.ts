@@ -1,4 +1,4 @@
-// «العضوية المميزة» (owner 2026-10-14): a monthly membership, 50 EGP or 1 USD, paid on Fawaterk and on at once, with
+// «العضوية المميزة» (owner 2026-10-14): a monthly membership, 75 EGP in Egypt or 3 USD elsewhere (50 EGP / 1 USD until 2026-12-09), paid on Fawaterk and on at once, with
 // no one switching it on by hand. Nothing on the site is locked by it: a member gets the blue badge, a name that stands
 // out, the shows earlier and on the site's own servers, and the right to ask for a show to be translated for them.
 //
@@ -22,13 +22,14 @@ import { okHidden, okVideoId } from "./okru";
 export interface PremiumEnv { ANALYTICS?: D1Database; PUSH_KV: KVNamespace; PREMIUM_AUTO?: string; FAWATERK_API_KEY?: string; FAWATERK_VENDOR_KEY?: string; FAWATERK_CLIENT_ID?: string; FAWATERK_CLIENT_SECRET?: string; RESEND_API_KEY?: string;
   GITHUB_OWNER?: string; GITHUB_REPO?: string; GITHUB_BRANCH?: string; GITHUB_TOKEN?: string }
 
-export const PLANS = { EGP: { price: 50, link: "https://app.fawaterk.com/invoices/item/16781/alaadoy-almmyz-gny-msry" }, USD: { price: 1, link: "https://app.fawaterk.com/invoices/item/16782/alaadoy-almmyz-dolar-amryky" } } as const;
+export const PLANS = { EGP: { price: 75, link: "https://app.fawaterk.com/invoices/item/16781/alaadoy-almmyz-gny-msry" }, USD: { price: 3, link: "https://app.fawaterk.com/invoices/item/16782/alaadoy-almmyz-dolar-amryky" } } as const;
 export const DAYS = 30;
-// the plans (owner 2026-10-15: «اعمل اي حاجة تجبر … يشترك … ولو حبيت تعمل عروض اعمل»): longer is cheaper a month
+// the plans (owner 2026-10-15: «اعمل اي حاجة تجبر … يشترك … ولو حبيت تعمل عروض اعمل»): longer is cheaper a month.
+// Prices raised 2026-12-09 (owner: «زود سعر الاشتراك شوية», approved 75 / 200 / 700 EGP); dollars 3 / 8 / 28 (owner: «زود السعر ال بالدولار»). The Fawaterk links carry the same prices.
 export const OFFERS = {
-  m1: { days: 30, EGP: 50, USD: 1, ar: "شهر", en: "1 month" },
-  m3: { days: 90, EGP: 135, USD: 2.5, ar: "3 شهور", en: "3 months" },
-  m12: { days: 365, EGP: 450, USD: 9, ar: "سنة", en: "1 year" },
+  m1: { days: 30, EGP: 75, USD: 3, ar: "شهر", en: "1 month" },
+  m3: { days: 90, EGP: 200, USD: 8, ar: "3 شهور", en: "3 months" },
+  m12: { days: 365, EGP: 700, USD: 28, ar: "سنة", en: "1 year" },
 } as const;
 export type OfferId = keyof typeof OFFERS;
 /** The owner's fixed Fawaterk links, one a plan and a currency (the 3 months and the year: owner 2026-10-15): used
@@ -38,6 +39,12 @@ export const LINKS: Record<OfferId, { EGP: string; USD: string }> = {
   m3: { EGP: "https://app.fawaterk.com/invoices/item/16788/alaadoy-almmyz-3-shhor-gny-msry", USD: "https://app.fawaterk.com/invoices/item/16790/alaadoy-almmyz-3-shhor-dolar-amryky" },
   m12: { EGP: "https://app.fawaterk.com/invoices/item/16789/alaadoy-almmyz-sn-gny-msry", USD: "https://app.fawaterk.com/invoices/item/16791/alaadoy-almmyz-sn-dolar-amryky" },
 };
+/** The pound price is for people in Egypt (owner 2026-12-09: «في ناس مش مصريين كتير … بيفتحوا لينك الجنية المصري بدل
+ *  الدولار عشان يدفعوا بالجنية ويوفروا»): members in Saudi Arabia, Oman… had paid in pounds, the page offered them the
+ *  choice and the worker took whatever it was asked. Now the visitor's country (Cloudflare's) decides: in Egypt both
+ *  currencies, anywhere else dollars only — whatever the page sends. No country at all (a test, no Cloudflare): both. */
+export const countryOf = (request: Request): string => String((request as any).cf?.country || "").toUpperCase();
+export const poundsOk = (country: string): boolean => country === "" || country === "EG";
 export const TRIAL_DAYS = 3;
 /** A member may try the membership free once: never premium before, never paid (an invoice left unpaid doesn't count),
  *  not the site's account */
@@ -262,6 +269,12 @@ export async function handlePremium(request: Request, env: PremiumEnv, url: URL,
     return new Response(JSON.stringify({ ok: true, media: premiumSummary(rows.results || []) }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=60", ...CORS } });
   }
 
+  // the subscription page asks which currencies this visitor may pay in (the answer differs by country: never cached)
+  if (path === "/premium/where" && request.method === "GET") {
+    const ok = poundsOk(countryOf(request));
+    return new Response(JSON.stringify({ ok: true, currency: ok ? "EGP" : "USD", both: ok }), { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "private, no-store", ...CORS } });
+  }
+
   const me: any = await memberOf(request, env as any, now);
 
   // a show page asks: how many premium links it has (anyone), and the links themselves (a premium member)
@@ -314,7 +327,8 @@ export async function handlePremium(request: Request, env: PremiumEnv, url: URL,
   }
 
   if (path === "/premium/checkout" && request.method === "POST") {
-    const currency = String(body.currency || "EGP").toUpperCase() === "USD" ? "USD" : "EGP";
+    const asked = String(body.currency || "EGP").toUpperCase() === "USD" ? "USD" : "EGP";
+    const currency = poundsOk(countryOf(request)) ? asked : "USD"; // outside Egypt: dollars, whatever was asked
     const offerId: OfferId = (Object.keys(OFFERS) as OfferId[]).includes(body.plan) ? body.plan : "m1";
     const offer = OFFERS[offerId];
     const plan = { price: offer[currency], link: LINKS[offerId][currency] };
@@ -444,7 +458,7 @@ export async function studioPremiumFind(env: PremiumEnv, q: unknown, now = Date.
   await ensurePremium(db);
   const s = String(q ?? "").normalize("NFKC").replace(/[\u200e\u200f\u202a-\u202e\s]/g, "").replace(/^@/, "").toLowerCase().slice(0, 254);
   if (s.length < 3) return { success: false, error: "اكتب إيميل المتابع أو اسم المستخدم بتاعه." };
-  const m = await db.prepare(`SELECT id, username, display, email, pic, official, banned, verified, premium_until, premium_since FROM members
+  const m = await db.prepare(`SELECT id, username, display, email, pic, official, banned, verified, premium_until, premium_since, country FROM members
     WHERE email = ?1 OR ukey = ?1 LIMIT 1`).bind(s).first<any>();
   if (!m) return { success: false, error: s.includes("@") ? "مفيش عضو مسجّل بالإيميل ده. اتأكد إنه نفس الإيميل اللي عمل بيه الحساب." : "مفيش عضو باسم المستخدم ده." };
   return { success: true, member: { ...m, premium: Number(m.premium_until) > now } };
