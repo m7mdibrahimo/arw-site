@@ -7,6 +7,42 @@
 {%- if ads and ads.scripts and ads.scripts.length %}
 <script>if(window.arwShowAds()){[{% for a in ads.scripts %}{{ a | dump | safe }}{% if not loop.last %},{% endif %}{% endfor %}].forEach(function(a){var x=document.createElement('script');x.async=true;x.src=a.src;var t=a.attrs||{};for(var k in t)x.setAttribute(k,t[k]);document.head.appendChild(x);});}</script>
 {%- endif %}
+{%- if ads and ads.frame %}
+{#- The site's ads on every page (assets/sx.js, INCIDENTS #1578): frames on ads.arab-wrestling.com, the social bar and
+    the pop — loaded only when window.arwShowAds() is true, never for «العضوية المميزة», and not on the pages a visitor
+    goes to for the membership itself. The file has a plain name: ad blockers block anything called «ads». -#}
+<script>window.arwAdsCfg={{ {"frame": ads.frame, "slots": ads.slots, "pop": ads.pop, "social": ads.social, "go": ads.go} | dump | safe }};
+if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|studio)(\/|$)/.test(location.pathname)){var x=document.createElement('script');x.async=true;x.src='/assets/sx.js?v=20261209b';document.head.appendChild(x);}</script>
+{#- No browsing with an ad blocker (owner 2026-12-09: «ممنوع استخدام مانع الاعلانات تماما حتي لو حصل تحايل باي اضافة
+    برده يكتشفها بكل الطرق … ميعرفش يستخدم الموقع من غيره»). It sits here, inline, because a blocker can drop a file
+    by its name but not a page's own lines. Three checks, any one is enough: a bait box with the class names blockers
+    hide; the site's own ad address (ads.arab-wrestling.com); the network's address. A failed address is tried a second
+    time before the lock, so one bad connection doesn't lock anyone, and an address that only times out never does.
+    The lock hides every part of the page but itself, under a new random name each time; if anything removes or hides it
+    (an «element picker», a custom filter), it comes back within a second. Never for «العضوية المميزة», never for search
+    engines and link previews (their crawlers load no ads, and the page must stay readable to them), and never on the
+    pages that explain the site or sell the membership — the lock offers the membership as the way to browse without ads. -#}
+<script>(function(){var D=document,W=window;if(!D.addEventListener||typeof navigator==='undefined'||!W.arwShowAds||!W.arwShowAds())return;
+if(/^\/(premium|account|studio|privacy|terms|contact|dmca|about|support|apps)(\/|$)/.test(location.pathname))return;
+if(navigator.webdriver||/bot|crawl|spider|slurp|google|bing|yandex|baidu|duckduck|facebookexternalhit|facebot|twitter|whatsapp|telegram|discord|skype|linkedin|pinterest|embedly|lighthouse|pagespeed|headless|preview/i.test(navigator.userAgent||''))return;
+var C=W.arwAdsCfg||{},U=[(C.frame||'https://ads.arab-wrestling.com')+'/f?probe=1'];if(C.social)U.push('https://czernik.org/14/'+C.social);
+function one(u){return new Promise(function(r){var d=0,t=setTimeout(function(){if(!d){d=1;r(true);}},8000);try{fetch(u,{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(){if(!d){d=1;clearTimeout(t);r(true);}},function(){if(!d){d=1;clearTimeout(t);r(false);}});}catch(e){d=1;clearTimeout(t);r(true);}});}
+function net(){return Promise.all(U.map(one)).then(function(a){return a.indexOf(false)>=0;});}
+function bait(){return new Promise(function(r){var b=D.createElement('div');b.className='adsbox ad-banner textads banner-ads pub_300x250 pub_728x90 ad-slot sponsor-ads adsbygoogle';b.setAttribute('aria-hidden','true');b.innerHTML='&nbsp;';b.style.cssText='position:absolute;top:0;left:-300px;width:120px;height:24px;pointer-events:none';D.body.appendChild(b);
+setTimeout(function(){var s=getComputedStyle(b),h=!b.isConnected||b.offsetHeight===0||b.offsetParent===null||s.display==='none'||s.visibility==='hidden'||Number(s.opacity)===0;if(b.parentNode)b.parentNode.removeChild(b);r(h);},800);});}
+var on=0,id='',st=null,box=null;
+function lock(){on=1;id='k'+Math.random().toString(36).slice(2,10);D.documentElement.classList.add('arw-blk');
+if(st&&st.parentNode)st.parentNode.removeChild(st);if(box&&box.parentNode)box.parentNode.removeChild(box);
+st=D.createElement('style');st.textContent='html.arw-blk,html.arw-blk body{overflow:hidden!important;height:100%!important}html.arw-blk body>*:not(#'+id+'){display:none!important}#'+id+'{position:fixed!important;inset:0!important;z-index:2147483647!important;display:flex!important;align-items:center;justify-content:center;padding:16px;overflow:auto;background:#f6f3ec;color:#16181d;font-family:Cairo,Tajawal,system-ui,sans-serif;direction:rtl;visibility:visible!important;opacity:1!important;transform:none!important;clip-path:none!important}html.arw-dark #'+id+'{background:#0b0e13;color:#eef1f5}#'+id+'>div{max-width:460px;width:100%;background:#fff;border:1px solid #e6e0d4;border-radius:16px;padding:26px 22px;text-align:center;box-sizing:border-box}html.arw-dark #'+id+'>div{background:#141922;border-color:#232b37}#'+id+' h2{font-size:21px;line-height:1.6;margin:0 0 8px}#'+id+' p{margin:0 0 14px;font-size:15px;line-height:1.8;opacity:.85}#'+id+' ol{text-align:right;margin:0 0 18px;padding:0 20px 0 0;font-size:15px;line-height:2}#'+id+' button{display:block;width:100%;padding:14px;border:0;border-radius:12px;background:#0d9488;color:#fff;font:inherit;font-size:17px;font-weight:800;cursor:pointer}#'+id+' a{display:inline-block;margin-top:14px;color:#0d9488;font-weight:700;font-size:15px}';
+(D.head||D.documentElement).appendChild(st);
+box=D.createElement('div');box.id=id;box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+box.innerHTML='<div><h2>أوقف مانع الإعلانات لتكمل التصفح</h2><p>عرب راسلنج مجاني للجميع، والإعلانات هي التي تبقيه مجانيًا. متصفحك يحجب الإعلانات الآن، لذلك لا يمكن تصفح الموقع حتى توقفه.</p><ol><li>افتح إعدادات مانع الإعلانات أو إعدادات الحماية في متصفحك.</li><li>أوقفه لهذا الموقع وحده، أو أضف الموقع إلى المواقع المسموح بها.</li><li>أعد تحميل الصفحة.</li></ol><button type="button">أوقفته، أعد تحميل الصفحة</button><a href="/premium/">أو تصفح بدون أي إعلانات مع العضوية المميزة</a></div>';
+box.querySelector('button').onclick=function(){location.reload();};D.body.appendChild(box);}
+function ok(){if(!box||!box.isConnected||!st||!st.isConnected||!D.documentElement.classList.contains('arw-blk'))return false;var s=getComputedStyle(box),r=box.getBoundingClientRect();return s.display!=='none'&&s.visibility!=='hidden'&&Number(s.opacity)>0.9&&r.width>=W.innerWidth*0.9&&r.height>=W.innerHeight*0.9;}
+function guard(){setInterval(function(){if(on&&!ok())lock();},1000);if(W.MutationObserver)new MutationObserver(function(){if(on&&(!box||!box.isConnected||!st||!st.isConnected))lock();}).observe(D.documentElement,{childList:true,subtree:true});}
+function check(){if(navigator.onLine===false)return;Promise.all([bait(),net()]).then(function(a){if(a[0])return true;if(!a[1])return false;return new Promise(function(r){setTimeout(r,2000);}).then(net);}).then(function(b){if(b){lock();guard();}});}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',check);else check();})();</script>
+{%- endif %}
 {# The header as it ends up, from the first paint (owner 2026-10-15: the old night-mode and saved-list buttons showed for a
    moment before the script moved them into the member's menu): they're hidden at once, the member's button has its place
    kept, and «العضوية المميزة» never shows to a member who already has it. #}

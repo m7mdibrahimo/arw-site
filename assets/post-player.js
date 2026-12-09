@@ -13,6 +13,13 @@
     function prepareDlCard(card){
       if (!card || !card.dataset.dl || card.dataset.ready) return;
       var url = deobfuscateUrl(card.dataset.dl);
+      // a free visitor goes through the waiting page first (_data/ads.js «go», INCIDENTS #1578); a member with
+      // «العضوية المميزة» straight to the file. The link travels after «#», so it never reaches a server's log.
+      var C = window.arwAdsCfg;
+      if (url && /^https?:\/\//i.test(url) && C && C.go && window.arwShowAds && window.arwShowAds()) {
+        var h1 = document.querySelector('h1');
+        url = C.go + '#d=' + encodeURIComponent(card.dataset.dl) + '&t=' + encodeURIComponent(((h1 && h1.textContent) || '').trim().slice(0, 160)) + '&b=' + encodeURIComponent(location.pathname);
+      }
       if (url) {
         card.href = url;
         card.target = '_blank';

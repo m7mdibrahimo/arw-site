@@ -12314,3 +12314,22 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 **The owner:** «السعر ال بالجنية يظهر للمصرين فقط وميظهرش ليهم اللينك او السعر ال بالدولار خالص … لا المصريين عارفين سعر الاشتراك بالدولار كام ولا الغير مصريين عارفين سعره بالجنية كام». After #1575 the pages still carried both prices (hidden by script, readable in the source and in `/premium/mine`), and Egyptians could switch to dollars.
 
 **Fix:** no price is in any page or script any more (premium page, its meta, the account page, assets/premium.js). The worker sends one currency, decided by the visitor's country from the IP (`currencyOf`, Cloudflare's country): `GET /premium/where` → that currency's three prices only (`offersFor`); `/premium/mine` the same; `/premium/checkout` ignores whatever the page asks and returns only that currency's Fawaterk link. The currency switch is gone. A visitor on a VPN is priced by the VPN's country.
+
+## #1578 — ads on every page, a pop, the social bar, a waiting page before downloads, and no browsing with an ad blocker (2026-12-09)
+- **Asked:** the owner wants as much ad money as possible: «اعلانات بوب اب», «لينكات التحميل … صفحة شبه ادفلاي … بشكل تلقائي», «اعلانات في الرئيسية واعلانات في كل مكان», «سوشيال بار فعلها», «ممنوع استخدام مانع الاعلانات تماما حتي لو حصل تحايل», and «مش عايز اعلانات اباحية خالص».
+- **Done:**
+  - Adsterra units for Popunder, Smartlink and Social Bar were created with adult ads off, like the four from #1576.
+  - `assets/sx.js` is loaded by `_includes/theme-init.njk`, never for «العضوية المميزة» and never on /premium/, /account/ or /studio/. The file has a plain name because blockers drop anything called «ads». It does four things:
+    - Fills the page's ad spots, or places them by itself between whole sections on any page without its own (home, lists, live).
+    - Pins the social bar in a corner frame (`ads-frame/public/s.html`), which tells the page its height so clicks pass through until it shows.
+    - Opens the Smartlink in a new tab on the first click, at most once per 15 minutes. That is a plain link, so no network script runs in the site's pages (#48).
+  - A free visitor's download card opens `https://ads.arab-wrestling.com/go#d=…`. The link travels after `#`, so it never reaches a server log.
+  - The waiting page counts 10 seconds, and only while it is in front. It carries banners, native, the real pop-under and the social bar. Only an http(s) link ever becomes its button, and «back» only leads into the site. It sits on the ads host, away from members' sign-ins.
+  - The ad-blocker lock is inline in theme-init, where a blocker can't drop it by a file name. Any one of three checks triggers it:
+    - a bait box is hidden;
+    - the ads host is blocked;
+    - the network's address is blocked.
+  - A blocked address is tried twice before the lock, and a timeout never locks.
+  - The lock hides everything but itself under a random id and comes back within a second if removed or hidden. It offers the membership.
+  - The lock never applies to members, crawlers or link previews, or on premium/account/about/privacy/terms/contact/dmca/support/apps.
+- **Found while testing:** the owner's own Chrome blocks the network's addresses. Generic cosmetic filters hide `.ad` and `.ad-tag`, so the waiting page uses neutral class names.

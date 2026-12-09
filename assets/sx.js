@@ -1,0 +1,108 @@
+// The site's ads, on every page (owner 2026-12-09: «خلي في اعلانات في الرئيسية واعلانات في كل مكان في الموقع»,
+// «فعل كله … المهم انا عايز فلوس», and «مش عايز اعلانات اباحية خالص» — the units have adult ads off at the network).
+// _includes/theme-init.njk loads this file only when window.arwShowAds() is true: never for «العضوية المميزة».
+// No ad network's script ever runs in the site's own pages (INCIDENTS #48: a network ad in the page sent phones to a
+// betting site): every ad is a frame on ads.arab-wrestling.com (ads-frame/), and the pop is a plain new tab of the
+// network's link, opened by this file, which can't touch this page. INCIDENTS #1578.
+(function () {
+  var C = window.arwAdsCfg;
+  if (!C || !C.frame || !window.arwShowAds || !window.arwShowAds()) return;
+  var F = C.frame, S = C.slots || {}, n = 0;
+
+  function css() {
+    var s = document.createElement('style');
+    s.textContent = '.arw-ad{margin:20px auto;padding:0 12px;text-align:center;overflow:hidden;clear:both;box-sizing:border-box}' +
+      '.arw-ad:empty{display:none}.arw-ad-tag{display:block;font-size:11px;line-height:1;opacity:.55;margin:0 0 6px}' +
+      '.arw-sb{position:fixed;left:0;bottom:0;z-index:900;border:0;width:400px;max-width:100vw;height:200px;' +
+      'pointer-events:none;background:transparent;color-scheme:light}' +
+      'html.arw-is-prem .arw-sb{display:none!important}';
+    document.head.appendChild(s);
+  }
+
+  function spot(name) { var d = document.createElement('div'); d.className = 'arw-ad'; d.setAttribute('data-arw-ad', name); return d; }
+
+  // a page without its own spots (the home page, the lists, the live page…): one under the page's title, one between
+  // every two sections, and one at the end — always between whole sections, never inside one
+  function place() {
+    if (document.querySelector('[data-arw-ad]')) return;
+    var box = document.querySelector('main') || document.body;
+    var kids = [].filter.call(box.children, function (e) {
+      if (/^(SCRIPT|STYLE|TEMPLATE|NOSCRIPT|HEADER|FOOTER|NAV|LINK)$/.test(e.tagName)) return false;
+      if (e.hasAttribute('hidden') || e.getAttribute('role') === 'dialog') return false;
+      var p = getComputedStyle(e).position;
+      return p !== 'fixed' && p !== 'absolute' && e.offsetHeight > 40;
+    });
+    var body = kids.filter(function (e) { return !/(^|\s)(hero|page-head|lv-head)(\s|$)/.test(e.className || ''); });
+    if (!body.length) return;
+    body[0].parentNode.insertBefore(spot('top'), body[0]);
+    for (var i = 2; i < body.length; i += 2) body[i].parentNode.insertBefore(spot(i % 4 === 2 ? 'inline' : 'native'), body[i]);
+    var last = body[body.length - 1];
+    last.parentNode.insertBefore(spot(body.length > 1 ? 'inline' : 'native'), last.nextSibling);
+  }
+
+  function fill() {
+    var els = document.querySelectorAll('[data-arw-ad]');
+    for (var i = 0; i < els.length; i++) (function (el) {
+      if (el.firstChild) return;
+      var name = el.getAttribute('data-arw-ad'), s = S[name];
+      if (!s) return;
+      if (s.desktop || s.mobile) s = (window.innerWidth < 760 ? s.mobile : s.desktop) || s.desktop || s.mobile;
+      if (!s || !s.k) return;
+      var id = name + '-' + (n++);
+      var f = document.createElement('iframe');
+      f.src = F + '/f?t=' + (s.t || 'b') + '&k=' + s.k + (s.w ? '&w=' + s.w + '&h=' + s.h : '') + '&id=' + id;
+      f.title = 'إعلان'; f.setAttribute('scrolling', 'no'); f.setAttribute('frameborder', '0');
+      if (name !== 'top') f.loading = 'lazy';
+      f.setAttribute('data-id', id);
+      f.style.cssText = 'border:0;display:block;margin:0 auto;max-width:100%;' + (s.w ? 'width:' + s.w + 'px;height:' + s.h + 'px' : 'width:100%;height:0');
+      var tag = document.createElement('span'); tag.className = 'arw-ad-tag'; tag.textContent = 'إعلان';
+      el.appendChild(tag); el.appendChild(f);
+    })(els[i]);
+  }
+
+  // the social bar: the network's corner box, in a frame pinned to the screen's corner; it lets clicks through to the
+  // page until the box is there, then takes only the box's height
+  var sb = null;
+  function social() {
+    if (!C.social || !/^[a-f0-9]{32}$/.test(C.social)) return;
+    sb = document.createElement('iframe');
+    sb.className = 'arw-sb'; sb.title = 'إعلان'; sb.setAttribute('scrolling', 'no'); sb.setAttribute('frameborder', '0');
+    sb.src = F + '/s?k=' + C.social;
+    document.body.appendChild(sb);
+  }
+
+  window.addEventListener('message', function (e) {
+    if (e.origin !== F || !e.data) return;
+    if (e.data.arwSb && sb) {
+      var h = Math.min(Number(e.data.h) || 0, 420);
+      if (h > 0) { sb.style.height = h + 'px'; sb.style.pointerEvents = 'auto'; }
+      else { sb.style.height = '200px'; sb.style.pointerEvents = 'none'; }
+      return;
+    }
+    if (!e.data.arwAd) return;
+    var f = document.querySelector('iframe[data-id="' + e.data.arwAd + '"]');
+    var hh = Number(e.data.h) || 0;
+    if (f && hh > 0 && hh < 1500) f.style.height = hh + 'px';
+  });
+
+  // the pop: the visitor's first click opens the network's link in a new tab, then not again for C.pop.minutes —
+  // never from a form field, an ad, or a download link (that one goes through the waiting page, which has its own)
+  function pop() {
+    var P = C.pop;
+    if (!P || !/^https:\/\//.test(P.url || '')) return;
+    var KEY = 'arw-pop', gap = (Number(P.minutes) || 15) * 6e4, mem = 0;
+    document.addEventListener('click', function (e) {
+      var last = mem;
+      try { last = Math.max(last, Number(localStorage.getItem(KEY)) || 0); } catch (x) {}
+      if (Date.now() - last < gap) return;
+      var t = e.target;
+      if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.dl-site-card,a[href^="/premium"],a[href^="/account"]')) return;
+      mem = Date.now();
+      try { localStorage.setItem(KEY, String(mem)); } catch (x) {}
+      window.open(P.url, '_blank', 'noopener');
+    }, true);
+  }
+
+  function go() { css(); place(); fill(); social(); pop(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();

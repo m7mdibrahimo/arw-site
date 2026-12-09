@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>إعلان</title>
+<style>html,body{margin:0;padding:0;background:transparent;overflow:hidden;color-scheme:light}</style>
+</head><body>
+<script>
+// The social bar of arab-wrestling.com (owner 2026-12-09: «في حاجة اسمها سوشيال بار فعلها»), in a frame pinned to the
+// screen's corner by assets/ads-site.js, so the network's script never runs in the site's own page (INCIDENTS #48).
+// It tells the page how tall the box is (0: nothing showing), so the frame lets clicks through to the page meanwhile.
+(function () {
+  var k = new URLSearchParams(location.search).get('k') || '';
+  if (!/^[a-f0-9]{32}$/.test(k)) return;
+  var s = document.createElement('script');
+  s.setAttribute('data-cfasync', 'false');
+  s.src = 'https://czernik.org/14/' + k;
+  document.body.appendChild(s);
+  var last = -1;
+  function measure() {
+    var top = Infinity, bottom = 0, vh = window.innerHeight;
+    var all = document.body.getElementsByTagName('*');
+    for (var i = 0; i < all.length; i++) {
+      var e = all[i];
+      if (/^(SCRIPT|STYLE|LINK|META|NOSCRIPT)$/.test(e.tagName)) continue;
+      var cs = getComputedStyle(e);
+      if (cs.display === 'none' || cs.visibility === 'hidden' || Number(cs.opacity) === 0 || cs.pointerEvents === 'none') continue;
+      var r = e.getBoundingClientRect();
+      if (r.width < 4 || r.height < 4) continue;
+      if (r.top < top) top = r.top;
+      if (r.bottom > bottom) bottom = r.bottom;
+    }
+    var h = bottom > top ? Math.ceil(vh - top) + 4 : 0;
+    if (h !== last) { last = h; try { parent.postMessage({ arwSb: 1, h: h }, 'https://arab-wrestling.com'); } catch (x) {} }
+  }
+  if (window.MutationObserver) new MutationObserver(measure).observe(document.body, { childList: true, subtree: true, attributes: true });
+  setInterval(measure, 1000);
+  measure();
+})();
+</script>
+</body></html>
