@@ -36,9 +36,28 @@
     var body = kids.filter(function (e) { return !/(^|\s)(hero|page-head|lv-head)(\s|$)/.test(e.className || ''); });
     if (!body.length) return;
     body[0].parentNode.insertBefore(spot('top'), body[0]);
-    for (var i = 2; i < body.length; i += 2) body[i].parentNode.insertBefore(spot(['inline', 'native', 'strip'][(i / 2 - 1) % 3]), body[i]);
+    // between every two sections (owner 2026-12-09: «لو عايز تزود بنرات زود عادي … وصناديق عادي»)
+    for (var i = 1; i < body.length; i++) body[i].parentNode.insertBefore(spot(['strip', 'native', 'inline'][(i - 1) % 3]), body[i]);
     var last = body[body.length - 1];
     last.parentNode.insertBefore(spot(body.length > 1 ? 'inline' : 'native'), last.nextSibling);
+  }
+
+  // a story's own page: more spots inside its text — after every third paragraph, always between whole blocks (never
+  // inside a quote, an embed or a list), and one more after the related stories at the end (owner 2026-12-09: «لو عايز
+  // تزود بنرات زود عادي … وصناديق عادي»)
+  function story() {
+    var pb = document.querySelector('.post-body');
+    if (!pb || pb.getAttribute('data-arw-more')) return;
+    pb.setAttribute('data-arw-more', '1');
+    var kids = [].filter.call(pb.children, function (e) { return /^(P|H2|H3|H4|UL|OL|BLOCKQUOTE|FIGURE|DIV|TABLE|IMG)$/.test(e.tagName) && e.offsetHeight > 0 && !/arw-ad/.test(e.className || ''); });
+    var names = ['strip', 'native', 'inline'], k = 0;
+    for (var i = 3; i < kids.length - 1; i += 3) {
+      var prev = kids[i - 1];
+      if (/^H[234]$/.test(prev.tagName)) continue; // never right under a heading
+      kids[i].parentNode.insertBefore(spot(names[k++ % 3]), kids[i]);
+    }
+    var rel = document.querySelector('.related-posts-section');
+    if (rel && !(rel.nextElementSibling && rel.nextElementSibling.hasAttribute('data-arw-ad'))) rel.parentNode.insertBefore(spot('strip'), rel.nextSibling);
   }
 
   function fill() {
@@ -242,6 +261,6 @@
     setTimeout(lay, 600);
   }
 
-  function go() { css(); place(); fill(); social(); rails(); pop(); players(); }
+  function go() { css(); place(); story(); fill(); social(); rails(); pop(); players(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();

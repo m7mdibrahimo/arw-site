@@ -18,9 +18,6 @@ module.exports = {
     { src: "https://the.gatekeeperconsent.com/cmp.min.js", attrs: { "data-cfasync": "false" }, async: false },
     { src: "https://www.ezojs.com/ezoic/sa.min.js" },
     { src: "https://ezoicanalytics.com/analytics.js", async: false },
-    // Monetag's In-Page Push box (zone 12458289, nap5k.com/tag.min.js, data-zone) ran for a few hours on 2026-12-09 and
-    // came off the same day: the owner settled on one network («عايز استقر علي حاجة»), and Adsterra is the one with real
-    // numbers (its pop: ~$0.24 per 1000). Both networks pay from $100, so splitting only delays the first payout.
   ],
   ezoic: true,
   // The ad spots in a page (owner 2026-12-09: «اعمل اي حاجة المهم يدخلي فلوس … ولو عايز تحط كذا شركة اعلانات حط عادي»):
@@ -44,9 +41,7 @@ module.exports = {
   // real pop-under runs on the waiting page (ads-frame/public/go.html).
   pop: {
     url: "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150",
-    // the networks take turns, one pop each (owner 2026-12-09: «نفسي تكون عندي زيها» of heelzity.cc, which runs Monetag
-    // and shows Arabic ads to Egypt): Adsterra's direct link, then Monetag's — each opens its own best-paying ad
-    // Monetag's direct link (uplcm.com/4/12458084) took turns here for a few hours on 2026-12-09; off since, see scripts
+    // the pop's links; more than one take turns, one pop each. Adsterra alone (owner 2026-12-09: «امسح بقا مونتاج ده خالص»)
     urls: ["https://budgetezy.org/4/dc317de864e6bf817f255e5166299150"],
     every: 1, seconds: 5,
   }, // every click again (owner 2026-12-09: «انا عايز ال يدخلي فلوس وخلاص» — the pop is ~90% of the money); 5 s only so a
