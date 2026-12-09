@@ -111,18 +111,21 @@
   function popNow(server) {
     var P = C.pop;
     if (!window.arwShowAds()) return false; // the membership began during this visit: no more pops, from this moment
-    if (!P || !/^https:\/\//.test(P.url || '')) return false;
+    var U = (P && P.urls && P.urls.length ? P.urls : [P && P.url]).filter(function (u) { return /^https:\/\//.test(u || ''); });
+    if (!U.length) return false;
     var now = Date.now(), every = Math.max(1, Number(P.every) || 3), gap = Math.max(0, Number(P.seconds) || 0) * 1e3;
-    var st = mem || { t: 0, c: 0 };
-    try { var o = JSON.parse(localStorage.getItem('arw-pop-st') || 'null'); if (o && o.c != null) st = { t: Math.max(Number(o.t) || 0, st.t), c: Math.max(Number(o.c) || 0, st.c) }; } catch (x) {}
+    var st = mem || { t: 0, c: 0, r: 0 };
+    try { var o = JSON.parse(localStorage.getItem('arw-pop-st') || 'null'); if (o && o.c != null) st = { t: Math.max(Number(o.t) || 0, st.t), c: Math.max(Number(o.c) || 0, st.c), r: Math.max(Number(o.r) || 0, st.r || 0) }; } catch (x) {}
     var fresh;
     try { fresh = !sessionStorage.getItem('arw-pop-v'); } catch (x) { fresh = !mem; }
     st.c++;
     var due = (server || fresh || st.c >= every) && now - st.t >= gap;
     if (due) { st.t = now; st.c = 0; try { sessionStorage.setItem('arw-pop-v', '1'); } catch (x) {} }
+    var url = U[(st.r || 0) % U.length]; // the networks take turns, one pop each
+    if (due) st.r = (st.r || 0) + 1;
     mem = st;
     try { localStorage.setItem('arw-pop-st', JSON.stringify(st)); } catch (x) {}
-    if (due) window.open(P.url, '_blank', 'noopener');
+    if (due) window.open(url, '_blank', 'noopener');
     return due;
   }
   var PLAYER = '#wdPoster,#lvPoster,.srv-row:not(.is-locked):not(.is-prem),.lv-srv[data-play]';

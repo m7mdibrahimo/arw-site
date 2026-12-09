@@ -70,7 +70,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   assert.match(sx, /if \(!C \|\| !C\.frame \|\| !window\.arwShowAds \|\| !window\.arwShowAds\(\)\) return;/, 'members with the membership get nothing');
   assert.match(sx, /createElement\('iframe'\)/);
   assert.doesNotMatch(sx, /czernik|adsterra|capitalhospitals|budgetezy|createElement\('script'\)/i, 'the network is only ever inside a frame, or a plain new tab');
-  assert.match(sx, /window\.open\(P\.url, '_blank', 'noopener'\)/, 'the pop can\'t reach back into the page');
+  assert.match(sx, /window\.open\(url, '_blank', 'noopener'\)/, 'the pop can\'t reach back into the page');
   const frame = fs.readFileSync(path.join(__dirname, '../ads-frame/public/f.html'), 'utf8');
   assert.match(frame, /\/\^\[a-f0-9\]\{32\}\$\//, 'the frame takes only a key');
   assert.match(fs.readFileSync(path.join(__dirname, '../ads-frame/public/s.html'), 'utf8'), /\/\^\[a-f0-9\]\{32\}\$\//);
@@ -83,7 +83,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   assert.equal(ads.slots.strip.desktop.w, 468); assert.equal(ads.slots.top.tablet.w, 468);
   assert.deepEqual([ads.rails.tall.h, ads.rails.short.h], [600, 300]);
   for (const u of [ads.rails.tall, ads.rails.short, ads.slots.strip.desktop]) assert.match(u.k, /^[a-f0-9]{32}$/);
-  assert.match(ads.pop.url, /^https:\/\//); assert.ok(ads.pop.every >= 1 && ads.pop.every <= 5 && ads.pop.seconds <= 60);
+  assert.match(ads.pop.url, /^https:\/\//); for (const u of ads.pop.urls) assert.match(u, /^https:\/\//); assert.ok(ads.pop.urls.length >= 2, 'Adsterra and Monetag take turns'); assert.ok(ads.pop.every >= 1 && ads.pop.every <= 5 && ads.pop.seconds <= 60);
   assert.match(ads.social, /^[a-f0-9]{32}$/);
   assert.equal(ads.go, '/go/');
   // the players: a pop on play, and every play or server waits behind an ad it can always get past (owner 2026-12-09)
@@ -142,6 +142,12 @@ test('the pop: the first click of a visit, then every third click and every serv
   popNow = load(); now += 60e3;
   assert.equal(click(), true, 'a new visit starts with one');
   assert.equal(opened.length, 6);
+  // two networks take turns, one pop each
+  { const urls: string[] = []; const S2: Record<string, string> = {}, T2: Record<string, string> = {}; let t2 = Date.parse('2026-12-12T18:00:00');
+    const pn = new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', src + 'return popNow;')(
+      { pop: { urls: ['https://a.example/1', 'https://b.example/2'], every: 1, seconds: 5 } }, { open: (u: string) => urls.push(u), arwShowAds: () => true }, mk(S2), mk(T2), { now: () => t2 });
+    for (let i = 0; i < 4; i++) { t2 += 6000; pn(false); }
+    assert.deepEqual(urls, ['https://a.example/1', 'https://b.example/2', 'https://a.example/1', 'https://b.example/2']); }
   assert.ok(sx.includes('.arw-pr,') && sx.includes('[aria-label=\"إغلاق\"]'), 'never from a close button or the box before the show');
 });
 

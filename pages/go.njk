@@ -386,7 +386,7 @@ eleventyExcludeFromCollections: true
   // with the membership: they never come here, and window.arwShowAds says no)
   btn.addEventListener('click', function () {
     var C = window.arwAdsCfg;
-    if (btn.getAttribute('href') !== '#' && C && C.pop && /^https:\/\//.test(C.pop.url) && window.arwShowAds && window.arwShowAds()) window.open(C.pop.url, '_blank', 'noopener');
+    var PU = C && C.pop ? (C.pop.urls && C.pop.urls.length ? C.pop.urls : [C.pop.url]).filter(function (u) { return /^https:\/\//.test(u || ''); }) : []; if (btn.getAttribute('href') !== '#' && PU.length && window.arwShowAds && window.arwShowAds()) window.open(PU[Math.floor(Math.random() * PU.length)], '_blank', 'noopener');
   });
 })();
 </script>
