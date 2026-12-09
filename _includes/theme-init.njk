@@ -48,7 +48,7 @@ if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',check);else ch
 {#- The invitations to «العضوية المميزة» (assets/invite.js, owner 2026-12-09: «ادعو دايما الزائر للاشتراك»): a bar at the
     bottom, the perks under the player, a card among the shows and a welcome box once a week — loaded only when
     window.arwShowAds() is true, so never for a member who has it, and never on the membership's own pages. -#}
-<script>if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|studio)(\/|$)/.test(location.pathname)){var y=document.createElement('script');y.async=true;y.src='/assets/invite.js?v=20261209a';document.head.appendChild(y);}</script>
+<script>if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|studio)(\/|$)/.test(location.pathname)){var y=document.createElement('script');y.async=true;y.src='/assets/invite.js?v=20261209b';document.head.appendChild(y);}</script>
 {# The header as it ends up, from the first paint (owner 2026-10-15: the old night-mode and saved-list buttons showed for a
    moment before the script moved them into the member's menu): they're hidden at once, the member's button has its place
    kept, and «العضوية المميزة» never shows to a member who already has it. #}

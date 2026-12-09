@@ -50,7 +50,7 @@
     s.textContent =
       '.arw-inv{--g:#e09a12;--g2:#ffd25a;--gi:#7a4d00;--gs:color-mix(in srgb,#ffd25a 16%,var(--card,#fff));font-family:Cairo,Tajawal,system-ui,sans-serif;direction:rtl;color:var(--ink,#16181d)}' +
       'html.arw-dark .arw-inv{--gi:#ffd25a;--gs:color-mix(in srgb,#ffd25a 10%,var(--card,#141922))}' +
-      '.arw-inv a{text-decoration:none}' +
+      '.arw-inv a,a.arw-inv{text-decoration:none!important}' +
       '.arw-inv-go{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 18px;border-radius:999px;background:var(--g);color:#2b1b00!important;font:800 14px Cairo,sans-serif;white-space:nowrap;border:0;cursor:pointer}' +
       '.arw-inv-go:hover{filter:brightness(.95)}' +
       '.arw-inv-crown{color:var(--g);flex:none;display:inline-flex}' +
