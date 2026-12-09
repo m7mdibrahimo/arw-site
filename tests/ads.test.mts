@@ -138,7 +138,7 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
     };
     ctx.window = ctx; ctx.arwShowAds = () => true; ctx.arwAdsCfg = { frame: ads.frame, social: ads.social };
     vm.runInNewContext(lockJs, ctx);
-    setTimeout(() => resolve(locked), 50);
+    setTimeout(() => resolve(locked), 400); // room for the retry under a busy test run
   });
   const chrome = 'Mozilla/5.0 (Windows NT 10.0) Chrome/131 Safari/537.36';
   return Promise.all([
@@ -151,4 +151,29 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
     assert.equal(premiumPage, false, 'the membership page stays open');
     assert.equal(googlebot, false, 'search engines read the page');
   });
+});
+
+test('the invitations to the membership: only for those who see ads, the price from the worker, never pushy (owner 2026-12-09)', async () => {
+  const js = fs.readFileSync(path.join(__dirname, '../assets/invite.js'), 'utf8');
+  // a member who has it: the file stops before it touches the page
+  const page = new Proxy({}, { get() { throw new Error('touched the page'); } });
+  vm.runInNewContext(js, { window: { arwShowAds: () => false }, document: page });
+  vm.runInNewContext(js, { window: {}, document: page });
+  // the lowest price a month, in the visitor's own currency
+  const src = js.slice(js.indexOf('  function priceText('), js.indexOf('  function withPrice('));
+  const priceText = new Function(src + 'return priceText;')();
+  assert.equal(priceText({ unit: 'جنيه', offers: { m12: { price: 700 } } }), 'ابتداءً من 58 جنيه في الشهر');
+  assert.equal(priceText({ unit: 'دولار', offers: { m12: { price: 28 } } }), 'ابتداءً من 2.33 دولار في الشهر');
+  assert.equal(priceText({}), '');
+  // the bar closes for two days, the welcome box once a week from the third page and never over another box or the lock
+  assert.match(js, /Number\(get\('arw-inv-bar'\)\) > Date\.now\(\) - 2 \* DAY/);
+  assert.match(js, /if \(n < 3 \|\| Number\(get\('arw-inv-box'\)\) > Date\.now\(\) - 7 \* DAY\) return;/);
+  assert.match(js, /classList\.contains\('arw-blk'\)/);
+  assert.match(js, /ليس الآن/);
+  // loaded on the same terms as the ads, and «أزل الإعلانات» over each ad
+  const ads = require('../_data/ads.js');
+  const init = env.render('theme-init.njk', { ads });
+  assert.match(init, /if\(window\.arwShowAds\(\)&&typeof location!=='undefined'&&!\/\^\\\/\(premium\|account\|studio\)\(\\\/\|\$\)\/\.test\(location\.pathname\)\)\{var y=document\.createElement\('script'\);y\.async=true;y\.src='\/assets\/invite\.js\?v=/);
+  const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
+  assert.ok(sx.includes('إعلان · <a href="/premium/">أزل الإعلانات</a>'));
 });

@@ -12,7 +12,8 @@
   function css() {
     var s = document.createElement('style');
     s.textContent = '.arw-ad{margin:20px auto;padding:0 12px;text-align:center;overflow:hidden;clear:both;box-sizing:border-box}' +
-      '.arw-ad:empty{display:none}.arw-ad-tag{display:block;font-size:11px;line-height:1;opacity:.55;margin:0 0 6px}' +
+      '.arw-ad:empty{display:none}.arw-ad-tag{display:block;font-size:11px;line-height:1.4;margin:0 0 6px;color:var(--muted,#6b7280)}' +
+      '.arw-ad-tag a{color:#b7790f;font-weight:800;text-decoration:none}html.arw-dark .arw-ad-tag a{color:#ffd25a}' +
       '.arw-sb{position:fixed;left:0;bottom:0;z-index:900;border:0;width:400px;max-width:100vw;height:200px;' +
       'pointer-events:none;background:transparent;color-scheme:light}' +
       'html.arw-is-prem .arw-sb{display:none!important}';
@@ -55,7 +56,8 @@
       if (name !== 'top') f.loading = 'lazy';
       f.setAttribute('data-id', id);
       f.style.cssText = 'border:0;display:block;margin:0 auto;max-width:100%;' + (s.w ? 'width:' + s.w + 'px;height:' + s.h + 'px' : 'width:100%;height:0');
-      var tag = document.createElement('span'); tag.className = 'arw-ad-tag'; tag.textContent = 'إعلان';
+      // the word «إعلان» and, beside it, the way to have none (owner 2026-12-09: «ادعو دايما الزائر للاشتراك»)
+      var tag = document.createElement('span'); tag.className = 'arw-ad-tag'; tag.innerHTML = 'إعلان · <a href="/premium/">أزل الإعلانات</a>';
       el.appendChild(tag); el.appendChild(f);
     })(els[i]);
   }
