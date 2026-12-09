@@ -1,8 +1,8 @@
 {
  "https://www.ringsidenews.com/wrestling-fan-claims-kayla-braxton-got-him-fired-little-caesars": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T20:45:02.041Z"
+  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
+  "retry": false,
+  "at": "2026-12-09T20:49:14.246Z"
  },
  "https://www.fightful.com/wrestling/a24-deathmatch-documentary-to-premiere-at-2027-sundance-film-festival-jimmy-lloyd-rina-yamashita-more-set-to-star": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
