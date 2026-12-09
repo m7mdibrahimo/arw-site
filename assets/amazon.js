@@ -75,19 +75,24 @@
     D.head.appendChild(s);
   }
 
-  // أ. the card: the eighth place in the page's first list of ten shows or more (the invitation has the fourth)
+  // أ. the card: the fourth place in a list of six shows or more that has no invitation card (assets/invite.js takes the
+  // first such list), or the eighth place in a list of ten or more that has one
   function card() {
-    var grids = D.querySelectorAll('.grid-12');
-    for (var i = 0; i < grids.length; i++) {
-      var g = grids[i];
-      if (g.querySelector('.arw-amz-card') || g.querySelectorAll('.show-card').length < 10) continue;
+    var grids = D.querySelectorAll('.grid-12'), g = null, at = 3;
+    for (var i = 0; i < grids.length && !g; i++) {
+      var n = grids[i].querySelectorAll('.show-card').length, inv = grids[i].querySelector('.arw-inv-card');
+      if (grids[i].querySelector('.arw-amz-card')) return;
+      if (n >= 6 && !inv && i > 0) g = grids[i];
+      else if (n >= 10 && inv) { g = grids[i]; at = 7; }
+    }
+    if (!g) for (var k = 0; k < grids.length && !g; k++) if (grids[k].querySelectorAll('.show-card').length >= 6 && !grids[k].querySelector('.arw-inv-card')) g = grids[k];
+    if (g) {
       var c = out(el('a', 'arw-amz arw-amz-card'), 'WWE');
       c.innerHTML = '<span class="arw-amz-ic">' + svg('bag', 26) + '</span><b>متجر المصارعة</b><small>ألعاب ومجسمات وقمصان المصارعين<br>من أمازون مصر</small><span class="arw-amz-go">تسوّق الآن</span><span class="arw-amz-note">' + NOTE + '</span>';
-      g.insertBefore(c, g.children[7] || null);
+      g.insertBefore(c, g.children[at] || null);
       // the row stays full: the list's last show still showing steps aside for the card
       var cards = g.querySelectorAll('.show-card');
       for (var j = cards.length - 1; j >= 0; j--) if (cards[j].style.display !== 'none') { cards[j].style.display = 'none'; break; }
-      return;
     }
   }
 
