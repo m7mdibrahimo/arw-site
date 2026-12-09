@@ -46,8 +46,9 @@ module.exports = {
     // the networks take turns, one pop each (owner 2026-12-09: «نفسي تكون عندي زيها» of heelzity.cc, which runs Monetag
     // and shows Arabic ads to Egypt): Adsterra's direct link, then Monetag's — each opens its own best-paying ad
     urls: ["https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
-    every: 1, seconds: 5,
-  }, // owner: «اكسب مهما كان التمن» — every click; 5 s only so a double tap opens one
+    every: 2, seconds: 5,
+  }, // every second click (owner 2026-12-09, «اعمل ده»: every click could drive visitors off); the first click of a visit and
+     // every server press still open one; 5 s only so a double tap opens one
   // the players (owner: «حتي في المشغلات نفسها اعلانات بوب اب»): a server opens the pop (above), and every play or
   // server shows an ad for `wait` seconds first (assets/sx.js)
   player: { wait: 5, preroll: true },
