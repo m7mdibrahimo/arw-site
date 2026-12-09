@@ -1,5 +1,15 @@
 [
   {
+    "id": 343041,
+    "link": "https://www.fightful.com/wrestling/wwe-pays-tribute-to-jermaine-haley-bronson-reed-at-live-event-in-australia/",
+    "date": "2026-12-09T07:01:43",
+    "date_gmt": "2026-12-09T12:01:43",
+    "title": {
+      "rendered": "WWE Pays Tribute To Jermaine Haley (Bronson Reed) At Live Event In Australia"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/27204406/HYLKEf-WQAA_s0f.jpg"
+  },
+  {
     "id": 343032,
     "link": "https://www.fightful.com/wrestling/darkstate-challenging-perros-del-mal-for-aaa-world-trios-titles-at-nxt-tlc/",
     "date": "2026-12-08T21:32:24",
@@ -288,15 +298,5 @@
       "rendered": "Al Snow Announces WWE Legends Deal"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/03/14132502/al-snow.png"
-  },
-  {
-    "id": 342934,
-    "link": "https://www.fightful.com/wrestling/wwe-nxt-viewership-12-1-drops-demo-rating-increases/",
-    "date": "2026-12-08T12:49:58",
-    "date_gmt": "2026-12-08T17:49:58",
-    "title": {
-      "rendered": "WWE NXT Viewership (12/1) Drops, Demo Rating Increases"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/06/25191506/nxt2024_25.jpg"
   }
 ]

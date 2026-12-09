@@ -14,16 +14,6 @@
   "retry": true,
   "at": "2026-12-09T12:00:59.417Z"
  },
- "https://www.fightful.com/wrestling/darkstate-challenging-perros-del-mal-for-aaa-world-trios-titles-at-nxt-tlc": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-09T11:44:58.596Z"
- },
- "https://www.fightful.com/wrestling/effys-big-gay-brunch-12-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-09T11:44:58.419Z"
- },
  "https://www.ringsidenews.com/sting-mick-foley-returning-aew-dynamite-special-jim-ross-tribute": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
