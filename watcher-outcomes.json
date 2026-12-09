@@ -1,4 +1,114 @@
 {
+ "https://www.fightful.com/wrestling/effys-big-gay-brunch-12-added-to-gcw-the-collective": {
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-09T08:53:15.706Z"
+ },
+ "https://www.fightful.com/wrestling/dorian-van-dux-returns-on-12-8-wwe-nxt-announces-hes-medically-cleared": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:51:18.878Z"
+ },
+ "https://www.fightful.com/wrestling/hangman-adam-page-vs-ricochet-continental-classic-match-added-to-aew-dynamite-winter-is-coming": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:48:50.187Z"
+ },
+ "https://www.fightful.com/wrestling/aew-to-honor-jim-ross-on-12-16-aew-dynamite-sting-mick-foley-to-appear": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:47:28.031Z"
+ },
+ "https://www.fightful.com/wrestling/confirmed-wrestling-contract-expirations": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:44:57.460Z"
+ },
+ "https://www.fightful.com/wrestling/tna-has-made-new-contract-offer-to-trey-miguel": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:44:27.272Z"
+ },
+ "https://www.fightful.com/wrestling/b3cca-performs-hot-bod-in-front-of-undertaker-michelle-mccool-at-lodestone-reunion": {
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
+  "retry": false,
+  "at": "2026-12-09T08:44:00.559Z"
+ },
+ "https://www.fightful.com/wrestling/cha-cha-charlie-issues-statement-about-sexual-harassment-allegations": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-09T08:42:50.310Z"
+ },
+ "https://www.fightful.com/wrestling/lio-rush-announces-new-album-wwe-raw-highlights-more-fight-size": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T08:41:55.470Z"
+ },
+ "https://www.fightful.com/wrestling/charli-evans-on-everett-connors-retiring-he-just-felt-like-it-was-time": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:41:37.887Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-holiday-live-tour-results-12-5-rusev-competes": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:40:32.691Z"
+ },
+ "https://www.fightful.com/wrestling/update-on-tiffany-nieves-status-with-the-nwa": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T08:39:56.342Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-11-30-fails-to-chart-globally-on-netflix-ranks-ninth-in-the-us": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T08:38:51.961Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-and-collision-averages-518000-viewers-for-nearly-four-hour-broadcast": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يحققان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-09T08:37:54.273Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-i-will-always-credit-cody-rhodes-for-me-being-in-the-position-that-i-am-in-today": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:37:09.940Z"
+ },
+ "https://www.fightful.com/mma/dana-white-says-he-called-barack-obama-to-apologize-for-comments-made-by-josh-hokit-about-michelle-obama": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T08:35:09.613Z"
+ },
+ "https://www.fightful.com/wrestling/kc-navarro-says-he-was-nervous-before-winning-ultimate-x-not-a-heights-guy": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T08:33:12.357Z"
+ },
+ "https://www.fightful.com/wrestling/scott-damore-recalls-dixie-carter-not-giving-blessing-for-glow-relaunch-on-spiketv": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T08:32:53.176Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-doesnt-think-aew-putting-revolution-against-wwe-wrestlemania-43-is-a-spiteful-move-its-for-the-fans": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T08:32:19.456Z"
+ },
+ "https://www.fightful.com/wrestling/torrie-wilson-explains-why-it-was-difficult-to-say-no-to-wwe-creative-in-her-era": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T08:32:19.360Z"
+ },
+ "https://www.fightful.com/wrestling/al-snow-announces-wwe-legends-deal": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-09T08:32:19.263Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-viewership-12-1-drops-demo-rating-increases": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-09T08:32:19.159Z"
+ },
  "https://www.wrestlinginc.com/2340452/wwe-nxt-december-8-2026-hated-loved-opinion-review": {
   "reason": "المراجعة رفضته: أداة إسبانية إنجليزي (Los/La/El) ملزوقة في اسم عربي («Los بيروس ديل مال») — اكتب الاسم كله بالعربي («لوس بيروس ديل مال») أو كله إنجليزي، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، نفس العنوان منشور قبل كده — الخبر مكرر",
   "retry": true,
@@ -24,26 +134,6 @@
   "retry": true,
   "at": "2026-12-09T07:56:40.684Z"
  },
- "https://www.fightful.com/wrestling/effys-big-gay-brunch-12-added-to-gcw-the-collective": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:56:40.412Z"
- },
- "https://www.fightful.com/wrestling/dorian-van-dux-returns-on-12-8-wwe-nxt-announces-hes-medically-cleared": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:56:40.245Z"
- },
- "https://www.fightful.com/wrestling/hangman-adam-page-vs-ricochet-continental-classic-match-added-to-aew-dynamite-winter-is-coming": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:56:40.078Z"
- },
- "https://www.fightful.com/wrestling/aew-to-honor-jim-ross-on-12-16-aew-dynamite-sting-mick-foley-to-appear": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:56:39.892Z"
- },
  "https://www.fightful.com/wrestling/dustin-rhodes-daughter-dakota-runnels-issues-statement-about-her-sons-death": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -68,36 +158,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T07:56:36.275Z"
- },
- "https://www.fightful.com/wrestling/kc-navarro-says-he-was-nervous-before-winning-ultimate-x-not-a-heights-guy": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:56:36.060Z"
- },
- "https://www.fightful.com/wrestling/scott-damore-recalls-dixie-carter-not-giving-blessing-for-glow-relaunch-on-spiketv": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:56:35.429Z"
- },
- "https://www.fightful.com/wrestling/mjf-doesnt-think-aew-putting-revolution-against-wwe-wrestlemania-43-is-a-spiteful-move-its-for-the-fans": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-09T07:56:35.201Z"
- },
- "https://www.fightful.com/wrestling/torrie-wilson-explains-why-it-was-difficult-to-say-no-to-wwe-creative-in-her-era": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-09T07:56:35.112Z"
- },
- "https://www.fightful.com/wrestling/al-snow-announces-wwe-legends-deal": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-09T07:56:35.024Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-viewership-12-1-drops-demo-rating-increases": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:56:34.927Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
