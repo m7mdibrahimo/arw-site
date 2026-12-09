@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T01:28:55.974Z"
+ },
  "https://www.fightful.com/wrestling/aew-to-honor-jim-ross-on-12-16-aew-dynamite-sting-mick-foley-to-appear": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -133,11 +138,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T01:20:00.359Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T01:16:44.397Z"
  },
  "https://www.fightful.com/wrestling/mybookie-betting-odds-for-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
