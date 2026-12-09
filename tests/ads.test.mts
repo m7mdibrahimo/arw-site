@@ -125,14 +125,14 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
   assert.match(lockJs, /\/premium\//, 'the lock offers the membership');
   assert.match(lockJs, /setInterval\(function\(\)\{if\(on&&!ok\(\)\)lock\(\);\},1000\)/, 'hidden or removed, it comes back');
   // what it does on a visitor's page: a blocked address locks; an address that only times out never does
-  const run = (path: string, ua: string, blocked: boolean, baitHidden: boolean) => new Promise<boolean>((resolve) => {
+  const run = (path: string, ua: string, blocked: boolean | 'network-only', baitHidden: boolean) => new Promise<boolean>((resolve) => {
     let locked = false;
     const docEl = { classList: { add: (c: string) => { if (c === 'arw-blk') locked = true; }, contains: () => locked }, appendChild() {} };
     const mk = () => ({ style: {}, setAttribute() {}, className: '', isConnected: true, offsetHeight: baitHidden ? 0 : 24, offsetParent: baitHidden ? null : {}, parentNode: { removeChild() {} }, querySelector: () => ({}), getBoundingClientRect: () => ({ width: 2000, height: 2000 }) });
     const ctx: any = {
       document: { readyState: 'complete', addEventListener() {}, documentElement: docEl, head: { appendChild() {} }, body: { appendChild() {} }, createElement: mk },
       navigator: { userAgent: ua, onLine: true }, location: { pathname: path },
-      fetch: () => (blocked ? Promise.reject(new TypeError('blocked')) : Promise.resolve({})),
+      fetch: (u: string) => (blocked === true || (blocked === 'network-only' && !u.startsWith(ads.frame)) ? Promise.reject(new TypeError('blocked')) : Promise.resolve({})),
       getComputedStyle: () => ({ display: 'block', visibility: 'visible', opacity: '1' }),
       setTimeout: (f: Function, ms: number) => { setImmediate(f as any); return 1; }, clearTimeout() {}, setInterval: () => 1, Promise, Math, Number,
     };
@@ -144,12 +144,14 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
   return Promise.all([
     run('/news/x/', chrome, true, false), run('/news/x/', chrome, false, true), run('/news/x/', chrome, false, false),
     run('/premium/', chrome, true, true), run('/news/x/', 'Mozilla/5.0 (compatible; Googlebot/2.1)', true, true),
-  ]).then(([netBlocked, baitHidden, clean, premiumPage, googlebot]) => {
+    run('/news/x/', 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) Safari/604.1', 'network-only', false),
+  ]).then(([netBlocked, baitHidden, clean, premiumPage, googlebot, phoneFilter]) => {
     assert.equal(netBlocked, true, 'the ad addresses blocked: locked');
     assert.equal(baitHidden, true, 'the bait hidden: locked');
     assert.equal(clean, false, 'no blocker: nothing');
     assert.equal(premiumPage, false, 'the membership page stays open');
     assert.equal(googlebot, false, 'search engines read the page');
+    assert.equal(phoneFilter, false, 'only the network\'s address out of reach (a carrier, a private DNS) and no blocker: nothing');
   });
 });
 
