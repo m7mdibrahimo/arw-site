@@ -139,11 +139,6 @@
   "retry": true,
   "at": "2026-12-09T01:40:27.188Z"
  },
- "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T01:28:55.974Z"
- },
  "https://www.fightful.com/wrestling/mybookie-betting-odds-for-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
