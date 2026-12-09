@@ -1,6 +1,7 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+  {"wrong":"مؤتمر (?<bank>UBS|Morgan Stanley|Goldman Sachs|Deutsche Bank|Citi|Bank of America|BofA|JPMorgan|J\\.P\\. Morgan|Wells Fargo|Barclays)(?<rest>(?: [A-Za-z&]+){0,5}) الصحفي","right":"مؤتمر $<bank>$<rest>","regex":true,"note":"مؤتمر بنك استثماري (UBS conference) مش «مؤتمر صحفي» (خبر مارك شابيرو 2026-12-09، INCIDENTS #1589)"},
   {"wrong":"مذيع الحلبة المخضرم جيم روس","right":"المعلق المخضرم جيم روس","note":"جيم روس معلق (commentator/announcer) مش مذيع حلبة (جولة 2026-12-09، INCIDENTS #1586)"},
   {"wrong":"مذيع الحلبة جيم روس","right":"المعلق جيم روس","note":"جيم روس معلق مش مذيع حلبة (جولة 2026-12-09، INCIDENTS #1586)"},
   {"wrong":"الموهبة السعودي","right":"الموهبة السعودية","note":"«الموهبة» مؤنثة والصفة تتبعها (جولة 2026-12-09، INCIDENTS #1586)"},
