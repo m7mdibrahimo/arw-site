@@ -87,7 +87,7 @@
     if (f && hh > 0 && hh < 1500) f.style.height = hh + 'px';
   });
 
-  // the pop: the visitor's first click opens the network's link in a new tab, then not again for C.pop.minutes —
+  // the pop: a click opens the network's link in a new tab, then not again for C.pop.minutes (0: every click) —
   // never from a form field, an ad, or a download link (that one goes through the waiting page, which has its own)
   var mem = {};
   function popNow(key, minutes) {
@@ -108,7 +108,7 @@
     document.addEventListener('click', function (e) {
       var t = e.target;
       if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.arw-go,.dl-site-card,a[href^="/premium"],a[href^="/account"],' + PLAYER)) return;
-      popNow('arw-pop', Number(P.minutes) || 15);
+      popNow('arw-pop', P.minutes != null ? Number(P.minutes) || 0 : 15);
     }, true);
   }
 
@@ -149,7 +149,7 @@
     document.addEventListener('click', function (e) {
       var t = e.target && e.target.closest && e.target.closest(PLAYER);
       if (!t || !e.isTrusted) return;
-      popNow('arw-pop-p', Number(Q.pop) || 3);
+      popNow('arw-pop-p', Q.pop != null ? Number(Q.pop) || 0 : 3);
       if (shown || Q.preroll === false) return;
       shown = true;
       e.preventDefault(); e.stopImmediatePropagation();
