@@ -6294,15 +6294,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 01.12.2026 مترجم",
-    "lastAttempt": 1796800215992,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796801035730,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261203213644-cmll-domingo-familiar-29-11-2026": {
     "publishedAt": 1796327714444,
