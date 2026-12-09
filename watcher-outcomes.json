@@ -109,11 +109,6 @@
   "retry": true,
   "at": "2026-12-09T19:16:54.795Z"
  },
- "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T18:57:25.925Z"
- },
  "https://www.ringsidenews.com/kayla-braxton-using-copyright-claims-wipe-content-google-search-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
