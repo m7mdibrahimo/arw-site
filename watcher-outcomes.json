@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-claims-wwe-got-her-trouble-defending-herself-against-nonstop-death-threats": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T02:11:08.613Z"
+ },
  "https://www.fightful.com/wrestling/effys-big-gay-brunch-12-added-to-gcw-the-collective": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -138,11 +143,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T02:08:07.532Z"
- },
- "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T01:59:37.839Z"
  },
  "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1998,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-03T19:10:57.579Z"
- },
- "https://www.wrestlinginc.com/2335167/joey-janela-announces-11th-edition-eponymous-gcw-spring-break": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
-  "retry": true,
-  "at": "2026-12-03T18:44:01.720Z"
  }
 }
