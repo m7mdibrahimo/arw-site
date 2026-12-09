@@ -42,7 +42,7 @@
     last.parentNode.insertBefore(spot(body.length > 1 ? 'inline' : 'native'), last.nextSibling);
   }
 
-  // a story's own page: more spots inside its text — after every third paragraph, always between whole blocks (never
+  // a story's own page: more spots inside its text — after the second paragraph, then every third, always between whole blocks (never
   // inside a quote, an embed or a list), and one more after the related stories at the end (owner 2026-12-09: «لو عايز
   // تزود بنرات زود عادي … وصناديق عادي»)
   function story() {
@@ -51,7 +51,7 @@
     pb.setAttribute('data-arw-more', '1');
     var kids = [].filter.call(pb.children, function (e) { return /^(P|H2|H3|H4|UL|OL|BLOCKQUOTE|FIGURE|DIV|TABLE|IMG)$/.test(e.tagName) && e.offsetHeight > 0 && !/arw-ad/.test(e.className || ''); });
     var names = ['strip', 'native', 'inline'], k = 0;
-    for (var i = 3; i < kids.length - 1; i += 3) {
+    for (var i = 2; i < kids.length; i += 3) { // the site's stories are short: the first after the second paragraph
       var prev = kids[i - 1];
       if (/^H[234]$/.test(prev.tagName)) continue; // never right under a heading
       kids[i].parentNode.insertBefore(spot(names[k++ % 3]), kids[i]);
