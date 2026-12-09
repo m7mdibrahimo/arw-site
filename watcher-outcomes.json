@@ -124,11 +124,6 @@
   "retry": true,
   "at": "2026-12-09T00:04:37.536Z"
  },
- "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T23:59:31.959Z"
- },
  "https://www.ringsidenews.com/wwe-raw-ranks-9-netflix-us-top-10-november-30-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
