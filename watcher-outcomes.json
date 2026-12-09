@@ -144,6 +144,11 @@
   "retry": true,
   "at": "2026-12-09T01:59:37.839Z"
  },
+ "https://www.wrestlinginc.com/2340354/wwe-nxt-december-8-2026-results": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-09T01:59:37.839Z"
+ },
  "https://www.fightful.com/wrestling/matt-jackson-alex-shelley-said-he-thinks-that-weve-wrestled-100-times-i-dont-know-if-thats-true-but-its-been-a-lot": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
