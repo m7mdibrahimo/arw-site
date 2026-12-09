@@ -12405,3 +12405,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 اللي حصل: خبر سنوب دوغ بدأ بـ«هل سيشارك سنوب دوغ في عرض AEW Revolution?» بعلامة «?» بدل «؟».
 السبب: السؤال العربي خلص باسم إنجليزي فالبوت كمّل بعلامة السؤال الإنجليزي.
 الإصلاح: تصحيح ثابت في editorial/corrections.json يحوّل «?» لـ«؟» في آخر أي سؤال عربي يبدأ بأداة سؤال (أسماء البرامج زي What's Your Story? متتلمسش) + اختبار tests/arabic-question-mark.test.mts.
+
+## #1593 — 2026-12-09: «ضربته» بدل «تغلبت عليه»، و«WWE Raw Adfree» في عنوان صفحات البث
+اللي حصل: خبر هانغمان بيدج وموكسلي ترجم «I've beaten him plenty of times» لـ«ضربته مرات عديدة»، وعنوان ووصف صفحات البث المباشر في جوجل كانوا «WWE Raw Adfree Live» و«WWE Smackdown Adfree» و«WWE NxT».
+السبب: Gemini فهم «beat» على إنها ضرب، وصفحة البث بتاخد اسم العرض الإنجليزي زي ما مصدر البث كاتبه.
+الإصلاح: الخبر اتصلح + تصحيح في corrections.json وسطر في style-guide واختبار corrections-1593؛ وliveHeadName في lib/show-seo.cjs بتنضف الاسم في الـhead بس (العنوان، الوصف، البيانات المنظمة) مع اختبار live-head-name-1593.

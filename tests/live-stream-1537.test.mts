@@ -286,7 +286,8 @@ test('the name: «عرض داينامايت» with its English name everywhere, 
   const js = fs.readFileSync('assets/live.js', 'utf8'), strip = fs.readFileSync('assets/live-strip.js', 'utf8'), lay = fs.readFileSync('_includes/live-layout.njk', 'utf8');
   assert.match(js, /function nm\(s\)/); assert.match(js, /' Live' \+ \(s\.ed \? ' · ' \+ esc\(s\.ed\) : ''\) \+ '<\/span>'/); assert.match(js, /' لعرض ' \+ esc\(bare\(s\.t\)\)/);
   assert.match(strip, /'بث مباشر ' \+ nm\(show\)/);
-  assert.match(lay, /"بث مباشر " \+ lvName \+ " — " \+ lvTitleDay \+ " \| " \+ program_en \+ " Live"/);
+  assert.match(lay, /"بث مباشر " \+ lvName \+ " — " \+ lvTitleDay \+ " \| " \+ lvEn \+ " Live"/);
+  assert.match(lay, /set lvEn = program_en \| liveHeadName/); // the source's «WWE Raw Adfree» never reaches the head (INCIDENTS #1593)
   // the heading on the page carries the date too (owner 2026-11-26: «في العنوان العربي يكون في تاريخ العرض»)
   assert.match(js, /function nmDate\(s\)/); assert.match(js, />بث مباشر ' \+ esc\(nmDate\(s\)\)/); assert.match(js, /<h3>' \+ esc\(nmDate\(s\)\) \+ '<\/h3>/);
   assert.match(lay, /lvDay\.slice\(0, -5\) if lvName\.endsWith\(" " \+ lvYear\) else lvDay/);

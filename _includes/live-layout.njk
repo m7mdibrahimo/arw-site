@@ -290,8 +290,10 @@
   {#- a monthly show's name already says its year («سيرفايفر سيريس 2026»): the date beside it says only day and month -#}
   {%- set lvYear = lvDay.slice(-4) -%}
   {%- set lvTitleDay = lvDay.slice(0, -5) if lvName.endsWith(" " + lvYear) else lvDay -%}
-  {%- set lvTitle = "بث مباشر " + lvName + " — " + lvTitleDay + " | " + program_en + " Live" -%}
-  {%- set lvDesc = "بث مباشر " + lvName + " (" + program_en + " Live) بتاريخ " + lvDay + ": شاهد العرض مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى لحظة البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
+  {#- the program's own English name, never the stream source's «WWE Raw Adfree» (INCIDENTS #1593) — head only -#}
+  {%- set lvEn = program_en | liveHeadName -%}
+  {%- set lvTitle = "بث مباشر " + lvName + " — " + lvTitleDay + " | " + lvEn + " Live" -%}
+  {%- set lvDesc = "بث مباشر " + lvName + " (" + lvEn + " Live) بتاريخ " + lvDay + ": شاهد العرض مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى لحظة البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
 {%- elif liveProg -%}
   {%- set lvTitle = "بث مباشر عرض " + liveProg.ar + " اليوم | " + liveProg.en + " Live" -%}
   {%- set lvDesc = "بث مباشر عرض " + liveProg.ar + " (" + liveProg.en + " Live)" + ((" " + liveProg.when) if liveProg.when else "") + ": شاهد كل حلقة مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
@@ -324,7 +326,7 @@
 {#- No VideoObject here: a live page has no fixed video address until the servers go up during the show, and Google
     wants contentUrl or embedUrl on every VideoObject («يجب تحديد contentUrl أو embedUrl», Search Console 2026-11-26,
     INCIDENTS #1557). The page is the event and its live broadcast. Head only. -#}
-{"@type":"SportsEvent","@id":{{ (lvUrl + "#event") | jsonify | safe }},"name":{{ lvTitle | jsonify | safe }},"alternateName":[{{ lvName | jsonify | safe }},{{ program_en | jsonify | safe }}],"description":{{ lvDesc | jsonify | safe }},"url":{{ lvUrl | jsonify | safe }},"startDate":{{ start | jsonify | safe }},"endDate":{{ end | jsonify | safe }},"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","location":{"@type":"VirtualLocation","url":{{ lvUrl | jsonify | safe }}},"image":[{{ lvImg | jsonify | safe }}],"inLanguage":"ar","isAccessibleForFree":true,"organizer":{"@type":"Organization","name":{{ federation | jsonify | safe }}}},
+{"@type":"SportsEvent","@id":{{ (lvUrl + "#event") | jsonify | safe }},"name":{{ lvTitle | jsonify | safe }},"alternateName":[{{ lvName | jsonify | safe }},{{ lvEn | jsonify | safe }}],"description":{{ lvDesc | jsonify | safe }},"url":{{ lvUrl | jsonify | safe }},"startDate":{{ start | jsonify | safe }},"endDate":{{ end | jsonify | safe }},"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","location":{"@type":"VirtualLocation","url":{{ lvUrl | jsonify | safe }}},"image":[{{ lvImg | jsonify | safe }}],"inLanguage":"ar","isAccessibleForFree":true,"organizer":{"@type":"Organization","name":{{ federation | jsonify | safe }}}},
 {"@type":"BroadcastEvent","isLiveBroadcast":true,"@id":{{ (lvUrl + "#live") | jsonify | safe }},"name":{{ lvTitle | jsonify | safe }},"broadcastOfEvent":{"@id":{{ (lvUrl + "#event") | jsonify | safe }}},"startDate":{{ start | jsonify | safe }},"endDate":{{ end | jsonify | safe }},"inLanguage":"ar","location":{"@type":"VirtualLocation","url":{{ lvUrl | jsonify | safe }}},"publishedOn":{"@type":"BroadcastService","name":"عرب راسلنج","url":"https://arab-wrestling.com/"}},
 {"@type":"WebPage","@id":{{ lvUrl | jsonify | safe }},"url":{{ lvUrl | jsonify | safe }},"name":{{ lvTitle | jsonify | safe }},"inLanguage":"ar","mainEntity":{"@id":{{ (lvUrl + "#event") | jsonify | safe }}},"publisher":{"@type":"Organization","name":"عرب راسلنج","url":"https://arab-wrestling.com/","logo":{"@type":"ImageObject","url":"https://arab-wrestling.com/assets/logo.png"}}}
 {%- else %},

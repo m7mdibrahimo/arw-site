@@ -1936,6 +1936,7 @@ module.exports = function(eleventyConfig) {
   // program's names overlap («داينامايت», «AEW Dynamite» twice) and the repeats used the slots of the episode's own
   // dated names (INCIDENTS #940)
   // «WWE Smackdown» (the studio's casing) → «WWE SmackDown» in the head's structured data (INCIDENTS #1187). Head only.
+  eleventyConfig.addFilter("liveHeadName", (x) => require("./lib/show-seo.cjs").liveHeadName(x));
   eleventyConfig.addFilter("officialCase", (x) => require("./lib/show-seo.cjs").officialCase(x == null ? "" : x));
   eleventyConfig.addNunjucksGlobal("headTags", function(tags) {
     return require("./lib/show-seo.cjs").headTags(tags);
