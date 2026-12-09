@@ -71,12 +71,11 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   assert.equal(ads.slots.strip.desktop.w, 468); assert.equal(ads.slots.top.tablet.w, 468);
   assert.deepEqual([ads.rails.tall.h, ads.rails.short.h], [600, 300]);
   for (const u of [ads.rails.tall, ads.rails.short, ads.slots.strip.desktop]) assert.match(u.k, /^[a-f0-9]{32}$/);
-  assert.match(ads.pop.url, /^https:\/\//); assert.ok(ads.pop.minutes >= 0); // 0: every click (owner 2026-12-09: «عايزه تظهر علطول»)
-  { const sxjs = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8'); assert.ok(sxjs.includes("P.minutes != null ? Number(P.minutes) || 0 : 15"), '0 is every click, not the old default'); }
+  assert.match(ads.pop.url, /^https:\/\//); assert.ok(ads.pop.every >= 1 && ads.pop.every <= 5 && ads.pop.seconds <= 60);
   assert.match(ads.social, /^[a-f0-9]{32}$/);
   assert.equal(ads.go, '/go/');
   // the players: a pop on play, and every play or server waits behind an ad it can always get past (owner 2026-12-09)
-  assert.ok(ads.player.pop >= 0 && ads.player.wait >= 3 && ads.player.wait <= 10);
+  assert.ok(ads.player.wait >= 3 && ads.player.wait <= 10);
   assert.match(sx, /if \(!t \|\| !e\.isTrusted\) return;/, 'the play it starts afterwards isn\'t stopped again');
   assert.match(sx, /target\.click\(\)/);
   assert.match(sx, /if \(gate \|\| Q\.preroll === false\) return;/, 'every server, one box at a time');
@@ -107,35 +106,31 @@ function goPage(hash: string) {
 }
 const enc = (u: string) => Buffer.from(u, 'binary').toString('base64').split('').reverse().join('');
 
-test('the pop: one clock for every pop, a longer wait the more a visitor has had today (owner 2026-12-09: «بذكاء»)', () => {
+test('the pop: the first click of a visit, then every third click and every server, never two within 30 seconds (owner 2026-12-09)', () => {
   const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
-  const src = sx.slice(sx.indexOf('  var mem = {};'), sx.indexOf('  var PLAYER ='));
-  const store: Record<string, string> = {};
+  const src = sx.slice(sx.indexOf('  var mem = null;'), sx.indexOf('  var PLAYER ='));
+  const store: Record<string, string> = {}, sess: Record<string, string> = {};
   let now = Date.parse('2026-12-10T18:00:00');
-  const opened: string[] = [];
-  const RealDate = Date;
-  const FakeDate: any = function (x?: any) { return new RealDate(x ?? now); };
-  FakeDate.now = () => now;
-  const popNow = new Function('C', 'window', 'localStorage', 'Date', src + 'return popNow;')(
-    { pop: { url: 'https://ad.example/x' } }, { open: (u: string) => opened.push(u) },
-    { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; } }, FakeDate);
-  const min = 6e4;
-  assert.equal(popNow('arw-pop', 2), true, 'the first click');
-  now += 1 * min; assert.equal(popNow('arw-pop-p', 1), true, 'a server a minute later');
-  now += 30e3; assert.equal(popNow('arw-pop', 2), false, 'one clock: not seconds after the server\'s');
-  now += 2 * min; assert.equal(popNow('arw-pop', 2), true, 'the third');
-  now += 2 * min; assert.equal(popNow('arw-pop', 2), false, 'after three, twice the wait');
-  now += 2 * min; assert.equal(popNow('arw-pop', 2), true);
-  now += 4 * min; assert.equal(popNow('arw-pop', 2), true);
-  now += 4 * min; assert.equal(popNow('arw-pop', 2), true, 'the sixth');
-  now += 4 * min; assert.equal(popNow('arw-pop', 2), false, 'after six, four times');
-  now += 4 * min; assert.equal(popNow('arw-pop', 2), true);
-  now += 8 * min; assert.equal(popNow('arw-pop', 2), true, 'never more than four times');
-  now = Date.parse('2026-12-11T18:00:00'); assert.equal(popNow('arw-pop', 2), true);
-  now += 2 * min; assert.equal(popNow('arw-pop', 2), true, 'a new day starts over');
-  assert.equal(opened.length, 10);
-  // never from a close button or the box before the show
-  assert.ok(sx.includes('.arw-pr,') && sx.includes('[aria-label=\"إغلاق\"]'));
+  const opened: number[] = [];
+  const mk = (S: Record<string, string>) => ({ getItem: (k: string) => S[k] ?? null, setItem: (k: string, v: string) => { S[k] = v; } });
+  const load = () => new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', src + 'return popNow;')(
+    { pop: { url: 'https://ad.example/x', every: 3, seconds: 30 } }, { open: () => opened.push(now) }, mk(store), mk(sess), { now: () => now });
+  let popNow = load();
+  const click = (server = false) => { now += 15e3; return popNow(server); };
+  assert.equal(click(), true, 'the very first click');
+  assert.deepEqual([click(), click(), click()], [false, false, true], 'then every third');
+  assert.equal(click(true), false, 'a server right after one waits out the 30 seconds');
+  now += 30e3; assert.equal(click(true), true, 'a server after that: always');
+  assert.deepEqual([click(), click(), click()], [false, false, true]);
+  // the next page of the same visit keeps counting
+  popNow = load();
+  assert.deepEqual([click(), click(), click()], [false, false, true], 'the count runs across pages');
+  // a new visit (a new tab, sessionStorage empty): its first click opens one again
+  for (const k of Object.keys(sess)) delete sess[k];
+  popNow = load(); now += 60e3;
+  assert.equal(click(), true, 'a new visit starts with one');
+  assert.equal(opened.length, 6);
+  assert.ok(sx.includes('.arw-pr,') && sx.includes('[aria-label=\"إغلاق\"]'), 'never from a close button or the box before the show');
 });
 
 test('the winter snow: on every page in its season, light, never taking a tap (owner 2026-12-09)', () => {

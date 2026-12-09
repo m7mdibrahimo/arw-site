@@ -87,26 +87,28 @@
     if (f && hh > 0 && hh < 1500) f.style.height = hh + 'px';
   });
 
-  // the pop, everywhere but measured (owner 2026-12-09: «عايز الاعلانات المنبثقة علي الموقع كله في اي مكان بس مش
-  // عايزها بشكل اوفر … عشان الزائر ميهربش اتعامل معاها بذكاء»): a click opens the network's link in a new tab, then
-  // not again for `minutes` — one clock for every pop, so a server's pop and a page's pop never come seconds apart —
-  // and the more a visitor has had today, the longer the wait: ×1 for the first three, ×2 for the next three, ×4 after,
-  // so a newcomer brings the money and a regular who stays all evening isn't driven off. A new day starts over.
-  // Never from a form field, an ad (the box before the show included), a close button, or a download link (that one
-  // goes through the waiting page, which has its own).
-  var mem = {};
-  function popNow(key, minutes) {
+  // the pop, everywhere, counted in clicks (owner 2026-12-09: «عايز الاعلانات المنبثقة علي الموقع كله في اي مكان بس
+  // مش عايزها بشكل اوفر … اتعامل معاها بذكاء», then «ضغط في مكان عشوائي مفتحش اي اعلان … ظهر مرة واحدة وبس»: a wait
+  // in minutes felt like none at all). The first click of a visit opens the network's link in a new tab, then every
+  // C.pop.every-th click after it, and every press of a server — never two within C.pop.seconds of each other. One
+  // count for the whole site, kept across its pages. Never from a form field, an ad (the box before the show included),
+  // a close button, or a download link (that one goes through the waiting page, which has its own).
+  var mem = null;
+  function popNow(server) {
     var P = C.pop;
     if (!P || !/^https:\/\//.test(P.url || '')) return false;
-    var now = Date.now(), day = new Date(now).toDateString(), st = { d: day, n: 0, t: 0 };
-    try { var o = JSON.parse(localStorage.getItem('arw-pop-st') || 'null'); if (o) { st.t = Number(o.t) || 0; if (o.d === day) st.n = Number(o.n) || 0; } } catch (x) {}
-    st.t = Math.max(st.t, mem.t || 0); st.n = Math.max(st.n, mem.d === day ? mem.n || 0 : 0);
-    var gap = minutes * Math.min(4, Math.pow(2, Math.floor(st.n / 3)));
-    if (now - st.t < gap * 6e4) return false;
-    st.n++; st.t = now; mem = { t: now, n: st.n, d: day };
+    var now = Date.now(), every = Math.max(1, Number(P.every) || 3), gap = Math.max(0, Number(P.seconds) || 0) * 1e3;
+    var st = mem || { t: 0, c: 0 };
+    try { var o = JSON.parse(localStorage.getItem('arw-pop-st') || 'null'); if (o && o.c != null) st = { t: Math.max(Number(o.t) || 0, st.t), c: Math.max(Number(o.c) || 0, st.c) }; } catch (x) {}
+    var fresh;
+    try { fresh = !sessionStorage.getItem('arw-pop-v'); } catch (x) { fresh = !mem; }
+    st.c++;
+    var due = (server || fresh || st.c >= every) && now - st.t >= gap;
+    if (due) { st.t = now; st.c = 0; try { sessionStorage.setItem('arw-pop-v', '1'); } catch (x) {} }
+    mem = st;
     try { localStorage.setItem('arw-pop-st', JSON.stringify(st)); } catch (x) {}
-    window.open(P.url, '_blank', 'noopener');
-    return true;
+    if (due) window.open(P.url, '_blank', 'noopener');
+    return due;
   }
   var PLAYER = '#wdPoster,#lvPoster,.srv-row:not(.is-locked):not(.is-prem),.lv-srv[data-play]';
   function pop() {
@@ -115,12 +117,12 @@
     document.addEventListener('click', function (e) {
       var t = e.target;
       if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.arw-rail,.arw-pr,.arw-go,.dl-site-card,a[href^="/premium"],a[href^="/account"],.arw-inv-x,.arw-inv-later,[aria-label="إغلاق"],[aria-label="Close"],' + PLAYER)) return;
-      popNow('arw-pop', P.minutes != null ? Number(P.minutes) || 0 : 15);
+      popNow(false);
     }, true);
   }
 
   // the players (owner 2026-12-09: «حتي في المشغلات نفسها اعلانات بوب اب»): pressing play or a server opens the pop
-  // (its own count, every C.player.pop minutes), and every play or server shows an ad first (owner 2026-12-09: «لما يضغط
+  // (every press, unless one came in the last C.pop.seconds), and every play or server shows an ad first (owner 2026-12-09: «لما يضغط
   // الزائر علي اي سيرفر مشاهدة مش بس اول واحدة يظهر نفس ال بيظهر في السيرفر الاول») — a box in front of the page with a
   // banner and a few seconds' count, then «شاهد العرض الآن», whose press starts the very play that was asked (that press
   // is the page's own click, not the visitor's, so it never opens the box again)
@@ -158,7 +160,7 @@
     document.addEventListener('click', function (e) {
       var t = e.target && e.target.closest && e.target.closest(PLAYER);
       if (!t || !e.isTrusted) return;
-      popNow('arw-pop-p', Q.pop != null ? Number(Q.pop) || 0 : 3);
+      popNow(true);
       if (gate || Q.preroll === false) return;
       e.preventDefault(); e.stopImmediatePropagation();
       preroll(t);
