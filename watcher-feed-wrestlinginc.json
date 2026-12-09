@@ -1,5 +1,15 @@
 [
   {
+    "id": 3459696181,
+    "link": "https://www.wrestlinginc.com/2340482/aew-collision-viewership-ratings-report-november-26-2026/",
+    "date": "Wed, 09 Dec 2026 16:00:00 +0000",
+    "date_gmt": "2026-12-09T16:00:00.000Z",
+    "title": {
+      "rendered": "AEW Collision Viewership & Ratings Report, 11/26/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-collision-viewership-ratings-report-11262026/l-intro-1796802813.jpg"
+  },
+  {
     "id": 3362845071,
     "link": "https://www.wrestlinginc.com/2340466/tko-president-mark-shapiro-wwe-partnership-disney/",
     "date": "Wed, 09 Dec 2026 15:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Jeff Jarrett Says WWE Presentation Undermines Talent Of Seth Rollins"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/jeff-jarrett-says-wwe-presentation-undermines-talent-of-seth-rollins/l-intro-1796752282.jpg"
-  },
-  {
-    "id": 1204194426,
-    "link": "https://www.wrestlinginc.com/2339472/bully-ray-theory-the-rock-aligned-946-wwe-royce-keys/",
-    "date": "Tue, 08 Dec 2026 16:48:05 +0000",
-    "date_gmt": "2026-12-08T16:48:05.000Z",
-    "title": {
-      "rendered": "Bully Ray Presents Speculative Theory That The Rock Could Be Aligned With 946 In WWE"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/bully-ray-presents-speculative-theory-that-the-rock-could-be-aligned-with-946-in-wwe/l-intro-1796748382.jpg"
   }
 ]
