@@ -1,5 +1,25 @@
 [
   {
+    "id": 2159946512,
+    "link": "https://www.wrestlinginc.com/2341005/wwe-bronson-reed-jermaine-haley-pays-tribute-australian-live-event/",
+    "date": "Wed, 09 Dec 2026 17:00:52 +0000",
+    "date_gmt": "2026-12-09T17:00:52.000Z",
+    "title": {
+      "rendered": "WWE Pays Tribute To Bronson Reed At Australian Live Event"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-pays-tribute-to-bronson-reed-at-australian-live-event/l-intro-1796835522.jpg"
+  },
+  {
+    "id": 2093208383,
+    "link": "https://www.wrestlinginc.com/2340538/tko-president-mark-shapiro-wwe-growth-strategy-trick-williams-oba-femi/",
+    "date": "Wed, 09 Dec 2026 17:00:00 +0000",
+    "date_gmt": "2026-12-09T17:00:00.000Z",
+    "title": {
+      "rendered": "TKO President Mark Shapiro Details WWE's Growth Strategy, Shouts Out Specific Talent"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tko-president-mark-shapiro-details-wwes-growth-strategy-shouts-out-specific-talent/l-intro-1796812656.jpg"
+  },
+  {
     "id": 1767454532,
     "link": "https://www.wrestlinginc.com/2340512/tony-khan-jon-moxley-dmx-aew-full-gear-2026-party-up-anarchy-arena/",
     "date": "Wed, 09 Dec 2026 16:30:00 +0000",
@@ -178,25 +198,5 @@
       "rendered": "AEW's Tony Khan Comments On Will Ospreay's Recovery Timeline"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-tony-khan-comments-on-will-ospreays-recovery-timeline/l-intro-1796755878.jpg"
-  },
-  {
-    "id": 3787528150,
-    "link": "https://www.wrestlinginc.com/2339701/wwe-survivor-series-wargames-2026-pat-mcafee-considered-surprise-appearance/",
-    "date": "Tue, 08 Dec 2026 18:12:27 +0000",
-    "date_gmt": "2026-12-08T18:12:27.000Z",
-    "title": {
-      "rendered": "Report: WWE Considered Surprise Pat McAfee Appearance At Survivor Series WarGames"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/report-wwe-considered-surprise-pat-mcafee-appearance-at-survivor-series-wargames/l-intro-1796753254.jpg"
-  },
-  {
-    "id": 1144287804,
-    "link": "https://www.wrestlinginc.com/2339683/www-worlds-collide-doomsday-disney-plus-espn-avengers/",
-    "date": "Tue, 08 Dec 2026 18:04:44 +0000",
-    "date_gmt": "2026-12-08T18:04:44.000Z",
-    "title": {
-      "rendered": "WWE Worlds Collide Doomsday To Reportedly Land On Disney+ After Streaming Live On ESPN"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-worlds-collide-doomsday-to-reportedly-land-on-disney-after-streaming-live-on-espn/l-intro-1796752862.jpg"
   }
 ]
