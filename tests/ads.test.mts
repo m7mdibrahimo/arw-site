@@ -19,7 +19,7 @@ function run(member: any) {
   const el = () => ({ attrs: {} as any, setAttribute(k: string, v: string) { this.attrs[k] = v; } });
   const ctx: any = {
     localStorage: { getItem: (k: string) => store[k] ?? null },
-    document: { cookie: '', documentElement: { classList: { add: (c: string) => classes.add(c), contains: (c: string) => classes.has(c) } }, createElement: () => el(), head: { appendChild: (x: any) => added.push(x) } },
+    document: { cookie: '', documentElement: { classList: { add: (c: string) => classes.add(c), contains: (c: string) => classes.has(c) } }, createElement: () => el(), head: { appendChild: (x: any) => { if (!String(x.src || '').startsWith('/assets/snow.js')) added.push(x); } } }, // the winter snow is for everyone, not an ad
     Date,
   };
   ctx.window = ctx;
@@ -136,6 +136,16 @@ test('the pop: one clock for every pop, a longer wait the more a visitor has had
   assert.equal(opened.length, 10);
   // never from a close button or the box before the show
   assert.ok(sx.includes('.arw-pr,') && sx.includes('[aria-label=\"إغلاق\"]'));
+});
+
+test('the winter snow: on every page in its season, light, never taking a tap (owner 2026-12-09)', () => {
+  const snow = fs.readFileSync(path.join(__dirname, '../assets/snow.js'), 'utf8');
+  assert.match(snow, /pointer-events:none/);
+  assert.match(snow, /prefers-reduced-motion: reduce/);
+  assert.match(snow, /if \(!\(m === 11 \|\| \(m === 0 && d <= 20\)\)\) return;/);
+  assert.match(snow, /Math\.min\(42,/, 'a few dozen flakes at most');
+  const init = env.render('theme-init.njk', { ads: require('../_data/ads.js') });
+  assert.ok(init.includes("s.src='/assets/snow.js?v="));
 });
 
 test('the waiting page: the link shows only after the wait, and only a web address ever becomes the button (owner 2026-12-09)', () => {

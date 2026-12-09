@@ -52,6 +52,9 @@ if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',check);else ch
     bottom, the perks under the player, a card among the shows and a welcome box once a week — loaded only when
     window.arwShowAds() is true, so never for a member who has it, and never on the membership's own pages. -#}
 <script>if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|studio)(\/|$)/.test(location.pathname)){var y=document.createElement('script');y.async=true;y.src='/assets/invite.js?v=20261209b';document.head.appendChild(y);}</script>
+{#- Falling snow, 1 December – 20 January (assets/snow.js, owner 2026-12-09: «تاثير تلج متساقط … خفيف لطيف … علي الموقع
+    كله»): for everyone, the membership included — it is the season, not an ad. -#}
+<script>(function(){var t=new Date(),m=t.getMonth();if(m===11||(m===0&&t.getDate()<=20)){var s=document.createElement('script');s.async=true;s.src='/assets/snow.js?v=20261209a';document.head.appendChild(s);}})();</script>
 {# The header as it ends up, from the first paint (owner 2026-10-15: the old night-mode and saved-list buttons showed for a
    moment before the script moved them into the member's menu): they're hidden at once, the member's button has its place
    kept, and «العضوية المميزة» never shows to a member who already has it. #}
