@@ -33,12 +33,13 @@ module.exports = {
     native: { t: "n", k: "f94fa42d357de8273771731d9656f234" },
   },
   // the pop (owner 2026-12-09: «اعلانات بوب اب … فعل كله»): a click opens Adsterra's link in a new tab, then not again
-  // for `minutes` — 0, every click (owner 2026-12-09: «عايزه تظهر علطول … مش مرة كل 10 دقايق»). A plain link opened by assets/sx.js, not the network's pop-under script: that one
+  // for `minutes` (owner 2026-12-09: first «عايزه تظهر علطول», every click; then «خفف الاعلانات المنبثقة شوية لانها
+  // دلوقتي بقت اوفر ممكن تخلي الزائر يفر من الموقع»: every 5 minutes, a server's every 2). A plain link opened by assets/sx.js, not the network's pop-under script: that one
   // would run in the site's own pages (INCIDENTS #48). The real pop-under runs on the waiting page (ads-frame/public/go.html).
-  pop: { url: "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", minutes: 0 }, // 15 → 10 → 0 (every click)
+  pop: { url: "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", minutes: 5 }, // 15 → 10 → 0 → 5
   // the players (owner: «حتي في المشغلات نفسها اعلانات بوب اب»): play or a server opens the pop, at most every `pop`
   // minutes (0: every press), and every play or server shows an ad for `wait` seconds first (assets/sx.js)
-  player: { pop: 0, wait: 5, preroll: true },
+  player: { pop: 2, wait: 5, preroll: true },
   // the social bar (owner: «في حاجة اسمها سوشيال بار فعلها»), in a frame pinned to the screen's corner (ads-frame/public/s.html)
   social: "8291ecddee8e87591bb64ca43b1dfd7a",
   // the side banners on a wide screen, beside the page in its empty margins: 160×600 when the screen is tall enough,
