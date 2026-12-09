@@ -52,6 +52,10 @@ if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',check);else ch
     bottom, the perks under the player, a card among the shows and a welcome box once a week — loaded only when
     window.arwShowAds() is true, so never for a member who has it, and never on the membership's own pages. -#}
 <script>if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|studio)(\/|$)/.test(location.pathname)){var y=document.createElement('script');y.async=true;y.src='/assets/invite.js?v=20261209b';document.head.appendChild(y);}</script>
+{#- Amazon Egypt (assets/amazon.js, owner 2026-12-09: «امازون مصر … كل الأشكال»): a card among the shows, a row under the
+    player, a line at the end of a story and «المتجر» in the menu — the same rule as the ads, and Egypt only (the script
+    asks the worker). Never on the store page itself, which has its own shelves. -#}
+<script>if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|studio|store)(\/|$)/.test(location.pathname)){var z=document.createElement('script');z.async=true;z.src='/assets/amazon.js?v=20261209a';document.head.appendChild(z);}</script>
 {# The header as it ends up, from the first paint (owner 2026-10-15: the old night-mode and saved-list buttons showed for a
    moment before the script moved them into the member's menu): they're hidden at once, the member's button has its place
    kept, and «العضوية المميزة» never shows to a member who already has it. #}
