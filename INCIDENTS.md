@@ -12350,3 +12350,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 - **Owner:** «اعمل إيزويك», after being told it puts an ad network's own script in the site's pages, the thing #48 kept out.
 - **What:** `_data/ads.js` `scripts` holds Ezoic's privacy scripts (in order, `async:false`), its header script and analytics; theme-init loads them only when `window.arwShowAds()` is true, so never for «العضوية المميزة», and sets `window.ezstandalone.cmd` first. The build adds Ezoic's ads.txt manager list under the site's own ads.txt lines (eleventy.config.js), keeping the own lines when the list can't be had.
 - **Watch:** #48's betting redirect came from an in-page network. If any page starts sending visitors elsewhere, empty `ads.scripts` first. Ad placements come after Ezoic approves the site (Incubator).
+
+## #1582 — 2026-12-09: «كاتلر» و«أوزيريس جريفين» في أخبار NXT
+اللي حصل: خبر دارك ستيت كتب «كتلر جيمس» وبعدها «لكاتلر»، وخبرين قدام كتبوا «أوزيريس جريفين» بدل «أوسيريس».
+السبب: الاسم لما بيتذكر لوحده مش في القاموس، وOsiris Griffin مكانش في القاموس خالص.
+الإصلاح: تصحيحين في editorial/corrections.json + Osiris Griffin في scripts/wrestler-names.json + اختبار tests/darkstate-names-1582.test.mts، واتصلحت التلات أخبار.
