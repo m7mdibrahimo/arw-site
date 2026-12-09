@@ -26,7 +26,9 @@ module.exports = {
   // puts the frames in, never for «العضوية المميزة». A spot: t "b" banner (w×h) or "n" native; mobile under 760px wide.
   frame: "https://ads.arab-wrestling.com",
   slots: {
-    top: { desktop: { t: "b", k: "0836abe965fa39f9315540184f58b5a8", w: 728, h: 90 }, mobile: { t: "b", k: "dda1cc4188deb500aa99df5341c8d852", w: 320, h: 50 } },
+    top: { desktop: { t: "b", k: "0836abe965fa39f9315540184f58b5a8", w: 728, h: 90 }, tablet: { t: "b", k: "4cad106df846729536a062dd62a53adf", w: 468, h: 60 }, mobile: { t: "b", k: "dda1cc4188deb500aa99df5341c8d852", w: 320, h: 50 } },
+    // a strip between a page's sections, every third place (owner 2026-12-09: the 468×60, 160×300 and 160×600 units, «فعلهم»)
+    strip: { desktop: { t: "b", k: "4cad106df846729536a062dd62a53adf", w: 468, h: 60 }, mobile: { t: "b", k: "dda1cc4188deb500aa99df5341c8d852", w: 320, h: 50 } },
     inline: { t: "b", k: "9ac40c2e2e5f5c809304a0eea96dbdff", w: 300, h: 250 },
     native: { t: "n", k: "f94fa42d357de8273771731d9656f234" },
   },
@@ -39,6 +41,9 @@ module.exports = {
   player: { pop: 0, wait: 5, preroll: true },
   // the social bar (owner: «في حاجة اسمها سوشيال بار فعلها»), in a frame pinned to the screen's corner (ads-frame/public/s.html)
   social: "8291ecddee8e87591bb64ca43b1dfd7a",
+  // the side banners on a wide screen, beside the page in its empty margins: 160×600 when the screen is tall enough,
+  // 160×300 when not; never over the page's own content (assets/sx.js looks under them first), never on a phone
+  rails: { tall: { k: "13d4564c8e56567da9a2544db9524e8f", w: 160, h: 600 }, short: { k: "af856bdea528e8ca4d94c8d6146a1826", w: 160, h: 300 } },
   // the waiting page before a download link (owner: «روابط التحميل … صفحة شبه ادفلاي … بشكل تلقائي»): a free visitor's
   // download card opens it (pages/go.njk, assets/post-player.js); «العضوية المميزة» goes straight to the file
   go: "/go/",

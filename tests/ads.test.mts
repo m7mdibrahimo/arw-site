@@ -66,6 +66,11 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   const layout = fs.readFileSync(path.join(__dirname, '../_includes/post-layout.njk'), 'utf8');
   for (const name of ['top', 'inline', 'native']) assert.ok(layout.includes(`data-arw-ad="${name}"`), name);
   // the pop, the social bar and the waiting page are set, with an address on the network or the frame host only
+  // the 468×60, 160×300 and 160×600 units (owner 2026-12-09: «فعلهم»): a strip between sections, the top spot on a
+  // tablet, and the side banners on a wide screen — frames on the ads host like every other ad
+  assert.equal(ads.slots.strip.desktop.w, 468); assert.equal(ads.slots.top.tablet.w, 468);
+  assert.deepEqual([ads.rails.tall.h, ads.rails.short.h], [600, 300]);
+  for (const u of [ads.rails.tall, ads.rails.short, ads.slots.strip.desktop]) assert.match(u.k, /^[a-f0-9]{32}$/);
   assert.match(ads.pop.url, /^https:\/\//); assert.ok(ads.pop.minutes >= 0); // 0: every click (owner 2026-12-09: «عايزه تظهر علطول»)
   { const sxjs = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8'); assert.ok(sxjs.includes("P.minutes != null ? Number(P.minutes) || 0 : 15"), '0 is every click, not the old default'); }
   assert.match(ads.social, /^[a-f0-9]{32}$/);

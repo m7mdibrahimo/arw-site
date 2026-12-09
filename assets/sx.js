@@ -16,7 +16,7 @@
       '.arw-ad-tag a{color:#b7790f;font-weight:800;text-decoration:none}html.arw-dark .arw-ad-tag a{color:#ffd25a}' +
       '.arw-sb{position:fixed;left:0;bottom:0;z-index:900;border:0;width:400px;max-width:100vw;height:200px;' +
       'pointer-events:none;background:transparent;color-scheme:light}' +
-      'html.arw-is-prem .arw-sb{display:none!important}';
+      'html.arw-is-prem .arw-sb,html.arw-is-prem .arw-rail{display:none!important}';
     document.head.appendChild(s);
   }
 
@@ -36,7 +36,7 @@
     var body = kids.filter(function (e) { return !/(^|\s)(hero|page-head|lv-head)(\s|$)/.test(e.className || ''); });
     if (!body.length) return;
     body[0].parentNode.insertBefore(spot('top'), body[0]);
-    for (var i = 2; i < body.length; i += 2) body[i].parentNode.insertBefore(spot(i % 4 === 2 ? 'inline' : 'native'), body[i]);
+    for (var i = 2; i < body.length; i += 2) body[i].parentNode.insertBefore(spot(['inline', 'native', 'strip'][(i / 2 - 1) % 3]), body[i]);
     var last = body[body.length - 1];
     last.parentNode.insertBefore(spot(body.length > 1 ? 'inline' : 'native'), last.nextSibling);
   }
@@ -47,7 +47,7 @@
       if (el.firstChild) return;
       var name = el.getAttribute('data-arw-ad'), s = S[name];
       if (!s) return;
-      if (s.desktop || s.mobile) s = (window.innerWidth < 760 ? s.mobile : s.desktop) || s.desktop || s.mobile;
+      if (s.desktop || s.mobile) { var vw = window.innerWidth; s = (vw < 760 ? (vw >= 480 && s.tablet) || s.mobile : s.desktop) || s.desktop || s.mobile; }
       if (!s || !s.k) return;
       var id = name + '-' + (n++);
       var f = document.createElement('iframe');
@@ -166,6 +166,55 @@
     document.head.appendChild(st);
   }
 
-  function go() { css(); place(); fill(); social(); pop(); players(); }
+  // the side banners (C.rails): pinned beside the page on a wide screen, each shown only while nothing of the page's
+  // own is under it — looked at again on every scroll and resize, as the page moves under them
+  function rails() {
+    var R = C.rails;
+    if (!R || !R.tall || !R.short || !document.elementsFromPoint) return;
+    var box = {}, busy = false;
+    function make(side) {
+      var d = document.createElement('div');
+      d.className = 'arw-rail'; d.style.cssText = 'position:fixed;top:50%;' + side + ':10px;z-index:800;display:none;transform:translateY(-45%)';
+      document.body.appendChild(d);
+      return d;
+    }
+    function free(x, top, h) {
+      for (var y = top; y <= top + h; y += 40) {
+        var at = document.elementsFromPoint(x, y);
+        for (var i = 0; i < at.length; i++) {
+          var e = at[i];
+          if (e.closest('.arw-rail')) continue;
+          if (e === document.documentElement || e === document.body || e.tagName === 'MAIN') break;
+          var r = e.getBoundingClientRect();
+          if (r.width >= window.innerWidth - 4 && !/^(IMG|VIDEO|IFRAME|A|BUTTON|P|H[1-6]|SPAN|LI)$/.test(e.tagName)) continue;
+          return false;
+        }
+      }
+      return true;
+    }
+    function lay() {
+      busy = false;
+      var W = window.innerWidth, H = window.innerHeight, u = H >= 720 ? R.tall : R.short;
+      ['left', 'right'].forEach(function (side) {
+        var d = box[side] || (box[side] = make(side));
+        if (W < 1200) { d.style.display = 'none'; return; }
+        var top = Math.round(H / 2 - u.h * 0.45), x = side === 'left' ? 10 + u.w / 2 : W - 10 - u.w / 2;
+        d.style.display = 'none';
+        var ok = free(x - u.w / 2 + 2, top, u.h) && free(x + u.w / 2 - 2, top, u.h);
+        if (!ok) return;
+        if (d.getAttribute('data-k') !== u.k) {
+          d.setAttribute('data-k', u.k);
+          d.innerHTML = '<iframe title="إعلان" scrolling="no" frameborder="0" style="border:0;display:block;width:' + u.w + 'px;height:' + u.h + 'px" src="' + F + '/f?t=b&k=' + u.k + '&w=' + u.w + '&h=' + u.h + '&id=rail-' + side + '"></iframe>';
+        }
+        d.style.display = 'block';
+      });
+    }
+    function soon() { if (!busy) { busy = true; setTimeout(lay, 250); } }
+    window.addEventListener('scroll', soon, { passive: true });
+    window.addEventListener('resize', soon);
+    setTimeout(lay, 600);
+  }
+
+  function go() { css(); place(); fill(); social(); rails(); pop(); players(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
