@@ -739,3 +739,24 @@ test('one price per country: Egypt is sent pounds only, anyone else dollars only
   const page = fs.readFileSync(new URL('../pages/premium.njk', import.meta.url), 'utf8') + fs.readFileSync(new URL('../assets/premium.js', import.meta.url), 'utf8') + fs.readFileSync(new URL('../pages/account.njk', import.meta.url), 'utf8');
   for (const n of ['75 جنيه', '3 دولار', 'دولار أمريكي', 'EGP: 75', 'USD: 3']) assert.ok(!page.includes(n), n);
 });
+
+test('the plans page shows each price a month, the saving and the price a day, from the worker prices (owner 2026-12-09)', async () => {
+  const { offersFor } = await import('../worker/src/premium');
+  const js = fs.readFileSync(new URL('../assets/premium.js', import.meta.url), 'utf8');
+  const src = js.slice(js.indexOf('  function perMonth('), js.indexOf('  function drawPlan('));
+  const make = (OFFERS: any, UNIT: string) => new Function('OFFERS', 'UNIT', 'MONTHS_OF', src + 'return { perMonth, freeMonths, perDay };')(OFFERS, UNIT, { m1: 1, m3: 3, m12: 12 });
+  const eg = make(offersFor('EGP'), 'جنيه'), us = make(offersFor('USD'), 'دولار');
+  assert.deepEqual([eg.perMonth('m1'), eg.perMonth('m3'), eg.perMonth('m12')], [75, 67, 58]);
+  assert.deepEqual([us.perMonth('m1'), us.perMonth('m3'), us.perMonth('m12')], [3, 2.67, 2.33]);
+  assert.equal(eg.freeMonths('m12'), 'أكثر من شهرين مجانًا');
+  assert.equal(us.freeMonths('m12'), 'أكثر من شهرين مجانًا');
+  assert.equal(eg.perDay('m12'), 'أقل من 2 جنيه في اليوم');
+  assert.equal(eg.perDay('m1'), '2.5 جنيه في اليوم');
+  assert.equal(us.perDay('m12'), 'أقل من 8 سنتات في اليوم');
+  assert.equal(us.perDay('m1'), '10 سنتات في اليوم');
+  // the year comes first and is the plan chosen when the page opens
+  const page = fs.readFileSync(new URL('../pages/premium.njk', import.meta.url), 'utf8');
+  assert.match(page, /class="pm-plan-opt is-best is-on" data-plan="m12"/);
+  assert.ok(page.indexOf('data-plan="m12"') < page.indexOf('data-plan="m1"'));
+  assert.match(js, /var plan = 'm12';/);
+});

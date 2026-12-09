@@ -11,7 +11,7 @@
   // 2026-12-09: «لا المصريين عارفين سعر الاشتراك بالدولار كام ولا الغير مصريين عارفين سعره بالجنية كام»); none is in this file
   var MONTHS_OF = { m1: 1, m3: 3, m12: 12 }, FOR = { m1: 'شهر', m3: '3 شهور', m12: 'سنة كاملة' };
   var OFFERS = null, UNIT = '';
-  var plan = 'm1';
+  var plan = 'm12';
   var MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
   var KINDS = { nostalgia: 'نوستالجيا', series: 'سلسلة', show: 'عرض قديم', other: 'طلب آخر' };
   var STATES = { 'new': 'جديد', working: 'قيد الترجمة', done: 'تمت', declined: 'تعذر' };
@@ -33,23 +33,49 @@
   function date(ms) { var d = new Date(ms); return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); }
   function daysLeft(ms) { return Math.max(0, Math.ceil((ms - Date.now()) / 864e5)); }
 
-  // the price, in this visitor's own currency (GET /premium/where)
+  // the price, in this visitor's own currency (GET /premium/where). The way it's shown (owner 2026-12-09: «الاسعار …
+  // يكون فيها لفت نظر عشان المشترك ميحسش انه غالي»): each plan's price a month, with the month plan's price struck beside
+  // it; the saving in money or in free months; the year first and chosen; the price a day under the total. Every number
+  // is worked out from the worker's prices, never written here, and never a made-up discount or countdown.
+  function perMonth(id) {
+    var v = OFFERS[id].price / MONTHS_OF[id];
+    return v >= 10 ? Math.round(v) : Math.round(v * 100) / 100;
+  }
+  function freeMonths(id) { // the months the plan gives for nothing, against paying month by month
+    var f = (OFFERS.m1.price * MONTHS_OF[id] - OFFERS[id].price) / OFFERS.m1.price, w = Math.floor(f + 1e-9);
+    if (w < 1) return '';
+    var exact = f - w < 0.01, n = w === 1 ? 'شهر' : w === 2 ? 'شهرين' : w + ' شهور';
+    return (exact ? n : 'أكثر من ' + n) + ' مجانًا';
+  }
+  function perDay(id) { // in pounds to the half pound above it, in dollars to the cent above it (as cents)
+    var o = OFFERS[id], x = o.price / o.days, cents = UNIT !== 'جنيه';
+    var step = cents ? 0.01 : 0.5, c = Math.ceil(x / step - 1e-9) * step, under = c - x > step / 100;
+    var n = cents ? Math.round(c * 100) : Math.round(c * 10) / 10;
+    var u = cents ? (n <= 10 ? 'سنتات' : 'سنتًا') : UNIT;
+    return (under ? 'أقل من ' : '') + n + ' ' + u + ' في اليوم';
+  }
   function drawPlan() {
     if (!OFFERS) return;
     var o = OFFERS[plan], months = MONTHS_OF[plan];
     $$('.pm-plan-opt').forEach(function (b) {
-      var id = b.getAttribute('data-plan'), on = id === plan;
+      var id = b.getAttribute('data-plan'), on = id === plan, m = MONTHS_OF[id];
       b.classList.toggle('is-on', on); b.setAttribute('aria-checked', String(on));
-      $('.pm-po-price i', b).textContent = OFFERS[id].price;
+      $('.pm-po-price i', b).textContent = perMonth(id);
       $('.pm-po-price small', b).textContent = UNIT;
+      $('.pm-po-was', b).textContent = m > 1 ? OFFERS.m1.price : '';
+      if (m > 1) {
+        var saved = OFFERS.m1.price * m - OFFERS[id].price;
+        $('em', b).textContent = m >= 12 && freeMonths(id) ? freeMonths(id) : (saved > 0 ? 'وفر ' + saved + ' ' + UNIT : '');
+      }
     });
+    var was = OFFERS.m1.price * months;
+    $('.pm-amount-was').textContent = months > 1 && was > o.price ? was : '';
     $('.pm-amount-n').textContent = o.price;
     $('.pm-amount-c').textContent = UNIT;
     $('.pm-amount-for').textContent = '/ ' + (EN ? (months === 1 ? 'month' : months === 3 ? '3 months' : 'full year') : FOR[plan]);
-    var per = Math.round((o.price / months) * 100) / 100;
-    $('.pm-per-month').textContent = months > 1 ? (EN ? 'That is ' + per + ' a month' : 'يعني ' + per + ' ' + UNIT + ' في الشهر بدلا من ' + OFFERS.m1.price) : '';
+    $('.pm-per-month').textContent = EN ? '' : (months > 1 ? 'تدفع مرة واحدة، يعني ' : 'يعني ') + perDay(plan);
     var line = $('.pm-price-line');
-    if (line) { $('.pm-pl-n', line).textContent = OFFERS.m1.price + ' ' + UNIT; line.hidden = false; }
+    if (line) { $('.pm-pl-n', line).textContent = perMonth('m12') + ' ' + UNIT; line.hidden = false; }
     root.classList.add('pm-priced');
   }
   $$('.pm-plan-opt').forEach(function (b) { b.addEventListener('click', function () { plan = b.getAttribute('data-plan'); drawPlan(); }); });
