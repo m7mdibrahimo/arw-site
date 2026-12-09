@@ -60,6 +60,23 @@
     if (rel && !(rel.nextElementSibling && rel.nextElementSibling.hasAttribute('data-arw-ad'))) rel.parentNode.insertBefore(spot('strip'), rel.nextSibling);
   }
 
+  // the long card grids (the news, the shows, the library…): an ad box across the whole row after every sixth card
+  function grids() {
+    var gs = document.querySelectorAll('.grid-12,.lib-grid');
+    for (var g = 0; g < gs.length; g++) {
+      var box = gs[g];
+      if (box.getAttribute('data-arw-more') || box.closest('.post-body,.related-posts-section,[role="dialog"]')) continue;
+      var cards = [].filter.call(box.children, function (e) { return !e.hasAttribute('data-arw-ad'); });
+      if (cards.length < 8) continue;
+      box.setAttribute('data-arw-more', '1');
+      for (var i = 6, k = 0; i < cards.length; i += 6) {
+        var d = spot(['native', 'strip', 'inline'][k++ % 3]);
+        d.style.gridColumn = '1 / -1'; d.style.width = '100%';
+        box.insertBefore(d, cards[i]);
+      }
+    }
+  }
+
   function fill() {
     var els = document.querySelectorAll('[data-arw-ad]');
     for (var i = 0; i < els.length; i++) (function (el) {
@@ -261,6 +278,6 @@
     setTimeout(lay, 600);
   }
 
-  function go() { css(); place(); story(); fill(); social(); rails(); pop(); players(); }
+  function go() { css(); place(); story(); grids(); fill(); social(); rails(); pop(); players(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
