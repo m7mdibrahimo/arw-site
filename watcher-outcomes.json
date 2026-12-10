@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T20:24:45.071Z"
+ },
  "https://www.wrestlinginc.com/2342676/wwe-nxt-viewership-ratings-december-1-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-01)",
   "retry": false,
@@ -138,11 +143,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T20:21:34.386Z"
- },
- "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T20:05:47.036Z"
  },
  "https://www.fightful.com/wrestling/wwe-evolve-results-12-9": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
