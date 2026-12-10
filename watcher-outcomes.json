@@ -1,18 +1,13 @@
 {
  "https://www.ringsidenews.com/kayla-braxton-leaves-twitter-backlash-oba-femi-wwe-criticism": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
   "retry": true,
-  "at": "2026-12-10T16:05:05.371Z"
+  "at": "2026-12-10T16:20:03.562Z"
  },
  "https://www.ringsidenews.com/aew-dynamite-winter-coming-broadcast-botched-major-technical-issues-tbs": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-10T16:02:04.577Z"
- },
- "https://www.fightful.com/wrestling/matt-hardy-confirms-short-term-extension-with-tna-expects-to-sign-through-the-end-of-2027": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T16:07:26.410Z"
+  "at": "2026-12-10T16:17:51.051Z"
  },
  "https://www.fightful.com/wrestling/matt-hardy-confirms-short-term-extension-with-tna-expects-to-sign-through-the-end-of-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -23,16 +18,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T15:57:50.655Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-leaves-twitter-backlash-oba-femi-wwe-criticism": {
-  "reason": "المراجعة رفضته: فعل مثنى («يمنعانها») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-10T15:57:05.197Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-winter-coming-broadcast-botched-major-technical-issues-tbs": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-10T15:56:00.887Z"
  },
  "https://www.fightful.com/wrestling/athena-hits-four-years-as-roh-womens-champion": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
