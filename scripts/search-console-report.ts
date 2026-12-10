@@ -116,7 +116,7 @@ async function main() {
   const query = (dims: string[], r = range, rowLimit = 250) => api(token, `https://searchconsole.googleapis.com/webmasters/v3/sites/${S}/searchAnalytics/query`, { ...r, dimensions: dims, rowLimit, dataState: "all" }).then(d => d.rows || []);
 
   const [totals, totalsPrev, queries, pages, countries, devices, sitemaps] = await Promise.all([
-    query([], range, 1), query([], prev, 1), query(["query"], range, 1000), query(["page"], range, 500), query(["country"], range, 15), query(["device"], range, 5),
+    query([], range, 1), query([], prev, 1), query(["query"], range, 1000), query(["page"], range, 500), query(["country"], range, 40), query(["device"], range, 5),
     api(token, `https://www.googleapis.com/webmasters/v3/sites/${S}/sitemaps`).then(d => d.sitemap || []),
   ]);
 
@@ -182,6 +182,17 @@ async function main() {
     } catch (e: any) { weakPages.push({ url: pg.keys[0], error: String(e.message).slice(0, 200) }); }
   }
 
+  // The Gulf (owner 2026-12-10: «الخليج وكل الدول»): what each Gulf country searches and where the site stands there.
+  const GULF: Record<string, string> = { sau: "السعودية", are: "الإمارات", kwt: "الكويت", qat: "قطر", bhr: "البحرين", omn: "عمان" };
+  const gulf: any[] = [];
+  for (const [code, name] of Object.entries(GULF)) {
+    try {
+      const rows = await api(token, `https://searchconsole.googleapis.com/webmasters/v3/sites/${S}/searchAnalytics/query`, { ...range, dimensions: ["query"], rowLimit: 60, dataState: "all", dimensionFilterGroups: [{ filters: [{ dimension: "country", operator: "equals", expression: code }] }] }).then(d => d.rows || []);
+      const c = countries.find((x: any) => x.keys[0] === code);
+      gulf.push({ code, name, clicks: c?.clicks ?? 0, impressions: c?.impressions ?? 0, position: c?.position ?? null, queries: rows.sort((x: any, y: any) => y.impressions - x.impressions).slice(0, 25).map((r: any) => ({ query: r.keys[0], clicks: r.clicks, impressions: r.impressions, position: r.position })) });
+    } catch (e: any) { gulf.push({ code, name, error: String(e.message).slice(0, 200) }); }
+  }
+
   // Daily history, to see whether a change moved a search up or down.
   const histFile = path.join(OUT_DIR, "search-history.json");
   let history: any[] = [];
@@ -194,7 +205,7 @@ async function main() {
   fs.writeFileSync(histFile, JSON.stringify(history, null, 1) + "\n");
   const prevDay = history.length > 1 ? history[history.length - 2] : null;
 
-  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages };
+  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf };
   const problems = findProblems(report);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.rmSync(path.join(OUT_DIR, "search-console-error.txt"), { force: true });
@@ -227,6 +238,9 @@ async function main() {
     `## صفحات بتظهر كتير والناس مش بتدوس عليها (${weakPages.length})`,
     "كل صفحة وعمليات البحث اللي بتظهر فيها: العنوان والوصف لازم يردوا على اللي الناس كتبته.",
     ...weakPages.map((w: any) => `- ${decodeURI(w.url).replace(ORIGIN, "")} — ${w.impressions ?? "?"} ظهور، ${w.ctr != null ? (w.ctr * 100).toFixed(1) : "?"}٪، ترتيب ${w.position != null ? w.position.toFixed(1) : "?"}: ${(w.queries || []).map((q: any) => `«${q.query}» ${q.impressions}/${q.position.toFixed(1)}`).join("، ") || w.error || "—"}`),
+    "",
+    "## الخليج",
+    ...gulf.map((g: any) => `- ${g.name}: ${g.clicks} نقرة، ${g.impressions} ظهور، ترتيب ${g.position != null ? g.position.toFixed(1) : "—"} — ${(g.queries || []).filter((q: any) => q.position > 1.4).slice(0, 10).map((q: any) => `«${q.query}» ${q.impressions}/${q.position.toFixed(1)}`).join("، ") || g.error || "—"}`),
     "",
     `## مشاكل لازم تتصلح (${problems.length})`,
     ...(problems.length ? problems.map(p => `- ${p}`) : ["- مفيش"]),
