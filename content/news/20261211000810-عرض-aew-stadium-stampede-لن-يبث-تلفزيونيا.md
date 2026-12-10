@@ -1,6 +1,7 @@
 ---
 federation: AEW
-title: "عرض AEW Stadium Stampede لن يبث تلفزيونيا"
+title: "شبكة The CW لن تبث نزال AEW Stadium Stampede في Holiday Bowl"
+permalink: "/news/عرض-aew-stadium-stampede-لن-يبث-تلفزيونيا/index.html"
 date: 2026-12-11T00:08:10.000+03:00
 published_at: 2026-12-10T21:19:42.329Z
 source_id: 4616889872
@@ -21,7 +22,7 @@ tags:
 image: /content/images/7gprrazgn0blwj3o.jpg
 layout: post-layout.njk
 ---
-أعلن اتحاد AEW مؤخرا عن مشاركته في عرض منتصف الوقت الخاص بمناسبة Holiday Bowl، وذلك من خلال إقامة نزال Stadium Stampede. هذا الإعلان أثار تساؤلات حول كيفية عرض النزال، خاصة وأن شبكة The CW هي الناقل الرسمي لعروض WWE NXT، مما خلق تعارضا في البث.
+أعلن اتحاد AEW مؤخرا عن مشاركته في عرض منتصف الوقت في مباراة Holiday Bowl، وذلك من خلال إقامة نزال Stadium Stampede. هذا الإعلان أثار تساؤلات حول كيفية عرض النزال، خاصة وأن شبكة The CW هي الناقل الرسمي لعروض WWE NXT، مما خلق تعارضا في البث.
 
 كشفت تقارير صحفية أن شبكة The CW قررت عدم بث نزال AEW ضمن تغطيتها الوطنية للحدث. وأكد متحدث باسم الشبكة أن النزال يعد نشاطا ترويجيا ميدانيا بين Holiday Bowl والراعي الرسمي The Onion، ولن يكون جزءا من البث التلفزيوني الرسمي.
 

@@ -12490,3 +12490,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 اللي حصل: خبر نتايج الليلة الرابعة عشرة من World Tag League كتب اسم الفريق «Unbound co.» مرة و«Unbound Co.» مرة.
 السبب: البوت نقل كتابة المصدر زي ما هي من غير ما يوحّدها.
 الإصلاح: صححنا الخبر وزودنا قاعدة في editorial/corrections.json تكتبه «Unbound Co.» دايمًا، مع اختبار.
+
+## #1610 — 2026-12-11: عنوان خبر AEW سمّى نزال «عرض» وعمّم قرار قناة واحدة
+اللي حصل: خبر Stadium Stampede اتكتب «عرض AEW Stadium Stampede لن يبث تلفزيونيا» والحقيقة إن The CW بس هي اللي مش هتبث نزال استراحة Holiday Bowl.
+السبب: الدليل مكانش فيه قاعدة تفرق بين النزال والعرض ولا بين قناة واحدة والتلفزيون كله.
+الإصلاح: العنوان اتصلح بنفس الرابط، واتضافت القاعدة مع مثال في editorial/style-guide.md اللي بيروح لـ Gemini.
