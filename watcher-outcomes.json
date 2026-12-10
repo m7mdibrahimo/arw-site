@@ -1,8 +1,8 @@
 {
- "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+ "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T01:23:59.574Z"
+  "at": "2026-12-10T01:28:21.939Z"
  },
  "https://www.fightful.com/wrestling/penta-issues-statement-on-if-lucha-libre-exists-in-mexico-its-because-of-rey-mysterio-comments-and-backlash": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -113,6 +113,11 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T01:25:51.659Z"
+ },
+ "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T01:23:59.574Z"
  },
  "https://www.wrestlinginc.com/2341627/snoop-dogg-aew-revolution-2027-biopic-unavailable-mercedes-mone": {
   "reason": "مكرر مع خبر نزل قبل كده",
