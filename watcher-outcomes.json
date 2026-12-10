@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T02:42:34.236Z"
+ },
  "https://www.fightful.com/wrestling/wwe-evolve-results-12-9": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
