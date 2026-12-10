@@ -49,8 +49,10 @@ module.exports = {
   // real pop-under runs on the waiting page (ads-frame/public/go.html).
   pop: {
     url: "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150",
-    // the pop's links; more than one take turns, one pop each. Adsterra alone (owner 2026-12-09: «امسح بقا مونتاج ده خالص»)
-    urls: ["https://budgetezy.org/4/dc317de864e6bf817f255e5166299150"],
+    // the pop's links; more than one take turns, one pop each. Adsterra's, then Monetag's direct link (owner 2026-12-10:
+    // «اذا كان منبثق او بانرات وبنصاديق وشرايط … عايز نفس الكمية»; a browser lets one click open one tab only, so the two
+    // networks share the clicks. Monetag's link paid a CPM like Adsterra's on 12-09: $0.32 vs $0.27)
+    urls: ["https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
     every: 1, seconds: 5,
   }, // every click again (owner 2026-12-09: «انا عايز ال يدخلي فلوس وخلاص» — the pop is ~90% of the money); 5 s only so a
      // double tap opens one. If visitors fall at the week review, go back to every: 2
