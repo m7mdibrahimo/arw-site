@@ -6309,15 +6309,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال دومينغو فاميليار 29.11.2026 مترجم",
-    "lastAttempt": 1796898069676,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796899439516,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261203213931-cmll-lunes-clasico-30-11-2026": {
     "publishedAt": 1796327758711,
@@ -6656,18 +6653,94 @@
     "publishedAt": 1796898097616,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض تي ان ايه اكسبلوجن 04.12.2026 مترجم",
-    "lastAttempt": 1796898114070,
+    "lastAttempt": 1796899487006,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261210121403-cmll-sabados-de-coliseo-05-12-2026": {
+    "publishedAt": 1796899516305,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال سابادوس دي كوليسيو 05.12.2026 مترجم",
+    "lastAttempt": 1796899531995,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261210121545-cmll-domingo-familiar-06-12-2026": {
+    "publishedAt": 1796899560785,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال دومينغو فاميليار 06.12.2026 مترجم",
+    "lastAttempt": 1796899574199,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261210121723-cmll-lunes-clasico-07-12-2026": {
+    "publishedAt": 1796899600020,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال لونيس كلاسيكو 07.12.2026 مترجم",
+    "lastAttempt": 1796899615636,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261210121912-cmll-martes-populares-08-12-2026": {
+    "publishedAt": 1796899646958,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال مارتيس بوبيولاريس 08.12.2026 مترجم",
+    "lastAttempt": 1796899663214,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261210122147-njpw-world-tag-league-night-12-08-12-2026": {
+    "publishedAt": 1796899695101,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثانية عشر) 08.12.2026 مترجم",
+    "lastAttempt": 1796899710796,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261210122324-njpw-world-tag-league-night-13-09-12-2026": {
+    "publishedAt": 1796899742748,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثالثة عشر) 09.12.2026 مترجم",
+    "lastAttempt": 1796899756730,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
