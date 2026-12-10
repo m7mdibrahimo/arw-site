@@ -6331,7 +6331,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261203214253-cmll-martes-populares-01-12-2026": {
     "publishedAt": 1796327797614,
@@ -6396,9 +6397,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض كوليجن 02.12.2026 مترجم",
-    "lastAttempt": 1796348852331,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796888953824,
+    "errors": {
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
