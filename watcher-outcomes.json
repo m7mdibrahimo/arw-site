@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T23:07:37.655Z"
+ },
+ "https://www.wrestlinginc.com/2342884/wwe-marvel-set-co-promote-worlds-collide-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-10T23:07:37.478Z"
+ },
  "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -148,11 +158,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T22:27:46.203Z"
- },
- "https://www.wrestlinginc.com/2342884/wwe-marvel-set-co-promote-worlds-collide-event": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T22:20:20.302Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T06:49:00.945Z"
- },
- "https://www.fightful.com/wrestling/triller-tv-effectively-dead-gcws-brett-lauderdale-issues-statement": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T06:26:38.126Z"
  }
 }
