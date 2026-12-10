@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T01:15:20.020Z",
+ "checkedAt": "2026-12-10T05:17:31.380Z",
  "links": {
   "https://ok.ru/videoembed/17533505243744": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-05-10-2026/",
@@ -13839,38 +13839,68 @@
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-10T01:15:20.020Z"
+   "checked": "2026-12-10T05:17:31.380Z"
   },
   "https://vidmoly.org/embed-z8paytq46nie.html": {
    "page": "https://arab-wrestling.com/shows/wwe-nxt-08-12-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-10T01:15:20.020Z",
-   "lastOk": "2026-12-10T01:15:20.020Z"
+   "checked": "2026-12-10T05:17:31.380Z",
+   "lastOk": "2026-12-10T05:17:31.380Z"
   },
   "https://hgcloud.to/e/2gn4j3cl036a": {
    "page": "https://arab-wrestling.com/shows/wwe-nxt-08-12-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-10T01:15:20.020Z",
-   "lastOk": "2026-12-10T01:15:20.020Z"
+   "checked": "2026-12-10T05:17:31.380Z",
+   "lastOk": "2026-12-10T05:17:31.380Z"
   },
   "https://ok.ru/videoembed/18489832180320": {
    "page": "https://arab-wrestling.com/shows/wwe-nxt-08-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-10T01:15:20.020Z"
+   "checked": "2026-12-10T05:17:31.380Z"
   },
   "https://fembed.co/embed/Z_kgv-rSV1ezC": {
    "page": "https://arab-wrestling.com/shows/wwe-nxt-08-12-2026/",
    "status": "ok",
+   "reason": "the video plays",
+   "strikes": 0,
+   "checked": "2026-12-10T05:17:31.380Z",
+   "lastOk": "2026-12-10T05:17:31.380Z"
+  },
+  "https://fembed.co/embed/tl9uI_M-UgchF": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-08-12-2026-تعليق-عربي/",
+   "status": "ok",
+   "reason": "the video plays",
+   "strikes": 0,
+   "checked": "2026-12-10T05:17:31.380Z",
+   "lastOk": "2026-12-10T05:17:31.380Z"
+  },
+  "https://vidmoly.org/embed-gn3jwohkd552.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-08-12-2026-تعليق-عربي/",
+   "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-10T01:15:20.020Z",
-   "lastOk": "2026-12-10T01:15:20.020Z"
+   "checked": "2026-12-10T05:17:31.380Z",
+   "lastOk": "2026-12-10T05:17:31.380Z"
+  },
+  "https://vidtube.one/embed-sqrc76x6j86h.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-08-12-2026-تعليق-عربي/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-10T05:17:31.380Z"
+  },
+  "https://ok.ru/videoembed/18499207629408": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-08-12-2026-تعليق-عربي/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-10T05:17:31.380Z"
   }
  },
  "broken": [
