@@ -6414,7 +6414,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثامنة) 02.12.2026 مترجم",
-    "lastAttempt": 1796918806273,
+    "lastAttempt": 1796919657906,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6722,7 +6722,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثانية عشر) 08.12.2026 مترجم",
-    "lastAttempt": 1796918853514,
+    "lastAttempt": 1796919661715,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6739,9 +6739,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثالثة عشر) 09.12.2026 مترجم",
-    "lastAttempt": 1796899756730,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796919662904,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6766,6 +6770,19 @@
     "instagram_story": false,
     "title": "عرض ايفولف 09.12.2026 مترجم",
     "lastAttempt": 1796918889601,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261210174949-wwe-main-event-09-12-2026": {
+    "publishedAt": 1796919690069,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض مين ايفنت 09.12.2026 مترجم",
+    "lastAttempt": 1796919708308,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
