@@ -243,7 +243,8 @@
     var st = document.createElement('style');
     st.textContent = '.arw-ov{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);z-index:30;max-width:calc(100% - 16px);' +
       'background:rgba(0,0,0,.55);border-radius:8px;padding:4px 4px 4px;line-height:0;box-sizing:border-box}' +
-      '.arw-ov iframe{display:block;border:0;max-width:100%}' +
+      '.arw-ov iframe{display:block;border:0}' + // no max-width in %: in a box sized by its content it shrank to nothing
+
       '.arw-ov-x{position:absolute;top:-10px;right:-10px;width:24px;height:24px;border-radius:50%;border:0;background:#111;color:#fff;' +
       'font:700 15px/24px system-ui,sans-serif;cursor:pointer;padding:0;box-shadow:0 0 0 2px rgba(255,255,255,.85)}' +
       '.arw-ov-k{position:absolute;top:-9px;left:6px;font:600 10px/16px system-ui,sans-serif;color:#fff;background:#111;padding:0 6px;border-radius:4px}';
@@ -261,7 +262,7 @@
         var u = all.filter(function (x) { return x.w <= room; })[0];
         if (!u || !u.k) return;
         if (getComputedStyle(box).position === 'static') box.style.position = 'relative';
-        var o = document.createElement('div'); o.className = 'arw-ov';
+        var o = document.createElement('div'); o.className = 'arw-ov'; o.style.width = (u.w + 8) + 'px';
         o.innerHTML = '<span class="arw-ov-k">إعلان</span><button type="button" class="arw-ov-x" aria-label="إغلاق">×</button>';
         var f = document.createElement('iframe');
         f.src = F + '/f?t=b&k=' + u.k + '&w=' + u.w + '&h=' + u.h + '&id=ov-' + (n++);
