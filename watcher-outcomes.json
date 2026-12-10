@@ -129,16 +129,6 @@
   "retry": false,
   "at": "2026-12-10T19:42:51.161Z"
  },
- "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T19:24:10.402Z"
- },
- "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T19:22:55.282Z"
- },
  "https://www.fightful.com/wrestling/wwe-evolve-results-12-9": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
