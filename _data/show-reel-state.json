@@ -6340,9 +6340,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال مارتيس بوبيولاريس 01.12.2026 مترجم",
-    "lastAttempt": 1796339064862,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796881814202,
+    "errors": {
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6626,14 +6630,15 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796880989200,
+    "lastAttempt": 1796881853243,
     "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+      "instagram_story": "An unexpected error has occurred. Please retry your request later."
     },
-    "processing": [
+    "processing": [],
+    "reviewPlatforms": [
       "instagram_story"
     ],
-    "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": true,
+    "reviewNotified": false
   }
 }
