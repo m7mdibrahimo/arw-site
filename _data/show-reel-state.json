@@ -6414,7 +6414,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثامنة) 02.12.2026 مترجم",
-    "lastAttempt": 1796917914171,
+    "lastAttempt": 1796918806273,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6719,16 +6719,14 @@
     "publishedAt": 1796899695101,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثانية عشر) 08.12.2026 مترجم",
-    "lastAttempt": 1796917920396,
+    "lastAttempt": 1796918853514,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
     "reviewPlatforms": [],
@@ -6755,6 +6753,19 @@
     "instagram_story": false,
     "title": "عرض داينامايت 09.12.2026 مترجم",
     "lastAttempt": 1796909119052,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261210174711-wwe-evolve-09-12-2026": {
+    "publishedAt": 1796918878748,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ايفولف 09.12.2026 مترجم",
+    "lastAttempt": 1796918889601,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
