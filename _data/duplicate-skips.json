@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2323037/aew-toni-storm-tapes-announces-five-part-limited-series/": {
-    "matchedFile": "20261120183547-اتحاد-aew-يعلن-عن-سلسلة-من-خمسة-أجزاء-بعنوان-the-toni-storm-tapes-وسط-اختفاء-توني-ستورم-الغامض.md",
-    "reason": "الخبر الجديد يعبر عن نفس الإعلان الرسمي لسلسلة The Toni Storm Tapes وتفاصيلها ومواعيد عرضها المنشورة بالفعل في الخبر السابق.",
-    "at": "2026-11-20T16:38:35.872Z"
-  },
   "https://www.wrestlinginc.com/2323179/ew-jim-ross-keep-fighting-latest-hospital-stay/": {
     "matchedFile": "20261120055729-جيم-روس-يعلن-خروجه-من-المستشفى-ويؤكد-أن-معركته-لم-تنته-بعد.md",
     "reason": "الخبر الجديد يعيد سرد نفس الواقعة (خروج جيم روس من المستشفى وانتقاله لمنزل ابنته) مع نفس التصريح، ولا يقدم تطوراً جديداً جوهرياً يختلف عن الخبر المنشور.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
     "reason": "الخبر الجديد يغطي نفس نتائج عرض AEW Dynamite وتحديداً نتائج بطولة Continental Classic ونزال الفرق في نفس الععرض (9 ديسمبر) والتي تم تغطيتها في الخبر رقم 3.",
     "at": "2026-12-10T09:51:27.017Z"
+  },
+  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive/": {
+    "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
+    "reason": "الخبر الجديد يعيد تغطية نتائج وتحديثات بطولة Continental Classic لعام 2026 وترتيب المجموعات بعد عرض 9 ديسمبر، وهو نفس الحدث والمحتوى المغطى في الخبر المنشور رقم [0].",
+    "at": "2026-12-10T10:36:24.522Z"
   }
 }
