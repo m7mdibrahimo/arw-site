@@ -129,6 +129,11 @@
   "retry": true,
   "at": "2026-12-10T04:01:33.877Z"
  },
+ "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T04:01:33.877Z"
+ },
  "https://www.fightful.com/wrestling/pro-wrestling-eve-expands-training-programming-with-kay-lee-ray-new-opportunities-in-japan": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T14:44:38.329Z"
- },
- "https://www.fightful.com/wrestling/aew-voluntarily-drops-petition-against-ryan-nemeth": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T14:44:38.235Z"
  }
 }

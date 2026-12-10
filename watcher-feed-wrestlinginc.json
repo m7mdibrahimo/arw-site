@@ -1,5 +1,15 @@
 [
   {
+    "id": 4724291587,
+    "link": "https://www.wrestlinginc.com/2341754/aew-dynamite-continental-classic-update-night-7/",
+    "date": "Thu, 10 Dec 2026 03:56:31 +0000",
+    "date_gmt": "2026-12-10T03:56:31.000Z",
+    "title": {
+      "rendered": "AEW Continental Classic 2026 Update: Night 7"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-continental-classic-2026-update-night-7/l-intro-1796874894.jpg"
+  },
+  {
     "id": 1440971398,
     "link": "https://www.wrestlinginc.com/2338627/aew-nick-wayne-pulls-back-curtain-streamer-persona/",
     "date": "Thu, 10 Dec 2026 02:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE NXT 12/8/2026: 3 Things We Hated And 3 Things We Loved"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-1282026-3-things-we-hated-and-3-things-we-loved/l-intro-1796793938.jpg"
-  },
-  {
-    "id": 3401392418,
-    "link": "https://www.wrestlinginc.com/2340422/wwe-nxt-darkstate-birthright-challenge-aaa-trios-titles-tlc-perros-del-mal/",
-    "date": "Wed, 09 Dec 2026 02:54:06 +0000",
-    "date_gmt": "2026-12-09T02:54:06.000Z",
-    "title": {
-      "rendered": "DarkState Defeat Birthright On WWE NXT, Will Challenge For AAA Trios Titles At TLC"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/darkstate-defeat-birthright-on-wwe-nxt-will-challenge-for-aaa-trios-titles-at-tlc/l-intro-1796784755.jpg"
   }
 ]
