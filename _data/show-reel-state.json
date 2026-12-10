@@ -6354,9 +6354,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السابعة) 01.12.2026 مترجم",
-    "lastAttempt": 1796341760521,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796883614970,
+    "errors": {
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
