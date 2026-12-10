@@ -641,6 +641,8 @@ const RULES: Rule[] = [
   { code: "glued_arabic_words", severity: "error", re: /(?<![\u0600-\u06FF])[\u0621-\u064A]{4,}بأن(?:ها|ه|هم|ني|نا)?(?![\u0600-\u06FF])/g, message: "كلمتين عربي ملزوقين من غير مسافة (مثل: ووصفتهابأنها)", fields: ["title", "body"] },
   // Two Arabic words run together with no space: «ترقب جماهيريدائم» (INCIDENTS #680). A nisba ending in ي glued to a common adjective/noun.
   // A dual pronoun glued to the next word, as Gemini wrote «العداوة المستمرة بينهمامستمرة بينهم» (INCIDENTS #740)
+  // A preposition glued to the next word: «صارعت تحتاسم يوليسا ليون» (INCIDENTS #1599)
+  { code: "glued_arabic_words", severity: "error", re: /(?<![\u0600-\u06FF])(?:تحت|ضد|خلال|منذ)(?:اسم|ال[\u0621-\u064A]{3,})(?![\u0600-\u06FF])/g, message: "حرف جر ملزوق بالكلمة اللي بعده (مثل: تحتاسم)", fields: ["title", "body"] },
   { code: "glued_arabic_words", severity: "error", re: /(?<![\u0600-\u06FF])(?:بينهما|عليهما|منهما|عنهما|معهما|فيهما|ضدهما)[\u0621-\u064A]{3,}(?![\u0600-\u06FF])/g, message: "كلمتين عربي ملزوقين من غير مسافة (مثل: بينهمامستمرة)", fields: ["title", "body"] },
   { code: "glued_arabic_words", severity: "error", re: /(?<![\u0600-\u06FF])[\u0621-\u064A]{2,}ي(?:دائم|مستمر|كبير|كامل|واسع|ضخم|هائل|مثير|قوي|رسمي|مباشر|مفاجئ)(?![\u0600-\u06FF])/g, message: "كلمتين عربي ملزوقين من غير مسافة (مثل: جماهيريدائم)", fields: ["title", "body"] },
   // «أعلن توني خان رسمي عن» / «وقع عقدا رسمي» — the adverb «رسميا» lost its alif (an auto-learned rule did it to 450 stories, INCIDENTS #789/#790). After a verb or an accusative noun it is always «رسميا».
