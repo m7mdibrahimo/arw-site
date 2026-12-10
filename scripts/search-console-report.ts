@@ -171,6 +171,17 @@ async function main() {
     .sort((a: any, b: any) => b.score - a.score)
     .slice(0, 40);
 
+  // Pages Google shows often that people skip (low CTR near the top): which searches each one answers, so its
+  // title/description can be fixed for what people actually typed (owner 2026-12-10: «كمّل شغل على باقي الصفحات»).
+  // Page 2+ listings (/federations/N/ …) are noindex on purpose and left out.
+  const weakPages: any[] = [];
+  for (const pg of pages.filter((x: any) => x.impressions >= 250 && x.ctr < 0.05 && x.position <= 12 && !/\/\d+\/$/.test(x.keys[0])).sort((x: any, y: any) => y.impressions - x.impressions).slice(0, 15)) {
+    try {
+      const rows = await api(token, `https://searchconsole.googleapis.com/webmasters/v3/sites/${S}/searchAnalytics/query`, { ...range, dimensions: ["query"], rowLimit: 8, dataState: "all", dimensionFilterGroups: [{ filters: [{ dimension: "page", operator: "equals", expression: pg.keys[0] }] }] }).then(d => d.rows || []);
+      weakPages.push({ url: pg.keys[0], clicks: pg.clicks, impressions: pg.impressions, ctr: pg.ctr, position: pg.position, queries: rows.sort((x: any, y: any) => y.impressions - x.impressions).map((r: any) => ({ query: r.keys[0], clicks: r.clicks, impressions: r.impressions, position: r.position })) });
+    } catch (e: any) { weakPages.push({ url: pg.keys[0], error: String(e.message).slice(0, 200) }); }
+  }
+
   // Daily history, to see whether a change moved a search up or down.
   const histFile = path.join(OUT_DIR, "search-history.json");
   let history: any[] = [];
@@ -183,7 +194,7 @@ async function main() {
   fs.writeFileSync(histFile, JSON.stringify(history, null, 1) + "\n");
   const prevDay = history.length > 1 ? history[history.length - 2] : null;
 
-  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions };
+  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages };
   const problems = findProblems(report);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.rmSync(path.join(OUT_DIR, "search-console-error.txt"), { force: true });
@@ -212,6 +223,10 @@ async function main() {
       const move = was != null ? ` (كان ${was})` : "";
       return `- ${o.query} — ترتيب ${o.position.toFixed(1)}${move}، ${o.impressions} ظهور، ${o.clicks} نقرة${o.page ? ` ← ${decodeURI(o.page).replace(ORIGIN, "")}` : ""}`;
     }),
+    "",
+    `## صفحات بتظهر كتير والناس مش بتدوس عليها (${weakPages.length})`,
+    "كل صفحة وعمليات البحث اللي بتظهر فيها: العنوان والوصف لازم يردوا على اللي الناس كتبته.",
+    ...weakPages.map((w: any) => `- ${decodeURI(w.url).replace(ORIGIN, "")} — ${w.impressions ?? "?"} ظهور، ${w.ctr != null ? (w.ctr * 100).toFixed(1) : "?"}٪، ترتيب ${w.position != null ? w.position.toFixed(1) : "?"}: ${(w.queries || []).map((q: any) => `«${q.query}» ${q.impressions}/${q.position.toFixed(1)}`).join("، ") || w.error || "—"}`),
     "",
     `## مشاكل لازم تتصلح (${problems.length})`,
     ...(problems.length ? problems.map(p => `- ${p}`) : ["- مفيش"]),
