@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T23:55:38.008Z"
+ },
  "https://www.fightful.com/wrestling/trey-miguel-re-signs-with-tna-wrestling-2": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -138,11 +143,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T23:54:40.884Z"
- },
- "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T23:38:26.555Z"
  },
  "https://www.fightful.com/wrestling/athena-hits-four-years-as-roh-womens-champion": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
