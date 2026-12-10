@@ -1,4 +1,19 @@
 {
+ "https://www.ringsidenews.com/rey-mysterios-opponents-revealed-final-wwe-match-madison-square-garden": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T17:12:48.113Z"
+ },
+ "https://www.ringsidenews.com/cameron-explains-why-she-stirred-controversy-chantel-monroe-imitation-tweet": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T17:11:15.846Z"
+ },
+ "https://www.ringsidenews.com/kayla-braxton-leaves-twitter-backlash-oba-femi-wwe-criticism": {
+  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-10T17:09:38.552Z"
+ },
  "https://www.fightful.com/wrestling/rhea-ripley-confirms-she-is-not-in-gta-vi-i-havent-been-dancing-in-a-bikini-top-in-nightclubs": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -103,16 +118,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-10T16:58:23.642Z"
- },
- "https://www.ringsidenews.com/cameron-explains-why-she-stirred-controversy-chantel-monroe-imitation-tweet": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T16:57:55.155Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-leaves-twitter-backlash-oba-femi-wwe-criticism": {
-  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-10T16:56:15.841Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-to-face-baron-corbin-on-12-11-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T23:00:37.618Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-darby-allin-is-a-big-candidate-to-be-jumping-off-very-high-surfaces-and-doing-crazy-stuff-at-sofi-stadium": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T22:56:27.869Z"
  }
 }
