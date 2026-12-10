@@ -7,92 +7,97 @@
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-10": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T14:06:38.134Z"
+  "at": "2026-12-10T14:22:52.143Z"
+ },
+ "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-10": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T14:22:49.178Z"
  },
  "https://www.fightful.com/wrestling/semifinals-set-in-njpw-world-tag-league-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T14:05:25.928Z"
+  "at": "2026-12-10T14:22:47.991Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T14:04:33.080Z"
+  "at": "2026-12-10T14:22:46.964Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-14-results-12-10": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه HOUSE OF TORTURE، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T14:04:33.009Z"
+  "at": "2026-12-10T14:22:46.907Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-spoilers-taped-on-12-9": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T14:02:45.846Z"
+  "at": "2026-12-10T14:21:24.156Z"
  },
  "https://www.fightful.com/wrestling/athena-hits-four-years-as-roh-womens-champion": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Deonna Purrazzo",
-  "retry": true,
-  "at": "2026-12-10T14:02:45.771Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-10T14:21:24.100Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T14:01:11.300Z"
+  "at": "2026-12-10T14:20:04.884Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-night-seven-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T14:01:11.227Z"
+  "at": "2026-12-10T14:20:04.829Z"
  },
  "https://www.fightful.com/wrestling/wwe-evolve-results-12-9": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T14:01:11.042Z"
+  "at": "2026-12-10T14:20:04.687Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-12-4-viewership-increases-demo-rating-drops": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-10T13:58:46.914Z"
+  "at": "2026-12-10T14:18:48.367Z"
  },
  "https://www.fightful.com/wrestling/penta-issues-statement-on-if-lucha-libre-exists-in-mexico-its-because-of-rey-mysterio-comments-and-backlash": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-10T13:57:42.606Z"
+  "at": "2026-12-10T14:16:02.109Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-results-12-9-mixed-mayhem-in-mexico-continental-classic": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T13:57:11.987Z"
+  "at": "2026-12-10T14:14:18.771Z"
  },
  "https://www.fightful.com/wrestling/club-wwe-revives-shirt-design-from-cody-rhodes-indie-run": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-12-10T13:57:11.913Z"
+  "at": "2026-12-10T14:14:18.713Z"
  },
  "https://www.fightful.com/wrestling/343140-orange-cassidy-dua-lipa": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
-  "at": "2026-12-10T13:56:04.122Z"
+  "at": "2026-12-10T14:13:25.303Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-to-face-baron-corbin-on-12-11-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T13:54:48.679Z"
+  "at": "2026-12-10T14:11:21.132Z"
  },
  "https://www.fightful.com/wrestling/andrade-el-idolo-returning-to-cmll-at-arena-coliseo": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-10T13:54:48.605Z"
+  "at": "2026-12-10T14:11:21.069Z"
  },
  "https://www.fightful.com/wrestling/la-knight-when-this-ride-is-over-its-over": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T13:52:55.433Z"
+  "at": "2026-12-10T14:09:16.717Z"
  },
  "https://www.fightful.com/wrestling/a24-deathmatch-documentary-to-premiere-at-2027-sundance-film-festival-jimmy-lloyd-rina-yamashita-more-set-to-star": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-10T13:52:55.310Z"
+  "at": "2026-12-10T14:09:16.624Z"
  },
  "https://www.ringsidenews.com/rhea-ripley-pushes-wwe-bring-wrestlemania-australia": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
