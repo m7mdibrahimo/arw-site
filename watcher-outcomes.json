@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/ethan-case-arrested-felony-charge-allegedly-pocketing-money-meant-wrestlers": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-10T13:17:35.107Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-10": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-04T18:46:51.726Z"
- },
- "https://www.fightful.com/wrestling/tna-genesis-2027-set-for-february-4th-final-two-hours-airing-on-amc": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-04T18:46:15.440Z"
  }
 }
