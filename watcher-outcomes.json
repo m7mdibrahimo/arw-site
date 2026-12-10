@@ -124,11 +124,6 @@
   "retry": true,
   "at": "2026-12-10T01:28:21.939Z"
  },
- "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T01:23:59.574Z"
- },
  "https://www.wrestlinginc.com/2341627/snoop-dogg-aew-revolution-2027-biopic-unavailable-mercedes-mone": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
