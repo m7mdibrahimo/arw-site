@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/izzi-dame-reveals-current-relationship-status": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-10T12:33:17.858Z"
+ },
  "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-spoilers-taped-on-12-9": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه The Young Bucks، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
   "at": "2026-12-04T17:19:37.630Z"
- },
- "https://www.fightful.com/wrestling/marcus-mathers-and-beast-mortos-qualify-for-survival-of-the-fittest-at-roh-final-battle": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T17:17:39.574Z"
  }
 }
