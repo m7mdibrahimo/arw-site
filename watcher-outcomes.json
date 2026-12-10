@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T04:01:33.877Z"
+ },
  "https://www.fightful.com/wrestling/julissa-mexa-signs-with-aew": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -128,11 +133,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T03:46:07.922Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T03:40:42.052Z"
  },
  "https://www.fightful.com/wrestling/kayla-becker-kayla-braxton-feels-she-was-scapegoated-by-wwe-during-covid-details-lack-of-support-while-getting-death-threats": {
   "reason": "مكرر مع خبر نزل قبل كده",
