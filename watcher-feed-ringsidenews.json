@@ -1,5 +1,15 @@
 [
   {
+    "id": 802280730,
+    "link": "https://www.ringsidenews.com/aew-collision-spoiler-results-december-12-2026/",
+    "date": "Thu, 10 Dec 2026 13:20:31 +0000",
+    "date_gmt": "2026-12-10T13:20:31.000Z",
+    "title": {
+      "rendered": "AEW Collision Spoiler Results for December 12, 2026"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/04/spoiler-new-champions-crowned-during-aew-collision-taping-in-edmonton-39.jpg?x78300"
+  },
+  {
     "id": 802280725,
     "link": "https://www.ringsidenews.com/ethan-case-arrested-felony-charge-allegedly-pocketing-money-meant-wrestlers/",
     "date": "Thu, 10 Dec 2026 13:15:16 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Penta Breaks Silence After Backlash Over Controversial Rey Mysterio Comments"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/10/penta-shares-emotional-message-for-pac-after-his-death-32.jpg?x78300"
-  },
-  {
-    "id": 802280307,
-    "link": "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit/",
-    "date": "Wed, 09 Dec 2026 23:36:32 +0000",
-    "date_gmt": "2026-12-09T23:36:32.000Z",
-    "title": {
-      "rendered": "Kayla Braxton Worries People See Her as a Failure After WWE Exit"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/kayla-braxton-worries-people-see-her-as-a-failure-after-wwe-exit-22.jpg?x78300"
   }
 ]
