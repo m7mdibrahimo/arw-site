@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T01:49:41.169Z"
+ },
  "https://www.fightful.com/wrestling/kemalito-assists-death-riders-at-aew-dynamite-winter-is-coming": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +123,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T01:35:36.904Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T01:28:21.939Z"
  },
  "https://www.wrestlinginc.com/2341627/snoop-dogg-aew-revolution-2027-biopic-unavailable-mercedes-mone": {
   "reason": "مكرر مع خبر نزل قبل كده",
