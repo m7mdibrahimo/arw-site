@@ -25500,16 +25500,16 @@
     "renderedAt": 1796880038826
   },
   {
-    "videoUrl": "/videos/reel-20261210121204-tna-xplosion-04-12-2026.mp4",
-    "filename": "reel-20261210121204-tna-xplosion-04-12-2026.mp4",
-    "title": "عرض تي ان ايه اكسبلوجن 04.12.2026 مترجم",
-    "secondaryTitle": "TNA Xplosion 04.12.2026",
-    "description": "عرض تي ان ايه اكسبلوجن مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261210121204-tna-xplosion-04-12-2026",
+    "videoUrl": "/videos/reel-20261210121723-cmll-lunes-clasico-07-12-2026.mp4",
+    "filename": "reel-20261210121723-cmll-lunes-clasico-07-12-2026.mp4",
+    "title": "عرض سي ام ال ال لونيس كلاسيكو 07.12.2026 مترجم",
+    "secondaryTitle": "CMLL Lunes Clasico 07.12.2026",
+    "description": "عرض سي ام ال ال لونيس كلاسيكو مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261210121723-cmll-lunes-clasico-07-12-2026",
     "kind": "show",
-    "slug": "20261210121204-tna-xplosion-04-12-2026",
-    "image": "/content/images/1jtzlezzmg8frm8i.jpg",
-    "renderedAt": 1796897823686
+    "slug": "20261210121723-cmll-lunes-clasico-07-12-2026",
+    "image": "/content/images/641o04maxfwo2am7.jpg",
+    "renderedAt": 1796898210387
   },
   {
     "videoUrl": "/videos/reel-20261203213644-cmll-domingo-familiar-29-11-20.mp4",
@@ -25521,6 +25521,42 @@
     "kind": "show",
     "slug": "20261203213644-cmll-domingo-familiar-29-11-20",
     "image": "/content/images/rouc3ihu7n47bo3o.jpg",
-    "renderedAt": 1796897915958
+    "renderedAt": 1796898302526
+  },
+  {
+    "videoUrl": "/videos/reel-20261210121204-tna-xplosion-04-12-2026.mp4",
+    "filename": "reel-20261210121204-tna-xplosion-04-12-2026.mp4",
+    "title": "عرض تي ان ايه اكسبلوجن 04.12.2026 مترجم",
+    "secondaryTitle": "TNA Xplosion 04.12.2026",
+    "description": "عرض تي ان ايه اكسبلوجن مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261210121204-tna-xplosion-04-12-2026",
+    "kind": "show",
+    "slug": "20261210121204-tna-xplosion-04-12-2026",
+    "image": "/content/images/1jtzlezzmg8frm8i.jpg",
+    "renderedAt": 1796898390236
+  },
+  {
+    "videoUrl": "/videos/reel-20261210121403-cmll-sabados-de-coliseo-05-12-.mp4",
+    "filename": "reel-20261210121403-cmll-sabados-de-coliseo-05-12-.mp4",
+    "title": "عرض سي ام ال ال سابادوس دي كوليسيو 05.12.2026 مترجم",
+    "secondaryTitle": "CMLL Sabados De Coliseo 05.12.2026",
+    "description": "عرض سي ام ال ال سابادوس دي كوليسيو مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261210121403-cmll-sabados-de-coliseo-05-12-",
+    "kind": "show",
+    "slug": "20261210121403-cmll-sabados-de-coliseo-05-12-",
+    "image": "/content/images/1j0uxaecexgheitz.jpg",
+    "renderedAt": 1796898481493
+  },
+  {
+    "videoUrl": "/videos/reel-20261210121545-cmll-domingo-familiar-06-12-20.mp4",
+    "filename": "reel-20261210121545-cmll-domingo-familiar-06-12-20.mp4",
+    "title": "عرض سي ام ال ال دومينغو فاميليار 06.12.2026 مترجم",
+    "secondaryTitle": "CMLL Domingo Familiar 06.12.2026",
+    "description": "عرض سي ام ال ال دومينغو فاميليار مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261210121545-cmll-domingo-familiar-06-12-20",
+    "kind": "show",
+    "slug": "20261210121545-cmll-domingo-familiar-06-12-20",
+    "image": "/content/images/gtp501g1biypwp0r.jpg",
+    "renderedAt": 1796898572320
   }
 ]
