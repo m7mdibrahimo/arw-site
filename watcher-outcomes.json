@@ -129,15 +129,15 @@
   "retry": true,
   "at": "2026-12-10T05:14:07.850Z"
  },
+ "https://www.wrestlinginc.com/2338949/aew-dynamite-winter-is-coming-december-9-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T05:14:07.850Z"
+ },
  "https://www.fightful.com/wrestling/tna-wrestling-announces-the-hardys-will-remain-with-the-promotion-in-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T05:00:12.663Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T05:00:07.655Z"
  },
  "https://www.fightful.com/wrestling/pro-wrestling-eve-expands-training-programming-with-kay-lee-ray-new-opportunities-in-japan": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
