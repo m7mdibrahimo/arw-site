@@ -1,4 +1,29 @@
 {
+ "https://www.ringsidenews.com/deonna-purrazzos-aew-contract-set-expire-soon": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T08:24:11.242Z"
+ },
+ "https://www.ringsidenews.com/identity-woman-who-appeared-mjfs-sister-aew-dynamite-revealed": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-10T08:23:23.847Z"
+ },
+ "https://www.ringsidenews.com/aew-dynamite-winter-coming-results-highlights-key-moments-december-9-2026": {
+  "reason": "المراجعة رفضته: كلمة عربية مقطوعة من حرفين («لت») — اكتب الكلمة كاملة، المصدر بيتكلم عن Renee Paquette (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kyle Fletcher (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-10T08:21:44.829Z"
+ },
+ "https://www.ringsidenews.com/wwe-smackdown-viewership-sees-slight-increase-december-4-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-10T08:20:23.894Z"
+ },
+ "https://www.ringsidenews.com/penta-breaks-silence-backlash-controversial-rey-mysterio-comments": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T08:19:20.937Z"
+ },
  "https://www.wrestlinginc.com/2341760/aew-dynamite-winter-coming-december-9-2026-hated-loved-opinion-review": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -1973,30 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-04T17:02:53.564Z"
- },
- "https://www.ringsidenews.com/paige-claims-wwe-didnt-give-enough-tv-time-nikki-bella-storyline": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T16:37:32.459Z"
- },
- "https://www.ringsidenews.com/former-wwe-star-eugenes-health-improving-scary-london-hospitalization": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T16:31:13.603Z"
- },
- "https://www.fightful.com/wrestling/elegance-brand-splits-on-12-3-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T16:08:52.056Z"
- },
- "https://www.ringsidenews.com/tony-khan-gives-update-darby-allins-aew-return-blood-guts-injury": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T15:50:16.347Z"
- },
- "https://www.ringsidenews.com/aew-drops-second-toni-storm-tape-featuring-wild-affair-with-hollywood-legend": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T15:18:22.668Z"
  }
 }
