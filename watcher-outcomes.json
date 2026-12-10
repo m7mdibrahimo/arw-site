@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T01:03:29.517Z"
+ },
  "https://www.fightful.com/wrestling/penta-issues-statement-on-if-lucha-libre-exists-in-mexico-its-because-of-rey-mysterio-comments-and-backlash": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -113,11 +118,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T00:54:06.183Z"
- },
- "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يستمران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («سيشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-10T00:44:41.780Z"
  },
  "https://www.wrestlinginc.com/2341627/snoop-dogg-aew-revolution-2027-biopic-unavailable-mercedes-mone": {
   "reason": "مكرر مع خبر نزل قبل كده",
