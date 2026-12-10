@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-dynamite-winter-coming-broadcast-botched-major-technical-issues-tbs": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-10T15:41:30.105Z"
+ },
  "https://www.wrestlinginc.com/2341804/wwe-smackdown-viewership-ratings-november-27-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-27)",
   "retry": false,
