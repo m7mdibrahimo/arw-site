@@ -20,7 +20,9 @@ permalink: "/news/{% if pagination.pageNumber > 0 %}{{ pagination.pageNumber + 1
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 {% set pageNum = pagination.pageNumber + 1 %}
 {#- «اخبار المصارعة الحرة wwe» (8.3، 180 ظهور) و«اخبار المصارعة» (5.8) و«اخبار المصارعة الحرة» (5.3) بيوصلوا للرئيسية مش للأخبار: الصفحة دي بتسمّي WWE وAEW في عنوانها وبياناتها (INCIDENTS #1348). -#}
-<title>أخبار المصارعة الحرة اليوم{% if pageNum > 1 %} - صفحة {{ pageNum }}{% else %} — أخبار WWE وAEW{% endif %} | عرب راسلنج</title>
+{#- «اخبار المصارعة» is weak in every Gulf country (Saudi 11.2، Qatar 6.1، UAE 6.1 — report «الخليج» 2026-12-10) and 7.6 overall: page 1's title carries the newest story's day so the result reads as today's news. Rebuilt with every news build. Head only. -#}
+{% set newsDay = (newsItems[0].date | date) if (pageNum == 1 and newsItems[0] and newsItems[0].date) else "" %}
+<title>أخبار المصارعة الحرة اليوم{% if pageNum > 1 %} - صفحة {{ pageNum }}{% else %}{% if newsDay %} {{ newsDay }}{% endif %} — أخبار WWE وAEW{% endif %} | عرب راسلنج</title>
 <meta name="description" content="آخر أخبار المصارعة الحرة اليوم بالعربية: أخبار WWE وAEW وTNA، انتقالات وإصابات وقرارات ونتائج العروض أولاً بأول.{% if pageNum > 1 %} صفحة {{ pageNum }} من أرشيف الأخبار.{% endif %}">
 <link rel="canonical" href="https://arab-wrestling.com{{ page.url | cleanUrl }}">
 <!-- Open Graph / Facebook -->

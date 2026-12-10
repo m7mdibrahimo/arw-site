@@ -28,7 +28,8 @@ permalink: "{{ fedPage.permalink }}"
 {% set fedLatest = fedPage.latestShow if fedWrestling else false %}
 {% if fedLatest %}{% set fedLatestName = fedLatest.data.headline | replace(r/ \d.*$/, "") | replace(r/^عرض /, "") | replace(r/ *\(.*\)$/, "") | trim %}{% set fedLatestDate = fedLatest.data.event_date | date %}
 {#- …and «عروض aew» / «تحميل عرض aew» / «عرض aew الاخير» (5.3) are how a federation is searched besides «مصارعة wwe»: the title carries both forms, the description the download/latest words. -#}
-<title>مصارعة {{ fed.code }} الحرة: عروض {{ fed.code }} مترجمة، أحدثها {{ fedLatestName }} {{ fedLatestDate }} | عرب راسلنج</title>
+{#- Gulf (2026-12-10 report «الخليج»): Kuwait searches «wwe بالعربي» 5.8 (40 ظهور، 0 نقرة)، «wwe arabic»، «wwe عربي» — the title says «بالعربي». -#}
+<title>مصارعة {{ fed.code }} الحرة بالعربي: عروض {{ fed.code }} مترجمة، أحدثها {{ fedLatestName }} {{ fedLatestDate }} | عرب راسلنج</title>
 <meta name="description" content="مصارعة {{ fed.code }} الحرة ({{ fedAr }}) بالعربي: عرض {{ fed.code }} الأخير {{ fedLatestName }} {{ fedLatestDate }} مترجم كامل، وكل عروض {{ fed.code }} الأسبوعية والشهرية وأخبارها ({{ fed.name }}) مترجمة بالعربي، مشاهدة وتحميل أول بأول بجودة عالية.">
 {% else %}
 <title>مصارعة {{ fed.code }}{% if fedWrestling %} الحرة{% endif %}: عروض وأخبار {{ fed.code }} مترجمة بالعربية{% if fedPage.pageNumber > 1 %} - صفحة {{ fedPage.pageNumber }}{% endif %} | عرب راسلنج</title>
