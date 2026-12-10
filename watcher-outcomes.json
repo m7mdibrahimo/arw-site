@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2342676/wwe-nxt-viewership-ratings-december-1-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-01)",
+  "retry": false,
+  "at": "2026-12-10T20:21:12.105Z"
+ },
  "https://www.fightful.com/wrestling/first-music-video-for-new-alex-shelley-chris-sabin-band-aew-dynamite-highlights-more-fight-size": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T05:08:56.806Z"
- },
- "https://www.fightful.com/wrestling/sherilyn-guerrero-says-rey-mysterio-shared-feedback-following-her-wrestling-debut": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T05:08:56.436Z"
  }
 }

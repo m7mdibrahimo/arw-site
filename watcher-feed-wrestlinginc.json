@@ -1,5 +1,15 @@
 [
   {
+    "id": 3784721205,
+    "link": "https://www.wrestlinginc.com/2342676/wwe-nxt-viewership-ratings-december-1-2026/",
+    "date": "Thu, 10 Dec 2026 20:09:32 +0000",
+    "date_gmt": "2026-12-10T20:09:32.000Z",
+    "title": {
+      "rendered": "WWE NXT Viewership & Ratings Report: 12/1/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-viewership-ratings-report-1212026/l-intro-1796932612.jpg"
+  },
+  {
     "id": 1569291608,
     "link": "https://www.wrestlinginc.com/2342436/tna-matt-hardy-death-bronson-reed-lack-tribute-wwe-raw/",
     "date": "Thu, 10 Dec 2026 18:23:30 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Jacy Jayne Pulled From WWE Live Event Match In Australia, Spotted Limping By Fans"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/jacy-jayne-pulled-from-wwe-live-event-match-in-australia-spotted-limping-by-fans/l-intro-1796847069.jpg"
-  },
-  {
-    "id": 1765820000,
-    "link": "https://www.wrestlinginc.com/2341322/wwe-nxt-viewership-ratings-november-24-2026/",
-    "date": "Wed, 09 Dec 2026 19:35:50 +0000",
-    "date_gmt": "2026-12-09T19:35:50.000Z",
-    "title": {
-      "rendered": "WWE NXT Viewership & Ratings Report: 11/24/2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-viewership-ratings-report-11242026/l-intro-1796844653.jpg"
   }
 ]
