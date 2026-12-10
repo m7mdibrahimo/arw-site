@@ -129,6 +129,11 @@
   "retry": true,
   "at": "2026-12-10T05:36:47.231Z"
  },
+ "https://www.wrestlinginc.com/2338949/aew-dynamite-winter-is-coming-december-9-2026-results": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T05:36:47.231Z"
+ },
  "https://www.fightful.com/wrestling/tna-wrestling-announces-the-hardys-will-remain-with-the-promotion-in-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
