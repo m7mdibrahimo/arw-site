@@ -1,5 +1,15 @@
 [
   {
+    "id": 3421522687,
+    "link": "https://www.wrestlinginc.com/2341804/wwe-smackdown-viewership-ratings-november-27-2026/",
+    "date": "Thu, 10 Dec 2026 15:30:00 +0000",
+    "date_gmt": "2026-12-10T15:30:00.000Z",
+    "title": {
+      "rendered": "WWE Smackdown Viewership & Ratings Report: 11/27/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-viewership-ratings-report-11272026/l-intro-1796895137.jpg"
+  },
+  {
     "id": 3398046344,
     "link": "https://www.wrestlinginc.com/2341785/aew-mjf-will-ospreay-claims-retired-following-injury/",
     "date": "Thu, 10 Dec 2026 15:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW Collision Viewership & Ratings Report, 11/26/2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-collision-viewership-ratings-report-11262026/l-intro-1796802813.jpg"
-  },
-  {
-    "id": 3362845071,
-    "link": "https://www.wrestlinginc.com/2340466/tko-president-mark-shapiro-wwe-partnership-disney/",
-    "date": "Wed, 09 Dec 2026 15:00:00 +0000",
-    "date_gmt": "2026-12-09T15:00:00.000Z",
-    "title": {
-      "rendered": "TKO President Mark Shapiro Comments On WWE Partnership With Disney"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/tko-president-mark-shapiro-comments-on-wwe-partnership-with-disney/l-intro-1796796857.jpg"
   }
 ]
