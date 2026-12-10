@@ -144,11 +144,6 @@
   "retry": true,
   "at": "2026-12-10T23:17:45.512Z"
  },
- "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T23:07:37.655Z"
- },
  "https://www.wrestlinginc.com/2342884/wwe-marvel-set-co-promote-worlds-collide-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
