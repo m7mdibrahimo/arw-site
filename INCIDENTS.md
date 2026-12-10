@@ -12420,3 +12420,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 اللي حصل: خبر نتائج CMLL Martes كتب «CMLL World Welterweight Championship» «بطولة العالم للوزن الخفيف».
 السبب: Gemini خلط بين Welterweight وLightweight ومفيش فحص بيقارن فئة الوزن بالمصدر.
 الإصلاح: اتصلح الخبر، وfixWelterweightAsLightweight في processPost بتحول «الوزن الخفيف» لـ«وزن الويلتر» لما المصدر فيه Welterweight بس، مع سطر في دليل الأسلوب واختبار.
+
+## #1596 — 2026-12-10: «عكس حركة… لصالح ريجينغ فاير» و«تواجه بانديدو وبرودي كينج»
+اللي حصل: خبر Continental Classic الليلة السابعة ترجم «countered into the Raging Fire» لـ«لصالح ريجينغ فاير»، وكتب «تواجه» بفعل مؤنث لرجلين، وجملة جاي وايت في البداية كانت ملخبطة.
+السبب: Gemini ترجم «into» حرفيًا ومفيش تصحيح ثابت للصيغة دي.
+الإصلاح: الخبر اتصلح بنفس الرابط، وتصحيح regex في corrections.json يحوّل «عكس حركة X لصالح Y» لـ«إلى حركة Y» + سطر في دليل الأسلوب + اختبار tests/corrections-1596.test.mts.
