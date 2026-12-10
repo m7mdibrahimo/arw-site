@@ -1,5 +1,15 @@
 [
   {
+    "id": 343173,
+    "link": "https://www.fightful.com/wrestling/wwe-evolve-results-12-9/",
+    "date": "2026-12-09T21:17:12",
+    "date_gmt": "2026-12-10T02:17:12",
+    "title": {
+      "rendered": "WWE EVOLVE Results (12/9)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04212900/wwe_evolve_1.jpg"
+  },
+  {
     "id": 343161,
     "link": "https://www.fightful.com/wrestling/kemalito-assists-death-riders-at-aew-dynamite-winter-is-coming/",
     "date": "2026-12-09T20:38:56",
@@ -288,15 +298,5 @@
       "rendered": "Kayla Becker (Kayla Braxton) Feels She Was Scapegoated By WWE During COVID, Details Lack Of Support While Getting Death Threats"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09105236/Screenshot-2026-12-09-at-10.52.12-AM.png"
-  },
-  {
-    "id": 343067,
-    "link": "https://www.fightful.com/wrestling/jacy-jayne-pulled-from-six-woman-tag-match-at-wwe-melbourne-live-event/",
-    "date": "2026-12-09T10:31:37",
-    "date_gmt": "2026-12-09T15:31:37",
-    "title": {
-      "rendered": "Jacy Jayne Pulled From Six Woman Tag Match At WWE Melbourne Live Event"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/12212607/029_MITB_10102026CM_155144-e1791854783704.jpg"
   }
 ]
