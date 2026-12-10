@@ -1211,3 +1211,14 @@ test('corrections fix Jim Ross role and «الموهبة» agreement (INCIDENTS 
   assert.equal(applyCorrections('لتكريم مذيع الحلبة المخضرم جيم روس'), 'لتكريم المعلق المخضرم جيم روس');
   assert.equal(applyCorrections('ليخوض الموهبة السعودي فهد التويجري'), 'ليخوض الموهبة السعودية فهد التويجري');
 });
+
+test('corrections fix Eli Drake, a doubled «كبير وكبير» and «اعجاب» (INCIDENTS #1602)', () => {
+  const out = applyCorrections('كان يعرف باسم إيه جيه لي درايك وحظيت بدعم كبير وكبير لكن اعجابه ازداد، وتزداد أكثر وأكثر');
+  assert.match(out, /إيلاي دريك/);
+  assert.doesNotMatch(out, /إيه جيه لي/);
+  assert.match(out, /بدعم كبير لكن/);
+  assert.match(out, /لكن إعجابه/);
+  assert.match(out, /أكثر وأكثر/);
+  const names = JSON.parse(fs.readFileSync('scripts/wrestler-names.json', 'utf8'));
+  assert.equal(names['Eli Drake'], 'إيلاي دريك');
+});
