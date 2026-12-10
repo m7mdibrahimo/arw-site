@@ -1,8 +1,13 @@
 {
- "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
+ "https://www.ringsidenews.com/wwes-current-strategy-counter-aew-revolution-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T18:11:47.111Z"
+  "at": "2026-12-10T18:15:52.114Z"
+ },
+ "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، تقرير نتائج بلا أي نتيجة",
+  "retry": true,
+  "at": "2026-12-10T18:14:51.173Z"
  },
  "https://www.fightful.com/wrestling/mjf-the-only-way-youll-see-me-anywhere-near-cm-punk-again-is-if-im-pissing-or-shitting-on-his-grave": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
