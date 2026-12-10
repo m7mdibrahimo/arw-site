@@ -12,82 +12,87 @@
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-10": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T15:03:08.937Z"
+  "at": "2026-12-10T15:08:38.695Z"
  },
  "https://www.fightful.com/wrestling/semifinals-set-in-njpw-world-tag-league-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T15:03:07.598Z"
+  "at": "2026-12-10T15:08:38.164Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T15:02:16.869Z"
+  "at": "2026-12-10T15:08:37.686Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-14-results-12-10": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T15:02:16.790Z"
+  "at": "2026-12-10T15:08:37.616Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-spoilers-taped-on-12-9": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T15:00:11.064Z"
+  "at": "2026-12-10T15:08:37.175Z"
  },
  "https://www.fightful.com/wrestling/athena-hits-four-years-as-roh-womens-champion": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Deonna Purrazzo",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T15:00:10.999Z"
+  "at": "2026-12-10T15:08:37.104Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T14:58:54.191Z"
+  "at": "2026-12-10T15:08:36.529Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-night-seven-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T14:58:54.129Z"
+  "at": "2026-12-10T15:08:36.457Z"
  },
  "https://www.fightful.com/wrestling/wwe-evolve-results-12-9": {
-  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T14:58:53.973Z"
+  "at": "2026-12-10T15:08:36.276Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-12-4-viewership-increases-demo-rating-drops": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T14:57:23.067Z"
+  "at": "2026-12-10T15:08:35.818Z"
  },
  "https://www.fightful.com/wrestling/penta-issues-statement-on-if-lucha-libre-exists-in-mexico-its-because-of-rey-mysterio-comments-and-backlash": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T14:56:48.217Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T15:08:35.236Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-results-12-9-mixed-mayhem-in-mexico-continental-classic": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T14:55:42.593Z"
+  "at": "2026-12-10T15:08:34.291Z"
  },
  "https://www.fightful.com/wrestling/club-wwe-revives-shirt-design-from-cody-rhodes-indie-run": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-10T14:55:42.527Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T15:08:34.205Z"
  },
  "https://www.fightful.com/wrestling/343140-orange-cassidy-dua-lipa": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T14:53:57.671Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T15:08:33.190Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-to-face-baron-corbin-on-12-11-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-10T14:51:27.685Z"
+  "at": "2026-12-10T15:08:30.908Z"
  },
  "https://www.fightful.com/wrestling/andrade-el-idolo-returning-to-cmll-at-arena-coliseo": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T15:08:30.829Z"
+ },
+ "https://www.ringsidenews.com/mjf-defends-john-cena-against-people-judging-him-not-wanting-kids": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-12-10T14:51:27.620Z"
+  "at": "2026-12-10T14:55:59.486Z"
  },
  "https://www.fightful.com/wrestling/la-knight-when-this-ride-is-over-its-over": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1988,10 +1993,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T20:53:51.079Z"
- },
- "https://www.ringsidenews.com/wwe-smackdown-viewership-sees-slight-drop-november-27-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T20:13:07.061Z"
  }
 }
