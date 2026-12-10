@@ -1,5 +1,25 @@
 [
   {
+    "id": 340442,
+    "link": "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive/",
+    "date": "2026-12-10T07:49:00",
+    "date_gmt": "2026-12-10T12:49:00",
+    "title": {
+      "rendered": "NJPW World Tag League 2026 Standings And Results Archive"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/08093301/Untitled-Design-1.jpg"
+  },
+  {
+    "id": 343199,
+    "link": "https://www.fightful.com/wrestling/njpw-world-tag-league-night-14-results-12-10/",
+    "date": "2026-12-10T07:45:27",
+    "date_gmt": "2026-12-10T12:45:27",
+    "title": {
+      "rendered": "NJPW World Tag League Night 14 Results (12/10)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/10074456/20261210_WTL_08.jpg"
+  },
+  {
     "id": 343197,
     "link": "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-spoilers-taped-on-12-9/",
     "date": "2026-12-10T06:57:30",
@@ -278,25 +298,5 @@
       "rendered": "Randy Orton Recounts First Time Seeing Brock Lesnar In OVW"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/20184344/maxresdefault-36.jpg"
-  },
-  {
-    "id": 343079,
-    "link": "https://www.fightful.com/wrestling/hangman-page-i-begrudgingly-at-times-have-a-tremendous-amount-of-respect-for-mox-and-the-things-hes-done-in-aew/",
-    "date": "2026-12-09T13:07:07",
-    "date_gmt": "2026-12-09T18:07:07",
-    "title": {
-      "rendered": "Hangman Page: I Begrudgingly At Times Have A Tremendous Amount Of Respect For Mox And The Things He&#8217;s Done In AEW"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09130711/maxresdefault-44.jpg"
-  },
-  {
-    "id": 343082,
-    "link": "https://www.fightful.com/boxing/tyson-fury-vs-anthony-joshua-betting-odds-courtesy-of-mybookie/",
-    "date": "2026-12-09T12:48:42",
-    "date_gmt": "2026-12-09T17:48:42",
-    "title": {
-      "rendered": "Tyson Fury vs. Anthony Joshua Betting Odds Courtesy Of MyBookie"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/24085022/Screenshot-2026-09-24-at-8.47.04-AM.png"
   }
 ]
