@@ -205,7 +205,7 @@ async function main() {
   fs.writeFileSync(histFile, JSON.stringify(history, null, 1) + "\n");
   const prevDay = history.length > 1 ? history[history.length - 2] : null;
 
-  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf };
+  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
   const problems = findProblems(report);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.rmSync(path.join(OUT_DIR, "search-console-error.txt"), { force: true });
