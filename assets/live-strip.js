@@ -1,12 +1,15 @@
 /* «بث مباشر» on the home page (INCIDENTS #1537): the strip under the hero tells of the section, and of the show that is
    on now («مباشر الآن») and every coming one of the section (its countdown, in the visitor's own time). One request a visit,
    kept for two minutes in the tab; again each minute only while a show is close or on.
-   A show that ended stays a day while its full show is out on the site («شاهد العرض كاملًا مترجمًا», INCIDENTS #1543),
+   A show that ended leaves at once (owner 2026-12-10; it used to stay a day pointing at its full show, INCIDENTS #1543),
    and the shows are turned by hand too: the arrows and the marks of the strip (owner 2026-11-26). */
 (function () {
   var box = document.getElementById('lvBox'), a = document.getElementById('lvStrip');
   if (!box || !a) return;
-  var API = 'https://arw-site-bot.m7mdibrahimpc.workers.dev/live/data', RECENT = '/live/recent.json', DONE_KEEP = 24 * 3600000;
+  var API = 'https://arw-site-bot.m7mdibrahimpc.workers.dev/live/data', RECENT = '/live/recent.json',
+    // a show that ended leaves the strip at once, even when its full show is out (owner 2026-12-10: «لما العرض ينضاف مش
+    // عايز الحاجات ال شبه كدا في البث المباشر فوق» — the «انتهى البث · شاهد العرض كاملًا مترجمًا» card); it was a day
+    DONE_KEEP = 0;
   var navEl = document.getElementById('lvsNav'), recent = null;
   var tEl = document.getElementById('lvsT'), sEl = document.getElementById('lvsS'), tagEl = document.getElementById('lvsTag'), cdEl = document.getElementById('lvsCd'), goEl = document.getElementById('lvsGo'),
     imEl = document.getElementById('lvsIm'), dotsEl = document.getElementById('lvsDots'), fedEl = document.getElementById('lvsFed'), hEl = document.getElementById('lvsH'), mEl = document.getElementById('lvsM'), xEl = document.getElementById('lvsX'), shownImg = '';

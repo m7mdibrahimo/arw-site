@@ -166,7 +166,7 @@ test('the home page tells of the section; the live page links the full show once
   assert.match(home, /\.lvs-dots button\.on \.tr i\{ animation:lvs-run var\(--lvs-turn, 7s\) linear both; \}/);
   assert.match(home, /\.lvs\.is-paused \.lvs-dots button\.on \.tr i\{ animation-play-state:paused; \}/);
   assert.match(stripJs, /box\.classList\.add\('is-paused'\)/); assert.doesNotMatch(stripJs, /box\.className =/);
-  assert.match(stripJs, /tEl\.textContent = 'شاهد ' \+ nm\(show\) \+ ' كاملًا مترجمًا'/); assert.match(stripJs, /DONE_KEEP = 24 \* 3600000/);
+  assert.match(stripJs, /tEl\.textContent = 'شاهد ' \+ nm\(show\) \+ ' كاملًا مترجمًا'/); assert.match(stripJs, /DONE_KEEP = 0;/); // owner 2026-12-10: an ended show leaves the strip at once
   assert.match(stripJs, /RECENT = '\/live\/recent\.json'/);
   // phones: «بث مباشر» is a tab of the bottom bar, after «العروض» (owner 2026-11-25)
   const feat = fs.readFileSync('assets/features.js', 'utf8');
