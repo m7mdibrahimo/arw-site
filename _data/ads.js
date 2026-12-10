@@ -18,6 +18,14 @@ module.exports = {
     { src: "https://the.gatekeeperconsent.com/cmp.min.js", attrs: { "data-cfasync": "false" }, async: false },
     { src: "https://www.ezojs.com/ezoic/sa.min.js" },
     { src: "https://ezoicanalytics.com/analytics.js", async: false },
+    // Monetag back beside Adsterra, in places Adsterra has none (owner 2026-12-10: «زود اعلانات علي ال موجودة ولكن من
+    // موقع مونتاج … في اماكن مختلفة … مش هتحط مكانه انت هتزود»). Its own scripts in our pages, like Ezoic's
+    // (INCIDENTS #48 kept networks out; the owner chose this). Site 3614220, verified by the meta tag in theme-init.
+    // Never for «العضوية المميزة»: theme-init loads this list only when window.arwShowAds() is true.
+    //   • In-Page Push (zone 12458289): the small push-style box in a corner of the page
+    //   • Vignette (zone 12464349): a full-screen ad between two pages, with its own close button
+    { src: "https://nap5k.com/tag.min.js", attrs: { "data-zone": "12458289" } },
+    { src: "https://n6wxm.com/vignette.min.js", attrs: { "data-zone": "12464349" } },
   ],
   ezoic: true,
   // The ad spots in a page (owner 2026-12-09: «اعمل اي حاجة المهم يدخلي فلوس … ولو عايز تحط كذا شركة اعلانات حط عادي»):

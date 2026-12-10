@@ -1,5 +1,6 @@
 {# Applies the saved theme BEFORE the first paint (it used to run at the end of <body>,
    so dark-mode readers saw the light page flash on every load). Keep it first in <head>. #}
+<meta name="monetag" content="33336bf1d04b175ade604216ca29247f">
 <script>(function(){var t=null;try{t=localStorage.getItem('arw-theme');}catch(e){}if(t!=='dark'&&t!=='light'){try{var m=document.cookie.match(/(?:^|; )arw-theme=([^;]*)/);if(m)t=decodeURIComponent(m[1]);}catch(e){}}var d=document.documentElement;if(t==='dark')d.classList.add('arw-dark');d.classList.add('arw-am-on');window.arwShowAds=function(){return !d.classList.contains('arw-is-prem');};try{var s=JSON.parse(localStorage.getItem('arw-member')||'null'),m=s&&s.token&&s.member;if(m){d.classList.add('arw-in');if(Number(localStorage.getItem('arw-cw-n'))>0)d.classList.add('arw-has-cw');}var v=false;try{localStorage.removeItem('arw-ads-view');v=!!(m&&m.official)&&typeof location!=='undefined'&&/[?&]ads=on\b/.test(location.search);}catch(e){}window.arwAdsView=v;if(m&&(m.official||Number(m.premium)>Date.now())&&!v)d.classList.add('arw-is-prem');}catch(e){}})();</script>
 {# The owner's own browser is signed in to the site's account, which has the membership, so it never saw an ad and the
    pop looked broken (owner 2026-12-09: «الاعلانات المنبثقة مش ظاهر عندي خالص اي اعلان»). «?ads=on» on a page shows
