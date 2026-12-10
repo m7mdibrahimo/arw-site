@@ -1,8 +1,8 @@
 {
- "https://www.ringsidenews.com/ethan-case-arrested-felony-charge-allegedly-pocketing-money-meant-wrestlers": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T13:17:35.107Z"
+ "https://www.ringsidenews.com/rhea-ripley-pushes-wwe-bring-wrestlemania-australia": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T13:48:46.700Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-10": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -73,6 +73,11 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-10T13:17:45.457Z"
+ },
+ "https://www.ringsidenews.com/ethan-case-arrested-felony-charge-allegedly-pocketing-money-meant-wrestlers": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-10T13:17:35.107Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-to-face-baron-corbin-on-12-11-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-04T19:24:12.799Z"
- },
- "https://www.fightful.com/wrestling/aj-francis-vs-ricky-sosa-1-contenders-match-the-dollhouse-in-action-more-set-for-12-10-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-04T18:46:51.726Z"
  }
 }
