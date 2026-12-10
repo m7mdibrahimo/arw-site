@@ -6414,7 +6414,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثامنة) 02.12.2026 مترجم",
-    "lastAttempt": 1796922231493,
+    "lastAttempt": 1796923123480,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6733,15 +6733,11 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثالثة عشر) 09.12.2026 مترجم",
-    "lastAttempt": 1796922283924,
-    "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
-    },
-    "processing": [
-      "instagram_story"
-    ],
+    "lastAttempt": 1796923166895,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6752,9 +6748,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض داينامايت 09.12.2026 مترجم",
-    "lastAttempt": 1796909119052,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796923168787,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
