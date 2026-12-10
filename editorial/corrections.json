@@ -1,6 +1,7 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+  {"wrong":"(?<p>(?:ال)?طاولات) و(?<a>ال)?سلال و(?<b>ال)?(?:سلاسل|كراسي)","right":"$<p> و$<a>سلالم و$<b>كراسي","regex":true,"note":"TLC = «طاولات وسلالم وكراسي» — «سلال» و«سلاسل» غلط (خبر كيلاني جوردان 2026-12-10، INCIDENTS #1607)"},
   {"wrong":"أن س(?<v>[تين](?:قوم|كون|شهد|عود|بدأ|تم|واجه|حصل|خوض|دخل|عرض|قدم|سجل|غيب|نافس|ظهر|حضر|بقى|صبح|خرج|فوز|عمل|ستمر|ستغرق|نتقل|ركز))","right":"أن $<v>","regex":true,"note":"«أن ستقوم/أن سيكون» خطأ نحوي: بعد «أن» يجي المضارع من غير «س» — «أن تقوم/أن يكون» (خبر Worlds Collide Doomsday 2026-12-10، INCIDENTS #1603)"},
   {"wrong":"عرقلته الواضحة","right":"عرجه الواضح","note":"«clearly limping» = «عرجه الواضح» مش «عرقلته» (بانديدو، INCIDENTS #1600)"},
   {"wrong":"(?<pre>عكس(?:ه|ها)? (?:حركة|محاولة) [^،.\\n]{1,60}?) لصالح(?: حركة)?","right":"$<pre> إلى حركة","regex":true,"note":"«countered into Raging Fire» = «عكس حركة X إلى حركة Y» مش «لصالح» (خبر Continental Classic الليلة السابعة 2026-12-10، INCIDENTS #1596)"},
