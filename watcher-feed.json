@@ -1,5 +1,25 @@
 [
   {
+    "id": 343279,
+    "link": "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective/",
+    "date": "2026-12-10T16:22:16",
+    "date_gmt": "2026-12-10T21:22:16",
+    "title": {
+      "rendered": "Iconic Clusterfuck And PWJ Added To GCW The Collective"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/10162125/Screenshot-2026-12-10-at-4.20.53-PM.png"
+  },
+  {
+    "id": 343278,
+    "link": "https://www.fightful.com/boxing/nick-khan-calls-eddie-hearn-a-nice-kid-theres-no-better-promoter-than-dana-white/",
+    "date": "2026-12-10T16:21:50",
+    "date_gmt": "2026-12-10T21:21:50",
+    "title": {
+      "rendered": "Nick Khan Calls Eddie Hearn A &#8216;Nice Kid&#8217;: &#8220;There’s No Better Promoter Than Dana White&#8221;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/23165135/Screenshot-48-1.png"
+  },
+  {
     "id": 343275,
     "link": "https://www.fightful.com/wrestling/bodyzoi-pressure-results-12-6-ricky-sosa-vs-mustafa-ali/",
     "date": "2026-12-10T16:02:12",
@@ -278,25 +298,5 @@
       "rendered": "Athena Hits Four Years As ROH Women&#8217;s Champion"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/11224119/Gvn8FuJW0AAnFwX-e1752288112603.jpg"
-  },
-  {
-    "id": 343193,
-    "link": "https://www.fightful.com/wrestling/julissa-mexa-signs-with-aew/",
-    "date": "2026-12-09T22:48:28",
-    "date_gmt": "2026-12-10T03:48:28",
-    "title": {
-      "rendered": "Julissa Mexa Signs With AEW"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09224810/Screenshot-2026-12-09-at-10.47.47-PM.png"
-  },
-  {
-    "id": 343184,
-    "link": "https://www.fightful.com/wrestling/five-continental-classic-matches-set-for-12-16-aew-dynamite-collision/",
-    "date": "2026-12-09T22:43:05",
-    "date_gmt": "2026-12-10T03:43:05",
-    "title": {
-      "rendered": "Five Continental Classic Matches Set For 12/16 AEW Dynamite/Collision"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/11/17205504/aew_continental_classic_1.jpg"
   }
 ]
