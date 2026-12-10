@@ -24,8 +24,15 @@ permalink: "{{ fedPage.permalink }}"
     carries its Arabic spelling and full name as alternate names; nothing on the page changes. -#}
 {% set fedAr = {"WWE": "دبليو دبليو إي", "AEW": "إيه إي دبليو", "NJPW": "نيو جابان", "TNA": "تي إن إيه", "ROH": "رينج أوف أونر"}[fed.code] %}
 {% set fedWrestling = fedAr %}
+{#- CTR (seo/search-console.md 2026-12-10): /federation/wwe/ had 14,811 impressions at 2.9 but 200 clicks (1.4٪) — the same old title every day. Page 1 of a wrestling federation now names its newest show and date in the title and description, so the result looks fresh and says what's new; it changes with every build. Head only, nothing visible changes. -#}
+{% set fedLatest = fedPage.latestShow if fedWrestling else false %}
+{% if fedLatest %}{% set fedLatestName = fedLatest.data.headline | replace(r/ \d.*$/, "") | replace(r/^عرض /, "") | replace(r/ *\(.*\)$/, "") | trim %}{% set fedLatestDate = fedLatest.data.event_date | date %}
+<title>مصارعة {{ fed.code }} الحرة مترجمة بالعربي — أحدثها {{ fedLatestName }} {{ fedLatestDate }} | عرب راسلنج</title>
+<meta name="description" content="مصارعة {{ fed.code }} الحرة ({{ fedAr }}) بالعربي: أحدث العروض {{ fedLatestName }} {{ fedLatestDate }} مترجم كامل، وكل عروض وأخبار {{ fed.code }} ({{ fed.name }}) مترجمة باللغة العربية بجودة عالية، مشاهدة وتحميل أول بأول.">
+{% else %}
 <title>مصارعة {{ fed.code }}{% if fedWrestling %} الحرة{% endif %}: عروض وأخبار {{ fed.code }} مترجمة بالعربية{% if fedPage.pageNumber > 1 %} - صفحة {{ fedPage.pageNumber }}{% endif %} | عرب راسلنج</title>
 <meta name="description" content="مصارعة {{ fed.code }}{% if fedWrestling %} الحرة ({{ fedAr }}){% endif %} بالعربي: شاهد وحمّل جميع عروض وأخبار {{ fed.code }} ({{ fed.name }}) مترجمة باللغة العربية بجودة عالية.{% if fedPage.pageNumber > 1 %} صفحة {{ fedPage.pageNumber }}.{% endif %}">
+{% endif %}
 <link rel="canonical" href="https://arab-wrestling.com{{ fedPage.url }}">
 <script type="application/ld+json">
 {

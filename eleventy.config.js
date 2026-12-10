@@ -2299,6 +2299,13 @@ module.exports = function(eleventyConfig) {
         return f === fed.code.toUpperCase() || f === fed.slug.toUpperCase();
       });
       const totalPages = Math.max(1, Math.ceil(fedItems.length / pageSize));
+      // The federation's newest show by event date (current shows only, not nostalgia) — named in page 1's head title for a fresh-looking Google result (pages/federation.njk).
+      let latestShow = null;
+      fedItems.forEach(function (item) {
+        if (item.kind !== "show" || !/content\/shows\//.test(item.inputPath || "") || !item.data.event_date || !item.data.headline) return;
+        const t = new Date(item.data.event_date).getTime();
+        if (!isNaN(t) && (!latestShow || t > new Date(latestShow.data.event_date).getTime())) latestShow = item;
+      });
 
       const hrefs = [];
       for (let p = 1; p <= totalPages; p++) {
@@ -2348,6 +2355,7 @@ module.exports = function(eleventyConfig) {
           totalPages: totalPages,
           items: pageItems,
           totalItems: fedItems.length,
+          latestShow: p === 1 ? latestShow : null,
           permalink: hrefs[p - 1] + "index.html",
           url: hrefs[p - 1],
           previousHref: prevUrl,
