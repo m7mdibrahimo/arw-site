@@ -114,11 +114,6 @@
   "retry": false,
   "at": "2026-12-10T17:26:09.358Z"
  },
- "https://www.ringsidenews.com/kayla-braxton-leaves-twitter-backlash-oba-femi-wwe-criticism": {
-  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-10T17:25:02.725Z"
- },
  "https://www.ringsidenews.com/rey-mysterios-opponents-revealed-final-wwe-match-madison-square-garden": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
