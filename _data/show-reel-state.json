@@ -6368,15 +6368,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض تي ان ايه اكسبلوجن 27.11.2026 مترجم",
-    "lastAttempt": 1796885354730,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796886236204,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261203215548-aew-dynamite-02-12-2026": {
     "publishedAt": 1796328693383,
