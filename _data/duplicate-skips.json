@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2322905/wwe-royal-rumble-2028-host-city-orlando-florida-frontrunner/": {
-    "matchedFile": "20261119214726-مسؤولو-wwe-يعتقدون-أن-ملعب-camping-world-stadium-في-أورلاندو-هو-المرشح-الأبرز-لاستضافة-عرض-royal-rumble-2028.md",
-    "reason": "الخبر الجديد يتناول نفس الحدث تماماً (ترشيح ملعب كامبينغ وورلد في أورلاندو لاستضافة عرض Royal Rumble 2028 وخطط عرض WrestleMania 47) وهو مدفوع بنفس التقارير الصحفية المذكورة في الخبر رقم 0 المنشور بالفعل.",
-    "at": "2026-11-20T15:23:06.657Z"
-  },
   "https://www.fightful.com/wrestling/johnny-gargano-sami-zayn-is-hope-for-guys-like-me/": {
     "matchedFile": "20261120184013-جوني-جارجانو-يؤكد-أن-سامي-زين-وعده-بنزال-على-بطولة-wwe.md",
     "reason": "الخبر الجديد يعيد سرد نفس التصريحات والمواضيع التي وردت في الخبر رقم 0، وتحديداً حديث جوني جارجانو عن علاقته بسامي زين، تشابه مسيرتهما، ووعد زين له بنزال على اللقب، وهي تفاصيل مكررة من نفس المقابلة.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
     "reason": "الخبر الجديد يغطي نفس نتائج نزالات بطولة Continental Classic وعرض AEW Dynamite (9 ديسمبر 2026) التي تم نشرها بالفعل في الخبر رقم 1.",
     "at": "2026-12-10T08:28:34.235Z"
+  },
+  "https://www.ringsidenews.com/aew-dynamite-winter-coming-results-highlights-key-moments-december-9-2026/": {
+    "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
+    "reason": "الخبر الجديد يغطي نتائج عرض AEW Dynamite (تحديداً نزال الفرق المختلط وبطولة Continental Classic) الذي أقيم في 9/10 ديسمبر 2026، وهو نفس الحدث والنتائج المغطاة بالفعل في الخبر رقم 0.",
+    "at": "2026-12-10T08:38:43.543Z"
   }
 }
