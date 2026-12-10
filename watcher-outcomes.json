@@ -99,11 +99,6 @@
   "retry": false,
   "at": "2026-12-10T15:12:19.475Z"
  },
- "https://www.ringsidenews.com/aew-dynamite-winter-coming-broadcast-botched-major-technical-issues-tbs": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-10T15:07:04.636Z"
- },
  "https://www.ringsidenews.com/mjf-defends-john-cena-against-people-judging-him-not-wanting-kids": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
