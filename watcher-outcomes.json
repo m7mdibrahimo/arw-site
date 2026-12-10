@@ -114,10 +114,15 @@
   "retry": true,
   "at": "2026-12-10T02:07:05.712Z"
  },
- "https://www.ringsidenews.com/kayla-braxton-worries-people-see-her-failure-wwe-exit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.wrestlinginc.com/2338949/aew-dynamite-winter-is-coming-december-9-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T01:49:41.169Z"
+  "at": "2026-12-10T02:00:59.297Z"
+ },
+ "https://www.wrestlinginc.com/2341250/matt-jeff-hardy-staying-tna-wrestling-2027-recent-report": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-10T02:00:59.223Z"
  },
  "https://www.fightful.com/wrestling/kc-navarro-discusses-appearing-on-subwaymania-it-was-so-much-fun-i-would-do-it-again": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
