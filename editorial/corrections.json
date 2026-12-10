@@ -1,6 +1,9 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+  {"wrong":"(?<p>في|إلى|بهدف|من أجل) استبق","right":"$<p> استباق","regex":true,"note":"المصدر بعد «في/إلى» يُكتب «استباق» مش «استبق» (خبر استراتيجية WWE ضد Revolution 2027، INCIDENTS #1608)"},
+  {"wrong":"(?<a>ال)?إبكار بال(?<n>إعلان|كشف|طرح)","right":"ال$<n> المبكر","regex":true,"note":"«الإبكار بالإعلان» ثقيلة: «الإعلان المبكر» (INCIDENTS #1608)"},
+  {"wrong":"اللقطة التي تعرض لها","right":"الحركة التي تعرض لها","note":"spot في المصارعة = حركة مش لقطة (خبر مات هاردي عن برونسون ريد، INCIDENTS #1608)"},
   {"wrong":"(?<p>(?:ال)?طاولات) و(?<a>ال)?سلال و(?<b>ال)?(?:سلاسل|كراسي)","right":"$<p> و$<a>سلالم و$<b>كراسي","regex":true,"note":"TLC = «طاولات وسلالم وكراسي» — «سلال» و«سلاسل» غلط (خبر كيلاني جوردان 2026-12-10، INCIDENTS #1607)"},
   {"wrong":"أن س(?<v>[تين](?:قوم|كون|شهد|عود|بدأ|تم|واجه|حصل|خوض|دخل|عرض|قدم|سجل|غيب|نافس|ظهر|حضر|بقى|صبح|خرج|فوز|عمل|ستمر|ستغرق|نتقل|ركز))","right":"أن $<v>","regex":true,"note":"«أن ستقوم/أن سيكون» خطأ نحوي: بعد «أن» يجي المضارع من غير «س» — «أن تقوم/أن يكون» (خبر Worlds Collide Doomsday 2026-12-10، INCIDENTS #1603)"},
   {"wrong":"عرقلته الواضحة","right":"عرجه الواضح","note":"«clearly limping» = «عرجه الواضح» مش «عرقلته» (بانديدو، INCIDENTS #1600)"},
