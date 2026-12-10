@@ -223,6 +223,8 @@
       if (left <= 0) { clearInterval(tick); gate.querySelector('.arw-pr-t').hidden = true; go.hidden = false; go.focus(); }
     }, 1000);
     go.addEventListener('click', function () {
+      // «شاهد العرض الآن» opens a pop too (owner 2026-12-10: «حط اعلانات منبثقه … في كل حتة»), the gap still kept
+      popNow(true);
       if (gate && gate.parentNode) gate.parentNode.removeChild(gate);
       gate = null;
       target.click();
