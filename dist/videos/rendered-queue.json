@@ -25632,16 +25632,16 @@
     "renderedAt": 1796908829513
   },
   {
-    "videoUrl": "/videos/reel-20261210174711-wwe-evolve-09-12-2026.mp4",
-    "filename": "reel-20261210174711-wwe-evolve-09-12-2026.mp4",
-    "title": "عرض ايفولف 09.12.2026 مترجم",
-    "secondaryTitle": "WWE Evolve 09.12.2026",
-    "description": "عرض ايفولف مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261210174711-wwe-evolve-09-12-2026",
+    "videoUrl": "/videos/reel-20261210174949-wwe-main-event-09-12-2026.mp4",
+    "filename": "reel-20261210174949-wwe-main-event-09-12-2026.mp4",
+    "title": "عرض مين ايفنت 09.12.2026 مترجم",
+    "secondaryTitle": "WWE Main Event 09.12.2026",
+    "description": "عرض مين ايفنت مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261210174949-wwe-main-event-09-12-2026",
     "kind": "show",
-    "slug": "20261210174711-wwe-evolve-09-12-2026",
-    "image": "/content/images/fs0s51fr687inpk6.jpg",
-    "renderedAt": 1796918026647
+    "slug": "20261210174949-wwe-main-event-09-12-2026",
+    "image": "/content/images/bu3i6v64skt3oyqa.jpg",
+    "renderedAt": 1796918674763
   },
   {
     "videoUrl": "/videos/reel-20261207135021-lucha-libre-aaa-05-12-2026.mp4",
@@ -25653,7 +25653,7 @@
     "kind": "show",
     "slug": "20261207135021-lucha-libre-aaa-05-12-2026",
     "image": "/content/images/234scv0kv12rdpei.jpg",
-    "renderedAt": 1796918114996
+    "renderedAt": 1796918784107
   },
   {
     "videoUrl": "/videos/reel-20261207135206-mlw-fusion-05-12-2026.mp4",
@@ -25665,7 +25665,7 @@
     "kind": "show",
     "slug": "20261207135206-mlw-fusion-05-12-2026",
     "image": "/content/images/d3tsw18jfeyqwwbp.jpg",
-    "renderedAt": 1796918201239
+    "renderedAt": 1796918891551
   },
   {
     "videoUrl": "/videos/reel-20261207135843-ufc-fight-night-295-adesanya-v.mp4",
@@ -25677,6 +25677,18 @@
     "kind": "show",
     "slug": "20261207135843-ufc-fight-night-295-adesanya-v",
     "image": "/content/images/j1kipeh3xtbohxa1.jpg",
-    "renderedAt": 1796918285009
+    "renderedAt": 1796918996961
+  },
+  {
+    "videoUrl": "/videos/reel-20261210174711-wwe-evolve-09-12-2026.mp4",
+    "filename": "reel-20261210174711-wwe-evolve-09-12-2026.mp4",
+    "title": "عرض ايفولف 09.12.2026 مترجم",
+    "secondaryTitle": "WWE Evolve 09.12.2026",
+    "description": "عرض ايفولف مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261210174711-wwe-evolve-09-12-2026",
+    "kind": "show",
+    "slug": "20261210174711-wwe-evolve-09-12-2026",
+    "image": "/content/images/fs0s51fr687inpk6.jpg",
+    "renderedAt": 1796919102703
   }
 ]
