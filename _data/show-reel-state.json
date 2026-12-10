@@ -6340,15 +6340,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال مارتيس بوبيولاريس 01.12.2026 مترجم",
-    "lastAttempt": 1796881814202,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796882695800,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261203214600-njpw-world-tag-league-night-7-01-12-2026": {
     "publishedAt": 1796327840777,
@@ -6639,6 +6636,6 @@
       "instagram_story"
     ],
     "needsReview": true,
-    "reviewNotified": false
+    "reviewNotified": true
   }
 }
