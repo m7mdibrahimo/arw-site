@@ -89,6 +89,12 @@ const DUAL_SPAN_ADJ: Record<string, string> = {
 };
 export function fixTimeDuals(text: string): string {
   if (!text) return text;
+  // «two days a week» counts days, it is not a span of time: Rhea Ripley's rehab «cut from three days to two»
+  // went live as «من ثلاثة أيام إلى ثماني وأربعين ساعة أسبوعيا» (INCIDENTS #1600). After «N أيام … إلى» the
+  // two days become «اثنين»; before «أسبوعيا/في الأسبوع/كل أسبوع» they become «اثنين من أيام الأسبوع».
+  text = text
+    .replace(new RegExp(`(أيام(?:\\s+(?:أسبوعيا|في الأسبوع|كل أسبوع))?\\s+(?:إلى|الى))\\s+يوم(?:ين|ان)(?![${AR}])`, "g"), "$1 اثنين")
+    .replace(new RegExp(`(?<![${AR}])(و|ف|ب|ل)?يوم(?:ين|ان)\\s+(?:أسبوعيا|في الأسبوع|كل أسبوع|من كل أسبوع)(?![${AR}])`, "g"), (_m, pre = "") => `${pre}اثنين من أيام الأسبوع`);
   const adj = Object.keys(DUAL_SPAN_ADJ).join("|");
   // group 1: «لل» / «وال» / «بال»… (definite) or a bare joined letter; group 2: the unit; group 3: an adjective
   const re = new RegExp(`(?<![${AR}])((?:و|ف)?لل|(?:و|ف|ب|ك|وب|فب)?ال|(?:و|ف|ب|ل|ك|وب|ول|فب|فل)?)(شهر|أسبوع|يوم)(?:ين|ان)(?![${AR}])(?!\\s+(?:ونصف|\\d))(?:\\s+(${adj})(?![${AR}]))?`, "g");
