@@ -6368,9 +6368,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض تي ان ايه اكسبلوجن 27.11.2026 مترجم",
-    "lastAttempt": 1796344441644,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796885354730,
+    "errors": {
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
