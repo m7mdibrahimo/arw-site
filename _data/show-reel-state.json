@@ -6382,15 +6382,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض داينامايت 02.12.2026 مترجم",
-    "lastAttempt": 1796887165462,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796888037866,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261203215959-aew-collision-02-12-2026": {
     "publishedAt": 1796328730145,
