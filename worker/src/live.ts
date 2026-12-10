@@ -290,6 +290,13 @@ const ENDED_KEEP = 3 * 86_400_000;      // an ended show's page stays three days
 const HORIZON = 8 * 86_400_000;         // shows further away than this are not listed yet
 const GRACE = 30 * 60_000;              // a show stays «live» this long after its usual length
 
+/** A post of a past day stays while its show's page is on the site: until three days after the show, and after that until
+ *  the run that removes the page (INCIDENTS #1605: the posts went first, the show left the state with its page still
+ *  «done», and the page stayed on the site and in the sitemap for weeks instead of turning into the program's page) */
+export function keepPost(p: { date: string }, show: { end: number; page?: string } | undefined, minDate: string, now: number): boolean {
+  if (p.date >= minDate) return true;
+  return !!show && (now < show.end + ENDED_KEEP || show.page === "done");
+}
 /** The posts of each show merged into one show: the most trusted start, every link of every source, deduplicated */
 export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: number): Record<string, Show> {
   const by = new Map<string, PostState[]>();
@@ -724,7 +731,7 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
   }));
   // posts of shows long gone are forgotten, and those of a source no longer followed (owner 2026-11-26: 1max only)
   for (const [k, p] of Object.entries(state.posts)) if (!SOURCES.some((d) => d.id === p.src)) delete state.posts[k];
-  for (const [k, p] of Object.entries(state.posts)) if (p.date < minDate && !(state.shows[p.key] && now < state.shows[p.key].end + ENDED_KEEP)) delete state.posts[k];
+  for (const [k, p] of Object.entries(state.posts)) if (!keepPost(p, state.shows[p.key], minDate, now)) delete state.posts[k];
 
   state.shows = mergeShows(Object.values(state.posts), state.shows, now);
   const marks = await pages(applyManual(state.shows, state.manual), now, deps).catch((e) => { console.log("[live] pages:", e?.message || e); return [] as PageMark[]; });

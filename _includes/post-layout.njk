@@ -205,7 +205,8 @@
         {% if ldProg %}{
           "@type": "ListItem",
           "position": {{ ldPos }},
-          "name": "{{ ldProg.name | officialCase }}",
+          {#- the program's Arabic name beside its English one: Google shows the breadcrumb path, and people search «عرض الرو / عرض سماك داون» (INCIDENTS #1606) -#}
+          "name": "{{ ((ldProg.arName | replace('"', ' ')) ~ ' — ') if (ldProg.arName and r/[؀-ۿ]/.test(ldProg.arName)) }}{{ ldProg.name | officialCase }}",
           "item": "https://arab-wrestling.com/library/{{ ldProg.slug }}/"
         },{% set ldPos = ldPos + 1 %}{% endif %}
         {
