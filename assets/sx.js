@@ -61,6 +61,25 @@
     if (rel && !(rel.nextElementSibling && rel.nextElementSibling.hasAttribute('data-arw-ad'))) rel.parentNode.insertBefore(spot('strip'), rel.nextSibling);
   }
 
+  // a show's page: spots around the player and the download links too (owner 2026-12-10: «حط فوق المشغلات حط في صفحة
+  // التحميل حط في كل حتة»): above the player, under it, before and after the downloads, after the other episodes, and
+  // after the share buttons — always between whole sections, never inside the player
+  function watch() {
+    var w = document.querySelector('.post-wrap.is-watch');
+    if (!w || w.getAttribute('data-arw-more')) return;
+    w.setAttribute('data-arw-more', '1');
+    var ad = function (e) { return e && e.hasAttribute && e.hasAttribute('data-arw-ad'); };
+    var before = function (el, name) { if (el && el.parentNode && !ad(el.previousElementSibling)) el.parentNode.insertBefore(spot(name), el); };
+    var after = function (el, name) { if (el && el.parentNode && !ad(el.nextElementSibling)) el.parentNode.insertBefore(spot(name), el.nextSibling); };
+    var deck = w.querySelector('#watchDeck'), dl = w.querySelector('#downloads');
+    before(deck, 'top');
+    after(deck, 'inline');
+    before(dl, 'strip');
+    after(dl, 'native');
+    after(w.querySelector('.episodes-nav'), 'strip');
+    after(w.querySelector('.arw-share'), 'inline');
+  }
+
   // the long card grids (the news, the shows, the library…): an ad box across the whole row after every sixth card
   function grids() {
     var gs = document.querySelectorAll('.grid-12,.lib-grid');
@@ -278,6 +297,6 @@
     setTimeout(lay, 600);
   }
 
-  function go() { css(); place(); story(); grids(); fill(); social(); rails(); pop(); players(); }
+  function go() { css(); place(); story(); watch(); grids(); fill(); social(); rails(); pop(); players(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
