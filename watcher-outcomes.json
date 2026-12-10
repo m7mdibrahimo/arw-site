@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/cameron-explains-why-she-stirred-controversy-chantel-monroe-imitation-tweet": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-10T16:51:13.130Z"
+ },
+ "https://www.ringsidenews.com/kayla-braxton-leaves-twitter-backlash-oba-femi-wwe-criticism": {
+  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-10T16:49:45.384Z"
+ },
  "https://www.fightful.com/wrestling/rhea-ripley-confirms-she-is-not-in-gta-vi-i-havent-been-dancing-in-a-bikini-top-in-nightclubs": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -103,11 +113,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T16:34:00.873Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-leaves-twitter-backlash-oba-femi-wwe-criticism": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T16:24:43.021Z"
  },
  "https://www.ringsidenews.com/aew-dynamite-winter-coming-broadcast-botched-major-technical-issues-tbs": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -1993,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-04T22:12:03.798Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-4": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-04T22:01:05.616Z"
  }
 }
