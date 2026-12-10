@@ -4730,21 +4730,23 @@ test("show pages carry the program's other names on the VideoObject too (INCIDEN
   const layout = fs.readFileSync("_includes/post-layout.njk", "utf8");
   const video = layout.slice(layout.indexOf('"@type": "VideoObject"'));
   // the window must reach past the «alternateName» line: the comments above it pushed the key further than a tight slice
-  const head = video.slice(0, 3000);
+  const head = video.slice(0, 4500);
   assert.match(head, /ldAbout\.aliases/);
-  assert.match(head, /"alternateName":.*ldNames/);
+  // at most 60 of them, most-searched first (2026-12-10: up to 406 names, repeated on the BroadcastEvent)
+  assert.match(head, /\{% set ldAlt = ldNames\.slice\(0, 60\) %\}\{% if ldNames\.length %\}"alternateName": \[\{% for a in ldAlt %\}/);
 });
 
 // Round 2026-10-27: the top queries of the round («عرض الرو اليوم», «عرض سماك داون», «تحميل عرض سماك داون») were
 // answered through the video's name forms only; the broadcast now carries the episode's name forms too (Arabic +
 // English + the date spellings), in the code that builds every such page's head.
-test("the BroadcastEvent of a show episode carries the episode's name forms (round 2026-10-27)", () => {
+test("the BroadcastEvent of a show episode is complete, its names live once on the VideoObject (2026-10-27, 2026-12-10)", () => {
   const layout = fs.readFileSync("_includes/post-layout.njk", "utf8");
   const i = layout.indexOf('"@type": "BroadcastEvent"');
   assert.ok(i >= 0, "a BroadcastEvent is emitted for a show's episode");
   const pub = layout.slice(i, i + 900);
   assert.match(pub, /\{% set ldStart = \(eventDate or event_date\) \| airStart\(page\.url\) %\}"startDate": \{\{ ldStart \| jsonify \| safe \}\}/);
-  assert.match(pub, /"alternateName": \[\{% for a in ldNames %\}/);
+  // the names were repeated here (406 on the newest RAW); since 2026-12-10 they live once, on the video
+  assert.doesNotMatch(pub.slice(0, pub.indexOf("},{% endif %}") + 1), /"alternateName"/);
 });
 
 test('program library description carries «<اسم> <السنة> مترجم» (INCIDENTS #447)', () => {
