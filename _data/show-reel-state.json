@@ -6326,15 +6326,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال لونيس كلاسيكو 30.11.2026 مترجم",
-    "lastAttempt": 1796880139528,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796880969344,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261203214253-cmll-martes-populares-01-12-2026": {
     "publishedAt": 1796327797614,
@@ -6626,16 +6623,14 @@
     "publishedAt": 1796880163866,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796880222679,
+    "lastAttempt": 1796880989200,
     "errors": {
-      "instagram_reel": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
     "reviewPlatforms": [],
