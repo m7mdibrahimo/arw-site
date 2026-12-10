@@ -12425,3 +12425,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 اللي حصل: خبر Continental Classic الليلة السابعة ترجم «countered into the Raging Fire» لـ«لصالح ريجينغ فاير»، وكتب «تواجه» بفعل مؤنث لرجلين، وجملة جاي وايت في البداية كانت ملخبطة.
 السبب: Gemini ترجم «into» حرفيًا ومفيش تصحيح ثابت للصيغة دي.
 الإصلاح: الخبر اتصلح بنفس الرابط، وتصحيح regex في corrections.json يحوّل «عكس حركة X لصالح Y» لـ«إلى حركة Y» + سطر في دليل الأسلوب + اختبار tests/corrections-1596.test.mts.
+
+## #1597 — 2026-12-10: أخطاء في أربعة أخبار من AEW وACTION Wrestling
+اللي حصل: «فريق Dangerous ذا نيو ليفل» في خبر Collision، و«واجهت شقيقة ام جيه اف نفسها… رد فعلد… فور وطلب» في خبر Dynamite، و«مات غريفين/جريفين» بكتابتين في نفس خبر النتائج.
+السبب: القاموس كان فيه «New Level» لوحدها بس فـ Dangerous فضلت بالإنجليزي، و«Matt Griffin» مكانش في القاموس.
+الإصلاح: «The Dangerous New Level/Dangerous New Level/Matt Griffin» اتضافوا للقاموس، وتصحيحين في corrections.json، واختبار tests/dangerous-new-level-1597.test.mts.
