@@ -6406,7 +6406,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261204141022-njpw-world-tag-league-night-8-02-12-2026": {
     "publishedAt": 1796387288357,
@@ -6415,7 +6416,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثامنة) 02.12.2026 مترجم",
-    "lastAttempt": 1796896784328,
+    "lastAttempt": 1796897624222,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
