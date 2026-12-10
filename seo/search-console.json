@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T18:41:00.996Z",
+ "generatedAt": "2026-12-10T19:40:42.215Z",
  "site": "https://arab-wrestling.com/",
  "range": {
   "startDate": "2026-11-10",
@@ -14325,7 +14325,7 @@
    "url": "https://arab-wrestling.com/",
    "published": 0,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=GuUdE-Q2C-NgyWqT8853Ew&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=_6RfXX7F4RdMbqiYygkPcg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14352,10 +14352,61 @@
    }
   },
   {
+   "url": "https://arab-wrestling.com/news/%D9%85%D8%A7%D8%AA-%D9%87%D8%A7%D8%B1%D8%AF%D9%8A-%D9%8A%D8%B9%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D9%88%D9%81%D8%A7%D8%A9-%D8%A8%D8%B1%D9%88%D9%86%D8%B3%D9%88%D9%86-%D8%B1%D9%8A%D8%AF-%D9%88%D8%BA%D9%8A%D8%A7%D8%A8-%D8%AA%D9%83%D8%B1%D9%8A%D9%85%D9%87-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-raw/",
+   "published": 1796927752153,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=bvVnlkAkPgHm4FMfQxc0KA&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
+   "url": "https://arab-wrestling.com/news/%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AE%D8%B7%D8%B7-wwe-%D8%B7%D9%88%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%A3%D8%AC%D9%84-%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9/",
+   "published": 1796928380777,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=xxxb38fADrP9koOqGYrAhA&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
+   "url": "https://arab-wrestling.com/news/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-wwe-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A%D8%A9-%D9%84%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%B9%D8%B1%D8%B6-aew-revolution-2027/",
+   "published": 1796928263870,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=2JDWgN--oG9W1hl9tII8tQ&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AE%D8%B7%D8%B7-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D9%83%D9%8A%D9%84%D8%A7%D9%86%D9%8A-%D8%AC%D9%88%D8%B1%D8%AF%D8%A7%D9%86-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%A6%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-wwe/",
    "published": 1796925534191,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=UVLx6PWwZBHYa5TvBoCDpA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=LLhLOmBAkf4V37prVT32pA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "NEUTRAL",
      "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
@@ -14372,7 +14423,7 @@
    "url": "https://arab-wrestling.com/news/%D9%84%D8%A7%D9%8A%D9%84%D8%A7-%D8%AA%D9%86%D8%A7%D9%82%D8%B4-%D8%A5%D9%85%D9%83%D8%A7%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-royal-rumble-%D9%81%D9%8A-%D8%A3%D8%B1%D9%8A%D8%B2%D9%88%D9%86%D8%A7/",
    "published": 1796924780990,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=cCrIzMZaS5csVfcVo3Q6Ow&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=g4hOa0qjRqzN-qLAV7jFtQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "NEUTRAL",
      "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
@@ -14389,7 +14440,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D8%AA%D8%AA%D9%87%D9%85-%D9%83%D8%A7%D9%8A%D9%84%D8%A7-%D8%A8%D8%B1%D8%A7%D9%83%D8%B3%D8%AA%D9%88%D9%86-%D8%A8%D9%84%D8%B9%D8%A8-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%B6%D8%AD%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%AA%D9%88%D9%82%D9%81%D9%87%D8%A7-%D8%B9%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%83%D8%B3/",
    "published": 1796924277901,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=JocNYf5ecYhZ7JCRb0hUcQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=BJ1MoTlE5kmwvUJXiAK6bg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "NEUTRAL",
      "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
@@ -14406,7 +14457,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AE%D8%B5%D9%88%D9%85-%D8%B1%D9%8A-%D9%85%D9%8A%D8%B3%D8%AA%D9%8A%D8%B1%D9%8A%D9%88-%D9%81%D9%8A-%D9%86%D8%B2%D8%A7%D9%84%D9%87-%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1-%D9%81%D9%8A-%D8%B5%D8%A7%D9%84%D8%A9-%D9%85%D8%A7%D8%AF%D9%8A%D8%B3%D9%88%D9%86-%D8%B3%D9%83%D9%88%D9%8A%D8%B1-%D8%AC%D8%A7%D8%B1%D8%AF%D9%86/",
    "published": 1796923694891,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=LeX0Np12wkvzUqcS-hgNbA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=I-6qbD6HyDOfDpDCBcAcaQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "NEUTRAL",
      "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
@@ -14423,7 +14474,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B3%D9%88%D9%8A%D8%B1%D9%81-%D8%B3%D8%AA%D8%B1%D9%8A%D9%83%D9%84%D8%A7%D9%86%D8%AF-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%AA%D8%B9%D8%A7%D9%85%D9%84-wwe-%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%87%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D8%A1-%D9%88%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D9%86%D8%AC%D9%88%D9%85-aew-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D9%8A%D9%86/",
    "published": 1796920536185,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=zNgwUdKtEcXeRbnfUdAf1g&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=43hRKdZT9XjblSsrF9jC_A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14457,7 +14508,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D9%84%D9%80-wwe-%D8%A8%D9%83%D8%AA%D8%A7%D8%A8%D8%A9-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86%D8%AA%D8%A7-%D8%A7%D9%84%D9%85%D8%AB%D9%8A%D8%B1%D8%A9-%D9%84%D9%84%D8%AC%D8%AF%D9%84-%D8%B9%D9%86-%D8%B1%D9%8A-%D9%85%D9%8A%D8%B3%D8%AA%D9%8A%D8%B1%D9%8A%D9%88/",
    "published": 1796920595886,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=KlqP1L6RLc6Qf8CCPrmr0A&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=4y2t_C6nQfEUx9W-70ESAw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14491,7 +14542,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84%D8%B4%D8%B1%D8%B7%D8%A9-%D8%AA%D8%B9%D8%AB%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D9%81%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%86%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%AA-%D9%84%D8%AD%D9%81%D9%8A%D8%AF-%D8%AA%D9%8A%D8%B1%D9%8A-%D8%B1%D9%88%D9%86%D9%84%D8%B2-%D9%88%D8%AF%D8%A7%D8%B3%D8%AA%D9%86-%D8%B1%D9%88%D8%AF%D8%B3/",
    "published": 1796920414189,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=y28gp_X3Fqp80Yg8N7qoUQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=sw5nRXwzDbKu5x7jLwflmg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14525,7 +14576,7 @@
    "url": "https://arab-wrestling.com/news/%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D9%82%D8%B9-%D8%A8%D8%AB-%D8%B9%D8%B1%D8%B6-wwe-worlds-collide-doomsday-%D8%A8%D8%A7%D9%84%D8%AA%D8%B2%D8%A7%D9%85%D9%86-%D9%85%D8%B9-%D8%B9%D8%B1%D8%B6-aew-dynamite/",
    "published": 1796917299914,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=_R1BiKl5lTbjd0ijSGQg2Q&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=7wSoiSEp9TcH6FwMiuaK_g&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14559,7 +14610,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A8%D9%88%D9%84%D9%8A-%D8%B1%D8%A7%D9%8A-%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D8%AB%D9%8A%D8%A7-%D9%87%D9%8A%D9%84-%D8%A8%D8%B9%D8%AF-%D8%AD%D9%84%D8%A7%D9%82%D8%A9-%D8%B4%D8%B9%D8%B1%D9%87%D8%A7-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-nxt/",
    "published": 1796913358373,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=_y0LGyxlSBy17f0Gp2mSfg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=7HuPiQWkDLevhBycbKXa0w&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14593,7 +14644,7 @@
    "url": "https://arab-wrestling.com/news/%D9%81%D9%8A%D9%86%D8%B3-%D8%B1%D9%88%D8%B3%D9%88-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%AA%D9%88%D9%86%D9%8A-%D8%AE%D8%A7%D9%86-%D8%A8%D8%AA%D9%83%D9%84%D9%8A%D9%81-%D8%A7%D9%85-%D8%AC%D9%8A%D9%87-%D8%A7%D9%81-%D8%A8%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%81%D9%8A-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-aew/",
    "published": 1796911556575,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=eBSnaJ-PT3535Qb2Jf7Ehg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=3WbP0td0kXj78-NGXyx6Yg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14627,7 +14678,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84-%D8%A7%D9%8A%D9%87-%D9%86%D8%A7%D9%8A%D8%AA-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%AD%D8%A8%D9%87-%D9%84%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D8%B5%D8%AF%D9%82%D9%88%D9%86%D9%8A-%D8%A5%D9%86%D9%87-%D8%A3%D9%85%D8%B1-%D9%85%D8%B4%D8%B1%D9%88%D8%B7-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9/",
    "published": 1796912796658,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Z5KCGMrSqCVi3ABmln9jOA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=E6FajaUlBtxuE-KlfA-twg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14661,7 +14712,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B1%D9%8A%D8%A7-%D8%B1%D9%8A%D8%A8%D9%84%D9%8A-%D8%AA%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-wwe-%D8%A8%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%B9%D8%B1%D8%B6-wrestlemania-%D9%81%D9%8A-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7/",
    "published": 1796911437139,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=iVi9d2BnoctjkwKWRl-Qxg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=MkWGaXz8YHLZRGly5wx26A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14695,7 +14746,7 @@
    "url": "https://arab-wrestling.com/news/%D9%84%D9%88%D8%BA%D8%A7%D9%86-%D8%A8%D9%88%D9%84-%D9%8A%D8%AA%D8%A3%D8%AB%D8%B1-%D8%A8%D9%88%D9%81%D8%A7%D8%A9-%D8%A8%D8%B1%D9%88%D9%86%D8%B3%D9%88%D9%86-%D8%B1%D9%8A%D8%AF-%D9%81%D9%8A-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AA%D9%83%D8%B1%D9%8A%D9%85-%D9%85%D8%A4%D8%AB%D8%B1/",
    "published": 1796909859956,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=9ooX8O2LCRxBibVh7fH_Zg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Kop7E8QeWxYpB1stU6w3qA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14729,7 +14780,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B1%D9%88%D9%85%D8%A7%D9%86-%D8%B1%D9%8A%D9%86%D8%B2-%D9%86%D8%B2%D8%A7%D9%84-%D8%B3%D8%A7%D9%85%D9%8A-%D8%B2%D9%8A%D9%86-%D9%83%D8%A7%D9%86-%D9%8A%D8%AC%D8%A8-%D8%A3%D9%86-%D9%8A%D9%82%D8%A7%D9%85-%D8%A3%D9%85%D8%A7%D9%85-75-%D8%A3%D9%84%D9%81-%D9%85%D8%B4%D8%AC%D8%B9/",
    "published": 1796909687333,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=514EJWcquKe13VEs48ndWA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=UNROgelKSuqAjzfatd7uDQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14763,7 +14814,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-aew-collision-12-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%D8%A7%D8%AA-%D9%85%D9%88%D9%86%D8%AA%D9%8A%D8%B1%D9%8A-%D9%88%D8%A3%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D9%86%D8%B2%D8%A7%D9%84%D8%A7%D8%AA/",
    "published": 1796909128969,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=G5nQMPpO2RwelRiELpRbjg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=UZlYpwHwqfwTaRlVlu1Qpg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14797,7 +14848,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D9%8A%D9%86%D8%AF%D8%A7%D9%84-%D8%BA%D8%B1%D8%A7%D9%8A-%D9%84%D9%85-%D8%A3%D8%AA%D8%AD%D8%AF%D8%AB-%D9%85%D8%B9-%D9%83%D9%8A%D8%B1%D8%AA-%D8%A3%D9%86%D8%BA%D9%84-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A5%D8%AE%D8%B6%D8%A7%D8%B9-%D8%A7%D9%84%D9%83%D8%A7%D8%AD%D9%84-%D9%88%D9%83%D9%86%D8%AA-%D8%B3%D8%A3%D8%B1%D8%A7%D8%B3%D9%84%D9%87-%D8%B7%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D9%88%D9%82%D8%AA-%D9%84%D9%88-%D9%85%D9%84%D9%83%D8%AA-%D8%B1%D9%82%D9%85%D9%87-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A/",
    "published": 1796909516841,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=-ukky2fiTUnWMWV8VAV8ag&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ej_0koixvH3BTZopQjuWnw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14831,7 +14882,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B1%D9%8A%D8%A7-%D8%B1%D9%8A%D8%A8%D9%84%D9%8A-%D8%AA%D8%B9%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D8%AA%D9%83%D9%87%D9%86%D8%A7%D8%AA-%D8%A7%D9%82%D8%AA%D8%A8%D8%A7%D8%B3-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-gta-6-%D9%85%D9%86-%D8%B4%D9%83%D9%84%D9%87%D8%A7/",
    "published": 1796907061471,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=UtGaCJd9Rw86PJrAvUl1OQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=mc6Mt26_zLQmMoNmmvwsNg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14865,7 +14916,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B1%D9%8A%D8%A7-%D8%B1%D9%8A%D8%A8%D9%84%D9%8A-%D8%AA%D9%82%D8%AF%D9%85-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%D8%A7-%D9%85%D9%82%D9%84%D9%82%D8%A7-%D8%AD%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%81%D9%8A%D9%87%D8%A7-%D9%85%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B1%D9%83%D8%A8%D8%A9/",
    "published": 1796906736584,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ZyBslcqlQbYLr1klVZuc1Q&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=H5Ss_LrBAgSTdsmsYgMxtw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14899,7 +14950,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A8%D8%A7%D9%86%D8%AF%D9%8A%D8%AF%D9%88-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D9%83%D8%A7%D8%AD%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%B1%D9%85-%D8%A8%D8%B4%D9%83%D9%84-%D9%85%D8%B1%D8%B9%D8%A8-%D8%A8%D8%B9%D8%AF-%D8%B9%D8%B1%D8%B6-aew-dynamite/",
    "published": 1796906665814,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=AoqZjM3v9hrEZsx1bT6grA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=kR7R0hjRuvZftsNovqfChw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14933,7 +14984,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B9%D8%B1%D8%B6-aew-dynamite-winter-is-coming-2026-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D9%85%D9%88%D8%B1-%D9%83%D8%B1%D9%87%D9%86%D8%A7%D9%87%D8%A7-%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D9%85%D9%88%D8%B1-%D8%A3%D8%AD%D8%A8%D8%A8%D9%86%D8%A7%D9%87%D8%A7/",
    "published": 1796893801176,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=p5EV9zUt3coyKV8LKTzL_w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=PFPvqdfZ21OaLn9oC6bLOg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -14967,7 +15018,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB%D8%A7%D8%AA-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-continental-classic-%D9%84%D8%B9%D8%A7%D9%85-2026-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%D8%A9/",
    "published": 1796890234665,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=dpGiS3jskvIRy0tNZVE8WA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=UV-zOnlb7WBrBlkgDTTetQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15001,7 +15052,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AC%D9%88%D9%84%D9%8A%D8%B3%D8%A7-%D9%85%D9%8A%D9%83%D8%B3%D8%A7-%D8%AA%D9%88%D9%82%D8%B9-%D8%B9%D9%82%D8%AF%D8%A7-%D9%85%D8%B9-aew/",
    "published": 1796899058185,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=eEFLVUg5RBqoNUDp2xtx8w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=urKgk7qoIWGIp_MY1prsZA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15035,7 +15086,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%AE%D9%85%D8%B3%D8%A9-%D9%86%D8%B2%D8%A7%D9%84%D8%A7%D8%AA-%D8%B6%D9%85%D9%86-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-continental-classic-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-dynamite-%D9%88aew-collision-%D9%8A%D9%88%D9%85-16-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/",
    "published": 1796894442901,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=vyCPPtpRbKHgRkMo0fYzeA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=_wG5uiBgJ57TE1dRWGo1WA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15069,7 +15120,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A3%D8%B1%D8%A8%D8%B9%D8%A9-%D9%86%D8%B2%D8%A7%D9%84%D8%A7%D8%AA-%D8%A3%D9%84%D9%82%D8%A7%D8%A8-%D9%88%D9%85%D8%B2%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-collision-winter-is-coming/",
    "published": 1796893382404,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=GohLZOMo3Uqp0hH0BZdhEw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Z7L-QDpv_CB_-oKD6PFXHg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15103,7 +15154,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B9%D9%82%D8%AF-%D8%AF%D9%8A%D9%88%D9%86%D8%A7-%D8%A8%D9%88%D8%B1%D8%A7%D8%B2%D9%88-%D9%85%D8%B9-aew-%D9%88roh-%D9%8A%D9%86%D8%AA%D9%87%D9%8A-%D8%A7%D9%84%D8%B4%D9%87%D8%B1-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84/",
    "published": 1796893315434,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=mG5UcRPNJQ35efw_hUcJVw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=IwEQv0hiq8ug2CKPpizCAg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15137,7 +15188,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D9%8A%D9%83-%D9%88%D8%A7%D9%8A%D9%86-%D9%8A%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%B3%D8%AA%D8%A7%D8%B1-%D8%B9%D9%86-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%AB-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%81%D9%8A-aew/",
    "published": 1796893650775,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ShN5afo5ScgDn4eZT8313A&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=c2p7-sZA_J5shMD_atGiQg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15171,7 +15222,7 @@
    "url": "https://arab-wrestling.com/news/%D9%84%D9%88%D8%BA%D8%A7%D9%86-%D8%A8%D9%88%D9%84-%D9%8A%D9%82%D8%AF%D9%85-%D8%AA%D8%AD%D9%8A%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%B1%D9%88%D8%AD-%D8%A7%D9%84%D8%B1%D8%A7%D8%AD%D9%84-%D8%AC%D9%8A%D8%B1%D9%85%D9%8A%D9%86-%D9%87%D8%A7%D9%84%D9%8A-%D8%A8%D8%B1%D9%88%D9%86%D8%B3%D9%88%D9%86-%D8%B1%D9%8A%D8%AF/",
    "published": 1796923094243,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=s6qkJc-OqoWJV9OapnXxmg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=X4XnsYLM0Y4DihkJFoG_SQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "NEUTRAL",
      "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
@@ -15188,7 +15239,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D9%8A%D9%85%D8%A7%D9%84%D9%8A%D8%AA%D9%88-%D9%8A%D8%B3%D8%A7%D8%B9%D8%AF-%D9%81%D8%B1%D9%8A%D9%82-%D8%AF%D9%8A%D8%AB-%D8%B1%D8%A7%D9%8A%D8%AF%D8%B1%D8%B2-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-dynamite-winter-is-coming/",
    "published": 1796893164170,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=A3RN1UskWsRQGYWs1hGWfw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=wqYieZSillTYuikm-evcZQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15222,7 +15273,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%B8%D9%87%D8%B1%D8%AA-%D9%83%D8%B4%D9%82%D9%8A%D9%82%D8%A9-%D8%A7%D9%85-%D8%AC%D9%8A%D9%87-%D8%A7%D9%81-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-dynamite/",
    "published": 1796891982778,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=BEVsuOnABfCzJ-E-XtXNdw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=bIPVcdKOrzNqXEXkrrjN4w&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15256,7 +15307,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B4%D9%82%D9%8A%D9%82%D8%A9-%D8%A7%D9%85-%D8%AC%D9%8A%D9%87-%D8%A7%D9%81-%D8%AA%D9%88%D8%A7%D8%AC%D9%87%D9%87-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%88%D9%8A%D9%84-%D8%A3%D9%88%D8%B3%D8%A8%D8%B1%D8%A7%D9%8A-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-dynamite/",
    "published": 1796890934790,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Wa0IIGTuiiiLHgRnyKGVEA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=anrxfD6VvxYT2SUQRzSrWg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15290,7 +15341,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D8%A7%D9%8A%D9%84%D8%A7-%D8%A8%D8%B1%D8%A7%D9%83%D8%B3%D8%AA%D9%88%D9%86-%D8%AA%D9%82%D9%84%D9%82-%D9%85%D9%86-%D9%86%D8%B8%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%A7%D8%B3-%D8%A5%D9%84%D9%8A%D9%87%D8%A7-%D9%83%D9%81%D8%A7%D8%B4%D9%84%D8%A9-%D8%A8%D8%B9%D8%AF-%D9%85%D8%BA%D8%A7%D8%AF%D8%B1%D8%A9-wwe/",
    "published": 1796890640804,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Y3XfHUfK_3EFyGbqGyyz0w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=BbJDaAozImbL2a73S1qLRA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15324,7 +15375,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-uprising-womens-athletes-12-4-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%88%D8%B2-%D8%A8%D8%B1%D9%8A%D8%AA%D9%86%D9%8A-%D8%A8%D8%B1%D9%88%D9%83%D8%B3-%D9%88%D8%A8%D9%8A%D9%83%D8%A7-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A/",
    "published": 1796895538518,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=nfkutR6zXHXwPwwEXlR3xA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=TYQ4L8PsbKnQKjTuDAy2_A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15358,7 +15409,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D9%86%D8%B2%D8%A7%D9%84-%D9%85%D9%88%D8%AA-%D8%B9%D9%84%D9%89-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D9%8A%D9%86-%D8%A7%D9%84%D8%B1%D9%88%D9%85%D8%A7%D9%86-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-produce-%D9%88%D9%85%D9%84%D8%AE%D8%B5%D8%A7%D8%AA-%D8%B9%D8%B1%D8%B6-wwe-nxt-%D9%88%D8%A7%D9%84%D9%85%D8%B2%D9%8A%D8%AF/",
    "published": 1796894035723,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=SGPxoyW59zysLXmkBDWVMA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=5Inmqy22mn3mE7w02ijBtQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15392,7 +15443,7 @@
    "url": "https://arab-wrestling.com/news/wwe-%D8%AA%D8%AF%D8%B1%D8%B3-%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D9%85%D9%82%D8%B1-%D9%81%D8%B9%D9%84%D9%8A-%D9%84%D9%82%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%87%D9%8A%D8%B1-%D8%AF%D8%A7%D8%AE%D9%84-%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%81%D9%8A-%D8%A3%D9%88%D8%B1%D9%84%D8%A7%D9%86%D8%AF%D9%88/",
    "published": 1796855037985,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=zH9wpjxks7Wdo5_bk358ew&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=E8-L3QpIUnQgb6uRkUkSWQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15426,7 +15477,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A3%D9%88%D8%B1%D8%A7%D9%86%D8%AC-%D9%83%D8%A7%D8%B3%D9%8A%D8%AF%D9%8A-%D9%86%D8%B3%D8%AA%D8%B7%D9%8A%D8%B9-%D8%A5%D8%B1%D8%B3%D8%A7%D9%84-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D9%88%D9%84%D8%A7-%D9%86%D8%B9%D8%B1%D9%81-%D9%83%D9%8A%D9%81-%D9%86%D8%AC%D8%B9%D9%84-%D8%A3%D8%B1%D8%B6%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D8%B1%D8%A7%D8%AD%D8%A9/",
    "published": 1796892509309,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=0IuWqMnCt5baPfgr3ozmpA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=s5S9gmyFCH9Hf6Z1bpVcKw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15460,7 +15511,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D9%86%D8%B2%D8%A7%D9%84-%D8%A8%D9%8A%D9%86-%D9%83%D9%88%D8%AF%D9%8A-%D8%B1%D9%88%D8%AF%D8%B2-%D9%88%D8%A8%D8%A7%D8%B1%D9%88%D9%86-%D9%83%D9%88%D8%B1%D8%A8%D9%8A%D9%86-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-smackdown-%D9%8A%D9%88%D9%85-11-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/",
    "published": 1796853767950,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=aFxUjDKYdotSI90x8GgaPA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=DmVn7WiT3teetAY2Evz6Rw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15494,7 +15545,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-action-wrestling-bangers-only-7-4-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%88%D8%B2-%D8%AF%D8%A7%D8%B1%D9%8A%D8%A7%D9%86-%D8%A8%D9%8A%D9%86%D8%BA%D8%B3%D8%AA%D9%88%D9%86-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A/",
    "published": 1796892313232,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=7HIskae9uTKNm9Dh-f1_eQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=AIohGgnbhvMfcfSFbosYFQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15528,7 +15579,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84-%D8%A7%D9%8A%D9%87-%D9%86%D8%A7%D9%8A%D8%AA-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D9%81%D9%8A-%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%B7%D8%A7%D8%A8%D8%A7%D8%AA-%D8%AD%D8%AA%D9%89-%D8%A3%D8%B3%D9%88%D8%A3-%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%8A-%D8%A3%D9%81%D8%B6%D9%84-%D9%85%D9%86-%D8%A3%D9%81%D8%B6%D9%84-%D9%85%D8%A7-%D9%8A%D9%82%D8%AF%D9%85%D9%87-%D8%A7%D9%84%D9%83%D8%AB%D9%8A%D8%B1%D9%88%D9%86/",
    "published": 1796850988277,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=RGeLdpqEQlCMiM2MRwvcdQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=jd0BFLhIbgH1AbWqHrs37A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15562,7 +15613,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A3%D9%88%D8%A8%D8%A7-%D9%81%D9%8A%D9%85%D9%8A-%D8%A7%D9%84%D9%88%D8%B6%D8%B9-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A-%D9%84%D8%B9%D9%88%D8%AF%D8%AA%D9%87-%D8%A5%D9%84%D9%89-wwe-%D9%88%D8%B3%D8%B7-%D8%BA%D9%8A%D8%A7%D8%A8%D9%87-%D8%B9%D9%86-%D8%A7%D9%84%D8%B4%D8%A7%D8%B4%D8%A9/",
    "published": 1796849374895,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=5RLWYusRAh4CMAHqb6rJCg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=XO-iQIdQO-nnPi9YTALn3Q&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15596,7 +15647,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B1%D9%88%D8%AF-%D8%AF%D9%88%D8%BA-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A3%D8%B3%D8%A7%D8%B7%D9%8A%D8%B1%D9%87-%D8%A7%D9%84%D9%85%D9%81%D8%B6%D9%84%D8%A9-%D9%81%D9%8A-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9/",
    "published": 1796895176529,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=LsnKA59441pD02vdmQTCRg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=NA0MGXEPw6D4W-2WovJ8lQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15630,7 +15681,7 @@
    "url": "https://arab-wrestling.com/news/%D9%85%D9%85%D8%AB%D9%84%D9%88%D9%86-%D8%B9%D9%86-%D8%B3%D9%86%D9%88%D8%A8-%D8%AF%D9%88%D8%BA-%D9%8A%D8%B9%D9%84%D9%82%D9%88%D9%86-%D8%B9%D9%84%D9%89-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%AA%D9%87-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%85%D9%84%D8%A9-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-revolution/",
    "published": 1796843600436,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=bTuOmEZv2QjX6SAdf-0naA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Qh5A0xTY6oB4ATBdCMP7NA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15664,7 +15715,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B1%D9%88%D8%AF-%D8%AF%D9%88%D8%BA-%D9%8A%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%A3%D9%85%D8%AA%D8%B9-%D8%AC%D8%B2%D8%A1-%D9%81%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D9%83%D9%85%D8%B5%D8%A7%D8%B1%D8%B9-%D8%AF%D8%A7%D8%AE%D9%84-wwe/",
    "published": 1796893653084,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=E32H8ldg1sK9WfTJ4Xs77g&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=MXS5NHYefEK2kdVlMQu46Q&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15698,7 +15749,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B1%D8%A7%D9%86%D8%AF%D9%8A-%D8%A3%D9%88%D8%B1%D8%AA%D9%86-%D9%8A%D8%AA%D8%B0%D9%83%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D9%8A-%D8%B1%D8%A3%D9%89-%D9%81%D9%8A%D9%87%D8%A7-%D8%A8%D8%B1%D9%88%D9%83-%D9%84%D9%8A%D8%B3%D9%86%D8%B1-%D9%81%D9%8A-ovw/",
    "published": 1796849671489,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=yewu23TgOHgFrMc73OAQxw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=X4RaoqQ4QZiMVWai_zQ5iw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15732,7 +15783,7 @@
    "url": "https://arab-wrestling.com/news/%D9%87%D8%A7%D9%86%D8%BA%D9%85%D8%A7%D9%86-%D8%A8%D9%8A%D8%AF%D8%AC-%D8%A3%D8%AD%D8%AA%D8%B1%D9%85-%D8%AC%D9%88%D9%86-%D9%85%D9%88%D9%83%D8%B3%D9%84%D9%8A-%D9%88%D9%85%D8%A7-%D9%82%D8%AF%D9%85%D9%87-%D9%81%D9%8A-aew-%D8%B1%D8%BA%D9%85-%D8%AA%D8%AD%D9%81%D8%B8%D8%A7%D8%AA%D9%8A-%D8%A3%D8%AD%D9%8A%D8%A7%D9%86%D8%A7/",
    "published": 1796846572933,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=a7M5kwtWu6I1gY0MYvbb_g&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=27hUuphzcSPST_ERnoS2Pg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15766,7 +15817,7 @@
    "url": "https://arab-wrestling.com/news/%D9%87%D8%A7%D9%86%D8%BA%D9%85%D8%A7%D9%86-%D8%A8%D9%8A%D8%AF%D8%AC-%D9%8A%D8%B1%D9%89-%D8%A3%D9%86-%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%89-%D8%AF%D8%AE%D9%88%D9%84%D9%87-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A%D8%A9-%D8%B1%D8%A7%D8%A6%D8%B9%D8%A9-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9-%D9%88%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D8%A3%D8%AE%D8%B1%D9%89-%D9%81%D9%83%D8%B1-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85%D9%87%D8%A7/",
    "published": 1796846303591,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=lxe58ld4jh5ZV_WrCpRmrA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ahFgbMqvQRlskjNc475Kyw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15800,7 +15851,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A8%D9%88%D9%84%D9%8A-%D8%B1%D8%A7%D9%8A-%D9%8A%D8%B1%D8%AC%D8%AD-%D8%AF%D8%AE%D9%88%D9%84-%D8%AC%D8%A7%D9%8A%D8%AF-%D9%83%D8%A7%D8%B1%D8%BA%D9%8A%D9%84-%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%B6%D8%A8%D8%B7-%D8%A8%D8%B9%D8%AF-%D8%B9%D8%B1%D8%B6-wwe-survivor-series-wargames/",
    "published": 1796839016182,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=QoE6tmx30NlUUt3hO9KPxg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=htIUqN5zSKs-l2iU7HyTPA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15834,7 +15885,7 @@
    "url": "https://arab-wrestling.com/news/%D9%87%D8%A7%D9%86%D8%BA%D9%85%D8%A7%D9%86-%D8%A8%D9%8A%D8%AF%D8%AC-%D8%A3%D8%AF%D8%B1%D9%83-%D8%A3%D9%86%D9%86%D9%8A-%D9%84%D9%85-%D8%A3%D8%AD%D9%82%D9%82-%D9%83%D9%84-%D8%B4%D9%8A%D8%A1-%D9%81%D9%8A-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%8A-%D8%A8%D8%B9%D8%AF/",
    "published": 1796838951861,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=jUtK0WCN2rDuKjhS1gNqUw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=AbFlgubzPPzazSCsxMzV2g&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15868,7 +15919,7 @@
    "url": "https://arab-wrestling.com/news/%D9%85%D9%8A%D8%B3%D9%88%D9%86-%D8%B1%D9%88%D9%83-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%B2%D9%8A%D8%A7%D8%B1%D8%AA%D9%87-%D8%A7%D9%84%D8%B7%D8%A7%D8%B1%D8%A6%D8%A9-%D9%84%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89-%D9%82%D8%A8%D9%84-%D8%A3%D8%B2%D9%85%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-%D9%87%D8%AF%D8%AF%D8%AA-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D9%81%D9%8A-wwe/",
    "published": 1796836769733,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=vxhRY2L9uH3pUUo5FoAEmg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=bv6-dJ3wcJL8Bs92C3NFRw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15902,7 +15953,7 @@
    "url": "https://arab-wrestling.com/news/%D9%87%D8%A7%D9%86%D8%BA%D9%85%D8%A7%D9%86-%D8%A8%D9%8A%D8%AF%D8%AC-%D9%84%D8%A7-%D9%8A%D9%87%D9%85-%D8%A5%D9%86-%D9%83%D9%86%D8%AA-%D8%A3%D9%86%D8%AF%D9%85-%D8%B9%D9%84%D9%89-%D8%B4%D8%B1%D8%B7-%D8%B9%D8%AF%D9%85-%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%AA%D9%8A-%D8%B9%D9%84%D9%89-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-aew-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D9%81%D9%82%D8%AF-%D9%85%D9%86%D8%AD%D8%AA-%D9%83%D9%84%D9%85%D8%AA%D9%8A/",
    "published": 1796838286732,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=7rRSEhjf8i5b09UV6Y0-tQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=rKYkaPjpYwUaeTzULER-kQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15936,7 +15987,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-cmll-martes-de-arena-mexico-8-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%85%D9%8A%D8%B3%D8%AA%D9%8A%D9%83%D9%88-%D9%88%D8%A8%D8%B1%D9%8A%D8%A7%D9%86%D8%AA%D9%8A-%D8%AC%D9%88%D9%86%D9%8A%D9%88%D8%B1-%D8%B6%D8%AF-%D8%AF%D9%8A%D8%A8%D8%B1%D9%8A%D8%AF%D8%A7%D8%AF%D9%88%D8%B1%D9%8A%D8%B3-%D9%88%D9%86%D8%B2%D8%A7%D9%84%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%84%D9%82%D8%A7%D8%A8/",
    "published": 1796869011490,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=GhcM67HCtH3HDebdyKPwpA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=4mDXWRw7-1VfgCLSv_oQ2A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -15970,7 +16021,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D9%88%D9%86%D9%8A-%D8%AE%D8%A7%D9%86-%D9%8A%D9%83%D8%B4%D9%81-%D8%A3%D9%86-%D8%AC%D9%88%D9%86-%D9%85%D9%88%D9%83%D8%B3%D9%84%D9%8A-%D8%B5%D8%A7%D8%AD%D8%A8-%D9%81%D9%83%D8%B1%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-dmx-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-full-gear/",
    "published": 1796834284301,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=_yP9J7ZATmov4WHFtWfa7A&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=atP8TXrn6-gcRI9qcidCdQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16004,7 +16055,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AF%D8%A7%D8%B1%D8%A8%D9%8A-%D8%A3%D9%84%D9%8A%D9%86-%D9%88%D8%B3%D8%AA%D9%8A%D9%81%D9%86-%D8%A8%D9%88%D8%B1%D8%AF%D9%86-%D9%8A%D9%88%D8%A7%D8%AC%D9%87%D9%88%D9%86-%D9%85%D8%A7%D8%B1%D9%83-%D8%AF%D9%8A%D9%81%D9%8A%D8%B3-%D9%88%D9%83%D8%A7%D8%B2%D9%88%D8%AA%D8%B4%D9%8A%D9%83%D8%A7-%D8%A3%D9%88%D9%83%D8%A7%D8%AF%D8%A7-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-collision-winter-is-coming/",
    "published": 1796844126639,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=2lRkYbNWCBn6i9yOy8xepA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=7GcEPpyOqsIxMnONY69p7A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16038,7 +16089,7 @@
    "url": "https://arab-wrestling.com/news/%D9%87%D8%A7%D9%86%D8%BA%D9%85%D8%A7%D9%86-%D8%A2%D8%AF%D9%85-%D8%A8%D9%8A%D8%AF%D8%AC-%D9%8A%D9%83%D8%B4%D9%81-%D8%A3%D9%86-%D8%AA%D8%AD%D8%A7%D9%84%D9%81%D9%87-%D9%85%D8%B9-%D8%A8%D8%B1%D9%88%D8%AF%D9%8A-%D9%83%D9%8A%D9%86%D8%AC-%D9%88%D8%A8%D8%A7%D9%86%D8%AF%D9%8A%D8%AF%D9%88-%D9%84%D9%85-%D9%8A%D9%83%D9%86-%D9%85%D8%AE%D8%B7%D8%B7%D8%A7-%D9%84%D9%87/",
    "published": 1796834239053,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=YFdMsx6sZ1yYNM-PB6-BWw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=SoCXr01DIADamGiL7TsIMw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16075,7 +16126,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84-%D8%A7%D9%8A%D9%87-%D9%86%D8%A7%D9%8A%D8%AA-%D8%B4%D8%B9%D8%B1-%D8%A8%D8%A7%D9%84%D8%A5%D8%AD%D8%A8%D8%A7%D8%B7-%D8%A8%D8%B3%D8%A8%D8%A8-%D9%88%D8%B9%D9%88%D8%AF-wwe-%D8%BA%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D9%81%D8%B0%D8%A9-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9%D9%87/",
    "published": 1796833914773,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=2OqNOZcDtU1Q-p_w8SeWRQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=aN5MgDInHAm3lesF6bW_gg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16109,7 +16160,7 @@
    "url": "https://arab-wrestling.com/news/%D9%87%D8%A7%D9%86%D8%BA%D9%85%D8%A7%D9%86-%D8%A2%D8%AF%D9%85-%D8%A8%D9%8A%D8%AF%D8%AC-%D9%84%D8%A7-%D9%8A%D9%83%D8%AA%D8%B1%D8%AB-%D9%84%D9%83%D8%B1%D9%87-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D9%84%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D8%AF%D8%AE%D9%88%D9%84%D9%87-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%81%D9%8A-aew/",
    "published": 1796833564206,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=x2FiNqJ_E_fuvbx_nNzz8w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=kOZmxihW47xHz0an769Hgg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16143,7 +16194,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84-%D8%A7%D9%8A%D9%87-%D9%86%D8%A7%D9%8A%D8%AA-%D9%8A%D8%AE%D8%B7%D8%B7-%D9%84%D9%84%D8%A7%D8%AE%D8%AA%D9%81%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D8%A7%D9%85-%D9%85%D9%86-%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D9%85%D8%B3%D9%8A%D8%B1%D8%AA%D9%87-%D9%81%D9%8A-wwe/",
    "published": 1796834160146,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=XYotthvfBEGx2Lm2h-_oSg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=hCpwti_vrJFfX2-pXnTIzA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16177,7 +16228,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D8%B4%D8%A7%D8%AF-%D8%BA%D9%8A%D8%A8%D9%84-%D8%BA%D8%A7%D8%B6%D8%A8-%D9%85%D9%86-%D8%A5%D9%8A%D9%87-%D8%AC%D9%8A%D9%87-%D8%B3%D8%AA%D8%A7%D9%8A%D9%84%D8%B2-%D9%84%D8%AA%D8%AD%D8%AF%D8%AB%D9%87-%D9%85%D9%86-%D9%88%D8%B1%D8%A7%D8%A6%D9%87-%D9%85%D8%B9-%D8%AA%D8%B1%D9%8A%D8%A8%D9%84-%D8%A5%D8%AA%D8%B4-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87/",
    "published": 1796832993954,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ja9FYuT4-glcWJYURgzS1g&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=xcRAf_HdtKDOv_qr3b9aag&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16187,108 +16238,6 @@
      "pageFetchState": "SUCCESSFUL",
      "googleCanonical": "https://arab-wrestling.com/news/%D8%AA%D8%B4%D8%A7%D8%AF-%D8%BA%D9%8A%D8%A8%D9%84-%D8%BA%D8%A7%D8%B6%D8%A8-%D9%85%D9%86-%D8%A5%D9%8A%D9%87-%D8%AC%D9%8A%D9%87-%D8%B3%D8%AA%D8%A7%D9%8A%D9%84%D8%B2-%D9%84%D8%AA%D8%AD%D8%AF%D8%AB%D9%87-%D9%85%D9%86-%D9%88%D8%B1%D8%A7%D8%A6%D9%87-%D9%85%D8%B9-%D8%AA%D8%B1%D9%8A%D8%A8%D9%84-%D8%A5%D8%AA%D8%B4-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87/",
      "userCanonical": "https://arab-wrestling.com/news/%D8%AA%D8%B4%D8%A7%D8%AF-%D8%BA%D9%8A%D8%A8%D9%84-%D8%BA%D8%A7%D8%B6%D8%A8-%D9%85%D9%86-%D8%A5%D9%8A%D9%87-%D8%AC%D9%8A%D9%87-%D8%B3%D8%AA%D8%A7%D9%8A%D9%84%D8%B2-%D9%84%D8%AA%D8%AD%D8%AF%D8%AB%D9%87-%D9%85%D9%86-%D9%88%D8%B1%D8%A7%D8%A6%D9%87-%D9%85%D8%B9-%D8%AA%D8%B1%D9%8A%D8%A8%D9%84-%D8%A5%D8%AA%D8%B4-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A5%D8%B5%D8%A7%D8%A8%D8%AA%D9%87/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D9%85%D9%8A%D8%B4%D9%8A%D9%84-%D9%85%D9%83%D9%88%D9%84-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A8%D8%A7%D9%84%D9%82%D8%AA%D9%84-%D9%88%D8%AA%D8%B4%D9%88%D9%8A%D9%87-%D8%A7%D9%84%D8%AC%D8%B3%D8%AF-%D8%AA%D9%84%D9%82%D8%AA%D9%87-%D8%B9%D8%A8%D8%B1-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/",
-   "published": 1796830481252,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=27yOCoX3mdAjziYWt9feZw&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-09T16:33:18Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D9%85%D9%8A%D8%B4%D9%8A%D9%84-%D9%85%D9%83%D9%88%D9%84-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A8%D8%A7%D9%84%D9%82%D8%AA%D9%84-%D9%88%D8%AA%D8%B4%D9%88%D9%8A%D9%87-%D8%A7%D9%84%D8%AC%D8%B3%D8%AF-%D8%AA%D9%84%D9%82%D8%AA%D9%87-%D8%B9%D8%A8%D8%B1-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/",
-     "userCanonical": "https://arab-wrestling.com/news/%D9%85%D9%8A%D8%B4%D9%8A%D9%84-%D9%85%D9%83%D9%88%D9%84-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AA%D9%87%D8%AF%D9%8A%D8%AF-%D8%A8%D8%A7%D9%84%D9%82%D8%AA%D9%84-%D9%88%D8%AA%D8%B4%D9%88%D9%8A%D9%87-%D8%A7%D9%84%D8%AC%D8%B3%D8%AF-%D8%AA%D9%84%D9%82%D8%AA%D9%87-%D8%B9%D8%A8%D8%B1-%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D8%B1%D8%A6%D9%8A%D8%B3-tko-%D9%85%D8%A7%D8%B1%D9%83-%D8%B4%D8%A7%D8%A8%D9%8A%D8%B1%D9%88-%D9%8A%D8%B9%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-wwe-%D9%88%D8%AF%D9%8A%D8%B2%D9%86%D9%8A/",
-   "published": 1796832403159,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=O3gQroj0BLDdu7YJqByNcw&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-09T16:41:18Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D8%B1%D8%A6%D9%8A%D8%B3-tko-%D9%85%D8%A7%D8%B1%D9%83-%D8%B4%D8%A7%D8%A8%D9%8A%D8%B1%D9%88-%D9%8A%D8%B9%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-wwe-%D9%88%D8%AF%D9%8A%D8%B2%D9%86%D9%8A/",
-     "userCanonical": "https://arab-wrestling.com/news/%D8%B1%D8%A6%D9%8A%D8%B3-tko-%D9%85%D8%A7%D8%B1%D9%83-%D8%B4%D8%A7%D8%A8%D9%8A%D8%B1%D9%88-%D9%8A%D8%B9%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-wwe-%D9%88%D8%AF%D9%8A%D8%B2%D9%86%D9%8A/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D8%AC%D8%A7%D9%8A%D8%B3%D9%8A-%D8%AC%D8%A7%D9%8A%D9%86-%D9%85%D9%86-%D9%86%D8%B2%D8%A7%D9%84-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-live-%D8%A8%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%B1%D8%B5%D8%AF%D9%87%D8%A7-%D9%88%D9%87%D9%8A-%D8%AA%D8%B9%D8%B1%D8%AC/",
-   "published": 1796827485662,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=JzfJtcUzcNjHgiBSR6bbPg&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-09T16:33:19Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D8%AC%D8%A7%D9%8A%D8%B3%D9%8A-%D8%AC%D8%A7%D9%8A%D9%86-%D9%85%D9%86-%D9%86%D8%B2%D8%A7%D9%84-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-live-%D8%A8%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%B1%D8%B5%D8%AF%D9%87%D8%A7-%D9%88%D9%87%D9%8A-%D8%AA%D8%B9%D8%B1%D8%AC/",
-     "userCanonical": "https://arab-wrestling.com/news/%D8%A7%D8%B3%D8%AA%D8%A8%D8%B9%D8%A7%D8%AF-%D8%AC%D8%A7%D9%8A%D8%B3%D9%8A-%D8%AC%D8%A7%D9%8A%D9%86-%D9%85%D9%86-%D9%86%D8%B2%D8%A7%D9%84-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-live-%D8%A8%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D8%A8%D8%B9%D8%AF-%D8%B1%D8%B5%D8%AF%D9%87%D8%A7-%D9%88%D9%87%D9%8A-%D8%AA%D8%B9%D8%B1%D8%AC/",
      "crawledAs": "MOBILE"
     },
     "mobileUsabilityResult": {
@@ -18506,6 +18455,4054 @@
      "position": 10.4
     }
    ]
+  }
+ ],
+ "queryPages": [
+  {
+   "query": "عرب ريسلينج",
+   "page": "/",
+   "clicks": 4282,
+   "impressions": 5124,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/federation/wwe/",
+   "clicks": 14,
+   "impressions": 4355,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/shows/",
+   "clicks": 89,
+   "impressions": 3890,
+   "position": 1.1
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/news/",
+   "clicks": 1,
+   "impressions": 3593,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلنغ",
+   "page": "/",
+   "clicks": 2940,
+   "impressions": 3541,
+   "position": 1
+  },
+  {
+   "query": "مصارعة اون لاين",
+   "page": "/",
+   "clicks": 88,
+   "impressions": 3040,
+   "position": 5.6
+  },
+  {
+   "query": "عرب ريسلنغ",
+   "page": "/federation/wwe/",
+   "clicks": 9,
+   "impressions": 2786,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلنغ",
+   "page": "/shows/",
+   "clicks": 74,
+   "impressions": 2590,
+   "position": 1
+  },
+  {
+   "query": "عروض المصارعة الحرة",
+   "page": "/",
+   "clicks": 721,
+   "impressions": 2225,
+   "position": 2
+  },
+  {
+   "query": "مصارعه حره",
+   "page": "/",
+   "clicks": 121,
+   "impressions": 2085,
+   "position": 7.4
+  },
+  {
+   "query": "عروض المصارعة الحرة",
+   "page": "/shows/",
+   "clicks": 82,
+   "impressions": 1976,
+   "position": 5.7
+  },
+  {
+   "query": "واتش ريسلينج",
+   "page": "/shows/",
+   "clicks": 127,
+   "impressions": 1939,
+   "position": 4.4
+  },
+  {
+   "query": "عروض المصارعة",
+   "page": "/",
+   "clicks": 567,
+   "impressions": 1903,
+   "position": 2.2
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/library/",
+   "clicks": 1,
+   "impressions": 1796,
+   "position": 1
+  },
+  {
+   "query": "عروض المصارعة",
+   "page": "/shows/",
+   "clicks": 95,
+   "impressions": 1767,
+   "position": 4.5
+  },
+  {
+   "query": "عرض الرو الاخير",
+   "page": "/",
+   "clicks": 398,
+   "impressions": 1680,
+   "position": 3.9
+  },
+  {
+   "query": "مصارعة اون لاين",
+   "page": "/shows/",
+   "clicks": 32,
+   "impressions": 1480,
+   "position": 6.7
+  },
+  {
+   "query": "مصارعة حرة",
+   "page": "/",
+   "clicks": 91,
+   "impressions": 1416,
+   "position": 6.9
+  },
+  {
+   "query": "المصارعة الحرة",
+   "page": "/",
+   "clicks": 115,
+   "impressions": 1365,
+   "position": 7.9
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/live/",
+   "clicks": 2,
+   "impressions": 1359,
+   "position": 1
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/",
+   "clicks": 936,
+   "impressions": 1306,
+   "position": 1.2
+  },
+  {
+   "query": "عرب راسلينج",
+   "page": "/",
+   "clicks": 1010,
+   "impressions": 1255,
+   "position": 1
+  },
+  {
+   "query": "عرب راسلنج",
+   "page": "/",
+   "clicks": 918,
+   "impressions": 1236,
+   "position": 1
+  },
+  {
+   "query": "عرب راسلنج",
+   "page": "/shows/",
+   "clicks": 32,
+   "impressions": 1190,
+   "position": 1
+  },
+  {
+   "query": "عرب راسلنج",
+   "page": "/federation/wwe/",
+   "clicks": 14,
+   "impressions": 991,
+   "position": 1
+  },
+  {
+   "query": "عرب راسلينج",
+   "page": "/federation/wwe/",
+   "clicks": 2,
+   "impressions": 940,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلنغ",
+   "page": "/live/",
+   "clicks": 1,
+   "impressions": 899,
+   "position": 1
+  },
+  {
+   "query": "مصارعة حرة جديدة",
+   "page": "/",
+   "clicks": 36,
+   "impressions": 893,
+   "position": 6.5
+  },
+  {
+   "query": "عرب راسلينج",
+   "page": "/shows/",
+   "clicks": 23,
+   "impressions": 885,
+   "position": 1
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/shows/",
+   "clicks": 27,
+   "impressions": 842,
+   "position": 4
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/en/",
+   "clicks": 527,
+   "impressions": 825,
+   "position": 1.3
+  },
+  {
+   "query": "مصارعه",
+   "page": "/",
+   "clicks": 55,
+   "impressions": 765,
+   "position": 9
+  },
+  {
+   "query": "مصارعه اون لاين",
+   "page": "/",
+   "clicks": 15,
+   "impressions": 760,
+   "position": 5.2
+  },
+  {
+   "query": "مصارعة",
+   "page": "/",
+   "clicks": 83,
+   "impressions": 757,
+   "position": 8.4
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/en/shows/",
+   "clicks": 25,
+   "impressions": 741,
+   "position": 4.6
+  },
+  {
+   "query": "عرض سماك داون الاخير",
+   "page": "/",
+   "clicks": 166,
+   "impressions": 712,
+   "position": 4.3
+  },
+  {
+   "query": "عرب ريسلنغ",
+   "page": "/federations/119/",
+   "clicks": 1,
+   "impressions": 683,
+   "position": 1
+  },
+  {
+   "query": "موقع المصارعة الحرة",
+   "page": "/",
+   "clicks": 201,
+   "impressions": 603,
+   "position": 3.5
+  },
+  {
+   "query": "المصارعة الحرة اليوم",
+   "page": "/",
+   "clicks": 40,
+   "impressions": 573,
+   "position": 6.8
+  },
+  {
+   "query": "عروض المصارعه",
+   "page": "/",
+   "clicks": 196,
+   "impressions": 569,
+   "position": 2
+  },
+  {
+   "query": "عروض مصارعة",
+   "page": "/",
+   "clicks": 201,
+   "impressions": 556,
+   "position": 1.8
+  },
+  {
+   "query": "عروض المصارعه",
+   "page": "/shows/",
+   "clicks": 38,
+   "impressions": 551,
+   "position": 4.5
+  },
+  {
+   "query": "عروض مصارعة",
+   "page": "/shows/",
+   "clicks": 28,
+   "impressions": 541,
+   "position": 4.2
+  },
+  {
+   "query": "عرض الرو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 37,
+   "impressions": 494,
+   "position": 9.3
+  },
+  {
+   "query": "عرض الرو الاخير مترجم",
+   "page": "/",
+   "clicks": 159,
+   "impressions": 491,
+   "position": 3.6
+  },
+  {
+   "query": "عرب ريسلنغ",
+   "page": "/library/wwe-raw/",
+   "clicks": 1,
+   "impressions": 479,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلنغ",
+   "page": "/en/",
+   "clicks": 2,
+   "impressions": 463,
+   "position": 1
+  },
+  {
+   "query": "شبكة اخباركم",
+   "page": "/",
+   "clicks": 27,
+   "impressions": 457,
+   "position": 5.5
+  },
+  {
+   "query": "عرض الرو",
+   "page": "/",
+   "clicks": 108,
+   "impressions": 413,
+   "position": 5.3
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/en/",
+   "clicks": 1,
+   "impressions": 376,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلنج",
+   "page": "/",
+   "clicks": 254,
+   "impressions": 370,
+   "position": 1
+  },
+  {
+   "query": "موقع عرب ريسلنغ",
+   "page": "/",
+   "clicks": 301,
+   "impressions": 361,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلنج",
+   "page": "/shows/",
+   "clicks": 24,
+   "impressions": 344,
+   "position": 1.1
+  },
+  {
+   "query": "عرب ريسلنغ",
+   "page": "/federations/274/",
+   "clicks": 1,
+   "impressions": 333,
+   "position": 1
+  },
+  {
+   "query": "عرض سماك داون الاخير اليوم",
+   "page": "/",
+   "clicks": 99,
+   "impressions": 329,
+   "position": 3.3
+  },
+  {
+   "query": "عرض سماك داون",
+   "page": "/",
+   "clicks": 80,
+   "impressions": 324,
+   "position": 3.5
+  },
+  {
+   "query": "عرب ريسلنج",
+   "page": "/federation/wwe/",
+   "clicks": 4,
+   "impressions": 322,
+   "position": 1
+  },
+  {
+   "query": "موقع مصارعه",
+   "page": "/",
+   "clicks": 77,
+   "impressions": 304,
+   "position": 2.7
+  },
+  {
+   "query": "عرض رو الاخير",
+   "page": "/",
+   "clicks": 50,
+   "impressions": 296,
+   "position": 3.7
+  },
+  {
+   "query": "مصارعة حرة 2026",
+   "page": "/",
+   "clicks": 27,
+   "impressions": 296,
+   "position": 7
+  },
+  {
+   "query": "اخبار المصارعة",
+   "page": "/",
+   "clicks": 45,
+   "impressions": 292,
+   "position": 6.7
+  },
+  {
+   "query": "عرب رسلنج",
+   "page": "/",
+   "clicks": 227,
+   "impressions": 291,
+   "position": 1
+  },
+  {
+   "query": "موقع عرب ريسلنغ",
+   "page": "/shows/",
+   "clicks": 12,
+   "impressions": 291,
+   "position": 1.1
+  },
+  {
+   "query": "عرب راسلينج",
+   "page": "/library/",
+   "clicks": 1,
+   "impressions": 285,
+   "position": 1
+  },
+  {
+   "query": "عرب رسلنج",
+   "page": "/shows/",
+   "clicks": 4,
+   "impressions": 276,
+   "position": 1
+  },
+  {
+   "query": "عروض مصارعه",
+   "page": "/",
+   "clicks": 74,
+   "impressions": 272,
+   "position": 2.1
+  },
+  {
+   "query": "مصارعه اون لاين",
+   "page": "/shows/",
+   "clicks": 5,
+   "impressions": 270,
+   "position": 6.5
+  },
+  {
+   "query": "عروض مصارعه",
+   "page": "/shows/",
+   "clicks": 17,
+   "impressions": 265,
+   "position": 3.8
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/",
+   "clicks": 92,
+   "impressions": 255,
+   "position": 2.1
+  },
+  {
+   "query": "موقع مصارعة",
+   "page": "/",
+   "clicks": 72,
+   "impressions": 253,
+   "position": 3
+  },
+  {
+   "query": "عرض الرو الاخير مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 15,
+   "impressions": 249,
+   "position": 6.7
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/federations/21/",
+   "clicks": 1,
+   "impressions": 240,
+   "position": 1
+  },
+  {
+   "query": "موقع المصارعة",
+   "page": "/",
+   "clicks": 36,
+   "impressions": 237,
+   "position": 3.3
+  },
+  {
+   "query": "عرب رسلنج",
+   "page": "/federation/wwe/",
+   "clicks": 1,
+   "impressions": 234,
+   "position": 1
+  },
+  {
+   "query": "المصارعه الحره",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 221,
+   "position": 8.8
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم",
+   "page": "/",
+   "clicks": 57,
+   "impressions": 220,
+   "position": 2.2
+  },
+  {
+   "query": "أحدث مصارعة هذا الأسبوع",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 220,
+   "position": 8.6
+  },
+  {
+   "query": "اخبار المصارعة الحرة",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 218,
+   "position": 6.5
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 بث مباشر",
+   "page": "/live/survivor-series/",
+   "clicks": 36,
+   "impressions": 215,
+   "position": 5.5
+  },
+  {
+   "query": "اخباركم مصارعة",
+   "page": "/",
+   "clicks": 17,
+   "impressions": 213,
+   "position": 4.3
+  },
+  {
+   "query": "wwe مترجم",
+   "page": "/shows/",
+   "clicks": 43,
+   "impressions": 212,
+   "position": 2.6
+  },
+  {
+   "query": "wwe مترجم",
+   "page": "/",
+   "clicks": 33,
+   "impressions": 209,
+   "position": 2.8
+  },
+  {
+   "query": "مصارعة",
+   "page": "/shows/",
+   "clicks": 7,
+   "impressions": 206,
+   "position": 7.5
+  },
+  {
+   "query": "تحميل عرض الرو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 22,
+   "impressions": 205,
+   "position": 5.2
+  },
+  {
+   "query": "تحميل عرض الرو الاخير",
+   "page": "/",
+   "clicks": 66,
+   "impressions": 204,
+   "position": 2.7
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 بث مباشر",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 45,
+   "impressions": 203,
+   "position": 6.2
+  },
+  {
+   "query": "مصارعة حرة wwe",
+   "page": "/",
+   "clicks": 32,
+   "impressions": 203,
+   "position": 7.3
+  },
+  {
+   "query": "مصارعة اون لاين wwe",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 203,
+   "position": 4.2
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 6,
+   "impressions": 201,
+   "position": 6.5
+  },
+  {
+   "query": "عروض المصارعه الحره",
+   "page": "/",
+   "clicks": 53,
+   "impressions": 200,
+   "position": 2.3
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series/",
+   "clicks": 44,
+   "impressions": 200,
+   "position": 10.5
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/federations/274/",
+   "clicks": 2,
+   "impressions": 200,
+   "position": 1.1
+  },
+  {
+   "query": "عرب رسلينج",
+   "page": "/",
+   "clicks": 166,
+   "impressions": 198,
+   "position": 1
+  },
+  {
+   "query": "نتائج عرض الرو الاخير",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 195,
+   "position": 8
+  },
+  {
+   "query": "موقع المصارعة الحرة",
+   "page": "/shows/",
+   "clicks": 7,
+   "impressions": 195,
+   "position": 7.8
+  },
+  {
+   "query": "موقع مصارعه",
+   "page": "/shows/",
+   "clicks": 6,
+   "impressions": 192,
+   "position": 6.1
+  },
+  {
+   "query": "عروض المصارعة الحرة مترجم",
+   "page": "/shows/",
+   "clicks": 51,
+   "impressions": 190,
+   "position": 1.8
+  },
+  {
+   "query": "عروض المصارعة الحرة مترجم",
+   "page": "/",
+   "clicks": 21,
+   "impressions": 190,
+   "position": 2.7
+  },
+  {
+   "query": "شبكة اخباركم",
+   "page": "/news/",
+   "clicks": 8,
+   "impressions": 189,
+   "position": 5.4
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/en/shows/",
+   "clicks": 1,
+   "impressions": 189,
+   "position": 1
+  },
+  {
+   "query": "عروض المصارعه الحره",
+   "page": "/shows/",
+   "clicks": 10,
+   "impressions": 184,
+   "position": 5.2
+  },
+  {
+   "query": "عرب راسلنج",
+   "page": "/federations/119/",
+   "clicks": 1,
+   "impressions": 179,
+   "position": 1
+  },
+  {
+   "query": "عرض سماك داون الأخير 2026",
+   "page": "/",
+   "clicks": 15,
+   "impressions": 176,
+   "position": 4.7
+  },
+  {
+   "query": "amazing red",
+   "page": "/en/news/amazing-red-reacts-to-full-time-tna-return/",
+   "clicks": 0,
+   "impressions": 175,
+   "position": 7.5
+  },
+  {
+   "query": "عرب ريسلينغ",
+   "page": "/",
+   "clicks": 138,
+   "impressions": 171,
+   "position": 1
+  },
+  {
+   "query": "اخبار المصارعة الحرة wwe",
+   "page": "/",
+   "clicks": 17,
+   "impressions": 169,
+   "position": 8.2
+  },
+  {
+   "query": "عرب راسلنج",
+   "page": "/live/",
+   "clicks": 1,
+   "impressions": 168,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلينج",
+   "page": "/federations/37/",
+   "clicks": 1,
+   "impressions": 167,
+   "position": 1
+  },
+  {
+   "query": "موقع عرب ريسلينج",
+   "page": "/",
+   "clicks": 151,
+   "impressions": 161,
+   "position": 1
+  },
+  {
+   "query": "عرب ريسلينغ",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 160,
+   "position": 1
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 157,
+   "position": 6.8
+  },
+  {
+   "query": "عرض الرو الاخير مترجم",
+   "page": "/shows/",
+   "clicks": 8,
+   "impressions": 154,
+   "position": 7.3
+  },
+  {
+   "query": "عرض الرو الاخير",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 16,
+   "impressions": 152,
+   "position": 6.8
+  },
+  {
+   "query": "اخر عرض الرو",
+   "page": "/",
+   "clicks": 14,
+   "impressions": 152,
+   "position": 6
+  },
+  {
+   "query": "اخر عروض المصارعه",
+   "page": "/",
+   "clicks": 11,
+   "impressions": 150,
+   "position": 2.8
+  },
+  {
+   "query": "مشاهدة عروض المصارعة الحرة",
+   "page": "/shows/",
+   "clicks": 12,
+   "impressions": 149,
+   "position": 2.2
+  },
+  {
+   "query": "تحميل عرض الرو",
+   "page": "/",
+   "clicks": 64,
+   "impressions": 148,
+   "position": 2.1
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 42,
+   "impressions": 148,
+   "position": 10.4
+  },
+  {
+   "query": "wwe raw مترجم",
+   "page": "/",
+   "clicks": 58,
+   "impressions": 146,
+   "position": 2
+  },
+  {
+   "query": "اخر عروض المصارعه",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 143,
+   "position": 5.1
+  },
+  {
+   "query": "مصارعة حرة اون لاين",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 143,
+   "position": 5.6
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/federation/wwe/",
+   "clicks": 0,
+   "impressions": 143,
+   "position": 8.6
+  },
+  {
+   "query": "واتش ريسلينج مترجم",
+   "page": "/shows/",
+   "clicks": 76,
+   "impressions": 142,
+   "position": 1.1
+  },
+  {
+   "query": "واتش ريسلينج مترجم",
+   "page": "/",
+   "clicks": 22,
+   "impressions": 142,
+   "position": 3.7
+  },
+  {
+   "query": "اخبار المصارعه",
+   "page": "/",
+   "clicks": 16,
+   "impressions": 140,
+   "position": 6.6
+  },
+  {
+   "query": "شبكه اخباركم",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 139,
+   "position": 5.5
+  },
+  {
+   "query": "مصارعه اونلاين",
+   "page": "/",
+   "clicks": 12,
+   "impressions": 137,
+   "position": 6.9
+  },
+  {
+   "query": "المصارعه",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 137,
+   "position": 8.4
+  },
+  {
+   "query": "مصارعة حرة",
+   "page": "/shows/",
+   "clicks": 9,
+   "impressions": 136,
+   "position": 11
+  },
+  {
+   "query": "مشاهدة عروض المصارعة الحرة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 136,
+   "position": 5
+  },
+  {
+   "query": "عرض الرو الاخير",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 14,
+   "impressions": 134,
+   "position": 6.9
+  },
+  {
+   "query": "تحميل عرض الرو",
+   "page": "/library/wwe-raw/",
+   "clicks": 3,
+   "impressions": 134,
+   "position": 6.3
+  },
+  {
+   "query": "تحميل عروض المصارعة",
+   "page": "/shows/",
+   "clicks": 94,
+   "impressions": 131,
+   "position": 1.1
+  },
+  {
+   "query": "تحميل عروض المصارعة",
+   "page": "/",
+   "clicks": 9,
+   "impressions": 131,
+   "position": 3.1
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/en/community/",
+   "clicks": 6,
+   "impressions": 130,
+   "position": 7.3
+  },
+  {
+   "query": "مصارعة عربي",
+   "page": "/",
+   "clicks": 28,
+   "impressions": 129,
+   "position": 2.5
+  },
+  {
+   "query": "مشاهدة عرض الرو الاخير",
+   "page": "/",
+   "clicks": 50,
+   "impressions": 127,
+   "position": 6.5
+  },
+  {
+   "query": "عروض wwe",
+   "page": "/",
+   "clicks": 29,
+   "impressions": 126,
+   "position": 4.1
+  },
+  {
+   "query": "موقع عرب ريسلينج",
+   "page": "/shows/",
+   "clicks": 4,
+   "impressions": 126,
+   "position": 1.1
+  },
+  {
+   "query": "موقع المصارعة",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 125,
+   "position": 7.3
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 2,
+   "impressions": 125,
+   "position": 5.9
+  },
+  {
+   "query": "اخر اخبار المصارعة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 121,
+   "position": 7.9
+  },
+  {
+   "query": "واتش ريسلينج",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 117,
+   "position": 9.6
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 مباشر",
+   "page": "/live/survivor-series/",
+   "clicks": 27,
+   "impressions": 115,
+   "position": 6
+  },
+  {
+   "query": "عروض aew",
+   "page": "/shows/",
+   "clicks": 93,
+   "impressions": 113,
+   "position": 1.7
+  },
+  {
+   "query": "مصارعة أون لاين",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 113,
+   "position": 5.5
+  },
+  {
+   "query": "مصارعه حره",
+   "page": "/shows/",
+   "clicks": 10,
+   "impressions": 112,
+   "position": 11
+  },
+  {
+   "query": "شبكة اخباركم مصارعة",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 111,
+   "position": 3.2
+  },
+  {
+   "query": "المصارعة اون لاين",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 108,
+   "position": 4.5
+  },
+  {
+   "query": "راسلينج",
+   "page": "/",
+   "clicks": 56,
+   "impressions": 107,
+   "position": 3.7
+  },
+  {
+   "query": "عرض الرو الأخير مترجم",
+   "page": "/",
+   "clicks": 24,
+   "impressions": 107,
+   "position": 3.5
+  },
+  {
+   "query": "مشاهدة عرض الرو الاخير مترجم",
+   "page": "/",
+   "clicks": 45,
+   "impressions": 106,
+   "position": 2.8
+  },
+  {
+   "query": "عروض المصارعة الحرة",
+   "page": "/federation/wwe/",
+   "clicks": 6,
+   "impressions": 106,
+   "position": 14.4
+  },
+  {
+   "query": "تحميل عرض سماك داون الاخير",
+   "page": "/",
+   "clicks": 43,
+   "impressions": 105,
+   "position": 2.1
+  },
+  {
+   "query": "مشاهدة المصارعة الحرة",
+   "page": "/shows/",
+   "clicks": 30,
+   "impressions": 105,
+   "position": 2.4
+  },
+  {
+   "query": "مشاهدة المصارعة الحرة",
+   "page": "/",
+   "clicks": 21,
+   "impressions": 105,
+   "position": 3.3
+  },
+  {
+   "query": "مشاهدة عرض سماك داون الاخير",
+   "page": "/",
+   "clicks": 34,
+   "impressions": 104,
+   "position": 2.7
+  },
+  {
+   "query": "عروض المصارعة aew",
+   "page": "/shows/",
+   "clicks": 64,
+   "impressions": 103,
+   "position": 2
+  },
+  {
+   "query": "بث مباشر عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 23,
+   "impressions": 102,
+   "position": 5.8
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم كامل",
+   "page": "/",
+   "clicks": 23,
+   "impressions": 99,
+   "position": 2.6
+  },
+  {
+   "query": "عروض مصارعة حرة",
+   "page": "/",
+   "clicks": 15,
+   "impressions": 98,
+   "position": 2.5
+  },
+  {
+   "query": "عروض مصارعة حرة",
+   "page": "/shows/",
+   "clicks": 10,
+   "impressions": 98,
+   "position": 3.5
+  },
+  {
+   "query": "عرض سماك داون الأخير 2026",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 8,
+   "impressions": 96,
+   "position": 4.9
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/en/federation/wwe/",
+   "clicks": 4,
+   "impressions": 96,
+   "position": 8.1
+  },
+  {
+   "query": "بث مباشر عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series/",
+   "clicks": 11,
+   "impressions": 95,
+   "position": 5.7
+  },
+  {
+   "query": "المصارعة الحرة",
+   "page": "/shows/",
+   "clicks": 5,
+   "impressions": 95,
+   "position": 10.9
+  },
+  {
+   "query": "عرض الرو الأخير مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 8,
+   "impressions": 94,
+   "position": 6.7
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 10,
+   "impressions": 92,
+   "position": 6.1
+  },
+  {
+   "query": "بث مباشر سيرفايفر سيريس",
+   "page": "/live/survivor-series/",
+   "clicks": 43,
+   "impressions": 91,
+   "position": 4.8
+  },
+  {
+   "query": "عرض الرو الاخير 2026",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 91,
+   "position": 7.2
+  },
+  {
+   "query": "مصارعة مترجمة",
+   "page": "/shows/",
+   "clicks": 35,
+   "impressions": 89,
+   "position": 1.5
+  },
+  {
+   "query": "مشاهدة عرض سيرفايفر سيريس",
+   "page": "/live/survivor-series/",
+   "clicks": 18,
+   "impressions": 89,
+   "position": 7.4
+  },
+  {
+   "query": "مشاهدة عرض الرو الاخير مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 11,
+   "impressions": 89,
+   "position": 5.8
+  },
+  {
+   "query": "ريسلينج",
+   "page": "/",
+   "clicks": 28,
+   "impressions": 88,
+   "position": 3.2
+  },
+  {
+   "query": "عرض رو",
+   "page": "/",
+   "clicks": 18,
+   "impressions": 88,
+   "position": 5.1
+  },
+  {
+   "query": "تحميل عرض سماك داون الاخير",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 2,
+   "impressions": 88,
+   "position": 6.1
+  },
+  {
+   "query": "مصارعة مترجمة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 88,
+   "position": 3.8
+  },
+  {
+   "query": "مصارعة مترجم",
+   "page": "/shows/",
+   "clicks": 46,
+   "impressions": 87,
+   "position": 1.6
+  },
+  {
+   "query": "عرض سماك داون الأخير",
+   "page": "/",
+   "clicks": 28,
+   "impressions": 87,
+   "position": 3.7
+  },
+  {
+   "query": "مصارعة حرة جديدة",
+   "page": "/shows/",
+   "clicks": 7,
+   "impressions": 87,
+   "position": 9.6
+  },
+  {
+   "query": "مصارعة حرة اون لاين",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 87,
+   "position": 6.7
+  },
+  {
+   "query": "مصارعة مترجم",
+   "page": "/",
+   "clicks": 13,
+   "impressions": 86,
+   "position": 2.5
+  },
+  {
+   "query": "عرض الرو الاخير مترجم كامل",
+   "page": "/",
+   "clicks": 56,
+   "impressions": 84,
+   "position": 2.5
+  },
+  {
+   "query": "عرض الرو الأخير مترجم كامل",
+   "page": "/",
+   "clicks": 26,
+   "impressions": 84,
+   "position": 2.3
+  },
+  {
+   "query": "عرض الرو الاخير 2026",
+   "page": "/library/wwe-raw/",
+   "clicks": 6,
+   "impressions": 84,
+   "position": 5.6
+  },
+  {
+   "query": "عرض سماك داون مترجم",
+   "page": "/",
+   "clicks": 45,
+   "impressions": 83,
+   "position": 1.6
+  },
+  {
+   "query": "المصارعة الحرة العالمية",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 81,
+   "position": 7.7
+  },
+  {
+   "query": "عروض wwe",
+   "page": "/shows/",
+   "clicks": 7,
+   "impressions": 80,
+   "position": 5.8
+  },
+  {
+   "query": "مصارعة wwe",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 79,
+   "position": 10.9
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 مترجم",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 30,
+   "impressions": 78,
+   "position": 7.6
+  },
+  {
+   "query": "اخر عرض wwe",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 78,
+   "position": 3.9
+  },
+  {
+   "query": "عرض المصارعه",
+   "page": "/",
+   "clicks": 32,
+   "impressions": 77,
+   "position": 2.1
+  },
+  {
+   "query": "تحميل عروض المصارعه",
+   "page": "/shows/",
+   "clicks": 27,
+   "impressions": 77,
+   "position": 1.9
+  },
+  {
+   "query": "مصارعه الحره",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 77,
+   "position": 7.8
+  },
+  {
+   "query": "arabwrestling",
+   "page": "/",
+   "clicks": 59,
+   "impressions": 76,
+   "position": 1
+  },
+  {
+   "query": "موقع مصارعة حرة",
+   "page": "/",
+   "clicks": 44,
+   "impressions": 76,
+   "position": 1.8
+  },
+  {
+   "query": "تحميل عروض المصارعه",
+   "page": "/",
+   "clicks": 13,
+   "impressions": 75,
+   "position": 3.3
+  },
+  {
+   "query": "موقع المصارعه",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 75,
+   "position": 3.5
+  },
+  {
+   "query": "مشاهدة مصارعة حرة",
+   "page": "/shows/",
+   "clicks": 31,
+   "impressions": 74,
+   "position": 3.3
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/en/about/",
+   "clicks": 6,
+   "impressions": 74,
+   "position": 8.8
+  },
+  {
+   "query": "مشاهدة عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series/",
+   "clicks": 14,
+   "impressions": 72,
+   "position": 7
+  },
+  {
+   "query": "عرض كراون جول 2026",
+   "page": "/library/wwe-crown-jewel/",
+   "clicks": 13,
+   "impressions": 72,
+   "position": 9.1
+  },
+  {
+   "query": "عروض aew",
+   "page": "/federation/aew/",
+   "clicks": 2,
+   "impressions": 71,
+   "position": 7.4
+  },
+  {
+   "query": "عروض المصارعة",
+   "page": "/federation/wwe/",
+   "clicks": 1,
+   "impressions": 71,
+   "position": 14.1
+  },
+  {
+   "query": "سماك داون الاخير",
+   "page": "/",
+   "clicks": 15,
+   "impressions": 70,
+   "position": 5.6
+  },
+  {
+   "query": "عرض الرو الأخير مترجم كامل",
+   "page": "/library/wwe-raw/",
+   "clicks": 2,
+   "impressions": 70,
+   "position": 5
+  },
+  {
+   "query": "شبكه اخباركم",
+   "page": "/news/",
+   "clicks": 1,
+   "impressions": 70,
+   "position": 5.1
+  },
+  {
+   "query": "عروض المصارعة الحرة wwe",
+   "page": "/",
+   "clicks": 31,
+   "impressions": 69,
+   "position": 2.5
+  },
+  {
+   "query": "عرض سماكداون الاخير",
+   "page": "/",
+   "clicks": 15,
+   "impressions": 69,
+   "position": 3.2
+  },
+  {
+   "query": "عرض كراون جول 2026",
+   "page": "/shows/wwe-crown-jewel-2026/",
+   "clicks": 15,
+   "impressions": 69,
+   "position": 8.9
+  },
+  {
+   "query": "عرض الرو الاخير",
+   "page": "/shows/",
+   "clicks": 9,
+   "impressions": 69,
+   "position": 14.8
+  },
+  {
+   "query": "مصارعة اون لاين مترجم",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 69,
+   "position": 6.6
+  },
+  {
+   "query": "مصارعة اون لاين مترجم",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 69,
+   "position": 7.6
+  },
+  {
+   "query": "عرض الرو الاخير مترجم",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 8,
+   "impressions": 68,
+   "position": 6.5
+  },
+  {
+   "query": "wwe raw مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 2,
+   "impressions": 68,
+   "position": 5.1
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم كامل",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 2,
+   "impressions": 68,
+   "position": 6.4
+  },
+  {
+   "query": "موقع مصارعة حرة",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 68,
+   "position": 5.8
+  },
+  {
+   "query": "مصارعة اون",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 68,
+   "position": 5.8
+  },
+  {
+   "query": "تحميل عرض aew",
+   "page": "/shows/",
+   "clicks": 49,
+   "impressions": 67,
+   "position": 1.9
+  },
+  {
+   "query": "اخر عرض سماك داون",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 67,
+   "position": 5.1
+  },
+  {
+   "query": "واتش ريسلينغ",
+   "page": "/shows/",
+   "clicks": 4,
+   "impressions": 67,
+   "position": 4.3
+  },
+  {
+   "query": "مصارعة اونلاين",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 67,
+   "position": 5.3
+  },
+  {
+   "query": "موقع عرب ريسلنغ",
+   "page": "/en/",
+   "clicks": 2,
+   "impressions": 66,
+   "position": 1
+  },
+  {
+   "query": "wwe smackdown مترجم",
+   "page": "/",
+   "clicks": 25,
+   "impressions": 65,
+   "position": 1.8
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 مترجم",
+   "page": "/live/survivor-series/",
+   "clicks": 13,
+   "impressions": 65,
+   "position": 7.4
+  },
+  {
+   "query": "عروض المصارعة الحرة wwe",
+   "page": "/shows/",
+   "clicks": 11,
+   "impressions": 65,
+   "position": 4
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 مباشر",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 8,
+   "impressions": 65,
+   "position": 9.5
+  },
+  {
+   "query": "تحميل عروض مصارعه",
+   "page": "/",
+   "clicks": 29,
+   "impressions": 64,
+   "position": 1.7
+  },
+  {
+   "query": "تحميل عروض مصارعه",
+   "page": "/shows/",
+   "clicks": 17,
+   "impressions": 64,
+   "position": 2.8
+  },
+  {
+   "query": "عرب راسلنج",
+   "page": "/federations/274/",
+   "clicks": 1,
+   "impressions": 64,
+   "position": 1
+  },
+  {
+   "query": "عروض المصارعة مترجمة",
+   "page": "/shows/",
+   "clicks": 35,
+   "impressions": 63,
+   "position": 1.6
+  },
+  {
+   "query": "الرو الاخير",
+   "page": "/",
+   "clicks": 10,
+   "impressions": 63,
+   "position": 5.3
+  },
+  {
+   "query": "عروض المصارعة مترجمة",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 63,
+   "position": 2.5
+  },
+  {
+   "query": "عرض الرو الاخير مترجم كامل",
+   "page": "/library/wwe-raw/",
+   "clicks": 6,
+   "impressions": 63,
+   "position": 5.6
+  },
+  {
+   "query": "مشاهدة مصارعة حرة",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 63,
+   "position": 5.2
+  },
+  {
+   "query": "عرض رو الاخير مترجم",
+   "page": "/",
+   "clicks": 24,
+   "impressions": 62,
+   "position": 2.4
+  },
+  {
+   "query": "ملخص عرض الرو الاخير كامل",
+   "page": "/",
+   "clicks": 9,
+   "impressions": 62,
+   "position": 6.7
+  },
+  {
+   "query": "موقع المصارعه الحره",
+   "page": "/",
+   "clicks": 9,
+   "impressions": 62,
+   "position": 4.1
+  },
+  {
+   "query": "شبكة المصارعة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 62,
+   "position": 5.6
+  },
+  {
+   "query": "تحميل عروض مصارعة",
+   "page": "/shows/",
+   "clicks": 34,
+   "impressions": 61,
+   "position": 1.2
+  },
+  {
+   "query": "مشاهدة عروض المصارعه",
+   "page": "/shows/",
+   "clicks": 17,
+   "impressions": 61,
+   "position": 2.8
+  },
+  {
+   "query": "عروض المصارعة aew",
+   "page": "/",
+   "clicks": 12,
+   "impressions": 61,
+   "position": 4.1
+  },
+  {
+   "query": "تحميل عرض سماك داون",
+   "page": "/",
+   "clicks": 24,
+   "impressions": 60,
+   "position": 2.1
+  },
+  {
+   "query": "مشاهدة المصارعة",
+   "page": "/shows/",
+   "clicks": 17,
+   "impressions": 60,
+   "position": 2.5
+  },
+  {
+   "query": "اخر اخبار المصارعه الحره",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 60,
+   "position": 7.9
+  },
+  {
+   "query": "تحميل عروض مصارعة",
+   "page": "/",
+   "clicks": 14,
+   "impressions": 59,
+   "position": 3
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم",
+   "page": "/shows/wwe-smackdown-13-11-2026/",
+   "clicks": 8,
+   "impressions": 59,
+   "position": 5.5
+  },
+  {
+   "query": "عرض الرو الاخير مترجم",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 10,
+   "impressions": 58,
+   "position": 5
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/shows/wwe-raw-02-11-2026/",
+   "clicks": 1,
+   "impressions": 58,
+   "position": 7.4
+  },
+  {
+   "query": "arabwrestling",
+   "page": "/shows/",
+   "clicks": 0,
+   "impressions": 58,
+   "position": 1.3
+  },
+  {
+   "query": "arab-wrestling",
+   "page": "/",
+   "clicks": 38,
+   "impressions": 57,
+   "position": 1.3
+  },
+  {
+   "query": "موقع عرب راسلنج",
+   "page": "/",
+   "clicks": 25,
+   "impressions": 57,
+   "position": 1
+  },
+  {
+   "query": "عرض راو",
+   "page": "/",
+   "clicks": 17,
+   "impressions": 57,
+   "position": 5.5
+  },
+  {
+   "query": "عرض سماك داون الاخير",
+   "page": "/shows/wwe-smackdown-13-11-2026/",
+   "clicks": 11,
+   "impressions": 57,
+   "position": 7.9
+  },
+  {
+   "query": "موقع عرب راسلنج",
+   "page": "/shows/",
+   "clicks": 10,
+   "impressions": 57,
+   "position": 1.1
+  },
+  {
+   "query": "jacob henry",
+   "page": "/en/news/mark-henrys-son-jacobs-timeline-for-wwe-arrival/",
+   "clicks": 0,
+   "impressions": 57,
+   "position": 25.9
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 14,
+   "impressions": 56,
+   "position": 18
+  },
+  {
+   "query": "مشاهدة wwe",
+   "page": "/",
+   "clicks": 9,
+   "impressions": 56,
+   "position": 9.8
+  },
+  {
+   "query": "عرض الرو الاخير",
+   "page": "/shows/wwe-raw-30-11-2026/",
+   "clicks": 6,
+   "impressions": 56,
+   "position": 8.3
+  },
+  {
+   "query": "مصارعة حرة مباشر",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 56,
+   "position": 8.2
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/news/",
+   "clicks": 0,
+   "impressions": 56,
+   "position": 8.3
+  },
+  {
+   "query": "ملخص عرض سماك داون الاخير مترجم",
+   "page": "/",
+   "clicks": 10,
+   "impressions": 55,
+   "position": 5.2
+  },
+  {
+   "query": "عرب راسلينج",
+   "page": "/federations/274/",
+   "clicks": 1,
+   "impressions": 55,
+   "position": 1.1
+  },
+  {
+   "query": "عرب ريسلنج",
+   "page": "/federations/274/",
+   "clicks": 1,
+   "impressions": 55,
+   "position": 1.1
+  },
+  {
+   "query": "اخباركم مصارعه",
+   "page": "/",
+   "clicks": 13,
+   "impressions": 54,
+   "position": 4.2
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم",
+   "page": "/shows/wwe-smackdown-27-11-2026/",
+   "clicks": 13,
+   "impressions": 54,
+   "position": 5.4
+  },
+  {
+   "query": "تحميل مصارعه حره",
+   "page": "/",
+   "clicks": 9,
+   "impressions": 53,
+   "position": 4.6
+  },
+  {
+   "query": "عروض المصارعة مترجم",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 53,
+   "position": 3
+  },
+  {
+   "query": "عرض المصارعه",
+   "page": "/shows/",
+   "clicks": 5,
+   "impressions": 53,
+   "position": 5.3
+  },
+  {
+   "query": "موقع واتش ريسلينج",
+   "page": "/shows/",
+   "clicks": 5,
+   "impressions": 53,
+   "position": 6.3
+  },
+  {
+   "query": "عرض سماك داون مترجم",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 3,
+   "impressions": 53,
+   "position": 6
+  },
+  {
+   "query": "عروض مصارعة",
+   "page": "/federation/wwe/",
+   "clicks": 2,
+   "impressions": 53,
+   "position": 9.7
+  },
+  {
+   "query": "عرب راسلنج",
+   "page": "/library/wwe-raw/",
+   "clicks": 1,
+   "impressions": 53,
+   "position": 1.2
+  },
+  {
+   "query": "مشاهده عرض الرو الاخير",
+   "page": "/",
+   "clicks": 12,
+   "impressions": 52,
+   "position": 5.6
+  },
+  {
+   "query": "عرض الرو الاخير",
+   "page": "/shows/wwe-raw-23-11-2026/",
+   "clicks": 5,
+   "impressions": 52,
+   "position": 6.6
+  },
+  {
+   "query": "اخر عروض المصارعه الحره",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 52,
+   "position": 2.3
+  },
+  {
+   "query": "عروض المصارعة مترجم",
+   "page": "/shows/",
+   "clicks": 34,
+   "impressions": 51,
+   "position": 1.2
+  },
+  {
+   "query": "بث مباشر عرض سيرفايفر سيريس",
+   "page": "/live/survivor-series/",
+   "clicks": 16,
+   "impressions": 51,
+   "position": 4.8
+  },
+  {
+   "query": "ملخص عرض الرو الاخير",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 51,
+   "position": 8.2
+  },
+  {
+   "query": "مصارعه حرة",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 51,
+   "position": 7.1
+  },
+  {
+   "query": "موقع عرب راسلنج",
+   "page": "/federation/wwe/",
+   "clicks": 1,
+   "impressions": 51,
+   "position": 1.2
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 مترجم",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 11,
+   "impressions": 50,
+   "position": 8
+  },
+  {
+   "query": "مصارعه اليوم",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 50,
+   "position": 7.2
+  },
+  {
+   "query": "مشاهدة المصارعة",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 50,
+   "position": 4.8
+  },
+  {
+   "query": "عرض سماك داون الأخير 2026",
+   "page": "/shows/wwe-smackdown-20-11-2026/",
+   "clicks": 7,
+   "impressions": 49,
+   "position": 5.8
+  },
+  {
+   "query": "عرض الرو الاخير كامل",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 49,
+   "position": 3.1
+  },
+  {
+   "query": "wwe survivor series 2026",
+   "page": "/en/news/possible-wwe-survivor-series-wargames-2026-plans-revealed/",
+   "clicks": 1,
+   "impressions": 49,
+   "position": 65.3
+  },
+  {
+   "query": "عرض الرو",
+   "page": "/shows/",
+   "clicks": 4,
+   "impressions": 48,
+   "position": 14.1
+  },
+  {
+   "query": "مشاهدة wwe",
+   "page": "/shows/",
+   "clicks": 10,
+   "impressions": 47,
+   "position": 10.6
+  },
+  {
+   "query": "عرب راسليج",
+   "page": "/",
+   "clicks": 33,
+   "impressions": 46,
+   "position": 1
+  },
+  {
+   "query": "عروض مصارعة مترجم",
+   "page": "/shows/",
+   "clicks": 29,
+   "impressions": 46,
+   "position": 1.2
+  },
+  {
+   "query": "عرض الرو الاخير كامل مترجم",
+   "page": "/",
+   "clicks": 16,
+   "impressions": 46,
+   "position": 3.8
+  },
+  {
+   "query": "مشاهدة مصارعة",
+   "page": "/",
+   "clicks": 12,
+   "impressions": 46,
+   "position": 3.8
+  },
+  {
+   "query": "موقع مصارعة اون لاين",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 46,
+   "position": 9.6
+  },
+  {
+   "query": "عروض مصارعة مترجم",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 46,
+   "position": 2.4
+  },
+  {
+   "query": "سماك داون الاخير",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 3,
+   "impressions": 46,
+   "position": 6.3
+  },
+  {
+   "query": "تحميل عرض الرو الاخير",
+   "page": "/shows/wwe-raw-12-10-2026/",
+   "clicks": 1,
+   "impressions": 46,
+   "position": 7.8
+  },
+  {
+   "query": "تحميل عرض سماك داون",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 1,
+   "impressions": 46,
+   "position": 8.2
+  },
+  {
+   "query": "عرب راسليج",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 46,
+   "position": 1
+  },
+  {
+   "query": "مشاهدة عرض الرو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 1,
+   "impressions": 46,
+   "position": 13.4
+  },
+  {
+   "query": "danielle petrow",
+   "page": "/en/news/matt-riddles-ex-claims-she-dumped-him-after-he-sent-her-a-sex-tape-with-19-year/",
+   "clicks": 0,
+   "impressions": 46,
+   "position": 8.4
+  },
+  {
+   "query": "راسلينج مصارعة",
+   "page": "/",
+   "clicks": 29,
+   "impressions": 45,
+   "position": 1.4
+  },
+  {
+   "query": "عرض رو مترجم",
+   "page": "/",
+   "clicks": 24,
+   "impressions": 45,
+   "position": 1.8
+  },
+  {
+   "query": "wwe survivor series 2026 مترجم",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 16,
+   "impressions": 45,
+   "position": 12.2
+  },
+  {
+   "query": "مشاهدة مصارعة",
+   "page": "/shows/",
+   "clicks": 11,
+   "impressions": 45,
+   "position": 6.4
+  },
+  {
+   "query": "عرض سماك داون الأخير 2026",
+   "page": "/shows/wwe-smackdown-27-11-2026/",
+   "clicks": 6,
+   "impressions": 45,
+   "position": 5.8
+  },
+  {
+   "query": "اخر عروض المصارعة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 45,
+   "position": 2.7
+  },
+  {
+   "query": "عرض الرو الاخير مترجم",
+   "page": "/shows/wwe-raw-02-11-2026/",
+   "clicks": 1,
+   "impressions": 45,
+   "position": 9
+  },
+  {
+   "query": "مصارعه مترجم",
+   "page": "/shows/",
+   "clicks": 8,
+   "impressions": 44,
+   "position": 2
+  },
+  {
+   "query": "عرض سماك داون الأخير 2026",
+   "page": "/shows/wwe-smackdown-13-11-2026/",
+   "clicks": 7,
+   "impressions": 44,
+   "position": 6.3
+  },
+  {
+   "query": "بث مباشر سيرفايفر سيريس",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 6,
+   "impressions": 44,
+   "position": 8.7
+  },
+  {
+   "query": "عرض سماك داون الاخير",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 5,
+   "impressions": 44,
+   "position": 12
+  },
+  {
+   "query": "عرض مصارعه",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 44,
+   "position": 3
+  },
+  {
+   "query": "عرب سيد مصارعه",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 44,
+   "position": 8.7
+  },
+  {
+   "query": "wwe raw مترجم",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 12,
+   "impressions": 43,
+   "position": 4.8
+  },
+  {
+   "query": "مصارعه مترجم",
+   "page": "/",
+   "clicks": 10,
+   "impressions": 43,
+   "position": 2.2
+  },
+  {
+   "query": "عرض الرو الاخير 2026",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 4,
+   "impressions": 43,
+   "position": 5
+  },
+  {
+   "query": "واتش راسلينج",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 43,
+   "position": 3.7
+  },
+  {
+   "query": "مشاهدة عروض المصارعه",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 43,
+   "position": 3.5
+  },
+  {
+   "query": "مواقع مصارعة",
+   "page": "/",
+   "clicks": 30,
+   "impressions": 42,
+   "position": 2
+  },
+  {
+   "query": "شبكة اخباركم مصارعه",
+   "page": "/",
+   "clicks": 11,
+   "impressions": 42,
+   "position": 3.1
+  },
+  {
+   "query": "tokyo dome beer vendor video",
+   "page": "/en/news/tokyo-dome-considering-legal-action-after-unauthorized-video/",
+   "clicks": 2,
+   "impressions": 42,
+   "position": 12.4
+  },
+  {
+   "query": "اخر عروض المصارعه الحره",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 42,
+   "position": 6.1
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 كامل",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 20,
+   "impressions": 41,
+   "position": 11.7
+  },
+  {
+   "query": "عرض المصارعه اليوم",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 41,
+   "position": 3.3
+  },
+  {
+   "query": "عرض سماك داون اليوم",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 41,
+   "position": 3.9
+  },
+  {
+   "query": "عروض المصارعة الشهرية",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 41,
+   "position": 8.5
+  },
+  {
+   "query": "عرض السماك داون الاخير",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 41,
+   "position": 5.4
+  },
+  {
+   "query": "wwe عربي",
+   "page": "/federation/wwe/",
+   "clicks": 1,
+   "impressions": 41,
+   "position": 7.2
+  },
+  {
+   "query": "clark connors",
+   "page": "/en/news/clark-connors-compares-his-first-year-in-aew-to-his-first-year-in-njpw/",
+   "clicks": 0,
+   "impressions": 41,
+   "position": 10.4
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم كامل",
+   "page": "/shows/wwe-smackdown-27-11-2026/",
+   "clicks": 13,
+   "impressions": 40,
+   "position": 3.4
+  },
+  {
+   "query": "wwe crown jewel 2026 download",
+   "page": "/en/shows/wwe-crown-jewel-2026/",
+   "clicks": 8,
+   "impressions": 40,
+   "position": 12.2
+  },
+  {
+   "query": "عرض الرو الاخير كامل مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 7,
+   "impressions": 40,
+   "position": 5.5
+  },
+  {
+   "query": "wwe smackdown مترجم",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 40,
+   "position": 6.6
+  },
+  {
+   "query": "عرض رو الاخير مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 2,
+   "impressions": 40,
+   "position": 7.5
+  },
+  {
+   "query": "نتائج عرض سماك داون الاخير مترجم",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 40,
+   "position": 6.2
+  },
+  {
+   "query": "عرض الرو الأخير",
+   "page": "/",
+   "clicks": 12,
+   "impressions": 39,
+   "position": 5.7
+  },
+  {
+   "query": "مشاهدة عروض wwe",
+   "page": "/",
+   "clicks": 12,
+   "impressions": 39,
+   "position": 2.4
+  },
+  {
+   "query": "عرض سيرفايفر سيريس بث مباشر",
+   "page": "/live/survivor-series/",
+   "clicks": 8,
+   "impressions": 39,
+   "position": 4.1
+  },
+  {
+   "query": "تحميل عرض الرو",
+   "page": "/shows/wwe-raw-02-11-2026/",
+   "clicks": 1,
+   "impressions": 39,
+   "position": 8.2
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 1,
+   "impressions": 39,
+   "position": 4
+  },
+  {
+   "query": "ata johnson",
+   "page": "/en/news/the-rock-honors-mother-ata-johnson-with-traditional-samoan-dance-on-her-78th/",
+   "clicks": 0,
+   "impressions": 39,
+   "position": 37.7
+  },
+  {
+   "query": "عرب راسلينغ",
+   "page": "/",
+   "clicks": 25,
+   "impressions": 38,
+   "position": 1
+  },
+  {
+   "query": "افلام مصارعه",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 38,
+   "position": 10
+  },
+  {
+   "query": "عرض رو مترجم",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 38,
+   "position": 6.6
+  },
+  {
+   "query": "راسلنج",
+   "page": "/",
+   "clicks": 31,
+   "impressions": 37,
+   "position": 1.1
+  },
+  {
+   "query": "عرب راسلنغ",
+   "page": "/",
+   "clicks": 24,
+   "impressions": 37,
+   "position": 1
+  },
+  {
+   "query": "عرض aew",
+   "page": "/shows/",
+   "clicks": 8,
+   "impressions": 37,
+   "position": 5.3
+  },
+  {
+   "query": "نتائج عرض سماك داون الاخير 2026",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 37,
+   "position": 7.6
+  },
+  {
+   "query": "تحميل عرض الرو الاخير",
+   "page": "/shows/wwe-raw-26-10-2026/",
+   "clicks": 1,
+   "impressions": 37,
+   "position": 7.5
+  },
+  {
+   "query": "عرب سيد مصارعة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 37,
+   "position": 8.4
+  },
+  {
+   "query": "تحميل عروض المصارعة الحرة",
+   "page": "/shows/",
+   "clicks": 24,
+   "impressions": 36,
+   "position": 1
+  },
+  {
+   "query": "مشاهدة عرض سماك داون",
+   "page": "/",
+   "clicks": 19,
+   "impressions": 36,
+   "position": 2.6
+  },
+  {
+   "query": "مشاهده مصارعه",
+   "page": "/",
+   "clicks": 13,
+   "impressions": 36,
+   "position": 3.8
+  },
+  {
+   "query": "عرض الرو كامل",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 36,
+   "position": 5.2
+  },
+  {
+   "query": "wwe raw مترجم",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 4,
+   "impressions": 36,
+   "position": 4.7
+  },
+  {
+   "query": "عرض الرو",
+   "page": "/shows/wwe-raw-23-11-2026/",
+   "clicks": 4,
+   "impressions": 36,
+   "position": 10.9
+  },
+  {
+   "query": "عرض المصارعه الاخير",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 36,
+   "position": 3.1
+  },
+  {
+   "query": "مشاهدة عروض wwe",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 36,
+   "position": 4.3
+  },
+  {
+   "query": "تحميل عروض المصارعة الحرة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 36,
+   "position": 3.5
+  },
+  {
+   "query": "مشاهدة عرض سيرفايفر سيريس 2026",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 11,
+   "impressions": 35,
+   "position": 7.8
+  },
+  {
+   "query": "مشاهدة عرض كراون جول 2026",
+   "page": "/shows/wwe-crown-jewel-2026/",
+   "clicks": 10,
+   "impressions": 35,
+   "position": 5.7
+  },
+  {
+   "query": "مشاهده عروض المصارعه",
+   "page": "/shows/",
+   "clicks": 10,
+   "impressions": 35,
+   "position": 4.8
+  },
+  {
+   "query": "اخر عرض رو",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 35,
+   "position": 6.3
+  },
+  {
+   "query": "عرض wwe",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 35,
+   "position": 6.2
+  },
+  {
+   "query": "المصارعة اون لاين",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 35,
+   "position": 6
+  },
+  {
+   "query": "مصارعة حرة مترجم",
+   "page": "/shows/",
+   "clicks": 21,
+   "impressions": 34,
+   "position": 1.6
+  },
+  {
+   "query": "wwe crown jewel 2026 full show download",
+   "page": "/en/shows/wwe-crown-jewel-2026/",
+   "clicks": 13,
+   "impressions": 34,
+   "position": 7.1
+  },
+  {
+   "query": "عرض الرو اليوم",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 34,
+   "position": 9.1
+  },
+  {
+   "query": "عرض الرو",
+   "page": "/library/wwe-raw/",
+   "clicks": 7,
+   "impressions": 34,
+   "position": 16.6
+  },
+  {
+   "query": "عرض كراون جول 2026 مترجم",
+   "page": "/library/wwe-crown-jewel/",
+   "clicks": 6,
+   "impressions": 34,
+   "position": 4.6
+  },
+  {
+   "query": "عرض سماك داون الأخير",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 3,
+   "impressions": 34,
+   "position": 8
+  },
+  {
+   "query": "عروض مصارعة عرب سيد",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 34,
+   "position": 7.6
+  },
+  {
+   "query": "wwe arabia",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 34,
+   "position": 12.3
+  },
+  {
+   "query": "تحميل مصارعه",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 34,
+   "position": 9.7
+  },
+  {
+   "query": "عروض مصارعة مترجمة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 34,
+   "position": 2.4
+  },
+  {
+   "query": "مصارعة حره",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 34,
+   "position": 7.9
+  },
+  {
+   "query": "نتائج عرض سماك داون الاخير",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 34,
+   "position": 8.1
+  },
+  {
+   "query": "عروض مصارعة مترجمة",
+   "page": "/shows/",
+   "clicks": 4,
+   "impressions": 33,
+   "position": 1.6
+  },
+  {
+   "query": "عرب راسلنغ",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 33,
+   "position": 1
+  },
+  {
+   "query": "تحميل حلقات المصارعة الحرة",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 33,
+   "position": 4.4
+  },
+  {
+   "query": "تحميل حلقات المصارعة الحرة",
+   "page": "/shows/",
+   "clicks": 24,
+   "impressions": 32,
+   "position": 1.5
+  },
+  {
+   "query": "حلقات المصارعة الحرة",
+   "page": "/",
+   "clicks": 15,
+   "impressions": 32,
+   "position": 4.5
+  },
+  {
+   "query": "تحميل مصارعة",
+   "page": "/",
+   "clicks": 12,
+   "impressions": 32,
+   "position": 6.9
+  },
+  {
+   "query": "wwe survivor series 2026 مترجم",
+   "page": "/live/survivor-series/",
+   "clicks": 6,
+   "impressions": 32,
+   "position": 9.1
+  },
+  {
+   "query": "wwe survivor series 2026 مترجم",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 5,
+   "impressions": 32,
+   "position": 8
+  },
+  {
+   "query": "مصارعة حرة مترجم",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 32,
+   "position": 3.8
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/shows/wwe-raw-23-11-2026/",
+   "clicks": 3,
+   "impressions": 32,
+   "position": 4.2
+  },
+  {
+   "query": "اخبار المصارعه الحره",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 32,
+   "position": 8.9
+  },
+  {
+   "query": "المصارعه الحره",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 32,
+   "position": 9.7
+  },
+  {
+   "query": "مشاهده مصارعه",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 32,
+   "position": 4.9
+  },
+  {
+   "query": "تحميل عرض الرو",
+   "page": "/shows/wwe-raw-30-11-2026/",
+   "clicks": 1,
+   "impressions": 32,
+   "position": 5.5
+  },
+  {
+   "query": "wrestling arab",
+   "page": "/",
+   "clicks": 24,
+   "impressions": 31,
+   "position": 1.2
+  },
+  {
+   "query": "عروض aew الشهرية",
+   "page": "/shows/",
+   "clicks": 6,
+   "impressions": 31,
+   "position": 5.3
+  },
+  {
+   "query": "اخر عرض مصارعه",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 31,
+   "position": 2.2
+  },
+  {
+   "query": "عرض الرو الاخير كامل",
+   "page": "/library/wwe-raw/",
+   "clicks": 3,
+   "impressions": 31,
+   "position": 7.4
+  },
+  {
+   "query": "عرض رو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 1,
+   "impressions": 31,
+   "position": 9.5
+  },
+  {
+   "query": "مصارعة حرة wwe",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 30,
+   "position": 8.7
+  },
+  {
+   "query": "ريسلينغ",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 30,
+   "position": 3.2
+  },
+  {
+   "query": "تحميل عرض سيرفايفر سيريس 2026",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 13,
+   "impressions": 29,
+   "position": 6.8
+  },
+  {
+   "query": "تحميل عرض الرو الاخير مترجم",
+   "page": "/",
+   "clicks": 9,
+   "impressions": 29,
+   "position": 2.4
+  },
+  {
+   "query": "مشاهدة عروض المصارعة",
+   "page": "/",
+   "clicks": 9,
+   "impressions": 29,
+   "position": 2.3
+  },
+  {
+   "query": "عرض الرو الاخير مترجم",
+   "page": "/shows/wwe-raw-23-11-2026/",
+   "clicks": 7,
+   "impressions": 29,
+   "position": 6.1
+  },
+  {
+   "query": "عرض راو الاخير مترجم",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 29,
+   "position": 2.8
+  },
+  {
+   "query": "بث مصارعه",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 29,
+   "position": 6.6
+  },
+  {
+   "query": "wwe raw مترجم",
+   "page": "/shows/wwe-raw-23-11-2026/",
+   "clicks": 4,
+   "impressions": 29,
+   "position": 5.7
+  },
+  {
+   "query": "عرض كراون جول 2026 مترجم",
+   "page": "/shows/wwe-crown-jewel-2026/",
+   "clicks": 4,
+   "impressions": 29,
+   "position": 7.1
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 كامل",
+   "page": "/live/survivor-series/",
+   "clicks": 2,
+   "impressions": 29,
+   "position": 10.4
+  },
+  {
+   "query": "arab-wrestling",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 29,
+   "position": 5.6
+  },
+  {
+   "query": "اخبار مصارعة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 29,
+   "position": 7.6
+  },
+  {
+   "query": "المصارعة الحرة اليوم",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 29,
+   "position": 12.7
+  },
+  {
+   "query": "مشاهدة عرض الرو الاخير مترجم",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 29,
+   "position": 5.7
+  },
+  {
+   "query": "مشاهدة عرض سماك داون الاخير",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 1,
+   "impressions": 29,
+   "position": 8.5
+  },
+  {
+   "query": "مصارعة عرب راسلينج",
+   "page": "/",
+   "clicks": 23,
+   "impressions": 28,
+   "position": 1
+  },
+  {
+   "query": "عرض الرو الاخير اليوم",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 28,
+   "position": 3.5
+  },
+  {
+   "query": "survivor series 2026 مترجم",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 5,
+   "impressions": 28,
+   "position": 7.3
+  },
+  {
+   "query": "مشاهده عرض الرو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 5,
+   "impressions": 28,
+   "position": 7
+  },
+  {
+   "query": "مشاهدة عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 4,
+   "impressions": 28,
+   "position": 11.7
+  },
+  {
+   "query": "مشاهدة عروض المصارعة",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 28,
+   "position": 4.7
+  },
+  {
+   "query": "arab-wrestling",
+   "page": "/en/shows/",
+   "clicks": 2,
+   "impressions": 28,
+   "position": 5.1
+  },
+  {
+   "query": "تحميل عرض aew",
+   "page": "/federation/aew/",
+   "clicks": 2,
+   "impressions": 28,
+   "position": 6.8
+  },
+  {
+   "query": "عرض raw",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 28,
+   "position": 5.8
+  },
+  {
+   "query": "عرض المصارعة",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 28,
+   "position": 2.8
+  },
+  {
+   "query": "تحميل عرض الرو الاخير مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 1,
+   "impressions": 28,
+   "position": 4.8
+  },
+  {
+   "query": "aew مترجم",
+   "page": "/shows/",
+   "clicks": 22,
+   "impressions": 27,
+   "position": 1.3
+  },
+  {
+   "query": "عرب ريسلينج مصارعه",
+   "page": "/",
+   "clicks": 21,
+   "impressions": 27,
+   "position": 1
+  },
+  {
+   "query": "عرض aew مترجم",
+   "page": "/shows/",
+   "clicks": 14,
+   "impressions": 27,
+   "position": 1.5
+  },
+  {
+   "query": "arab-wrestling",
+   "page": "/en/",
+   "clicks": 13,
+   "impressions": 27,
+   "position": 1.2
+  },
+  {
+   "query": "عرض كراون جول ٢٠٢٦",
+   "page": "/shows/wwe-crown-jewel-2026/",
+   "clicks": 7,
+   "impressions": 27,
+   "position": 6.9
+  },
+  {
+   "query": "wwe مشاهدة",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 27,
+   "position": 6.3
+  },
+  {
+   "query": "عرض سماك داون الاخير",
+   "page": "/shows/wwe-smackdown-20-11-2026/",
+   "clicks": 5,
+   "impressions": 27,
+   "position": 7.9
+  },
+  {
+   "query": "عرض سماك داون الأخير 2026",
+   "page": "/shows/wwe-smackdown-04-12-2026/",
+   "clicks": 4,
+   "impressions": 27,
+   "position": 4.9
+  },
+  {
+   "query": "عرض الرو",
+   "page": "/shows/wwe-raw-30-11-2026/",
+   "clicks": 3,
+   "impressions": 27,
+   "position": 9.3
+  },
+  {
+   "query": "aew مترجم",
+   "page": "/federation/aew/",
+   "clicks": 2,
+   "impressions": 27,
+   "position": 4.9
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/shows/wwe-raw-30-11-2026/",
+   "clicks": 2,
+   "impressions": 27,
+   "position": 4.4
+  },
+  {
+   "query": "عرض كراون جول ٢٠٢٦",
+   "page": "/library/wwe-crown-jewel/",
+   "clicks": 2,
+   "impressions": 27,
+   "position": 8.8
+  },
+  {
+   "query": "عرض مصارعه",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 27,
+   "position": 6.7
+  },
+  {
+   "query": "مصارعة wwe",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 27,
+   "position": 12.2
+  },
+  {
+   "query": "مصارعة مباشر",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 27,
+   "position": 8.9
+  },
+  {
+   "query": "alan serjeant",
+   "page": "/en/news/british-wrestling-legend-alan-serjeant-dies-at-89/",
+   "clicks": 0,
+   "impressions": 27,
+   "position": 2.8
+  },
+  {
+   "query": "بث سيرفايفر سيريس",
+   "page": "/live/survivor-series/",
+   "clicks": 7,
+   "impressions": 26,
+   "position": 7.3
+  },
+  {
+   "query": "شبكه اخبار مصارعه",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 26,
+   "position": 3
+  },
+  {
+   "query": "بث مباشر مصارعه",
+   "page": "/live/",
+   "clicks": 4,
+   "impressions": 26,
+   "position": 5.2
+  },
+  {
+   "query": "عرض الرو الأخير مترجم",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 4,
+   "impressions": 26,
+   "position": 4.8
+  },
+  {
+   "query": "عرب راسلينغ",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 26,
+   "position": 1
+  },
+  {
+   "query": "ملخص عرض سماك داون الاخير",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 26,
+   "position": 9.2
+  },
+  {
+   "query": "راسلينج مصارعة",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 26,
+   "position": 3
+  },
+  {
+   "query": "مشاهده مصارعه حره",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 26,
+   "position": 7.3
+  },
+  {
+   "query": "عرب ريسلينج مصارعه",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 26,
+   "position": 1.7
+  },
+  {
+   "query": "عرض رو الاخير مترجم",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 26,
+   "position": 7.4
+  },
+  {
+   "query": "مصارعة اون لاين",
+   "page": "/live/",
+   "clicks": 1,
+   "impressions": 26,
+   "position": 15.5
+  },
+  {
+   "query": "مصارعة حرة عرب سيد",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 26,
+   "position": 9.3
+  },
+  {
+   "query": "fred rosser",
+   "page": "/en/news/fred-rosser-says-he-is-now-coaching-at-the-wwe-performance-center/",
+   "clicks": 0,
+   "impressions": 26,
+   "position": 37.3
+  },
+  {
+   "query": "gia miller",
+   "page": "/en/news/gia-miller-set-to-return-to-tna-after-lengthy-absence/",
+   "clicks": 0,
+   "impressions": 26,
+   "position": 16.1
+  },
+  {
+   "query": "indi hartwell",
+   "page": "/en/news/indi-hartwell-discusses-her-wwe-nxt-return-ahead-of-tna-title-win/",
+   "clicks": 0,
+   "impressions": 26,
+   "position": 9.3
+  },
+  {
+   "query": "عرض الرو الأخير مترجم",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 1,
+   "impressions": 25,
+   "position": 4.8
+  },
+  {
+   "query": "عرض الرو الأخير مترجم كامل",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 1,
+   "impressions": 25,
+   "position": 5.2
+  },
+  {
+   "query": "موقع المصارعه",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 25,
+   "position": 7.6
+  },
+  {
+   "query": "arabwrestling",
+   "page": "/federation/wwe/",
+   "clicks": 0,
+   "impressions": 25,
+   "position": 1.3
+  },
+  {
+   "query": "crown jewel 2026 download",
+   "page": "/en/shows/wwe-crown-jewel-2026/",
+   "clicks": 8,
+   "impressions": 24,
+   "position": 11.4
+  },
+  {
+   "query": "نتائج عرض الرو الأخير 2026",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 24,
+   "position": 8.8
+  },
+  {
+   "query": "تحميل عرض الرو",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 3,
+   "impressions": 24,
+   "position": 4.9
+  },
+  {
+   "query": "عرض wwe اليوم",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 24,
+   "position": 6.4
+  },
+  {
+   "query": "wrestling بالعربي",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 24,
+   "position": 4.4
+  },
+  {
+   "query": "tsunagu sato",
+   "page": "/en/news/tsunagu-sato-out-of-pro-wrestling-noah-show-due-to-concussion/",
+   "clicks": 1,
+   "impressions": 24,
+   "position": 8
+  },
+  {
+   "query": "تحميل عرض الرو",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 1,
+   "impressions": 24,
+   "position": 6.3
+  },
+  {
+   "query": "عرب راسلينج",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 1,
+   "impressions": 24,
+   "position": 1
+  },
+  {
+   "query": "عرض الرو كامل",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 24,
+   "position": 5.8
+  },
+  {
+   "query": "مشاهدة عرض الرو",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 23,
+   "position": 9.9
+  },
+  {
+   "query": "عرض aew الاخير",
+   "page": "/shows/",
+   "clicks": 4,
+   "impressions": 23,
+   "position": 5.3
+  },
+  {
+   "query": "عرض راو الاخير مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 3,
+   "impressions": 23,
+   "position": 5.5
+  },
+  {
+   "query": "survivor series 2026 مترجم",
+   "page": "/live/survivor-series/",
+   "clicks": 2,
+   "impressions": 23,
+   "position": 6.5
+  },
+  {
+   "query": "wwe مشاهدة",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 23,
+   "position": 3.2
+  },
+  {
+   "query": "مشاهده مصارعه حره",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 23,
+   "position": 4.3
+  },
+  {
+   "query": "wwe مترجم",
+   "page": "/shows/wwe-raw-30-11-2026/",
+   "clicks": 1,
+   "impressions": 23,
+   "position": 5.7
+  },
+  {
+   "query": "اخر عرض wwe",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 23,
+   "position": 7.6
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم",
+   "page": "/shows/wwe-smackdown-20-11-2026/",
+   "clicks": 1,
+   "impressions": 23,
+   "position": 5.7
+  },
+  {
+   "query": "موقع المصارعه الحره",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 23,
+   "position": 8.7
+  },
+  {
+   "query": "عرض الرو الاخير 2026",
+   "page": "/shows/wwe-raw-23-11-2026/",
+   "clicks": 9,
+   "impressions": 22,
+   "position": 5.7
+  },
+  {
+   "query": "survivor series 2026 مترجم",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 7,
+   "impressions": 22,
+   "position": 6.7
+  },
+  {
+   "query": "مشاهدة عرض سيرفايفر سيريس",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 7,
+   "impressions": 22,
+   "position": 6.1
+  },
+  {
+   "query": "مشاهده عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series/",
+   "clicks": 4,
+   "impressions": 22,
+   "position": 5.8
+  },
+  {
+   "query": "wwe crown jewel 2026 full show",
+   "page": "/en/shows/wwe-crown-jewel-2026/",
+   "clicks": 2,
+   "impressions": 22,
+   "position": 18.1
+  },
+  {
+   "query": "الرو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 2,
+   "impressions": 22,
+   "position": 9.9
+  },
+  {
+   "query": "حلقات مصارعه",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 22,
+   "position": 6.9
+  },
+  {
+   "query": "عروض المصارعه",
+   "page": "/federation/wwe/",
+   "clicks": 2,
+   "impressions": 22,
+   "position": 18.4
+  },
+  {
+   "query": "survivor series 2026",
+   "page": "/en/news/possible-wwe-survivor-series-wargames-2026-plans-revealed/",
+   "clicks": 1,
+   "impressions": 22,
+   "position": 63.9
+  },
+  {
+   "query": "مصارعة عرب سيد",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 22,
+   "position": 11.2
+  },
+  {
+   "query": "بث مصارعه",
+   "page": "/live/",
+   "clicks": 6,
+   "impressions": 21,
+   "position": 8.6
+  },
+  {
+   "query": "مشاهدة مصارعة اون لاين",
+   "page": "/shows/",
+   "clicks": 5,
+   "impressions": 21,
+   "position": 3.3
+  },
+  {
+   "query": "wwe crown jewel 2026 مترجم",
+   "page": "/shows/wwe-crown-jewel-2026/",
+   "clicks": 4,
+   "impressions": 21,
+   "position": 6.2
+  },
+  {
+   "query": "تحميل عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 4,
+   "impressions": 21,
+   "position": 9.7
+  },
+  {
+   "query": "مواقع مصارعه",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 21,
+   "position": 3
+  },
+  {
+   "query": "wwe crown jewel 2026 مترجم",
+   "page": "/library/wwe-crown-jewel/",
+   "clicks": 3,
+   "impressions": 21,
+   "position": 4.2
+  },
+  {
+   "query": "تحميل عرض سيرفايفر سيريس 2026",
+   "page": "/live/survivor-series/",
+   "clicks": 3,
+   "impressions": 21,
+   "position": 8.7
+  },
+  {
+   "query": "عرض سماك داون",
+   "page": "/shows/wwe-smackdown-13-11-2026/",
+   "clicks": 3,
+   "impressions": 21,
+   "position": 7.2
+  },
+  {
+   "query": "raw مترجم",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 21,
+   "position": 6.2
+  },
+  {
+   "query": "wwe raw مترجم",
+   "page": "/shows/wwe-raw-02-11-2026/",
+   "clicks": 1,
+   "impressions": 21,
+   "position": 5.4
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم كامل",
+   "page": "/shows/wwe-smackdown-13-11-2026/",
+   "clicks": 8,
+   "impressions": 20,
+   "position": 4.3
+  },
+  {
+   "query": "كراون جول 2026",
+   "page": "/shows/wwe-crown-jewel-2026/",
+   "clicks": 8,
+   "impressions": 20,
+   "position": 11.9
+  },
+  {
+   "query": "سماك داون الاخير مترجم",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 20,
+   "position": 2.6
+  },
+  {
+   "query": "موقع المصارع",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 20,
+   "position": 2.9
+  },
+  {
+   "query": "عرض سيرفايفر سيريس 2026 بث مباشر",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 4,
+   "impressions": 20,
+   "position": 6.4
+  },
+  {
+   "query": "ريسلينج",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 20,
+   "position": 5.5
+  },
+  {
+   "query": "جايدا باركر و جاي اوسو",
+   "page": "/news/%D8%AC%D9%8A-%D8%A3%D9%88%D8%B3%D9%88-%D9%88%D8%AC%D8%A7%D9%8A%D8%AF%D8%A7-%D8%A8%D8%A7%D8%B1%D9%83%D8%B1-%D9%8A%D8%AA%D8%A8%D8%A7%D8%AF%D9%84%D9%88%D9%86-%D8%A7%D9%84%D9%82%D8%A8%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%B1-%D8%A8%D8%B9%D8%AF-%D8%B9%D8%B1%D8%B6-wwe-raw/",
+   "clicks": 1,
+   "impressions": 20,
+   "position": 6.5
+  },
+  {
+   "query": "عرب راسلنج",
+   "page": "/federations/21/",
+   "clicks": 1,
+   "impressions": 20,
+   "position": 1
+  },
+  {
+   "query": "عرض الرو مترجم",
+   "page": "/shows/wwe-raw-26-10-2026/",
+   "clicks": 1,
+   "impressions": 20,
+   "position": 6.2
+  },
+  {
+   "query": "عرض سماكداون",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 20,
+   "position": 6.4
+  },
+  {
+   "query": "مشاهدة مصارعة wwe",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 20,
+   "position": 4.5
+  },
+  {
+   "query": "عرض سماك داون الاخير كامل ومترجم",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 19,
+   "position": 2.2
+  },
+  {
+   "query": "موقع مصارعة اون لاين",
+   "page": "/shows/",
+   "clicks": 6,
+   "impressions": 19,
+   "position": 12.5
+  },
+  {
+   "query": "عرض الرو كامل",
+   "page": "/library/wwe-raw/",
+   "clicks": 5,
+   "impressions": 19,
+   "position": 7.7
+  },
+  {
+   "query": "عرض الرو",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 4,
+   "impressions": 19,
+   "position": 7.5
+  },
+  {
+   "query": "مشاهدة عرض سيرفايفر سيريس بث مباشر",
+   "page": "/live/survivor-series/",
+   "clicks": 3,
+   "impressions": 19,
+   "position": 2.6
+  },
+  {
+   "query": "مصارعة اون لاين عرب سيد",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 19,
+   "position": 6.9
+  },
+  {
+   "query": "جميع عروض wwe",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 19,
+   "position": 9.4
+  },
+  {
+   "query": "راسلينج",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 19,
+   "position": 7.8
+  },
+  {
+   "query": "wwe raw october 5 2026 full show",
+   "page": "/en/shows/wwe-raw-05-10-2026/",
+   "clicks": 1,
+   "impressions": 19,
+   "position": 10.6
+  },
+  {
+   "query": "تحميل عرض aew",
+   "page": "/shows/aew-all-in-london-2026/",
+   "clicks": 1,
+   "impressions": 19,
+   "position": 8.9
+  },
+  {
+   "query": "عرب اكس",
+   "page": "/shows/wwe-nxt-10-11-2026/",
+   "clicks": 1,
+   "impressions": 19,
+   "position": 72.8
+  },
+  {
+   "query": "عرض سماك داون الأخير",
+   "page": "/shows/wwe-smackdown-13-11-2026/",
+   "clicks": 1,
+   "impressions": 19,
+   "position": 5.7
+  },
+  {
+   "query": "مشاهدة عروض aew",
+   "page": "/shows/",
+   "clicks": 7,
+   "impressions": 18,
+   "position": 2.5
+  },
+  {
+   "query": "مصارعة حرة مترجمة",
+   "page": "/shows/",
+   "clicks": 7,
+   "impressions": 18,
+   "position": 2.8
+  },
+  {
+   "query": "تحميل عرض كراون جول 2026",
+   "page": "/shows/wwe-crown-jewel-2026/",
+   "clicks": 5,
+   "impressions": 18,
+   "position": 4.8
+  },
+  {
+   "query": "عرض سماك داون الاخير مترجم كامل",
+   "page": "/shows/wwe-smackdown-20-11-2026/",
+   "clicks": 4,
+   "impressions": 18,
+   "position": 5.2
+  },
+  {
+   "query": "اخبار wwe",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 18,
+   "position": 8.4
+  },
+  {
+   "query": "بث مباشر مصارعة",
+   "page": "/live/",
+   "clicks": 3,
+   "impressions": 18,
+   "position": 6.1
+  },
+  {
+   "query": "سماكداون الاخير",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 18,
+   "position": 6.1
+  },
+  {
+   "query": "wrestling arabic",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 18,
+   "position": 3
+  },
+  {
+   "query": "mana beer vendor tokyo",
+   "page": "/en/news/tokyo-dome-considering-legal-action-after-unauthorized-video/",
+   "clicks": 1,
+   "impressions": 18,
+   "position": 14.9
+  },
+  {
+   "query": "wwe raw مترجم",
+   "page": "/shows/wwe-raw-30-11-2026/",
+   "clicks": 1,
+   "impressions": 18,
+   "position": 4.6
+  },
+  {
+   "query": "اخر عرض الرو",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 1,
+   "impressions": 18,
+   "position": 5.3
+  },
+  {
+   "query": "عروض المصارعة",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 1,
+   "impressions": 18,
+   "position": 9.6
+  },
+  {
+   "query": "مصارعه حره جديده",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 18,
+   "position": 5.7
+  },
+  {
+   "query": "مصارعه مباشر",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 18,
+   "position": 9.6
+  },
+  {
+   "query": "مصرعه حره",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 18,
+   "position": 7.2
+  },
+  {
+   "query": "arabic wwe",
+   "page": "/shows/",
+   "clicks": 0,
+   "impressions": 18,
+   "position": 9.8
+  },
+  {
+   "query": "arabwrestling",
+   "page": "/en/shows/",
+   "clicks": 0,
+   "impressions": 18,
+   "position": 1.9
+  },
+  {
+   "query": "ilja dragunov",
+   "page": "/en/news/ilja-dragunov-reveals-why-he-was-able-to-keep-his-name-after-wwe-exit/",
+   "clicks": 0,
+   "impressions": 18,
+   "position": 53.3
+  },
+  {
+   "query": "عروض المصارعة الحرة مترجمة",
+   "page": "/shows/",
+   "clicks": 11,
+   "impressions": 17,
+   "position": 1.2
+  },
+  {
+   "query": "مصارعة حرة مترجمة",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 17,
+   "position": 2.6
+  },
+  {
+   "query": "عروض المصارعة الحرة مترجمة",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 17,
+   "position": 2.6
+  },
+  {
+   "query": "tna destination x 2026 full show",
+   "page": "/en/shows/tna-destination-x-2026/",
+   "clicks": 3,
+   "impressions": 17,
+   "position": 8.8
+  },
+  {
+   "query": "عرض سماك داون مترجم",
+   "page": "/shows/wwe-smackdown-04-12-2026/",
+   "clicks": 3,
+   "impressions": 17,
+   "position": 6
+  },
+  {
+   "query": "مشاهدة عرض سيرفايفر سيريس",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 3,
+   "impressions": 17,
+   "position": 18.1
+  },
+  {
+   "query": "مصارعه اونلاين",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 17,
+   "position": 12.6
+  },
+  {
+   "query": "tokyo dome beer girl video",
+   "page": "/en/news/tokyo-dome-considering-legal-action-after-unauthorized-video/",
+   "clicks": 2,
+   "impressions": 17,
+   "position": 14.1
+  },
+  {
+   "query": "مشاهدة عرض الرو الاخير",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 17,
+   "position": 14.1
+  },
+  {
+   "query": "عرض سماكداون الاخير",
+   "page": "/library/wwe-smackdown/",
+   "clicks": 1,
+   "impressions": 17,
+   "position": 7.1
+  },
+  {
+   "query": "مشاهدة عرض كراون جول 2026",
+   "page": "/library/wwe-crown-jewel/",
+   "clicks": 1,
+   "impressions": 17,
+   "position": 7.3
+  },
+  {
+   "query": "aew blood and guts 2026 download",
+   "page": "/en/shows/aew-dynamite-blood-guts-04-11-2026/",
+   "clicks": 7,
+   "impressions": 16,
+   "position": 4.5
+  },
+  {
+   "query": "مشاهدة عرض رو",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 16,
+   "position": 2.2
+  },
+  {
+   "query": "بث سيرفايفر سيريس",
+   "page": "/live/survivor-series-28-11-2026/",
+   "clicks": 5,
+   "impressions": 16,
+   "position": 10.6
+  },
+  {
+   "query": "تحميل عرض سماك داون",
+   "page": "/shows/wwe-smackdown-13-11-2026/",
+   "clicks": 5,
+   "impressions": 16,
+   "position": 8.9
+  },
+  {
+   "query": "عرض الرو الاخير 2026",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 5,
+   "impressions": 16,
+   "position": 3.9
+  },
+  {
+   "query": "مشاهدة عرض survivor series 2026",
+   "page": "/shows/wwe-survivor-series-war-games-2026/",
+   "clicks": 5,
+   "impressions": 16,
+   "position": 6.9
+  },
+  {
+   "query": "عرض الرو الأخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 3,
+   "impressions": 16,
+   "position": 12.4
+  },
+  {
+   "query": "عرض سماك داون الاخير",
+   "page": "/shows/wwe-smackdown-27-11-2026/",
+   "clicks": 3,
+   "impressions": 16,
+   "position": 7.3
+  },
+  {
+   "query": "عرض سيرفايفر سيريس",
+   "page": "/live/survivor-series/",
+   "clicks": 3,
+   "impressions": 16,
+   "position": 12.8
+  },
+  {
+   "query": "تحميل عرض كراون جول 2026",
+   "page": "/library/wwe-crown-jewel/",
+   "clicks": 2,
+   "impressions": 16,
+   "position": 6.2
+  },
+  {
+   "query": "مصارعة اليوم",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 16,
+   "position": 5.2
+  },
+  {
+   "query": "نتائج عرض الرو الاخير 2026",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 16,
+   "position": 5.4
+  },
+  {
+   "query": "arab wrestling",
+   "page": "/en/federations/",
+   "clicks": 1,
+   "impressions": 16,
+   "position": 10.8
+  },
+  {
+   "query": "اخر مصارعه",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 16,
+   "position": 7.5
+  },
+  {
+   "query": "عرض الرو الاخير اليوم",
+   "page": "/shows/",
+   "clicks": 1,
+   "impressions": 16,
+   "position": 5.5
+  },
+  {
+   "query": "مشاهدة عرض الرو الاخير مترجم",
+   "page": "/shows/wwe-raw-16-11-2026/",
+   "clicks": 1,
+   "impressions": 16,
+   "position": 4.7
+  },
+  {
+   "query": "dmx aew",
+   "page": "/en/news/aew-uses-dmx-song-for-anarchy-in-the-arena-at-full-gear-2026/",
+   "clicks": 0,
+   "impressions": 16,
+   "position": 8.1
+  },
+  {
+   "query": "مصارعة aew",
+   "page": "/shows/",
+   "clicks": 5,
+   "impressions": 15,
+   "position": 8.1
+  },
+  {
+   "query": "واتش رسلنج",
+   "page": "/shows/",
+   "clicks": 3,
+   "impressions": 15,
+   "position": 4.3
+  },
+  {
+   "query": "عرض الرو اليوم",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 15,
+   "position": 5.5
+  },
+  {
+   "query": "مشاهدة مصارعة wwe",
+   "page": "/shows/",
+   "clicks": 2,
+   "impressions": 15,
+   "position": 4.5
+  },
+  {
+   "query": "wrestling en arabe",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 15,
+   "position": 8.5
+  },
+  {
+   "query": "wwe مترجم",
+   "page": "/shows/wwe-raw-09-11-2026/",
+   "clicks": 1,
+   "impressions": 15,
+   "position": 6.9
+  },
+  {
+   "query": "بث مصارعة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 15,
+   "position": 7.1
+  },
+  {
+   "query": "مشاهدة عرض الرو الاخير مترجم",
+   "page": "/shows/wwe-raw-02-11-2026/",
+   "clicks": 1,
+   "impressions": 15,
+   "position": 9.5
+  },
+  {
+   "query": "brogan finlay",
+   "page": "/en/news/david-finlay-recalls-wwe-ambitions-prior-to-njpw-run/",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 14.3
+  },
+  {
+   "query": "heath slater 2026",
+   "page": "/en/news/heath-slater-makes-surprise-appearance-at-wwe-performance-center/",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 7.1
+  },
+  {
+   "query": "john cena dead",
+   "page": "/en/news/john-cena-reacts-to-internet-rumor-claiming-he-was-dead/",
+   "clicks": 0,
+   "impressions": 15,
+   "position": 30.1
   }
  ],
  "problems": [
