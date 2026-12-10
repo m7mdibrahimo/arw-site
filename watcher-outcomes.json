@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T20:34:02.468Z"
+ },
  "https://www.fightful.com/wrestling/first-music-video-for-new-alex-shelley-chris-sabin-band-aew-dynamite-highlights-more-fight-size": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -128,11 +133,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T20:27:01.906Z"
- },
- "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T20:24:45.071Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-night-14-results-12-10": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
