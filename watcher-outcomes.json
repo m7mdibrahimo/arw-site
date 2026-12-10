@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T21:22:17.107Z"
+ },
  "https://www.fightful.com/wrestling/bodyzoi-pressure-results-12-6-ricky-sosa-vs-mustafa-ali": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -128,11 +133,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T21:17:43.128Z"
- },
- "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T21:02:42.618Z"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
   "reason": "مكرر مع خبر نزل قبل كده",
