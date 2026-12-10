@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T22:53:58.354Z"
+ },
  "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -138,11 +143,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T22:52:18.280Z"
- },
- "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T22:31:03.107Z"
  },
  "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
