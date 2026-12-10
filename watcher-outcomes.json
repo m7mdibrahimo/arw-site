@@ -1993,10 +1993,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-05T01:32:06.542Z"
- },
- "https://www.fightful.com/wrestling/matt-hardy-says-the-hardys-are-currently-negotiating-new-deals-with-tna-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T01:25:25.382Z"
  }
 }
