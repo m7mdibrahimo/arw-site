@@ -14,6 +14,9 @@ const SECTION_PAGES = {
   '/nostalgia/': 'صفحة النوستالجيا', '/library/': 'مكتبة العروض', '/federations/': 'صفحة الاتحادات', '/tags/': 'صفحة الوسوم',
   '/search/': 'صفحة البحث', '/about/': 'من نحن', '/contact/': 'اتصل بنا', '/privacy/': 'سياسة الخصوصية',
   '/terms/': 'شروط الاستخدام', '/dmca/': 'حقوق النشر', '/apps/': 'صفحة التطبيقات',
+  // the waiting page before a download (pages/go.njk): the file's link rides in the address, so opened by itself from
+  // here it has nothing to show (owner 2026-12-10: «ايه الصفحة بتاعت go دي لما بفتحها مش بلاقي فيها حاجة»)
+  '/go/': 'صفحة انتظار التحميل (قبل فتح ملف العرض)', '/live/': 'صفحة البث المباشر', '/premium/': 'صفحة العضوية المميزة',
 };
 const FEDERATION_PAGES = { wwe: 'صفحة اتحاد WWE', aew: 'صفحة اتحاد AEW', tna: 'صفحة اتحاد TNA', roh: 'صفحة اتحاد ROH', mma: 'صفحة رياضات القتال (MMA)', indie: 'صفحة الاتحادات المستقلة' };
 /** Every page of the site in words («federation/wwe» showed as it is — the owner, 2026-09-29).
