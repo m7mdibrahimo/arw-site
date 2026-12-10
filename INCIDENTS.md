@@ -12430,3 +12430,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 اللي حصل: «فريق Dangerous ذا نيو ليفل» في خبر Collision، و«واجهت شقيقة ام جيه اف نفسها… رد فعلد… فور وطلب» في خبر Dynamite، و«مات غريفين/جريفين» بكتابتين في نفس خبر النتائج.
 السبب: القاموس كان فيه «New Level» لوحدها بس فـ Dangerous فضلت بالإنجليزي، و«Matt Griffin» مكانش في القاموس.
 الإصلاح: «The Dangerous New Level/Dangerous New Level/Matt Griffin» اتضافوا للقاموس، وتصحيحين في corrections.json، واختبار tests/dangerous-new-level-1597.test.mts.
+
+## #1598 — 2026-12-10: أخطاء لغوية في أخبار رود دوغ وAEW Collision وContinental Classic
+اللي حصل: «لا أعري» بدل «لا أدري»، «وضمت … كل من»، «النزالات الخمس»، «تدافع ثنائي»، «عرض صاندانس» (مهرجان أفلام)، و«سيلعب … ضد».
+السبب: قاعدة «كلا من» كانت للمضارع بس، ومفيش قاعدة لعدد بعد معدود مذكر ولا للباقي.
+الإصلاح: اتصلحت الأخبار الخمسة، واتضافت خمس قواعد في editorial/corrections.json واختبار tests/corrections-1598.test.mts.
