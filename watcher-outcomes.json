@@ -92,7 +92,7 @@
  "https://www.ringsidenews.com/rhea-ripley-pushes-wwe-bring-wrestlemania-australia": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-10T13:48:46.700Z"
+  "at": "2026-12-10T14:06:44.422Z"
  },
  "https://www.ringsidenews.com/ethan-case-arrested-felony-charge-allegedly-pocketing-money-meant-wrestlers": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1988,15 +1988,5 @@
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يواصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
   "at": "2026-12-04T19:56:52.870Z"
- },
- "https://www.wrestlinginc.com/2336530/aew-revolution-2027-tony-khan-skydance-partners-attendance": {
-  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
-  "retry": false,
-  "at": "2026-12-04T19:38:12.568Z"
- },
- "https://www.ringsidenews.com/nikki-bella-denies-kissing-multiple-men-original-podcast-episode-disappears": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-04T19:24:12.799Z"
  }
 }
