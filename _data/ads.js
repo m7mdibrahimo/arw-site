@@ -53,9 +53,8 @@ module.exports = {
     // «اذا كان منبثق او بانرات وبنصاديق وشرايط … عايز نفس الكمية»; a browser lets one click open one tab only, so the two
     // networks share the clicks. Monetag's link paid a CPM like Adsterra's on 12-09: $0.32 vs $0.27)
     urls: ["https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
-    every: 1, seconds: 5, // back to 5 s the same evening (owner 2026-12-10: «خلي المنبثق كل 5 ثواني تاني عشان الزوار ميتخنقوش»).
-    // Never a pop from a close, hide or «later» button (asked, then: «ال انت شايفه صح اعمله انا مش عايز ابوظ الموقع»):
-    // Chrome counts that as an abusive experience and may block every pop on the site
+    every: 1, seconds: 3, // 3 s, on any button, the close ones too (owner 2026-12-10, last word: «رجع الاعلانات المنثبقة
+    // تكون كل 3 ثواني وتكون في كل مكان … وعلي اي زرار»; it had gone 5 → 3 → 5 the same evening)
   }, // every click again (owner 2026-12-09: «انا عايز ال يدخلي فلوس وخلاص» — the pop is ~90% of the money); 5 s only so a
      // double tap opens one. If visitors fall at the week review, go back to every: 2
   // the players (owner: «حتي في المشغلات نفسها اعلانات بوب اب»): a server opens the pop (above), and every play or

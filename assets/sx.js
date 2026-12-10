@@ -189,7 +189,12 @@
     if (!P) return;
     document.addEventListener('click', function (e) {
       var t = e.target;
-      if (t && t.closest && t.closest('input,textarea,select,label,[contenteditable],.arw-ad,.arw-rail,.arw-pr,.arw-go,.dl-site-card,a[href^="/premium"],a[href^="/account"],.arw-inv-x,.arw-inv-later,[aria-label="إغلاق"],[aria-label="Close"],' + PLAYER)) return;
+      // every click, any button, any corner (owner 2026-12-10: «في كل مكان وفي اي حتة في الموقع وفي اي خرم وعلي اي زرار
+      // واي حاجة», asked twice, told that Chrome may count a pop on a close button as abusive and then block every pop
+      // on the site — watch the pop's numbers at both networks; if they fall to near zero, put the close buttons back
+      // in this list). Left out only what opens its own tab or pop already: the ad frames, the box before a show, the
+      // waiting page's button, a download card, and the players (below)
+      if (t && t.closest && t.closest('.arw-ad,.arw-rail,.arw-pr,.arw-go,.dl-site-card,' + PLAYER)) return;
       popNow(false);
     }, true);
   }
@@ -231,8 +236,8 @@
     });
   }
   // a banner on the player while the show plays (owner 2026-12-10: «متنساش تحط اعلانات فوق المشغلات لما تشتغل»): 20 s
-  // after a server starts, a strip at the bottom of the picture, above the player's own controls; its × hides it (the
-  // × never opens a pop), and it comes back 5 minutes later while the show still plays. A new server starts it over.
+  // after a server starts, a strip at the bottom of the picture, above the player's own controls; its × hides it (and opens a
+  // pop, like every button), and it comes back 5 minutes later while the show still plays. A new server starts it over.
   function overlay() {
     var boxes = ['videoEmbedBox', 'lvScreen'];
     var st = document.createElement('style');

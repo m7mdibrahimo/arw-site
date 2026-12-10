@@ -148,7 +148,7 @@ test('the pop: the first click of a visit, then every third click and every serv
       { pop: { urls: ['https://a.example/1', 'https://b.example/2'], every: 1, seconds: 5 } }, { open: (u: string) => urls.push(u), arwShowAds: () => true }, mk(S2), mk(T2), { now: () => t2 });
     for (let i = 0; i < 4; i++) { t2 += 6000; pn(false); }
     assert.deepEqual(urls, ['https://a.example/1', 'https://b.example/2', 'https://a.example/1', 'https://b.example/2']); }
-  assert.ok(sx.includes('.arw-pr,') && sx.includes('[aria-label=\"إغلاق\"]'), 'never from a close button or the box before the show');
+  assert.ok(sx.includes('.arw-pr,'), 'never from the box before the show (its own button opens one)'); // close buttons do since 2026-12-10 (owner)
 });
 
 test('on a phone: banners fit the room, the native ad two by two, the corner box above the menu (owner 2026-12-09)', () => {
