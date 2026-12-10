@@ -12415,3 +12415,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 اللي حصل: خبر أوبا فيمي اتنشر بعنوان بيتقرا كأنه كلام على لسانه ومفيهوش الخبر، والنص كتب «the first RAW of 2027» «مطلع 2027».
 السبب: فحص `title_vague_topic` كان بيمسك «آخر المستجدات حول…» و«مستقبل…» بس، مش صيغة «الاسم: الوضع الحالي…».
 الإصلاح: الفحص بقى يوقف «الاسم: الوضع/آخر المستجدات…» اللي من غير فعل، وسطر في دليل الأسلوب، واختبار، والخبر اتصلح بنفس الرابط.
+
+## #1595 — 2026-12-10: «Welterweight» اتكتبت «الوزن الخفيف» في نتائج CMLL
+اللي حصل: خبر نتائج CMLL Martes كتب «CMLL World Welterweight Championship» «بطولة العالم للوزن الخفيف».
+السبب: Gemini خلط بين Welterweight وLightweight ومفيش فحص بيقارن فئة الوزن بالمصدر.
+الإصلاح: اتصلح الخبر، وfixWelterweightAsLightweight في processPost بتحول «الوزن الخفيف» لـ«وزن الويلتر» لما المصدر فيه Welterweight بس، مع سطر في دليل الأسلوب واختبار.

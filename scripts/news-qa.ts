@@ -3387,6 +3387,16 @@ export function fixDivasChampion(text: string, source: string): string {
   return String(text || "").replace(/(^|[^ء-ي])([وبلفك]?)(بطلة|لقب|بطولة)\s+WWE\s+للسيدات(?![ء-ي])/g, (_m, pre, pfx, w) => `${pre}${pfx}${w} الديفاز`);
 }
 
+// «CMLL World Welterweight Championship» came out «بطولة العالم للوزن الخفيف» (CMLL Martes story, 2026-12-10, INCIDENTS
+// #1595): Welterweight is «وزن الويلتر». When the source names a Welterweight title and no lighter class (Lightweight,
+// Junior Heavyweight, Cruiserweight, Light Heavyweight), «(لل)وزن الخفيف» becomes «(ل)وزن الويلتر».
+export function fixWelterweightAsLightweight(text: string, source: string): string {
+  if (!/welterweight/i.test(source) || /\blight[\s-]?weight|junior[\s-]+heavyweight|cruiserweight|light[\s-]+heavyweight/i.test(source)) return String(text || "");
+  return String(text || "")
+    .replace(/(^|[^ء-ي])(?:لل|ل)وزن\s+الخفيف(?![ء-ي])/g, "$1لوزن الويلتر")
+    .replace(/(^|[^ء-ي])([وبف]?)ال?وزن\s+الخفيف(?![ء-ي])/g, "$1$2وزن الويلتر");
+}
+
 // «It was claimed that Briscoe required and got knee surgery» came out «خضع لعملية جراحية ناجحة» (INCIDENTS #1495):
 // the source never said the surgery went well. When the source has no word of success, «ناجحة» after a surgery goes.
 export function fixUnsourcedSurgerySuccess(text: string, source: string): string {
