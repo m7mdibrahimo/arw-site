@@ -6397,15 +6397,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض كوليجن 02.12.2026 مترجم",
-    "lastAttempt": 1796888953824,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796889775401,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261204141022-njpw-world-tag-league-night-8-02-12-2026": {
     "publishedAt": 1796387288357,
