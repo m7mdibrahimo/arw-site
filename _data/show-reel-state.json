@@ -6391,7 +6391,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261203215959-aew-collision-02-12-2026": {
     "publishedAt": 1796328730145,
@@ -6414,7 +6415,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الثامنة) 02.12.2026 مترجم",
-    "lastAttempt": 1796895045230,
+    "lastAttempt": 1796895944293,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
