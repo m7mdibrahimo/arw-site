@@ -1,13 +1,13 @@
 {
+ "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-10T18:19:43.404Z"
+ },
  "https://www.ringsidenews.com/wwes-current-strategy-counter-aew-revolution-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T18:15:52.114Z"
- },
- "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، تقرير نتائج بلا أي نتيجة",
-  "retry": true,
-  "at": "2026-12-10T18:14:51.173Z"
  },
  "https://www.fightful.com/wrestling/mjf-the-only-way-youll-see-me-anywhere-near-cm-punk-again-is-if-im-pissing-or-shitting-on-his-grave": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -108,11 +108,6 @@
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
   "at": "2026-12-10T18:11:42.456Z"
- },
- "https://www.ringsidenews.com/possible-spoilers-wwes-creative-plans-wrestlepalooza-2026": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
-  "retry": true,
-  "at": "2026-12-10T18:03:57.671Z"
  },
  "https://www.fightful.com/wrestling/343140-orange-cassidy-dua-lipa": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
