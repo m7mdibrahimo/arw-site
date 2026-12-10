@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/toni-storm-tapes-to-premiere-on-november-27/": {
-    "matchedFile": "20261120183547-اتحاد-aew-يعلن-عن-سلسلة-من-خمسة-أجزاء-بعنوان-the-toni-storm-tapes-وسط-اختفاء-توني-ستورم-الغامض.md",
-    "reason": "الخبر الجديد يعنح نفس تفاصيل إطلاق سلسلة The Toni Storm Tapes من اتحاد AEW وموعد عرضها في 27 نوفمبر تماماً مثل الخبر المنشور مسبقاً.",
-    "at": "2026-11-20T15:58:23.378Z"
-  },
   "https://www.wrestlinginc.com/2323037/aew-toni-storm-tapes-announces-five-part-limited-series/": {
     "matchedFile": "20261120183547-اتحاد-aew-يعلن-عن-سلسلة-من-خمسة-أجزاء-بعنوان-the-toni-storm-tapes-وسط-اختفاء-توني-ستورم-الغامض.md",
     "reason": "الخبر الجديد يعبر عن نفس الإعلان الرسمي لسلسلة The Toni Storm Tapes وتفاصيلها ومواعيد عرضها المنشورة بالفعل في الخبر السابق.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
     "reason": "الخبر الجديد هو نفس تقرير النتائج لليلة السابعة من بطولة AEW Continental Classic في عرض Dynamite Winter Is Coming المنشور بالفعل تحت الرقم 0، حيث يغطي نفس النزالات والنتائج.",
     "at": "2026-12-10T09:20:17.016Z"
+  },
+  "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-results-12-9-mixed-mayhem-in-mexico-continental-classic/": {
+    "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
+    "reason": "الخبر الجديد يغطي نفس نتائج عرض AEW Dynamite وتحديداً نتائج بطولة Continental Classic ونزال الفرق في نفس الععرض (9 ديسمبر) والتي تم تغطيتها في الخبر رقم 3.",
+    "at": "2026-12-10T09:51:27.017Z"
   }
 }
