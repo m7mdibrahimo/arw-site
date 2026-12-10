@@ -230,6 +230,58 @@
       target.click();
     });
   }
+  // a banner on the player while the show plays (owner 2026-12-10: «متنساش تحط اعلانات فوق المشغلات لما تشتغل»): 20 s
+  // after a server starts, a strip at the bottom of the picture, above the player's own controls; its × hides it (the
+  // × never opens a pop), and it comes back 5 minutes later while the show still plays. A new server starts it over.
+  function overlay() {
+    var boxes = ['videoEmbedBox', 'lvScreen'];
+    var st = document.createElement('style');
+    st.textContent = '.arw-ov{position:absolute;left:50%;bottom:52px;transform:translateX(-50%);z-index:30;max-width:calc(100% - 16px);' +
+      'background:rgba(0,0,0,.55);border-radius:8px;padding:4px 4px 4px;line-height:0;box-sizing:border-box}' +
+      '.arw-ov iframe{display:block;border:0;max-width:100%}' +
+      '.arw-ov-x{position:absolute;top:-10px;right:-10px;width:24px;height:24px;border-radius:50%;border:0;background:#111;color:#fff;' +
+      'font:700 15px/24px system-ui,sans-serif;cursor:pointer;padding:0;box-shadow:0 0 0 2px rgba(255,255,255,.85)}' +
+      '.arw-ov-k{position:absolute;top:-9px;left:6px;font:600 10px/16px system-ui,sans-serif;color:#fff;background:#111;padding:0 6px;border-radius:4px}';
+    document.head.appendChild(st);
+    boxes.forEach(function (id) {
+      var box = document.getElementById(id);
+      if (!box) return;
+      var timer = 0, src = '';
+      function clear() { clearTimeout(timer); timer = 0; var o = box.querySelector('.arw-ov'); if (o) o.parentNode.removeChild(o); }
+      function show() {
+        timer = 0;
+        if (!window.arwShowAds() || box.querySelector('.arw-ov') || !box.querySelector('iframe:not(.arw-ov iframe),video')) return;
+        var room = Math.min(box.clientWidth - 16, window.innerWidth || 1e4);
+        var all = [S.strip && S.strip.desktop, S.strip && S.strip.mobile].filter(Boolean);
+        var u = all.filter(function (x) { return x.w <= room; })[0];
+        if (!u || !u.k) return;
+        if (getComputedStyle(box).position === 'static') box.style.position = 'relative';
+        var o = document.createElement('div'); o.className = 'arw-ov';
+        o.innerHTML = '<span class="arw-ov-k">إعلان</span><button type="button" class="arw-ov-x" aria-label="إغلاق">×</button>';
+        var f = document.createElement('iframe');
+        f.src = F + '/f?t=b&k=' + u.k + '&w=' + u.w + '&h=' + u.h + '&id=ov-' + (n++);
+        f.title = 'إعلان'; f.setAttribute('scrolling', 'no'); f.setAttribute('frameborder', '0');
+        f.style.width = u.w + 'px'; f.style.height = u.h + 'px';
+        o.appendChild(f);
+        o.querySelector('.arw-ov-x').addEventListener('click', function (e) {
+          e.stopPropagation();
+          clear();
+          timer = setTimeout(show, 5 * 60e3);
+        });
+        box.appendChild(o);
+      }
+      function check() {
+        var v = box.querySelector('iframe:not(.arw-ov iframe),video');
+        var now = v ? (v.getAttribute('src') || v.currentSrc || 'on') : '';
+        if (now === src) return;
+        src = now; clear();
+        if (now) timer = setTimeout(show, 20e3);
+      }
+      new MutationObserver(check).observe(box, { childList: true, subtree: true, attributes: true, attributeFilter: ['src'] });
+      check();
+    });
+  }
+
   function players() {
     var Q = C.player || {};
     document.addEventListener('click', function (e) {
@@ -299,6 +351,6 @@
     setTimeout(lay, 600);
   }
 
-  function go() { css(); place(); story(); watch(); grids(); fill(); social(); rails(); pop(); players(); }
+  function go() { css(); place(); story(); watch(); grids(); fill(); social(); rails(); pop(); players(); overlay(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
