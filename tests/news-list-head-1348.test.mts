@@ -10,7 +10,9 @@ const en = createRequire(import.meta.url)("../lib/i18n/en.cjs");
 const dict = en.default || en.UI || en.dictionary || en;
 
 test("the news list head names WWE/AEW news, page 1 only in the title", () => {
-  assert.match(src, /\{% else %\} — أخبار WWE وAEW\{% endif %\} \| عرب راسلنج<\/title>/);
+  assert.match(src, /\{% else %\}\{% if newsDay %\} \{\{ newsDay \}\}\{% endif %\} — أخبار WWE وAEW\{% endif %\} \| عرب راسلنج<\/title>/);
+  // page 1 carries the newest story day (Gulf «اخبار المصارعة», 2026-12-10)
+  assert.match(src, /\{% set newsDay = \(newsItems\[0\]\.date \| date\) if \(pageNum == 1/);
   assert.match(src, /"alternateName": \[[^\]]*"اخبار المصارعة الحرة WWE"/);
   assert.match(src, /content="آخر أخبار المصارعة الحرة اليوم بالعربية: أخبار WWE وAEW وTNA/);
 });
