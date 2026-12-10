@@ -15,7 +15,9 @@ eleventyExcludeFromCollections: true
         <news:name>عرب راسلنج</news:name>
         <news:language>ar</news:language>
       </news:publication>
-      <news:publication_date>{{ item.date.toISOString() }}</news:publication_date>
+      {#- the same publish time the story page states (article:published_time / NewsArticle datePublished): the queue time in `date` ran ~12 min earlier and Google saw two different times for one story (2026-12-10) -#}
+      {%- set pd = item.inputPath | pageDates(item.date, { published_at: item.data.published_at, created_at: item.data.created_at, edited_at: item.data.edited_at, url_changed: item.data.url_changed }) %}
+      <news:publication_date>{{ pd.published or item.date.toISOString() }}</news:publication_date>
       <news:title>{{ (item.data.headline or item.data.title) | escape }}</news:title>
       {%- if item.data.tags and item.data.tags.length %}
       <news:keywords>{{ item.data.tags | join(', ') | escape }}</news:keywords>
