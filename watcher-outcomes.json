@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2343659/tna-announces-re-signed-two-current-stars-trey-miguel-bear-bronson": {
+  "reason": "المراجعة رفضته: صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة",
+  "retry": true,
+  "at": "2026-12-11T18:36:10.651Z"
+ },
  "https://www.fightful.com/wrestling/mason-rook-talks-missing-the-john-cena-classic-says-hes-focused-on-nxt-tlc": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -8,106 +13,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T18:22:53.939Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-admits-aew-njpw-relationship-wasnt-50-50-thinks-things-have-changed": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:21:46.401Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-nobody-knows-the-name-yota-tsuji-he-doesnt-put-in-the-work-on-the-world-stage": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:21:23.666Z"
- },
- "https://www.fightful.com/wrestling/bear-bronson-re-signs-with-tna-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:20:57.827Z"
- },
- "https://www.fightful.com/wrestling/ed-sheeran-attends-12-10-cmll-at-arena-coliseo": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:19:50.090Z"
- },
- "https://www.fightful.com/wrestling/wrestlepalooza-kickoff-dec-11-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T18:18:58.230Z"
- },
- "https://www.fightful.com/wrestling/adam-priest-recalls-bryan-danielson-shoutout-it-just-takes-a-nudge-from-somebody-and-then-everything-changes": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:18:58.053Z"
- },
- "https://www.fightful.com/wrestling/adam-priest-talks-roh-tv-title-win-i-think-its-well-deserved": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T18:17:50.472Z"
- },
- "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T18:17:23.868Z"
- },
- "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:17:23.706Z"
- },
- "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:16:57.898Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T18:15:22.682Z"
- },
- "https://www.fightful.com/wrestling/steve-maclin-making-roh-in-ring-debut-on-12-17-honorclub-show": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T18:15:22.550Z"
- },
- "https://www.fightful.com/wrestling/roh-tv-results-12-10-ten-man-tag-headlines": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Serpentico، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-12-11T18:14:19.221Z"
- },
- "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-betting-odds-courtesy-of-mybookie": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T18:13:39.363Z"
- },
- "https://www.fightful.com/wrestling/kiana-james-making-aaa-in-ring-debut-on-12-12": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T18:11:41.523Z"
- },
- "https://www.fightful.com/wrestling/johnny-gargano-the-miz-reflect-on-their-memories-with-jermaine-haley-bronson-reed": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يتذكران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-11T18:09:49.927Z"
- },
- "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:08:46.987Z"
- },
- "https://www.fightful.com/wrestling/trey-miguel-re-signs-with-tna-wrestling-2": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T18:07:22.645Z"
- },
- "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-11T18:06:08.234Z"
- },
- "https://www.wrestlinginc.com/2343659/tna-announces-re-signed-two-current-stars-trey-miguel-bear-bronson": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة",
-  "retry": true,
-  "at": "2026-12-11T18:18:12.315Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-admits-aew-njpw-relationship-wasnt-50-50-thinks-things-have-changed": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
