@@ -1,5 +1,25 @@
 [
   {
+    "id": 343299,
+    "link": "https://www.fightful.com/wrestling/kiana-james-making-aaa-in-ring-debut-on-12-12/",
+    "date": "2026-12-10T21:11:27",
+    "date_gmt": "2026-12-11T02:11:27",
+    "title": {
+      "rendered": "Kiana James Making AAA In-Ring Debut On 12/12"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/21221559/HXsiVuhXcAAu0zD.jpeg"
+  },
+  {
+    "id": 343297,
+    "link": "https://www.fightful.com/wrestling/johnny-gargano-the-miz-reflect-on-their-memories-with-jermaine-haley-bronson-reed/",
+    "date": "2026-12-10T21:03:14",
+    "date_gmt": "2026-12-11T02:03:14",
+    "title": {
+      "rendered": "Johnny Gargano &amp; The Miz Reflect On Their Memories With Jermaine Haley (Bronson Reed)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/27192125/Screenshot-2026-11-27-at-7.21.19-PM.png"
+  },
+  {
     "id": 343295,
     "link": "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027/",
     "date": "2026-12-10T19:13:22",
@@ -278,25 +298,5 @@
       "rendered": "Semifinals Set In NJPW World Tag League 2026"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/11/28100110/G62EXyTaAAAGf9--e1764342107884.jpg"
-  },
-  {
-    "id": 340442,
-    "link": "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive/",
-    "date": "2026-12-10T07:49:00",
-    "date_gmt": "2026-12-10T12:49:00",
-    "title": {
-      "rendered": "NJPW World Tag League 2026 Standings And Results Archive"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/08093301/Untitled-Design-1.jpg"
-  },
-  {
-    "id": 343199,
-    "link": "https://www.fightful.com/wrestling/njpw-world-tag-league-night-14-results-12-10/",
-    "date": "2026-12-10T07:45:27",
-    "date_gmt": "2026-12-10T12:45:27",
-    "title": {
-      "rendered": "NJPW World Tag League Night 14 Results (12/10)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/10074456/20261210_WTL_08.jpg"
   }
 ]
