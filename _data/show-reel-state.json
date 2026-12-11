@@ -6429,7 +6429,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايفولف 02.12.2026 مترجم",
-    "lastAttempt": 1796990261409,
+    "lastAttempt": 1796991102277,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6803,18 +6803,42 @@
     "publishedAt": 1796990286554,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 01.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796990299811,
+    "lastAttempt": 1796991145891,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261211134612-wwe-smackdown-04-12-2026-تعليق-عربي": {
+    "publishedAt": 1796991171436,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سماك داون 04.12.2026 (تعليق عربي)",
+    "lastAttempt": 1796991183908,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261211134902-wwe-raw-07-12-2026-تعليق-عربي": {
+    "publishedAt": 1796991209151,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض الرو 07.12.2026 (تعليق عربي)",
+    "lastAttempt": 1796991224372,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
