@@ -1,7 +1,7 @@
 ---
 title: "بث مباشر عرض سماك داون"
 live_key: "smackdown-11-12-2026"
-program_en: "6AM EarlyAir WWE Smackdown Australia Adfree"
+program_en: "WWE Smackdown"
 en_date: "11/12/2026"
 federation: "WWE"
 event_date: 2026-12-11
