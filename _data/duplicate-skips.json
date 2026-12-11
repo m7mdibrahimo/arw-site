@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/roh-womens-pure-title-match-tag-title-bout-added-to-final-battle-ppv/": {
-    "matchedFile": "20261120054207-إضافة-نزال-على-بطولة-roh-التلفزيونية-إلى-عرض-roh-final-battle.md",
-    "reason": "الخبر الجديد يجمع بين إعلانات نزالات عرض ROH Final Battle التي تم نشرها بالفعل في أخبار سابقة متفرقة (مثل نزالات التلفزيون والفرق وبطولة بيور)، ولا يقدم تطوراً مستقلاً جديداً بالكامل بل يمثل تحديثاً لبطاقة العرض التي سبق تغطيتها في الأخبار [0] و[1] و[2] و[4].",
-    "at": "2026-11-21T15:30:37.528Z"
-  },
   "https://www.fightful.com/wrestling/the-rock-puts-pat-mcafee-through-a-table-with-the-rock-bottom/": {
     "matchedFile": "20261121183128-ذا-روك-يكسر-طاولة-ببات-ماك-أفي-خلال-برنامج-college-gameday.md",
     "reason": "الخبر الجديد يعيد سرد نفس الواقعة المحددة (قيام ذا روك بتحطيم طاولة ببات ماك أفي في برنامج College GameDay) والتي تم نشرها بالفعل في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261210182959-من-المتوقع-بث-عرض-wwe-worlds-collide-doomsday-بالتزامن-مع-عرض-aew-dynamite.md",
     "reason": "الخبر الجديد يعتبر تطوراً وتحديثاً تفصيلياً لنفس الإعلان الخاص ببث عرض Worlds Collide: Doomsday، حيث يوضح القنوات والمنصات الرسمية (ESPN وDisney+) ومواعيد التسجيل والبث ومكان القاعة، وهي تفاصيل مكملة لنفس الخبر المنشور مسبقاً ولا تمثل خبراً جديداً كلياً.",
     "at": "2026-12-11T10:57:02.035Z"
+  },
+  "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11/": {
+    "matchedFile": "20261211092047-دليل-مشاهدة-عرض-wwe-smackdown-الليلة-النزالات-المؤكدة-وموعد-الانطلاق.md",
+    "reason": "الخبر الجديد عبارة عن استعراض (Preview) لنفس عرض WWE SmackDown في أستراليا ونفس النزالات المعلنة المذكورة في الخبر المنشور بالفعل من مصدر آخر.",
+    "at": "2026-12-11T11:24:31.521Z"
   }
 }
