@@ -1,5 +1,15 @@
 [
   {
+    "id": 2855099393,
+    "link": "https://www.wrestlinginc.com/2343534/wwe-worlds-collide-doomsday-matches-announced/",
+    "date": "Fri, 11 Dec 2026 16:46:58 +0000",
+    "date_gmt": "2026-12-11T16:46:58.000Z",
+    "title": {
+      "rendered": "WWE Worlds Collide Doomsday Matches Announced"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-worlds-collide-doomsday-matches-announced/l-intro-1797007537.jpg"
+  },
+  {
     "id": 3360707170,
     "link": "https://www.wrestlinginc.com/2343479/aew-bandido-provids-graphic-update-c2-injury/",
     "date": "Fri, 11 Dec 2026 16:22:54 +0000",
@@ -7,7 +17,7 @@
     "title": {
       "rendered": "AEW's Bandido Provides Graphic Update On Leg Injury"
     },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-bandido-provides-graphic-update-on-leg-injury/l-intro-1797005944.jpg"
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-bandido-provides-graphic-update-on-leg-injury/l-intro-1797007841.jpg"
   },
   {
     "id": 1490659566,
@@ -188,15 +198,5 @@
       "rendered": "Swerve Strickland Comments On WWE Treatment Of Black Talent, Shouts Out Ex-AEW Stars"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/swerve-strickland-comments-on-wwe-treatment-of-black-talent-shouts-out-ex-aew-stars/l-intro-1796900737.jpg"
-  },
-  {
-    "id": 3951664556,
-    "link": "https://www.wrestlinginc.com/2341816/aew-roh-deonna-purrazzo-backstage-update-contract-status/",
-    "date": "Thu, 10 Dec 2026 16:00:00 +0000",
-    "date_gmt": "2026-12-10T16:00:00.000Z",
-    "title": {
-      "rendered": "Backstage Update On Contract Status Of ROH Star Deonna Purrazzo"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-contract-status-of-roh-star-deonna-purrazzo/l-intro-1796898103.jpg"
   }
 ]
