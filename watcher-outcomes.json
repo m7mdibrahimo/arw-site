@@ -5,104 +5,104 @@
   "at": "2026-12-11T16:26:07.121Z"
  },
  "https://www.fightful.com/wrestling/bear-bronson-re-signs-with-tna-wrestling": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: PROGRESS Tag Team Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Tag Team Championship",
   "retry": true,
-  "at": "2026-12-11T16:21:16.386Z"
+  "at": "2026-12-11T16:40:13.061Z"
  },
  "https://www.fightful.com/wrestling/ed-sheeran-attends-12-10-cmll-at-arena-coliseo": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T16:21:14.611Z"
+  "at": "2026-12-11T16:39:45.757Z"
+ },
+ "https://www.fightful.com/wrestling/wrestlepalooza-kickoff-dec-11-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T16:37:01.840Z"
+ },
+ "https://www.fightful.com/wrestling/adam-priest-recalls-bryan-danielson-shoutout-it-just-takes-a-nudge-from-somebody-and-then-everything-changes": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع، فعل مثنى («يلتقيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-11T16:36:11.042Z"
+ },
+ "https://www.fightful.com/wrestling/adam-priest-talks-roh-tv-title-win-i-think-its-well-deserved": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:35:55.128Z"
+ },
+ "https://www.fightful.com/uncategorized/former-wwe-tag-team-champions-return-on-wwe-smackdown": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:35:13.639Z"
+ },
+ "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T16:34:07.580Z"
+ },
+ "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:34:07.453Z"
+ },
+ "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T16:33:09.780Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T16:32:44.482Z"
+ },
+ "https://www.fightful.com/wrestling/steve-maclin-making-roh-in-ring-debut-on-12-17-honorclub-show": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T16:32:44.379Z"
+ },
+ "https://www.fightful.com/wrestling/roh-tv-results-12-10-ten-man-tag-headlines": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:32:00.773Z"
+ },
+ "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-betting-odds-courtesy-of-mybookie": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:31:08.074Z"
+ },
+ "https://www.fightful.com/wrestling/kiana-james-making-aaa-in-ring-debut-on-12-12": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:29:55.260Z"
+ },
+ "https://www.fightful.com/wrestling/johnny-gargano-the-miz-reflect-on-their-memories-with-jermaine-haley-bronson-reed": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:29:08.751Z"
+ },
+ "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:26:35.769Z"
+ },
+ "https://www.fightful.com/wrestling/trey-miguel-re-signs-with-tna-wrestling-2": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T16:24:55.816Z"
+ },
+ "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-11T16:24:12.915Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-to-air-on-espn-unlimited-and-disney-on-december-16": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T16:23:20.152Z"
  },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-3-learning-the-ropes": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T16:20:48.199Z"
- },
- "https://www.fightful.com/wrestling/adam-priest-recalls-bryan-danielson-shoutout-it-just-takes-a-nudge-from-somebody-and-then-everything-changes": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:28.379Z"
- },
- "https://www.fightful.com/wrestling/adam-priest-talks-roh-tv-title-win-i-think-its-well-deserved": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:27.748Z"
- },
- "https://www.fightful.com/uncategorized/former-wwe-tag-team-champions-return-on-wwe-smackdown": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:27.020Z"
- },
- "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T16:20:26.339Z"
- },
- "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:26.170Z"
- },
- "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:24.811Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T16:20:24.088Z"
- },
- "https://www.fightful.com/wrestling/steve-maclin-making-roh-in-ring-debut-on-12-17-honorclub-show": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:23.942Z"
- },
- "https://www.fightful.com/wrestling/roh-tv-results-12-10-ten-man-tag-headlines": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:23.269Z"
- },
- "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-betting-odds-courtesy-of-mybookie": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:21.518Z"
- },
- "https://www.fightful.com/wrestling/kiana-james-making-aaa-in-ring-debut-on-12-12": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:19:54.307Z"
- },
- "https://www.fightful.com/wrestling/johnny-gargano-the-miz-reflect-on-their-memories-with-jermaine-haley-bronson-reed": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:18:56.368Z"
- },
- "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:18:15.234Z"
- },
- "https://www.fightful.com/wrestling/trey-miguel-re-signs-with-tna-wrestling-2": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T16:16:39.676Z"
- },
- "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-11T16:16:01.223Z"
- },
- "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-to-air-on-espn-unlimited-and-disney-on-december-16": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T16:14:40.327Z"
- },
- "https://www.fightful.com/wrestling/wrestlepalooza-kickoff-dec-11-2026": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:11:30.613Z"
  },
  "https://www.fightful.com/wrestling/wwe-lululemon-have-been-in-discussions-about-a-potential-licensing-deal": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
