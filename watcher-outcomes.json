@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T06:56:38.898Z"
+ },
  "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -153,11 +158,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T06:43:31.304Z"
- },
- "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T06:35:07.164Z"
  },
  "https://www.fightful.com/wrestling/jay-lethal-jeff-jarrett-didnt-want-kurt-angle-dropping-tna-x-division-title-to-me": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
