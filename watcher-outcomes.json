@@ -1,4 +1,54 @@
 {
+ "https://www.ringsidenews.com/wwe-smackdown-preview-december-11-2026-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-11T08:14:22.036Z"
+ },
+ "https://www.ringsidenews.com/trey-miguel-re-signs-tna-wrestling": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T08:13:57.080Z"
+ },
+ "https://www.ringsidenews.com/drew-mcintyre-hints-secret-marvel-project-during-wwe-absence": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T08:11:53.076Z"
+ },
+ "https://www.ringsidenews.com/how-wwe-contracts-could-shield-company-wrongful-death-lawsuit-bronson-reed": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T08:10:43.834Z"
+ },
+ "https://www.ringsidenews.com/important-netflix-streaming-details-wwe-john-cena-classic-revealed": {
+  "reason": "المراجعة رفضته: اسم الاتحاد متبوع بـ«بطولة» — الاتحاد مش بطولة (اكتب «الوصول إلى NJPW سهل» أو اسم البطولة الحقيقي)",
+  "retry": true,
+  "at": "2026-12-11T08:09:05.148Z"
+ },
+ "https://www.ringsidenews.com/joseline-navarro-accuses-jb-cool-lying-trying-enter-womens-hotel-rooms-2-am": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-11T08:08:22.133Z"
+ },
+ "https://www.ringsidenews.com/mjfs-sister-breaks-silence-aew-dynamite-appearance": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Swerve Strickland، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Schiavone",
+  "retry": true,
+  "at": "2026-12-11T08:06:20.040Z"
+ },
+ "https://www.ringsidenews.com/wwe-sees-big-potential-brad-baylor-ricky-smokes": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، فعل أو اسم مثنى (يتحديان/كمالكين/كشريكين…) ممنوع — اكتب «ضد» أو «يواجه» أو اذكر الاسمين بفعل جمع، فعل مثنى («يخوضان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-11T08:04:35.195Z"
+ },
+ "https://www.ringsidenews.com/backstage-reaction-ethan-pages-rise-wwe": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T08:02:56.104Z"
+ },
+ "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
+  "retry": true,
+  "at": "2026-12-11T08:00:58.287Z"
+ },
  "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -154,11 +204,6 @@
   "retry": true,
   "at": "2026-12-11T07:49:48.982Z"
  },
- "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T07:42:36.785Z"
- },
  "https://www.fightful.com/wrestling/jay-lethal-jeff-jarrett-didnt-want-kurt-angle-dropping-tna-x-division-title-to-me": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -203,11 +248,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T02:00:41.162Z"
- },
- "https://www.ringsidenews.com/backstage-reaction-ethan-pages-rise-wwe": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T00:17:55.252Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-spoilers-taped-on-12-9": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1958,45 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T14:16:29.150Z"
- },
- "https://www.ringsidenews.com/gunther-donates-25000-gofundme-supporting-bronson-reeds-family-his-death": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T13:27:12.484Z"
- },
- "https://www.ringsidenews.com/zelina-vega-calls-out-ridiculous-fan-demands-missing-appearance-due-flight-problems": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T13:19:45.112Z"
- },
- "https://www.ringsidenews.com/steve-maclin-explains-why-he-joined-roh-leaving-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T13:19:00.771Z"
- },
- "https://www.ringsidenews.com/aaa-lucha-libre-fox-preview-december-5-2026-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
-  "retry": false,
-  "at": "2026-12-05T12:47:23.293Z"
- },
- "https://www.fightful.com/wrestling/candice-lerae-confirms-wwe-producer-role-details-her-remaining-in-ring-goals": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-05T12:19:08.982Z"
- },
- "https://www.ringsidenews.com/real-reason-cj-perrys-aew-run-cut-short": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-05T12:16:28.098Z"
- },
- "https://www.fightful.com/boxing/bare-knuckle-boxer-janusz-magdon-passes-away": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T10:51:12.670Z"
- },
- "https://www.fightful.com/wrestling/lil-yachty-vs-damian-priest-made-official-for-12-11-wwe-smackdown": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T09:48:22.165Z"
  }
 }
