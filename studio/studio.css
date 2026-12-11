@@ -1302,3 +1302,8 @@ button.pager-num, button.pager-step { border: 0; font: inherit; font-weight: 800
 .lv-a-new #n-other[hidden] { display: none; }
 @media (max-width: 700px) { .lv-a-grid { grid-template-columns: 1fr; } .lv-a-ed { padding: 4px 10px 16px; } }
 .pg-abroad { flex: 1 1 100%; margin: 0; color: #b4541a; font-weight: 700; }
+
+/* Live: «ترتيب البثوث على الموقع» — the pinned list's rows without the badge field (picture, name, time), carried by mouse */
+#lv-order .pin-row { grid-template-columns: 34px 58px 1fr; }
+#lv-order .row-main small .tag { font-size: 11px; }
+@media (max-width: 640px) { #lv-order .pin-row { grid-template-columns: 30px 50px 1fr; } }

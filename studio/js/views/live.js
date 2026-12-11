@@ -6,6 +6,7 @@ import { tools, api } from '../api.js';
 import { prepareImage } from '../image.js';
 import { html, mount, $, $$, icon, toast, dialog, esc, timeAgo, num } from '../ui.js';
 import { viewsOf } from './list.js';
+import { carryRows } from '../carry.js';
 
 const SITE = 'https://arab-wrestling.com';
 const ST = { soon: ['قادم', 'tag-auto'], live: ['مباشر دلوقتي', 'tag-live'], ended: ['خلص', 'tag-off'] };
@@ -80,20 +81,22 @@ export async function renderLiveTool(page) {
     return html`<section class="panel"><header class="panel-head"><h2>${icon('pin')} ترتيب البثوث على الموقع</h2>
         <span class="row-actions">${custom ? html`<button class="btn btn-sm btn-ghost" id="ord-reset">رجّع الترتيب العادي</button>` : ''}
           <button class="btn btn-sm btn-primary" id="ord-save" ${order ? '' : 'disabled'}>${icon('check')} احفظ الترتيب</button></span></header>
-      <p class="muted lv-a-ordnote">${custom ? 'الترتيب ده بتاعك: العروض بتظهر بيه في «بث مباشر» وفي شريط الرئيسية.' : 'دلوقتي بالترتيب العادي (المباشر الأول، وبعده الأقرب ميعادًا). حرّك أي عرض لفوق أو لتحت واحفظ.'}</p>
-      <div class="rows">${list.map((s, n) => html`<div class="row pin-row">
+      <p class="muted lv-a-ordnote">${custom ? 'الترتيب ده بتاعك: العروض بتظهر بيه في «بث مباشر» وفي شريط الرئيسية. امسك أي عرض بالماوس وشدّه لمكانه، وبعدين احفظ.' : 'دلوقتي بالترتيب العادي (المباشر الأول، وبعده الأقرب ميعادًا). امسك أي عرض بالماوس وشدّه لفوق أو لتحت، وبعدين احفظ.'}</p>
+      <div class="rows" id="lv-order">${list.map((s, n) => html`<div class="row pin-row" data-row="${n}">
         <span class="pin-rank">${num(n + 1)}</span>
-        <span class="row-main"><b>${s.t}</b><small>${(ST[s.st] || [''])[0]} · ${when(s.start)}</small></span>
-        <span class="row-actions">
-          <button class="icon-btn sm" data-ord-up="${n}" title="لفوق" ${n ? '' : 'disabled'}>▲</button>
-          <button class="icon-btn sm" data-ord-down="${n}" title="لتحت" ${n < list.length - 1 ? '' : 'disabled'}>▼</button></span>
+        <span class="row-img">${s.img ? html`<img src="${s.img.startsWith('/') ? SITE + s.img : s.img}" alt="">` : ''}</span>
+        <span class="row-main"><b>${s.t}</b><small><span class="tag ${(ST[s.st] || ['', ''])[1]}">${(ST[s.st] || [''])[0]}</span> · ${when(s.start)} (بتوقيت جهازك)</small></span>
       </div>`)}</div></section>`;
   }
   function bindOrder() {
-    const keys = () => arranged().map(s => s.key);
-    const move = (n, d) => { const k = keys(); [k[n], k[n + d]] = [k[n + d], k[n]]; order = k; draw(); };
-    $('[data-ord-up]').forEach(b => b.onclick = () => move(+b.dataset.ordUp, -1));
-    $('[data-ord-down]').forEach(b => b.onclick = () => move(+b.dataset.ordDown, 1));
+    // carried with the mouse like the pinned list (owner 2026-12-12: «اشدّ ال انا عايزه اطلعه او انزله بالشد بالماوس زي ما
+    // هي معمولة في قسم المثبت مش ب الاسهم»)
+    const box = $('#lv-order');
+    if (box) carryRows(box, (idx) => {
+      const k = arranged().map(s => s.key);
+      if (idx.some((v, i) => v !== i)) order = idx.map(i => k[i]);
+      draw();
+    });
     const save = $('#ord-save');
     if (save) save.onclick = async (e) => { const k = order; if (await act({ action: 'order', keys: k }, e.currentTarget, 'الترتيب اتحفظ — بيظهر على الموقع خلال دقيقة')) { order = null; draw(); } };
     const reset = $('#ord-reset');
