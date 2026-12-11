@@ -1,5 +1,15 @@
 [
   {
+    "id": 2000820621,
+    "link": "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results/",
+    "date": "Fri, 11 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-11T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE SmackDown Results 12/11/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-results-121126-w-live-updates/l-intro-1797017729.jpg"
+  },
+  {
     "id": 3205546241,
     "link": "https://www.wrestlinginc.com/2343857/backstage-report-on-mjfs-sister-alex-herzog-appearing-on-aew-dynamite/",
     "date": "Fri, 11 Dec 2026 19:26:28 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE NXT Viewership & Ratings Report: 12/1/2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-viewership-ratings-report-1212026/l-intro-1796932612.jpg"
-  },
-  {
-    "id": 1569291608,
-    "link": "https://www.wrestlinginc.com/2342436/tna-matt-hardy-death-bronson-reed-lack-tribute-wwe-raw/",
-    "date": "Thu, 10 Dec 2026 18:23:30 +0000",
-    "date_gmt": "2026-12-10T18:23:30.000Z",
-    "title": {
-      "rendered": "TNA's Matt Hardy Comments On Death Of Bronson Reed, Lack Of Tribute On WWE Raw"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/tnas-matt-hardy-comments-on-death-of-bronson-reed-lack-of-tribute-on-wwe-raw/l-intro-1796926876.jpg"
   }
 ]
