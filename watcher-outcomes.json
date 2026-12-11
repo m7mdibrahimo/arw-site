@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T22:51:41.553Z"
+ },
  "https://www.fightful.com/wrestling/buff-bagwell-says-hes-in-no-big-hurry-about-returning-to-the-ring-again": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Roman Reigns (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
   "at": "2026-12-05T21:58:20.420Z"
- },
- "https://www.fightful.com/mma/ufc-saudi-arabia-adesanya-vs-kopylov-results-12-5": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T21:54:11.230Z"
  }
 }
