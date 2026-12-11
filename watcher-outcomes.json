@@ -1,13 +1,8 @@
 {
- "https://www.wrestlinginc.com/2343479/aew-bandido-provids-graphic-update-c2-injury": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:47:56.801Z"
- },
- "https://www.ringsidenews.com/danhausen-steals-ricky-saints-shoes-wild-shoey-segment-december-11-wwe-smackdown": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:43:18.665Z"
+ "https://www.ringsidenews.com/nick-khan-spotted-donald-trump-white-house-major-boxing-law-signing": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-11T17:11:45.612Z"
  },
  "https://www.fightful.com/wrestling/bear-bronson-re-signs-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -83,6 +78,11 @@
   "reason": "المراجعة رفضته: فعل مثنى («يتذكران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
   "at": "2026-12-11T16:48:09.191Z"
+ },
+ "https://www.wrestlinginc.com/2343479/aew-bandido-provids-graphic-update-c2-injury": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:47:56.801Z"
  },
  "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
@@ -1998,10 +1998,5 @@
   "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»، مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
   "retry": true,
   "at": "2026-12-05T18:06:20.696Z"
- },
- "https://www.ringsidenews.com/paul-wight-admits-he-regrets-wrestling-without-knee-pads": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T17:31:40.128Z"
  }
 }
