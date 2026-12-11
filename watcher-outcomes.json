@@ -155,14 +155,19 @@
   "at": "2026-12-11T02:32:10.703Z"
  },
  "https://www.wrestlinginc.com/2340251/aew-tony-khan-comments-possible-tag-team-tournament": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T02:28:37.925Z"
+  "at": "2026-12-11T02:39:14.029Z"
  },
  "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T02:28:34.621Z"
+  "at": "2026-12-11T02:38:46.529Z"
+ },
+ "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T02:32:10.703Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-10": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
