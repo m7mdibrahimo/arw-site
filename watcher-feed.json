@@ -1,5 +1,25 @@
 [
   {
+    "id": 343400,
+    "link": "https://www.fightful.com/wrestling/mason-rook-talks-missing-the-john-cena-classic-says-hes-focused-on-nxt-tlc/",
+    "date": "2026-12-11T12:56:10",
+    "date_gmt": "2026-12-11T17:56:10",
+    "title": {
+      "rendered": "Mason Rook Talks Missing The John Cena Classic, Says He&#8217;s Focused On NXT TLC"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/21083439/maxresdefault-134.jpg"
+  },
+  {
+    "id": 343401,
+    "link": "https://www.fightful.com/wrestling/wwe-nxt-12-8-viewership-increases-back-over-600000-viewers/",
+    "date": "2026-12-11T12:51:49",
+    "date_gmt": "2026-12-11T17:51:49",
+    "title": {
+      "rendered": "WWE NXT (12/8) Viewership Increases, Back Over 600,000 Viewers"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/06/25191506/nxt2024_25.jpg"
+  },
+  {
     "id": 343395,
     "link": "https://www.fightful.com/wrestling/kenny-omega-admits-aew-njpw-relationship-wasnt-50-50-thinks-things-have-changed/",
     "date": "2026-12-11T12:04:49",
@@ -278,25 +298,5 @@
       "rendered": "Iconic Clusterfuck And PWJ Added To GCW The Collective"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/10162125/Screenshot-2026-12-10-at-4.20.53-PM.png"
-  },
-  {
-    "id": 343278,
-    "link": "https://www.fightful.com/boxing/nick-khan-calls-eddie-hearn-a-nice-kid-theres-no-better-promoter-than-dana-white/",
-    "date": "2026-12-10T16:21:50",
-    "date_gmt": "2026-12-10T21:21:50",
-    "title": {
-      "rendered": "Nick Khan Calls Eddie Hearn A &#8216;Nice Kid&#8217;: &#8220;There’s No Better Promoter Than Dana White&#8221;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/23165135/Screenshot-48-1.png"
-  },
-  {
-    "id": 343275,
-    "link": "https://www.fightful.com/wrestling/bodyzoi-pressure-results-12-6-ricky-sosa-vs-mustafa-ali/",
-    "date": "2026-12-10T16:02:12",
-    "date_gmt": "2026-12-10T21:02:12",
-    "title": {
-      "rendered": "Bodyzoi Pressure Results (12/6): Ricky Sosa vs. Mustafa Ali"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/10160140/Polish_20261206_182002134.jpg.webp"
   }
 ]
