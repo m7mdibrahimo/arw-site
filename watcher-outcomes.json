@@ -89,6 +89,11 @@
   "retry": true,
   "at": "2026-12-11T17:43:27.115Z"
  },
+ "https://www.wrestlinginc.com/2343610/wwe-wrestlemania-sources-believe-company-look-weak-moving-weekend": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-11T17:42:55.809Z"
+ },
  "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
