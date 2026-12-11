@@ -9,91 +9,6 @@
   "retry": true,
   "at": "2026-12-11T12:05:27.319Z"
  },
- "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T11:53:08.587Z"
- },
- "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T11:52:37.078Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T11:51:35.635Z"
- },
- "https://www.fightful.com/wrestling/steve-maclin-making-roh-in-ring-debut-on-12-17-honorclub-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T11:51:35.501Z"
- },
- "https://www.fightful.com/wrestling/roh-tv-results-12-10-ten-man-tag-headlines": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T11:50:39.208Z"
- },
- "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-betting-odds-courtesy-of-mybookie": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T11:50:05.429Z"
- },
- "https://www.fightful.com/wrestling/kiana-james-making-aaa-in-ring-debut-on-12-12": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T11:44:28.917Z"
- },
- "https://www.fightful.com/wrestling/johnny-gargano-the-miz-reflect-on-their-memories-with-jermaine-haley-bronson-reed": {
-  "reason": "المراجعة رفضته: فعل مثنى («يتذكران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-11T11:43:25.185Z"
- },
- "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
-  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-11T11:41:39.320Z"
- },
- "https://www.fightful.com/wrestling/trey-miguel-re-signs-with-tna-wrestling-2": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T11:40:39.939Z"
- },
- "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-11T11:39:36.644Z"
- },
- "https://www.fightful.com/wrestling/wwe-lululemon-have-been-in-discussions-about-a-potential-licensing-deal": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
-  "retry": false,
-  "at": "2026-12-11T11:37:50.754Z"
- },
- "https://www.fightful.com/wrestling/kelani-jordan-is-expected-to-land-on-wwe-monday-night-raw-in-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T11:36:50.655Z"
- },
- "https://www.fightful.com/wrestling/idea-discussed-internally-at-wwe-to-move-up-announcement-for-summerslam-2027-details": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T11:36:50.471Z"
- },
- "https://www.fightful.com/mma/multiple-ex-ufc-fighters-indicted-accused-of-fixing-fights": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T11:36:50.275Z"
- },
- "https://www.fightful.com/wrestling/mason-rook-reveals-he-was-rushed-to-er-the-night-before-nxt-promo-in-september": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T11:36:31.804Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-to-team-with-dragon-lee-in-final-madison-square-garden-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T11:36:31.671Z"
- },
  "https://www.fightful.com/wrestling/rhea-ripley-confirms-she-is-not-in-gta-vi-i-havent-been-dancing-in-a-bikini-top-in-nightclubs": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -1993,10 +1908,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T14:19:16.017Z"
- },
- "https://www.wrestlinginc.com/2331143/aew-taya-valkyrie-should-have-all-women-pay-per-view": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T14:16:29.150Z"
  }
 }
