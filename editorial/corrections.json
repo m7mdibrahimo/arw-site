@@ -1,7 +1,10 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
-  {"wrong":"متهم(?<s>[ةا]?) (?<v>القيادة|التلاعب|القتل|الاعتداء|السرقة|الاحتيال|الرشوة|التآمر|التحرش)","right":"متهم$<s> ب$<v>","regex":true,"note":"«متهم» بتتعدى بالباء: «متهم بالقيادة» مش «متهم القيادة» (خبر محمد عبد الفتاح 2026-12-11، INCIDENTS #1617)"},
+ {"wrong":"لكن(?:ه|ها) تبين أن","right":"لكن تبين أن","regex":true,"note":"«لكنه تبين أن» جملة مكسورة: «لكن تبين أن» (خبر دانهاوزن 2026-12-11، INCIDENTS #1621)"},
+  {"wrong":"أعلن (?<n>[^ ،.]+) دوره(?=[،.])","right":"جاء دور $<n>","regex":true,"note":"ترجمة حرفية لـ«it was his turn»: «جاء دور دانهاوزن» مش «أعلن دانهاوزن دوره» (INCIDENTS #1621)"},
+  {"wrong":"طالت الشائعات طويلا","right":"انتشرت الشائعات منذ فترة طويلة","note":"«طالت ... طويلا» تكرار ركيك (خبر أشرطة توني ستورم، INCIDENTS #1621)"},
+   {"wrong":"متهم(?<s>[ةا]?) (?<v>القيادة|التلاعب|القتل|الاعتداء|السرقة|الاحتيال|الرشوة|التآمر|التحرش)","right":"متهم$<s> ب$<v>","regex":true,"note":"«متهم» بتتعدى بالباء: «متهم بالقيادة» مش «متهم القيادة» (خبر محمد عبد الفتاح 2026-12-11، INCIDENTS #1617)"},
   {"wrong":"لا هيدرا","right":"لاهيدرا","note":"La Hiedra في المسرد «لاهيدرا» كلمة واحدة (خبر Worlds Collide، INCIDENTS #1617)"},
   {"wrong":"زاريا ليزي رين","right":"زاريا وليزي رين","note":"فريق Zaria & Lizzy Rain: الاسمين لازقين من غير واو (INCIDENTS #1617)"},
   {"wrong":"موهبة (?<x>(?:عرض )?[A-Za-z][A-Za-z0-9&.]*(?: [A-Za-z][A-Za-z0-9&.]*){0,3}) السابق","right":"مصارع $<x> السابق","regex":true,"note":"«موهبة» مؤنثة فـ«موهبة WWE NXT السابق» غلط: «مصارع WWE NXT السابق» (خبر محمد عبد الفتاح 2026-12-11، INCIDENTS #1616)"},
