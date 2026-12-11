@@ -1,13 +1,13 @@
 {
- "https://www.wrestlinginc.com/2343610/wwe-wrestlemania-sources-believe-company-look-weak-moving-weekend": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+ "https://www.wrestlinginc.com/2343659/tna-announces-re-signed-two-current-stars-trey-miguel-bear-bronson": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T17:42:55.809Z"
+  "at": "2026-12-11T17:58:55.949Z"
  },
- "https://www.ringsidenews.com/zelina-vega-dakota-kai-accuse-fan-predatory-behavior-comic-con-encounter": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تتهمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+ "https://www.wrestlinginc.com/2343610/wwe-wrestlemania-sources-believe-company-look-weak-moving-weekend": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T17:39:24.535Z"
+  "at": "2026-12-11T17:57:59.243Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-admits-aew-njpw-relationship-wasnt-50-50-thinks-things-have-changed": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -103,6 +103,11 @@
   "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
   "at": "2026-12-11T17:40:03.816Z"
+ },
+ "https://www.ringsidenews.com/zelina-vega-dakota-kai-accuse-fan-predatory-behavior-comic-con-encounter": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تتهمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-11T17:39:24.535Z"
  },
  "https://www.fightful.com/uncategorized/former-wwe-tag-team-champions-return-on-wwe-smackdown": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T18:54:31.713Z"
- },
- "https://www.ringsidenews.com/jimmy-korderas-calls-out-content-creators-exploiting-bronson-reeds-death-personal-gain": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T18:48:15.883Z"
  }
 }
