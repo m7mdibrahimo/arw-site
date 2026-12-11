@@ -1,5 +1,15 @@
 [
   {
+    "id": 343440,
+    "link": "https://www.fightful.com/wrestling/buff-bagwell-gives-mobility-update-following-leg-amputation/",
+    "date": "2026-12-11T16:59:18",
+    "date_gmt": "2026-12-11T21:59:18",
+    "title": {
+      "rendered": "Buff Bagwell Gives Mobility Update Following Leg Amputation"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/03/26221356/769911c3-f580-40db-a54c-82ba9c8c165f.jpg"
+  },
+  {
     "id": 343425,
     "link": "https://www.fightful.com/wrestling/roman-reigns-john-cena-and-penta-cited-as-top-merchandise-performers-for-wwe/",
     "date": "2026-12-11T16:10:24",
@@ -288,15 +298,5 @@
       "rendered": "ROH TV Results (12/10): Ten-Man Tag Headlines"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/10214348/HZMlMFnXUAABTLg.jpeg"
-  },
-  {
-    "id": 343310,
-    "link": "https://www.fightful.com/wrestling/tna-impact-results-12-10-moose-and-matt-hardy-team-walk-with-elijah-strap-match/",
-    "date": "2026-12-10T21:32:11",
-    "date_gmt": "2026-12-11T02:32:11",
-    "title": {
-      "rendered": "TNA iMPACT! Results (12/10): Moose And Matt Hardy Team, Walk With Elijah Strap Match"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09202900/c2efaeba252488215351566099ca18ec-2.jpg"
   }
 ]
