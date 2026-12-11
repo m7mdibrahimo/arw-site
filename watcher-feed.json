@@ -1,5 +1,15 @@
 [
   {
+    "id": 343425,
+    "link": "https://www.fightful.com/wrestling/roman-reigns-john-cena-and-penta-cited-as-top-merchandise-performers-for-wwe/",
+    "date": "2026-12-11T16:10:24",
+    "date_gmt": "2026-12-11T21:10:24",
+    "title": {
+      "rendered": "Roman Reigns, John Cena, And Penta Cited As Top Merchandise Performers For WWE"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/17132826/maxresdefault-110.jpg"
+  },
+  {
     "id": 343420,
     "link": "https://www.fightful.com/wrestling/muhammad-hassan-says-he-had-a-great-experience-working-with-hulk-hogan/",
     "date": "2026-12-11T16:00:53",
@@ -288,15 +298,5 @@
       "rendered": "TNA iMPACT! Results (12/10): Moose And Matt Hardy Team, Walk With Elijah Strap Match"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/09202900/c2efaeba252488215351566099ca18ec-2.jpg"
-  },
-  {
-    "id": 343308,
-    "link": "https://www.fightful.com/wrestling/onion-ceo-responds-to-report-that-cw-network-will-not-air-aew-halftime-match-at-holiday-bowl/",
-    "date": "2026-12-10T21:25:17",
-    "date_gmt": "2026-12-11T02:25:17",
-    "title": {
-      "rendered": "Onion CEO Responds To Report That CW Network Will Not Air AEW Halftime Match At Holiday Bowl"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/03153410/i-2.jpeg"
   }
 ]
