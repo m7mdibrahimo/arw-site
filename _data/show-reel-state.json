@@ -6468,7 +6468,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261205023338-tna-impact-03-12-2026": {
     "publishedAt": 1796431989036,
@@ -6491,7 +6492,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سماك داون 04.12.2026 مترجم",
-    "lastAttempt": 1796999805302,
+    "lastAttempt": 1797000647848,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6838,7 +6839,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض الرو 07.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796999848753,
+    "lastAttempt": 1797000650794,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
