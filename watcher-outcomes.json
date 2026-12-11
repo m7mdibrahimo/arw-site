@@ -2,97 +2,97 @@
  "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-weigh-in-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T20:03:45.697Z"
+  "at": "2026-12-11T20:18:26.519Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-bronson-reed-during-wrestlepalooza-kickoff": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-11T20:03:45.631Z"
+  "at": "2026-12-11T20:18:26.445Z"
  },
  "https://www.fightful.com/wrestling/jonathan-gresham-set-for-wxw-return-tna-impact-highlights-more-fight-size": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T20:03:45.524Z"
+  "at": "2026-12-11T20:18:26.315Z"
  },
  "https://www.fightful.com/wrestling/mason-rook-people-say-that-im-not-supposed-to-be-in-wwe-im-here-get-used-to-it": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-11T20:03:45.055Z"
+  "at": "2026-12-11T20:17:58.247Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-12-8-viewership-increases-back-over-600000-viewers": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T20:03:44.916Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T20:17:58.084Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-nobody-knows-the-name-yota-tsuji-he-doesnt-put-in-the-work-on-the-world-stage": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T20:03:44.479Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T20:16:30.640Z"
  },
  "https://www.fightful.com/wrestling/bear-bronson-re-signs-with-tna-wrestling": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T20:03:44.008Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T20:15:29.370Z"
  },
  "https://www.fightful.com/wrestling/ed-sheeran-attends-12-10-cmll-at-arena-coliseo": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T20:03:43.497Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T20:14:45.137Z"
  },
  "https://www.fightful.com/wrestling/wrestlepalooza-kickoff-dec-11-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-11T20:03:43.083Z"
+  "at": "2026-12-11T20:13:41.109Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-recalls-bryan-danielson-shoutout-it-just-takes-a-nudge-from-somebody-and-then-everything-changes": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
   "retry": true,
-  "at": "2026-12-11T20:03:42.943Z"
+  "at": "2026-12-11T20:13:40.947Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-talks-roh-tv-title-win-i-think-its-well-deserved": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T20:03:42.415Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T20:12:38.182Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-11T20:03:41.487Z"
+  "at": "2026-12-11T20:11:29.548Z"
  },
  "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T20:03:41.356Z"
- },
- "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T20:03:40.082Z"
+  "at": "2026-12-11T20:11:29.389Z"
+ },
+ "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T20:10:19.533Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-11T20:03:20.410Z"
+  "at": "2026-12-11T20:09:39.521Z"
  },
  "https://www.fightful.com/wrestling/steve-maclin-making-roh-in-ring-debut-on-12-17-honorclub-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T20:03:20.292Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T20:09:39.397Z"
  },
  "https://www.fightful.com/wrestling/roh-tv-results-12-10-ten-man-tag-headlines": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Serpentico، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T20:02:14.341Z"
+  "at": "2026-12-11T20:09:14.683Z"
  },
  "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-betting-odds-courtesy-of-mybookie": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-11T20:01:52.868Z"
+  "at": "2026-12-11T20:08:46.972Z"
  },
  "https://www.fightful.com/wrestling/kiana-james-making-aaa-in-ring-debut-on-12-12": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-11T20:00:47.481Z"
+  "at": "2026-12-11T20:07:21.235Z"
  },
  "https://www.ringsidenews.com/layla-got-backstage-heat-wwe-throwing-shoe-cm-punk": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
