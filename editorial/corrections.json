@@ -1,6 +1,10 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+  {"wrong":"درعا قانونية","right":"درعا قانونيا","note":"«درع» مذكر: «درعا قانونيا» (خبر عقود WWE ووفاة برونسون ريد، INCIDENTS #1613)"},
+  {"wrong":"درع قانونية","right":"درع قانوني","note":"«درع» مذكر (INCIDENTS #1613)"},
+  {"wrong":"عقود الحجز","right":"عقود المصارعين","note":"booking contracts = عقود المصارعين، «عقود الحجز» ترجمة حرفية مش مفهومة (INCIDENTS #1613)"},
+  {"wrong":"تنعكس دلائله","right":"يظهر","note":"تعبير ثقيل مالوش معنى واضح (خبر براد بايلور وريكي سموكس، INCIDENTS #1613)"},
   {"wrong":"Unbound co\\.","right":"Unbound Co.","regex":true,"note":"اسم فريق NJPW بحرف C كبير زي باقي الخبر (خبر الليلة الرابعة عشرة من World Tag League) — INCIDENTS #1609"},
   {"wrong":"(?<p>في|إلى|بهدف|من أجل) استبق","right":"$<p> استباق","regex":true,"note":"المصدر بعد «في/إلى» يُكتب «استباق» مش «استبق» (خبر استراتيجية WWE ضد Revolution 2027، INCIDENTS #1608)"},
   {"wrong":"(?<a>ال)?إبكار بال(?<n>إعلان|كشف|طرح)","right":"ال$<n> المبكر","regex":true,"note":"«الإبكار بالإعلان» ثقيلة: «الإعلان المبكر» (INCIDENTS #1608)"},
