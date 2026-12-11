@@ -6491,7 +6491,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سماك داون 04.12.2026 مترجم",
-    "lastAttempt": 1796996341688,
+    "lastAttempt": 1796997231343,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6825,7 +6825,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سماك داون 04.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796996385815,
+    "lastAttempt": 1796997234212,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6842,9 +6842,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض الرو 07.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796991224372,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796997235003,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
