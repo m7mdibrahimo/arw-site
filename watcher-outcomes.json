@@ -1993,10 +1993,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T07:47:05.496Z"
- },
- "https://www.fightful.com/wrestling/roh-final-battle-results-12-4-2026-athena-vs-hyan-survival-of-the-fittest-sky-team-vs-dcf-thekla-deonna-purrazzo-more": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T06:49:00.945Z"
  }
 }
