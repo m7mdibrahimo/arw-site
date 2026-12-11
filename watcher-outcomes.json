@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T04:38:05.431Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
   "at": "2026-12-05T09:46:04.778Z"
- },
- "https://www.ringsidenews.com/mark-davis-wins-roh-world-championship-ends-bandidos-608-day-title-reign-final-battle": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T09:06:58.234Z"
  }
 }
