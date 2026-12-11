@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2343479/aew-bandido-provids-graphic-update-c2-injury": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T16:47:56.801Z"
+ },
  "https://www.ringsidenews.com/danhausen-steals-ricky-saints-shoes-wild-shoey-segment-december-11-wwe-smackdown": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T17:31:40.128Z"
- },
- "https://www.wrestlinginc.com/2332986/aew-mara-sade-kevin-knight-hopes-form-mixed-tag-team": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T17:23:29.600Z"
  }
 }
