@@ -432,7 +432,10 @@ export function titleVagueTopic(title: string): string | null {
   // was that WWE has no return date or plans for him (INCIDENTS #1594).
   const colonStatus = t.match(/^[^:]{3,40}:\s*((?:الوضع|آخر\s+(?:المستجدات|التطورات))(?![ء-ي])[^:]*)$/);
   if (colonStatus && !/(?<![ء-ي])(?:[وف]?[يت][ء-ي]{2,}|قد|سي[ء-ي]{3,}|لا|لم|لن)(?![ء-ي])/.test(colonStatus[1])) return t;
-  const topic = /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
+  // «ردود الفعل في الكواليس على صعود إيثان بايج» / «رد الفعل الداخلي بخصوص مسيرة …» copied Ringside News' «Backstage
+  // Reaction To …» word for word and never said WHAT the reaction was (INCIDENTS #1611, #1612): say it («يحظى بإشادة»).
+  const reaction = /^(?:رد|ردود)\s+(?:ال)?فعل\s+(?:(?:ال)?داخلي(?:ة)?|(?:في|خلف|داخل)\s+(?:ال)?كواليس)(?![ء-ي])/.test(t);
+  const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
   if (/(?<![ء-ي])(?:[وف]?[يت][ء-ي]{2,}|قد|سي[ء-ي]{3,})(?![ء-ي])/.test(rest)) return null;
@@ -1797,7 +1800,7 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
 
   // Dropped hamzas across the text = a broken Gemini draft: retranslate it.
   // No «ف» prefix («روب فان دام»), and «ان» before a number is «N-1 Victory», not «أن».
-  const HAMZALESS = /(?<![\u0621-\u064A])[وبل]?(?:ان|انه|انها|انهم|اذا|اشار|اشارت|اكد|اكدت|اطلق|اضاف|اوضح|اكثر|ايضا|اخر|امام|اصبح|اصبحت|اعلن|اعلنت|تاثير|اسلوب|اثار|اثارت|اثارة|اقدم|اقدمت|اقل|اربعة|اجنحة|اعادت|اعاد|الانجاز|ازمة|اصدار|اسماء|امريكا|ابرزها|ابرز|اضافة|اسقاطها|اسقاط|اهم|اخرى|اخيرا|اولى|اكبر|احدى|اصيب|اصابة|اصابات|اعلى|احداث|اظهر|اظهرت|اعتبر|اعتبرت|اراد|ارادت)(?![\u0621-\u064A]|[\s-]*(?:\d|واحد))/g;
+  const HAMZALESS = /(?<![\u0621-\u064A])[وبل]?(?:ان|انه|انها|انهم|اذا|اشار|اشارت|اكد|اكدت|اطلق|اضاف|اوضح|اكثر|ايضا|اخر|امام|اصبح|اصبحت|اعلن|اعلنت|تاثير|اسلوب|اثار|اثارت|اثارة|اقدم|اقدمت|اقامة|اقصائية|اقصائي|الامر|اقل|اربعة|اجنحة|اعادت|اعاد|الانجاز|ازمة|اصدار|اسماء|امريكا|ابرزها|ابرز|اضافة|اسقاطها|اسقاط|اهم|اخرى|اخيرا|اولى|اكبر|احدى|اصيب|اصابة|اصابات|اعلى|احداث|اظهر|اظهرت|اعتبر|اعتبرت|اراد|ارادت)(?![\u0621-\u064A]|[\s-]*(?:\d|واحد))/g;
   const hamzaless = ((body || "") + " " + (title || "")).match(HAMZALESS) || [];
   if (hamzaless.length >= 3) issues.push({ code: "hamza_dropped", severity: "error", field: "body", message: `همزات ساقطة في ${hamzaless.length} مواضع — النص يحتاج إعادة ترجمة`, excerpt: hamzaless.slice(0, 6).join("، ") });
 
