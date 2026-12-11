@@ -1,6 +1,7 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+ {"wrong":"(?<v>يركز|تركز|يركزون|ركز|تركيزه|تركيزها|تركيزي|منصب|عازم|عازمة|مصمم|مصممة|عزمه|إصراره|يصر|تصر) (?<a>بالكامل |حاليا |بالكامل حاليا )?على فوز(?= ب)","right":"$<v> $<a>على الفوز","regex":true,"note":"«يركز على فوز ببطولة» ناقصة «ال»: «يركز على الفوز ببطولة» (خبر ميسون روك 2026-12-11، INCIDENTS #1624)"},
  {"wrong":"دون كافيس","right":"دون كاليس","note":"Don Callis يتكتب «دون كاليس» (خبر كوبلاند 2026-12-11، INCIDENTS #1623)"},
  {"wrong":"كليروتر","right":"كليرووتر","note":"Clearwater = «كليرووتر» (خبر سكاي دايلي 2026-12-11، INCIDENTS #1623)"},
  {"wrong":"بصورة الضعيف","right":"بصورة ضعيفة","note":"صفة معرفة بعد اسم نكرة: «بصورة ضعيفة» (خبر WrestleMania 2026-12-11، INCIDENTS #1623)"},
