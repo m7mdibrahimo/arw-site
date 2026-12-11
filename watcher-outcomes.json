@@ -1,13 +1,18 @@
 {
+ "https://www.ringsidenews.com/chantel-monroe-no-regrets-about-bullying-thea-hail-alopecia-battle": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T18:49:17.570Z"
+ },
+ "https://www.ringsidenews.com/zelina-vega-dakota-kai-accuse-fan-predatory-behavior-comic-con-encounter": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T18:47:12.685Z"
+ },
  "https://www.ringsidenews.com/hulk-hogans-widow-charged-underage-drinking-party-tied-sexual-assault-lawsuit": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T18:40:57.073Z"
- },
- "https://www.ringsidenews.com/zelina-vega-dakota-kai-accuse-fan-predatory-behavior-comic-con-encounter": {
-  "reason": "المراجعة رفضته: فعل مثنى («تتهمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-11T18:40:07.803Z"
  },
  "https://www.wrestlinginc.com/2343659/tna-announces-re-signed-two-current-stars-trey-miguel-bear-bronson": {
   "reason": "المراجعة رفضته: صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة",
@@ -1983,10 +1988,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T19:14:41.989Z"
- },
- "https://www.ringsidenews.com/fox-plans-involving-wrestlepalooza-1999-long-before-wwe-revived-event": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T19:11:45.467Z"
  }
 }
