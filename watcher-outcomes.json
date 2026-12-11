@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/chantel-monroe-no-regrets-about-bullying-thea-hail-alopecia-battle": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T19:06:18.893Z"
+ },
+ "https://www.ringsidenews.com/zelina-vega-dakota-kai-accuse-fan-predatory-behavior-comic-con-encounter": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تتهمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-11T19:05:30.774Z"
+ },
  "https://www.wrestlinginc.com/2343772/njpw-wrestle-kingdom-21-will-ospreay-kyle-fletcher-possible-replacement-backstage-report": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -8,16 +18,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T18:56:15.049Z"
- },
- "https://www.ringsidenews.com/chantel-monroe-no-regrets-about-bullying-thea-hail-alopecia-battle": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:49:17.570Z"
- },
- "https://www.ringsidenews.com/zelina-vega-dakota-kai-accuse-fan-predatory-behavior-comic-con-encounter": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:47:12.685Z"
  },
  "https://www.fightful.com/wrestling/mason-rook-talks-missing-the-john-cena-classic-says-hes-focused-on-nxt-tlc": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Championship",
