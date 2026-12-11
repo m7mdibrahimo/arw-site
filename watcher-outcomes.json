@@ -109,16 +109,6 @@
   "retry": true,
   "at": "2026-12-11T18:18:12.315Z"
  },
- "https://www.ringsidenews.com/hulk-hogans-widow-charged-underage-drinking-party-tied-sexual-assault-lawsuit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:08:14.370Z"
- },
- "https://www.ringsidenews.com/zelina-vega-dakota-kai-accuse-fan-predatory-behavior-comic-con-encounter": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تتهمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-11T18:07:09.558Z"
- },
  "https://www.fightful.com/wrestling/kenny-omega-admits-aew-njpw-relationship-wasnt-50-50-thinks-things-have-changed": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
