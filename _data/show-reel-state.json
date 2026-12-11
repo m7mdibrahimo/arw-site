@@ -6429,9 +6429,9 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايفولف 02.12.2026 مترجم",
-    "lastAttempt": 1797004122726,
+    "lastAttempt": 1797005055469,
     "errors": {
-      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
     },
     "processing": [
       "tiktok"
@@ -6850,18 +6850,29 @@
     "publishedAt": 1797004148110,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ار او اتش اون اونر كلوب 10.12.2026 مترجم",
-    "lastAttempt": 1797004208295,
+    "lastAttempt": 1797005071173,
     "errors": {
-      "instagram_reel": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261211173033-tna-impact-10-12-2026": {
+    "publishedAt": 1797005099205,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض تي ان ايه امباكت 10.12.2026 مترجم",
+    "lastAttempt": 1797005112412,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
