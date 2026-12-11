@@ -295,6 +295,27 @@ export function champDqLossAsDefense(text: string, sourceText: string): string |
 }
 
 /**
+ * A challenger who beat the champion by disqualification or count-out does NOT win the title: «Alec Price def. Ikuro
+ * Kwon (c) via disqualification» went live as «فاز أليك برايس … بالاستبعاد ليحقق اللقب» under a headline «وتتويج بطل
+ * جديد» (ETU 6 Dec 2026, INCIDENTS #1619). When every «def. … (c) via DQ/count-out» line in the source has no «to win
+ * the title», a sentence about a DQ/count-out win that crowns someone — or a headline promising a new champion when
+ * the source has no title change at all — is wrong. Returns the sentence, or null.
+ */
+export function dqWinAsTitleChange(text: string, sourceText: string): string | null {
+  const src = String(sourceText || "");
+  if (!/\(c\)\s*(?:\([^)]*\)\s*)?via\s+(?:DQ|disqualification|count[- ]?out)/i.test(src)) return null;
+  if (/\bto (?:win|capture|claim|become)\b|new champion/i.test(src)) return null;
+  const crown = /(?:لي|و)?(?:يحقق|حقق|يحرز|أحرز|انتزع|ينتزع|يتوج|توج|تتويج|يفوز)\s+(?:ب)?(?:اللقب|البطولة|الحزام|باللقب|بالبطولة|بالحزام|بطلا|بطل)|بطل(?:ة)?\s+جديد(?:ة)?/;
+  const lines = String(text || "").split(/\n/);
+  for (const sentence of lines.join("\n").split(/[.\n؛]+/)) {
+    if (/(?:استبعاد|العد\s+خارج)/.test(sentence) && crown.test(sentence)) return sentence.trim();
+  }
+  const title = lines[0] || "";
+  if (/(?:تتويج|يتوج)\s+بطل|بطل(?:ة)?\s+جديد/.test(title) && !/\bnew\b|\bto win\b|\bcaptur/i.test(src)) return title.trim();
+  return null;
+}
+
+/**
  * A results report whose tag and multi-person matches came out as a bare «🏆 الفائزون: X وY (بفوزهم على …)» line
  * with no match heading, hanging under the match before it: WWE NXT Live 20 Nov had headings 1, 2, 4, 6, 7 and four
  * winners (3, 5, 8 and the main event) inside other matches' blocks (INCIDENTS #1465). Each extra result line in one
