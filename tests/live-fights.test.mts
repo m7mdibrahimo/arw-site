@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { fightEvents, fightProgram, fightShows, etDate, espnRange, servers, applyManual, publicData, pageFile, arabicTitle, FIGHT_CHANNELS } from "../worker/src/live.ts";
+import { fightEvents, fightProgram, fightShows, etDate, espnRange, servers, applyManual, publicData, pageFile, arabicTitle, FIGHT_CHANNELS, fightPostDate, fightImage, withFightImages, titleStart } from "../worker/src/live.ts";
 
 // Owner 2026-12-11: realfight.top (1max's site for fights) — UFC and other fight cards in «بث مباشر», with its servers,
 // «الاحترافية والدقة». Its pages are behind a robot check the bot never goes around: the times come from ESPN's
@@ -42,18 +42,21 @@ test("names: «عرض يو إف سي 335», «عرض يو إف سي فايت ن�
   assert.match(pageFile(s), /federation: "UFC"/);
 });
 
-test("realfight's six channels play inside the page from a day before the card, never earlier; nothing else is invented", () => {
+test("all twelve of realfight's servers from a day before the card: six that play here, then its six CatchUp after them", () => {
   const evs = fightEvents(espn, "ufc");
   const early = fightShows(evs, {}, Date.parse("2026-12-11T21:00Z"))["ufc-335-2026-12-12"];
   assert.equal(early.links.length, 0);
   assert.deepEqual(early.srcs, []);
   const day = fightShows(evs, {}, Date.parse("2026-12-11T22:00Z"))["ufc-335-2026-12-12"];
-  assert.deepEqual(day.links.map((l) => l.u), FIGHT_CHANNELS.map((c) => `https://www.sawlivenow.com/embed/${c}/`));
+  assert.deepEqual(day.links.slice(0, 6).map((l) => l.u), FIGHT_CHANNELS.map((c) => `https://www.sawlivenow.com/embed/${c}/`));
   assert.deepEqual(day.srcs, ["realfight"]);
   const sv = servers(applyManual({ [day.key]: day }, null)[day.key]);
-  assert.equal(sv.length, 6);
-  assert.ok(sv.every((v) => !v.x), "every server plays inside the page");
-  assert.deepEqual(sv.map((v) => v.q), ["HD", "HD", "SD", "SD", "LQ", "LQ"]);
+  assert.equal(sv.length, 12);
+  assert.ok(sv.slice(0, 6).every((v) => !v.x), "the six that play here come first");
+  assert.ok(sv.slice(6).every((v) => v.x && v.u.startsWith("https://visualnewshub.com/realism.php?")), "then realfight's CatchUp, opening on its own page");
+  assert.deepEqual(sv.map((v) => v.q), ["HD", "HD", "SD", "SD", "LQ", "LQ", "HD", "HD", "SD", "SD", "LQ", "LQ"]);
+  // each CatchUp sits where its channel sits: «CatchUp 89 HD» after the in-page order of «ch89_HD»
+  assert.deepEqual(sv.slice(6).map((v) => new URL(v.u).searchParams.get("line")), sv.slice(0, 6).map((v) => "1080" + v.u.match(/ch(\d+_[A-Z]+)/)![1]));
 });
 
 test("a live link 1max's fight page carries is added once; its copy of a channel isn't listed twice", () => {
@@ -64,8 +67,8 @@ test("a live link 1max's fight page carries is added once; its copy of a channel
   ];
   const s = fightShows(evs, {}, Date.parse("2026-12-12T22:30Z"))["ufc-335-2026-12-12"];
   const sv = servers(applyManual({ [s.key]: s }, null)[s.key]);
-  assert.equal(sv.length, 7);
-  assert.equal(new Set(sv.map((v) => v.u)).size, 7);
+  assert.equal(sv.length, 13);
+  assert.equal(new Set(sv.map((v) => v.u)).size, 13);
   assert.ok(sv.some((v) => v.u.includes("ch91_HD")));
 });
 
@@ -82,7 +85,7 @@ test("a card keeps its page, picture and first-seen time from one minute to the 
   assert.equal(next.links[0].at, first[k].links[0].at);
   const live = publicData(applyManual({ [k]: next }, null), Date.parse("2026-12-12T23:00Z")).shows.find((x: any) => x.k === "ufc-335-12-12-2026");
   assert.equal(live?.st, "live");
-  assert.equal(live?.n, 6);
+  assert.equal(live?.n, 12);
   assert.equal(publicData(applyManual({ [k]: next }, null), Date.parse("2026-12-13T05:01Z")).shows.find((x: any) => x.k === "ufc-335-12-12-2026")?.st, "ended");
 });
 
@@ -92,7 +95,7 @@ test("a boxing card the owner adds by hand (no public schedule) gets realfight's
     "boxing-2026-12-11": { def: { name: "Fury vs Joshua", fed: "BOXING", prog: "boxing", date: "2026-12-11", ar: "فيوري ضد جوشوا" }, start },
     "raw-2026-12-14": { def: { name: "WWE Raw", fed: "WWE", prog: "raw", date: "2026-12-14", ar: "الرو" }, start },
   } });
-  assert.equal(servers(eff["boxing-2026-12-11"]).length, 6);
+  assert.equal(servers(eff["boxing-2026-12-11"]).length, 12);
   assert.deepEqual(eff["boxing-2026-12-11"].srcs, ["realfight"]);
   assert.equal(servers(eff["raw-2026-12-14"]).length, 0);
 });
@@ -101,4 +104,26 @@ test("the wrestling sources still never take a UFC post as a wrestling show", as
   const { identify } = await import("../worker/src/live.ts");
   assert.equal(identify("UFC 335 Oliveira vs Lopes December 12th 2026"), null);
   assert.equal(identify("December 11th MMA Bxxing"), null);
+});
+
+test("a card's picture is 1max's post's for it, matched by the card's name in realfight's address — never a guess", () => {
+  assert.equal(fightPostDate("December 11th MMA Bxxing", "2026-12-11T05:46:01"), "2026-12-11");
+  assert.equal(fightPostDate("January 2nd MMA", "2026-12-31T20:00:00"), "2027-01-02");
+  const posts = [
+    { id: 1, title: "December 11th MMA Bxxing", link: "https://realfight.top/tyson-fury-vs-anthony-joshua-december-11th-2026/", date: "2026-12-11", media: 9, img: "https://1max.top/wp-content/uploads/2026/12/ddddd.jpg" },
+    { id: 2, title: "December 12th MMA U@C", link: "https://realfight.top/", date: "2026-12-12", media: 8, img: "https://1max.top/wp-content/uploads/2026/12/u335.jpg" },
+  ];
+  assert.equal(fightImage({ name: "Tyson Fury vs Anthony Joshua", date: "2026-12-11", prog: "boxing" }, posts, 1), posts[0].img);
+  assert.equal(fightImage({ name: "Tyson Fury vs Anthony Joshua", date: "2026-12-12", prog: "boxing" }, posts, 1), null, "another day: no");
+  assert.equal(fightImage({ name: "UFC 335: Oliveira vs. Lopes", date: "2026-12-12", prog: "ufc-335" }, posts, 1), posts[1].img, "the front page, the one card of the day");
+  assert.equal(fightImage({ name: "UFC 335: Oliveira vs. Lopes", date: "2026-12-12", prog: "ufc-335" }, posts, 2), null, "two cards that day: no guess");
+  const eff = applyManual({}, { shows: { "boxing-2026-12-11": { def: { name: "Tyson Fury vs Anthony Joshua", fed: "BOXING", prog: "boxing", date: "2026-12-11", ar: "x" }, start: Date.parse("2026-12-11T20:00Z") } } });
+  assert.equal(withFightImages(eff, { posts })["boxing-2026-12-11"].srcImg, posts[0].img);
+});
+
+test("a start written in the post's title wins: «6AM EarlyAir … 12/11/26» is 6 AM Eastern that day", () => {
+  assert.equal(titleStart("6AM EarlyAir WWE Smackdown Live Australia Adfree 12/11/26", "2026-12-11")?.at, Date.parse("2026-12-11T11:00Z"));
+  assert.equal(titleStart("6PM ET EarlyStart – WWE Raw Live Adfree 11/23/26", "2026-11-23")?.at, Date.parse("2026-11-23T23:00Z"));
+  assert.equal(titleStart("WWE Raw Live Adfree 12/7/26", "2026-12-07"), null);
+  assert.equal(titleStart("WWE Survivor Series WarGames 2026 PPV Live 11/28/26", "2026-11-28"), null);
 });

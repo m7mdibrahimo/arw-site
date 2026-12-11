@@ -183,6 +183,21 @@ export function findStart(html: string, date: string | null): StartGuess | null 
   }
   return null;
 }
+/** A start the source writes in the post's own title: «6AM EarlyAir WWE Smackdown Live Australia Adfree 12/11/26», «6PM ET
+ *  EarlyStart – WWE Raw Live» — Eastern time unless it names another zone, on the show's date. It beats anything in the
+ *  page (INCIDENTS 2026-12-11: SmackDown aired at 6 AM ET and the page counted down to 8 PM — the owner: «المفروض ان العرض
+ *  ده كان شغال حاليا … مش عايز لاغبطة»). */
+export function titleStart(title: string, date: string | null): StartGuess | null {
+  if (!date) return null;
+  const t = decodeEntities(title);
+  const m = t.match(/(?:^|[\s(\[|–-])(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\.?(?=$|[\s)\]|–,-])(?:\s*(ET|EST|EDT|Eastern|PT|PST|PDT|Pacific|CT|CST|CDT|Central|GMT|UTC|UK|BST|JST)\b)?/i);
+  if (!m) return null;
+  const h12 = Number(m[1]), mi = Number(m[2] || 0);
+  if (h12 < 1 || h12 > 12 || mi > 59) return null;
+  const hh = (h12 % 12) + (m[3].toLowerCase() === "p" ? 12 : 0);
+  const [y, mo, d] = date.split("-").map(Number);
+  return { at: zoned(y, mo, d, hh, mi, TZ[(m[4] || "et").toLowerCase()] || "America/New_York"), how: "text" };
+}
 /** The usual start of a weekly US show (8 PM Eastern on its date) when no page says it */
 export function usualStart(p: Program, date: string): StartGuess | null {
   if (p.ple || p.dow == null) return null;
@@ -278,7 +293,7 @@ export interface PubLink { u: string; q: string; s: number; n: number; e?: 1; at
 export interface Show {
   key: string; slug: string; date: string; fed: string; prog: string; ar: string; name: string; ple?: boolean;
   start: number; how: string; end: number; img?: string | null; srcImg?: string | null; srcs: string[]; links: PubLink[];
-  firstAt: number; page?: "pending" | "done" | "gone"; pageAt?: number; pageRev?: number; pageV?: number;
+  firstAt: number; page?: "pending" | "done" | "gone"; pageAt?: number; pageRev?: number; pageV?: number; imgTry?: number;
 }
 export interface LiveState { sources: Record<string, SourceState>; posts: Record<string, PostState>; shows: Record<string, Show>; manual: Manual; health?: Health; fights?: FightState }
 /** Each server as the check found it (.github/workflows/live-check.yml opens it like a visitor, every ten minutes around
@@ -350,6 +365,7 @@ export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: 
       ...(id.program.ple ? { ple: true } : {}),
       start, how, end, srcImg, img: old?.img || null, srcs,
       links, firstAt: old?.firstAt || now, ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}) } : {}),
+      ...(old?.imgTry ? { imgTry: old.imgTry } : {}),
     };
   }
   // a show whose posts left the sources' first page stays until its end (and its page's three days)
@@ -415,7 +431,9 @@ export function playable(u: string): string | null {
 export function outerLink(u: string): string | null {
   let url: URL;
   try { url = new URL(u); } catch { return null; }
-  if (url.protocol !== "https:" || url.hostname.replace(/^www\./, "").toLowerCase() !== "techfunlife.com") return null;
+  // realfight's «CatchUp» buttons (visualnewshub.com, «line=108089_SD»), the same kind (owner 2026-12-11: «حط كل السيرفرات
+  // ال في ريل فايت منظمة زي ما هي معمولة في العروض المصارعة التانية»)
+  if (url.protocol !== "https:" || !["techfunlife.com", "visualnewshub.com"].includes(url.hostname.replace(/^www\./, "").toLowerCase())) return null;
   return /^\d{1,8}_[A-Z]{2,3}$/.test(url.searchParams.get("line") || "") ? url.toString() : null;
 }
 
@@ -430,12 +448,16 @@ export function outerLink(u: string): string | null {
 //     before the card, like the source posts them; plus whatever live link 1max's own fight page carries while a UFC card
 //     is on (/busy/ufc.php, where realfight's «If links doesnt load, Go Here» points; after the card it holds the replay,
 //     which extractLinks leaves out)
-//   • realfight's «CatchUp» buttons (visualnewshub.com) answer «404 Not Found» opened anywhere but on its own page
-//     (checked 2026-12-11), so they are not listed: a server that doesn't open is worse than one fewer
+//   • realfight's «CatchUp» buttons (visualnewshub.com) are listed after them, opening on their own page like 1max's on
+//     the wrestling shows (owner 2026-12-11, «حط كل السيرفرات»); they answer «404» before the card is under way
 //   • boxing has no public schedule with times: not listed on its own (a wrong countdown is worse than none) — the owner
 //     adds a boxing card in the panel
 export interface FightEvent { id: string; lg: string; name: string; date: string; start: number; last: number; links?: RawLink[]; readAt?: number }
-export interface FightState { at?: number; ok?: number; err?: string; ev?: FightEvent[] }
+export interface FightState { at?: number; ok?: number; err?: string; ev?: FightEvent[]; posts?: FightPost[] }
+/** A post of 1max that sends to realfight's page of a card («December 11th MMA Bxxing» → realfight.top/tyson-fury-vs-…):
+ *  1max gives it the card's picture, the way it gives each wrestling show its own (owner 2026-12-11: «وليه مش واخد الصور
+ *  بتاعتهم زي ما هي معمولة في عروض المصارعة في وان ماكس») */
+export interface FightPost { id: number; title: string; link: string; date: string; media: number; img?: string; imgAt?: number }
 export const FIGHT_LEAGUES: { lg: string; fed: string; ar: string }[] = [
   { lg: "ufc", fed: "UFC", ar: "يو إف سي" },
   { lg: "pfl", fed: "PFL", ar: "بي إف إل" },
@@ -446,7 +468,15 @@ export const FIGHT_CHANNELS = ["ch89_HD", "ch89_SD", "ch89_LQ", "ch90_HD", "ch90
 export const FIGHT_FEDS = new Set(["UFC", "PFL", "BOXING", "MMA"]);
 /** realfight's channels as a show's links, numbered in order */
 export function fightChannelLinks(at: number): PubLink[] {
-  return FIGHT_CHANNELS.map((c, i) => ({ u: `https://www.sawlivenow.com/embed/${c}/`, q: quality(c.replace(/^ch\d+_/, "")), s: 1, n: i + 1, at }));
+  return fightRaw().map((l, i) => ({ u: l.url, q: l.q, s: 1, n: i + 1, at }));
+}
+/** Every server of realfight's fight page: «Stream 89/90» (sawlive, plays here) and «CatchUp 89/90» (its own player at
+ *  visualnewshub.com, opens on its own page — listed after, like 1max's CatchUp on the wrestling shows; realfight says
+ *  of it «Replay HalfWay Into Live | After Live»: it opens once the card is under way) */
+export function fightRaw(): { url: string; q: string; embed: boolean }[] {
+  const q = (c: string) => quality(c.replace(/^ch\d+_/, ""));
+  return FIGHT_CHANNELS.map((c) => ({ url: `https://www.sawlivenow.com/embed/${c}/`, q: q(c), embed: false }))
+    .concat(FIGHT_CHANNELS.map((c) => ({ url: `https://visualnewshub.com/realism.php?minify=gloria&line=1080${c.slice(2)}&meu=89-90`, q: q(c), embed: false })));
 }
 const FIGHT_LINKS_BEFORE = 24 * 3_600_000;   // realfight posts a card's page, channels and all, about a day before it
 const FIGHT_TAIL = 3 * 3_600_000;            // the main card: its block's start + three hours
@@ -492,7 +522,7 @@ export function fightShows(evs: FightEvent[], prev: Record<string, Show>, now: n
     const known = new Map((old?.links || []).map((l) => [l.u, l] as const));
     const links: PubLink[] = [];
     if (now >= ev.start - FIGHT_LINKS_BEFORE) {
-      const raw = FIGHT_CHANNELS.map((c) => ({ url: `https://www.sawlivenow.com/embed/${c}/`, q: quality(c.replace(/^ch\d+_/, "")), embed: false }))
+      const raw = fightRaw()
         .concat((ev.links || []).map((l) => ({ url: l.url, q: l.q, embed: l.embed })));
       const seen = new Set<string>();
       for (const l of raw) {
@@ -506,6 +536,7 @@ export function fightShows(evs: FightEvent[], prev: Record<string, Show>, now: n
       start: ev.start, how: "countdown", end: ev.last + FIGHT_TAIL, srcImg: null, img: old?.img || null, srcs: links.length ? ["realfight"] : [],
       links, firstAt: old?.firstAt || now,
       ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}) } : {}),
+      ...(old?.imgTry ? { imgTry: old.imgTry } : {}),
     };
   }
   return out;
@@ -515,10 +546,62 @@ export function espnRange(now: number): string {
   const f = (t: number) => new Date(t).toISOString().slice(0, 10).replace(/-/g, "");
   return `${f(now - 86_400_000)}-${f(now + HORIZON)}`;
 }
+/** The day a fight post is for: the month and day its title names («December 11th MMA Bxxing»), the year it was
+ *  posted (a January card posted in December is next year's); a title with no date: the day it was posted, in New York */
+export function fightPostDate(title: string, modified: string): string {
+  const t = Date.parse(modified.endsWith("Z") ? modified : modified + "Z");
+  const posted = Number.isFinite(t) ? etDate(t) : "";
+  const m = decodeEntities(title).match(new RegExp(`\\b(${MONTHS.join("|")})\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b`, "i"));
+  if (!m || !posted) return posted;
+  const mo = MONTHS.indexOf(m[1].toLowerCase()) + 1;
+  let y = Number(posted.slice(0, 4));
+  const pm = Number(posted.slice(5, 7));
+  if (mo === 1 && pm === 12) y++; else if (mo === 12 && pm === 1) y--;
+  return iso(y, mo, Number(m[2])) || posted;
+}
+const FIGHT_STOP = new Set(["ufc", "pfl", "fight", "night", "boxing", "live", "card", "main", "event", "title", "world", "championship", "watch", "online", "full", "show", "free", "december", "november", "january", "february", "march", "april", "june", "july", "august", "september", "october"]);
+/** A card's picture from 1max's posts: the post of its day whose realfight address names the card (its number, or a
+ *  fighter of its headline: «tyson-fury-vs-anthony-joshua» for «Tyson Fury vs Anthony Joshua», «ufc-335»); a post that
+ *  sends to realfight's front page counts only when the card is the one fight card of that day. Nothing guessed. */
+export function fightImage(card: { name: string; date: string; prog: string }, posts: FightPost[], cardsThatDay: number): string | null {
+  const day = posts.filter((p) => p.date === card.date && p.img);
+  if (!day.length) return null;
+  const path = (p: FightPost) => { try { return decodeURIComponent(new URL(p.link).pathname).toLowerCase(); } catch { return ""; } };
+  const words = card.name.toLowerCase().split(/[^a-z]+/).filter((w) => w.length >= 4 && !FIGHT_STOP.has(w));
+  const num = (card.prog.match(/^ufc-(\d{2,4})$/) || [])[1];
+  const named = day.find((p) => { const s = path(p).split(/[^a-z0-9]+/); return (num && path(p).includes(`ufc-${num}`)) || words.some((w) => s.includes(w)); });
+  if (named) return named.img!;
+  // the front page: only the one card of the day, and only when the post's title is of its kind («MMA U@C» isn't a
+  // boxing card's, «Bxxing» alone isn't a UFC card's)
+  const t = (p: FightPost) => p.title.toLowerCase();
+  const ufc = (p: FightPost) => /u@c|\bufc\b/.test(t(p)), box = (p: FightPost) => /b[o0x]?x+ing|boxing/.test(t(p)), pfl = (p: FightPost) => /\bpfl\b/.test(t(p));
+  const kind = card.prog.startsWith("ufc") ? "ufc" : card.prog.startsWith("pfl") ? "pfl" : "box";
+  const fits = (p: FightPost) => kind === "ufc" ? ufc(p) || (!box(p) && !pfl(p)) : kind === "pfl" ? pfl(p) || (!ufc(p) && !box(p)) : box(p) || (!ufc(p) && !pfl(p));
+  const front = day.filter((p) => (path(p) === "/" || path(p) === "") && fits(p));
+  return front.length === 1 && day.length === 1 && cardsThatDay === 1 ? front[0].img! : null;
+}
 /** The fight cards, read every half hour; a card that has started or is about to has 1max's fight page read every two
  *  minutes for the live links it carries */
-async function refreshFights(fs: FightState, now: number, maxHost: string): Promise<FightState> {
+async function refreshFights(fs: FightState, now: number, maxHost: string, maxPosts: WpPost[] = []): Promise<FightState> {
   const next: FightState = { ...fs, ev: [...(fs.ev || [])] };
+  // 1max's posts that send to realfight, kept four days (its first page holds only its ten newest posts)
+  const old = new Map((fs.posts || []).map((p) => [p.id, p] as const));
+  const minDay = etDate(now - 4 * 86_400_000);
+  const seen = maxPosts.filter((p) => /(?:^|\.)realfight\.[a-z]+$/i.test(hostOf(p.link))).map((p): FightPost => {
+    const o = old.get(p.id);
+    const fp: FightPost = { id: p.id, title: p.title, link: p.link, date: fightPostDate(p.title, p.modified), media: p.media || 0 };
+    return o && o.media === fp.media ? { ...fp, ...(o.img ? { img: o.img } : {}), ...(o.imgAt ? { imgAt: o.imgAt } : {}) } : fp;
+  });
+  const ids = new Set(seen.map((p) => p.id));
+  next.posts = seen.concat((fs.posts || []).filter((p) => !ids.has(p.id))).filter((p) => p.date >= minDay);
+  // each post's picture address, asked once (again an hour later if 1max didn't answer)
+  for (const p of next.posts.filter((p) => p.media && !p.img && (!p.imgAt || now - p.imgAt > 3_600_000)).slice(0, 3)) {
+    p.imgAt = now;
+    const r = await get(`https://${maxHost}/wp-json/wp/v2/media/${p.media}?_fields=source_url`, 8000);
+    const j: any = r && r.ok ? await r.json().catch(() => null) : null;
+    const u = j && typeof j.source_url === "string" ? absUrl(j.source_url) : null;
+    if (u) p.img = u;
+  }
   if (!fs.at || now - fs.at >= FIGHT_EVERY) {
     next.at = now;
     const got = await Promise.all(FIGHT_LEAGUES.map(async (L) => {
@@ -620,7 +703,7 @@ export function servers(s: Pick<EffShow, "links" | "add" | "block">, health: Hea
 export interface ManualLink { u: string; q?: string; x?: 1; at: number }
 /** What the owner changed on a show, or a show he added himself (def) */
 export interface ManualShow {
-  hide?: 1; t?: string; start?: number; end?: number; img?: string; note?: string; vod?: string;
+  hide?: 1; t?: string; start?: number; end?: number; img?: string; imgTry?: number; note?: string; vod?: string;
   add?: ManualLink[]; block?: string[];
   def?: { name: string; fed: string; prog: string; date: string; ar: string; ple?: 1 };
   rev?: number; page?: Show["page"]; pageAt?: number; pageRev?: number; pageV?: number;
@@ -650,6 +733,7 @@ export function applyManual(auto: Record<string, Show>, m: Manual | null | undef
     if (o.start && o.start !== s.start) { s.end = o.end || s.end - s.start + o.start; s.start = o.start; s.how = "manual"; }
     else if (o.end) s.end = o.end;
     if (o.img) s.img = o.img;
+    if (o.imgTry) s.imgTry = o.imgTry;
     if (o.hide) s.hide = 1;
     if (o.note) s.note = o.note;
     if (o.vod) s.vod = o.vod;
@@ -688,14 +772,14 @@ async function get(url: string, ms = 8000): Promise<Response | null> {
 }
 const hostOf = (u: string) => { try { return new URL(u).hostname.replace(/^www\./, "").toLowerCase(); } catch { return ""; } };
 
-export interface WpPost { id: number; link: string; title: string; modified: string }
+export interface WpPost { id: number; link: string; title: string; modified: string; media?: number }
 async function wpList(host: string, now: number): Promise<{ posts: WpPost[]; host: string } | null> {
-  const r = await get(`https://${host}/wp-json/wp/v2/posts?per_page=10&_fields=id,link,title,modified_gmt&_=${Math.floor(now / 60_000)}`);
+  const r = await get(`https://${host}/wp-json/wp/v2/posts?per_page=10&_fields=id,link,title,modified_gmt,featured_media&_=${Math.floor(now / 60_000)}`);
   if (!r || !r.ok) return null;
   const finalHost = hostOf(r.url) || host;
   const data: any = await r.json().catch(() => null);
   if (!Array.isArray(data)) return null;
-  return { host: finalHost, posts: data.filter((p) => p && p.id && p.link).map((p) => ({ id: Number(p.id), link: String(p.link), title: decodeEntities(p.title?.rendered || ""), modified: String(p.modified_gmt || "") })) };
+  return { host: finalHost, posts: data.filter((p) => p && p.id && p.link).map((p) => ({ id: Number(p.id), link: String(p.link), title: decodeEntities(p.title?.rendered || ""), modified: String(p.modified_gmt || ""), media: Number(p.featured_media) || 0 })) };
 }
 async function wpName(host: string): Promise<{ name: string; desc: string } | null> {
   const r = await get(`https://${host}/wp-json/?_fields=name,description`, 6000);
@@ -833,6 +917,8 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
       const old = state.posts[k];
       const changed = !old || old.mod !== wp.modified || old.url !== wp.link;
       const p: PostState = old ? { ...old, url: wp.link, title: wp.title, mod: wp.modified, key: id.key, date: id.date } : { src: src.id, id: wp.id, url: wp.link, title: wp.title, mod: wp.modified, key: id.key, date: id.date, seenAt: now };
+      const ts = titleStart(wp.title, id.date);
+      if (ts) p.start = ts;
       state.posts[k] = p;
       if (wantsRead(p, state.shows[id.key], now, changed)) toRead.push({ p, host: st.host });
     }
@@ -846,7 +932,7 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
     if (!html) return;
     const pageHost = hostOf(r.url) || host;
     p.readAt = now;
-    p.start = findStart(postBody(html), p.date) || p.start || null;
+    p.start = titleStart(p.title, p.date) || findStart(postBody(html), p.date) || p.start || null;
     p.links = extractLinks(html, pageHost);
     // 1max keeps the stream buttons on its own links page («If links doesnt load, Go Here» → /busy/aew.php), not in the
     // post (2026-11-26): read from there when the post has none
@@ -866,9 +952,9 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
   for (const [k, p] of Object.entries(state.posts)) if (!keepPost(p, state.shows[p.key], minDate, now)) delete state.posts[k];
 
   // the fight cards (UFC, PFL): ESPN's times, realfight's channels — beside the wrestling shows, never in place of one
-  state.fights = await refreshFights(state.fights || {}, now, state.sources["1max"]?.host || "1max.top").catch((e) => { console.log("[live] fights:", e?.message || e); return state.fights || {}; });
+  state.fights = await refreshFights(state.fights || {}, now, state.sources["1max"]?.host || "1max.top", lists.find((l) => l.src.id === "1max")?.posts || []).catch((e) => { console.log("[live] fights:", e?.message || e); return state.fights || {}; });
   state.shows = { ...mergeShows(Object.values(state.posts), state.shows, now), ...fightShows(state.fights.ev || [], state.shows, now) };
-  const marks = await pages(applyManual(state.shows, state.manual), now, deps).catch((e) => { console.log("[live] pages:", e?.message || e); return [] as PageMark[]; });
+  const marks = await pages(withFightImages(applyManual(state.shows, state.manual), state.fights), now, deps).catch((e) => { console.log("[live] pages:", e?.message || e); return [] as PageMark[]; });
   for (const mk of marks) if (state.shows[mk.key]) Object.assign(state.shows[mk.key], mk.set);
   const manualMarks = marks.filter((mk) => !state.shows[mk.key]);
   if (manualMarks.length) await markManualPages(db, manualMarks, now);
@@ -914,7 +1000,17 @@ export function pageFile(s: Show): string {
  *  its date, for the page's title in the search results) */
 export const PAGE_V = 5;   // 5: an event outside the programs named in Arabic by its federation (owner 2026-11-27)
 // was 4:   // 4: the year in a monthly show's name, the date beside the English name (owner 2026-11-26)
-interface PageMark { key: string; set: Partial<Pick<Show, "page" | "pageAt" | "pageRev" | "pageV" | "img">> }
+interface PageMark { key: string; set: Partial<Pick<Show, "page" | "pageAt" | "pageRev" | "pageV" | "img" | "imgTry">> }
+/** Each fight card without a picture of its own gets 1max's for it, to be kept on the site's store with its page */
+export function withFightImages(eff: Record<string, EffShow>, fights: FightState | undefined): Record<string, EffShow> {
+  const cards = Object.values(eff).filter((s) => FIGHT_FEDS.has(String(s.fed || "").toUpperCase()) && !s.hide);
+  for (const s of cards) {
+    if (s.img) continue;
+    const img = fightImage(s, fights?.posts || [], cards.filter((c) => c.date === s.date).length);
+    if (img) s.srcImg = img;
+  }
+  return eff;
+}
 /** Pages to write: a new show's, an edited show's again (the owner's change of name, time or picture), and a hidden
  *  or old show's away. Returns what changed on each show, for the caller to keep. */
 async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDeps): Promise<PageMark[]> {
@@ -923,10 +1019,14 @@ async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDep
   const create = shows.filter((s) => !s.hide && (!s.page || s.page === "gone") && now < s.end && s.start - now < HORIZON);
   const update = shows.filter((s) => !s.hide && s.page === "done" && ((s.rev || 0) !== (s.pageRev || 0) || (s.pageV || 1) !== PAGE_V) && now < s.end + ENDED_KEEP);
   const remove = shows.filter((s) => s.page === "done" && (now > s.end + ENDED_KEEP || s.hide));
-  if (!create.length && !update.length && !remove.length) return [];
+  // a page on the site whose show got its picture only later (a fight card's, from 1max's post): written again with it,
+  // tried again three hours after a picture that wouldn't download
+  const late = shows.filter((s) => !s.hide && s.page === "done" && !s.img && s.srcImg && now < s.end && !update.includes(s) && (!s.imgTry || now - s.imgTry > 3 * 3_600_000));
+  if (!create.length && !update.length && !remove.length && !late.length) return [];
   // a show's picture: the source's, kept on the site's own picture store (sources change domains, hotlinks break)
   const uploaded = new Map<string, string>();
-  for (const s of create) {
+  const tried: EffShow[] = [];
+  for (const s of create.concat(late)) {
     if (s.srcImg && !s.img && deps.uploadImage) {
       const r = await get(s.srcImg, 10000);
       const type = r?.headers.get("content-type") || "";
@@ -935,8 +1035,12 @@ async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDep
         const path = `content/images/live-${s.slug}.${ext}`;
         if (await deps.uploadImage(path, await r.arrayBuffer(), type).catch(() => false)) { s.img = "/" + path; uploaded.set(s.key, s.img); }
       }
+      if (!s.img) tried.push(s);
     }
   }
+  for (const s of late) if (s.img) update.push(s);
+  const failed: PageMark[] = late.filter((s) => !s.img).map((s) => ({ key: s.key, set: { imgTry: now } }));
+  if (!create.length && !update.length && !remove.length) return failed;
   const changes = [
     ...create.concat(update).map((s) => ({ path: `content/live/${s.slug}.md`, text: pageFile(s) })),
     ...remove.map((s) => ({ path: `content/live/${s.slug}.md`, remove: true })),
@@ -948,7 +1052,7 @@ async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDep
   // the picture uploaded for a new show is the show's own from now on
   for (const s of create.concat(update)) marks.push({ key: s.key, set: { page: "done", pageAt: now, pageRev: s.rev || 0, pageV: PAGE_V, ...(uploaded.has(s.key) ? { img: uploaded.get(s.key) } : {}) } });
   for (const s of remove) marks.push({ key: s.key, set: { page: "gone", pageAt: now } });
-  return marks;
+  return marks.concat(failed);
 }
 /** The page state of the owner's own shows, written onto the latest «manual» row (the panel may have saved meanwhile) */
 async function markManualPages(db: D1Database, marks: PageMark[], now: number) {
@@ -1045,7 +1149,7 @@ async function markAutoPages(db: D1Database, marks: PageMark[], now: number) {
 /** After the owner's change: the site's pages follow at once (a new show's page, a hidden one's gone, an edit rewritten) */
 async function syncPages(db: D1Database, now: number, deps: LiveDeps) {
   const st = await loadState(db);
-  const marks = await pages(applyManual(st.shows, st.manual), now, deps);
+  const marks = await pages(withFightImages(applyManual(st.shows, st.manual), st.fights), now, deps);
   await markAutoPages(db, marks.filter((m) => st.shows[m.key]), now);
   const own = marks.filter((m) => !st.shows[m.key]);
   if (own.length) await markManualPages(db, own, now);
