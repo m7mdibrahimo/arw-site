@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/mystery-teaser-airs-during-november-21-aaa-fox/": {
-    "matchedFile": "20261122053246-بث-مقطع-تشويقي-يحمل-عنوان-volume-up-في-عرض-aaa-on-fox.md",
-    "reason": "الخبر الجديد يغطي نفس المقطع التشويقي الذي بث في عرض AAA on FOX يوم 21 نوفمبر وتحدث عنه الخبر المنشور بنفس التفاصيل تماماً المتعلقة بجواكين وايلد وفريق LWO.",
-    "at": "2026-11-22T02:43:50.403Z"
-  },
   "https://www.ringsidenews.com/el-texano-jr-returns-aaa-new-ally-attack-tag-team-champions/": {
     "matchedFile": "20261122054325-ظهور-ديمونيو-إنفيرنا-لأول-مرة-في-عرض-aaa-on-fox.md",
     "reason": "الخبر الجديد يغطي نفس الحدث تماما (عودة إل تيكسانو جونيور وديمونيو إنفيرنا ومهاجمة أبطال الفرق في عرض AAA on FOX) وهو مكرر للخبر المنشور برقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261210005806-تحديد-نزال-بين-كودي-رودز-وبارون-كوربين-في-عرض-wwe-smackdown-يوم-11-ديسمبر.md",
     "reason": "الخبر الجديد يعلن عن عرض Wrestlepalooza، وهو نفس العرض المذكور في الخبر رقم [1] الذي أشار إلى أن عرض SmackDown يقام قبل يوم واحد من عرض WWE WrestlePalooza، مما يجعل الإعلان عن العرض نفسه تكراراً لمعلومة تم ذكرها بالفعل.",
     "at": "2026-12-11T16:21:11.455Z"
+  },
+  "https://www.ringsidenews.com/aew-drops-third-toni-storm-tape-she-takes-aim-wrestlers-who-rely-novelty-gimmicks-viral-videos/": {
+    "matchedFile": "20261211181321-أشرطة-توني-ستورم-الحلقة-الثالثة-بعنوان-تعلم-أصول-المصارعة.md",
+    "reason": "الخبر الجديد يعالج نفس الحدث المتعلق بإطلاق الجزء الثالث من أشرطة توني ستورم (Learning the Ropes) ونفس رابط اليوتيوب، وهو مجرد إعادة صياغة أو تغطية من مصدر آخر لنفس الإصدار.",
+    "at": "2026-12-11T16:51:54.343Z"
   }
 }
