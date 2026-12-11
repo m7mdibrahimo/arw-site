@@ -458,7 +458,7 @@ export function outerLink(u: string): string | null {
 //     the wrestling shows (owner 2026-12-11, «حط كل السيرفرات»); they answer «404» before the card is under way
 //   • boxing has no public schedule with times: not listed on its own (a wrong countdown is worse than none) — the owner
 //     adds a boxing card in the panel
-export interface FightEvent { id: string; lg: string; name: string; date: string; start: number; last: number; links?: RawLink[]; readAt?: number }
+export interface FightEvent { id: string; lg: string; name: string; date: string; start: number; last: number; links?: RawLink[]; readAt?: number; img?: string; imgAt?: number }
 export interface FightState { at?: number; ok?: number; err?: string; ev?: FightEvent[]; posts?: FightPost[] }
 /** A post of 1max that sends to realfight's page of a card («December 11th MMA Bxxing» → realfight.top/tyson-fury-vs-…):
  *  1max gives it the card's picture, the way it gives each wrestling show its own (owner 2026-12-11: «وليه مش واخد الصور
@@ -539,7 +539,7 @@ export function fightShows(evs: FightEvent[], prev: Record<string, Show>, now: n
     }
     out[key] = {
       key, slug: `${p.key}-${d}-${m}-${y}`, date: ev.date, fed: p.fed, prog: p.key, ar: p.ar, name: ev.name,
-      start: ev.start, how: "countdown", end: ev.last + FIGHT_TAIL, srcImg: null, img: old?.img || null, srcs: links.length ? ["realfight"] : [],
+      start: ev.start, how: "countdown", end: ev.last + FIGHT_TAIL, srcImg: ev.img || null, img: old?.img || null, srcs: links.length ? ["realfight"] : [],
       links, firstAt: old?.firstAt || now,
       ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}), ...(old.pageStart ? { pageStart: old.pageStart } : {}) } : {}),
       ...(old?.imgTry ? { imgTry: old.imgTry } : {}),
@@ -586,6 +586,51 @@ export function fightImage(card: { name: string; date: string; prog: string }, p
   const front = day.filter((p) => (path(p) === "/" || path(p) === "") && fits(p));
   return front.length === 1 && day.length === 1 && cardsThatDay === 1 ? front[0].img! : null;
 }
+/** The card's own poster on its organization's site, for a card 1max has no post for yet (owner 2026-12-11: «مش عايز
+ *  حاجة من غير صورة … كله بصورة»): UFC's «EVENT-ART» on ufc.com/event/<card> (seen: UFC 335 →
+ *  121226-ufc-335-oliveira-vs-lopes-EVENT-ART.jpg, 992×661), PFL's card picture beside its link on pflmma.com/events
+ *  (PFL Lyon → events/thumbnails/…jpg, 415×266, the poster with both fighters). Only that card's own; else nothing. */
+export function ufcEventPages(ev: Pick<FightEvent, "name" | "date">): string[] {
+  const num = (ev.name.match(/^UFC\s+(\d{2,4})\b/i) || [])[1];
+  if (num) return [`https://www.ufc.com/event/ufc-${num}`];
+  const m = ev.date.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!m) return [];
+  const mon = MONTHS[Number(m[2]) - 1];
+  return [`https://www.ufc.com/event/ufc-fight-night-${mon}-${m[3]}-${m[1]}`, `https://www.ufc.com/event/ufc-fight-night-${mon}-${Number(m[3])}-${m[1]}`];
+}
+export function ufcPoster(html: string, ev: Pick<FightEvent, "name" | "date">): string | null {
+  const [y, mo, d] = ev.date.split("-");
+  const tag = `${mo}${d}${y.slice(2)}-`;   // ufc.com names the art by the card's date: «121226-ufc-335-…-EVENT-ART.jpg»
+  const arts = [...html.replace(/&amp;/g, "&").matchAll(/https?:\/\/(?:www\.)?ufc\.com\/images\/styles\/background_image_md\/[^"'\s)]+EVENT-ART[^"'\s)]*/gi)].map((x) => x[0]);
+  const own = arts.find((u) => u.includes(`/${tag}`)) || null;
+  return own ? own.replace(/^https?:\/\/ufc\.com/, "https://www.ufc.com") : null;
+}
+export function pflPoster(html: string, ev: Pick<FightEvent, "name" | "date">): string | null {
+  const city = (ev.name.match(/^PFL\s+([^:]+?)\s*(?::|$)/i) || [])[1];
+  if (!city) return null;
+  const slug = `pfl-${city.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")}-${ev.date.slice(0, 4)}`;
+  let i = -1;
+  while ((i = html.indexOf(`/event/${slug}"`, i + 1)) >= 0) {
+    const before = html.slice(Math.max(0, i - 2500), i);
+    const pics = [...before.matchAll(/https?:\/\/pflmma-prod[^"'\s)]*\/events\/thumbnails\/[^"'\s)]+\.(?:jpe?g|png|webp)/gi)].map((x) => x[0]);
+    if (pics.length) return pics[pics.length - 1];
+  }
+  return null;
+}
+async function officialPoster(ev: FightEvent): Promise<string | null> {
+  if (ev.lg === "ufc") {
+    for (const page of ufcEventPages(ev)) {
+      const r = await get(page, 10000);
+      if (r && r.ok) { const u = ufcPoster(await r.text(), ev); if (u) return u; }
+    }
+    return null;
+  }
+  if (ev.lg === "pfl") {
+    const r = await get("https://pflmma.com/events", 10000);
+    return r && r.ok ? pflPoster(await r.text(), ev) : null;
+  }
+  return null;
+}
 /** The fight cards, read every half hour; a card that has started or is about to has 1max's fight page read every two
  *  minutes for the live links it carries */
 async function refreshFights(fs: FightState, now: number, maxHost: string, maxPosts: WpPost[] = []): Promise<FightState> {
@@ -600,6 +645,11 @@ async function refreshFights(fs: FightState, now: number, maxHost: string, maxPo
   });
   const ids = new Set(seen.map((p) => p.id));
   next.posts = seen.concat((fs.posts || []).filter((p) => !ids.has(p.id))).filter((p) => p.date >= minDay);
+  // each card's own poster from its organization, for the coming ten days (two a run, again three hours after a miss)
+  for (const e of (next.ev || []).filter((e) => !e.img && e.start - now < 10 * 86_400_000 && now < e.last + FIGHT_TAIL && (!e.imgAt || now - e.imgAt > 3 * 3_600_000)).slice(0, 2)) {
+    const img = await officialPoster(e).catch(() => null);
+    next.ev = next.ev!.map((x) => (x.id === e.id ? { ...x, imgAt: now, ...(img ? { img } : {}) } : x));
+  }
   // each post's picture address, asked once (again an hour later if 1max didn't answer)
   for (const p of next.posts.filter((p) => p.media && !p.img && (!p.imgAt || now - p.imgAt > 3_600_000)).slice(0, 3)) {
     p.imgAt = now;
@@ -754,11 +804,14 @@ export function applyManual(auto: Record<string, Show>, m: Manual | null | undef
   return out;
 }
 
+/** A show with no picture waits off the site (owner 2026-12-11: «مش عايز حاجة من غير صورة»), until this close to its start;
+ *  a show the owner added himself is out as he made it */
+export const NO_PIC_GRACE = 2 * 3_600_000;
 /** What /live/data says: the shows of the section with their servers, shown from the moment a source has them
  *  (owner 2026-11-25: «خلي الروابط تظهر عادي مش مخفية لحد ما يشتغل العرض») until the show ends */
 export function publicData(shows: Record<string, EffShow>, now: number, off = false, health: Health = {}, order: string[] = []) {
   const list = off ? [] : Object.values(shows)
-    .filter((s) => !s.hide && now < s.end + 6 * 3_600_000 && s.start - now < HORIZON)
+    .filter((s) => !s.hide && now < s.end + 6 * 3_600_000 && s.start - now < HORIZON && (!!s.img || !!s.manual || s.start - now < NO_PIC_GRACE))
     .sort((a, b) => (orderOf({ order }, a.key) || 1e9) - (orderOf({ order }, b.key) || 1e9) || a.start - b.start)
     .map((s) => {
       const st = statusOf(s, now);
@@ -1020,7 +1073,7 @@ export function withFightImages(eff: Record<string, EffShow>, fights: FightState
   for (const s of cards) {
     if (s.img) continue;
     const img = fightImage(s, fights?.posts || [], cards.filter((c) => c.date === s.date).length);
-    if (img) s.srcImg = img;
+    if (img) s.srcImg = img;   // realfight's own (1max's post) before the organization's poster
   }
   return eff;
 }
@@ -1029,7 +1082,7 @@ export function withFightImages(eff: Record<string, EffShow>, fights: FightState
 async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDeps): Promise<PageMark[]> {
   if (!deps.commit) return [];
   const shows = Object.values(shows0);
-  const create = shows.filter((s) => !s.hide && (!s.page || s.page === "gone") && now < s.end && s.start - now < HORIZON);
+  const create = shows.filter((s) => !s.hide && (!s.page || s.page === "gone") && now < s.end && s.start - now < HORIZON && (!!s.img || !!s.srcImg || !!s.manual || s.start - now < NO_PIC_GRACE));
   const update = shows.filter((s) => !s.hide && s.page === "done" && ((s.rev || 0) !== (s.pageRev || 0) || (s.pageV || 1) !== PAGE_V || (s.pageStart != null && s.pageStart !== s.start)) && now < s.end + ENDED_KEEP);
   const remove = shows.filter((s) => s.page === "done" && (now > s.end + ENDED_KEEP || s.hide));
   // a page on the site whose show got its picture only later (a fight card's, from 1max's post): written again with it,

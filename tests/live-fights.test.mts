@@ -131,11 +131,20 @@ test("a start written in the post's title wins: «6AM EarlyAir … 12/11/26» is
 test("the owner's order from the panel comes first on /live/data; the rest after it by time", async () => {
   const { publicData, orderOf } = await import("../worker/src/live.ts");
   const t0 = Date.parse("2026-12-11T12:00Z");
-  const mk = (key: string, h: number) => ({ key, slug: key, date: "2026-12-11", fed: "WWE", prog: "raw", ar: "رو", name: key, start: t0 + h * 3600e3, how: "text", end: t0 + (h + 3) * 3600e3, srcImg: null, img: null, srcs: [], links: [], firstAt: 0 });
+  const mk = (key: string, h: number) => ({ key, slug: key, date: "2026-12-11", fed: "WWE", prog: "raw", ar: "رو", name: key, start: t0 + h * 3600e3, how: "text", end: t0 + (h + 3) * 3600e3, srcImg: null, img: "/x.jpg", srcs: [], links: [], firstAt: 0 });
   const shows: any = { a: mk("a", 1), b: mk("b", 2), c: mk("c", 3) };
   assert.deepEqual(publicData(shows, t0).shows.map((s: any) => s.k), ["a", "b", "c"]);
   const d = publicData(shows, t0, false, {}, ["c", "a"]).shows;
   assert.deepEqual(d.map((s: any) => s.k), ["c", "a", "b"]);
   assert.deepEqual(d.map((s: any) => s.o || 0), [1, 2, 0]);
   assert.equal(orderOf({ order: ["x"] }, "y"), 0);
+});
+
+test("nothing goes out without its picture: a show waits off /live/data and gets no page until it has one, or two hours before it starts", async () => {
+  const { publicData, NO_PIC_GRACE } = await import("../worker/src/live.ts");
+  const t0 = Date.parse("2026-12-12T12:00Z");
+  const mk = (key: string, h: number, img: string | null, manual?: 1) => ({ key, slug: key, date: "2026-12-12", fed: "UFC", prog: "ufc-335", ar: "x", name: key, start: t0 + h * 3600e3, how: "countdown", end: t0 + (h + 7) * 3600e3, srcImg: null, img, srcs: [], links: [], firstAt: 0, ...(manual ? { manual } : {}) });
+  const shows: any = { a: mk("a", 10, null), b: mk("b", 10, "/b.jpg"), c: mk("c", 1, null), d: mk("d", 10, null, 1) };
+  assert.equal(NO_PIC_GRACE, 2 * 3600e3);
+  assert.deepEqual(publicData(shows, t0).shows.map((s: any) => s.k).sort(), ["b", "c", "d"]);
 });
