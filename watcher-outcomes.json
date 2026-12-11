@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/layla-got-backstage-heat-wwe-throwing-shoe-cm-punk": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T20:19:18.541Z"
+ },
  "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-weigh-in-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -93,11 +98,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T20:07:21.235Z"
- },
- "https://www.ringsidenews.com/layla-got-backstage-heat-wwe-throwing-shoe-cm-punk": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T19:57:00.407Z"
  },
  "https://www.ringsidenews.com/zelina-vega-dakota-kai-accuse-fan-predatory-behavior-comic-con-encounter": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
