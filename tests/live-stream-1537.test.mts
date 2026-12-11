@@ -146,7 +146,7 @@ test('the home page tells of the section; the live page links the full show once
   assert.match(stripJs, /im\.onload = im\.onerror/); assert.match(stripJs, /setItem\('arwLiveLast'/);
   // several shows: one at a time like a slider (owner 2026-11-25) — on now first, then the soonest; turns each few seconds,
   // stops under the mouse, a swipe turns it on the phone, a plain mark per show
-  assert.match(stripJs, /list = on\.concat\(soon, done\)/); assert.match(stripJs, /addEventListener\('animationend', function \(e\) \{ if \(e\.animationName === 'lvs-run' && list\.length > 1\) go\(idx \+ 1\); \}\)/);
+  assert.match(stripJs, /var up = on\.concat\(soon\)/); assert.match(stripJs, /list = up\.concat\(done\)\.slice\(0, 10\)/); assert.match(stripJs, /addEventListener\('animationend', function \(e\) \{ if \(e\.animationName === 'lvs-run' && list\.length > 1\) go\(idx \+ 1\); \}\)/);
   // dragged by the mouse or the finger like the spotlight (owner 2026-11-26, INCIDENTS #1545): pointer events, the
   // spotlight's direction, a vertical scroll left alone, a drag never opens the page; the whole picture shown (contain, 16:9)
   assert.match(stripJs, /box\.addEventListener\('pointerdown'/); assert.match(stripJs, /go\(idx \+ \(dx > 0 \? -1 : 1\)\)/);
@@ -370,5 +370,5 @@ test('NJPW (and any event outside the named programs): «عرض ان جيه بي
   // the named programs keep their own names and years
   const ss = L.identify('WWE Survivor Series WarGames 2026 Live 11/28/26')!;
   assert.equal(L.arabicTitle({ ar: ss.program.ar, name: ss.name, fed: 'WWE', ple: ss.program.ple, date: ss.date }), 'عرض سيرفايفر سيريس 2026');
-  assert.equal(L.PAGE_V, 5);
+  assert.equal(L.PAGE_V, 6);
 });

@@ -293,7 +293,7 @@ export interface PubLink { u: string; q: string; s: number; n: number; e?: 1; at
 export interface Show {
   key: string; slug: string; date: string; fed: string; prog: string; ar: string; name: string; ple?: boolean;
   start: number; how: string; end: number; img?: string | null; srcImg?: string | null; srcs: string[]; links: PubLink[];
-  firstAt: number; page?: "pending" | "done" | "gone"; pageAt?: number; pageRev?: number; pageV?: number; imgTry?: number;
+  firstAt: number; page?: "pending" | "done" | "gone"; pageAt?: number; pageRev?: number; pageV?: number; pageStart?: number; imgTry?: number;
 }
 export interface LiveState { sources: Record<string, SourceState>; posts: Record<string, PostState>; shows: Record<string, Show>; manual: Manual; health?: Health; fights?: FightState }
 /** Each server as the check found it (.github/workflows/live-check.yml opens it like a visitor, every ten minutes around
@@ -364,7 +364,7 @@ export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: 
       key, slug: slugOf(id), date: id.date, fed: id.program.fed, prog: id.program.key, ar: id.program.ar || "", name: id.name,
       ...(id.program.ple ? { ple: true } : {}),
       start, how, end, srcImg, img: old?.img || null, srcs,
-      links, firstAt: old?.firstAt || now, ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}) } : {}),
+      links, firstAt: old?.firstAt || now, ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}), ...(old.pageStart ? { pageStart: old.pageStart } : {}) } : {}),
       ...(old?.imgTry ? { imgTry: old.imgTry } : {}),
     };
   }
@@ -535,7 +535,7 @@ export function fightShows(evs: FightEvent[], prev: Record<string, Show>, now: n
       key, slug: `${p.key}-${d}-${m}-${y}`, date: ev.date, fed: p.fed, prog: p.key, ar: p.ar, name: ev.name,
       start: ev.start, how: "countdown", end: ev.last + FIGHT_TAIL, srcImg: null, img: old?.img || null, srcs: links.length ? ["realfight"] : [],
       links, firstAt: old?.firstAt || now,
-      ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}) } : {}),
+      ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}), ...(old.pageStart ? { pageStart: old.pageStart } : {}) } : {}),
       ...(old?.imgTry ? { imgTry: old.imgTry } : {}),
     };
   }
@@ -706,9 +706,13 @@ export interface ManualShow {
   hide?: 1; t?: string; start?: number; end?: number; img?: string; imgTry?: number; note?: string; vod?: string;
   add?: ManualLink[]; block?: string[];
   def?: { name: string; fed: string; prog: string; date: string; ar: string; ple?: 1 };
-  rev?: number; page?: Show["page"]; pageAt?: number; pageRev?: number; pageV?: number;
+  rev?: number; page?: Show["page"]; pageAt?: number; pageRev?: number; pageV?: number; pageStart?: number;
 }
-export interface Manual { shows: Record<string, ManualShow>; off?: 1 }
+/** order: the owner's own order of the section's shows, by key (panel «ترتيب البثوث», like «المثبت في الرئيسية»): those
+ *  first, in his order, on /live/ and on the home strip; every other show after them in the usual order */
+export interface Manual { shows: Record<string, ManualShow>; off?: 1; order?: string[] }
+/** A show's place in the owner's order, 1 first; 0 when he didn't place it */
+export function orderOf(m: Pick<Manual, "order"> | null | undefined, key: string): number { const i = (m?.order || []).indexOf(key); return i + 1; }
 export type EffShow = Show & { ownT?: 1; hide?: 1; note?: string; vod?: string; add?: ManualLink[]; block?: string[]; manual?: 1; rev?: number };
 
 /** The shows as the site shows them: the sources' merge with the owner's changes on top */
@@ -725,7 +729,7 @@ export function applyManual(auto: Record<string, Show>, m: Manual | null | undef
         ...(d.ple ? { ple: true } : {}), start: o.start, how: "manual", end: o.end || o.start + 3 * 3_600_000, img: o.img || null,
         // a boxing or MMA card the owner adds (the cards with no public schedule): realfight's channels, like its own page
         ...(FIGHT_FEDS.has(String(d.fed || "").toUpperCase()) ? { srcs: ["realfight"], links: fightChannelLinks(o.start - FIGHT_LINKS_BEFORE) } : { srcs: [], links: [] }),
-        firstAt: 0, manual: 1, ...(o.page ? { page: o.page, pageAt: o.pageAt, pageRev: o.pageRev, pageV: o.pageV } : {}),
+        firstAt: 0, manual: 1, ...(o.page ? { page: o.page, pageAt: o.pageAt, pageRev: o.pageRev, pageV: o.pageV, ...(o.pageStart ? { pageStart: o.pageStart } : {}) } : {}),
       } as EffShow;
     }
     if (!s) continue;
@@ -746,18 +750,19 @@ export function applyManual(auto: Record<string, Show>, m: Manual | null | undef
 
 /** What /live/data says: the shows of the section with their servers, shown from the moment a source has them
  *  (owner 2026-11-25: «خلي الروابط تظهر عادي مش مخفية لحد ما يشتغل العرض») until the show ends */
-export function publicData(shows: Record<string, EffShow>, now: number, off = false, health: Health = {}) {
+export function publicData(shows: Record<string, EffShow>, now: number, off = false, health: Health = {}, order: string[] = []) {
   const list = off ? [] : Object.values(shows)
     .filter((s) => !s.hide && now < s.end + 6 * 3_600_000 && s.start - now < HORIZON)
-    .sort((a, b) => a.start - b.start)
+    .sort((a, b) => (orderOf({ order }, a.key) || 1e9) - (orderOf({ order }, b.key) || 1e9) || a.start - b.start)
     .map((s) => {
       const st = statusOf(s, now);
+      const o = orderOf({ order }, s.key);
       const sv = st === "ended" ? [] : servers(s, health, now);
       const shown = sv.filter((v) => !v.d);
       return {
         k: s.slug, t: arabicTitle(s), en: englishName(s), ed: enDate(s.date), fed: s.fed, ple: s.ple ? 1 : 0, d: s.date, p: s.prog, start: s.start, end: s.end, how: s.how, st,
         img: s.img || null, srcs: new Set(shown.filter((v) => v.s).map((v) => v.s)).size + (shown.some((v) => v.m) ? 1 : 0), n: shown.length,
-        ...(s.note ? { note: s.note } : {}), ...(s.vod ? { vod: s.vod } : {}),
+        ...(s.note ? { note: s.note } : {}), ...(s.vod ? { vod: s.vod } : {}), ...(o ? { o } : {}),
         sv,
       };
     });
@@ -858,7 +863,7 @@ export async function loadState(db: D1Database): Promise<LiveState> {
   const rows = (await db.prepare("SELECT k, v FROM live_state").all<{ k: string; v: string }>()).results || [];
   const get = (k: string) => { const r = rows.find((x) => x.k === k); try { return r ? JSON.parse(r.v) : {}; } catch { return {}; } };
   const manual = get("manual");
-  return { sources: get("sources"), posts: get("posts"), shows: get("shows"), manual: { shows: manual.shows || {}, ...(manual.off ? { off: 1 as const } : {}) }, health: get("health"), fights: get("fights") };
+  return { sources: get("sources"), posts: get("posts"), shows: get("shows"), manual: { shows: manual.shows || {}, ...(manual.off ? { off: 1 as const } : {}), ...(Array.isArray(manual.order) && manual.order.length ? { order: manual.order.map(String) } : {}) }, health: get("health"), fights: get("fights") };
 }
 async function saveParts(db: D1Database, parts: [string, unknown][], now: number) {
   if (!parts.length) return;
@@ -998,9 +1003,10 @@ export function pageFile(s: Show): string {
 }
 /** The page file's format: a page written by an older one is written again (INCIDENTS #1537: the program's name without
  *  its date, for the page's title in the search results) */
-export const PAGE_V = 5;   // 5: an event outside the programs named in Arabic by its federation (owner 2026-11-27)
+export const PAGE_V = 6;   // 6: every page written once more with the start it shows, kept as pageStart (2026-12-11)
+// was 5:   // 5: an event outside the programs named in Arabic by its federation (owner 2026-11-27)
 // was 4:   // 4: the year in a monthly show's name, the date beside the English name (owner 2026-11-26)
-interface PageMark { key: string; set: Partial<Pick<Show, "page" | "pageAt" | "pageRev" | "pageV" | "img" | "imgTry">> }
+interface PageMark { key: string; set: Partial<Pick<Show, "page" | "pageAt" | "pageRev" | "pageV" | "pageStart" | "img" | "imgTry">> }
 /** Each fight card without a picture of its own gets 1max's for it, to be kept on the site's store with its page */
 export function withFightImages(eff: Record<string, EffShow>, fights: FightState | undefined): Record<string, EffShow> {
   const cards = Object.values(eff).filter((s) => FIGHT_FEDS.has(String(s.fed || "").toUpperCase()) && !s.hide);
@@ -1017,7 +1023,7 @@ async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDep
   if (!deps.commit) return [];
   const shows = Object.values(shows0);
   const create = shows.filter((s) => !s.hide && (!s.page || s.page === "gone") && now < s.end && s.start - now < HORIZON);
-  const update = shows.filter((s) => !s.hide && s.page === "done" && ((s.rev || 0) !== (s.pageRev || 0) || (s.pageV || 1) !== PAGE_V) && now < s.end + ENDED_KEEP);
+  const update = shows.filter((s) => !s.hide && s.page === "done" && ((s.rev || 0) !== (s.pageRev || 0) || (s.pageV || 1) !== PAGE_V || (s.pageStart != null && s.pageStart !== s.start)) && now < s.end + ENDED_KEEP);
   const remove = shows.filter((s) => s.page === "done" && (now > s.end + ENDED_KEEP || s.hide));
   // a page on the site whose show got its picture only later (a fight card's, from 1max's post): written again with it,
   // tried again three hours after a picture that wouldn't download
@@ -1050,7 +1056,7 @@ async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDep
   await deps.commit(changes, `${verb} بث مباشر “${names}” (لوحة التحكم — البث المباشر)`);
   const marks: PageMark[] = [];
   // the picture uploaded for a new show is the show's own from now on
-  for (const s of create.concat(update)) marks.push({ key: s.key, set: { page: "done", pageAt: now, pageRev: s.rev || 0, pageV: PAGE_V, ...(uploaded.has(s.key) ? { img: uploaded.get(s.key) } : {}) } });
+  for (const s of create.concat(update)) marks.push({ key: s.key, set: { page: "done", pageAt: now, pageRev: s.rev || 0, pageV: PAGE_V, pageStart: s.start, ...(uploaded.has(s.key) ? { img: uploaded.get(s.key) } : {}) } });
   for (const s of remove) marks.push({ key: s.key, set: { page: "gone", pageAt: now } });
   return marks.concat(failed);
 }
@@ -1084,7 +1090,7 @@ export async function liveDataResponse(env: LiveEnv, cors: Record<string, string
       const rows = (await env.ANALYTICS.prepare("SELECT k, v FROM live_state WHERE k IN ('shows', 'manual', 'health')").all<{ k: string; v: string }>()).results || [];
       for (const r of rows) { try { if (r.k === "shows") shows = JSON.parse(r.v); else if (r.k === "health") health = JSON.parse(r.v); else manual = JSON.parse(r.v); } catch {} }
     }
-    body = JSON.stringify(publicData(applyManual(shows, manual), now, !!manual.off, health));
+    body = JSON.stringify(publicData(applyManual(shows, manual), now, !!manual.off, health, Array.isArray(manual.order) ? manual.order : []));
     // 20 s at the edge: a crowd at the start of a show costs one database read per 20 s, and a new link shows within it
     await cache.put(key, new Response(body, { headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "public, max-age=20" } }));
   }
@@ -1179,10 +1185,10 @@ export function panelServers(s: EffShow, srcName: (i: number, s: EffShow) => str
 function adminView(st: LiveState, now: number) {
   const eff = applyManual(st.shows, st.manual);
   const list = Object.values(eff).filter((s) => now < s.end + ENDED_KEEP || st.manual.shows[s.key]?.def && now < s.end + ENDED_KEEP);
-  list.sort((a, b) => { const A = now >= a.end ? 1 : 0, B = now >= b.end ? 1 : 0; return A - B || (A ? b.start - a.start : a.start - b.start); });
+  list.sort((a, b) => { const A = now >= a.end ? 1 : 0, B = now >= b.end ? 1 : 0; return A - B || (!A && ((orderOf(st.manual, a.key) || 1e9) - (orderOf(st.manual, b.key) || 1e9))) || (A ? b.start - a.start : a.start - b.start); });
   const srcName = (i: number, s: EffShow) => s.srcs[i - 1] || "";
   return {
-    now, off: !!st.manual.off,
+    now, off: !!st.manual.off, order: st.manual.order || [],
     sources: SOURCES.map((d) => { const x = st.sources[d.id] || { id: d.id, host: d.host }; return { id: d.id, home: d.host, host: x.host, okAt: x.okAt || 0, fails: x.fails || 0, err: x.err || "", movedFrom: x.movedFrom || "", movedAt: x.movedAt || 0 }; })
       .concat([{ id: "realfight", home: "realfight.top", host: "realfight.top", okAt: st.fights?.ok || 0, fails: 0, err: st.fights?.err || "", movedFrom: "", movedAt: 0 }]),
     programs: PROGRAMS(),
@@ -1336,6 +1342,11 @@ export async function liveAdmin(env: LiveEnv, request: Request, deps: LiveDeps, 
       return r === "sent" || r === "already" ? { body: { success: true, posted: r, msg: msg[r], ...adminView(st, now) } } : fail(msg[r] || r);
     }
     case "off": case "on": { if (b.action === "off") m.off = 1; else delete m.off; break; }
+    case "order": {                     // the owner's order of the shows (panel «ترتيب البثوث»); an empty list: the usual order
+      const keys = Array.isArray(b.keys) ? [...new Set(b.keys.map((k: unknown) => String(k)).filter((k: string) => eff[k]))].slice(0, 60) as string[] : [];
+      if (keys.length) m.order = keys; else delete m.order;
+      break;
+    }
     case "host": {                      // a source moved and the bot didn't find it: its new domain by hand
       const src = SOURCES.find((s) => s.id === b.src); if (!src) return fail("المصدر مش معروف");
       const h = String(b.host || "").trim().toLowerCase().replace(/^https?:\/\//, "").replace(/\/.*$/, "").replace(/^www\./, "");

@@ -112,7 +112,10 @@
     on.sort(function (x, y) { return x.start - y.start; }); soon.sort(function (x, y) { return x.start - y.start; });
     done.sort(function (x, y) { return y.end - x.end; });
     var keep = show && show.k;
-    list = on.concat(soon, done).slice(0, 10);
+    // the owner's order from the panel («ترتيب البثوث», s.o) first; the rest live, then coming
+    var up = on.concat(soon), rank = function (s) { return s.o || 1e9; };
+    up = up.map(function (s, i) { return [s, i]; }).sort(function (x, y) { return rank(x[0]) - rank(y[0]) || x[1] - y[1]; }).map(function (x) { return x[0]; });
+    list = up.concat(done).slice(0, 10);
     idx = 0; for (var i = 0; i < list.length; i++) if (list[i].k === keep) idx = i;
     show = list[idx] || null;
     list.forEach(function (s) { if (s.img) new Image().src = String(s.img).replace(/['\\()]/g, ''); });

@@ -9,7 +9,7 @@ import { viewsOf } from './list.js';
 
 const SITE = 'https://arab-wrestling.com';
 const ST = { soon: ['قادم', 'tag-auto'], live: ['مباشر دلوقتي', 'tag-live'], ended: ['خلص', 'tag-off'] };
-const SRC = { '1max': '1max', wwre: 'watchwrestling.re', wwae: 'watchwrestling.ae', wwtv: 'watchwrestlingtv' };
+const SRC = { '1max': '1max', wwre: 'watchwrestling.re', wwae: 'watchwrestling.ae', wwtv: 'watchwrestlingtv', realfight: 'realfight' };
 const header = (title, text, actions = '') => html`<div class="page-title"><div><a href="#/" class="back">${icon('arrowRight')} الرئيسية</a><h1>${title}</h1><p class="muted">${text}</p></div>${actions ? html`<div class="page-actions">${actions}</div>` : ''}</div>`;
 const pad = (n) => String(n).padStart(2, '0');
 /** epoch → the value a datetime-local field takes (this device's own time) */
@@ -52,6 +52,7 @@ export async function renderLiveTool(page) {
           <button class="btn ${data.off ? 'btn-teal' : 'btn-ghost'}" id="lv-off">${data.off ? html`${icon('check')} رجّع القسم` : html`${icon('eyeOff')} اقفل القسم مؤقتًا`}</button>
           <button class="btn btn-primary" id="lv-new">${icon('plus')} ضيف عرض بإيدك</button>`)}
       ${data.off ? html`<div class="lv-a-warn">${icon('alert')} القسم مقفول دلوقتي: الزوار مش شايفين أي عرض. دوس «رجّع القسم» عشان يرجع.</div>` : ''}
+      ${orderPanel()}
       <section class="panel"><header class="panel-head"><h2>${icon('show')} العروض <span class="count-pill">${data.shows.length}</span></h2></header>
         <div class="rows">${data.shows.length ? data.shows.map(row) : html`<p class="empty-sm">مفيش عروض في القسم دلوقتي — أول ما أي مصدر ينزل عرض هيظهر هنا، أو ضيف واحد بإيدك.</p>`}</div></section>
       <section class="panel"><header class="panel-head"><h2>${icon('globe')} المصادر</h2></header>
@@ -60,6 +61,43 @@ export async function renderLiveTool(page) {
           <span class="row-actions"><button class="btn btn-sm" data-host="${s.id}">${icon('edit')} غيّر الدومين</button></span></div>`)}</div></section>
     </div>`);
     bind();
+  }
+
+  // the owner's order of the section (owner 2026-12-11: «اوبشن اني اقدر ارفع البثوث بالترتيب ال انا عايزه زي ما هي معمولة في
+  // المثبت»): the shows still to come or on now, moved up and down like the pinned list; saved, the site shows them in it
+  let order = null;   // the list being arranged, null until the owner moves one
+  const orderable = () => data.shows.filter(s => s.st !== 'ended' && !s.hide);
+  const arranged = () => {
+    if (order) return order.map(k => orderable().find(s => s.key === k)).filter(Boolean);
+    const own = data.order || [];
+    const rank = (s) => { const i = own.indexOf(s.key); return i < 0 ? 1e9 : i; };
+    return orderable().slice().sort((a, b) => rank(a) - rank(b) || a.start - b.start);
+  };
+  function orderPanel() {
+    const list = arranged();
+    if (list.length < 2) return '';
+    const custom = (data.order || []).length > 0;
+    return html`<section class="panel"><header class="panel-head"><h2>${icon('pin')} ترتيب البثوث على الموقع</h2>
+        <span class="row-actions">${custom ? html`<button class="btn btn-sm btn-ghost" id="ord-reset">رجّع الترتيب العادي</button>` : ''}
+          <button class="btn btn-sm btn-primary" id="ord-save" ${order ? '' : 'disabled'}>${icon('check')} احفظ الترتيب</button></span></header>
+      <p class="muted lv-a-ordnote">${custom ? 'الترتيب ده بتاعك: العروض بتظهر بيه في «بث مباشر» وفي شريط الرئيسية.' : 'دلوقتي بالترتيب العادي (المباشر الأول، وبعده الأقرب ميعادًا). حرّك أي عرض لفوق أو لتحت واحفظ.'}</p>
+      <div class="rows">${list.map((s, n) => html`<div class="row pin-row">
+        <span class="pin-rank">${num(n + 1)}</span>
+        <span class="row-main"><b>${s.t}</b><small>${(ST[s.st] || [''])[0]} · ${when(s.start)}</small></span>
+        <span class="row-actions">
+          <button class="icon-btn sm" data-ord-up="${n}" title="لفوق" ${n ? '' : 'disabled'}>▲</button>
+          <button class="icon-btn sm" data-ord-down="${n}" title="لتحت" ${n < list.length - 1 ? '' : 'disabled'}>▼</button></span>
+      </div>`)}</div></section>`;
+  }
+  function bindOrder() {
+    const keys = () => arranged().map(s => s.key);
+    const move = (n, d) => { const k = keys(); [k[n], k[n + d]] = [k[n + d], k[n]]; order = k; draw(); };
+    $('[data-ord-up]').forEach(b => b.onclick = () => move(+b.dataset.ordUp, -1));
+    $('[data-ord-down]').forEach(b => b.onclick = () => move(+b.dataset.ordDown, 1));
+    const save = $('#ord-save');
+    if (save) save.onclick = async (e) => { const k = order; if (await act({ action: 'order', keys: k }, e.currentTarget, 'الترتيب اتحفظ — بيظهر على الموقع خلال دقيقة')) { order = null; draw(); } };
+    const reset = $('#ord-reset');
+    if (reset) reset.onclick = async (e) => { if (await act({ action: 'order', keys: [] }, e.currentTarget, 'رجع الترتيب العادي')) { order = null; draw(); } };
   }
 
   function row(s) {
@@ -146,6 +184,7 @@ export async function renderLiveTool(page) {
   }
 
   function bind() {
+    bindOrder();
     $('#lv-off').onclick = async (e) => {
       if (!data.off && !(await dialog({ title: 'تقفل القسم؟', body: 'الزوار مش هيشوفوا أي عرض في «بث مباشر» لحد ما ترجّعه. الصفحات نفسها هتفضل موجودة.', confirm: 'اقفله', danger: true }))) return;
       act({ action: data.off ? 'on' : 'off' }, e.currentTarget, data.off ? 'القسم رجع' : 'القسم اتقفل');

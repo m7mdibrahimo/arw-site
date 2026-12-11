@@ -143,7 +143,12 @@
   }
   function listShows() {
     var shows = (data && data.shows || []).filter(function (s) { var st = status(s); return st !== 'ended' || vodOf(s); });
-    shows.sort(function (a, b) { var o = { live: 0, soon: 1, ended: 2 }; return o[status(a)] - o[status(b)] || a.start - b.start; });
+    // the owner's order from the panel («ترتيب البثوث», s.o) first among what's on or coming; then live, coming, ended
+    shows.sort(function (a, b) {
+      var o = { live: 0, soon: 1, ended: 2 }, A = status(a), B = status(b);
+      var ea = A === 'ended' ? 1 : 0, eb = B === 'ended' ? 1 : 0;
+      return ea - eb || (!ea && ((a.o || 1e9) - (b.o || 1e9))) || o[A] - o[B] || a.start - b.start;
+    });
     return shows;
   }
   function renderList() {

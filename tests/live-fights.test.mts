@@ -77,7 +77,7 @@ test("a card keeps its page, picture and first-seen time from one minute to the 
   const t1 = Date.parse("2026-12-12T10:00Z");
   const first = fightShows(evs, {}, t1);
   const k = "ufc-335-2026-12-12";
-  first[k].page = "done"; first[k].pageAt = t1; first[k].pageV = 5; first[k].img = "/content/images/live-ufc-335-12-12-2026.jpg";
+  first[k].page = "done"; first[k].pageAt = t1; first[k].pageV = 6; first[k].img = "/content/images/live-ufc-335-12-12-2026.jpg";
   const next = fightShows(evs, first, t1 + 60_000)[k];
   assert.equal(next.page, "done");
   assert.equal(next.img, "/content/images/live-ufc-335-12-12-2026.jpg");
@@ -126,4 +126,16 @@ test("a start written in the post's title wins: «6AM EarlyAir … 12/11/26» is
   assert.equal(titleStart("6PM ET EarlyStart – WWE Raw Live Adfree 11/23/26", "2026-11-23")?.at, Date.parse("2026-11-23T23:00Z"));
   assert.equal(titleStart("WWE Raw Live Adfree 12/7/26", "2026-12-07"), null);
   assert.equal(titleStart("WWE Survivor Series WarGames 2026 PPV Live 11/28/26", "2026-11-28"), null);
+});
+
+test("the owner's order from the panel comes first on /live/data; the rest after it by time", async () => {
+  const { publicData, orderOf } = await import("../worker/src/live.ts");
+  const t0 = Date.parse("2026-12-11T12:00Z");
+  const mk = (key: string, h: number) => ({ key, slug: key, date: "2026-12-11", fed: "WWE", prog: "raw", ar: "رو", name: key, start: t0 + h * 3600e3, how: "text", end: t0 + (h + 3) * 3600e3, srcImg: null, img: null, srcs: [], links: [], firstAt: 0 });
+  const shows: any = { a: mk("a", 1), b: mk("b", 2), c: mk("c", 3) };
+  assert.deepEqual(publicData(shows, t0).shows.map((s: any) => s.k), ["a", "b", "c"]);
+  const d = publicData(shows, t0, false, {}, ["c", "a"]).shows;
+  assert.deepEqual(d.map((s: any) => s.k), ["c", "a", "b"]);
+  assert.deepEqual(d.map((s: any) => s.o || 0), [1, 2, 0]);
+  assert.equal(orderOf({ order: ["x"] }, "y"), 0);
 });
