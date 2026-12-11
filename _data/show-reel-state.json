@@ -6429,15 +6429,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايفولف 02.12.2026 مترجم",
-    "lastAttempt": 1797005055469,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1797005939276,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261205022502-wwe-main-event-02-12-2026": {
     "publishedAt": 1796431229034,
@@ -6853,7 +6850,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ار او اتش اون اونر كلوب 10.12.2026 مترجم",
-    "lastAttempt": 1797005071173,
+    "lastAttempt": 1797005941812,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6870,9 +6867,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض تي ان ايه امباكت 10.12.2026 مترجم",
-    "lastAttempt": 1797005112412,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1797005942791,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
