@@ -6419,7 +6419,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261205022041-wwe-evolve-02-12-2026": {
     "publishedAt": 1796431150188,
@@ -6428,7 +6429,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايفولف 02.12.2026 مترجم",
-    "lastAttempt": 1796954262382,
+    "lastAttempt": 1796955166475,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
