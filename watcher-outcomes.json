@@ -1903,10 +1903,5 @@
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
   "retry": false,
   "at": "2026-12-05T14:37:07.721Z"
- },
- "https://www.fightful.com/wrestling/trick-williams-says-theres-been-a-lot-of-ups-not-many-downs-in-his-last-year-with-wwe": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-05T14:19:16.017Z"
  }
 }

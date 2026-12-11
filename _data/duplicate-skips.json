@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/the-rock-im-coming-to-houston-to-say-thank-you-and-i-love-you/": {
-    "matchedFile": "20261121203148-ذا-روك-يكشف-تفاصيل-عودته-المرتقبة-في-عرض-wwe-survivor-series.md",
-    "reason": "الخبر الجديد يعيد نفس تصريح وإعلان ذا روك عن توجهه إلى هيوستن لحضور Survivor Series وشكر الجماهير، والذي تم نشره بالفعل في الخبر رقم 0 بنفس التفاصيل.",
-    "at": "2026-11-21T17:44:11.941Z"
-  },
   "https://www.fightful.com/wrestling/jake-hager-retained-some-sight-in-the-eye-after-two-surgeries/": {
     "matchedFile": "20261121174703-جيك-هاجر-يعاني-من-تلف-دائم-في-الرؤية-بعد-إصابة-مروعة-في-power-slap.md",
     "reason": "الخبر الجديد يتناول نفس الواقعة الطبية وتفاصيل العمليات الجراحية التي خضع لها جيك هاجر، ولا يقدم تطوراً جديداً أو معلومة إضافية جوهرية تختلف عن الخبر المنشور مسبقاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261211143027-تفاصيل-شريك-سيث-رولينز-الغامض-في-عرض-wwe-wrestlepalooza.md",
     "reason": "الخبر الجديد يغطي نفس واقعة ظهور سي ام بانك كشريك لسيث رولينز ضد فريق ذا 946 في عرض سماك داون، وهو نفس الحدث الذي تناوله الخبر رقم 1.",
     "at": "2026-12-11T12:08:02.553Z"
+  },
+  "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown/": {
+    "matchedFile": "20261211143027-تفاصيل-شريك-سيث-رولينز-الغامض-في-عرض-wwe-wrestlepalooza.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث (الكشف عن سي إم بانك كشريك لسيث رولينز في عرض WrestlePalooza) الذي تم تغطيته بالفعل في الخبر رقم 0.",
+    "at": "2026-12-11T12:26:22.947Z"
   }
 }
