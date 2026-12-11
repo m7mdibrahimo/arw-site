@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2342990/tko-president-mark-shapiro-wwe-events-middle-east-ufc-zuffa-boxing": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T01:48:17.857Z"
+ },
+ "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T01:48:07.025Z"
+ },
  "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -143,16 +153,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T01:32:06.279Z"
- },
- "https://www.wrestlinginc.com/2342990/tko-president-mark-shapiro-wwe-events-middle-east-ufc-zuffa-boxing": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T01:28:02.445Z"
- },
- "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T01:27:35.615Z"
  },
  "https://www.ringsidenews.com/backstage-reaction-ethan-pages-rise-wwe": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
