@@ -6463,9 +6463,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ار او اتش اون اونر كلوب 03.12.2026 مترجم",
-    "lastAttempt": 1796439859431,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796991988416,
+    "errors": {
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6806,7 +6810,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 01.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796991145891,
+    "lastAttempt": 1796991992099,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6823,9 +6827,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض سماك داون 04.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796991183908,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1796991993073,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
