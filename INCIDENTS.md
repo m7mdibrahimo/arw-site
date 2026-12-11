@@ -12520,3 +12520,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 اللي حصل: «هوجيته» و«ليوضجا» و«Wrestleapalooza» و«يتصرف بتورط» (المصدر nefarious) و«ليؤكدا عن» وجملة مش واضحة في خبر The Onion وصلوا للموقع.
 السبب: Gemini بيبدّل حرف في الكلمة ومفيش تصحيح ثابت للكلمات دي.
 الإصلاح: الأخبار اتصلحت، واتضافت التصحيحات الثلاثة لـ editorial/corrections.json مع اختبار tests/corrections-1615.test.mts.
+
+## #1616 — 2026-12-11: «موهبة WWE NXT السابق» في خبر محمد عبد الفتاح
+اللي حصل: العنوان والخبر كتبوا «موهبة WWE NXT السابق» والصفة مذكر مع «موهبة» المؤنثة.
+السبب: Gemini بيترجم «former NXT talent» حرفيا ومفيش تصحيح ثابت للتركيبة دي.
+الإصلاح: الخبر اتصلح بنفس الرابط، واتضاف تصحيح regex في editorial/corrections.json بيحولها لـ«مصارع … السابق» مع اختبار tests/corrections-1616.test.mts.

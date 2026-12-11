@@ -1,6 +1,7 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+  {"wrong":"موهبة (?<x>(?:عرض )?[A-Za-z][A-Za-z0-9&.]*(?: [A-Za-z][A-Za-z0-9&.]*){0,3}) السابق","right":"مصارع $<x> السابق","regex":true,"note":"«موهبة» مؤنثة فـ«موهبة WWE NXT السابق» غلط: «مصارع WWE NXT السابق» (خبر محمد عبد الفتاح 2026-12-11، INCIDENTS #1616)"},
   {"wrong":"درعا قانونية","right":"درعا قانونيا","note":"«درع» مذكر: «درعا قانونيا» (خبر عقود WWE ووفاة برونسون ريد، INCIDENTS #1613)"},
   {"wrong":"درع قانونية","right":"درع قانوني","note":"«درع» مذكر (INCIDENTS #1613)"},
   {"wrong":"عقود الحجز","right":"عقود المصارعين","note":"booking contracts = عقود المصارعين، «عقود الحجز» ترجمة حرفية مش مفهومة (INCIDENTS #1613)"},
