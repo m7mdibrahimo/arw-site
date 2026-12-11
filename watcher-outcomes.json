@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mick-foley-defends-controversial-aew-barking-segment-divine-dominion": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T20:49:33.010Z"
+ },
  "https://www.fightful.com/wrestling/muhammad-hassan-recalls-getting-knocked-out-by-the-undertaker-in-wwe": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -93,11 +98,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T20:40:53.061Z"
- },
- "https://www.ringsidenews.com/mick-foley-defends-controversial-aew-barking-segment-divine-dominion": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-11T20:29:41.341Z"
  },
  "https://www.ringsidenews.com/layla-got-backstage-heat-wwe-throwing-shoe-cm-punk": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
