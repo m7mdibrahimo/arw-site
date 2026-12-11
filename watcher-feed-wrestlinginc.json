@@ -1,5 +1,15 @@
 [
   {
+    "id": 1490659566,
+    "link": "https://www.wrestlinginc.com/2343360/wwe-smackdown-spoiler-report-december-11-2026/",
+    "date": "Fri, 11 Dec 2026 15:33:12 +0000",
+    "date_gmt": "2026-12-11T15:33:12.000Z",
+    "title": {
+      "rendered": "Spoiler Report For WWE SmackDown: 12/11/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/spoiler-report-for-wwe-smackdown-12112026/l-intro-1797003063.jpg"
+  },
+  {
     "id": 2905933219,
     "link": "https://www.wrestlinginc.com/2343067/wwe-building-physical-hall-of-fame-new-performance-center-pc-orlando/",
     "date": "Fri, 11 Dec 2026 14:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE Smackdown Viewership & Ratings Report: 11/27/2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-viewership-ratings-report-11272026/l-intro-1796895137.jpg"
-  },
-  {
-    "id": 3398046344,
-    "link": "https://www.wrestlinginc.com/2341785/aew-mjf-will-ospreay-claims-retired-following-injury/",
-    "date": "Thu, 10 Dec 2026 15:00:00 +0000",
-    "date_gmt": "2026-12-10T15:00:00.000Z",
-    "title": {
-      "rendered": "MJF Claims He Has 'Retired' AEW's Will Ospreay Following Injury"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/mjf-claims-he-has-retired-aews-will-ospreay-following-injury/l-intro-1796889878.jpg"
   }
 ]
