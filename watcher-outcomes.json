@@ -1913,20 +1913,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-05T14:53:11.060Z"
- },
- "https://www.ringsidenews.com/bronson-reed-honored-memorial-australia-following-his-death": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T14:52:45.220Z"
- },
- "https://www.ringsidenews.com/luke-hawx-claims-he-drugged-stripped-naked-during-brutal-wrestling-locker-room-hazing": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T14:43:15.844Z"
- },
- "https://www.fightful.com/wrestling/watch-roh-final-battle-zero-hour-pre-show-12-4-26-san-antonio-tx": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
-  "retry": false,
-  "at": "2026-12-05T14:37:07.721Z"
  }
 }
