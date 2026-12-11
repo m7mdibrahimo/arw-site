@@ -6463,15 +6463,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ار او اتش اون اونر كلوب 03.12.2026 مترجم",
-    "lastAttempt": 1796991988416,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1796992858742,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261205023338-tna-impact-03-12-2026": {
     "publishedAt": 1796431989036,
@@ -6810,9 +6807,9 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 01.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796991992099,
+    "lastAttempt": 1796992903875,
     "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+      "instagram_story": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا."
     },
     "processing": [
       "instagram_story"
@@ -6827,7 +6824,7 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض سماك داون 04.12.2026 (تعليق عربي)",
-    "lastAttempt": 1796991993073,
+    "lastAttempt": 1796992905449,
     "errors": {
       "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
