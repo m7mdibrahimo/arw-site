@@ -1,6 +1,6 @@
 ---
 federation: WWE
-title: "مصادر WWE ترى أن تغيير موعد عرض WrestleMania يظهر الشركة بصورة الضعيف"
+title: "مصادر WWE ترى أن تغيير موعد عرض WrestleMania يظهر الشركة بصورة ضعيفة"
 date: 2026-12-11T20:28:10.000+03:00
 published_at: 2026-12-11T18:16:51.791Z
 source_id: 2224053589
@@ -17,6 +17,7 @@ tags:
   - WrestleMania
   - برايان ألفاريز
 image: /content/images/brd7iowxs95s8s6u.jpg
+permalink: "/news/مصادر-wwe-ترى-أن-تغيير-موعد-عرض-wrestlemania-يظهر-الشركة-بصورة-الضعيف/index.html"
 layout: post-layout.njk
 ---
 اكتسب موسم عرض WrestleMania في WWE طابعا أكثر إثارة عندما أعلن اتحاد AEW إقامة عرض Revolution في ملعب SoFi Stadium يوم 10 أبريل 2027. ورغم أن WWE لم تعلن بعد عن مواعيد عرض WrestleMania 43 في الرياض بحجة أن الأمر لم يكن أولوية، إلا أن التقارير تشير إلى أن الاتحاد تفاجأ بإعلان AEW.

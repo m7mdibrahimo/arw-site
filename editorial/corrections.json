@@ -1,6 +1,10 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+ {"wrong":"دون كافيس","right":"دون كاليس","note":"Don Callis يتكتب «دون كاليس» (خبر كوبلاند 2026-12-11، INCIDENTS #1623)"},
+ {"wrong":"كليروتر","right":"كليرووتر","note":"Clearwater = «كليرووتر» (خبر سكاي دايلي 2026-12-11، INCIDENTS #1623)"},
+ {"wrong":"بصورة الضعيف","right":"بصورة ضعيفة","note":"صفة معرفة بعد اسم نكرة: «بصورة ضعيفة» (خبر WrestleMania 2026-12-11، INCIDENTS #1623)"},
+ {"wrong":"بصورة القوي","right":"بصورة قوية","note":"صفة معرفة بعد اسم نكرة: «بصورة قوية» (INCIDENTS #1623)"},
  {"wrong":"لكن(?:ه|ها) تبين أن","right":"لكن تبين أن","regex":true,"note":"«لكنه تبين أن» جملة مكسورة: «لكن تبين أن» (خبر دانهاوزن 2026-12-11، INCIDENTS #1621)"},
   {"wrong":"أعلن (?<n>[^ ،.]+) دوره(?=[،.])","right":"جاء دور $<n>","regex":true,"note":"ترجمة حرفية لـ«it was his turn»: «جاء دور دانهاوزن» مش «أعلن دانهاوزن دوره» (INCIDENTS #1621)"},
   {"wrong":"طالت الشائعات طويلا","right":"انتشرت الشائعات منذ فترة طويلة","note":"«طالت ... طويلا» تكرار ركيك (خبر أشرطة توني ستورم، INCIDENTS #1621)"},
