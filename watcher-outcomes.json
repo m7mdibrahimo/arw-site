@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T00:55:02.258Z"
+ },
  "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -148,11 +153,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T00:17:55.252Z"
- },
- "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T00:17:51.195Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-spoilers-taped-on-12-9": {
   "reason": "مكرر مع خبر نزل قبل كده",
