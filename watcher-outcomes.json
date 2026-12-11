@@ -1,4 +1,99 @@
 {
+ "https://www.fightful.com/wrestling/etu-enough-aint-enough-5-year-celebration-results-12-6": {
+  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، المواجهة مكتوبة «نزال فردي» وسطر الفائز بالجمع («الفائزون») — النزال فرق، صحح طبيعة المواجهة من سطر المصدر",
+  "retry": true,
+  "at": "2026-12-11T14:31:47.694Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-world-tag-league-results-12-11-26-tournament-final-set": {
+  "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الخامسة: نزال فرق",
+  "retry": true,
+  "at": "2026-12-11T14:30:46.236Z"
+ },
+ "https://www.fightful.com/uncategorized/former-wwe-tag-team-champions-return-on-wwe-smackdown": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-11T14:30:22.476Z"
+ },
+ "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T14:30:07.410Z"
+ },
+ "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T14:30:07.247Z"
+ },
+ "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T14:29:36.108Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T14:28:43.432Z"
+ },
+ "https://www.fightful.com/wrestling/steve-maclin-making-roh-in-ring-debut-on-12-17-honorclub-show": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T14:28:43.292Z"
+ },
+ "https://www.fightful.com/wrestling/roh-tv-results-12-10-ten-man-tag-headlines": {
+  "reason": "المراجعة رفضته: جملة افتتاحية من غير فعل («عرض اتحاد X أحدث عرض من…») — ابدأ بفعل: «قدم اتحاد X أحدث حلقة من…» (INCIDENTS #783)، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Serpentico، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، اسم مصارع في العنوان أو المتن غير موجود في المصدر: John Cena",
+  "retry": true,
+  "at": "2026-12-11T14:27:59.560Z"
+ },
+ "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-betting-odds-courtesy-of-mybookie": {
+  "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
+  "retry": false,
+  "at": "2026-12-11T14:26:58.249Z"
+ },
+ "https://www.fightful.com/wrestling/kiana-james-making-aaa-in-ring-debut-on-12-12": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T14:26:31.038Z"
+ },
+ "https://www.fightful.com/wrestling/johnny-gargano-the-miz-reflect-on-their-memories-with-jermaine-haley-bronson-reed": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T14:24:46.240Z"
+ },
+ "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-11T14:23:52.126Z"
+ },
+ "https://www.fightful.com/wrestling/trey-miguel-re-signs-with-tna-wrestling-2": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T14:20:58.045Z"
+ },
+ "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective": {
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-11T14:19:53.712Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-to-air-on-espn-unlimited-and-disney-on-december-16": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T14:19:01.931Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-lululemon-have-been-in-discussions-about-a-potential-licensing-deal": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T14:19:01.746Z"
+ },
+ "https://www.fightful.com/wrestling/kelani-jordan-is-expected-to-land-on-wwe-monday-night-raw-in-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T14:18:14.439Z"
+ },
+ "https://www.fightful.com/wrestling/idea-discussed-internally-at-wwe-to-move-up-announcement-for-summerslam-2027-details": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-11T14:18:14.262Z"
+ },
  "https://www.wrestlinginc.com/2343062/aew-dynamite-collision-viewership-ratings-december-2-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-02)",
   "retry": false,
@@ -9,95 +104,10 @@
   "retry": true,
   "at": "2026-12-11T13:55:47.199Z"
  },
- "https://www.fightful.com/uncategorized/former-wwe-tag-team-champions-return-on-wwe-smackdown": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T13:53:18.056Z"
- },
- "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T13:52:35.595Z"
- },
- "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T13:52:35.433Z"
- },
- "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T13:52:05.458Z"
- },
  "https://www.ringsidenews.com/chelsea-green-arrested-high-school-i-hope-you-die-note-dentist": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T13:51:08.139Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-11": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T13:48:57.431Z"
- },
- "https://www.fightful.com/wrestling/steve-maclin-making-roh-in-ring-debut-on-12-17-honorclub-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T13:48:57.290Z"
- },
- "https://www.fightful.com/wrestling/roh-tv-results-12-10-ten-man-tag-headlines": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Serpentico، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فرق، المواجهة الرابعة: نزال فردي، المواجهة الخامسة: نزال فردي، المواجهة السادسة: نزال فردي، الحدث الرئيسي (Main Event): نزال فرق عشاري — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-11T13:48:38.569Z"
- },
- "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-betting-odds-courtesy-of-mybookie": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T13:48:12.949Z"
- },
- "https://www.fightful.com/wrestling/kiana-james-making-aaa-in-ring-debut-on-12-12": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T13:46:43.823Z"
- },
- "https://www.fightful.com/wrestling/johnny-gargano-the-miz-reflect-on-their-memories-with-jermaine-haley-bronson-reed": {
-  "reason": "المراجعة رفضته: فعل مثنى («يتذكران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-11T13:46:14.208Z"
- },
- "https://www.fightful.com/wrestling/gcw-releases-schedule-for-the-collective-2027": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
-  "retry": true,
-  "at": "2026-12-11T13:44:43.162Z"
- },
- "https://www.fightful.com/wrestling/trey-miguel-re-signs-with-tna-wrestling-2": {
-  "reason": "المراجعة رفضته: صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)",
-  "retry": true,
-  "at": "2026-12-11T13:43:53.776Z"
- },
- "https://www.fightful.com/wrestling/iconic-clusterfuck-and-pwj-added-to-gcw-the-collective": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T13:42:53.046Z"
- },
- "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-to-air-on-espn-unlimited-and-disney-on-december-16": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T13:41:38.355Z"
- },
- "https://www.fightful.com/wrestling/wwe-lululemon-have-been-in-discussions-about-a-potential-licensing-deal": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
-  "retry": true,
-  "at": "2026-12-11T13:41:38.181Z"
- },
- "https://www.fightful.com/wrestling/kelani-jordan-is-expected-to-land-on-wwe-monday-night-raw-in-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T13:40:40.858Z"
- },
- "https://www.fightful.com/wrestling/idea-discussed-internally-at-wwe-to-move-up-announcement-for-summerslam-2027-details": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T13:40:40.691Z"
  },
  "https://www.ringsidenews.com/nikki-bella-told-nearly-82-year-old-man-try-dating-men-he-complained-about-divorce": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -1988,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T15:35:10.837Z"
- },
- "https://www.ringsidenews.com/rob-van-dam-accidentally-got-entire-ecw-show-evacuated-while-trying-smoke-weed": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T15:09:30.980Z"
  }
 }
