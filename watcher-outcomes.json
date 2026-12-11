@@ -1,8 +1,13 @@
 {
+ "https://www.ringsidenews.com/izzi-dame-reacts-mason-rook-shooting-his-shot-her": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T12:06:31.069Z"
+ },
  "https://www.ringsidenews.com/spoiler-wwe-stars-return-five-month-absence-during-december-11-smackdown": {
-  "reason": "المراجعة رفضته: فعل مثنى («ينتظران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، مدة زمنية في المتن غير مطابقة للمصدر: منذ شهر",
+  "reason": "المراجعة رفضته: فعل مثنى («ينتظران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، مدة زمنية في المتن غير مطابقة للمصدر: منذ شهر، منذ شهر",
   "retry": true,
-  "at": "2026-12-11T12:00:36.436Z"
+  "at": "2026-12-11T12:05:27.319Z"
  },
  "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",

@@ -1,5 +1,25 @@
 [
   {
+    "id": 802281053,
+    "link": "https://www.ringsidenews.com/wwe-smackdown-spoiler-results-december-11-2026/",
+    "date": "Fri, 11 Dec 2026 12:04:40 +0000",
+    "date_gmt": "2026-12-11T12:04:40.000Z",
+    "title": {
+      "rendered": "WWE SmackDown Spoiler Results for December 11, 2026"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/spoiler-wwe-stars-return-after-five-month-absence-during-december-11-smackdown-16.jpg?x78300"
+  },
+  {
+    "id": 802280997,
+    "link": "https://www.ringsidenews.com/izzi-dame-reacts-mason-rook-shooting-his-shot-her/",
+    "date": "Fri, 11 Dec 2026 12:02:49 +0000",
+    "date_gmt": "2026-12-11T12:02:49.000Z",
+    "title": {
+      "rendered": "Izzi Dame Reacts to Mason Rook Shooting His Shot at Her"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/izzi-dame-reacts-to-mason-rook-shooting-his-shot-at-her-04.jpg?x78300"
+  },
+  {
     "id": 802281043,
     "link": "https://www.ringsidenews.com/spoiler-wwe-stars-return-five-month-absence-during-december-11-smackdown/",
     "date": "Fri, 11 Dec 2026 11:36:56 +0000",
@@ -128,25 +148,5 @@
       "rendered": "MJF’s Sister Breaks Silence After AEW Dynamite Appearance"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/mjfs-sister-breaks-silence-after-aew-dynamite-appearance-02.jpg?x78300"
-  },
-  {
-    "id": 802280909,
-    "link": "https://www.ringsidenews.com/wwe-sees-big-potential-brad-baylor-ricky-smokes/",
-    "date": "Thu, 10 Dec 2026 18:53:33 +0000",
-    "date_gmt": "2026-12-10T18:53:33.000Z",
-    "title": {
-      "rendered": "WWE Sees Big Potential in Brad Baylor and Ricky Smokes"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-sees-big-potential-in-brad-baylor-and-ricky-smokes-13.jpg?x78300"
-  },
-  {
-    "id": 802280895,
-    "link": "https://www.ringsidenews.com/internal-reaction-los-perros-del-mals-current-run-across-aaa-wwe-nxt/",
-    "date": "Thu, 10 Dec 2026 18:20:38 +0000",
-    "date_gmt": "2026-12-10T18:20:38.000Z",
-    "title": {
-      "rendered": "Internal Reaction to Los Perros del Mal’s Current Run Across AAA and WWE NXT"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/internal-reaction-to-los-perros-del-mals-current-run-across-aaa-and-wwe-nxt-43.jpg?x78300"
   }
 ]
