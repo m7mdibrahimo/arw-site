@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2343772/njpw-wrestle-kingdom-21-will-ospreay-kyle-fletcher-possible-replacement-backstage-report": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T18:56:50.516Z"
+ },
+ "https://www.wrestlinginc.com/2343659/tna-announces-re-signed-two-current-stars-trey-miguel-bear-bronson": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T18:56:15.049Z"
+ },
  "https://www.ringsidenews.com/chantel-monroe-no-regrets-about-bullying-thea-hail-alopecia-battle": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -9,16 +19,6 @@
   "retry": true,
   "at": "2026-12-11T18:47:12.685Z"
  },
- "https://www.ringsidenews.com/hulk-hogans-widow-charged-underage-drinking-party-tied-sexual-assault-lawsuit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:40:57.073Z"
- },
- "https://www.wrestlinginc.com/2343659/tna-announces-re-signed-two-current-stars-trey-miguel-bear-bronson": {
-  "reason": "المراجعة رفضته: صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة",
-  "retry": true,
-  "at": "2026-12-11T18:36:10.651Z"
- },
  "https://www.fightful.com/wrestling/mason-rook-talks-missing-the-john-cena-classic-says-hes-focused-on-nxt-tlc": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Championship",
   "retry": true,
@@ -28,6 +28,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T18:42:55.696Z"
+ },
+ "https://www.ringsidenews.com/hulk-hogans-widow-charged-underage-drinking-party-tied-sexual-assault-lawsuit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T18:40:57.073Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-admits-aew-njpw-relationship-wasnt-50-50-thinks-things-have-changed": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
