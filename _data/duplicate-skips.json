@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-two-recap/": {
-    "matchedFile": "20261122033100-نتائج-عرض-aew-collision-21-نوفمبر-2026-أبرز-اللحظات-والمواجهات-الكبرى.md",
-    "reason": "الخبر الجديد يعرض نتائج نزالات بطولة AEW Continental Classic في عرض AEW Collision بتاريخ 21 نوفمبر، وهي نفس النتائج التي تم تغطيتها ونشرها بالفعل في تقرير نتائج العرض (الخبر رقم 1).",
-    "at": "2026-11-22T03:31:14.094Z"
-  },
   "https://www.wrestlinginc.com/2324005/aew-collision-november-21-2026-results/": {
     "matchedFile": "20261122033100-نتائج-عرض-aew-collision-21-نوفمبر-2026-أبرز-اللحظات-والمواجهات-الكبرى.md",
     "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261211144610-wwe-تكرم-جيرمين-هالي-برونسون-ريد-في-بداية-عرض-wwe-smackdown.md",
     "reason": "الخبر الجديد يتطابق مع الخبر [1] في تغطية نفس الحدث الخاص بتكريم برونسون ريد في عرض SmackDown وWrestlePalooza ونفس تفاصيل دقيقة الصمت وقرع الجرس.",
     "at": "2026-12-11T19:40:18.170Z"
+  },
+  "https://www.fightful.com/wrestling/former-nxt-wrestler-mohamed-abdelfattah-facing-vehicular-homicide-charge/": {
+    "matchedFile": "20261211152614-اعتقال-موهبة-wwe-nxt-السابق-محمد-عبد-الفتاح-بتهمة-القتل-بالسيارة.md",
+    "reason": "الخبر الجديد يتناول نفس واقعة الحادث والاعتقال التي غطاها الخبر المنشور بالفعل، ولا يقدم تطوراً جديداً أو تفاصيل إضافية جوهرية تغير من طبيعة الخبر.",
+    "at": "2026-12-11T23:57:01.345Z"
   }
 }
