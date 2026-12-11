@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-wrestlepalooza-2026-preview-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T22:26:41.065Z"
+ },
  "https://www.fightful.com/wrestling/jordynne-grace-and-ivy-nile-competing-in-npc-national-championships": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T20:50:00.909Z"
- },
- "https://www.wrestlinginc.com/2337133/roh-final-battle-2026-steve-maclin-tna-dalton-castle-outrunners": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-05T20:35:38.016Z"
  }
 }
