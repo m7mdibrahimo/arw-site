@@ -6443,15 +6443,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض مين ايفنت 02.12.2026 مترجم",
-    "lastAttempt": 1797006806627,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1797007617514,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261205022952-roh-on-honorclub-03-12-2026": {
     "publishedAt": 1796431263890,
@@ -6860,15 +6857,15 @@
     "publishedAt": 1797005099205,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض تي ان ايه امباكت 10.12.2026 مترجم",
-    "lastAttempt": 1797006848747,
+    "lastAttempt": 1797007660970,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel"
+      "instagram_story"
     ],
     "reviewPlatforms": [],
     "needsReview": false
