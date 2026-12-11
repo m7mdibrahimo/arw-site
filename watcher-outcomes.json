@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/bear-bronson-re-signs-tna-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-11T15:43:46.872Z"
+ },
  "https://www.ringsidenews.com/spoiler-wwe-stars-return-five-month-absence-during-december-11-smackdown": {
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ شهر، منذ شهر",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-05T16:10:45.750Z"
- },
- "https://www.fightful.com/wrestling/adam-priest-captures-roh-world-tv-title-at-final-battle-after-lio-rush-charles-crowley-distract-action-andretti": {
-  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
-  "retry": false,
-  "at": "2026-12-05T15:36:13.810Z"
  }
 }
