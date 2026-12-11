@@ -765,3 +765,12 @@ test("a results intro naming a main event that isn't the last match is blocked (
   assert.ok(checkArticle("نتائج عرض AEW Dynamite", body("أقيم العرض أمس. وتصدر النزال الرئيسي مواجهة جمعت بين بانديدو وهانغمان آدم بيدج.")).some((i) => i.code === "intro_main_event_not_last"));
   assert.ok(!checkArticle("نتائج عرض AEW Dynamite", body("أقيم العرض أمس. واختتم العرض بالنزال الرئيسي بين كايل فليتشر وأندرادي إل إيدولو.")).some((i) => i.code === "intro_main_event_not_last"));
 });
+
+test("glued_result_names: a results line with the winner and loser glued together is blocked (INCIDENTS #1614)", () => {
+  const codes = (b: string) => checkArticle("نتائج عرض Bodyzoi Pressure", b).map((i) => i.code);
+  assert.ok(codes("**المواجهة الثانية: نزال فردي**\n\nهزمت ريو بولين.\n\n🏆 **الفائزة:** ريو").includes("glued_result_names"));
+  assert.ok(codes("هزم ليدز لويس داز بلاك.").includes("glued_result_names"));
+  for (const ok of ["فازت ريو على بولين.", "هزم باجانو خصمه ميردر كلاون.", "هزمت جوليا منافستها بليك مونرو.", "هزم غاريت بوردن نظيره كيران غراي.", "هزم فريق VCC كلا من سيان نونان وجاي."])
+    assert.ok(!codes(ok).includes("glued_result_names"), ok);
+  assert.ok(BLOCKING_QA_CODES.includes("glued_result_names"));
+});
