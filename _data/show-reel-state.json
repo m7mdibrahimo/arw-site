@@ -6489,7 +6489,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سماك داون 04.12.2026 مترجم",
-    "lastAttempt": 1797024228382,
+    "lastAttempt": 1797025125486,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6869,6 +6869,25 @@
     "lastAttempt": 1797008494383,
     "errors": {},
     "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261211232725-wwe-smackdown-11-12-2026": {
+    "publishedAt": 1797025150097,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سماك داون 11.12.2026 مترجم",
+    "lastAttempt": 1797025163857,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
