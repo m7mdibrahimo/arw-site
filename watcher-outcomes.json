@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T01:53:41.971Z"
+ },
  "https://www.wrestlinginc.com/2342990/tko-president-mark-shapiro-wwe-events-middle-east-ufc-zuffa-boxing": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -148,11 +153,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T01:50:09.332Z"
- },
- "https://www.ringsidenews.com/wwe-held-talks-lululemon-about-potential-apparel-partnership": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T01:32:06.279Z"
  },
  "https://www.ringsidenews.com/backstage-reaction-ethan-pages-rise-wwe": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
