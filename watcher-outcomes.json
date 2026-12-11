@@ -99,6 +99,11 @@
   "retry": true,
   "at": "2026-12-11T23:33:26.321Z"
  },
+ "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-11T23:30:13.244Z"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
