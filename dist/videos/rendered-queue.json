@@ -25749,7 +25749,7 @@
     "kind": "show",
     "slug": "20261205022952-roh-on-honorclub-03-12-2026",
     "image": "/content/images/5u1wb2yz7rbg0her.jpg",
-    "renderedAt": 1796989750093
+    "renderedAt": 1796990250230
   },
   {
     "videoUrl": "/videos/reel-20261205023338-tna-impact-03-12-2026.mp4",
@@ -25761,7 +25761,7 @@
     "kind": "show",
     "slug": "20261205023338-tna-impact-03-12-2026",
     "image": "/content/images/6orsunqe7dwvve78.jpg",
-    "renderedAt": 1796989850177
+    "renderedAt": 1796990328419
   },
   {
     "videoUrl": "/videos/reel-20261211134355-wwe-nxt-01-12-2026-تعليق-عربي.mp4",
@@ -25773,6 +25773,30 @@
     "kind": "show",
     "slug": "20261211134355-wwe-nxt-01-12-2026-تعليق-عربي",
     "image": "/content/images/4ew6pcd1wfyd5v8f.jpg",
-    "renderedAt": 1796989949877
+    "renderedAt": 1796990405270
+  },
+  {
+    "videoUrl": "/videos/reel-20261211134612-wwe-smackdown-04-12-2026-تعليق.mp4",
+    "filename": "reel-20261211134612-wwe-smackdown-04-12-2026-تعليق.mp4",
+    "title": "عرض سماك داون 04.12.2026 (تعليق عربي)",
+    "secondaryTitle": "WWE Smackdown 04.12.2026 (تعليق عربي)",
+    "description": "عرض سماك داون (تعليق عربي) بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261211134612-wwe-smackdown-04-12-2026-تعليق",
+    "kind": "show",
+    "slug": "20261211134612-wwe-smackdown-04-12-2026-تعليق",
+    "image": "/content/images/jcm4cuzhra0vkxfm.jpg",
+    "renderedAt": 1796990480776
+  },
+  {
+    "videoUrl": "/videos/reel-20261211134902-wwe-raw-07-12-2026-تعليق-عربي.mp4",
+    "filename": "reel-20261211134902-wwe-raw-07-12-2026-تعليق-عربي.mp4",
+    "title": "عرض الرو 07.12.2026 (تعليق عربي)",
+    "secondaryTitle": "WWE RAW 07.12.2026 (تعليق عربي)",
+    "description": "عرض الرو (تعليق عربي) بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261211134902-wwe-raw-07-12-2026-تعليق-عربي",
+    "kind": "show",
+    "slug": "20261211134902-wwe-raw-07-12-2026-تعليق-عربي",
+    "image": "/content/images/o1yr7g9lyrx6xaw5.jpg",
+    "renderedAt": 1796990559159
   }
 ]
