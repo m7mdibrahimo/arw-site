@@ -14163,6 +14163,7 @@
   {"wrong":"Wrestleapalooza","right":"WrestlePalooza","note":"اسم العرض WrestlePalooza من غير a زيادة — خبر تكريم برونسون ريد (INCIDENTS #1615)"},
   {"wrong":"جناي كاي","right":"جاناي كاي","note":"Janai Kai = «جاناي كاي» زي القاموس — نتائج ETU 6 ديسمبر كتبتها بشكلين"},
   {"wrong":"(?<p>[وبل]?)تايتتشي","right":"$<p>تايتشي","regex":true,"note":"Taichi = «تايتشي» زي القاموس من غير تاء زيادة — نتائج World Tag League 11 ديسمبر (INCIDENTS #1620)"},
-  {"wrong":"(?:أنت |انت )لست مفترض(?:ا|ة) أن","right":"ليس من المفترض أن","regex":true,"note":"ترجمة حرفية لـ you're not supposed to — العربي «ليس من المفترض أن» (INCIDENTS #1620)"}
+  {"wrong":"(?:أنت |انت )لست مفترض(?:ا|ة) أن","right":"ليس من المفترض أن","regex":true,"note":"ترجمة حرفية لـ you're not supposed to — العربي «ليس من المفترض أن» (INCIDENTS #1620)"},
+  {"wrong":"(?<p>[وبل]?)دوكينز","right":"$<p>داوكينز","regex":true,"note":"Angelo Dawkins = «أنجيلو داوكينز» زي القاموس — خبر عودة ذا ستريت بروفتس كتبه بشكلين (INCIDENTS #1622)"}
  ]
 }
