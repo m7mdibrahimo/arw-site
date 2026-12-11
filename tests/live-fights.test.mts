@@ -77,7 +77,7 @@ test("a card keeps its page, picture and first-seen time from one minute to the 
   const t1 = Date.parse("2026-12-12T10:00Z");
   const first = fightShows(evs, {}, t1);
   const k = "ufc-335-2026-12-12";
-  first[k].page = "done"; first[k].pageAt = t1; first[k].pageV = 6; first[k].img = "/content/images/live-ufc-335-12-12-2026.jpg";
+  first[k].page = "done"; first[k].pageAt = t1; first[k].pageV = 7; first[k].img = "/content/images/live-ufc-335-12-12-2026.jpg";
   const next = fightShows(evs, first, t1 + 60_000)[k];
   assert.equal(next.page, "done");
   assert.equal(next.img, "/content/images/live-ufc-335-12-12-2026.jpg");

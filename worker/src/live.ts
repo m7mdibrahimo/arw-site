@@ -132,7 +132,13 @@ export function identify(title: string): ShowId | null {
   const lead = new RegExp(`^\\s*(?:(?:${MONTHS.join("|")})\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+20\\d{2}|\\d{1,2}(?:st|nd|rd|th)?\\s+(?:${MONTHS.join("|")}),?\\s+20\\d{2}|\\d{1,2}/\\d{1,2}/\\d{2,4})\\s*[–—:|-]?\\s*`, "i");
   const body = t.replace(lead, "");
   const cut = body.search(new RegExp(`\\s[–-]\\s*\\d|\\b\\d{1,2}/\\d{1,2}/\\d{2,4}\\b|\\b\\d{1,2}(?:st|nd|rd|th)\\b|\\b(?:${MONTHS.join("|")})\\b${body === t ? "|\\b20\\d{2}\\b" : ""}`, "i"));
-  const name = (cut > 0 ? body.slice(0, cut) : body).replace(/\b(?:watch|live|online|full show|free|stream(?:ing)?)\b/gi, "").replace(/\s+/g, " ").trim() || t;
+  // the source's own words about its upload left out too (INCIDENTS 2026-12-11: «6AM EarlyAir WWE Smackdown Australia
+  // Adfree» under SmackDown's title): the hour (it is the show's start, read by titleStart), «EarlyAir»/«EarlyStart»,
+  // «Adfree», «Australia» (1max's early Australian airing of the same show)
+  const name = (cut > 0 ? body.slice(0, cut) : body)
+    .replace(/(?:^|\s)\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?(?:\s*(?:ET|EST|EDT|PT|PST|PDT|CT|GMT|UTC|UK|BST))?(?=\s|$)/gi, " ")
+    .replace(/\b(?:watch|live|online|full show|free|stream(?:ing)?|early\s*air|early\s*start|ad[\s-]*free|australia)\b/gi, "")
+    .replace(/^[\s–—|:-]+|[\s–—|:-]+$/g, "").replace(/\s+/g, " ").trim() || t;
   return { key: `${program.key}-${date}`, date, program, name };
 }
 
@@ -1003,7 +1009,8 @@ export function pageFile(s: Show): string {
 }
 /** The page file's format: a page written by an older one is written again (INCIDENTS #1537: the program's name without
  *  its date, for the page's title in the search results) */
-export const PAGE_V = 6;   // 6: every page written once more with the start it shows, kept as pageStart (2026-12-11)
+export const PAGE_V = 7;   // 7: the English line without the source's upload words («6AM EarlyAir … Adfree», 2026-12-11)
+// was 6:   // 6: every page written once more with the start it shows, kept as pageStart (2026-12-11)
 // was 5:   // 5: an event outside the programs named in Arabic by its federation (owner 2026-11-27)
 // was 4:   // 4: the year in a monthly show's name, the date beside the English name (owner 2026-11-26)
 interface PageMark { key: string; set: Partial<Pick<Show, "page" | "pageAt" | "pageRev" | "pageV" | "pageStart" | "img" | "imgTry">> }

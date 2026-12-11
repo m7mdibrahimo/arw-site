@@ -370,5 +370,5 @@ test('NJPW (and any event outside the named programs): «عرض ان جيه بي
   // the named programs keep their own names and years
   const ss = L.identify('WWE Survivor Series WarGames 2026 Live 11/28/26')!;
   assert.equal(L.arabicTitle({ ar: ss.program.ar, name: ss.name, fed: 'WWE', ple: ss.program.ple, date: ss.date }), 'عرض سيرفايفر سيريس 2026');
-  assert.equal(L.PAGE_V, 6);
+  assert.equal(L.PAGE_V, 7);
 });
