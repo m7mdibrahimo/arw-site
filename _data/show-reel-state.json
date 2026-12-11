@@ -6429,7 +6429,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايفولف 02.12.2026 مترجم",
-    "lastAttempt": 1796991102277,
+    "lastAttempt": 1797004122726,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6843,6 +6843,25 @@
     "lastAttempt": 1797001587173,
     "errors": {},
     "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261211172754-roh-on-honorclub-10-12-2026": {
+    "publishedAt": 1797004148110,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ار او اتش اون اونر كلوب 10.12.2026 مترجم",
+    "lastAttempt": 1797004208295,
+    "errors": {
+      "instagram_reel": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
