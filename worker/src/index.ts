@@ -1140,6 +1140,47 @@ async function hasBufferQuota(env: Env, safetyMargin: number = 5): Promise<boole
 let cachedPageToken: { token: string; at: number } | null = null;
 const PAGE_TOKEN_CACHE_MS = 60 * 60 * 1000;
 
+/** Taking spoiler posts back (owner 2026-12-12: three Wrestlepalooza results went out before the translation — «أيوه
+ *  امسحهم»). KV «social:takedown» holds {items:[{title, tg?}]}: each minute the worker deletes, for each title, the
+ *  Telegram message tg (its number on t.me/s/arab_wrestling — the Bot API can't list a channel), and the Facebook page
+ *  post and Instagram post among the last 50 whose text begins with that title; what it did goes to
+ *  «social:takedown:done» and the queue empties. Written by hand (wrangler kv), never by the site. */
+export async function runSocialTakedown(env: Env): Promise<void> {
+  const raw = await env.PUSH_KV?.get("social:takedown").catch(() => null);
+  if (!raw) return;
+  let q: any; try { q = JSON.parse(raw); } catch { return; }
+  const items: { title: string; tg?: number }[] = (Array.isArray(q?.items) ? q.items : []).filter((x: any) => x && typeof x.title === "string" && x.title.trim().length >= 12);
+  await env.PUSH_KV.delete("social:takedown").catch(() => {});
+  if (!items.length) return;
+  const norm = (t: unknown) => String(t || "").replace(/\s+/g, " ").trim();
+  const out: any[] = [];
+  const token = await getPageAccessToken(env).catch(() => "");
+  const fb: any[] = token ? await fetch(`https://graph.facebook.com/${GRAPH_API_VERSION}/${env.FACEBOOK_PAGE_ID}/posts?fields=id,message,created_time&limit=50&access_token=${encodeURIComponent(token)}`).then((r) => r.json()).then((j: any) => j?.data || []).catch(() => []) : [];
+  const ig: any[] = token ? await fetch(`https://graph.facebook.com/${GRAPH_API_VERSION}/${env.INSTAGRAM_BUSINESS_ACCOUNT_ID}/media?fields=id,caption,timestamp&limit=50&access_token=${encodeURIComponent(token)}`).then((r) => r.json()).then((j: any) => j?.data || []).catch(() => []) : [];
+  for (const it of items) {
+    const title = norm(it.title);
+    const row: any = { title };
+    if (Number.isInteger(it.tg) && it.tg! > 0) {
+      const r: any = await fetch(`https://api.telegram.org/bot${env.TELEGRAM_BOT_TOKEN}/deleteMessage`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, message_id: it.tg }) }).then((x) => x.json()).catch((e) => ({ ok: false, description: String(e) }));
+      row.telegram = r?.ok ? "deleted" : (r?.description || "failed");
+    }
+    const fp = fb.filter((p) => norm(p.message).startsWith(title));
+    row.facebook = [];
+    for (const p of fp) {
+      const r: any = await fetch(`https://graph.facebook.com/${GRAPH_API_VERSION}/${p.id}?access_token=${encodeURIComponent(token)}`, { method: "DELETE" }).then((x) => x.json()).catch((e) => ({ error: String(e) }));
+      row.facebook.push({ id: p.id, ok: !!r?.success, err: r?.error?.message || r?.error || undefined });
+    }
+    const ip = ig.filter((p) => norm(p.caption).startsWith(title));
+    row.instagram = [];
+    for (const p of ip) {
+      const r: any = await fetch(`https://graph.facebook.com/${GRAPH_API_VERSION}/${p.id}?access_token=${encodeURIComponent(token)}`, { method: "DELETE" }).then((x) => x.json()).catch((e) => ({ error: String(e) }));
+      row.instagram.push({ id: p.id, ok: !!r?.success, err: r?.error?.message || r?.error || undefined });
+    }
+    out.push(row);
+  }
+  await env.PUSH_KV.put("social:takedown:done", JSON.stringify({ at: Date.now(), fbSeen: fb.length, igSeen: ig.length, out }), { expirationTtl: 7 * 86_400 }).catch(() => {});
+}
+
 async function getPageAccessToken(env: Env): Promise<string> {
   if (!env.FACEBOOK_PAGE_ACCESS_TOKEN || !env.FACEBOOK_PAGE_ID) return env.FACEBOOK_PAGE_ACCESS_TOKEN;
   const now = Date.now();
@@ -4851,6 +4892,7 @@ export default {
       minute === 50 && new Date(_controller.scheduledTime).getUTCHours() === 1 ? pruneAnalytics(env) : Promise.resolve(),
       runNewsWatcherCron(env),
       runFeedWatchCron(env),
+      runSocialTakedown(env).catch((e: any) => console.log("[takedown]", e?.message || e)),
       runScheduleBackstopCron(env),
       // «النشر السريع»: the fast copies the live site now has go (worker/src/fast-lane.ts)
       fastLaneCleanup(env as any).catch((e: any) => console.log("[fast-lane]", e?.message || e)),
