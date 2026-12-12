@@ -163,6 +163,13 @@
   // count for the whole site, kept across its pages. Never from a form field, an ad (the box before the show included),
   // a close button, or a download link (that one goes through the waiting page, which has its own).
   var mem = null;
+  // a close button, ours or a network's in the page: «×», «Close», «إغلاق», «لاحقًا», or a button named or classed so
+  function closeLike(t) {
+    var b = t && t.closest && t.closest('button,a,[role="button"],[aria-label],[title],[class*="close" i],[class*="dismiss" i]');
+    if (!b) return false;
+    var words = [b.getAttribute('aria-label'), b.getAttribute('title'), (b.textContent || '').trim().slice(0, 30), String(b.className && b.className.baseVal != null ? b.className.baseVal : b.className || '')].join(' ');
+    return /(^|[^a-z])(close|dismiss|skip)([^a-z]|$)|إغلاق|اغلاق|أغلق|اقفل|لاحق|تخطي|[×✕✖]/i.test(words);
+  }
   function popNow(server) {
     var P = C.pop;
     if (!window.arwShowAds()) return false; // the membership began during this visit: no more pops, from this moment
@@ -187,16 +194,43 @@
   function pop() {
     var P = C.pop;
     if (!P) return;
-    document.addEventListener('click', function (e) {
+    window.addEventListener('click', function (e) {
       var t = e.target;
       // every click, any button, any corner (owner 2026-12-10: «في كل مكان وفي اي حتة في الموقع وفي اي خرم وعلي اي زرار
       // واي حاجة», asked twice, told that Chrome may count a pop on a close button as abusive and then block every pop
       // on the site — watch the pop's numbers at both networks; if they fall to near zero, put the close buttons back
-      // in this list). Left out only what opens its own tab or pop already: the ad frames, the box before a show, the
-      // waiting page's button, a download card, and the players (below)
-      if (t && t.closest && t.closest('.arw-ad,.arw-rail,.arw-pr,.arw-go,.dl-site-card,' + PLAYER)) return;
+      // in this list). The ad spots too, their labels and the networks' own boxes in the page (owner 2026-12-12: «لو ضغط
+      // علي اي حاجة في الاطارات او الاعلانات سواء علامة اكس او كلوز او اي حاجة تفتح صفحة منبثقة علطول»). Left out only
+      // what opens its own pop already: the box before a show or page, the waiting page's button, a download card, and
+      // the players (below). On the window, before anything in the page can stop the click.
+      if (t && t.closest && t.closest('.arw-pr,.arw-go,.dl-site-card,' + PLAYER)) return;
+      // never a close button, ours or a network's (owner 2026-12-12, later: «لو في اي حاجة ممكن جوجل بسببها يخلي موقعي
+      // يضيع من خانات البحث … شيلها»): an ad opening from «×» or «Close» is the «misleading» element Chrome's review
+      // names, and a site found doing it loses its pops and may be marked in Google — the close buttons of 12-10 are out
+      if (closeLike(t)) return;
       popNow(false);
     }, true);
+    // a click inside a player (owner 2026-12-12: «ده غير المشغلات نفسها يكون فيها صفحات منبثقة»): the player is another
+    // site's frame, so its clicks never reach the page, but the click takes the focus into that frame and the browser
+    // counts it for the page too (tried in Chrome: three clicks in a frame, three pops); so the pop opens then, and the
+    // focus comes back to the page so that the next click in the player counts again. Only the players: an ad frame's
+    // «×» or «Close» opening an ad is what Google calls misleading (owner: Google first). Nothing when the player's own
+    // ad already took the click's one tab (the browser then says the click is used up).
+    var sink = null;
+    window.addEventListener('blur', function () {
+      setTimeout(function () {
+        var f = document.activeElement;
+        if (!f || f.tagName !== 'IFRAME' || !(f.closest && f.closest('#videoEmbedBox,#lvScreen'))) return;
+        var ua = navigator.userActivation;
+        if (ua && !ua.isActive) return;
+        popNow(false);
+        setTimeout(function () {
+          if (document.activeElement !== f) return;
+          if (!sink) { sink = document.createElement('span'); sink.tabIndex = -1; sink.setAttribute('aria-hidden', 'true'); sink.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none'; document.body.appendChild(sink); }
+          try { sink.focus({ preventScroll: true }); } catch (x) {}
+        }, 300);
+      }, 0);
+    });
   }
 
   // the players (owner 2026-12-09: «حتي في المشغلات نفسها اعلانات بوب اب»): pressing play or a server opens the pop

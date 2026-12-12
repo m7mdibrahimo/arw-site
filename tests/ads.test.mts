@@ -264,3 +264,20 @@ test('the invitations to the membership: only for those who see ads, the price f
   const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
   assert.ok(sx.includes('إعلان · <a href="/premium/">أزل الإعلانات</a>'));
 });
+
+test('Google first: no pop from a close button, a 3 s gap, no ad box over the page, frame clicks only in players (owner 2026-12-12)', async () => {
+  const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
+  const src = sx.slice(sx.indexOf('  function closeLike('), sx.indexOf('  function popNow('));
+  const closeLike = new Function(src + 'return closeLike;')();
+  const el = (attrs: Record<string, string>, text = '', cls = '') => ({ closest: () => ({ getAttribute: (k: string) => attrs[k] ?? null, textContent: text, className: cls }) });
+  for (const [a, t, c] of [[{}, '×', ''], [{ 'aria-label': 'Close' }, '', ''], [{}, 'Close', ''], [{}, '', 'ad-close-btn'], [{ title: 'إغلاق' }, '', ''], [{}, 'Skip', '']] as const)
+    assert.equal(closeLike(el(a as any, t, c)), true, JSON.stringify([a, t, c]));
+  for (const [a, t, c] of [[{}, 'عرض الرو', 'card'], [{}, 'Continue', ''], [{}, 'أكمل', ''], [{ 'aria-label': 'بحث' }, '', 'search'], [{}, 'Closer look', 'closeup']] as const)
+    assert.equal(closeLike(el(a as any, t, c)), false, JSON.stringify([a, t, c]));
+  assert.equal(closeLike({ closest: () => null }), false);
+  assert.match(sx, /if \(closeLike\(t\)\) return;/);
+  assert.match(sx, /f\.closest\('#videoEmbedBox,#lvScreen'\)/, 'a click in a frame counts only inside a player');
+  const ads = (await import('../_data/ads.js')).default as any;
+  assert.equal(ads.pop.seconds, 3);
+  assert.equal(ads.pageGate, undefined, 'no ad box over a page as it opens (Google: intrusive interstitials)');
+});

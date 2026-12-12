@@ -57,20 +57,21 @@ module.exports = {
     // and Adsterra keeps every third pop plus all its banners, the social bar and the waiting page. Look again at both
     // dashboards in a few days: if Monetag's CPM falls under Adsterra's, turn back to one each.
     urls: ["https://uplcm.com/4/12458084", "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
-    every: 1, seconds: 0, // no wait at all: every click and every tap opens one, on any button, the close ones too
-    // (owner 2026-12-12: «الصفحة المنبثقة تفتح … اكتر من صفحة … عايز ارباح وارباح كتير باي شكل … زحمة وقرف في الموقع
-    // لدرجة الناس اجربها تشترك»). More than one tab on a single click is impossible: the browser lets one click open
-    // one tab, and any second window.open on it is blocked — so the most there can be is one on every click, now with no
-    // gap. (It was 3 s: owner 2026-12-10, «رجع الاعلانات المنثبقة تكون كل 3 ثواني … وعلي اي زرار».) Chrome may judge
-    // this abusive and block the site's pops altogether — if both networks' pop numbers fall to near zero, put a gap back.
+    every: 1, seconds: 3, // every click, never two within 3 s, and never from a close button (assets/sx.js closeLike).
+    // Google first (owner 2026-12-12: «لو في اي حاجة ممكن جوجل بسببها يخلي موقعي يضيع من خانات البحث … شيلها … وفي
+    // نفس الوقت عايز اكسب»): tabs one after another on quick taps, and a close button that opens an ad, are what
+    // Chrome's abusive-experience review names («misleading» elements), so the 3 s gap is back (it was 0 for an hour)
+    // and the close buttons are out. One tab per click is the browser's rule anyway (tried: eight asked, one opened).
   }, // every click again (owner 2026-12-09: «انا عايز ال يدخلي فلوس وخلاص» — the pop is ~90% of the money); 5 s only so a
      // double tap opens one. If visitors fall at the week review, go back to every: 2
   // the players (owner: «حتي في المشغلات نفسها اعلانات بوب اب»): a server opens the pop (above), and every play or
   // server shows an ad for `wait` seconds first (assets/sx.js)
   player: { wait: 5, preroll: true },
-  // an ad box before every page, «أكمل إلى الصفحة» after `wait` seconds opens one more pop (owner 2026-12-12: «عايز ارباح
-  // وارباح كتير باي شكل … زحمة وقرف … الناس تشترك»); assets/sx.js pageGate(). Remove the key to turn it off.
-  pageGate: { wait: 5 },
+  // (pageGate — an ad box over every page before it opens — ran for an hour on 2026-12-12 and went out the same day:
+  // Google lowers pages a full-screen box covers when a visitor arrives from search, on phones above all — the
+  // «intrusive interstitials» rule — and the owner put Google first: «لو في اي حاجة ممكن جوجل بسببها يخلي موقعي يضيع
+  // من خانات البحث … شيلها». assets/sx.js pageGate() stays, asleep without this key. The box before a show's server
+  // stays: it comes only on a press of play, not over the page as it opens.)
   // the social bar (owner: «في حاجة اسمها سوشيال بار فعلها»), in a frame pinned to the screen's corner (ads-frame/public/s.html)
   social: "8291ecddee8e87591bb64ca43b1dfd7a",
   // the side banners on a wide screen, beside the page in its empty margins: 160×600 when the screen is tall enough,
