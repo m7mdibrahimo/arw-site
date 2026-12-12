@@ -1,6 +1,9 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+ {"wrong":"باوربوند","right":"باوربومب","note":"powerbomb تتكتب «باوربومب» — المدقق كتبها «باوربوند» في خبر غونتر وفين بالور (INCIDENTS #1635)"},
+ {"wrong":"ضربة الطائر الطاعن","right":"حركة سلينغ بليد","note":"Slingblade اسم حركة يتكتب صوتيًا مش يتترجم حرفيًا (خبر غونتر وفين بالور، INCIDENTS #1635)"},
+ {"wrong":"ركلة سقطة طائرة","right":"ركلة شوتغن دروب كيك","note":"shotgun dropkick اسم حركة يتكتب صوتيًا (خبر غونتر وفين بالور، INCIDENTS #1635)"},
  {"wrong":"دي فون","right":"ديفون","note":"«ديفون دادلي» كلمة واحدة حتى بدون اسم العائلة: خبر أوبا فيمي كتب «ديفون» و«دي فون» في نفس النص (INCIDENTS #1632)"},
  {"wrong":"زوجة العائلة وعائلته","right":"زوجته وعائلته","note":"صياغة مكسورة في خبر اعتذار أوبا فيمي (INCIDENTS #1632)"},
  {"wrong":"(?<=الثنائي (?:قد )?)(?<v>غادر|سجل|فاز|خسر|انفصل|عاد|وقع|حقق|حصل|ظهر|شارك)وا","right":"$<v>","regex":true,"note":"«الثنائي» مفرد: «وكان الثنائي قد غادر» مش «غادروا» (خبر مانس وارنر 2026-12-12، INCIDENTS #1630)"},
