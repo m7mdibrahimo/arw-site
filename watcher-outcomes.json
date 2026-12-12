@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T07:06:40.040Z"
+ },
  "https://www.fightful.com/wrestling/psycho-clown-vs-el-carnicero-added-to-12-12-aaa-on-fox": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -143,11 +148,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T06:49:49.259Z"
- },
- "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T06:48:13.970Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-12-8-viewership-increases-back-over-600000-viewers": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
