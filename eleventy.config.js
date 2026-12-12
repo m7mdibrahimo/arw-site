@@ -1547,7 +1547,9 @@ module.exports = function(eleventyConfig) {
         // …and a section named with a «~» subtitle («عروض ان جيه بي دبليو باور ستراجيل ~ سوبر جونيور تاج ليج مترجمة») is named
         // in the head by its program alone, without the tilde (INCIDENTS #1163)
         // a program with Arabic commentary is searched «… بالتعليق العربي»: its head title says that (the H1 keeps «بتعليق عربي», INCIDENTS #1393)
-        const arHeadTitle = HEAD_LIB_TITLES[p.slug] || (/~/.test(arLibTitle) ? arLibTitle.replace(/\s*~[^]*?(?=\s+مترجمة$)/, "") : "") || (arabicCommentary && arLibTitle ? arLibTitle.replace(/ بتعليق عربي$/, " بالتعليق العربي") : "");
+        const arHeadTitle = HEAD_LIB_TITLES[p.slug] || (/~/.test(arLibTitle) ? arLibTitle.replace(/\s*~[^]*?(?=\s+مترجمة$)/, "") : "") || (arabicCommentary && arLibTitle ? arLibTitle.replace(/ بتعليق عربي$/, " بالتعليق العربي") : "")
+          // …and in the spelling people search («عروض سيرفايفر سيريس», not the headline's «سرفايفر», INCIDENTS #1633)
+          || (require("./lib/show-seo.cjs").searchSpelling(arLibTitle) !== arLibTitle ? require("./lib/show-seo.cjs").searchSpelling(arLibTitle) : "");
         // Other spellings people search with (INCIDENTS #275)
         const ALIASES = {
           "wwe-raw": ["دبليو دبليو إي راو", "دبليو دبليو اي رو", "رو", "الرو", "راو", "عرض رو", "الرو الاخير", "الرو مترجم", "WWE Raw", "WWE RAW مترجم", "Monday Night Raw", "raw مترجم", "wwe مترجم", "مصارعة حرة مترجم", "عرض الرو الاخير مترجم نتفلكس", "WWE RAW Netflix", "الرو نتفلكس", "عرض الرو الاخير مترجم عربي", "عرض الرو الاخير كامل ومترجم", "عرض الرو الأخير مترجم كامل", "عرض رو الاخير مترجم", "عرض رو مترجم", "عرض الرو مترجم"],
@@ -1938,6 +1940,7 @@ module.exports = function(eleventyConfig) {
   // «WWE Smackdown» (the studio's casing) → «WWE SmackDown» in the head's structured data (INCIDENTS #1187). Head only.
   eleventyConfig.addFilter("liveHeadName", (x) => require("./lib/show-seo.cjs").liveHeadName(x));
   eleventyConfig.addNunjucksGlobal("liveNameForms", (name, en, eventDate, arDay, federation) => require("./lib/show-seo.cjs").liveNameForms({ name, en, eventDate, arDay, federation }));
+  eleventyConfig.addFilter("seriesAltNames", (about) => require("./lib/show-seo.cjs").seriesAltNames(about && about.arName, about && about.aliases));
   eleventyConfig.addFilter("officialCase", (x) => require("./lib/show-seo.cjs").officialCase(x == null ? "" : x));
   eleventyConfig.addNunjucksGlobal("headTags", function(tags) {
     return require("./lib/show-seo.cjs").headTags(tags);

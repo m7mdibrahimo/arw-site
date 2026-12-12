@@ -1,6 +1,6 @@
 ---
 federation: WWE
-title: "العد التنازلي لعرض WWE WrestlePalooza: الليلة"
+title: "العد التنازلي لعرض WWE WrestlePalooza الليلة"
 date: 2026-12-12T12:30:00.000+03:00
 published_at: 2026-12-12T10:26:15.471Z
 source_id: 343475
@@ -19,6 +19,7 @@ tags:
   - عرض مصارعة
 image: /content/images/yhgb9ri8hntrc9o9.jpg
 layout: post-layout.njk
+permalink: "/news/العد-التنازلي-لعرض-wwe-wrestlepalooza-الليلة/index.html"
 ---
 استعدوا لأحدث الأخبار وتحليلات العداوات التي يقدمها نخبة من الخبراء، والمزيد من التغطية الحصرية قبل انطلاق عرض WWE WrestlePalooza في مدينة بيرث الأسترالية يوم 12 ديسمبر 2026.
 
