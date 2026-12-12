@@ -1,8 +1,8 @@
 {
- "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+ "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T04:29:48.294Z"
+  "at": "2026-12-12T04:34:01.513Z"
  },
  "https://www.fightful.com/wrestling/jordynne-grace-gets-her-ifbb-pro-card": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -48,6 +48,11 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T04:29:48.411Z"
+ },
+ "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T04:29:48.294Z"
  },
  "https://www.fightful.com/wrestling/buff-bagwell-says-people-believing-he-got-fired-from-wwe-over-a-bad-match-hurt-me-more-than-anything": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
