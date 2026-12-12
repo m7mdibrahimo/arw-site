@@ -9545,7 +9545,7 @@
    "note": "أسماء العروض بالإنجليزي (GEMINI.md §2)"
   },
   {
-   "wrong": "ال?رويال\\s+رامبل",
+   "wrong": "ال?رويال\\s+را?مبل",
    "right": "Royal Rumble",
    "regex": true,
    "note": "أسماء العروض بالإنجليزي (GEMINI.md §2)"
