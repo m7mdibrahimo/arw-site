@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T00:15:22.566Z"
+ },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-2026-preview-start-time-how-to-watch-location-12-11": {
   "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
   "retry": true,
@@ -113,11 +118,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T00:07:42.279Z"
- },
- "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T23:55:24.198Z"
  },
  "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
