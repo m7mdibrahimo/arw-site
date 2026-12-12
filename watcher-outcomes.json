@@ -99,31 +99,6 @@
   "retry": false,
   "at": "2026-12-12T11:49:37.528Z"
  },
- "https://www.fightful.com/wrestling/deonna-purrazzo-announced-for-bloodsport-reborn": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T11:49:05.892Z"
- },
- "https://www.fightful.com/wrestling/jordynne-grace-and-ivy-nile-competing-in-npc-national-championships": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T11:48:44.123Z"
- },
- "https://www.fightful.com/wrestling/buff-bagwell-gives-mobility-update-following-leg-amputation": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T11:47:46.155Z"
- },
- "https://www.fightful.com/wrestling/roman-reigns-john-cena-and-penta-cited-as-top-merchandise-performers-for-wwe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T11:46:44.294Z"
- },
- "https://www.fightful.com/wrestling/muhammad-hassan-says-he-had-a-great-experience-working-with-hulk-hogan": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-12T11:45:39.869Z"
- },
  "https://www.fightful.com/wrestling/muhammad-hassan-recalls-getting-knocked-out-by-the-undertaker-in-wwe": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1968,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-06T16:04:24.486Z"
- },
- "https://www.wrestlinginc.com/2337287/roh-final-battle-2026-mina-shirakawa-womens-television-championship": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T15:33:47.904Z"
  }
 }
