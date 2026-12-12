@@ -1,13 +1,13 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-tlc-results-highlights-key-moments-december-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T22:33:42.457Z"
+ },
  "https://www.wrestlinginc.com/2343065/wwe-jbl-roman-reigns-the-rock-time-passed-hall-fame": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T22:27:05.017Z"
- },
- "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
-  "retry": true,
-  "at": "2026-12-12T22:25:33.852Z"
  },
  "https://www.fightful.com/wrestling/glory-pro-wrestlepocalypse-results-and-stream-11-29": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -83,6 +83,11 @@
   "reason": "المراجعة رفضته: آخر مقطع في «التحليلي» اتكتب مرتين — الصح «التحلي»، المتن (307 حرف) أطول بكثير من المصدر (67 حرف) — حشو",
   "retry": true,
   "at": "2026-12-12T22:29:50.521Z"
+ },
+ "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "retry": true,
+  "at": "2026-12-12T22:25:33.852Z"
  },
  "https://www.fightful.com/wrestling/the-demon-finn-balor-slays-gunther-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T04:50:59.705Z"
- },
- "https://www.fightful.com/wrestling/mlw-fusion-results-12-5-opera-cup-winner-crowned": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T04:50:59.127Z"
  }
 }
