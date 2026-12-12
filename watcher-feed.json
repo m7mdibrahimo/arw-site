@@ -1,5 +1,25 @@
 [
   {
+    "id": 343574,
+    "link": "https://www.fightful.com/wrestling/aew-files-to-trademark-sickopalooza/",
+    "date": "2026-12-12T09:05:04",
+    "date_gmt": "2026-12-12T14:05:04",
+    "title": {
+      "rendered": "AEW Files To Trademark &#8216;Sickopalooza&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02120209/HYi32k8XEAArmXj.jpeg"
+  },
+  {
+    "id": 343571,
+    "link": "https://www.fightful.com/wrestling/blake-monroe-helps-tiffany-stratton-retain-wwe-womens-title-at-wwe-wrestlepalooza/",
+    "date": "2026-12-12T08:59:24",
+    "date_gmt": "2026-12-12T13:59:24",
+    "title": {
+      "rendered": "Blake Monroe Helps Tiffany Stratton Retain WWE Women&#8217;s Title At WWE Wrestlepalooza"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12085831/HZV_SyLXkAAF-Nh.jpeg"
+  },
+  {
     "id": 343564,
     "link": "https://www.fightful.com/wrestling/the-demon-finn-balor-slays-gunther-at-wwe-wrestlepalooza/",
     "date": "2026-12-12T08:34:54",
@@ -278,25 +298,5 @@
       "rendered": "Mance Warner And Steph De Lander Signed By AEW/ROH"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/02/04204232/mance-warner-steph-de-lander.jpg"
-  },
-  {
-    "id": 343455,
-    "link": "https://www.fightful.com/wrestling/buff-bagwell-says-hes-in-no-big-hurry-about-returning-to-the-ring-again/",
-    "date": "2026-12-11T17:39:10",
-    "date_gmt": "2026-12-11T22:39:10",
-    "title": {
-      "rendered": "Buff Bagwell Says He’s In ‘No Big Hurry’ About Returning To The Ring Again"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/07/27220341/buff-bagwell-2.jpg"
-  },
-  {
-    "id": 343456,
-    "link": "https://www.fightful.com/wrestling/deonna-purrazzo-announced-for-bloodsport-reborn/",
-    "date": "2026-12-11T17:35:16",
-    "date_gmt": "2026-12-11T22:35:16",
-    "title": {
-      "rendered": "Deonna Purrazzo Announced For Bloodsport Reborn"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/07/08022246/deonna_2_1.jpg"
   }
 ]
