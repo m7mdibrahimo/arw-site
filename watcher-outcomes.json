@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/andy-williams-memorial-wrestling-comedy-show-announced-march-2027-buffalo": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-12T19:12:46.201Z"
+ },
  "https://www.fightful.com/wrestling/adam-priest-knocks-wrestlers-that-complain-about-aew-roh-catering-get-fucked": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +123,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-12T18:59:24.436Z"
- },
- "https://www.ringsidenews.com/andy-williams-memorial-wrestling-comedy-show-announced-march-2027-buffalo": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-12T18:53:37.247Z"
  },
  "https://www.wrestlinginc.com/2342537/wwe-wrestlemania-43-jevon-evans-reveals-specific-goal-two-championships": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
