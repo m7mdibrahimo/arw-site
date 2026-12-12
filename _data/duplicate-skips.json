@@ -1,14 +1,4 @@
 {
-  "https://www.ringsidenews.com/charlotte-flair-exposes-what-really-happened-her-infamous-via-cash-wwe-promo/": {
-    "matchedFile": "20261122160000-شارلوت-فلير-تعلق-على-ميم-استخدام-الحقيبة-وتعتبر-الجملة-رائعة.md",
-    "reason": "الخبر الجديد يغطي نفس مقابلة بودكاست Ring the Belle وتصريحات شارلوت فلير حول ميم استخدام الحقيبة والقمصان الرسمية المذكورة في الخبر رقم 0",
-    "at": "2026-11-22T15:01:44.496Z"
-  },
-  "https://www.ringsidenews.com/charlotte-flair-names-three-wwe-stars-who-could-make-massive-royal-rumble-returns/": {
-    "matchedFile": "20261122163000-شارلوت-فلير-لا-أستطيع-تخيل-ردة-فعل-الجماهير-إذا-عادت-بيانكا-بيلير-أو-نايومي-في-عرض-royal-rumble-2027.md",
-    "reason": "الخبر الجديد يعيد سرد نفس التصريحات التي أدلت بها شارلوت فلير في بودكاست Ring the Belle بخصوص توقعاتها لعودة النجمات في عرض Royal Rumble، وهي نفس المعلومات الواردة في الخبر رقم 0.",
-    "at": "2026-11-22T15:05:07.247Z"
-  },
   "https://www.fightful.com/wrestling/charlotte-flair-says-alexa-bliss-episode-will-be-first-when-her-podcast-comes-out/": {
     "matchedFile": "20261122175349-شارلوت-فلير-تكشف-أن-أليكسا-بليس-ساعدتها-في-تجاوز-فترة-عصيبة-من-حياتها.md",
     "reason": "الخبر الجديد يكرر تفاصيل مقابلة شارلوت فلير في بودكاست Ring the Belle وإعلانها أن أليكسا بليس ستكون ضيفتها الأولى والدعم الذي قدمته لها، وهي نفس المعلومات المذكورة في الخبر رقم 0.",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261212004412-دليل-عرض-wwe-wrestlepalooza-2026-النزالات-المؤكدة-وموعد-الانطلاق-وكيفية-المشاهدة.md",
     "reason": "الخبر الجديد يمثل نفس بطاقة النزالات وتفاصيل عرض WWE WrestlePalooza 2026 المنشور بالفعل في الخبر رقم [0] دون إضافة أي نزالات أو تطورات جديدة.",
     "at": "2026-12-12T08:07:41.014Z"
+  },
+  "https://www.fightful.com/wrestling/mance-warner-and-steph-de-lander-signed-by-aew-roh/": {
+    "matchedFile": "20261212013329-تعاقد-مصارعين-اثنين-مع-aew-بعد-رحيلهم-عن-tna.md",
+    "reason": "الخبر الجديد يتناول نفس واقعة التوقيع الرسمية التي تم تغطيتها بالفعل في الخبر المنشور، ولا يقدم أي تطور جديد أو تفاصيل إضافية جوهرية.",
+    "at": "2026-12-12T08:33:17.426Z"
+  },
+  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-2026-preview-start-time-how-to-watch-location-12-11/": {
+    "matchedFile": "20261212004412-دليل-عرض-wwe-wrestlepalooza-2026-النزالات-المؤكدة-وموعد-الانطلاق-وكيفية-المشاهدة.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث (WWE Wrestlepalooza 2026) ويستعرض نفس قائمة النزالات وتفاصيل البث التي تم ذكرها بالفعل في الخبر المنشور.",
+    "at": "2026-12-12T08:33:18.401Z"
   }
 }
