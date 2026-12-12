@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T03:50:42.721Z"
+ },
  "https://www.fightful.com/wrestling/john-cena-cm-punk-is-one-of-the-best-i-got-to-sit-there-and-get-pipe-bombed-and-that-was-a-cool-feeling": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
   "at": "2026-12-06T08:47:05.921Z"
- },
- "https://www.wrestlinginc.com/2337022/aew-collision-december-5-2026-results": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-06T08:39:59.430Z"
  }
 }
