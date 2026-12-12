@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/trick-williams-says-whole-project-with-lil-yachty-is-on-the-way/": {
-    "matchedFile": "20261122102506-تريك-ويليامز-يكشف-عن-العمل-على-مشروع-موسيقي-كامل.md",
-    "reason": "الخبر الجديد يتناول نفس التصريح الذي أدلى به تريك ويليامز في بودكاست Double Coverage حول عمله على مشروع موسيقي كامل مع ليل ياتي، وهو ما تم تغطيته بالفعل في الخبر رقم 0.",
-    "at": "2026-11-22T19:39:01.399Z"
-  },
   "https://www.fightful.com/wrestling/trick-williams-comments-on-dark-match-with-gunther-the-punishment-to-gunther-was-putting-him-in-the-ring-with-me-knowing-that-he-cant-hang-with-the-big-dog/": {
     "matchedFile": "20261122094834-تريك-ويليامز-ينفي-تكهنات-معاقبة-wwe-لغونتر-بخسارته-في-نزال-غير-مذاع.md",
     "reason": "الخبر الجديد يعيد سرد نفس التصريحات التي أدلى بها تريك ويليامز في بودكاست Double Coverage بخصوص نزاله ضد غونتر، وهي نفس التصريحات التي غطاها الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261212163341-فين-بالور-بشخصية-ديمون-يهزم-غونتر-في-نزال-ديمون-رولز-في-عرض-wwe-wrestlepalooza.md",
     "reason": "الخبر الجديد يغطي نفس نتيجة نزال فين بالور وغونتر في عرض WWE Wrestlepalooza والتي تم نشرها بالفعل في الخبر رقم 0.",
     "at": "2026-12-12T13:52:53.497Z"
+  },
+  "https://www.ringsidenews.com/kevin-owens-breaks-silence-controversial-loss-sami-zayn-wwe-wrestlepalooza/": {
+    "matchedFile": "20261212153601-سامي-زين-يحتفظ-ببطولة-wwe-بلا-منازع-بعد-نهاية-مثيرة-للجدل-في-عرض-wwe-wrestlepalooza.md",
+    "reason": "الخبر الجديد يعتمد على نفس الحدث والنزال الذي تم تغطيته بالفعل في تقرير نتائج عرض WWE Wrestlepalooza (الخبر رقم 0)، حيث يناقش تفاصيل النهاية المثيرة للجدل للنزال نفسه وردود الفعل.",
+    "at": "2026-12-12T14:02:37.034Z"
   }
 }
