@@ -6494,7 +6494,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261205145331-njpw-world-tag-league-night-9-04-12-2026": {
     "publishedAt": 1796475704377,
@@ -6531,7 +6532,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض كوليجن 05.12.2026 مترجم",
-    "lastAttempt": 1797080872704,
+    "lastAttempt": 1797081704104,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
