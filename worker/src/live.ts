@@ -165,12 +165,29 @@ export function zoned(y: number, mo: number, d: number, h: number, mi: number, z
 
 export interface StartGuess { at: number; how: "countdown" | "text" | "usual" }
 /** When a show starts, from its page: the countdown the sources embed (habman / timeanddate), or «8PM ET» in its text */
+/** The show itself, not the pre-show: «# KickOff Live @5AM ET. # Maincard Live @7AM ET.» — a page that gives both is the
+ *  main card's (INCIDENTS 2026-12-12: Wrestlepalooza began at 7 AM ET and the page said it began at 5, the KickOff's
+ *  countdown — the owner: «العرض لسه بادئ الساعة 2 بالظبط ليه باين انه شغال بقالوا ساعتين … متتكررش تاني») */
+const PRE_SHOW = /kick\s*-?\s*off|pre\s*-?\s*show|early\s*prelims?|prelims?|countdown\s+to\s+kick/i;
+const MAIN_SHOW = /main\s*-?\s*card|main\s*-?\s*show/i;
 export function findStart(html: string, date: string | null): StartGuess | null {
   const h = decodeEntities(html).replace(/%20/g, " ");
-  // habman.com/mfl/countdown.php?m=11&d=25&y=2026&h=20&min=00&timezon e=eastern
-  const hab = h.match(/habman\.com\/mfl\/countdown\.php\?([^'"]+)/i);
+  const plain = date ? stripTags(h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ")) : "";
+  // «Maincard Live @7AM ET», «Main Card: 8PM ET» — the main show's own time, before any countdown
+  if (date) {
+    const mm = plain.match(/main\s*-?\s*(?:card|show)[^.#\n]{0,24}?\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\.?\s*(ET|EST|EDT|Eastern|PT|PST|PDT|Pacific|CT|CST|CDT|Central|GMT|UTC|UK|BST|JST)\b/i);
+    if (mm) {
+      let hh = Number(mm[1]) % 12; if (mm[3].toLowerCase() === "p") hh += 12;
+      const [y, mo, d] = date.split("-").map(Number);
+      return { at: zoned(y, mo, d, hh, Number(mm[2] || 0), TZ[mm[4].toLowerCase()]), how: "text" };
+    }
+  }
+  // habman.com/mfl/countdown.php?m=11&d=25&y=2026&h=20&min=00&timezon e=eastern — a page may have two (KickOff, then
+  // MainCard): the main card's, else the first that isn't a pre-show's, else the first
+  const habs = [...h.matchAll(/habman\.com\/mfl\/countdown\.php\?([^'"]+)/gi)].map((x) => x[1]);
+  const hab = habs.length ? [habs.find((q) => MAIN_SHOW.test(q)) || habs.find((q) => !PRE_SHOW.test(q)) || habs[0]] : null;
   if (hab) {
-    const q = hab[1];
+    const q = hab[0];
     const p = (k: string) => { const m = q.match(new RegExp(`(?:^|[?&;])${k}=([^&'"]*)`, "i")); return m ? m[1].trim() : ""; };
     const zone = TZ[(q.match(/timezon\s*e=([a-z]+)/i) || [])[1]?.toLowerCase() || "eastern"] || "America/New_York";
     const y = Number(p("y")), mo = Number(p("m")), d = Number(p("d")), hh = Number(p("h")), mi = Number(p("min") || 0);
@@ -180,7 +197,7 @@ export function findStart(html: string, date: string | null): StartGuess | null 
   const tad = h.match(/timeanddate\.com\/countdown\/[a-z]+\?iso=(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})?[^'"]*?p0=(\d+)/i);
   if (tad && tad[6] === "263") return { at: zoned(Number(tad[1]), Number(tad[2]), Number(tad[3]), Number(tad[4]), Number(tad[5] || 0), "America/New_York"), how: "countdown" };
   if (!date) return null;
-  const text = stripTags(h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " "));
+  const text = plain;
   const m = text.match(/\b(\d{1,2})(?::(\d{2}))?\s*([ap])\.?\s*m\.?\s*(ET|EST|EDT|Eastern|PT|PST|PDT|Pacific|CT|CST|CDT|Central|GMT|UTC|UK|BST|JST)\b/i);
   if (m) {
     let hh = Number(m[1]) % 12; if (m[3].toLowerCase() === "p") hh += 12;
@@ -539,7 +556,9 @@ export function fightShows(evs: FightEvent[], prev: Record<string, Show>, now: n
     }
     out[key] = {
       key, slug: `${p.key}-${d}-${m}-${y}`, date: ev.date, fed: p.fed, prog: p.key, ar: p.ar, name: ev.name,
-      start: ev.start, how: "countdown", end: ev.last + FIGHT_TAIL, srcImg: ev.img || null, img: old?.img || null, srcs: links.length ? ["realfight"] : [],
+      // the main card, not the first prelim (owner 2026-12-12: «… شغال بقالوا ساعتين … متتكررش تاني»): ESPN gives each bout
+      // its block's start, so the last block is the main card. The servers are on the page before it all the same.
+      start: ev.last, how: "countdown", end: ev.last + FIGHT_TAIL, srcImg: ev.img || null, img: old?.img || null, srcs: links.length ? ["realfight"] : [],
       links, firstAt: old?.firstAt || now,
       ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}), ...(old.pageStart ? { pageStart: old.pageStart } : {}) } : {}),
       ...(old?.imgTry ? { imgTry: old.imgTry } : {}),
