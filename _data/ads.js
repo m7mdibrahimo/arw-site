@@ -51,7 +51,12 @@ module.exports = {
     // the pop's links; more than one take turns, one pop each. Adsterra's, then Monetag's direct link (owner 2026-12-10:
     // «اذا كان منبثق او بانرات وبنصاديق وشرايط … عايز نفس الكمية»; a browser lets one click open one tab only, so the two
     // networks share the clicks. Monetag's link paid a CPM like Adsterra's on 12-09: $0.32 vs $0.27)
-    urls: ["https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
+    // Two turns of three to Monetag (owner 2026-12-12: «الاتنين موجودين وليهم اعلاناتهم … المهم اكسب فلوس وفلوس كتير»):
+    // a click opens one tab only, so a turn is the only share there is; Monetag's link paid about twice as much a pop —
+    // CPM $0.68 on 2,365 pops (12-09..12-12) against Adsterra's Smartlink $0.28 on 13,380 — so a pop is worth more there,
+    // and Adsterra keeps every third pop plus all its banners, the social bar and the waiting page. Look again at both
+    // dashboards in a few days: if Monetag's CPM falls under Adsterra's, turn back to one each.
+    urls: ["https://uplcm.com/4/12458084", "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
     every: 1, seconds: 3, // 3 s, on any button, the close ones too (owner 2026-12-10, last word: «رجع الاعلانات المنثبقة
     // تكون كل 3 ثواني وتكون في كل مكان … وعلي اي زرار»; it had gone 5 → 3 → 5 the same evening)
   }, // every click again (owner 2026-12-09: «انا عايز ال يدخلي فلوس وخلاص» — the pop is ~90% of the money); 5 s only so a
