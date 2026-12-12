@@ -144,11 +144,6 @@
   "retry": true,
   "at": "2026-12-12T04:03:31.556Z"
  },
- "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T03:50:42.721Z"
- },
  "https://www.fightful.com/wrestling/kenny-omega-nobody-knows-the-name-yota-tsuji-he-doesnt-put-in-the-work-on-the-world-stage": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
