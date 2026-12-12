@@ -50,8 +50,10 @@ test("no show, recap or nostalgia tag is a spelling corrections.json would rewri
   const wrongOnes = corrections.filter(c => !c.regex && c.right !== c.wrong && /[\u0621-\u064A]/.test(c.wrong) && /[\u0621-\u064A]/.test(c.right));
   const bad: string[] = [];
   for (const dir of ["content/shows", "content/nostalgia"]) {
-    for (const f of fs.readdirSync(dir).filter(x => x.endsWith(".md"))) {
-      const text = fs.readFileSync(`${dir}/${f}`, "utf-8");
+    // zz-test-* are temporary show files other test files write and delete while this runs in parallel (INCIDENTS #1631).
+    for (const f of fs.readdirSync(dir).filter(x => x.endsWith(".md") && !x.startsWith("zz-test-"))) {
+      let text: string;
+      try { text = fs.readFileSync(`${dir}/${f}`, "utf-8"); } catch { continue; }
       const tags = ((text.match(/^tags:\n((?:  - .*\n)+)/m) || ["", ""])[1] || "").split("\n").map(l => l.replace(/^\s*-\s*/, "").trim()).filter(Boolean);
       for (const tag of tags) for (const c of wrongOnes) if (tag === c.wrong) bad.push(`${dir}/${f}: «${c.wrong}» (الصح «${c.right}»)`);
     }
