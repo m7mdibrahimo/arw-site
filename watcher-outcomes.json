@@ -1,4 +1,19 @@
 {
+ "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T02:34:00.567Z"
+ },
+ "https://www.wrestlinginc.com/2344224/seth-rollins-help-rival-wwe-wrestlepalooza-tag-match-cm-punk-946": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-12T02:33:43.043Z"
+ },
+ "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T02:33:42.894Z"
+ },
  "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-has-a-bright-future-ahead-of-her-im-excited-to-teach-her-a-thing-or-two": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -138,16 +153,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-12T02:07:06.071Z"
- },
- "https://www.wrestlinginc.com/2344224/seth-rollins-help-rival-wwe-wrestlepalooza-tag-match-cm-punk-946": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T02:03:06.602Z"
- },
- "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T02:03:04.086Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-talks-roh-tv-title-win-i-think-its-well-deserved": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T07:57:36.393Z"
- },
- "https://www.fightful.com/wrestling/clark-connors-reflects-on-getting-to-wrestle-adam-copeland-and-christian-cage": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T07:57:35.755Z"
  }
 }
