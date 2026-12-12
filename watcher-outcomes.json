@@ -144,11 +144,6 @@
   "retry": true,
   "at": "2026-12-12T03:32:28.858Z"
  },
- "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T03:32:16.706Z"
- },
  "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
