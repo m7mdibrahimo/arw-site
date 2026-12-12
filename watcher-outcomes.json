@@ -1,18 +1,13 @@
 {
+ "https://www.ringsidenews.com/shane-mcmahon-resurfaces-surprise-airport-sighting-young-fan": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T18:18:18.184Z"
+ },
  "https://www.wrestlinginc.com/2342537/wwe-wrestlemania-43-jevon-evans-reveals-specific-goal-two-championships": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-12T18:05:19.903Z"
- },
- "https://www.ringsidenews.com/bayley-announces-2026-holiday-toy-drive-support-foster-children": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T17:59:16.165Z"
- },
- "https://www.ringsidenews.com/jordynne-grace-earns-ifbb-pro-card-npc-national-bodybuilding-championships": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T17:58:15.474Z"
  },
  "https://www.fightful.com/wrestling/njpw-announces-full-lineup-for-world-tag-league-2026-finals": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -58,6 +53,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T17:59:47.400Z"
+ },
+ "https://www.ringsidenews.com/bayley-announces-2026-holiday-toy-drive-support-foster-children": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T17:59:16.165Z"
  },
  "https://www.fightful.com/wrestling/946-defeat-cm-punk-and-seth-rollins-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1998,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-06T22:29:14.698Z"
- },
- "https://www.fightful.com/wrestling/sheamus-says-his-mohawk-required-a-lot-of-maintenance": {
-  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
-  "retry": true,
-  "at": "2026-12-06T22:25:56.715Z"
  }
 }
