@@ -1,8 +1,13 @@
 {
+ "https://www.ringsidenews.com/spike-dudley-says-his-kids-told-him-ai-lame-stop-using-it": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T19:32:34.527Z"
+ },
  "https://www.ringsidenews.com/andy-williams-memorial-wrestling-comedy-show-announced-march-2027-buffalo": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-12T19:21:53.964Z"
+  "at": "2026-12-12T19:31:37.789Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-knocks-wrestlers-that-complain-about-aew-roh-catering-get-fucked": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -33,11 +38,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T19:23:54.487Z"
- },
- "https://www.fightful.com/wrestling/cm-punk-kisses-seth-rollins-after-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:16:22.527Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-addresses-his-wwe-championship-match-victory-at-wwe-wrestlepalooza-this-championship-run-is-not-over-not-tonight-not-tomorrow-night-its-not-over": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -124,10 +124,10 @@
   "retry": true,
   "at": "2026-12-12T19:20:30.533Z"
  },
- "https://www.ringsidenews.com/andy-williams-memorial-wrestling-comedy-show-announced-march-2027-buffalo": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-12T19:12:46.201Z"
+ "https://www.fightful.com/wrestling/cm-punk-kisses-seth-rollins-after-wwe-wrestlepalooza": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-12T19:16:22.527Z"
  },
  "https://www.wrestlinginc.com/2342537/wwe-wrestlemania-43-jevon-evans-reveals-specific-goal-two-championships": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -1998,10 +1998,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-07T01:31:41.815Z"
- },
- "https://www.wrestlinginc.com/2337391/aew-revolution-2027-wwe-wrestlemania-dave-meltzer-assesses-decision-run-against": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T01:04:53.980Z"
  }
 }
