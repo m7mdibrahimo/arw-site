@@ -105,6 +105,11 @@ test('INCIDENTS #438: mixed-script words and noun duals are blocked', () => {
   assert.ok(codes('إضافة نزالين للفرق إلى العرض.').includes('dual_noun'));
   assert.ok(codes('وستشهد مواجهتين على اللقب.').includes('dual_noun'));
   assert.ok(!codes('إضافة نزالات جديدة للفرق إلى العرض.').includes('dual_noun'));
+  // Jevon Evans, 12 December: «بحزامي بطولة» / «حزامين على كتفي» passed the dual check.
+  assert.ok(codes('يريد مغادرة العرض بحزامي بطولة.').includes('dual_noun'));
+  assert.ok(codes('وأحمل حزامين على كتفي.').includes('dual_noun'));
+  assert.ok(codes('تعليق الحزامين فوق الحلبة.').includes('dual_noun'));
+  assert.ok(!codes('وضع حزامه على المحك وحزام Triple B.').includes('dual_noun'));
 });
 
 // INCIDENTS #439: «ايه جيه ستايلز» (AJ without the hamza) reached five stories.
