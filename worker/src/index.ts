@@ -1152,7 +1152,8 @@ export async function runSocialTakedown(env: Env): Promise<void> {
   const items: { title: string; tg?: number }[] = (Array.isArray(q?.items) ? q.items : []).filter((x: any) => x && typeof x.title === "string" && x.title.trim().length >= 12);
   await env.PUSH_KV.delete("social:takedown").catch(() => {});
   if (!items.length) return;
-  const norm = (t: unknown) => String(t || "").replace(/\s+/g, " ").trim();
+  // a post opens «« title »» (buildFacebookCaption / buildInstagramCaption): the quote marks go before the comparison
+  const norm = (t: unknown) => String(t || "").replace(/\s+/g, " ").trim().replace(/^«\s*/, "");
   const out: any[] = [];
   const token = await getPageAccessToken(env).catch(() => "");
   const fb: any[] = token ? await fetch(`https://graph.facebook.com/${GRAPH_API_VERSION}/${env.FACEBOOK_PAGE_ID}/posts?fields=id,message,created_time&limit=50&access_token=${encodeURIComponent(token)}`).then((r) => r.json()).then((j: any) => j?.data || []).catch(() => []) : [];
