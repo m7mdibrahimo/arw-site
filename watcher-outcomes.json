@@ -124,10 +124,10 @@
   "retry": false,
   "at": "2026-12-12T20:28:08.730Z"
  },
- "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T20:25:07.810Z"
+ "https://www.ringsidenews.com/scrapped-plans-chantel-monroes-wwe-raw-debut": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T20:28:08.730Z"
  },
  "https://www.fightful.com/wrestling/izzy-moreno-legitimately-leaving-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
