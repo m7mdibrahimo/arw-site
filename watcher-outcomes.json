@@ -144,20 +144,10 @@
   "retry": false,
   "at": "2026-12-12T02:43:55.176Z"
  },
- "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T02:34:00.567Z"
- },
  "https://www.wrestlinginc.com/2344224/seth-rollins-help-rival-wwe-wrestlepalooza-tag-match-cm-punk-946": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T02:33:43.043Z"
- },
- "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T02:33:42.894Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-recalls-bryan-danielson-shoutout-it-just-takes-a-nudge-from-somebody-and-then-everything-changes": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
