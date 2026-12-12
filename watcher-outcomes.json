@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2344261/wwe-smackdown-december-11-2026-3-things-we-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-12T08:10:37.810Z"
+ },
+ "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T08:06:48.177Z"
+ },
  "https://www.fightful.com/wrestling/elf-cosmetics-returns-as-sole-beauty-sponsor-of-wonder-women-of-wrestling": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -148,11 +158,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T07:52:36.988Z"
- },
- "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T07:44:47.500Z"
  },
  "https://www.fightful.com/wrestling/former-nxt-wrestler-mohamed-abdelfattah-facing-vehicular-homicide-charge": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-06T13:08:48.283Z"
- },
- "https://www.ringsidenews.com/jonathan-gresham-calls-out-racist-abuse-targeting-his-wife-jordynne-grace": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-06T12:50:44.220Z"
  }
 }
