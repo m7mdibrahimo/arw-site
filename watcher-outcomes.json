@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T07:44:47.500Z"
+ },
  "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-11-2026-mike-bailey-sky-team-vs-soberano-jr-yutani-hermanos-calavera-gran-alternativa-begins-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -143,11 +148,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T07:43:11.899Z"
- },
- "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T07:25:40.099Z"
  },
  "https://www.fightful.com/wrestling/former-nxt-wrestler-mohamed-abdelfattah-facing-vehicular-homicide-charge": {
   "reason": "مكرر مع خبر نزل قبل كده",
