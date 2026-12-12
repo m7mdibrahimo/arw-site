@@ -6534,15 +6534,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض كوليجن 05.12.2026 مترجم",
-    "lastAttempt": 1797110475033,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1797111291080,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261207135021-lucha-libre-aaa-05-12-2026": {
     "publishedAt": 1796645123879,
@@ -6921,16 +6918,14 @@
     "publishedAt": 1797110503360,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ريسلبالوزا 12.12.2026 مترجم",
-    "lastAttempt": 1797110517545,
+    "lastAttempt": 1797111330308,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
     "reviewPlatforms": [],
