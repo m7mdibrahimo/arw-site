@@ -149,11 +149,6 @@
   "retry": false,
   "at": "2026-12-12T07:23:31.799Z"
  },
- "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T07:06:40.040Z"
- },
  "https://www.fightful.com/wrestling/former-nxt-wrestler-mohamed-abdelfattah-facing-vehicular-homicide-charge": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
