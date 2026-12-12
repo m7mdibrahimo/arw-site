@@ -144,11 +144,6 @@
   "retry": true,
   "at": "2026-12-12T02:56:31.899Z"
  },
- "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T02:52:36.331Z"
- },
  "https://www.fightful.com/wrestling/wrestlepalooza-kickoff-dec-11-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
