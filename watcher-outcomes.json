@@ -1,4 +1,24 @@
 {
+ "https://www.ringsidenews.com/final-wwe-wrestlepalooza-2026-betting-odds-hint-major-championship-change": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T10:34:26.498Z"
+ },
+ "https://www.ringsidenews.com/wwe-talent-didnt-want-relocate-las-vegas-new-performance-center": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-12T10:33:04.314Z"
+ },
+ "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر مابيربطش المصارع بالاتحاد ده: WWE جي أوسو — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-12T10:32:05.271Z"
+ },
+ "https://www.ringsidenews.com/wwe-wrestlepalooza-results-highlights-key-moments-december-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T10:29:25.809Z"
+ },
  "https://www.ringsidenews.com/d-von-dudley-addresses-potentially-joining-onlyfans": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -8,21 +28,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T10:25:20.371Z"
- },
- "https://www.ringsidenews.com/wwe-talent-didnt-want-relocate-las-vegas-new-performance-center": {
-  "reason": "المراجعة رفضته: نفس العبارة (٣ كلمات أو أكتر) مكتوبة مرتين ورا بعض («في مركز أداء WWE في مركز أداء WWE») — اكتبها مرة واحدة، جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
-  "retry": true,
-  "at": "2026-12-12T10:24:15.992Z"
- },
- "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-12T10:23:17.344Z"
- },
- "https://www.ringsidenews.com/wwe-wrestlepalooza-results-highlights-key-moments-december-12-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T10:22:17.171Z"
  },
  "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
