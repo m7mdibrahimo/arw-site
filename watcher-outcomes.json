@@ -144,11 +144,6 @@
   "retry": false,
   "at": "2026-12-12T02:31:54.119Z"
  },
- "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T02:13:40.216Z"
- },
  "https://www.fightful.com/wrestling/adam-priest-recalls-bryan-danielson-shoutout-it-just-takes-a-nudge-from-somebody-and-then-everything-changes": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
