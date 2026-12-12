@@ -1,13 +1,13 @@
 {
- "https://www.ringsidenews.com/bronson-reed-immortalized-wwes-then-now-forever-intro": {
+ "https://www.wrestlinginc.com/2344342/wwe-wrestlepalooza-2026-perth-gunther-finn-balor-demon-grudge-match": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T14:17:49.127Z"
+  "at": "2026-12-12T14:35:38.973Z"
  },
- "https://www.ringsidenews.com/tiffany-stratton-retains-wwe-womens-championship-help-blake-monroe-wrestlepalooza": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.wrestlinginc.com/2344330/wwe-wrestlepalooza-2026-perth-womens-championship-chelsea-green-tiffany-stratton": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-12T14:17:24.967Z"
+  "at": "2026-12-12T14:34:33.789Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-jermaine-haley-bronson-reed-to-open-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -44,6 +44,11 @@
   "retry": true,
   "at": "2026-12-12T14:18:27.249Z"
  },
+ "https://www.ringsidenews.com/bronson-reed-immortalized-wwes-then-now-forever-intro": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T14:17:49.127Z"
+ },
  "https://www.fightful.com/wrestling/jordynne-grace-gets-her-ifbb-pro-card": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -53,11 +58,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T14:16:59.078Z"
- },
- "https://www.ringsidenews.com/tiffany-stratton-retains-wwe-womens-championship-help-blake-monroe-wrestlepalooza": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T14:03:36.972Z"
  },
  "https://www.fightful.com/wrestling/aaw-windy-city-classic-xxi-results-and-stream-11-20": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",

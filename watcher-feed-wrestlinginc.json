@@ -1,5 +1,15 @@
 [
   {
+    "id": 3461268015,
+    "link": "https://www.wrestlinginc.com/2344342/wwe-wrestlepalooza-2026-perth-gunther-finn-balor-demon-grudge-match/",
+    "date": "Sat, 12 Dec 2026 14:28:15 +0000",
+    "date_gmt": "2026-12-12T14:28:15.000Z",
+    "title": {
+      "rendered": "Shocking Finish In Gunther & Finn Balor's Grudge Match At WWE Wrestlepalooza In Perth"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/shocking-finish-in-gunther-finn-balors-grudge-match-at-wwe-wrestlepalooza-in-perth/l-intro-1797085487.jpg"
+  },
+  {
     "id": 4451879834,
     "link": "https://www.wrestlinginc.com/2344330/wwe-wrestlepalooza-2026-perth-womens-championship-chelsea-green-tiffany-stratton/",
     "date": "Sat, 12 Dec 2026 14:04:23 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Backstage News On WWE Potentially Building Physical Hall Of Fame At New PC In Orlando"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-news-on-wwe-potentially-building-physical-hall-of-fame-at-new-pc-in-orlando/l-intro-1796973880.jpg"
-  },
-  {
-    "id": 2437687442,
-    "link": "https://www.wrestlinginc.com/2343062/aew-dynamite-collision-viewership-ratings-december-2-2026/",
-    "date": "Fri, 11 Dec 2026 14:00:00 +0000",
-    "date_gmt": "2026-12-11T14:00:00.000Z",
-    "title": {
-      "rendered": "AEW Dynamite & Collision Viewership & Ratings Report: 12/2/2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-viewership-ratings-report-1222026/l-intro-1796970177.jpg"
   }
 ]
