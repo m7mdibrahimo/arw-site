@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T11:54:20.350Z"
+ },
  "https://www.ringsidenews.com/bayley-superfan-izzy-moreno-quits-pro-wrestling-told-wwe-wasnt-interested-signing-her": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -78,11 +83,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T11:35:05.138Z"
- },
- "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T11:34:51.904Z"
  },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-2026-preview-start-time-how-to-watch-location-12-11": {
   "reason": "مكرر مع خبر نزل قبل كده",
