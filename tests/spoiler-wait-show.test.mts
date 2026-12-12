@@ -17,8 +17,10 @@ test('Wrestlepalooza (no results report): six hours on, the translation not up �
   assert.equal(waitsForShow(hold, news, now, live), true);
 });
 
-test('the translated show is on the site — it goes', () => {
-  assert.equal(waitsForShow(hold, [...news, showPage], T('2026-12-12T22:20Z'), live), false);
+test('the translated show is on the site — it goes four hours later, not before', () => {
+  assert.equal(waitsForShow(hold, [...news, showPage], T('2026-12-12T22:20Z'), live), true, 'ten minutes after the show page');
+  assert.equal(waitsForShow(hold, [...news, showPage], T('2026-12-13T02:05Z'), live), true, 'three hours 55 after');
+  assert.equal(waitsForShow(hold, [...news, showPage], T('2026-12-13T02:10Z'), live), false, 'four hours after');
 });
 
 test('last week\'s show page doesn\'t count', () => {
@@ -41,5 +43,6 @@ test('a results report names the show when the live section doesn\'t carry it', 
   const h = { at: T('2026-12-12T05:30Z'), reason: 'result', title: 'فوز مفاجئ في عرض Saturday Night\'s Main Event', lead: '' };
   assert.equal(waitsForShow(h, [rep], T('2026-12-12T12:00Z'), []), true);
   const page = { kind: 'show', title: 'WWE Saturday Nights Main Event 12.12.2026', headline: '', date: '2026-12-12T11:00:00Z' };
-  assert.equal(waitsForShow(h, [rep, page], T('2026-12-12T12:00Z'), []), false);
+  assert.equal(waitsForShow(h, [rep, page], T('2026-12-12T12:00Z'), []), true);
+  assert.equal(waitsForShow(h, [rep, page], T('2026-12-12T15:00Z'), []), false);
 });

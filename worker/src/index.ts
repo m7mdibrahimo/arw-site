@@ -2626,7 +2626,7 @@ export async function runWatcherPoll(env: Env): Promise<void> {
         for (const p of ["telegram", "facebook", "instagram", "x"] as const) delete state[p][k];
         for (const d of Object.keys(state.deferrals || {})) if (d.endsWith(`:${k}`)) delete state.deferrals![d];
         h.releasedAt = nowMs;
-        h.by = nowMs >= holdUntil(h) ? (h.reason === "return" ? "تلقائي بعد ١٨ ساعة" : showWords(h, items, nowMs, liveShows).length ? "تلقائي بعد نزول العرض مترجم" : "تلقائي بعد ٦ ساعات من نهاية العرض") : "تلقائي: مفيهوش حرق";
+        h.by = nowMs >= holdUntil(h) ? (h.reason === "return" ? "تلقائي بعد ١٨ ساعة" : showWords(h, items, nowMs, liveShows).length ? "تلقائي بعد نزول العرض مترجم بأربع ساعات" : "تلقائي بعد ٦ ساعات من نهاية العرض") : "تلقائي: مفيهوش حرق";
       }
       const w = await githubWriteState(env, state, currentSha, `social shield: release ${due.length} held stor${due.length === 1 ? "y" : "ies"} after 18 hours`).catch(() => ({ ok: false }));
       if (!w.ok) return; // someone else wrote first: next minute reads the fresh state
@@ -3123,14 +3123,19 @@ export function showWords(h: { at?: number; title?: string; lead?: string; note?
  *  دي نزلت دي هتحرق اكيد لان انا لسه منزلتش العرض مترجمة … مش عايز المشكلة دي تتكرر تاني»). True while the story names
  *  a show of the last two days and no show page of it was published since. A return keeps its own 18 hours. A hold
  *  that names no show goes by the six hours as before; one whose show never comes is never posted (36 h, stale). */
+const SHOW_UP_WAIT_MS = 4 * 3600_000;
 export function waitsForShow(h: { at: number; reason?: string; title?: string; lead?: string; note?: string; endAt?: number }, items: any[], now = Date.now(), live: LiveShowRef[] = []): boolean {
   if (h.reason === "return") return false;
   const words = showWords(h, items, now, live);
   if (!words.length) return false;
   const from = (Number(h.endAt) || h.at) - 12 * 3600_000;
-  return !(items || []).some((it: any) => it?.kind === "show"
-    && Math.max(Date.parse(it?.date || "") || 0, Date.parse(it?.published_at || "") || 0) >= from
-    && namesRecentEvent(`${it?.title || ""} ${it?.headline || ""}`, words));
+  // …and four hours more once it is up, so people watch it first (owner 2026-12-12: «انا عايز الاخبار دي تتنشر بعد ما
+  // انزل العرض ب 4 ساعات علي الاقل»)
+  return !(items || []).some((it: any) => {
+    if (it?.kind !== "show") return false;
+    const pub = Math.max(Date.parse(it?.date || "") || 0, Date.parse(it?.published_at || "") || 0);
+    return pub >= from && now - pub >= SHOW_UP_WAIT_MS && namesRecentEvent(`${it?.title || ""} ${it?.headline || ""}`, words);
+  });
 }
 /** When the show a story talks about ended: the newest update of a results report («نتائج عرض …») from the last
  *  12 hours whose show the text names; 0 when it names none. */
