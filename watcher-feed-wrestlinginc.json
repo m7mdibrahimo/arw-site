@@ -1,5 +1,25 @@
 [
   {
+    "id": 1252280662,
+    "link": "https://www.wrestlinginc.com/2344250/wwe-nxt-tables-ladders-chairs-december-12-2026/",
+    "date": "Sat, 12 Dec 2026 21:00:00 +0000",
+    "date_gmt": "2026-12-12T21:00:00.000Z",
+    "title": {
+      "rendered": "WWE NXT TLC 12/12/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-tlc-121226-w-live-updates/l-intro-1797051446.jpg"
+  },
+  {
+    "id": 4571963947,
+    "link": "https://www.wrestlinginc.com/2343127/spike-dudley-benefits-wwe-legends-deal/",
+    "date": "Sat, 12 Dec 2026 21:00:00 +0000",
+    "date_gmt": "2026-12-12T21:00:00.000Z",
+    "title": {
+      "rendered": "Spike Dudley Talks Potential Benefits Of Signing WWE Legends Deal"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/spike-dudley-talks-potential-benefits-of-signing-wwe-legends-deal/l-intro-1796987657.jpg"
+  },
+  {
     "id": 1270649451,
     "link": "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods/",
     "date": "Sat, 12 Dec 2026 20:00:00 +0000",
@@ -178,25 +198,5 @@
       "rendered": "WWE Wrestlepalooza 2026: Full & Final Card"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-wrestlepalooza-2026-full-final-card/l-intro-1797022658.jpg"
-  },
-  {
-    "id": 4210211171,
-    "link": "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing/",
-    "date": "Sat, 12 Dec 2026 02:00:00 +0000",
-    "date_gmt": "2026-12-12T02:00:00.000Z",
-    "title": {
-      "rendered": "AEW's Ilja Dragunov Nearly Pursued Another Combat Sport Before Wrestling"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling/l-intro-1796912941.jpg"
-  },
-  {
-    "id": 3433406644,
-    "link": "https://www.wrestlinginc.com/2344224/seth-rollins-help-rival-wwe-wrestlepalooza-tag-match-cm-punk-946/",
-    "date": "Sat, 12 Dec 2026 01:34:28 +0000",
-    "date_gmt": "2026-12-12T01:34:28.000Z",
-    "title": {
-      "rendered": "Seth Rollins Will Get Help From Rival In WWE WrestlePalooza Tag Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/seth-rollins-will-get-help-from-rival-in-wwe-wrestlepalooza-tag-match/l-intro-1797039164.jpg"
   }
 ]
