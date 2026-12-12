@@ -1,5 +1,15 @@
 [
   {
+    "id": 343620,
+    "link": "https://www.fightful.com/wrestling/revpro-live-in-london-114-results-12-6/",
+    "date": "2026-12-12T14:24:27",
+    "date_gmt": "2026-12-12T19:24:27",
+    "title": {
+      "rendered": "RevPro Live In London 114 Results (12/6)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12142349/HYNuPfJXQAEpr6q.jpg.webp"
+  },
+  {
     "id": 343379,
     "link": "https://www.fightful.com/wrestling/adam-priest-knocks-wrestlers-that-complain-about-aew-roh-catering-get-fucked/",
     "date": "2026-12-12T13:00:00",
@@ -288,15 +298,5 @@
       "rendered": "Izzy Moreno Legitimately Leaving Wrestling"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12003343/HZUDUGCWUAA4_6X-e1797053649544.jpg"
-  },
-  {
-    "id": 343517,
-    "link": "https://www.fightful.com/wrestling/jordynne-grace-gets-her-ifbb-pro-card/",
-    "date": "2026-12-11T23:23:33",
-    "date_gmt": "2026-12-12T04:23:33",
-    "title": {
-      "rendered": "Jordynne Grace Gets Her IFBB Pro Card"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/11232454/952326455_18654612139011094_8337675654823657068_n-1.jpg"
   }
 ]
