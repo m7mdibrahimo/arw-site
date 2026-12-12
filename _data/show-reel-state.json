@@ -6524,7 +6524,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261206143330-aew-collision-05-12-2026": {
     "publishedAt": 1796561414357,
@@ -6550,7 +6551,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1797071841274,
+    "lastAttempt": 1797085193962,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
