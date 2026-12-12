@@ -279,5 +279,6 @@ test('Google first: no pop from a close button, a 3 s gap, no ad box over the pa
   assert.match(sx, /f\.closest\('#videoEmbedBox,#lvScreen'\)/, 'a click in a frame counts only inside a player');
   const ads = (await import('../_data/ads.js')).default as any;
   assert.equal(ads.pop.seconds, 3);
-  assert.equal(ads.pageGate, undefined, 'no ad box over a page as it opens (Google: intrusive interstitials)');
+  assert.deepEqual(ads.pageGate, { wait: 0 }, 'the box between pages: no countdown');
+  assert.match(sx, /if \(!ref \|\| ref !== location\.host\) return;/, 'never on a page reached from Google or another site');
 });

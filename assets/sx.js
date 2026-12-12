@@ -256,7 +256,8 @@
     }
     document.body.appendChild(gate);
     var b = gate.querySelector('.arw-pr-t b'), go = gate.querySelector('.arw-pr-go'), left = secs;
-    var tick = setInterval(function () {
+    if (!secs) { gate.querySelector('.arw-pr-t').hidden = true; go.hidden = false; }
+    var tick = secs && setInterval(function () {
       if (document.visibilityState === 'hidden') return;
       left--; b.textContent = left;
       if (left <= 0) { clearInterval(tick); gate.querySelector('.arw-pr-t').hidden = true; go.hidden = false; go.focus(); }
@@ -351,7 +352,14 @@
     var G = C.pageGate;
     if (!G || gate || !window.arwShowAds()) return;
     if (/^\/(premium|account|go|login|signup|support|about|privacy|terms)(\/|$)/.test(location.pathname)) return;
-    var secs = Math.max(2, Number(G.wait) || 5);
+    // Google-safe (owner 2026-12-12: «اقرفهم بالاعلانات لدرجة انهم يشتركو وفي نفس الوقت عايز الموقع امن»): only between
+    // two pages of this site, never on the page a visitor lands on from Google or any other site (Google lowers pages
+    // whose landing view a box covers — «intrusive interstitials»), and its button is there at once, no countdown
+    // (a countdown before the page is a «prestitial» under the Better Ads rules Chrome enforces) — like AdSense's own
+    // vignette between pages.
+    var ref = ''; try { ref = document.referrer ? new URL(document.referrer).host : ''; } catch (x) {}
+    if (!ref || ref !== location.host) return;
+    var secs = Math.max(0, Number(G.wait) || 0);
     var s = S.inline || {};
     gate = document.createElement('div');
     gate.className = 'arw-pr'; gate.setAttribute('role', 'dialog'); gate.setAttribute('aria-modal', 'true'); gate.setAttribute('aria-label', 'إعلان');

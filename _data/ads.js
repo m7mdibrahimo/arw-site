@@ -72,6 +72,10 @@ module.exports = {
   // «intrusive interstitials» rule — and the owner put Google first: «لو في اي حاجة ممكن جوجل بسببها يخلي موقعي يضيع
   // من خانات البحث … شيلها». assets/sx.js pageGate() stays, asleep without this key. The box before a show's server
   // stays: it comes only on a press of play, not over the page as it opens.)
+  // Back the same day in its Google-safe form (owner: «اقرفهم بالاعلانات لدرجة انهم يشتركو وفي نفس الوقت عايز الموقع
+  // امن»): only between two pages of the site, never on a page reached from Google or another site, and «أكمل إلى
+  // الصفحة» is there at once (wait 0 — no countdown); the button opens one pop. assets/sx.js pageGate().
+  pageGate: { wait: 0 },
   // the social bar (owner: «في حاجة اسمها سوشيال بار فعلها»), in a frame pinned to the screen's corner (ads-frame/public/s.html)
   social: "8291ecddee8e87591bb64ca43b1dfd7a",
   // the side banners on a wide screen, beside the page in its empty margins: 160×600 when the screen is tall enough,
