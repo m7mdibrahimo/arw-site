@@ -1,5 +1,15 @@
 [
   {
+    "id": 343505,
+    "link": "https://www.fightful.com/boxing/anthony-joshua-scores-decision-victory-over-tyson-fury-in-tepid-affair/",
+    "date": "2026-12-11T22:10:22",
+    "date_gmt": "2026-12-12T03:10:22",
+    "title": {
+      "rendered": "Anthony Joshua Scores Decision Victory Over Tyson Fury In Tepid Affair"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/11220900/Screenshot-2026-12-11-at-10.08.48-PM.png"
+  },
+  {
     "id": 343501,
     "link": "https://www.fightful.com/boxing/deontay-wilder-kod-by-martin-bakole/",
     "date": "2026-12-11T21:58:57",
@@ -288,15 +298,5 @@
       "rendered": "Trey Miguel Explains Why He Signed Short-Term Deals With TNA"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/03/05111533/hq720-44.jpg"
-  },
-  {
-    "id": 343390,
-    "link": "https://www.fightful.com/wrestling/bear-bronson-re-signs-with-tna-wrestling/",
-    "date": "2026-12-11T11:11:25",
-    "date_gmt": "2026-12-11T16:11:25",
-    "title": {
-      "rendered": "Bear Bronson Re-Signs With TNA Wrestling"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/11111049/Screenshot-2026-12-11-at-11.10.33-AM.png"
   }
 ]
