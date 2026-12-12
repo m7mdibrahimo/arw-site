@@ -199,7 +199,7 @@
     var words = [b.getAttribute('aria-label'), b.getAttribute('title'), (b.textContent || '').trim().slice(0, 30), String(b.className && b.className.baseVal != null ? b.className.baseVal : b.className || '')].join(' ');
     return /(^|[^a-z])(close|dismiss|skip)([^a-z]|$)|إغلاق|اغلاق|أغلق|اقفل|لاحق|تخطي|[×✕✖]/i.test(words);
   }
-  function popNow(server) {
+  function popNow(server, force) {
     var P = C.pop;
     if (!window.arwShowAds()) return false; // the membership began during this visit: no more pops, from this moment
     var U = (P && P.urls && P.urls.length ? P.urls : [P && P.url]).filter(function (u) { return /^https:\/\//.test(u || ''); });
@@ -210,7 +210,7 @@
     var fresh;
     try { fresh = !sessionStorage.getItem('arw-pop-v'); } catch (x) { fresh = !mem; }
     st.c++;
-    var due = (server || fresh || st.c >= every) && now - st.t >= gap;
+    var due = (server || fresh || st.c >= every) && (force || now - st.t >= gap);
     if (due) { st.t = now; st.c = 0; try { sessionStorage.setItem('arw-pop-v', '1'); } catch (x) {} }
     var url = U[(st.r || 0) % U.length]; // the networks take turns, one pop each
     if (due) st.r = (st.r || 0) + 1;
@@ -240,6 +240,10 @@
     document.body.appendChild(nb);
     lift();
   }
+  // a download (owner 2026-12-12: «زود الاعلانات المنبثقة عند صفحة التحميل وعن التحميل كتير اوي … لان اغلب الناس عندي
+  // بتحمل»): a download card and the waiting page's two buttons each open one, the turns as everywhere. A press of its
+  // own, so not held back by the gap after the press that opened the download list (assets/post-player.js, pages/go.njk)
+  window.arwPop = function () { return popNow(true, true); };
   var PLAYER = '#wdPoster,#lvPoster,.srv-row:not(.is-locked):not(.is-prem),.lv-srv[data-play]';
   function pop() {
     var P = C.pop;

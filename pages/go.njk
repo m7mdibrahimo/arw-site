@@ -301,7 +301,9 @@ eleventyExcludeFromCollections: true
 .go-wait p{margin:0;font-size:15px;color:var(--muted);text-align:right}
 .go-btn{display:none;align-items:center;justify-content:center;gap:10px;width:100%;max-width:420px;margin:8px auto 0;padding:15px 20px;border-radius:12px;background:var(--teal);color:#fff;font-family:'Cairo',sans-serif;font-size:18px;font-weight:800;text-decoration:none}
 .go-btn:hover{filter:brightness(.94)}.go-btn svg{width:22px;height:22px}
-.go-ready .go-wait{display:none}.go-ready .go-btn{display:flex}
+.go-step{display:none;font-family:'Cairo',sans-serif;font-size:13px;font-weight:800;color:var(--muted);margin:4px 0 0}
+button.go-btn{border:0;cursor:pointer}
+.go-prep-on .go-wait,.go-ready .go-wait{display:none}.go-prep-on .go-step,.go-s2 .go-step{display:block}.go-prep-on .go-prep{display:flex}.go-ready .go-btn#goBtn{display:flex}
 .go-note{font-size:13px;color:var(--muted);margin:14px 0 0}
 .go-prem{display:flex;align-items:center;gap:12px;margin:16px 0;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink)}
 .go-prem b{display:block;font-family:'Cairo',sans-serif;font-size:15px}.go-prem small{color:var(--muted);font-size:13px}
@@ -344,8 +346,13 @@ eleventyExcludeFromCollections: true
     <p class="go-host" id="goHost"></p>
     <div class="go-wait">
       <div class="go-num"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" id="goRing"/></svg><span id="goN">10</span></div>
-      <p>يجهز رابط التحميل خلال ثوانٍ قليلة<br>ابق في هذه الصفحة حتى يظهر الزر</p>
+      <p id="goWaitTx">يجهز رابط التحميل خلال ثوانٍ قليلة<br>ابق في هذه الصفحة حتى يظهر الزر</p>
     </div>
+    <span class="go-step" id="goStep">الخطوة ١ من ٢</span>
+    <button type="button" class="go-btn go-prep arw-go" id="goPrep">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+      جهّز رابط التحميل
+    </button>
     <a class="go-btn arw-go" id="goBtn" href="#" rel="noreferrer nofollow">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
       انتقل إلى رابط التحميل
@@ -362,7 +369,11 @@ eleventyExcludeFromCollections: true
 </main>
 <script id="arw-go-js">
 (function () {
-  var WAIT = 10, D = document;
+  // two steps (owner 2026-12-12: «زود الاعلانات المنبثقة عند صفحة التحميل وعن التحميل كتير اوي … لان اغلب الناس عندي
+  // بتحمل»): a wait, «جهّز رابط التحميل», a shorter wait, then the link. Each of the two buttons opens one ad in a new
+  // tab (assets/sx.js arwPop), honestly named and never a close button (Google first). A noindex page, reached only from
+  // a download card, never from search.
+  var WAIT = 10, WAIT2 = 5, D = document;
   var q = new URLSearchParams(location.hash.slice(1)), url = '';
   try { url = atob((q.get('d') || '').split('').reverse().join('')); } catch (e) {}
   var ok = /^https?:\/\/[^\s"'<>]+$/i.test(url), host = '';
@@ -380,14 +391,34 @@ eleventyExcludeFromCollections: true
     left--;
     D.getElementById('goN').textContent = left;
     ring.style.strokeDashoffset = L * (1 - left / WAIT);
-    if (left <= 0) { clearInterval(tick); btn.href = url; D.getElementById('goCard').classList.add('go-ready'); }
+    if (left <= 0) { clearInterval(tick); D.getElementById('goCard').classList.add('go-prep-on'); }
   }, 1000);
+  function adTab() {
+    if (!window.arwShowAds || !window.arwShowAds()) return;
+    if (window.arwPop) { window.arwPop(); return; }
+    var C = window.arwAdsCfg;
+    var PU = C && C.pop ? (C.pop.urls && C.pop.urls.length ? C.pop.urls : [C.pop.url]).filter(function (u) { return /^https:\/\//.test(u || ''); }) : []; if (PU.length) window.open(PU[Math.floor(Math.random() * PU.length)], '_blank', 'noopener');
+  }
+  var prep = D.getElementById('goPrep'), prepped = false;
+  prep.addEventListener('click', function () {
+    if (prepped) return; prepped = true;
+    adTab();
+    var card = D.getElementById('goCard');
+    card.classList.remove('go-prep-on'); card.classList.add('go-s2');
+    D.getElementById('goStep').textContent = 'الخطوة ٢ من ٢';
+    D.getElementById('goWaitTx').innerHTML = 'الخطوة الأخيرة: يظهر رابط التحميل بعد ثوانٍ<br>ابق في هذه الصفحة';
+    left = WAIT2; D.getElementById('goN').textContent = left; ring.style.strokeDashoffset = 0;
+    var t2 = setInterval(function () {
+      if (D.visibilityState === 'hidden') return;
+      left--;
+      D.getElementById('goN').textContent = left;
+      ring.style.strokeDashoffset = L * (1 - left / WAIT2);
+      if (left <= 0) { clearInterval(t2); btn.href = url; card.classList.add('go-ready'); }
+    }, 1000);
+  });
   // the press that takes the visitor to the file also opens the network's link in a new tab (never for a member
   // with the membership: they never come here, and window.arwShowAds says no)
-  btn.addEventListener('click', function () {
-    var C = window.arwAdsCfg;
-    var PU = C && C.pop ? (C.pop.urls && C.pop.urls.length ? C.pop.urls : [C.pop.url]).filter(function (u) { return /^https:\/\//.test(u || ''); }) : []; if (btn.getAttribute('href') !== '#' && PU.length && window.arwShowAds && window.arwShowAds()) window.open(PU[Math.floor(Math.random() * PU.length)], '_blank', 'noopener');
-  });
+  btn.addEventListener('click', function () { if (btn.getAttribute('href') !== '#') adTab(); });
 })();
 </script>
 

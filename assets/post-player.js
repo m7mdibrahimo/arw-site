@@ -19,10 +19,13 @@
       if (url && /^https?:\/\//i.test(url) && C && C.go && window.arwShowAds && window.arwShowAds()) {
         var h1 = document.querySelector('h1');
         url = C.go + '#d=' + encodeURIComponent(card.dataset.dl) + '&t=' + encodeURIComponent(((h1 && h1.textContent) || '').replace(/\s+/g, ' ').trim().slice(0, 160)) + '&b=' + encodeURIComponent(location.pathname);
+        // …in this same tab, so that the press is free to open one ad in a new tab (a press opens one tab only; owner
+        // 2026-12-12: «زود الاعلانات المنبثقة … في التحميل بالذات لان اغلب الناس عندي بتحمل»)
+        card.dataset.go = '1';
       }
       if (url) {
         card.href = url;
-        card.target = '_blank';
+        card.target = card.dataset.go ? '_self' : '_blank';
         card.rel = 'noopener noreferrer nofollow';
         card.dataset.ready = '1';
       }
@@ -72,7 +75,7 @@
         prepareDlCard(card);
         if (!card.href || card.getAttribute('href') === '#') {
           e.preventDefault();
-        }
+        } else if (card.dataset.go && window.arwPop && window.arwShowAds && window.arwShowAds()) window.arwPop();
       }
     });
   })();

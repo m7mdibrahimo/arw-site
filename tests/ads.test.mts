@@ -107,12 +107,12 @@ function goPage(hash: string) {
   const code = html.match(/<script id="arw-go-js">([\s\S]*?)<\/script>/)![1];
   assert.match(html, /<meta name="robots" content="noindex, nofollow">/);
   const els: Record<string, any> = {};
-  const el = (id: string) => (els[id] ||= { id, textContent: '', innerHTML: '', href: '#', style: {}, classList: { add(c: string) { (this as any).list = [...((this as any).list || []), c]; } }, querySelector: () => el(id + '>bdi'), appendChild() {}, setAttribute() {}, addEventListener() {}, getAttribute() { return (this as any).href; } });
+  const el = (id: string) => (els[id] ||= { id, textContent: '', innerHTML: '', href: '#', style: {}, on: {} as Record<string, Function>, classList: { add(c: string) { (this as any).list = [...((this as any).list || []), c]; }, remove(c: string) { (this as any).list = ((this as any).list || []).filter((x: string) => x !== c); } }, querySelector: () => el(id + '>bdi'), appendChild() {}, setAttribute() {}, addEventListener(t: string, f: Function) { (this as any).on[t] = f; }, getAttribute() { return (this as any).href; } });
   const timers: Function[] = [];
   const ctx: any = {
     location: { hash, origin: 'https://arab-wrestling.com' }, URLSearchParams, URL, atob: (x: string) => Buffer.from(x, 'base64').toString('binary'),
     document: { body: el('body'), title: '', visibilityState: 'visible', getElementById: el, querySelector: (q: string) => el(q), querySelectorAll: () => [], createElement: () => el('x' + Math.random()) },
-    window: { innerWidth: 1200, addEventListener() {} }, setInterval: (f: Function) => { timers.push(f); return 1; }, clearInterval() {}, Math,
+    window: { innerWidth: 1200, addEventListener() {} }, setInterval: (f: Function) => timers.push(f) - 1, clearInterval: (i: number) => { timers[i] = () => {}; }, Math,
   };
   vm.runInNewContext(code, ctx);
   return { els, ctx, tick: () => timers.forEach((f) => f()) };
@@ -178,10 +178,20 @@ test('the waiting page: the link shows only after the wait, and only a web addre
   assert.equal(g.els.goTitle.textContent, 'عرض رو');
   assert.equal(g.els['#goHost bdi'].textContent, 'example-host.com');
   assert.equal((g.els.goBtn?.href ?? '#'), '#', 'no link before the wait');
-  for (let i = 0; i < 9; i++) g.tick();
+  for (let i = 0; i < 10; i++) g.tick();
+  assert.equal((g.els.goBtn?.href ?? '#'), '#', 'after the first wait: step one, not the link yet');
+  assert.deepEqual(g.els.goCard.classList.list, ['go-prep-on']);
+  // step one opens one ad and starts the second, shorter wait (owner 2026-12-12: «زود الاعلانات المنبثقة … في التحميل»)
+  let ads = 0; g.ctx.window.arwShowAds = () => true; g.ctx.window.arwPop = () => { ads++; return true; };
+  g.els.goPrep.on.click(); g.els.goPrep.on.click();
+  assert.equal(ads, 1, 'one ad for step one, a second press opens nothing');
+  for (let i = 0; i < 4; i++) g.tick();
   assert.equal((g.els.goBtn?.href ?? '#'), '#');
   g.tick();
   assert.equal((g.els.goBtn?.href ?? '#'), 'https://example-host.com/file/abc');
+  assert.deepEqual(g.els.goCard.classList.list, ['go-s2', 'go-ready']);
+  g.els.goBtn.on.click();
+  assert.equal(ads, 2, 'the link\'s own press opens one more');
   for (const bad of ['javascript:alert(1)', 'data:text/html,x', '//evil.com/x', '']) {
     const b = goPage('#d=' + encodeURIComponent(enc(bad)));
     assert.deepEqual(b.els.goRoot.classList.list, ['go-is-bad'], bad);

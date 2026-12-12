@@ -88,5 +88,9 @@ module.exports = {
   rails: { tall: { k: "13d4564c8e56567da9a2544db9524e8f", w: 160, h: 600 }, short: { k: "af856bdea528e8ca4d94c8d6146a1826", w: 160, h: 300 } },
   // the waiting page before a download link (owner: «روابط التحميل … صفحة شبه ادفلاي … بشكل تلقائي»): a free visitor's
   // download card opens it (pages/go.njk, assets/post-player.js); «العضوية المميزة» goes straight to the file
+  // More ads at a download (owner 2026-12-12: «زود الاعلانات المنبثقة عند صفحة التحميل وعن التحميل كتير اوي … لان اغلب
+  // الناس عندي بتحمل»): the card opens the waiting page in the same tab and one ad in a new one; the waiting page has two
+  // steps (10 s, «جهّز رابط التحميل», 5 s, the link), each press one ad; a tap anywhere else there opens one as on every
+  // page. Three or more ads a download, each from a press of its own, none from a close button (Google first).
   go: "/go/",
 };
