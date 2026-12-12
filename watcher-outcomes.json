@@ -79,6 +79,11 @@
   "retry": true,
   "at": "2026-12-12T01:32:30.058Z"
  },
+ "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T01:28:08.031Z"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-nobody-knows-the-name-yota-tsuji-he-doesnt-put-in-the-work-on-the-world-stage": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
