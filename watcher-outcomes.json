@@ -144,11 +144,6 @@
   "retry": false,
   "at": "2026-12-12T06:08:42.406Z"
  },
- "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T05:48:56.325Z"
- },
  "https://www.fightful.com/wrestling/wwe-nxt-12-8-viewership-increases-back-over-600000-viewers": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
