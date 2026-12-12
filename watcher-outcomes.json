@@ -7,62 +7,62 @@
  "https://www.fightful.com/wrestling/wwe-honors-jermaine-haley-bronson-reed-to-open-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T15:09:20.697Z"
+  "at": "2026-12-12T15:24:25.605Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-tlc-2026-preview-start-time-how-to-watch-12-12": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T15:09:20.565Z"
+  "at": "2026-12-12T15:24:25.496Z"
  },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T15:09:20.397Z"
+  "at": "2026-12-12T15:24:25.354Z"
  },
  "https://www.fightful.com/wrestling/elf-cosmetics-returns-as-sole-beauty-sponsor-of-wonder-women-of-wrestling": {
-  "reason": "المراجعة رفضته: معلومة في الخبر غير موجودة في المصدر: تفاصيل هتتكشف قريب / details to come، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T15:09:20.315Z"
+  "at": "2026-12-12T15:24:25.278Z"
  },
  "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-11-2026-mike-bailey-sky-team-vs-soberano-jr-yutani-hermanos-calavera-gran-alternativa-begins-more": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الخامسة: الجولة الأولى من بطولة Gran Alternativa، الحدث الرئيسي (Main Event): نزال فرق — اكتب الفائز زي المصدر وبالماضي",
+  "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الخامسة: الجولة الأولى من بطولة Gran Alternativa",
   "retry": true,
-  "at": "2026-12-12T15:08:33.268Z"
+  "at": "2026-12-12T15:23:56.608Z"
  },
  "https://www.fightful.com/wrestling/psycho-clown-vs-el-carnicero-added-to-12-12-aaa-on-fox": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T15:08:06.235Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T15:22:24.538Z"
  },
  "https://www.fightful.com/wrestling/izzy-moreno-legitimately-leaving-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T15:06:50.294Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T15:22:03.841Z"
  },
  "https://www.fightful.com/wrestling/jordynne-grace-gets-her-ifbb-pro-card": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T15:05:54.097Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T15:20:33.860Z"
  },
  "https://www.fightful.com/boxing/deontay-wilder-kod-by-martin-bakole": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T15:05:26.075Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T15:18:51.122Z"
  },
  "https://www.fightful.com/wrestling/aaw-windy-city-classic-xxi-results-and-stream-11-20": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T15:04:56.376Z"
+  "reason": "المراجعة رفضته: الفوز بالاستبعاد له فائز — اكتب «🏆 **الفائز:** <الاسم> (بالاستبعاد)» مش «بلا نتيجة بسبب الاستبعاد»",
+  "retry": false,
+  "at": "2026-12-12T15:17:53.331Z"
  },
  "https://www.fightful.com/wrestling/buff-bagwell-says-people-believing-he-got-fired-from-wwe-over-a-bad-match-hurt-me-more-than-anything": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T15:03:50.852Z"
+  "at": "2026-12-12T15:16:53.827Z"
  },
  "https://www.fightful.com/wrestling/buff-bagwell-recalls-being-contacted-by-vince-mcmahon-while-he-was-still-contracted-to-wcw": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-12T15:02:56.072Z"
+  "at": "2026-12-12T15:15:07.645Z"
  },
  "https://www.fightful.com/wrestling/complete-wwe-roster": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
