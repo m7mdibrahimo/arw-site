@@ -1,4 +1,19 @@
 {
+ "https://www.ringsidenews.com/bayley-superfan-izzy-moreno-quits-pro-wrestling-told-wwe-wasnt-interested-signing-her": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T11:49:37.528Z"
+ },
+ "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، المصدر مابيربطش المصارع بالاتحاد ده: WWE جي أوسو — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-12T11:47:45.425Z"
+ },
+ "https://www.ringsidenews.com/wwe-wrestlepalooza-results-highlights-key-moments-december-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T11:47:17.503Z"
+ },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -64,6 +79,11 @@
   "retry": true,
   "at": "2026-12-12T11:35:05.138Z"
  },
+ "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T11:34:51.904Z"
+ },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-2026-preview-start-time-how-to-watch-location-12-11": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -83,6 +103,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T11:33:18.492Z"
+ },
+ "https://www.ringsidenews.com/oba-femi-featured-new-wwe-promo-amid-uncertainty-his-future": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-12T11:32:16.627Z"
  },
  "https://www.fightful.com/wrestling/jordynne-grace-and-ivy-nile-competing-in-npc-national-championships": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («ستشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («ستخوضان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
@@ -113,31 +138,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T11:27:40.001Z"
- },
- "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T11:34:51.904Z"
- },
- "https://www.ringsidenews.com/oba-femi-featured-new-wwe-promo-amid-uncertainty-his-future": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-12T11:32:16.627Z"
- },
- "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T11:35:25.263Z"
- },
- "https://www.ringsidenews.com/wwe-wrestlepalooza-results-highlights-key-moments-december-12-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T11:34:21.478Z"
- },
- "https://www.ringsidenews.com/oba-femi-featured-new-wwe-promo-amid-uncertainty-his-future": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-12T11:32:16.627Z"
  },
  "https://www.ringsidenews.com/wwe-wrestlepalooza-2026-ticket-sales-fall-short-last-years-crown-jewel-perth": {
   "reason": "المراجعة رفضته: المصدر بيقول إن اللقب اتنقل (recaptured / captured / new champions) والخبر كتبه «يدافع سامي زين عن بطولة WWE بلا منازع أمام كيفن أوينز، بينما يلتقي فين بالور مع غونتر، ويتحالف سي ام ب» كأن الأبطال احتفظوا بيه — اكتب مين انتزع اللقب من مين",
@@ -1998,15 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-06T15:33:47.904Z"
- },
- "https://www.wrestlinginc.com/2337267/roh-final-battle-2026-adam-priest-mens-world-television-championship": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-06T15:32:25.296Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-doesnt-think-wrestlemania-will-happen-in-saudi-arabia-if-that-happens-theyll-lose-the-american-market-altogether": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T15:30:15.174Z"
  }
 }
