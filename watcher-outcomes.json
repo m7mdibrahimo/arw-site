@@ -1,8 +1,13 @@
 {
+ "https://www.ringsidenews.com/bayley-announces-2026-holiday-toy-drive-support-foster-children": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T17:59:16.165Z"
+ },
  "https://www.ringsidenews.com/jordynne-grace-earns-ifbb-pro-card-npc-national-bodybuilding-championships": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T17:47:26.417Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T17:58:15.474Z"
  },
  "https://www.fightful.com/wrestling/njpw-announces-full-lineup-for-world-tag-league-2026-finals": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-06T22:04:54.713Z"
- },
- "https://www.ringsidenews.com/tommaso-ciampa-already-dealing-knee-issues-before-suffering-broken-nose-aew": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: John Cena",
-  "retry": true,
-  "at": "2026-12-06T21:48:47.515Z"
  }
 }
