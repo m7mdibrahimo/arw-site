@@ -10,14 +10,19 @@
   "at": "2026-12-12T11:32:16.627Z"
  },
  "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T11:29:50.518Z"
+  "at": "2026-12-12T11:35:25.263Z"
  },
  "https://www.ringsidenews.com/wwe-wrestlepalooza-results-highlights-key-moments-december-12-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T11:28:29.748Z"
+  "at": "2026-12-12T11:34:21.478Z"
+ },
+ "https://www.ringsidenews.com/oba-femi-featured-new-wwe-promo-amid-uncertainty-his-future": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-12T11:32:16.627Z"
  },
  "https://www.ringsidenews.com/wwe-wrestlepalooza-2026-ticket-sales-fall-short-last-years-crown-jewel-perth": {
   "reason": "المراجعة رفضته: المصدر بيقول إن اللقب اتنقل (recaptured / captured / new champions) والخبر كتبه «يدافع سامي زين عن بطولة WWE بلا منازع أمام كيفن أوينز، بينما يلتقي فين بالور مع غونتر، ويتحالف سي ام ب» كأن الأبطال احتفظوا بيه — اكتب مين انتزع اللقب من مين",
