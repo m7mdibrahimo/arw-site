@@ -1,23 +1,13 @@
 {
- "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T11:54:20.350Z"
- },
- "https://www.ringsidenews.com/bayley-superfan-izzy-moreno-quits-pro-wrestling-told-wwe-wasnt-interested-signing-her": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T11:49:37.528Z"
- },
  "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، المصدر مابيربطش المصارع بالاتحاد ده: WWE جي أوسو — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-12T11:47:45.425Z"
+  "at": "2026-12-12T12:07:43.537Z"
  },
  "https://www.ringsidenews.com/wwe-wrestlepalooza-results-highlights-key-moments-december-12-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T11:47:17.503Z"
+  "at": "2026-12-12T12:06:40.125Z"
  },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -59,6 +49,11 @@
   "retry": false,
   "at": "2026-12-12T11:54:40.228Z"
  },
+ "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T11:54:20.350Z"
+ },
  "https://www.fightful.com/wrestling/aaw-windy-city-classic-xxi-results-and-stream-11-20": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -99,15 +94,15 @@
   "retry": true,
   "at": "2026-12-12T11:49:49.356Z"
  },
+ "https://www.ringsidenews.com/bayley-superfan-izzy-moreno-quits-pro-wrestling-told-wwe-wasnt-interested-signing-her": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T11:49:37.528Z"
+ },
  "https://www.fightful.com/wrestling/deonna-purrazzo-announced-for-bloodsport-reborn": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-12T11:49:05.892Z"
- },
- "https://www.ringsidenews.com/oba-femi-featured-new-wwe-promo-amid-uncertainty-his-future": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-12T11:32:16.627Z"
  },
  "https://www.fightful.com/wrestling/jordynne-grace-and-ivy-nile-competing-in-npc-national-championships": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -133,6 +128,11 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T11:44:41.162Z"
+ },
+ "https://www.ringsidenews.com/oba-femi-featured-new-wwe-promo-amid-uncertainty-his-future": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-12T11:32:16.627Z"
  },
  "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-weigh-in-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
