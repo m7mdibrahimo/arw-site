@@ -2572,8 +2572,11 @@ export async function runWatcherPoll(env: Env): Promise<void> {
     const nowMs = Date.now();
     const byKey = new Map(items.map((it: any) => [sanitizeKey(normalizeArticleUrl(env.SITE_ORIGIN + (it.url || ""))), it]));
     const recent6 = recentEventWords(items, nowMs, 6);
+    // the live section's shows, to know which show a held result is about (waitsForShow)
+    let liveShows: LiveShowRef[] = [];
+    try { const ls = await loadLiveState(env.ANALYTICS as any); liveShows = Object.values(applyLiveManual(ls.shows || {}, ls.manual)); } catch {}
     const due = Object.entries(state.held || {}).filter(([k, h]) => h && !h.releasedAt && !h.dismissedAt
-      && nowMs - h.at < 36 * 3600_000 && (nowMs >= holdUntil(h) || !stillSpoiler(h, byKey.get(k), recent6)));
+      && nowMs - h.at < 36 * 3600_000 && ((nowMs >= holdUntil(h) && !waitsForShow(h, items, nowMs, liveShows)) || !stillSpoiler(h, byKey.get(k), recent6)));
     if (due.length) {
       state.released = state.released || {};
       for (const [k, h] of due) {
@@ -2581,7 +2584,7 @@ export async function runWatcherPoll(env: Env): Promise<void> {
         for (const p of ["telegram", "facebook", "instagram", "x"] as const) delete state[p][k];
         for (const d of Object.keys(state.deferrals || {})) if (d.endsWith(`:${k}`)) delete state.deferrals![d];
         h.releasedAt = nowMs;
-        h.by = nowMs >= holdUntil(h) ? (h.reason === "return" ? "تلقائي بعد ١٨ ساعة" : "تلقائي بعد ٦ ساعات من نهاية العرض") : "تلقائي: مفيهوش حرق";
+        h.by = nowMs >= holdUntil(h) ? (h.reason === "return" ? "تلقائي بعد ١٨ ساعة" : showWords(h, items, nowMs, liveShows).length ? "تلقائي بعد نزول العرض مترجم" : "تلقائي بعد ٦ ساعات من نهاية العرض") : "تلقائي: مفيهوش حرق";
       }
       const w = await githubWriteState(env, state, currentSha, `social shield: release ${due.length} held stor${due.length === 1 ? "y" : "ies"} after 18 hours`).catch(() => ({ ok: false }));
       if (!w.ok) return; // someone else wrote first: next minute reads the fresh state
@@ -3051,6 +3054,42 @@ export function holdUntil(h: { at: number; reason?: string; endAt?: number }): n
   if (h.reason === "return") return h.at + HOLD_RELEASE_MS;
   return Math.min(h.at + HOLD_RELEASE_MS, (Number(h.endAt) || h.at) + SPOILER_AFTER_SHOW_MS);
 }
+/** The show a held result is about, as the words of a results report («نتائج عرض WWE Wrestlepalooza …») from the last
+ *  two days that the story names */
+export type LiveShowRef = { name?: string; ar?: string; prog?: string; start: number; end: number };
+const SHOW_GENERIC = new Set(["live", "night", "show", "results", "special", "edition", "episode", "updates", "with", "from", "wrestling", "championship", "wwe", "aew", "tna", "roh", "njpw", "the", "and", "vs", "ppv", "card", "main", "fight", "boxing", "ufc", "pfl"]);
+export function showWords(h: { at?: number; title?: string; lead?: string; note?: string }, items: any[], now = Date.now(), live: LiveShowRef[] = []): string[] {
+  const text = `${h.title || ""} ${h.lead || ""} ${h.note || ""}`;
+  const out = new Set(recentEventWords(items, now, 48).filter((w) => namesRecentEvent(text, [w])));
+  // …and the live section's shows (a big show may have no results report: Wrestlepalooza had none): one that had
+  // started by the hold and ended in the last two days, named in the story by its English name («Wrestlepalooza»,
+  // «SmackDown») or its Arabic one («راسلبالوزا»)
+  const at = Number(h.at) || now;
+  for (const s of live || []) {
+    if (!(s.start <= at + 3_600_000 && now - s.end < 48 * 3_600_000)) continue;
+    const ws = String(s.name || "").toLowerCase().match(/[a-z][a-z'-]{2,}/g) || [];
+    const own = ws.filter((w) => !SHOW_GENERIC.has(w) && !/^\d/.test(w));
+    const arName = String(s.ar || "").replace(/^عرض\s+/, "").replace(/\s+\d{4}$/, "").trim();
+    const hit = own.filter((w) => namesRecentEvent(text, [w]));
+    if (hit.length) hit.forEach((w) => out.add(w));
+    else if (arName.length >= 3 && text.includes(arName)) own.forEach((w) => out.add(w));
+  }
+  return [...out];
+}
+/** A result or a moment from a show stays off social until the show itself is on the site, translated (owner 2026-12-12,
+ *  two Wrestlepalooza results went to Telegram six hours after the show while its translation wasn't up yet: «الاخبار
+ *  دي نزلت دي هتحرق اكيد لان انا لسه منزلتش العرض مترجمة … مش عايز المشكلة دي تتكرر تاني»). True while the story names
+ *  a show of the last two days and no show page of it was published since. A return keeps its own 18 hours. A hold
+ *  that names no show goes by the six hours as before; one whose show never comes is never posted (36 h, stale). */
+export function waitsForShow(h: { at: number; reason?: string; title?: string; lead?: string; note?: string; endAt?: number }, items: any[], now = Date.now(), live: LiveShowRef[] = []): boolean {
+  if (h.reason === "return") return false;
+  const words = showWords(h, items, now, live);
+  if (!words.length) return false;
+  const from = (Number(h.endAt) || h.at) - 12 * 3600_000;
+  return !(items || []).some((it: any) => it?.kind === "show"
+    && Math.max(Date.parse(it?.date || "") || 0, Date.parse(it?.published_at || "") || 0) >= from
+    && namesRecentEvent(`${it?.title || ""} ${it?.headline || ""}`, words));
+}
 /** When the show a story talks about ended: the newest update of a results report («نتائج عرض …») from the last
  *  12 hours whose show the text names; 0 when it names none. */
 export function showEndFor(text: unknown, items: any[], now = Date.now()): number {
@@ -3070,11 +3109,15 @@ async function studioHeld(env: Env) {
   // Recorded by the shield when it holds a story (older ones were filled in once from its commits)
   const held: Record<string, HeldEntry> = { ...(state.held || {}) };
   const now = Date.now();
+  // which holds wait for their show's translation (waitsForShow): the site's recent pages and the live section's shows
+  const recent: any[] = await fetch(cacheBust(`${env.SITE_ORIGIN}/watcher-recent-content.json`)).then((r): Promise<any> => (r.ok ? r.json() : Promise.resolve([]))).catch(() => []);
+  let liveShows: LiveShowRef[] = [];
+  try { const ls = await loadLiveState(env.ANALYTICS as any); liveShows = Object.values(applyLiveManual(ls.shows || {}, ls.manual)); } catch {}
   const items = Object.entries(held)
     .filter(([, h]) => h && now - (h.releasedAt || h.dismissedAt || h.at) < HELD_WINDOW_MS)
     .map(([key, h]) => {
       const after = (p: string) => (h.releasedAt && Number(state[p]?.[key]) > h.releasedAt ? Number(state[p][key]) : 0);
-      return { ...h, key, until: holdUntil(h), sent: h.releasedAt ? { telegram: after("telegram"), facebook: after("facebook"), instagram: after("instagram") } : null };
+      return { ...h, key, until: holdUntil(h), ...(!h.releasedAt && !h.dismissedAt && Array.isArray(recent) && waitsForShow(h, recent, now, liveShows) ? { waitShow: 1 } : {}), sent: h.releasedAt ? { telegram: after("telegram"), facebook: after("facebook"), instagram: after("instagram") } : null };
     })
     .sort((a, b) => (b.at || 0) - (a.at || 0));
   return { success: true, items };
