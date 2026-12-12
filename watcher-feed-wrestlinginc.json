@@ -1,5 +1,15 @@
 [
   {
+    "id": 2961274227,
+    "link": "https://www.wrestlinginc.com/2343065/wwe-jbl-roman-reigns-the-rock-time-passed-hall-fame/",
+    "date": "Sat, 12 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-12T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE Hall Of Famer Thinks The Time For Roman Reigns Vs. The Rock Has Passed"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-hall-of-famer-thinks-the-time-for-roman-reigns-vs-the-rock-has-passed/l-intro-1796971701.jpg"
+  },
+  {
     "id": 1252280662,
     "link": "https://www.wrestlinginc.com/2344250/wwe-nxt-tables-ladders-chairs-december-12-2026/",
     "date": "Sat, 12 Dec 2026 21:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE SmackDown - 12/11/2026: 3 Things We Hated & 3 Things We Loved"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-12112026-3-things-we-hated-3-things-we-loved/l-intro-1797061125.jpg"
-  },
-  {
-    "id": 1580133623,
-    "link": "https://www.wrestlinginc.com/2344030/wwe-wrestlepalooza-2026-full-final-card/",
-    "date": "Sat, 12 Dec 2026 05:00:00 +0000",
-    "date_gmt": "2026-12-12T05:00:00.000Z",
-    "title": {
-      "rendered": "WWE Wrestlepalooza 2026: Full & Final Card"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-wrestlepalooza-2026-full-final-card/l-intro-1797022658.jpg"
   }
 ]
