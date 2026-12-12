@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2342537/wwe-wrestlemania-43-jevon-evans-reveals-specific-goal-two-championships": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-12T18:23:30.124Z"
+ },
  "https://www.ringsidenews.com/adam-priest-blasts-aew-wrestlers-complaining-about-free-catering-taking-advantage-tony-khan": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -8,11 +13,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-12T18:18:18.184Z"
- },
- "https://www.wrestlinginc.com/2342537/wwe-wrestlemania-43-jevon-evans-reveals-specific-goal-two-championships": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-12T18:05:19.903Z"
  },
  "https://www.fightful.com/wrestling/njpw-announces-full-lineup-for-world-tag-league-2026-finals": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
