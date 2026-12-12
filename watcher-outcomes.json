@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2342537/wwe-wrestlemania-43-jevon-evans-reveals-specific-goal-two-championships": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-12T18:05:19.903Z"
+ },
  "https://www.ringsidenews.com/bayley-announces-2026-holiday-toy-drive-support-foster-children": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1998,10 +2003,5 @@
   "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
   "retry": true,
   "at": "2026-12-06T22:25:56.715Z"
- },
- "https://www.ringsidenews.com/sunil-singh-makes-ring-return-just-three-months-suffering-collapsed-lung": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T22:04:54.713Z"
  }
 }
