@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T11:14:11.506Z"
+ },
  "https://www.ringsidenews.com/wwe-wrestlepalooza-2026-ticket-sales-fall-short-last-years-crown-jewel-perth": {
   "reason": "المراجعة رفضته: المصدر بيقول إن اللقب اتنقل (recaptured / captured / new champions) والخبر كتبه «يدافع سامي زين عن بطولة WWE بلا منازع أمام كيفن أوينز، بينما يلتقي فين بالور مع غونتر، ويتحالف سي ام ب» كأن الأبطال احتفظوا بيه — اكتب مين انتزع اللقب من مين",
   "retry": true,
@@ -13,11 +18,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T11:07:29.552Z"
- },
- "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T10:55:43.394Z"
  },
  "https://www.ringsidenews.com/final-wwe-nxt-tlc-2026-betting-odds-reveal-three-potential-title-changes": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
