@@ -282,3 +282,16 @@ test('Google first: no pop from a close button, a 3 s gap, no ad box over the pa
   assert.deepEqual(ads.pageGate, { wait: 0 }, 'the box between pages: no countdown');
   assert.match(sx, /if \(!ref \|\| ref !== location\.host\) return;/, 'never on a page reached from Google or another site');
 });
+
+test('the safe extras: a pinned phone strip and a «tired of ads?» note every 5th pop (owner 2026-12-12)', async () => {
+  const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
+  const ads = (await import('../_data/ads.js')).default as any;
+  assert.deepEqual(ads.slots.anchor, { t: 'b', k: 'dda1cc4188deb500aa99df5341c8d852', w: 320, h: 50 });
+  assert.deepEqual(ads.nudge, { every: 5, minutes: 30 });
+  const ti = fs.readFileSync(path.join(__dirname, '../_includes/theme-init.njk'), 'utf8');
+  assert.match(ti, /"nudge": ads\.nudge/);
+  assert.match(sx, /anchor\(\); social\(\);/);
+  assert.match(sx, /\.arw-pr,\.arw-go,\.arw-nudge,/, 'the note\'s own link opens no pop');
+  assert.match(sx, /html\.arw-is-prem \.arw-anchor,html\.arw-is-prem \.arw-nudge\{display:none!important\}/);
+  assert.match(sx, /if \(nb\) \{ nb\.style\.bottom/);
+});

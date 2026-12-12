@@ -17,7 +17,13 @@
       '.arw-ad-tag a{color:#b7790f;font-weight:800;text-decoration:none}html.arw-dark .arw-ad-tag a{color:#ffd25a}' +
       '.arw-sb{position:fixed;left:0;bottom:0;z-index:900;border:0;width:400px;max-width:100vw;height:200px;' +
       'pointer-events:none;background:transparent;color-scheme:light}' +
-      'html.arw-is-prem .arw-sb,html.arw-is-prem .arw-rail{display:none!important}';
+      '.arw-anchor{position:fixed;left:0;right:0;bottom:0;z-index:905;background:rgba(255,255,255,.96);box-shadow:0 -1px 6px rgba(0,0,0,.12);padding:3px 0}' +
+      'html.arw-dark .arw-anchor{background:rgba(20,20,24,.96)}' +
+      '.arw-anchor-x{position:absolute;top:50%;left:1px;transform:translateY(-50%);width:24px;height:28px;border:0;background:transparent;color:#777;font-size:20px;line-height:28px;padding:0;cursor:pointer}' +
+      '.arw-nudge{position:fixed;left:8px;right:8px;bottom:0;z-index:906;display:flex;align-items:center;gap:8px;margin:0 auto 6px;max-width:560px;padding:8px 10px;border-radius:10px;background:#1f2937;color:#fff;font-size:13px;line-height:1.5;box-shadow:0 2px 10px rgba(0,0,0,.25)}' +
+      '.arw-nudge-t{flex:1}.arw-nudge-go{flex:none;background:#f5b301;color:#111;font-weight:800;border-radius:8px;padding:5px 10px;text-decoration:none;white-space:nowrap}' +
+      '.arw-nudge-x{flex:none;border:0;background:transparent;color:#cbd5e1;font-size:18px;line-height:1;padding:2px 4px;cursor:pointer}' +
+      'html.arw-is-prem .arw-sb,html.arw-is-prem .arw-rail,html.arw-is-prem .arw-anchor,html.arw-is-prem .arw-nudge{display:none!important}';
     document.head.appendChild(s);
   }
 
@@ -125,6 +131,28 @@
 
   // the social bar: the network's corner box, in a frame pinned to the screen's corner; it lets clicks through to the
   // page until the box is there, then takes only the box's height
+  // a 320×50 strip pinned to the bottom of a phone's screen, above the site's menu (owner 2026-12-12: the safe ideas,
+  // «أيوه اعملهم»). Small — the strip plus the menu stay far under the 30% of the screen Google's ad rules allow — with
+  // its own × that opens nothing; gone for the visit once closed. Phones only (a desktop has the side rails).
+  var an = null;
+  function anchor() {
+    var A = S.anchor;
+    if (!A || !A.k || (window.innerWidth || 1e4) >= 760) return;
+    if (/^\/(premium|account|go|login|signup)(\/|$)/.test(location.pathname)) return;
+    try { if (sessionStorage.getItem('arw-anchor-x')) return; } catch (x) {}
+    an = document.createElement('div');
+    an.className = 'arw-anchor';
+    var f = document.createElement('iframe');
+    f.src = F + '/f?t=b&k=' + A.k + '&w=' + A.w + '&h=' + A.h + '&id=anchor';
+    f.title = 'إعلان'; f.setAttribute('scrolling', 'no'); f.setAttribute('frameborder', '0');
+    f.style.cssText = 'border:0;display:block;margin:0 auto;width:' + A.w + 'px;height:' + A.h + 'px;max-width:100%';
+    var x = document.createElement('button'); x.type = 'button'; x.className = 'arw-anchor-x'; x.setAttribute('aria-label', 'إغلاق'); x.textContent = '×';
+    x.addEventListener('click', function () { try { sessionStorage.setItem('arw-anchor-x', '1'); } catch (e) {} if (an && an.parentNode) an.parentNode.removeChild(an); an = null; lift(); });
+    an.appendChild(f); an.appendChild(x);
+    document.body.appendChild(an);
+    lift();
+  }
+
   var sb = null;
   function social() {
     if (!C.social || !/^[a-f0-9]{32}$/.test(C.social)) return;
@@ -136,10 +164,11 @@
   }
   // on a phone the site's menu sits at the bottom of the screen: the box goes just above it, not behind it
   function lift() {
-    if (!sb) return;
     var nav = document.querySelector('.arw-bottom-nav'), b = 0;
     if (nav && getComputedStyle(nav).display !== 'none') b = Math.max(0, Math.round(window.innerHeight - nav.getBoundingClientRect().top));
-    sb.style.bottom = b + 'px';
+    if (an) { an.style.bottom = b + 'px'; b += an.offsetHeight; }
+    if (nb) { nb.style.bottom = b + 'px'; b += nb.offsetHeight; }
+    if (sb) sb.style.bottom = b + 'px';
   }
 
   window.addEventListener('message', function (e) {
@@ -187,8 +216,29 @@
     if (due) st.r = (st.r || 0) + 1;
     mem = st;
     try { localStorage.setItem('arw-pop-st', JSON.stringify(st)); } catch (x) {}
-    if (due) window.open(url, '_blank', 'noopener');
+    if (due) { window.open(url, '_blank', 'noopener'); nudge(st.r); }
     return due;
+  }
+
+  // after every C.nudge.every-th pop, a small note at the bottom: tired of ads? the membership has none (owner 2026-12-12:
+  // «اقرفهم بالاعلانات لدرجة انهم يشتركو … بطريقة غير مباشرة … وعايز الموقع امن»). A small bar under the page's
+  // content, never over it, with its own close button that opens nothing — the kind Google leaves alone. At most once
+  // in C.nudge.minutes.
+  var nb = null;
+  function nudge(r) {
+    var N = C.nudge;
+    if (!N || !r || r % Math.max(1, Number(N.every) || 5) || nb) return;
+    var last = 0; try { last = Number(localStorage.getItem('arw-nudge-t')) || 0; } catch (x) {}
+    if (Date.now() - last < (Number(N.minutes) || 30) * 6e4) return;
+    if (/^\/(premium|account)(\/|$)/.test(location.pathname)) return;
+    try { localStorage.setItem('arw-nudge-t', String(Date.now())); } catch (x) {}
+    nb = document.createElement('div');
+    nb.className = 'arw-nudge'; nb.setAttribute('role', 'status');
+    nb.innerHTML = '<span class="arw-nudge-t">سئمت الإعلانات؟ تصفّح الموقع بلا أي إعلان مع العضوية المميزة</span>' +
+      '<a class="arw-nudge-go" href="/premium/">اشترك الآن</a><button type="button" class="arw-nudge-x" aria-label="إغلاق">×</button>';
+    nb.querySelector('.arw-nudge-x').addEventListener('click', function () { if (nb && nb.parentNode) nb.parentNode.removeChild(nb); nb = null; lift(); });
+    document.body.appendChild(nb);
+    lift();
   }
   var PLAYER = '#wdPoster,#lvPoster,.srv-row:not(.is-locked):not(.is-prem),.lv-srv[data-play]';
   function pop() {
@@ -203,7 +253,7 @@
       // علي اي حاجة في الاطارات او الاعلانات سواء علامة اكس او كلوز او اي حاجة تفتح صفحة منبثقة علطول»). Left out only
       // what opens its own pop already: the box before a show or page, the waiting page's button, a download card, and
       // the players (below). On the window, before anything in the page can stop the click.
-      if (t && t.closest && t.closest('.arw-pr,.arw-go,.dl-site-card,' + PLAYER)) return;
+      if (t && t.closest && t.closest('.arw-pr,.arw-go,.arw-nudge,.dl-site-card,' + PLAYER)) return;
       // never a close button, ours or a network's (owner 2026-12-12, later: «لو في اي حاجة ممكن جوجل بسببها يخلي موقعي
       // يضيع من خانات البحث … شيلها»): an ad opening from «×» or «Close» is the «misleading» element Chrome's review
       // names, and a site found doing it loses its pops and may be marked in Google — the close buttons of 12-10 are out
@@ -436,6 +486,6 @@
     setTimeout(lay, 600);
   }
 
-  function go() { css(); place(); story(); watch(); grids(); fill(); social(); rails(); pop(); players(); overlay(); pageGate(); }
+  function go() { css(); place(); story(); watch(); grids(); fill(); anchor(); social(); rails(); pop(); players(); overlay(); pageGate(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();

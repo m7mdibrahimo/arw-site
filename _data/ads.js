@@ -40,7 +40,12 @@ module.exports = {
     strip: { desktop: { t: "b", k: "4cad106df846729536a062dd62a53adf", w: 468, h: 60 }, mobile: { t: "b", k: "dda1cc4188deb500aa99df5341c8d852", w: 320, h: 50 } },
     inline: { t: "b", k: "9ac40c2e2e5f5c809304a0eea96dbdff", w: 300, h: 250 },
     native: { t: "n", k: "f94fa42d357de8273771731d9656f234" },
+    // the strip pinned to the bottom of a phone's screen (assets/sx.js anchor(); owner 2026-12-12, «أيوه اعملهم»)
+    anchor: { t: "b", k: "dda1cc4188deb500aa99df5341c8d852", w: 320, h: 50 },
   },
+  // after every 5th pop, a small «tired of ads? the membership has none» note at the bottom, at most once in 30 minutes
+  // (owner 2026-12-12: «اقرفهم بالاعلانات لدرجة انهم يشتركو … بطريقة غير مباشرة»); assets/sx.js nudge()
+  nudge: { every: 5, minutes: 30 },
   // the pop (owner 2026-12-09: «اعلانات بوب اب … فعل كله»): the first click of a visit opens Adsterra's link in a new
   // tab, then every `every`-th click and every press of a server, never two within `seconds` (owner, the same night:
   // every click was «اوفر», a wait of minutes felt like none; «في الموقع كله … بذكاء»). A plain link opened by
