@@ -1,8 +1,8 @@
 {
  "https://www.ringsidenews.com/andy-williams-memorial-wrestling-comedy-show-announced-march-2027-buffalo": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T19:12:46.201Z"
+  "at": "2026-12-12T19:21:53.964Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-knocks-wrestlers-that-complain-about-aew-roh-catering-get-fucked": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -38,86 +38,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T19:16:22.527Z"
- },
- "https://www.fightful.com/wrestling/chad-gable-says-his-nose-looked-like-a-horror-scene-on-the-morning-of-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:16:08.124Z"
- },
- "https://www.fightful.com/wrestling/tiffany-stratton-denies-she-needed-blake-monroe-to-defeat-chelsea-green-at-wwe-wrestlepalooza-says-chelsea-can-have-a-rematch-anytime": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:16:08.040Z"
- },
- "https://www.fightful.com/wrestling/lucha-libre-aaa-preview-start-time-how-to-watch-location-12-12": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T19:16:07.983Z"
- },
- "https://www.fightful.com/wrestling/946-defeat-cm-punk-and-seth-rollins-at-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:14:25.866Z"
- },
- "https://www.fightful.com/wrestling/watch-wrestlepalooza-post-show-dec-12-2026": {
-  "reason": "المراجعة رفضته: المتن (343 حرف) أطول بكثير من المصدر (67 حرف) — حشو",
-  "retry": false,
-  "at": "2026-12-12T19:14:25.813Z"
- },
- "https://www.fightful.com/wrestling/the-demon-finn-balor-slays-gunther-at-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:13:30.700Z"
- },
- "https://www.fightful.com/wrestling/chad-gable-regains-wwe-intercontinental-title-at-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:13:30.597Z"
- },
- "https://www.fightful.com/wrestling/sami-zayn-retains-undisputed-wwe-title-at-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:13:30.515Z"
- },
- "https://www.fightful.com/wrestling/wwe-honors-jermaine-haley-bronson-reed-to-open-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:13:30.466Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-tlc-2026-preview-start-time-how-to-watch-12-12": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:13:30.379Z"
- },
- "https://www.fightful.com/wrestling/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T19:13:30.270Z"
- },
- "https://www.fightful.com/wrestling/elf-cosmetics-returns-as-sole-beauty-sponsor-of-wonder-women-of-wrestling": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-12T19:13:30.217Z"
- },
- "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-11-2026-mike-bailey-sky-team-vs-soberano-jr-yutani-hermanos-calavera-gran-alternativa-begins-more": {
-  "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الخامسة: الدور الأول من بطولة غران أليترناتيفا",
-  "retry": true,
-  "at": "2026-12-12T19:12:27.619Z"
- },
- "https://www.fightful.com/wrestling/psycho-clown-vs-el-carnicero-added-to-12-12-aaa-on-fox": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T19:11:27.564Z"
- },
- "https://www.fightful.com/wrestling/izzy-moreno-legitimately-leaving-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T19:10:30.641Z"
- },
- "https://www.fightful.com/wrestling/jordynne-grace-gets-her-ifbb-pro-card": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T19:09:34.098Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-addresses-his-wwe-championship-match-victory-at-wwe-wrestlepalooza-this-championship-run-is-not-over-not-tonight-not-tomorrow-night-its-not-over": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
