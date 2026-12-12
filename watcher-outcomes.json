@@ -1888,30 +1888,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-06T15:30:15.103Z"
- },
- "https://www.fightful.com/wrestling/sheamus-meeting-fans-and-being-involved-with-the-fans-is-the-most-important-thing": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T15:21:04.244Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-the-biggest-thing-of-my-career-was-my-retirement-match-with-shawn-michaels": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-06T15:17:19.884Z"
- },
- "https://www.fightful.com/wrestling/roh-tv-spoilers-taped-on-12-5": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T14:52:44.287Z"
- },
- "https://www.ringsidenews.com/jordynne-grace-shows-off-insane-gym-progress-ahead-bodybuilding-competition": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T14:45:53.286Z"
- },
- "https://www.wrestlinginc.com/2335594/aew-zayda-steel-believes-industry-benefit-old-school-mentality-wrestlers-court": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T14:20:09.190Z"
  }
 }
