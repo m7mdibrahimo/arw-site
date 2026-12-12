@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jordynne-grace-earns-ifbb-pro-card-npc-national-bodybuilding-championships": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T17:47:26.417Z"
+ },
  "https://www.fightful.com/wrestling/njpw-announces-full-lineup-for-world-tag-league-2026-finals": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: John Cena",
   "retry": true,
   "at": "2026-12-06T21:48:47.515Z"
- },
- "https://www.ringsidenews.com/mjf-addresses-eventually-leaving-professional-wrestling-hollywood": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-06T21:41:11.502Z"
  }
 }
