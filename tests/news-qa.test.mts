@@ -774,3 +774,12 @@ test("glued_result_names: a results line with the winner and loser glued togethe
     assert.ok(!codes(ok).includes("glued_result_names"), ok);
   assert.ok(BLOCKING_QA_CODES.includes("glued_result_names"));
 });
+
+test("«ارتفع عدد مشاهدي وتقييمات العرض» while the rating fell is blocked (INCIDENTS #1628)", () => {
+  const bad = "ارتفع عدد مشاهدي وتقييمات عرض WWE NXT في البث الذي أقيم يوم الثلاثاء. وحقق العرض تقييم 0.09، منخفضا عن تقييم 0.11.";
+  assert.ok(checkArticle("ارتفاع عدد مشاهدي NXT", bad).some((i) => i.code === "viewership_direction_mixed"));
+  assert.ok(BLOCKING_QA_CODES.includes("viewership_direction_mixed"));
+  const good = "ارتفع عدد مشاهدي عرض WWE NXT في البث الذي أقيم يوم الثلاثاء. وحقق العرض تقييم 0.09، منخفضا عن تقييم 0.11.";
+  assert.ok(!checkArticle("ارتفاع عدد مشاهدي NXT", good).some((i) => i.code === "viewership_direction_mixed"));
+  assert.ok(!checkArticle("عنوان", "ارتفع عدد مشاهدي وتقييمات العرض، مرتفعا عن الأسبوع الماضي.").some((i) => i.code === "viewership_direction_mixed"));
+});
