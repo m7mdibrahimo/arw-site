@@ -556,9 +556,10 @@ export function fightShows(evs: FightEvent[], prev: Record<string, Show>, now: n
     }
     out[key] = {
       key, slug: `${p.key}-${d}-${m}-${y}`, date: ev.date, fed: p.fed, prog: p.key, ar: p.ar, name: ev.name,
-      // the main card, not the first prelim (owner 2026-12-12: «… شغال بقالوا ساعتين … متتكررش تاني»): ESPN gives each bout
-      // its block's start, so the last block is the main card. The servers are on the page before it all the same.
-      start: ev.last, how: "countdown", end: ev.last + FIGHT_TAIL, srcImg: ev.img || null, img: old?.img || null, srcs: links.length ? ["realfight"] : [],
+      // from the first prelim: the prelims are fights too (owner 2026-12-12, after an hour of main-card starts: «عادي خلاص لو
+      // ده كان وقت العروض التمهيدية فا خلاص سيبه»). A wrestling PLE's KickOff is not a show and still never counts
+      // (findStart).
+      start: ev.start, how: "countdown", end: ev.last + FIGHT_TAIL, srcImg: ev.img || null, img: old?.img || null, srcs: links.length ? ["realfight"] : [],
       links, firstAt: old?.firstAt || now,
       ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}), ...(old.pageStart ? { pageStart: old.pageStart } : {}) } : {}),
       ...(old?.imgTry ? { imgTry: old.imgTry } : {}),

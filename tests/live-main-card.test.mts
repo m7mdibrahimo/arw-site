@@ -23,12 +23,10 @@ test('two countdowns and no words: the main card\'s countdown', () => {
   assert.equal(new Date(findStart(one, '2026-11-25')!.at).toISOString(), '2026-11-26T01:00:00.000Z', 'a single countdown as before');
 });
 
-test('a fight card starts at its main card; the servers are there from the day before all the same', () => {
+test('a fight card starts at its first prelim — the prelims are fights (owner 2026-12-12: «لو ده كان وقت العروض التمهيدية فا خلاص سيبه»)', () => {
   const t = (s: string) => Date.parse(s);
   const ev = { id: 'ufc-1', lg: 'ufc', name: 'UFC 335: Oliveira vs. Lopes', date: '2026-12-12', start: t('2026-12-12T22:00Z'), last: t('2026-12-13T02:00Z') };
-  const out = fightShows([ev as any], {}, t('2026-12-12T12:00Z'));
-  const s = Object.values(out)[0] as any;
-  assert.equal(new Date(s.start).toISOString(), '2026-12-13T02:00:00.000Z');
-  assert.equal(s.slug, 'ufc-335-12-12-2026', 'the page keeps its address');
-  assert.ok(s.links.length > 0);
+  const s = Object.values(fightShows([ev as any], {}, t('2026-12-12T12:00Z')))[0] as any;
+  assert.equal(new Date(s.start).toISOString(), '2026-12-12T22:00:00.000Z');
+  assert.equal(new Date(s.end).toISOString(), '2026-12-13T05:00:00.000Z');
 });

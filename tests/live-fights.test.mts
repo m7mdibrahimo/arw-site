@@ -83,10 +83,7 @@ test("a card keeps its page, picture and first-seen time from one minute to the 
   assert.equal(next.img, "/content/images/live-ufc-335-12-12-2026.jpg");
   assert.equal(next.firstAt, t1);
   assert.equal(next.links[0].at, first[k].links[0].at);
-  // live from the main card (the last block), not the first prelim (owner 2026-12-12)
-  const pre = publicData(applyManual({ [k]: next }, null), Date.parse("2026-12-12T23:00Z")).shows.find((x: any) => x.k === "ufc-335-12-12-2026");
-  assert.equal(pre?.st, "soon");
-  const live = publicData(applyManual({ [k]: next }, null), Date.parse("2026-12-13T02:30Z")).shows.find((x: any) => x.k === "ufc-335-12-12-2026");
+  const live = publicData(applyManual({ [k]: next }, null), Date.parse("2026-12-12T23:00Z")).shows.find((x: any) => x.k === "ufc-335-12-12-2026");
   assert.equal(live?.st, "live");
   assert.equal(live?.n, 12);
   assert.equal(publicData(applyManual({ [k]: next }, null), Date.parse("2026-12-13T05:01Z")).shows.find((x: any) => x.k === "ufc-335-12-12-2026")?.st, "ended");
