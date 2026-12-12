@@ -1,23 +1,23 @@
 {
- "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+ "https://www.ringsidenews.com/wwe-wrestlepalooza-2026-ticket-sales-fall-short-last-years-crown-jewel-perth": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T10:55:43.394Z"
- },
- "https://www.ringsidenews.com/final-wwe-nxt-tlc-2026-betting-odds-reveal-three-potential-title-changes": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-12T10:39:17.368Z"
+  "at": "2026-12-12T11:04:35.608Z"
  },
  "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T10:37:14.696Z"
+  "at": "2026-12-12T11:03:37.969Z"
  },
  "https://www.ringsidenews.com/wwe-wrestlepalooza-results-highlights-key-moments-december-12-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T10:56:42.914Z"
+  "at": "2026-12-12T11:02:39.829Z"
+ },
+ "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T10:55:43.394Z"
  },
  "https://www.ringsidenews.com/final-wwe-nxt-tlc-2026-betting-odds-reveal-three-potential-title-changes": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
