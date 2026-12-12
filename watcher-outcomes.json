@@ -9,16 +9,6 @@
   "retry": true,
   "at": "2026-12-12T12:52:57.684Z"
  },
- "https://www.fightful.com/wrestling/wwe-honors-jermaine-haley-bronson-reed-to-open-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T12:52:14.207Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-tlc-2026-preview-start-time-how-to-watch-12-12": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T12:52:14.080Z"
- },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
