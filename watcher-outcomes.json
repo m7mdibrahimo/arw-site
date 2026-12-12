@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
+  "reason": "المراجعة رفضته: فعل مثنى (حلا محل/يوقعا عقودا…) ممنوع — اجمع الفعل أو كرر الاسم، فعل مثنى («يوقعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-12T00:34:56.373Z"
+ },
  "https://www.fightful.com/wrestling/gcw-now-available-on-myaew": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +123,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T00:21:44.290Z"
- },
- "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T00:15:22.566Z"
  },
  "https://www.fightful.com/wrestling/united-empire-kicks-henare-jakob-austin-young-out-of-group-at-12-11-njpw-show": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
