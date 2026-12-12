@@ -1,5 +1,15 @@
 [
   {
+    "id": 343501,
+    "link": "https://www.fightful.com/boxing/deontay-wilder-kod-by-martin-bakole/",
+    "date": "2026-12-11T21:58:57",
+    "date_gmt": "2026-12-12T02:58:57",
+    "title": {
+      "rendered": "Deontay Wilder KO&#8217;d By Martin Bakole"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/11215814/Screenshot-2026-12-11-at-9.57.54-PM.png"
+  },
+  {
     "id": 343498,
     "link": "https://www.fightful.com/wrestling/stephanie-mcmahon-gets-her-purple-belt-in-brazilian-jiu-jitsu/",
     "date": "2026-12-11T21:44:51",
@@ -288,15 +298,5 @@
       "rendered": "Bear Bronson Re-Signs With TNA Wrestling"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/11111049/Screenshot-2026-12-11-at-11.10.33-AM.png"
-  },
-  {
-    "id": 343384,
-    "link": "https://www.fightful.com/wrestling/ed-sheeran-attends-12-10-cmll-at-arena-coliseo/",
-    "date": "2026-12-11T10:30:56",
-    "date_gmt": "2026-12-11T15:30:56",
-    "title": {
-      "rendered": "Ed Sheeran Attends 12/10 CMLL At Arena Coliseo"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/11102837/HZQ-DxrXgAAgI5e.jpeg"
   }
 ]
