@@ -1,128 +1,128 @@
 {
- "https://www.ringsidenews.com/scrapped-plans-chantel-monroes-wwe-raw-debut": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T20:28:08.730Z"
+ "https://www.fightful.com/wrestling/the-butcher-andy-williams-memorial-show-set-for-march-2027": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T20:42:39.832Z"
  },
  "https://www.fightful.com/wrestling/revpro-live-in-london-114-results-12-6": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T20:34:23.383Z"
+  "at": "2026-12-12T20:42:39.474Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-knocks-wrestlers-that-complain-about-aew-roh-catering-get-fucked": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T20:34:23.054Z"
+  "at": "2026-12-12T20:42:39.156Z"
  },
  "https://www.fightful.com/wrestling/bayley-hosting-annual-holiday-drive-for-foster-youth-on-december-20": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T20:34:22.615Z"
+  "at": "2026-12-12T20:42:38.777Z"
  },
  "https://www.fightful.com/wrestling/njpw-announces-full-lineup-for-world-tag-league-2026-finals": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T20:34:22.123Z"
+  "at": "2026-12-12T20:42:38.300Z"
  },
  "https://www.fightful.com/wrestling/izzy-moreno-explains-departure-from-wrestling-details-phone-call-with-wwe-scout-that-destroyed-a-lot-of-things-for-her": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T20:34:21.362Z"
+  "at": "2026-12-12T20:42:37.664Z"
  },
  "https://www.fightful.com/wrestling/john-cena-names-his-current-favorite-samoan-wrestlers": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T20:34:20.517Z"
- },
- "https://www.fightful.com/wrestling/hog-revelations-results-and-stream-12-11-three-new-champions-crowned": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T20:34:19.984Z"
+  "at": "2026-12-12T20:42:36.749Z"
+ },
+ "https://www.fightful.com/wrestling/hog-revelations-results-and-stream-12-11-three-new-champions-crowned": {
+  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: بطولة HOG العالمية، المواجهة الثانية: بطولة HOG للسيدات، المواجهة الثالثة: بطولة LPW للوزن الثقيل، المواجهة الرابعة: بطولة HOG للوزن الخفيف، المواجهة الخامسة: بطولة Crown Jewel، الحدث الرئيسي: بطولة HOG العالمية للفرق — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-12T20:40:57.389Z"
  },
  "https://www.fightful.com/wrestling/cm-punk-kisses-seth-rollins-after-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:33:56.959Z"
- },
- "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T20:25:07.810Z"
+  "at": "2026-12-12T20:40:41.266Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-addresses-his-wwe-championship-match-victory-at-wwe-wrestlepalooza-this-championship-run-is-not-over-not-tonight-not-tomorrow-night-its-not-over": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:33:56.852Z"
+  "at": "2026-12-12T20:40:41.183Z"
  },
  "https://www.fightful.com/wrestling/chad-gable-says-his-nose-looked-like-a-horror-scene-on-the-morning-of-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:33:56.785Z"
+  "at": "2026-12-12T20:40:41.130Z"
  },
  "https://www.fightful.com/wrestling/tiffany-stratton-denies-she-needed-blake-monroe-to-defeat-chelsea-green-at-wwe-wrestlepalooza-says-chelsea-can-have-a-rematch-anytime": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:33:56.679Z"
+  "at": "2026-12-12T20:40:41.046Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-preview-start-time-how-to-watch-location-12-12": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-12T20:33:56.612Z"
+  "at": "2026-12-12T20:40:40.992Z"
  },
  "https://www.fightful.com/wrestling/946-defeat-cm-punk-and-seth-rollins-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:32:59.865Z"
+  "at": "2026-12-12T20:39:38.775Z"
  },
  "https://www.fightful.com/wrestling/watch-wrestlepalooza-post-show-dec-12-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: آخر مقطع في «التحليلي» اتكتب مرتين — الصح «التحلي»، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، نص الخبر قصير جدًا أو فاضي",
   "retry": true,
-  "at": "2026-12-12T20:32:59.797Z"
+  "at": "2026-12-12T20:39:38.717Z"
  },
  "https://www.fightful.com/wrestling/the-demon-finn-balor-slays-gunther-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:31:28.889Z"
+  "at": "2026-12-12T20:38:04.948Z"
  },
  "https://www.fightful.com/wrestling/chad-gable-regains-wwe-intercontinental-title-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:31:28.757Z"
+  "at": "2026-12-12T20:38:04.848Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-retains-undisputed-wwe-title-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:31:28.650Z"
+  "at": "2026-12-12T20:38:04.771Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-jermaine-haley-bronson-reed-to-open-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:31:28.585Z"
+  "at": "2026-12-12T20:38:04.721Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-tlc-2026-preview-start-time-how-to-watch-12-12": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:31:28.477Z"
+  "at": "2026-12-12T20:38:04.641Z"
  },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-12T20:31:28.337Z"
+  "at": "2026-12-12T20:38:04.537Z"
  },
  "https://www.fightful.com/wrestling/elf-cosmetics-returns-as-sole-beauty-sponsor-of-wonder-women-of-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T20:31:28.267Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-12T20:38:04.486Z"
  },
  "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-11-2026-mike-bailey-sky-team-vs-soberano-jr-yutani-hermanos-calavera-gran-alternativa-begins-more": {
-  "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الخامسة: الدور الأول لبطولة Gran Alternativa",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-12T20:29:44.034Z"
+  "at": "2026-12-12T20:37:46.727Z"
  },
  "https://www.fightful.com/wrestling/psycho-clown-vs-el-carnicero-added-to-12-12-aaa-on-fox": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T20:36:41.200Z"
+ },
+ "https://www.ringsidenews.com/scrapped-plans-chantel-monroes-wwe-raw-debut": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-12T20:29:29.896Z"
+  "at": "2026-12-12T20:28:08.730Z"
  },
  "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1998,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T03:46:39.019Z"
- },
- "https://www.ringsidenews.com/independent-wrestling-promoters-unfazed-potential-wwe-backlash-aew-revolution-weekend": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T02:30:54.178Z"
  }
 }
