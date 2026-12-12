@@ -127,7 +127,9 @@ permalink: "/index.html"
         {#- Whole-site opportunities of 2026-11-12 that the list above didn't answer: «أحدث مصارعة هذا الأسبوع» 8.6 (481)، «عرض الرو» 4.5 (455)، «عرض سماك داون» 4.4 (345)، «عرض سماك داون الاخير اليوم» 3.9 (419)، «مصارعة حرة wwe» 7.9، «المصارعه» 7.6. Head only (INCIDENTS #1250). -#}
         "أحدث مصارعة هذا الأسبوع", "عرض الرو", "عرض سماك داون", "عرض سماك داون الاخير اليوم", "مصارعة حرة wwe", "المصارعه", "المصارعة",
         {#- The Gulf's searches the head didn't carry yet (Search Console by country, 2026-11-11..12-09 — Saudi, UAE, Kuwait, Qatar, Bahrain, Oman: «موقع مصارعة/مصارعه» 189 ظهور 2.2–3.4، «wwe بالعربي» 39 5.8، «مشاهدة wwe» 16، «مشاهدة المصارعة الحرة» 18، «اخر عرض الرو» 36 4.7–5.6). The Gulf pays the ads many times Egypt's rate (owner 2026-12-12: «عايز اكسب … واتصدر»). Head only. -#}
-        "موقع مصارعة", "موقع مصارعه", "wwe بالعربي", "مشاهدة wwe", "مشاهدة المصارعة الحرة", "اخر عرض الرو"
+        "موقع مصارعة", "موقع مصارعه", "wwe بالعربي", "مشاهدة wwe", "مشاهدة المصارعة الحرة", "اخر عرض الرو",
+        {#- Not only WWE (owner 2026-12-12: «انا مش موقع wwe … عندي كل الاتحادات التانية وعندي ماتشات mma والبوكس … عايز امسك جوجل في كل ال بقدمه»): the fights, the live fights and the independents by the names people type. Head only. -#}
+        "يو اف سي مترجم", "UFC مترجم", "بث مباشر UFC", "بث مباشر يو اف سي", "بث مباشر ملاكمة", "مصارعة CMLL مترجمة", "لوتشا ليبري AAA مترجم", "MLW Fusion مترجم", "عروض GCW مترجمة", "NWA Powerrr مترجم", "عروض NJPW مترجمة"
         {#- shows with Arabic commentary on the site: the ways they are searched as a whole, head only, only while there are some (INCIDENTS #1393) -#}
         {%- if (collections.library | commentaryPrograms).length %}, "عروض المصارعة بالتعليق العربي", "مصارعة حرة بالتعليق العربي", "عروض المصارعة بالصوت العربي", "مصارعة بالتعليق العربي"{% for cp in collections.library | commentaryPrograms %}{% if cp.arHeadTitle %}, "{{ cp.arHeadTitle | escape }}"{% endif %}{% endfor %}{% endif %}
       ],

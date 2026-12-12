@@ -1937,7 +1937,7 @@ module.exports = function(eleventyConfig) {
   // dated names (INCIDENTS #940)
   // «WWE Smackdown» (the studio's casing) → «WWE SmackDown» in the head's structured data (INCIDENTS #1187). Head only.
   eleventyConfig.addFilter("liveHeadName", (x) => require("./lib/show-seo.cjs").liveHeadName(x));
-  eleventyConfig.addNunjucksGlobal("liveNameForms", (name, en, eventDate, arDay) => require("./lib/show-seo.cjs").liveNameForms({ name, en, eventDate, arDay }));
+  eleventyConfig.addNunjucksGlobal("liveNameForms", (name, en, eventDate, arDay, federation) => require("./lib/show-seo.cjs").liveNameForms({ name, en, eventDate, arDay, federation }));
   eleventyConfig.addFilter("officialCase", (x) => require("./lib/show-seo.cjs").officialCase(x == null ? "" : x));
   eleventyConfig.addNunjucksGlobal("headTags", function(tags) {
     return require("./lib/show-seo.cjs").headTags(tags);

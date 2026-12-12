@@ -293,14 +293,21 @@
   {#- the program's own English name, never the stream source's «WWE Raw Adfree» (INCIDENTS #1593) — head only -#}
   {%- set lvEn = program_en | liveHeadName -%}
   {%- set lvTitle = "بث مباشر " + lvName + " — " + lvTitleDay + " | " + lvEn + " Live" -%}
+  {#- a fight (UFC, PFL, boxing…): «النزالات», and no promise of a translated replay the site may not post (owner 2026-12-12) -#}
+  {%- set lvFight = federation in ["UFC", "PFL", "BOXING", "MMA", "ONE", "BKFC"] -%}
+  {%- if lvFight -%}
+  {%- set lvDesc = "بث مباشر " + lvName + " (" + lvEn + " Live) بتاريخ " + lvDay + ": شاهد كل النزالات مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى لحظة البداية بتوقيت بلدك." -%}
+  {%- else -%}
   {%- set lvDesc = "بث مباشر " + lvName + " (" + lvEn + " Live) بتاريخ " + lvDay + ": شاهد العرض مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى لحظة البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
+  {%- endif -%}
 {%- elif liveProg -%}
   {%- set lvTitle = "بث مباشر عرض " + liveProg.ar + " اليوم | " + liveProg.en + " Live" -%}
   {%- set lvDesc = "بث مباشر عرض " + liveProg.ar + " (" + liveProg.en + " Live)" + ((" " + liveProg.when) if liveProg.when else "") + ": شاهد كل حلقة مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
 {%- else -%}
   {#- «بث مباشر مصارعه» 5.2، «بث مصارعه» 7.3، «بث مباشر مصارعة» 9.2، «بث مصارعة مباشر» 6.8 land on /live/ (seo/search-console.md 2026-12-10): the head now says them the way they're typed. Head only. -#}
-  {%- set lvTitle = "بث مباشر مصارعة حرة اليوم — الرو وسماك داون وداينامايت مباشر" -%}
-  {%- set lvDesc = "بث مباشر مصارعة حرة اليوم على عرب راسلنج: بث مصارعة مباشر لعروض الرو وسماك داون وان اكس تي وداينامايت وكل العروض الكبرى، مع عدّاد دقيق حتى البداية بتوقيت بلدك، ثم سيرفرات مشاهدة مباشرة تعمل داخل الصفحة." -%}
+  {#- …and the fights the section carries too (owner 2026-12-12: «عندي ماتشات mma والبوكس … عايز امسك جوجل في كل ال بقدمه»): «يو إف سي» and «الملاكمة» in the title's tail and the description. The title still opens with the wrestling words it ranks for. Head only. -#}
+  {%- set lvTitle = "بث مباشر مصارعة حرة اليوم — الرو وسماك داون وداينامايت ويو إف سي والملاكمة مباشر" -%}
+  {%- set lvDesc = "بث مباشر مصارعة حرة اليوم على عرب راسلنج: بث مصارعة مباشر لعروض الرو وسماك داون وان اكس تي وداينامايت ونيو جابان وكل العروض الكبرى، وبث مباشر لنزالات يو إف سي UFC وبي إف إل PFL والملاكمة، مع عدّاد دقيق حتى البداية بتوقيت بلدك، ثم سيرفرات مشاهدة مباشرة تعمل داخل الصفحة." -%}
 {%- endif -%}
 {%- set lvImg = (lvSite + image) if (image and image.charAt(0) == "/") else (image or (lvSite + "/assets/logo.png")) -%}
 <title>{{ lvTitle }} | عرب راسلنج</title>
@@ -327,7 +334,7 @@
 {#- No VideoObject here: a live page has no fixed video address until the servers go up during the show, and Google
     wants contentUrl or embedUrl on every VideoObject («يجب تحديد contentUrl أو embedUrl», Search Console 2026-11-26,
     INCIDENTS #1557). The page is the event and its live broadcast. Head only. -#}
-{"@type":"SportsEvent","@id":{{ (lvUrl + "#event") | jsonify | safe }},"name":{{ lvTitle | jsonify | safe }},"alternateName":{{ liveNameForms(lvName, lvEn, event_date, lvDay) | jsonify | safe }},"description":{{ lvDesc | jsonify | safe }},"url":{{ lvUrl | jsonify | safe }},"startDate":{{ start | jsonify | safe }},"endDate":{{ end | jsonify | safe }},"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","location":{"@type":"VirtualLocation","url":{{ lvUrl | jsonify | safe }}},"image":[{{ lvImg | jsonify | safe }}],"inLanguage":"ar","isAccessibleForFree":true,"organizer":{"@type":"Organization","name":{{ federation | jsonify | safe }}}},
+{"@type":"SportsEvent","@id":{{ (lvUrl + "#event") | jsonify | safe }},"name":{{ lvTitle | jsonify | safe }},"alternateName":{{ liveNameForms(lvName, lvEn, event_date, lvDay, federation) | jsonify | safe }},"description":{{ lvDesc | jsonify | safe }},"url":{{ lvUrl | jsonify | safe }},"startDate":{{ start | jsonify | safe }},"endDate":{{ end | jsonify | safe }},"eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","location":{"@type":"VirtualLocation","url":{{ lvUrl | jsonify | safe }}},"image":[{{ lvImg | jsonify | safe }}],"inLanguage":"ar","isAccessibleForFree":true,"organizer":{"@type":"Organization","name":{{ federation | jsonify | safe }}}},
 {"@type":"BroadcastEvent","isLiveBroadcast":true,"@id":{{ (lvUrl + "#live") | jsonify | safe }},"name":{{ lvTitle | jsonify | safe }},"broadcastOfEvent":{"@id":{{ (lvUrl + "#event") | jsonify | safe }}},"startDate":{{ start | jsonify | safe }},"endDate":{{ end | jsonify | safe }},"inLanguage":"ar","location":{"@type":"VirtualLocation","url":{{ lvUrl | jsonify | safe }}},"publishedOn":{"@type":"BroadcastService","name":"عرب راسلنج","url":"https://arab-wrestling.com/"}},
 {"@type":"WebPage","@id":{{ lvUrl | jsonify | safe }},"url":{{ lvUrl | jsonify | safe }},"name":{{ lvTitle | jsonify | safe }},"inLanguage":"ar","mainEntity":{"@id":{{ (lvUrl + "#event") | jsonify | safe }}},"publisher":{"@type":"Organization","name":"عرب راسلنج","url":"https://arab-wrestling.com/","logo":{"@type":"ImageObject","url":"https://arab-wrestling.com/assets/logo.png"}}}
 {%- else %},

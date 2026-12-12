@@ -26,11 +26,20 @@ permalink: "{{ fedPage.permalink }}"
 {% set fedWrestling = fedAr %}
 {#- CTR (seo/search-console.md 2026-12-10): /federation/wwe/ had 14,811 impressions at 2.9 but 200 clicks (1.4٪) — the same old title every day. Page 1 of a wrestling federation now names its newest show and date in the title and description, so the result looks fresh and says what's new; it changes with every build. Head only, nothing visible changes. -#}
 {% set fedLatest = fedPage.latestShow if fedWrestling else false %}
+{#- MMA and the independents (owner 2026-12-12: «انا مش موقع wwe … عندي كل الاتحادات التانية وعندي ماتشات mma والبوكس … عايز امسك جوجل في كل ال بقدمه»): their pages said «مصارعة MMA» and «مصارعة INDIE» — words nobody types (Search Console shows none). Now the names people search: «يو اف سي مترجم», «UFC مترجم», and each independent federation by name (CMLL 92 shows, AAA, MLW, GCW, NWA…). Head only. -#}
+{% set fedMma = fed.code == "MMA" %}{% set fedIndie = fed.code == "INDIE" %}
+{% if fedMma and fedPage.latestShow %}{% set mmaLatest = fedPage.latestShow.data.headline | replace(r/ \d.*$/, "") | replace(r/^عرض /, "") | replace(r/ *\(.*\)$/, "") | trim %}{% set mmaDate = fedPage.latestShow.data.event_date | date %}{% endif %}
 {% if fedLatest %}{% set fedLatestName = fedLatest.data.headline | replace(r/ \d.*$/, "") | replace(r/^عرض /, "") | replace(r/ *\(.*\)$/, "") | trim %}{% set fedLatestDate = fedLatest.data.event_date | date %}
 {#- …and «عروض aew» / «تحميل عرض aew» / «عرض aew الاخير» (5.3) are how a federation is searched besides «مصارعة wwe»: the title carries both forms, the description the download/latest words. -#}
 {#- Gulf (2026-12-10 report «الخليج»): Kuwait searches «wwe بالعربي» 5.8 (40 ظهور، 0 نقرة)، «wwe arabic»، «wwe عربي» — the title says «بالعربي». -#}
 <title>مصارعة {{ fed.code }} الحرة بالعربي: عروض {{ fed.code }} مترجمة، أحدثها {{ fedLatestName }} {{ fedLatestDate }} | عرب راسلنج</title>
 <meta name="description" content="مصارعة {{ fed.code }} الحرة ({{ fedAr }}) بالعربي: عرض {{ fed.code }} الأخير {{ fedLatestName }} {{ fedLatestDate }} مترجم كامل، وكل عروض {{ fed.code }} الأسبوعية والشهرية وأخبارها ({{ fed.name }}) مترجمة بالعربي، مشاهدة وتحميل أول بأول بجودة عالية.">
+{% elif fedMma %}
+<title>يو إف سي بالعربي: عروض UFC مترجمة كاملة{% if mmaLatest %}، أحدثها {{ mmaLatest }} {{ mmaDate }}{% endif %}{% if fedPage.pageNumber > 1 %} - صفحة {{ fedPage.pageNumber }}{% endif %} | عرب راسلنج</title>
+<meta name="description" content="يو إف سي (UFC) والقتال المختلط MMA بالعربي: {% if mmaLatest %}عرض UFC الأخير {{ mmaLatest }} {{ mmaDate }} مترجم كامل، و{% endif %}كل عروض يو اف سي المرقمة وفايت نايت مترجمة بالعربي بكل النزالات، مشاهدة وتحميل أول بأول بجودة عالية.{% if fedPage.pageNumber > 1 %} صفحة {{ fedPage.pageNumber }}.{% endif %}">
+{% elif fedIndie %}
+<title>مصارعة CMLL وAAA وMLW وGCW وNWA بالعربي: عروض الاتحادات المستقلة مترجمة{% if fedPage.pageNumber > 1 %} - صفحة {{ fedPage.pageNumber }}{% endif %} | عرب راسلنج</title>
+<meta name="description" content="عروض المصارعة الحرة من الاتحادات المستقلة مترجمة بالعربي: المصارعة المكسيكية CMLL ولوتشا ليبري AAA، وMLW فيوجن، وGCW، وNWA باور، وMLP مايهم، وبروجرس، وستاردوم، وAJPW وغيرها، مشاهدة وتحميل أول بأول بجودة عالية.{% if fedPage.pageNumber > 1 %} صفحة {{ fedPage.pageNumber }}.{% endif %}">
 {% else %}
 <title>مصارعة {{ fed.code }}{% if fedWrestling %} الحرة{% endif %}: عروض وأخبار {{ fed.code }} مترجمة بالعربية{% if fedPage.pageNumber > 1 %} - صفحة {{ fedPage.pageNumber }}{% endif %} | عرب راسلنج</title>
 <meta name="description" content="مصارعة {{ fed.code }}{% if fedWrestling %} الحرة ({{ fedAr }}){% endif %} بالعربي: شاهد وحمّل جميع عروض وأخبار {{ fed.code }} ({{ fed.name }}) مترجمة باللغة العربية بجودة عالية.{% if fedPage.pageNumber > 1 %} صفحة {{ fedPage.pageNumber }}.{% endif %}">
@@ -42,7 +51,10 @@ permalink: "{{ fedPage.permalink }}"
   "@type": "CollectionPage",
   "name": "مصارعة {{ fed.code }}: عروض وأخبار {{ fed.code }} مترجمة",
   "url": "https://arab-wrestling.com{{ fedPage.url }}",
-  "description": "شاهد وحمّل جميع عروض وأخبار {{ fed.code }} ({{ fed.name }}) مترجمة باللغة العربية بجودة عالية.",{% if fedWrestling %}
+  "description": "شاهد وحمّل جميع عروض وأخبار {{ fed.code }} ({{ fed.name }}) مترجمة باللغة العربية بجودة عالية.",{% if fedMma %}
+  "alternateName": ["يو اف سي مترجم", "يو إف سي مترجم", "UFC مترجم", "عروض UFC مترجمة", "عروض يو اف سي مترجمة", "يو اف سي بالعربي", "UFC بالعربي", "نزالات UFC مترجمة", "يو اف سي فايت نايت مترجم", "UFC Fight Night مترجم", "تحميل عروض UFC", "مشاهدة UFC", "القتال المختلط MMA", "MMA بالعربي"],
+  "about": { "@type": "SportsOrganization", "name": "Ultimate Fighting Championship", "alternateName": ["UFC", "يو إف سي", "يو اف سي"], "sport": "Mixed martial arts" },{% elif fedIndie %}
+  "alternateName": ["مصارعة CMLL", "عروض CMLL مترجمة", "سي ام ال ال مترجم", "المصارعة المكسيكية مترجمة", "لوتشا ليبري AAA مترجم", "مصارعة AAA", "MLW Fusion مترجم", "عرض MLW فيوجن", "عروض GCW مترجمة", "NWA Powerrr مترجم", "مصارعة NWA", "PROGRESS Wrestling مترجم", "ستاردوم مترجم", "AJPW مترجم", "MLP Mayhem مترجم", "تريبلمانيا AAA مترجم", "مصارعة الاتحادات المستقلة"],{% endif %}{% if fedWrestling %}
   "alternateName": ["مصارعة حرة {{ fed.code }}", "مصارعة {{ fed.code }} الحرة", "مصارعة {{ fed.code }} مترجمة", "عروض {{ fed.code }} مترجمة", "اخبار {{ fed.code }}", "مصارعة {{ fedAr }}", "{{ fed.code }} بالعربي", "{{ fed.code }} عربي", "{{ fed.code }} Arabia"{% if (collections.library | commentaryPrograms(fed.code)).length %}, "عروض {{ fed.code }} بالتعليق العربي", "{{ fed.code }} بالتعليق العربي", "{{ fed.code }} بالصوت العربي", "مصارعة {{ fedAr }} بالتعليق العربي"{% endif %}],{#- «wwe arabia» (5.8، 170 ظهور) is searched for this page: the Arabic-edition forms of the federation’s name (INCIDENTS #1352) -#}
   "about": { "@type": "SportsOrganization", "name": "{{ fed.name }}", "alternateName": ["{{ fed.code }}", "{{ fedAr }}"], "sport": "Professional wrestling" },{% endif %}
   "isPartOf": { "@id": "https://arab-wrestling.com/#website" },
