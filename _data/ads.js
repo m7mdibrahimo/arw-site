@@ -68,6 +68,9 @@ module.exports = {
   // the players (owner: «حتي في المشغلات نفسها اعلانات بوب اب»): a server opens the pop (above), and every play or
   // server shows an ad for `wait` seconds first (assets/sx.js)
   player: { wait: 5, preroll: true },
+  // an ad box before every page, «أكمل إلى الصفحة» after `wait` seconds opens one more pop (owner 2026-12-12: «عايز ارباح
+  // وارباح كتير باي شكل … زحمة وقرف … الناس تشترك»); assets/sx.js pageGate(). Remove the key to turn it off.
+  pageGate: { wait: 5 },
   // the social bar (owner: «في حاجة اسمها سوشيال بار فعلها»), in a frame pinned to the screen's corner (ads-frame/public/s.html)
   social: "8291ecddee8e87591bb64ca43b1dfd7a",
   // the side banners on a wide screen, beside the page in its empty margins: 160×600 when the screen is tall enough,

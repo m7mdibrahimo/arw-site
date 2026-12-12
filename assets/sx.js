@@ -308,6 +308,43 @@
     document.head.appendChild(st);
   }
 
+  // an ad before every page (owner 2026-12-12: «عايز ارباح وارباح كتير باي شكل واي طريقة … زحمة وقرف في الموقع لدرجة
+  // الناس اجربها تشترك عشان ميكنش عندها اي اعلان», «لو عندك افكار تانية … اعملها»): the box the shows already have
+  // before a server, now on every page a visitor opens — a banner, a short count, then «أكمل إلى الصفحة», whose press is
+  // a fresh click and so opens one more pop (a click can open one tab only, the browser blocks the rest: tried 2026-12-12,
+  // eight asked, one opened). Never for «العضوية المميزة», never on the membership, account or waiting pages.
+  function pageGate() {
+    var G = C.pageGate;
+    if (!G || gate || !window.arwShowAds()) return;
+    if (/^\/(premium|account|go|login|signup|support|about|privacy|terms)(\/|$)/.test(location.pathname)) return;
+    var secs = Math.max(2, Number(G.wait) || 5);
+    var s = S.inline || {};
+    gate = document.createElement('div');
+    gate.className = 'arw-pr'; gate.setAttribute('role', 'dialog'); gate.setAttribute('aria-modal', 'true'); gate.setAttribute('aria-label', 'إعلان');
+    gate.innerHTML = '<div class="arw-pr-in"><span class="arw-pr-k">إعلان</span><div class="arw-pr-ad"></div>' +
+      '<p class="arw-pr-t">تفتح الصفحة بعد <b>' + secs + '</b> ثوانٍ</p><button type="button" class="arw-pr-go" hidden>أكمل إلى الصفحة</button>' +
+      '<a class="arw-pr-pm" href="/premium/">تصفّح بدون إعلانات مع العضوية المميزة</a></div>';
+    if (s.k) {
+      var f = document.createElement('iframe');
+      f.src = F + '/f?t=b&k=' + s.k + '&w=' + s.w + '&h=' + s.h + '&id=gate';
+      f.title = 'إعلان'; f.setAttribute('scrolling', 'no'); f.setAttribute('frameborder', '0');
+      f.style.cssText = 'border:0;display:block;margin:0 auto;max-width:100%;width:' + s.w + 'px;height:' + s.h + 'px';
+      gate.querySelector('.arw-pr-ad').appendChild(f);
+    }
+    document.body.appendChild(gate);
+    var b = gate.querySelector('.arw-pr-t b'), go = gate.querySelector('.arw-pr-go'), left = secs;
+    var tick = setInterval(function () {
+      if (document.visibilityState === 'hidden') return;
+      left--; b.textContent = left;
+      if (left <= 0) { clearInterval(tick); gate.querySelector('.arw-pr-t').hidden = true; go.hidden = false; go.focus(); }
+    }, 1000);
+    go.addEventListener('click', function () {
+      popNow(true);
+      if (gate && gate.parentNode) gate.parentNode.removeChild(gate);
+      gate = null;
+    });
+  }
+
   // the side banners (C.rails): pinned beside the page on a wide screen, each shown only while nothing of the page's
   // own is under it — looked at again on every scroll and resize, as the page moves under them
   function rails() {
@@ -357,6 +394,6 @@
     setTimeout(lay, 600);
   }
 
-  function go() { css(); place(); story(); watch(); grids(); fill(); social(); rails(); pop(); players(); overlay(); }
+  function go() { css(); place(); story(); watch(); grids(); fill(); social(); rails(); pop(); players(); overlay(); pageGate(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();
