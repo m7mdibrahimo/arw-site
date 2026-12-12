@@ -9,15 +9,14 @@
 // A visitor and a free member see ads as everyone does; the membership's end brings them back, renewing takes them away.
 module.exports = {
   // AdSense refused the site («محتوى منخفض القيمة»), so its script left again on 2026-12-09.
-  // Ezoic (owner 2026-12-09: «اعمل إيزويك», told first that it puts a network's own script in the site's pages, the very
-  // thing INCIDENTS #48 kept out). Its privacy scripts first and in order, then its header script and analytics
-  // (docs.ezoic.com/docs/ezoicads/integration). Never for «العضوية المميزة»: theme-init loads these only when
-  // window.arwShowAds() is true. INCIDENTS #1581.
+  // Ezoic: its four scripts (two privacy ones, the header script, analytics) ran here from 2026-12-09 (INCIDENTS #1581)
+  // while the site waited in its Incubator. Ezoic refused the site («Status: not approved», both dashboards, seen
+  // 2026-12-12), so they went out (owner 2026-12-12: «أيوه شيلها») — they slowed every page for nothing. If Ezoic
+  // approves it later: put back, in this order and first in the list, cmp.gatekeeperconsent.com/min.js and
+  // the.gatekeeperconsent.com/cmp.min.js (both data-cfasync="false", async false), www.ezojs.com/ezoic/sa.min.js,
+  // ezoicanalytics.com/analytics.js (async false); set ezoic: true; and the ads.txt step in eleventy.config.js
+  // (srv.adstxtmanager.com/19390/arab-wrestling.com, git history of 2026-12-09).
   scripts: [
-    { src: "https://cmp.gatekeeperconsent.com/min.js", attrs: { "data-cfasync": "false" }, async: false },
-    { src: "https://the.gatekeeperconsent.com/cmp.min.js", attrs: { "data-cfasync": "false" }, async: false },
-    { src: "https://www.ezojs.com/ezoic/sa.min.js" },
-    { src: "https://ezoicanalytics.com/analytics.js", async: false },
     // Monetag back beside Adsterra, in places Adsterra has none (owner 2026-12-10: «زود اعلانات علي ال موجودة ولكن من
     // موقع مونتاج … في اماكن مختلفة … مش هتحط مكانه انت هتزود»). Its own scripts in our pages, like Ezoic's
     // (INCIDENTS #48 kept networks out; the owner chose this). Site 3614220, verified by the meta tag in theme-init.
@@ -27,7 +26,7 @@ module.exports = {
     { src: "https://nap5k.com/tag.min.js", attrs: { "data-zone": "12458289" } },
     { src: "https://n6wxm.com/vignette.min.js", attrs: { "data-zone": "12464349" } },
   ],
-  ezoic: true,
+  ezoic: false,
   // The ad spots in a page (owner 2026-12-09: «اعمل اي حاجة المهم يدخلي فلوس … ولو عايز تحط كذا شركة اعلانات حط عادي»):
   // each is a frame on ads.arab-wrestling.com (ads-frame/README.md), so an ad can never move the visitor's page — the
   // September Adsterra ad that sent phones to a betting site (INCIDENTS #48) stays stuck in its box. assets/sx.js

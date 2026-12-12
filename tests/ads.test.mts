@@ -60,9 +60,10 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   // INCIDENTS #48: an Adsterra ad in the page itself sent phones to a betting site; in a frame on another address it can't
   const ads = require('../_data/ads.js');
   assert.equal(ads.frame, 'https://ads.arab-wrestling.com');
-  // the exceptions the owner chose: Ezoic's own scripts (2026-12-09, INCIDENTS #1581) and Monetag's in-page push and vignette (2026-12-10), nothing else
-  for (const s of ads.scripts) assert.match(s.src, /^https:\/\/(cmp\.gatekeeperconsent\.com|the\.gatekeeperconsent\.com|www\.ezojs\.com|ezoicanalytics\.com|nap5k\.com|n6wxm\.com)\//, s.src);
-  assert.equal(ads.scripts[0].async, false, 'the privacy scripts come first, in order');
+  // the exceptions the owner chose: Monetag's in-page push and vignette (2026-12-10), nothing else (Ezoic's scripts went
+  // out on 2026-12-12 when Ezoic refused the site: «أيوه شيلها»)
+  for (const s of ads.scripts) assert.match(s.src, /^https:\/\/(nap5k\.com|n6wxm\.com)\//, s.src);
+  assert.equal(ads.ezoic, false);
   const spots: any[] = [];
   for (const s of Object.values(ads.slots) as any[]) for (const x of (s.desktop || s.mobile) ? [s.desktop, s.mobile] : [s]) spots.push(x);
   for (const x of spots) { assert.match(x.k, /^[a-f0-9]{32}$/); assert.ok(x.t === 'n' || (x.w > 0 && x.h > 0)); }
