@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2341980/aew-ilja-dragunov-nearly-pursued-another-combat-sport-before-wrestling-boxing": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T03:32:16.706Z"
+ },
+ "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2026-12-12T03:32:13.293Z"
+ },
  "https://www.fightful.com/wrestling/john-cena-says-he-wanted-to-win-his-17th-wwe-world-title-to-prove-younger-talent-that-its-possible": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1988,10 +1998,5 @@
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، صيغة مثنى (مجنونان/مستعدان/قضياه/أمضيا…) ممنوعة — اجمع («مجانين»، «قضوها») أو أعد صياغة الجملة («الوقت الذي قضته معه»)",
   "retry": true,
   "at": "2026-12-06T08:27:54.435Z"
- },
- "https://www.ringsidenews.com/absent-aew-star-shuts-down-injury-speculation": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-06T08:13:32.319Z"
  }
 }
