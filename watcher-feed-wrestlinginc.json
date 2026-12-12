@@ -1,5 +1,15 @@
 [
   {
+    "id": 4559277841,
+    "link": "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026/",
+    "date": "Sat, 12 Dec 2026 10:09:37 +0000",
+    "date_gmt": "2026-12-12T10:09:37.000Z",
+    "title": {
+      "rendered": "WWE Wrestlepalooza 12/12/26 Results W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-wrestlepalooza-121226-results-w-live-updates/l-intro-1797069896.jpg"
+  },
+  {
     "id": 5159297544,
     "link": "https://www.wrestlinginc.com/2344261/wwe-smackdown-december-11-2026-3-things-we-hated-loved-opinion-review/",
     "date": "Sat, 12 Dec 2026 07:40:55 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Tony Khan Comments On Possible Tag Team Tournament In AEW"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/tony-khan-comments-on-possible-tag-team-tournament-in-aew/l-intro-1796767187.jpg"
-  },
-  {
-    "id": 2469212989,
-    "link": "https://www.wrestlinginc.com/2342990/tko-president-mark-shapiro-wwe-events-middle-east-ufc-zuffa-boxing/",
-    "date": "Fri, 11 Dec 2026 01:00:32 +0000",
-    "date_gmt": "2026-12-11T01:00:32.000Z",
-    "title": {
-      "rendered": "TKO President Mark Shapiro Comments On Running Numerous Events In The Middle East"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/tko-president-mark-shapiro-comments-on-running-numerous-events-in-the-middle-east/l-intro-1796950709.jpg"
   }
 ]
