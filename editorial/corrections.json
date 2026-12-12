@@ -1,6 +1,10 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+ {"wrong":"(?<=(?:سمح|سمحت|يسمح|تسمح|أتاح|أتاحت) )لويس كيز","right":"لرويس كيز","regex":true,"note":"«سمح لرويس كيز» اتكسرت «سمح لويس كيز» (لام الجر أكلت الراء) — خبر بانك ورولينز ضد ذا 946 (INCIDENTS #1636)"},
+ {"wrong":"لويس كيز","right":"رويس كيز","note":"Royce Keys في القاموس «رويس كيز» (INCIDENTS #1636)"},
+ {"wrong":"جايد باركر","right":"جايدا باركر","note":"Jaida Parker في القاموس «جايدا باركر» — خبر بانك ورولينز كتبها بالشكلين (INCIDENTS #1636)"},
+ {"wrong":"(?<=(?:أسطورة|أساطير|المخضرم)[^\\n.،]{0,30}(?:المصارعة|WCW|WWE|AEW|TNA) )و(?<n>إيريك بيشوف|جيم كورنيت|فينس مكمان|بول هيمان|بروس بريتشارد|كونراد طومسون|جيم روس)","right":"$<n>","regex":true,"note":"«أسطورة إدارة المصارعة وإيريك بيشوف» — الواو زيادة بين اللقب والاسم فبقوا شخصين (خبر MJF وبيشوف، INCIDENTS #1636)"},
  {"wrong":"باوربوند","right":"باوربومب","note":"powerbomb تتكتب «باوربومب» — المدقق كتبها «باوربوند» في خبر غونتر وفين بالور (INCIDENTS #1635)"},
  {"wrong":"ضربة الطائر الطاعن","right":"حركة سلينغ بليد","note":"Slingblade اسم حركة يتكتب صوتيًا مش يتترجم حرفيًا (خبر غونتر وفين بالور، INCIDENTS #1635)"},
  {"wrong":"ركلة سقطة طائرة","right":"ركلة شوتغن دروب كيك","note":"shotgun dropkick اسم حركة يتكتب صوتيًا (خبر غونتر وفين بالور، INCIDENTS #1635)"},
