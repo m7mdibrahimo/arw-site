@@ -5,7 +5,7 @@ program_en: "WWE Wrestlepalooza 2026"
 en_date: "12/12/2026"
 federation: "WWE"
 event_date: 2026-12-12
-start: "2026-12-12T10:00:00.000Z"
-end: "2026-12-12T14:30:00.000Z"
+start: "2026-12-12T12:00:00.000Z"
+end: "2026-12-12T16:30:00.000Z"
 image: "/content/images/live-wrestlepalooza-12-12-2026.jpg"
 ---
