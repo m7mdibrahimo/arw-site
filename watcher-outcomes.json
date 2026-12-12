@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/two-talents-sign-aew-tna-exit": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T02:52:36.331Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-gets-her-purple-belt-in-brazilian-jiu-jitsu": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-06T08:05:28.668Z"
- },
- "https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-6-2026-blue-panther-neon-fieras-del-ring-more": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-06T07:57:38.570Z"
  }
 }
