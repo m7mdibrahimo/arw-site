@@ -6509,7 +6509,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261206045619-roh-final-battle-2026": {
     "publishedAt": 1796526428457,
@@ -6532,7 +6533,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض كوليجن 05.12.2026 مترجم",
-    "lastAttempt": 1797082543272,
+    "lastAttempt": 1797083446055,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
