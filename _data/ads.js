@@ -90,7 +90,7 @@ module.exports = {
   // download card opens it (pages/go.njk, assets/post-player.js); «العضوية المميزة» goes straight to the file
   // More ads at a download (owner 2026-12-12: «زود الاعلانات المنبثقة عند صفحة التحميل وعن التحميل كتير اوي … لان اغلب
   // الناس عندي بتحمل»): the card opens the waiting page in the same tab and one ad in a new one; the waiting page has two
-  // steps (10 s, «جهّز رابط التحميل», 5 s, the link), each press one ad; a tap anywhere else there opens one as on every
-  // page. Three or more ads a download, each from a press of its own, none from a close button (Google first).
+  // steps — three since 12-13, «بدل ما هي 2 خليها 3» (10 s, «جهّز رابط التحميل», 5 s, «أكّد طلب الرابط», 5 s, the link), each press one ad; a tap anywhere else there opens one as on every
+  // page. Four or more ads a download, each from a press of its own, none from a close button (Google first).
   go: "/go/",
 };

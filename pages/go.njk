@@ -348,10 +348,10 @@ button.go-btn{border:0;cursor:pointer}
       <div class="go-num"><svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="36" r="33" id="goRing"/></svg><span id="goN">10</span></div>
       <p id="goWaitTx">يجهز رابط التحميل خلال ثوانٍ قليلة<br>ابق في هذه الصفحة حتى يظهر الزر</p>
     </div>
-    <span class="go-step" id="goStep">الخطوة ١ من ٢</span>
+    <span class="go-step" id="goStep">الخطوة ١ من ٣</span>
     <button type="button" class="go-btn go-prep arw-go" id="goPrep">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
-      جهّز رابط التحميل
+      <span id="goPrepTx">جهّز رابط التحميل</span>
     </button>
     <a class="go-btn arw-go" id="goBtn" href="#" rel="noreferrer nofollow">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -373,7 +373,11 @@ button.go-btn{border:0;cursor:pointer}
   // بتحمل»): a wait, «جهّز رابط التحميل», a shorter wait, then the link. Each of the two buttons opens one ad in a new
   // tab (assets/sx.js arwPop), honestly named and never a close button (Google first). A noindex page, reached only from
   // a download card, never from search.
+  // Three steps since 2026-12-13 (owner: «زود كمان منبثق في التحميل بدل ما هي 2 خليها 3»): 10 s, «جهّز رابط التحميل»,
+  // 5 s, «أكّد طلب الرابط», 5 s, the link — three presses, one ad each.
   var WAIT = 10, WAIT2 = 5, D = document;
+  var STEPS = ['جهّز رابط التحميل', 'أكّد طلب الرابط'], AR = '٠١٢٣٤٥٦٧٨٩', N = STEPS.length + 1;
+  var ar = function (n) { return String(n).replace(/\d/g, function (d) { return AR[d]; }); };
   var q = new URLSearchParams(location.hash.slice(1)), url = '';
   try { url = atob((q.get('d') || '').split('').reverse().join('')); } catch (e) {}
   var ok = /^https?:\/\/[^\s"'<>]+$/i.test(url), host = '';
@@ -399,21 +403,25 @@ button.go-btn{border:0;cursor:pointer}
     var C = window.arwAdsCfg;
     var PU = C && C.pop ? (C.pop.urls && C.pop.urls.length ? C.pop.urls : [C.pop.url]).filter(function (u) { return /^https:\/\//.test(u || ''); }) : []; if (PU.length) window.open(PU[Math.floor(Math.random() * PU.length)], '_blank', 'noopener');
   }
-  var prep = D.getElementById('goPrep'), prepped = false;
+  var prep = D.getElementById('goPrep'), step = 0, busy = false;
   prep.addEventListener('click', function () {
-    if (prepped) return; prepped = true;
+    if (busy) return; busy = true; // one press a step, one ad a press
     adTab();
-    var card = D.getElementById('goCard');
+    step++;
+    var card = D.getElementById('goCard'), last = step >= STEPS.length;
     card.classList.remove('go-prep-on'); card.classList.add('go-s2');
-    D.getElementById('goStep').textContent = 'الخطوة ٢ من ٢';
-    D.getElementById('goWaitTx').innerHTML = 'الخطوة الأخيرة: يظهر رابط التحميل بعد ثوانٍ<br>ابق في هذه الصفحة';
+    D.getElementById('goStep').textContent = 'الخطوة ' + ar(step + 1) + ' من ' + ar(N);
+    D.getElementById('goWaitTx').innerHTML = last ? 'الخطوة الأخيرة: يظهر رابط التحميل بعد ثوانٍ<br>ابق في هذه الصفحة' : 'يجهز الطلب خلال ثوانٍ<br>ابق في هذه الصفحة';
     left = WAIT2; D.getElementById('goN').textContent = left; ring.style.strokeDashoffset = 0;
     var t2 = setInterval(function () {
       if (D.visibilityState === 'hidden') return;
       left--;
       D.getElementById('goN').textContent = left;
       ring.style.strokeDashoffset = L * (1 - left / WAIT2);
-      if (left <= 0) { clearInterval(t2); btn.href = url; card.classList.add('go-ready'); }
+      if (left > 0) return;
+      clearInterval(t2); busy = false;
+      if (last) { btn.href = url; card.classList.add('go-ready'); }
+      else { D.getElementById('goPrepTx').textContent = STEPS[step]; card.classList.add('go-prep-on'); }
     }, 1000);
   });
   // the press that takes the visitor to the file also opens the network's link in a new tab (never for a member

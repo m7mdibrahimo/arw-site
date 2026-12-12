@@ -185,13 +185,22 @@ test('the waiting page: the link shows only after the wait, and only a web addre
   let ads = 0; g.ctx.window.arwShowAds = () => true; g.ctx.window.arwPop = () => { ads++; return true; };
   g.els.goPrep.on.click(); g.els.goPrep.on.click();
   assert.equal(ads, 1, 'one ad for step one, a second press opens nothing');
+  assert.equal(g.els.goStep.textContent, 'الخطوة ٢ من ٣');
+  for (let i = 0; i < 5; i++) g.tick();
+  // step two (owner 2026-12-13: «زود كمان منبثق في التحميل بدل ما هي 2 خليها 3»)
+  assert.equal((g.els.goBtn?.href ?? '#'), '#', 'not the link yet: a second step');
+  assert.equal(g.els.goPrepTx.textContent, 'أكّد طلب الرابط');
+  assert.ok(g.els.goCard.classList.list.includes('go-prep-on'));
+  g.els.goPrep.on.click(); g.els.goPrep.on.click();
+  assert.equal(ads, 2);
+  assert.equal(g.els.goStep.textContent, 'الخطوة ٣ من ٣');
   for (let i = 0; i < 4; i++) g.tick();
   assert.equal((g.els.goBtn?.href ?? '#'), '#');
   g.tick();
   assert.equal((g.els.goBtn?.href ?? '#'), 'https://example-host.com/file/abc');
-  assert.deepEqual(g.els.goCard.classList.list, ['go-s2', 'go-ready']);
+  assert.deepEqual([...new Set(g.els.goCard.classList.list)], ['go-s2', 'go-ready']);
   g.els.goBtn.on.click();
-  assert.equal(ads, 2, 'the link\'s own press opens one more');
+  assert.equal(ads, 3, 'the link\'s own press opens one more');
   for (const bad of ['javascript:alert(1)', 'data:text/html,x', '//evil.com/x', '']) {
     const b = goPage('#d=' + encodeURIComponent(enc(bad)));
     assert.deepEqual(b.els.goRoot.classList.list, ['go-is-bad'], bad);
