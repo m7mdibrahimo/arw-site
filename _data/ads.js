@@ -57,8 +57,12 @@ module.exports = {
     // and Adsterra keeps every third pop plus all its banners, the social bar and the waiting page. Look again at both
     // dashboards in a few days: if Monetag's CPM falls under Adsterra's, turn back to one each.
     urls: ["https://uplcm.com/4/12458084", "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
-    every: 1, seconds: 3, // 3 s, on any button, the close ones too (owner 2026-12-10, last word: «رجع الاعلانات المنثبقة
-    // تكون كل 3 ثواني وتكون في كل مكان … وعلي اي زرار»; it had gone 5 → 3 → 5 the same evening)
+    every: 1, seconds: 0, // no wait at all: every click and every tap opens one, on any button, the close ones too
+    // (owner 2026-12-12: «الصفحة المنبثقة تفتح … اكتر من صفحة … عايز ارباح وارباح كتير باي شكل … زحمة وقرف في الموقع
+    // لدرجة الناس اجربها تشترك»). More than one tab on a single click is impossible: the browser lets one click open
+    // one tab, and any second window.open on it is blocked — so the most there can be is one on every click, now with no
+    // gap. (It was 3 s: owner 2026-12-10, «رجع الاعلانات المنثبقة تكون كل 3 ثواني … وعلي اي زرار».) Chrome may judge
+    // this abusive and block the site's pops altogether — if both networks' pop numbers fall to near zero, put a gap back.
   }, // every click again (owner 2026-12-09: «انا عايز ال يدخلي فلوس وخلاص» — the pop is ~90% of the money); 5 s only so a
      // double tap opens one. If visitors fall at the week review, go back to every: 2
   // the players (owner: «حتي في المشغلات نفسها اعلانات بوب اب»): a server opens the pop (above), and every play or
