@@ -6523,7 +6523,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ار او اتش فاينال باتل 04.12.2026 مترجم",
-    "lastAttempt": 1797032878411,
+    "lastAttempt": 1797033768719,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6894,15 +6894,11 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض سماك داون 11.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797032918996,
-    "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
-    },
-    "processing": [
-      "instagram_story"
-    ],
+    "lastAttempt": 1797033807131,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
