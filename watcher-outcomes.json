@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-12T12:34:19.289Z"
+ },
  "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر مابيربطش المصارع بالاتحاد ده: WWE جي أوسو — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
   "retry": true,
@@ -8,11 +13,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T12:25:07.610Z"
- },
- "https://www.wrestlinginc.com/2344264/wwe-wrestlepalooza-australia-12-12-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T12:13:41.331Z"
  },
  "https://www.fightful.com/wrestling/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
