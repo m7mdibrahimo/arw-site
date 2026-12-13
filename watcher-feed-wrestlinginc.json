@@ -1,5 +1,15 @@
 [
   {
+    "id": 4714361641,
+    "link": "https://www.wrestlinginc.com/2343676/wwe-jbl-michael-cole-breaks-down-success/",
+    "date": "Sun, 13 Dec 2026 20:00:00 +0000",
+    "date_gmt": "2026-12-13T20:00:00.000Z",
+    "title": {
+      "rendered": "JBL Breaks Down Michael Cole's Success In WWE"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/jbl-breaks-down-michael-coles-success-in-wwe/l-intro-1797011228.jpg"
+  },
+  {
     "id": 2328169786,
     "link": "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock/",
     "date": "Sun, 13 Dec 2026 19:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE NXT TLC 12/12/26 W/ Live Updates: NXT Tag Titles Change Hands"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-tlc-121226-w-live-updates/l-intro-1797132643.jpg"
-  },
-  {
-    "id": 4571963947,
-    "link": "https://www.wrestlinginc.com/2343127/spike-dudley-benefits-wwe-legends-deal/",
-    "date": "Sat, 12 Dec 2026 21:00:00 +0000",
-    "date_gmt": "2026-12-12T21:00:00.000Z",
-    "title": {
-      "rendered": "Spike Dudley Talks Potential Benefits Of Signing WWE Legends Deal"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/spike-dudley-talks-potential-benefits-of-signing-wwe-legends-deal/l-intro-1796987657.jpg"
   }
 ]
