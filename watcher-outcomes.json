@@ -1,13 +1,18 @@
 {
- "https://www.ringsidenews.com/izzy-moreno-claims-she-refused-things-behind-scenes-get-signed-wwe-rejection": {
+ "https://www.ringsidenews.com/triple-h-reacts-fan-recreating-his-iconic-2002-look-wwe-world": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-13T18:44:47.601Z"
+  "at": "2026-12-13T18:47:42.386Z"
  },
  "https://www.ringsidenews.com/wwe-raw-december-14-lineup-gets-new-additions-ahead-john-cena-classic": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T18:43:45.972Z"
+  "at": "2026-12-13T18:47:07.170Z"
+ },
+ "https://www.ringsidenews.com/izzy-moreno-claims-she-refused-things-behind-scenes-get-signed-wwe-rejection": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-13T18:44:47.601Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-says-he-was-a-hornswoggle-fan-growing-up": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-08T11:39:16.997Z"
- },
- "https://www.fightful.com/wrestling/blcksmth-united-empire-tracksuit-now-available-for-pre-order-wwe-raw-preview-more-fight-size": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-08T10:22:38.083Z"
  }
 }
