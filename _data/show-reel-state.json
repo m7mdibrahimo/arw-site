@@ -6549,7 +6549,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1797122621616,
+    "lastAttempt": 1797123472879,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6925,6 +6925,25 @@
     "lastAttempt": 1797113963920,
     "errors": {},
     "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213024809-wwe-wrestlepalooza-perth-2026-تعليق-عربي": {
+    "publishedAt": 1797123497071,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ريسلبالوزا 12.12.2026 (تعليق عربي)",
+    "lastAttempt": 1797123510570,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
