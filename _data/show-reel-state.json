@@ -6597,9 +6597,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الحادية عشر) 06.12.2026 مترجم",
-    "lastAttempt": 1796659870535,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1797184755371,
+    "errors": {
+      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -7042,15 +7046,11 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض يو اف سي 335 مترجم",
-    "lastAttempt": 1797183868056,
-    "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
-    },
-    "processing": [
-      "instagram_story"
-    ],
+    "lastAttempt": 1797184802074,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -7061,9 +7061,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ان اكس تي تي ال سي 12.12.2026 مترجم",
-    "lastAttempt": 1797167237030,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1797184803639,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
