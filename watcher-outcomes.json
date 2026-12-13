@@ -1,13 +1,18 @@
 {
+ "https://www.wrestlinginc.com/2344447/wwe-nxt-tlc-3-things-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Vanity Project (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-13T08:14:48.596Z"
+ },
+ "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: PROGRESS Tag Team Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Hangman Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "retry": true,
+  "at": "2026-12-13T08:13:26.849Z"
+ },
  "https://www.wrestlinginc.com/2344425/izzi-dame-escapes-five-way-tables-match-wwe-nxt-womens-na-title": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T08:06:02.581Z"
- },
- "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: ROH World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Trios Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
-  "retry": true,
-  "at": "2026-12-13T08:02:57.128Z"
  },
  "https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-12-2026-mascara-dorada-vs-barbaro-cavernario-united-empire-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-07T18:52:54.394Z"
- },
- "https://www.ringsidenews.com/mark-shapiro-defends-wwe-wrestlers-real-athletes-while-discussing-physical-risks": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bronson Reed (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-07T18:38:38.527Z"
  }
 }
