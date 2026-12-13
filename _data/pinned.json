@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/aew-collision-12-12-2026/",
+    "title": "عرض كوليجن 12.12.2026 مترجم",
+    "subtitle": "AEW Collision 12.12.2026",
+    "image": "/content/images/bc0r18ovfg8mbj0j.jpg?w=800",
+    "federation": "AEW",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض كوليجن مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-wrestlepalooza-perth-2026/",
     "title": "عرض ريسلبالوزا 12.12.2026 مترجم",
     "subtitle": "WWE Wrestlepalooza Perth (2026)",
@@ -9,6 +20,28 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض ريسلبالوزا مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/ufc-335-oliveira-vs-lopes/",
+    "title": "عرض يو اف سي 335 مترجم",
+    "subtitle": "UFC 335: Oliveira vs. Lopes",
+    "image": "/content/images/0yep253v48ffdnbt.jpg?w=800",
+    "federation": "MMA",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض يو اف سي 335 مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/lucha-libre-aaa-12-12-2026/",
+    "title": "عرض ايه ايه ايه 12.12.2026 مترجم",
+    "subtitle": "Lucha Libre AAA 12.12.2026",
+    "image": "/content/images/pasw295k96t4hpoj.jpg?w=800",
+    "federation": "INDIE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
     "url": "/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
@@ -26,7 +59,7 @@
     "title": "عرض تايسون فيوري ضد أنتوني جوشوا 11.12.2026 مترجم",
     "subtitle": "Tyson Fury vs. Anthony Joshua (2026)",
     "image": "/content/images/ityo82u7ddssq4uj.jpg?w=800",
-    "federation": "WWE",
+    "federation": "MMA",
     "kind": "show",
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
@@ -141,27 +174,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض الرو مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/aew-collision-05-12-2026/",
-    "title": "عرض كوليجن 05.12.2026 مترجم",
-    "subtitle": "AEW Collision 05.12.2026",
-    "image": "/content/images/8ujiyzdys7ir8o0w.jpg?w=800",
-    "federation": "AEW",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض كوليجن مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/roh-final-battle-2026/",
-    "title": "عرض ار او اتش فاينال باتل 04.12.2026 مترجم",
-    "subtitle": "ROH Final Battle (2026)",
-    "image": "/content/images/ydib318aa3eka3gy.jpg?w=800",
-    "federation": "ROH",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ار او اتش فاينال باتل مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
