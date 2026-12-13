@@ -6618,7 +6618,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261207234304-cmll-viernes-espectacular-04-12-2026": {
     "publishedAt": 1796681026428,
@@ -6627,7 +6628,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 04.12.2026 مترجم",
-    "lastAttempt": 1797194393141,
+    "lastAttempt": 1797195228934,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
