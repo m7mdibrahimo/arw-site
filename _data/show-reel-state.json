@@ -6566,9 +6566,13 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ام ال دبليو فيوجن 05.12.2026 مترجم",
-    "lastAttempt": 1796651189475,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1797128684598,
+    "errors": {
+      "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
+    },
+    "processing": [
+      "tiktok"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -6935,9 +6939,9 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ريسلبالوزا 12.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797127826105,
+    "lastAttempt": 1797128687017,
     "errors": {
-      "instagram_story": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا."
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
       "instagram_story"
@@ -6952,7 +6956,7 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض تايسون فيوري ضد أنتوني جوشوا 11.12.2026 مترجم",
-    "lastAttempt": 1797127828160,
+    "lastAttempt": 1797128687940,
     "errors": {
       "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
