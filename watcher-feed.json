@@ -1,5 +1,15 @@
 [
   {
+    "id": 343788,
+    "link": "https://www.fightful.com/wrestling/john-cena-and-hiroshi-tanahashi-meet/",
+    "date": "2026-12-13T12:13:18",
+    "date_gmt": "2026-12-13T17:13:18",
+    "title": {
+      "rendered": "John Cena And Hiroshi Tanahashi Meet"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM.png"
+  },
+  {
     "id": 343785,
     "link": "https://www.fightful.com/wrestling/wrestling-open-rhode-island-results-12-7/",
     "date": "2026-12-13T12:07:20",
@@ -288,15 +298,5 @@
       "rendered": "Watch:  FULL EPISODE: Lucha Libre AAA, December 12, 2026"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12223610/maxresdefault-70.jpg"
-  },
-  {
-    "id": 343701,
-    "link": "https://www.fightful.com/wrestling/hipersonico-secures-final-spot-in-1-contenders-match-at-aaa-guerra-de-titanes/",
-    "date": "2026-12-12T22:33:12",
-    "date_gmt": "2026-12-13T03:33:12",
-    "title": {
-      "rendered": "Hipersonico Secures Final Spot In #1 Contender&#8217;s Match At AAA Guerra de Titanes"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12223200/HZY1c0RWYAAuBzH.jpg"
   }
 ]
