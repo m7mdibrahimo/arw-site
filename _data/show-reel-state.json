@@ -6554,7 +6554,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261207135206-mlw-fusion-05-12-2026": {
     "publishedAt": 1796645163083,
@@ -6622,7 +6623,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 04.12.2026 مترجم",
-    "lastAttempt": 1797204706278,
+    "lastAttempt": 1797205602033,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
