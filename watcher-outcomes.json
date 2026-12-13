@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: PROGRESS Tag Team Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "retry": true,
+  "at": "2026-12-13T17:59:56.650Z"
+ },
  "https://www.fightful.com/wrestling/john-cena-and-hiroshi-tanahashi-meet": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -38,76 +43,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-13T17:36:34.019Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-if-i-had-to-pick-a-team-that-represented-charlotte-flair-i-definitely-think-i-am-the-dallas-cowboys": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T17:36:08.701Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-13T17:35:21.073Z"
- },
- "https://www.fightful.com/wrestling/jingle-all-the-way-director-recounts-paul-wights-role-in-the-film": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T17:35:20.948Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-results-12-13-26-tournament-final-takes-place": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه YOSHI-HASHI، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-12-13T17:35:03.079Z"
- },
- "https://www.fightful.com/wrestling/oleg-boltin-vs-aaron-wolf-double-title-match-set-for-njpw-wrestle-kingdom-21": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-13T17:34:17.393Z"
- },
- "https://www.fightful.com/wrestling/aaron-wolf-oleg-boltin-win-2026-njpw-world-tag-league-tournament": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T17:33:24.011Z"
- },
- "https://www.fightful.com/wrestling/hiroshi-tanahashi-announces-all-together-event-for-january-27th": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T17:32:16.392Z"
- },
- "https://www.fightful.com/mma/ufc-returning-to-japan-for-the-first-time-since-2017-in-march-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T17:31:59.783Z"
- },
- "https://www.fightful.com/wrestling/championship-matches-added-to-weeks-one-two-of-aaa-guerra-de-titanes": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T17:31:38.447Z"
- },
- "https://www.fightful.com/wrestling/craig-mitchell-retires-after-16-years": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T17:29:37.928Z"
- },
- "https://www.fightful.com/wrestling/dash-chisako-welcomes-baby-boy-into-the-world": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T17:28:28.677Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-results-12-12": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T17:26:39.312Z"
- },
- "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-12-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T17:24:46.180Z"
- },
- "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: ROH World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Trios Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
-  "retry": true,
-  "at": "2026-12-13T17:38:46.120Z"
  },
  "https://www.wrestlinginc.com/2343933/wwe-nxt-adriana-rizzo-injury-releae-what-comes-next-dangelo-family": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
