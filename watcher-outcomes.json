@@ -104,11 +104,6 @@
   "retry": true,
   "at": "2026-12-13T07:55:09.245Z"
  },
- "https://www.fightful.com/wrestling/izzi-dame-wins-five-way-tables-elimination-match-to-retain-womens-north-american-title-at-nxt-tlc": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:09.101Z"
- },
  "https://www.fightful.com/wrestling/chad-gable-comments-after-regaining-wwe-intercontinental-championship-at-wwe-wrestlepalooza": {
   "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
   "retry": true,
@@ -133,26 +128,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:08.278Z"
- },
- "https://www.fightful.com/wrestling/devin-poole-ethan-case-accused-of-pocketing-4000-that-was-meant-for-other-wrestlers": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:08.080Z"
- },
- "https://www.fightful.com/wrestling/noam-dar-romeo-moreno-capture-nxt-tag-team-titles-at-tlc-ple": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:07.900Z"
- },
- "https://www.fightful.com/wrestling/mjf-offers-to-pay-for-a-fan-to-attend-aew-dynamite-for-a-very-specific-reason": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:07.460Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-tlc-results-12-12-2026-kelani-jordan-vs-kendal-grey-grayson-waller-perros-del-mal-more": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:07.276Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-nxt-tlc-dec-12-2026": {
   "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
