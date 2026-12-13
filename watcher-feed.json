@@ -1,5 +1,15 @@
 [
   {
+    "id": 343722,
+    "link": "https://www.fightful.com/mma/ufc-returning-to-japan-for-the-first-time-since-2017-in-march-2027/",
+    "date": "2026-12-12T23:24:44",
+    "date_gmt": "2026-12-13T04:24:44",
+    "title": {
+      "rendered": "UFC Returning To Japan For The First Time Since 2017 In March 2027"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12232310/03282027UFCJAPANRYI.jpg"
+  },
+  {
     "id": 343719,
     "link": "https://www.fightful.com/wrestling/championship-matches-added-to-weeks-one-two-of-aaa-guerra-de-titanes/",
     "date": "2026-12-12T23:20:38",
@@ -288,15 +298,5 @@
       "rendered": "&#8216;The Butcher&#8217; Andy Williams Memorial Show Set For March 2027"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/07153243/HRi0-xdWIAMl5lr.jpeg"
-  },
-  {
-    "id": 343620,
-    "link": "https://www.fightful.com/wrestling/revpro-live-in-london-114-results-12-6/",
-    "date": "2026-12-12T14:24:27",
-    "date_gmt": "2026-12-12T19:24:27",
-    "title": {
-      "rendered": "RevPro Live In London 114 Results (12/6)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12142349/HYNuPfJXQAEpr6q.jpg.webp"
   }
 ]
