@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T03:45:10.635Z",
+  "checkedAt": "2026-12-13T16:31:20.752Z",
   "dead": [
     "turbovidhls.com"
   ],
@@ -7,6 +7,7 @@
     "multiup.io"
   ],
   "strikes": {
-    "turbovidhls.com": 2
+    "turbovidhls.com": 2,
+    "sg1.stackvid.com": 1
   }
 }
