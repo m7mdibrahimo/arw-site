@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/noam-dar-romeo-moreno-win-nxt-tag-team-titles-nxt-tlc": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T04:36:44.753Z"
+ },
  "https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-12-2026-mascara-dorada-vs-barbaro-cavernario-united-empire-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Bronson Reed (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
   "at": "2026-12-07T18:38:38.527Z"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-my-birthday-is-on-christmas-eve-i-am-basically-jesus": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-07T17:58:54.172Z"
  }
 }
