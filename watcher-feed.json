@@ -1,5 +1,25 @@
 [
   {
+    "id": 343803,
+    "link": "https://www.fightful.com/wrestling/wrestling-open-results-12-10/",
+    "date": "2026-12-13T14:01:31",
+    "date_gmt": "2026-12-13T19:01:31",
+    "title": {
+      "rendered": "Wrestling Open Results (12/10)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13140102/HZMDTk2XUAAlIXz.jpg.webp"
+  },
+  {
+    "id": 343801,
+    "link": "https://www.fightful.com/wrestling/shiloh-hill-says-facing-kevin-owens-during-john-cena-classic-is-almost-like-a-passing-the-torch-type-of-thing/",
+    "date": "2026-12-13T14:00:39",
+    "date_gmt": "2026-12-13T19:00:39",
+    "title": {
+      "rendered": "Shiloh Hill Says Facing Kevin Owens During John Cena Classic Is Almost Like A &#8216;Passing The Torch Type Of Thing&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/03140808/043_NXT_06092026HA_11376-e1791050908605.jpg"
+  },
+  {
     "id": 343796,
     "link": "https://www.fightful.com/wrestling/shiloh-hill-says-he-was-a-hornswoggle-fan-growing-up/",
     "date": "2026-12-13T13:12:36",
@@ -278,25 +298,5 @@
       "rendered": "Omos To Undergo Surgery"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/05013745/066_AAA_N1_09112026MO_14974.jpg"
-  },
-  {
-    "id": 343713,
-    "link": "https://www.fightful.com/wrestling/dash-chisako-welcomes-baby-boy-into-the-world/",
-    "date": "2026-12-12T23:04:28",
-    "date_gmt": "2026-12-13T04:04:28",
-    "title": {
-      "rendered": "DASH Chisako Welcomes Baby Boy Into The World"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12225750/HZVE0WzakAEcNj3-e1797134294492.jpg"
-  },
-  {
-    "id": 343710,
-    "link": "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-results-12-12/",
-    "date": "2026-12-12T22:50:08",
-    "date_gmt": "2026-12-13T03:50:08",
-    "title": {
-      "rendered": "AEW Collision Winter Is Coming Results (12/12)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/11073723/HZJwnp-WwAAr3cT.jpeg"
   }
 ]
