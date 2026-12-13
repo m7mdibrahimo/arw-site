@@ -1,5 +1,15 @@
 [
   {
+    "id": 343710,
+    "link": "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-results-12-12/",
+    "date": "2026-12-12T22:50:08",
+    "date_gmt": "2026-12-13T03:50:08",
+    "title": {
+      "rendered": "AEW Collision Winter Is Coming Results (12/12)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/11073723/HZJwnp-WwAAr3cT.jpeg"
+  },
+  {
     "id": 343708,
     "link": "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-results-12-12/",
     "date": "2026-12-12T22:41:05",
@@ -288,15 +298,5 @@
       "rendered": "Izzy Moreno Explains Departure From Wrestling, Details Phone Call With WWE Scout That &#8216;Destroyed A Lot Of Things For Her&#8217;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12010903/maxresdefault-64.jpg"
-  },
-  {
-    "id": 343605,
-    "link": "https://www.fightful.com/wrestling/john-cena-names-his-current-favorite-samoan-wrestlers/",
-    "date": "2026-12-12T11:04:27",
-    "date_gmt": "2026-12-12T16:04:27",
-    "title": {
-      "rendered": "John Cena Names His Current Favorite Samoan Wrestlers"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/09200936/HH6p09cXQAI62km.jpeg"
   }
 ]
