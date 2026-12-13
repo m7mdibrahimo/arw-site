@@ -1,5 +1,15 @@
 [
   {
+    "id": 343829,
+    "link": "https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11/",
+    "date": "2026-12-13T16:35:30",
+    "date_gmt": "2026-12-13T21:35:30",
+    "title": {
+      "rendered": "EVE 158: A Night On The Naughty List Results (12/11)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13163501/HYJ0rtzX0AAJrKp.jpg.webp"
+  },
+  {
     "id": 343824,
     "link": "https://www.fightful.com/wrestling/charlotte-flair-says-she-never-had-an-expectation-of-who-she-wanted-to-be-like-for-me-it-was-just-man-i-want-to-be-the-best/",
     "date": "2026-12-13T15:40:44",
@@ -288,15 +298,5 @@
       "rendered": "CMLL Sábado De Coliseo Results (12/12/2026): Máscara Dorada vs. Bárbaro Cavernario, United Empire, More"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12232213/image-485.png"
-  },
-  {
-    "id": 343730,
-    "link": "https://www.fightful.com/mma/middleweight-title-fight-jorge-masvidal-return-set-for-ufc-337/",
-    "date": "2026-12-12T23:28:43",
-    "date_gmt": "2026-12-13T04:28:43",
-    "title": {
-      "rendered": "Middleweight Title Fight, Jorge Masvidal Return Set For UFC 337"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12232827/ufc-337-strickland-vs-imavov-TEMP-HERO.jpg.avif"
   }
 ]
