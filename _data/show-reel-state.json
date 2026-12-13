@@ -6549,7 +6549,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1797166310763,
+    "lastAttempt": 1797167153686,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6975,16 +6975,14 @@
     "publishedAt": 1797163793598,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سي ام ال ال مارتيس دي غلامور 08.12.2026 مترجم",
-    "lastAttempt": 1797166315365,
+    "lastAttempt": 1797167197750,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
     "reviewPlatforms": [],
@@ -7050,6 +7048,19 @@
     "instagram_story": false,
     "title": "عرض يو اف سي 335 مترجم",
     "lastAttempt": 1797163979727,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213144839-wwe-nxt-tlc-tables-ladders-chairs-2026": {
+    "publishedAt": 1797167225310,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان اكس تي تي ال سي 12.12.2026 مترجم",
+    "lastAttempt": 1797167237030,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
