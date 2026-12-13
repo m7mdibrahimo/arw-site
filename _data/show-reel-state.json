@@ -6549,7 +6549,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1797126042788,
+    "lastAttempt": 1797126945334,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6935,7 +6935,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ريسلبالوزا 12.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797126057992,
+    "lastAttempt": 1797126948715,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -6952,9 +6952,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض تايسون فيوري ضد أنتوني جوشوا 11.12.2026 مترجم",
-    "lastAttempt": 1797124400418,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1797126949602,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   }
