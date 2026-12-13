@@ -1,5 +1,15 @@
 [
   {
+    "id": 343821,
+    "link": "https://www.fightful.com/wrestling/charlotte-flair-im-looking-at-the-john-cena-classic-like-its-a-wrestlemania/",
+    "date": "2026-12-13T15:01:46",
+    "date_gmt": "2026-12-13T20:01:46",
+    "title": {
+      "rendered": "Charlotte Flair: I&#8217;m Looking At The John Cena Classic Like It&#8217;s A WrestleMania"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/13202234/HXDFD6TWUAE6RYy.jpg"
+  },
+  {
     "id": 343814,
     "link": "https://www.fightful.com/wrestling/wwe-placing-greater-emphasis-on-main-event-after-moving-it-to-rumble/",
     "date": "2026-12-13T14:40:03",
@@ -288,15 +298,5 @@
       "rendered": "UFC Returning To Japan For The First Time Since 2017 In March 2027"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12232310/03282027UFCJAPANRYI.jpg"
-  },
-  {
-    "id": 343719,
-    "link": "https://www.fightful.com/wrestling/championship-matches-added-to-weeks-one-two-of-aaa-guerra-de-titanes/",
-    "date": "2026-12-12T23:20:38",
-    "date_gmt": "2026-12-13T04:20:38",
-    "title": {
-      "rendered": "Championship Matches Added To Weeks One &amp; Two Of AAA Guerra de Titanes"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/17150758/Screenshot-2026-09-17-at-3.04.31-PM.png"
   }
 ]
