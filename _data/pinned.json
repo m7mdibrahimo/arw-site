@@ -11,17 +11,6 @@
     "description": "عرض كوليجن مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
-    "url": "/shows/wwe-wrestlepalooza-perth-2026/",
-    "title": "عرض ريسلبالوزا 12.12.2026 مترجم",
-    "subtitle": "WWE Wrestlepalooza Perth (2026)",
-    "image": "/content/images/1hgw0b18y5h1fsg9.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ريسلبالوزا مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
     "url": "/shows/wwe-nxt-tlc-tables-ladders-chairs-2026/",
     "title": "عرض ان اكس تي تي ال سي 12.12.2026 مترجم",
     "subtitle": "WWE NXT TLC: Tables, Ladders & Chairs (2026)",
@@ -31,6 +20,17 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض ان اكس تي تي ال سي مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/wwe-wrestlepalooza-perth-2026/",
+    "title": "عرض ريسلبالوزا 12.12.2026 مترجم",
+    "subtitle": "WWE Wrestlepalooza Perth (2026)",
+    "image": "/content/images/1hgw0b18y5h1fsg9.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ريسلبالوزا مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
     "url": "/shows/ufc-335-oliveira-vs-lopes/",
