@@ -12680,3 +12680,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 اللي حصل: نتائج CMLL Sábado De Coliseo كتبت نوع النزال «نزال 2/3 Falls» بالإنجليزي.
 السبب: مفيش تصحيح ثابت لنوع النزال ده، والبوت نقله من المصدر زي ما هو.
 الإصلاح: اتصلح الخبر، واتضاف تصحيح في editorial/corrections.json يحوّل أي «2/3 Falls / Two Out Of Three Falls» لـ«بنظام 2 من 3 سقطات» مع اختبار tests/corrections-1647.
+
+## #1648 — 2026-12-13: «نصور الدين إيمافوف» في خبر UFC 337
+- اللي حصل: خبر دفاع ستريكلاند عن لقبه كتب اسم Nassourdine Imavov «نصور الدين» في العنوان والنص والوسوم.
+- السبب: قاموس الأسماء نفسه كان فيه «نصور الدين إيمافوف».
+- الإصلاح: القاموس بقى «نصر الدين إيمافوف»، وتصحيح دائم في editorial/corrections.json، والخبر اتصلح بنفس الرابط، واختبار corrections-1648.
