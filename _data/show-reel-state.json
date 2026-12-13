@@ -6549,7 +6549,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1797125201854,
+    "lastAttempt": 1797126042788,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6932,16 +6932,14 @@
     "publishedAt": 1797123497071,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ريسلبالوزا 12.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797125205127,
+    "lastAttempt": 1797126057992,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
     "reviewPlatforms": [],
