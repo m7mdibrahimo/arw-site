@@ -5,7 +5,7 @@ title: Tyson Fury vs. Anthony Joshua (2026)
 headline: عرض تايسون فيوري ضد أنتوني جوشوا 11.12.2026 مترجم
 card_title: name
 program_name: Boxing
-library_federation: Boxing
+library_federation: MMA
 description: عرض تايسون فيوري ضد أنتوني جوشوا مترجم بالكامل مع جميع النزالات والأحداث.
 event_date: 2026-12-11
 date: 2026-12-13T02:51:22.000+02:00

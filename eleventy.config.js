@@ -1450,7 +1450,10 @@ module.exports = function(eleventyConfig) {
     { key: "roh", mark: "ROH", name: "Ring of Honor", h: 218, s: 56, fed: "ROH" },
     { key: "cmll", mark: "CMLL", name: "Consejo Mundial de Lucha Libre", h: 205, s: 78, re: /^CMLL\b/i },
     { key: "aaa", mark: "AAA", name: "Lucha Libre AAA Worldwide", h: 350, s: 68, re: /^(AAA\b|Lucha Libre AAA)/i },
-    { key: "ufc", mark: "UFC", name: "Ultimate Fighting Championship", h: 24, s: 70, re: /^UFC\b/i },
+    // one fights federation, «MMA», with the UFC's two programs and boxing in it (owner 2026-12-13: «اعمل اسم الاتحاد في
+    // المكتبة يكون MMA وحط فيه برنامج Boxing والبرنامجين بتوع ufc»). The key stays «ufc»: its page, its guide and its
+    // followers (worker/src/follows.ts «libfed») keep their address
+    { key: "ufc", mark: "MMA", name: "رياضات القتال المختلطة", h: 24, s: 70, re: /^(UFC|Boxing|PFL|ONE (?:Championship|Fight Night|Friday Fights)|BKFC|RIZIN|Bellator)\b/i, fed: "MMA" },
     { key: "mlw", mark: "MLW", name: "Major League Wrestling", h: 190, s: 62, re: /^MLW\b/i },
     { key: "nwa", mark: "NWA", name: "National Wrestling Alliance", h: 30, s: 22, re: /^NWA\b/i },
     { key: "gcw", mark: "GCW", name: "Game Changer Wrestling", h: 330, s: 58, re: /^GCW\b/i },
@@ -1466,7 +1469,6 @@ module.exports = function(eleventyConfig) {
     { key: "wow", mark: "WOW", name: "Women of Wrestling", h: 285, s: 60, re: /^WOW\b/i },
     { key: "row", mark: "ROW", name: "Reality of Wrestling", h: 120, s: 35, re: /^Reality of Wrestling\b/i },
     { key: "documentaries", mark: "وثائقيات", name: "أفلام وسلاسل وثائقية عن المصارعة والقتال", h: 200, s: 18, re: /^Dark Side\b/i },
-    { key: "mma", mark: "MMA", name: "رياضات القتال المختلطة", h: 24, s: 66, fed: "MMA" },
     { key: "indie", mark: "INDIE", name: "الاتحادات المستقلة", h: 166, s: 56, fed: "INDIE" },
   ];
   const libraryPromotionOf = function(prog) {
