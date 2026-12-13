@@ -1,5 +1,15 @@
 [
   {
+    "id": 802282178,
+    "link": "https://www.ringsidenews.com/two-matches-announced-december-15-wwe-nxt-following-tlc/",
+    "date": "Sun, 13 Dec 2026 03:22:36 +0000",
+    "date_gmt": "2026-12-13T03:22:36.000Z",
+    "title": {
+      "rendered": "Two Matches Announced for December 15 WWE NXT Following TLC"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/09/last-minute-match-revealed-for-september-8-wwe-nxt-46.jpg?x21827"
+  },
+  {
     "id": 802282173,
     "link": "https://www.ringsidenews.com/aew-dynamite-collision-december-16-lineup-revealed-three-hour-worlds-end-go-home-show/",
     "date": "Sun, 13 Dec 2026 03:09:48 +0000",
@@ -136,16 +146,6 @@
     "date_gmt": "2026-12-12T21:36:54.000Z",
     "title": {
       "rendered": "Closing Match Revealed for WWE NXT TLC 2026"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/first-ever-fatal-five-way-tables-elimination-match-announced-for-nxt-tlc-58.jpg?x21827"
-  },
-  {
-    "id": 802281759,
-    "link": "https://www.ringsidenews.com/opening-match-revealed-wwe-nxt-tlc-2026/",
-    "date": "Sat, 12 Dec 2026 21:35:41 +0000",
-    "date_gmt": "2026-12-12T21:35:41.000Z",
-    "title": {
-      "rendered": "Opening Match Revealed for WWE NXT TLC 2026"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/first-ever-fatal-five-way-tables-elimination-match-announced-for-nxt-tlc-58.jpg?x21827"
   }
