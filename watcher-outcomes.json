@@ -109,11 +109,6 @@
   "retry": true,
   "at": "2026-12-13T17:38:46.120Z"
  },
- "https://www.ringsidenews.com/wwe-raw-december-14-lineup-gets-new-additions-ahead-john-cena-classic": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-13T17:25:39.372Z"
- },
  "https://www.wrestlinginc.com/2343933/wwe-nxt-adriana-rizzo-injury-releae-what-comes-next-dangelo-family": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
