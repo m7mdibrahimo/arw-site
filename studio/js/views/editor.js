@@ -54,7 +54,9 @@ const SECTIONS = {
 // Every section of «مكتبة العروض» lives under a federation (/library/federation/<key>/). The box next to
 // the programme name picks it: an existing programme shows where it already is, a new one is filed
 // where the owner puts it (library_federation on the show; empty = the site decides by the name).
-const LIB_MAIN_FED = { wwe: 'WWE', aew: 'AEW', njpw: 'NJPW', tna: 'TNA', roh: 'ROH', ufc: 'MMA', mma: 'MMA' };
+// the fights (boxing, PFL, ONE, BKFC) go with the UFC under MMA (owner 2026-12-13: Fury vs Joshua, filed under a new
+// «Boxing», stayed on WWE — the federation the form had from the last show)
+const LIB_MAIN_FED = { wwe: 'WWE', aew: 'AEW', njpw: 'NJPW', tna: 'TNA', roh: 'ROH', ufc: 'MMA', mma: 'MMA', boxing: 'MMA', pfl: 'MMA', one: 'MMA', bkfc: 'MMA' };
 function libFeds() { return (S.lib && S.lib.federations) || []; }
 function libFedOfProgram(name) { return (S.lib && S.lib.programs && S.lib.programs[String(name || '').trim()]) || ''; }
 /** The saved value → a key of the list ('' = automatic, otherwise a typed new federation). */
@@ -156,7 +158,8 @@ function bindLibFed(form) {
     refreshLibFed(); markDirty();
   });
   form.addEventListener('input', (e) => {
-    if (e.target.id === 'f-libfed-new') { S.data.library_federation = e.target.value.trim() || undefined; refreshLibFed(); markDirty(); }
+    // a new federation typed in takes the site federation with it, as a picked one does (unknown names → INDIE)
+    if (e.target.id === 'f-libfed-new') { S.data.library_federation = e.target.value.trim() || undefined; followMainFed(String(S.data.library_federation || '').toLowerCase()); refreshLibFed(); markDirty(); }
     if (e.target.id === 'f-program') {
       // Picking an existing programme files the show where that programme already is
       const was = libFedOfProgram(e.target.value);

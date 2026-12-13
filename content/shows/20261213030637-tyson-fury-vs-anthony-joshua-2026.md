@@ -1,6 +1,6 @@
 ---
 show_type: عرض
-federation: WWE
+federation: MMA
 title: Tyson Fury vs. Anthony Joshua (2026)
 headline: عرض تايسون فيوري ضد أنتوني جوشوا 11.12.2026 مترجم
 card_title: name

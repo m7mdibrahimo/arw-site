@@ -1915,6 +1915,8 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addNunjucksFilter("latestH1", function(text, isLatest) {
     const t = String(text || "").trim();
     if (!isLatest || !t || /الأخير|الاخير/.test(t) || PART_MARK.test(t)) return t;
+    // a fight named by its two sides is one of a kind: «عرض تايسون فيوري ضد أنتوني جوشوا الأخير مترجم» reads wrong (2026-12-13)
+    if (/\sضد\s/.test(t)) return t;
     return /\sمترجم$/.test(t) ? t.replace(/\s(مترجم)$/, " الأخير $1") : t;
   });
   eleventyConfig.addNunjucksGlobal("showSeo", function(headline, title, programName, eventDate, url, library, description, commentary) {
