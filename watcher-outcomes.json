@@ -7,97 +7,97 @@
  "https://www.fightful.com/wrestling/jingle-all-the-way-director-recounts-paul-wights-role-in-the-film": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T12:59:04.894Z"
+  "at": "2026-12-13T13:14:01.744Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-results-12-13-26-tournament-final-takes-place": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه YOSHI-HASHI، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
-  "at": "2026-12-13T12:58:23.119Z"
+  "at": "2026-12-13T13:12:31.591Z"
  },
  "https://www.fightful.com/wrestling/oleg-boltin-vs-aaron-wolf-double-title-match-set-for-njpw-wrestle-kingdom-21": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-13T12:57:36.817Z"
- },
- "https://www.fightful.com/wrestling/aaron-wolf-oleg-boltin-win-2026-njpw-world-tag-league-tournament": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T12:57:18.078Z"
+  "at": "2026-12-13T13:11:27.513Z"
+ },
+ "https://www.fightful.com/wrestling/aaron-wolf-oleg-boltin-win-2026-njpw-world-tag-league-tournament": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يفوزان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-13T13:11:08.227Z"
  },
  "https://www.fightful.com/wrestling/hiroshi-tanahashi-announces-all-together-event-for-january-27th": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T12:56:32.708Z"
+  "at": "2026-12-13T13:10:51.412Z"
  },
  "https://www.fightful.com/mma/ufc-returning-to-japan-for-the-first-time-since-2017-in-march-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-13T12:55:21.333Z"
+  "at": "2026-12-13T13:09:23.709Z"
  },
  "https://www.fightful.com/wrestling/championship-matches-added-to-weeks-one-two-of-aaa-guerra-de-titanes": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-13T12:54:44.963Z"
- },
- "https://www.fightful.com/wrestling/craig-mitchell-retires-after-16-years": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T12:54:25.669Z"
+  "at": "2026-12-13T13:08:46.129Z"
  },
- "https://www.fightful.com/wrestling/omos-to-undergo-surgery": {
+ "https://www.fightful.com/wrestling/craig-mitchell-retires-after-16-years": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-13T12:53:44.917Z"
+  "at": "2026-12-13T13:08:25.029Z"
+ },
+ "https://www.fightful.com/wrestling/omos-to-undergo-surgery": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T13:07:27.764Z"
  },
  "https://www.fightful.com/wrestling/dash-chisako-welcomes-baby-boy-into-the-world": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-13T12:53:32.850Z"
+  "at": "2026-12-13T13:07:07.906Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-results-12-12": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («سيكونان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Mark Davis، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kasper Brothers",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T12:52:23.032Z"
+  "at": "2026-12-13T13:06:44.593Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-12-2026": {
-  "reason": "المراجعة رفضته: صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
-  "at": "2026-12-13T12:52:00.689Z"
+  "at": "2026-12-13T13:05:16.437Z"
  },
  "https://www.fightful.com/wrestling/hipersonico-secures-final-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
-  "reason": "المراجعة رفضته: اسمين مصارعين جنب بعض من غير «و» («بين أوستن آريز لابرون كوزون») — اكتب «بين أوستن آريز ولابرون كوزون»",
-  "retry": true,
-  "at": "2026-12-13T12:50:36.474Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-13T13:04:45.384Z"
  },
  "https://www.fightful.com/wrestling/kendal-grey-def-kelani-jordan-to-become-two-time-nxt-womens-champion-at-tlc-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-13T12:49:39.433Z"
+  "at": "2026-12-13T13:02:45.187Z"
  },
  "https://www.fightful.com/wrestling/birthright-attacks-perros-del-mal-after-aaa-world-trios-title-match-at-nxt-tlc": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-13T12:49:39.337Z"
+  "at": "2026-12-13T13:02:45.091Z"
  },
  "https://www.fightful.com/wrestling/grayson-waller-def-mason-rook-to-retain-nxt-championship-at-tlc-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-13T12:49:39.229Z"
+  "at": "2026-12-13T13:02:44.987Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-defending-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-13T12:49:39.070Z"
+  "at": "2026-12-13T13:02:44.832Z"
  },
  "https://www.fightful.com/wrestling/aj-lee-reacts-to-cm-punk-giving-seth-rollins-a-kiss-after-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-13T12:49:38.932Z"
+  "at": "2026-12-13T13:02:44.693Z"
  },
  "https://www.fightful.com/wrestling/devin-poole-ethan-case-accused-of-pocketing-4000-that-was-meant-for-other-wrestlers": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-13T12:49:38.788Z"
+  "at": "2026-12-13T13:02:44.551Z"
  },
  "https://www.fightful.com/mma/middleweight-title-fight-jorge-masvidal-return-set-for-ufc-337": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
