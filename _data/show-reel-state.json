@@ -6603,7 +6603,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261207135843-ufc-fight-night-295-adesanya-vs-kopylov": {
     "publishedAt": 1796646157697,
@@ -6626,7 +6627,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 04.12.2026 مترجم",
-    "lastAttempt": 1797192705677,
+    "lastAttempt": 1797193550274,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
