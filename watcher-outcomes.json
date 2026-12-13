@@ -1,8 +1,8 @@
 {
- "https://www.fightful.com/wrestling/oleg-boltin-vs-aaron-wolf-double-title-match-set-for-njpw-wrestle-kingdom-21": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+ "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: ROH World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Trios Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Hangman Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
   "retry": true,
-  "at": "2026-12-13T09:50:20.963Z"
+  "at": "2026-12-13T10:11:01.225Z"
  },
  "https://www.fightful.com/wrestling/hiroshi-tanahashi-announces-all-together-event-for-january-27th": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -48,6 +48,11 @@
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Mark Davis، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
   "at": "2026-12-13T09:54:07.407Z"
+ },
+ "https://www.fightful.com/wrestling/oleg-boltin-vs-aaron-wolf-double-title-match-set-for-njpw-wrestle-kingdom-21": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T09:50:20.963Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-12-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -98,11 +103,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T09:32:17.621Z"
- },
- "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T09:30:41.027Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-nxt-tlc-dec-12-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
