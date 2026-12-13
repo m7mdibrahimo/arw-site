@@ -29,6 +29,11 @@
   "retry": true,
   "at": "2026-12-13T17:39:27.037Z"
  },
+ "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: ROH World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Trios Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "retry": true,
+  "at": "2026-12-13T17:38:46.120Z"
+ },
  "https://www.fightful.com/wrestling/adam-priest-if-i-see-one-more-cartwheel-into-a-cutter-im-going-to-fucking-lose-my-shit": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1988,10 +1993,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T09:54:37.765Z"
- },
- "https://www.ringsidenews.com/wwe-wrestlepalooza-espn-match-plans-changed-following-inaccurate-report": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-08T08:43:17.646Z"
  }
 }
