@@ -1,5 +1,35 @@
 [
   {
+    "id": 343785,
+    "link": "https://www.fightful.com/wrestling/wrestling-open-rhode-island-results-12-7/",
+    "date": "2026-12-13T12:07:20",
+    "date_gmt": "2026-12-13T17:07:20",
+    "title": {
+      "rendered": "Wrestling Open Rhode Island Results (12/7)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13120659/HYytVw-WoAAF3Na.jpg.webp"
+  },
+  {
+    "id": 343770,
+    "link": "https://www.fightful.com/wrestling/trick-williams-says-he-will-give-damian-priest-a-wwe-united-states-title-match-on-12-18-wwe-smackdown/",
+    "date": "2026-12-13T12:00:24",
+    "date_gmt": "2026-12-13T17:00:24",
+    "title": {
+      "rendered": "Trick Williams Says He Will Give Damian Priest A WWE United States Title Match On 12/18 WWE SmackDown"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13114803/Screenshot-2026-12-13-164746.png"
+  },
+  {
+    "id": 343218,
+    "link": "https://www.fightful.com/wrestling/izzy-moreno-its-gotten-so-much-harder-for-independent-wrestlers-to-get-signed/",
+    "date": "2026-12-13T12:00:00",
+    "date_gmt": "2026-12-13T17:00:00",
+    "title": {
+      "rendered": "Izzy Moreno: It&#8217;s Gotten So Much Harder For Independent Wrestlers To Get Signed"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12011012/maxresdefault-65.jpg"
+  },
+  {
     "id": 343765,
     "link": "https://www.fightful.com/wrestling/chad-gable-lists-roman-reigns-cm-punk-and-cody-rhodes-as-potential-future-opponents-aims-to-win-a-world-title-in-2027/",
     "date": "2026-12-13T11:38:25",
@@ -268,35 +298,5 @@
       "rendered": "Hipersonico Secures Final Spot In #1 Contender&#8217;s Match At AAA Guerra de Titanes"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12223200/HZY1c0RWYAAuBzH.jpg"
-  },
-  {
-    "id": 343695,
-    "link": "https://www.fightful.com/wrestling/six-man-tag-team-match-ek-prosper-vs-tristan-angels-set-for-12-15-wwe-nxt/",
-    "date": "2026-12-12T22:20:17",
-    "date_gmt": "2026-12-13T03:20:17",
-    "title": {
-      "rendered": "Six-Man Tag Team Match, EK Prosper vs. Tristan Angels Set For 12/15 WWE NXT"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1.jpg"
-  },
-  {
-    "id": 343685,
-    "link": "https://www.fightful.com/wrestling/eight-man-tag-team-match-mjf-kyle-fletcher-face-to-face-more-added-to-12-16-aew-dynamite-collision/",
-    "date": "2026-12-12T22:13:13",
-    "date_gmt": "2026-12-13T03:13:13",
-    "title": {
-      "rendered": "Eight Man Tag Team Match, MJF-Kyle Fletcher Face-To-Face, More Added To 12/16 AEW Dynamite/Collision"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12221101/HZY0ubzWYAEvqpR.jpg"
-  },
-  {
-    "id": 343686,
-    "link": "https://www.fightful.com/wrestling/kendal-grey-def-kelani-jordan-to-become-two-time-nxt-womens-champion-at-tlc-ple/",
-    "date": "2026-12-12T22:10:16",
-    "date_gmt": "2026-12-13T03:10:16",
-    "title": {
-      "rendered": "Kendal Grey Def. Kelani Jordan To Become Two-Time NXT Women&#8217;s Champion At TLC PLE"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12220952/HZYx0HAXsAAqiLO.jpg"
   }
 ]
