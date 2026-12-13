@@ -12,112 +12,122 @@
  "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Hangman Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
   "retry": true,
-  "at": "2026-12-13T16:48:26.815Z"
+  "at": "2026-12-13T17:07:04.217Z"
+ },
+ "https://www.fightful.com/wrestling/chad-gable-segment-la-knight-bout-added-to-12-14-wwe-raw": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T17:07:03.571Z"
  },
  "https://www.fightful.com/wrestling/japanese-study-shows-evidence-of-more-brain-damage-in-older-veteran-wrestlers": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:56:07.073Z"
+  "at": "2026-12-13T17:06:41.757Z"
  },
  "https://www.fightful.com/wrestling/chad-gable-says-his-current-presentation-in-wwe-is-100-percent-the-real-him": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:56:06.529Z"
+  "at": "2026-12-13T17:06:41.068Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-if-i-see-one-more-cartwheel-into-a-cutter-im-going-to-fucking-lose-my-shit": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:56:06.041Z"
+  "at": "2026-12-13T17:06:40.418Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-names-what-he-thinks-is-more-important-in-wrestling-between-ring-psychology-or-a-good-move-set": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:56:05.608Z"
+  "at": "2026-12-13T17:06:39.861Z"
  },
  "https://www.fightful.com/wrestling/john-cena-reflects-on-one-year-anniversary-of-his-retirement-match-in-closing-a-door-a-greater-one-opened": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-13T16:55:50.621Z"
+  "at": "2026-12-13T17:06:39.222Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-on-working-with-nikki-bella-in-2015-i-was-like-man-she-is-such-a-star-thats-what-star-power-looks-like": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:55:50.502Z"
+  "at": "2026-12-13T17:06:39.117Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-if-i-had-to-pick-a-team-that-represented-charlotte-flair-i-definitely-think-i-am-the-dallas-cowboys": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:55:49.943Z"
+  "at": "2026-12-13T17:06:15.381Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-13T16:55:49.419Z"
+  "at": "2026-12-13T17:06:14.722Z"
  },
  "https://www.fightful.com/wrestling/jingle-all-the-way-director-recounts-paul-wights-role-in-the-film": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:55:49.295Z"
+  "at": "2026-12-13T17:06:14.618Z"
  },
  "https://www.fightful.com/wrestling/njpw-world-tag-league-results-12-13-26-tournament-final-takes-place": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («سيلتقيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه YOSHI-HASHI، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:55:37.315Z"
+  "at": "2026-12-13T17:06:13.963Z"
  },
  "https://www.fightful.com/wrestling/oleg-boltin-vs-aaron-wolf-double-title-match-set-for-njpw-wrestle-kingdom-21": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T16:55:10.470Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-13T17:05:55.928Z"
  },
  "https://www.fightful.com/wrestling/aaron-wolf-oleg-boltin-win-2026-njpw-world-tag-league-tournament": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:53:25.048Z"
+  "at": "2026-12-13T17:05:43.765Z"
  },
  "https://www.fightful.com/wrestling/hiroshi-tanahashi-announces-all-together-event-for-january-27th": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T16:50:09.405Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T17:05:43.265Z"
  },
  "https://www.fightful.com/mma/ufc-returning-to-japan-for-the-first-time-since-2017-in-march-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T16:49:09.523Z"
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T17:05:42.584Z"
  },
  "https://www.fightful.com/wrestling/championship-matches-added-to-weeks-one-two-of-aaa-guerra-de-titanes": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:48:11.136Z"
+  "at": "2026-12-13T17:05:42.129Z"
  },
  "https://www.fightful.com/wrestling/craig-mitchell-retires-after-16-years": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T16:46:22.777Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T17:05:40.732Z"
  },
  "https://www.fightful.com/wrestling/dash-chisako-welcomes-baby-boy-into-the-world": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T16:45:25.265Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T17:05:22.649Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-results-12-12": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يمثلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Mark Davis، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kasper Brothers",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:44:17.160Z"
+  "at": "2026-12-13T17:04:12.139Z"
  },
  "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-12-2026": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Cruiserweight Championship",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-13T16:42:12.148Z"
+  "at": "2026-12-13T17:02:20.817Z"
  },
  "https://www.fightful.com/wrestling/hipersonico-secures-final-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-13T16:41:13.957Z"
+  "at": "2026-12-13T17:00:21.248Z"
  },
  "https://www.fightful.com/wrestling/kendal-grey-def-kelani-jordan-to-become-two-time-nxt-womens-champion-at-tlc-ple": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-13T16:40:30.086Z"
+  "at": "2026-12-13T16:58:36.726Z"
+ },
+ "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Hangman Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
+  "retry": true,
+  "at": "2026-12-13T16:48:26.815Z"
  },
  "https://www.fightful.com/wrestling/birthright-attacks-perros-del-mal-after-aaa-world-trios-title-match-at-nxt-tlc": {
   "reason": "مكرر مع خبر نزل قبل كده",
