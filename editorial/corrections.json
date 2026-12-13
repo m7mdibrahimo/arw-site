@@ -1,6 +1,9 @@
 {
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
+ {"wrong":"بلا نتيجة بسبب التدخل","right":"بلا نتيجة","note":"قالب «🤝 النتيجة» كان بيفرض «بسبب التدخل» حتى لنزال UFC انتهى بخطأ غير مقصود ونزال من غير سبب (INCIDENTS #1646)"},
+ {"wrong":"وزن (?<n>[0-9]{3}) رطل(?![ا-ي])","right":"وزن متفق عليه، $<n> رطلا","regex":true,"note":"Catchweight (222 lbs) اتكتبت «وزن 222 رطل» — ده وزن متفق عليه والتمييز منصوب «رطلا» (UFC 335، INCIDENTS #1646)"},
+ {"wrong":"مرتان بطعم أروع","right":"المرة الثانية أجمل","note":"«Twice as nice» اتترجمت حرفي — خبر شون مايكلز وكيندال غراي (INCIDENTS #1646)"},
  {"wrong":"تايسون فوري","right":"تايسون فيوري","note":"Tyson Fury في القاموس «تايسون فيوري» — خبر باكولي ووايلدر (INCIDENTS #1637)"},
  {"wrong":"فوري ضد جوشوا","right":"فيوري ضد جوشوا","note":"عرض Fury vs. Joshua (INCIDENTS #1637)"},
  {"wrong":"مارتن باكول","right":"مارتن باكولي","note":"Martin Bakole في القاموس «مارتن باكولي» (INCIDENTS #1637)"},
