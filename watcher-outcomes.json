@@ -1,18 +1,8 @@
 {
  "https://www.ringsidenews.com/rob-van-dam-accuses-donald-trump-ignoring-law-ice-violating-civil-rights": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T14:01:02.135Z"
- },
- "https://www.ringsidenews.com/john-cena-says-wwe-retirement-opened-even-bigger-door-one-year-his-final-match": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T13:51:35.386Z"
- },
- "https://www.ringsidenews.com/jim-cornette-says-wwe-should-give-bronson-reeds-family-millions-instead-relying-gofundme-t-shirt-sales": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
-  "at": "2026-12-13T13:50:32.099Z"
+  "at": "2026-12-13T14:09:26.310Z"
  },
  "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: PROGRESS Tag Team Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Hangman Page",
@@ -33,11 +23,6 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-13T13:56:59.939Z"
- },
- "https://www.ringsidenews.com/rob-van-dam-accuses-donald-trump-ignoring-law-ice-violating-civil-rights": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T13:56:27.895Z"
  },
  "https://www.fightful.com/wrestling/aaron-wolf-oleg-boltin-win-2026-njpw-world-tag-league-tournament": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
