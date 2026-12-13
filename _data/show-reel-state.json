@@ -6549,15 +6549,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1797196990599,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1797197814655,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261207135206-mlw-fusion-05-12-2026": {
     "publishedAt": 1796645163083,
@@ -7079,12 +7076,29 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان دبليو ايه باور 12.12.2026 مترجم",
-    "lastAttempt": 1797197072287,
+    "lastAttempt": 1797197817454,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
       "instagram_story"
+    ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213231311-wwe-smackdown-16-07-2021": {
+    "publishedAt": 1797197845898,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سماك داون 16.07.2021 مترجم",
+    "lastAttempt": 1797197861561,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
     ],
     "reviewPlatforms": [],
     "needsReview": false
