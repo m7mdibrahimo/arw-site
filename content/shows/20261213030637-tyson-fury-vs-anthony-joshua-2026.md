@@ -21,6 +21,9 @@ tags:
 image: /content/images/ityo82u7ddssq4uj.jpg
 servers:
   - url: https://ok.ru/video/18544815376992
+  - url: https://vidmoly.me/v/irivtf7sa6ki
+  - url: https://vidtube.one/s24i2ctyi0tj.html
+  - url: https://fembed.co/embed/nC-r_9o058JVE
 downloads_medium: |-
   https://1fichier.com/?3epjj0kldm934yisjzqx
   https://gofile.io/d/LZMrZYl0
@@ -36,4 +39,5 @@ downloads_medium: |-
   https://1cloudfile.com/2SQrg
 layout: post-layout.njk
 created_at: 2026-12-13T01:06:38.698Z
+edited_at: 2026-12-13T01:10:36.563Z
 ---
