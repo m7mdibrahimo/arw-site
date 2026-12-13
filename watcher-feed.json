@@ -1,5 +1,15 @@
 [
   {
+    "id": 343824,
+    "link": "https://www.fightful.com/wrestling/charlotte-flair-says-she-never-had-an-expectation-of-who-she-wanted-to-be-like-for-me-it-was-just-man-i-want-to-be-the-best/",
+    "date": "2026-12-13T15:40:44",
+    "date_gmt": "2026-12-13T20:40:44",
+    "title": {
+      "rendered": "Charlotte Flair Says She Never Had An Expectation Of Who She Wanted To Be Like, &#8216;For Me, It Was Just, Man, I Want To Be The Best&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/12204216/HKp3BAPaYAAG7kL.jpg"
+  },
+  {
     "id": 343821,
     "link": "https://www.fightful.com/wrestling/charlotte-flair-im-looking-at-the-john-cena-classic-like-its-a-wrestlemania/",
     "date": "2026-12-13T15:01:46",
@@ -288,15 +298,5 @@
       "rendered": "Middleweight Title Fight, Jorge Masvidal Return Set For UFC 337"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12232827/ufc-337-strickland-vs-imavov-TEMP-HERO.jpg.avif"
-  },
-  {
-    "id": 343722,
-    "link": "https://www.fightful.com/mma/ufc-returning-to-japan-for-the-first-time-since-2017-in-march-2027/",
-    "date": "2026-12-12T23:24:44",
-    "date_gmt": "2026-12-13T04:24:44",
-    "title": {
-      "rendered": "UFC Returning To Japan For The First Time Since 2017 In March 2027"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12232310/03282027UFCJAPANRYI.jpg"
   }
 ]
