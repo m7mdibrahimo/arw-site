@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-12T22:13:05.756Z",
+ "checkedAt": "2026-12-13T00:59:14.392Z",
  "links": {
   "https://ok.ru/videoembed/17533505243744": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-05-10-2026/",
@@ -14500,30 +14500,67 @@
    "status": "ok",
    "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-12T22:13:05.756Z",
-   "lastOk": "2026-12-12T22:13:05.756Z"
+   "checked": "2026-12-13T00:59:14.392Z",
+   "lastOk": "2026-12-13T00:59:14.392Z"
   },
   "https://vidtube.one/embed-n34eay65usu7.html": {
    "page": "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-12T22:13:05.756Z"
+   "checked": "2026-12-13T00:59:14.392Z"
   },
   "https://vidmoly.org/embed-n5fpa25fkedl.html": {
    "page": "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-12T22:13:05.756Z",
-   "lastOk": "2026-12-12T22:13:05.756Z"
+   "checked": "2026-12-13T00:59:14.392Z",
+   "lastOk": "2026-12-13T00:59:14.392Z"
   },
   "https://ok.ru/videoembed/18543960132192": {
    "page": "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-12T22:13:05.756Z"
+   "checked": "2026-12-13T00:59:14.392Z"
+  },
+  "https://vidtube.one/embed-ea4trbzx9h4w.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-13T00:59:14.392Z"
+  },
+  "https://vidmoly.org/embed-6zalq6dqe4el.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-13T00:59:14.392Z",
+   "lastOk": "2026-12-13T00:59:14.392Z"
+  },
+  "https://ok.ru/videoembed/18544799320672": {
+   "page": "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-13T00:59:14.392Z"
+  },
+  "https://fembed.co/embed/w-QGTa79_14gE": {
+   "page": "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-13T00:59:14.392Z",
+   "lastOk": "2026-12-13T00:59:14.392Z"
+  },
+  "https://hgcloud.to/e/dj5zdmocl8ir": {
+   "page": "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
+   "status": "unknown",
+   "reason": "StreamHG's first source failed and its fallback hadn't come yet ([helpers/jwplayer/api/core-shim]: JW Player Error 232011)",
+   "strikes": 0,
+   "checked": "2026-12-13T00:59:14.392Z"
   }
  },
  "broken": [
