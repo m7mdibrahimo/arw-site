@@ -114,20 +114,10 @@
   "retry": true,
   "at": "2026-12-13T16:16:46.263Z"
  },
- "https://www.wrestlinginc.com/2343352/aew-tony-khan-latest-thoughts-hall-fame-inductees-pac-brodie-lee-sting": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T16:12:52.807Z"
- },
  "https://www.wrestlinginc.com/2343012/wwe-jade-cargill-explains-fight-double-standard-women-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-13T16:12:00.940Z"
- },
- "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: ROH World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Trios Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Hangman Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
-  "retry": true,
-  "at": "2026-12-13T16:08:50.241Z"
  },
  "https://www.ringsidenews.com/alarming-brain-study-finds-potentially-permanent-damage-half-veteran-wrestlers-examined": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
