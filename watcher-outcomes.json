@@ -1,13 +1,18 @@
 {
- "https://www.ringsidenews.com/indie-star-kaci-lennoxs-wallet-stolen-unfortunate-incident": {
+ "https://www.ringsidenews.com/alarming-brain-study-finds-potentially-permanent-damage-half-veteran-wrestlers-examined": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-13T15:39:55.695Z"
+  "at": "2026-12-13T15:56:52.724Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-on-working-with-nikki-bella-in-2015-i-was-like-man-she-is-such-a-star-thats-what-star-power-looks-like": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T15:48:51.280Z"
+ },
+ "https://www.ringsidenews.com/indie-star-kaci-lennoxs-wallet-stolen-unfortunate-incident": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-13T15:39:55.695Z"
  },
  "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: ROH World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Trios Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Trios Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Hangman Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
