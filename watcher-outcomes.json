@@ -24,11 +24,6 @@
   "retry": false,
   "at": "2026-12-13T15:56:52.724Z"
  },
- "https://www.fightful.com/wrestling/charlotte-flair-on-working-with-nikki-bella-in-2015-i-was-like-man-she-is-such-a-star-thats-what-star-power-looks-like": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T15:48:51.280Z"
- },
  "https://www.ringsidenews.com/indie-star-kaci-lennoxs-wallet-stolen-unfortunate-incident": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1913,15 +1908,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-08T03:33:45.567Z"
- },
- "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T03:06:31.071Z"
- },
- "https://www.fightful.com/wrestling/santino-marella-reflects-on-making-his-pro-wrestling-debut-on-the-same-day-as-owen-harts-passing": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T02:57:29.642Z"
  }
 }
