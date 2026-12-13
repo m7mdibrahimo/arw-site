@@ -144,11 +144,6 @@
   "retry": false,
   "at": "2026-12-13T03:31:38.045Z"
  },
- "https://www.ringsidenews.com/noam-dar-romeo-moreno-win-nxt-tag-team-titles-nxt-tlc": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T03:26:13.513Z"
- },
  "https://www.fightful.com/wrestling/sami-zayn-addresses-his-wwe-championship-match-victory-at-wwe-wrestlepalooza-this-championship-run-is-not-over-not-tonight-not-tomorrow-night-its-not-over": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
