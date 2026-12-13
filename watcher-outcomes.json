@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/rob-van-dam-accuses-donald-trump-ignoring-law-ice-violating-civil-rights": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T13:56:27.895Z"
+ },
  "https://www.ringsidenews.com/john-cena-says-wwe-retirement-opened-even-bigger-door-one-year-his-final-match": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-07T22:21:32.012Z"
- },
- "https://www.fightful.com/wrestling/wwe-files-to-trademark-damon-voss": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-07T22:16:41.042Z"
  }
 }
