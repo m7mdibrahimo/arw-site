@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-tlc-results-highlights-key-moments-december-12-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T01:02:09.809Z"
+ },
  "https://www.fightful.com/wrestling/thea-hail-submits-chantel-monroe-to-score-win-at-nxt-tlc": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +123,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-13T00:53:38.569Z"
- },
- "https://www.ringsidenews.com/wwe-nxt-tlc-results-highlights-key-moments-december-12-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T00:49:39.097Z"
  },
  "https://www.fightful.com/wrestling/wwe-honors-jermaine-haley-bronson-reed-to-open-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
