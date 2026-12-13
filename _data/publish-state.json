@@ -1451,20 +1451,20 @@
     {
       "window": "15m",
       "remaining": 149,
-      "resetAt": 1797125082213,
-      "updatedAt": 1797124182213
+      "resetAt": 1797162931461,
+      "updatedAt": 1797162031461
     },
     {
       "window": "24h",
-      "remaining": 590,
-      "resetAt": 1797199264213,
-      "updatedAt": 1797124182213
+      "remaining": 589,
+      "resetAt": 1797199267461,
+      "updatedAt": 1797162031461
     },
     {
       "window": "30d",
-      "remaining": 1242,
-      "resetAt": 1797432579213,
-      "updatedAt": 1797124182213
+      "remaining": 1241,
+      "resetAt": 1797432582461,
+      "updatedAt": 1797162031461
     }
   ],
   "videoCooldowns": {
