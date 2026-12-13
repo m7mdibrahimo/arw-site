@@ -54,6 +54,7 @@
   .fg-shows{ display:grid; grid-template-columns:repeat(auto-fill, minmax(300px,1fr)); gap:14px; }
   .fg-show{ background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 18px; display:flex; flex-direction:column; gap:10px; min-width:0; }
   .fg-show-top{ display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; }
+  .fg-show p{ margin:0; font-size:14.5px; line-height:1.85; color:var(--ink); }
   .fg-show h3{ font:900 18px 'Cairo',sans-serif; color:var(--ink); }
   .fg-role{ font-size:11.5px; font-weight:800; padding:3px 10px; border-radius:999px; background:var(--pc-soft); color:var(--pc-text); }
   .fg-rows{ display:flex; flex-direction:column; gap:6px; font-size:14px; }
@@ -131,6 +132,7 @@
 <nav class="fg-toc" aria-label="أقسام الدليل"><div class="fg-toc-in" id="fgToc">
   <a href="#fg-about">نبذة</a>
   <a href="#fg-how">كيف يعمل</a>
+  {% if g.programs.length %}<a href="#fg-programs">البرامج</a>{% endif %}
   {% if g.week.length or g.weekNote %}<a href="#fg-week">مواعيد العروض</a>{% endif %}
   {% if g.year.length %}<a href="#fg-year">السنة في <bdi>{{ f.mark }}</bdi></a>{% endif %}
   {% if g.titles.length %}<a href="#fg-titles">{% if f.key == "ufc" %}الأوزان{% else %}الألقاب{% endif %}</a>{% endif %}
@@ -151,6 +153,26 @@
     {% set r = RHYTHM[g.rhythm] %}{% if r %}<div class="fg-rhythm"><b>{{ r[0] }}</b><span>{{ r[1] }}</span></div>{% endif %}
     <div class="fg-how">{% for para in g.how %}<p>{{ para }}</p>{% endfor %}</div>
   </section>
+
+  {#- a section that gathers several programs (the fights: UFC, UFC Fight Night, Boxing — owner 2026-12-13): one card each,
+      linked to its place in the library -#}
+  {% if g.programs.length %}
+  <section class="fg-sec reveal" id="fg-programs">
+    <h2 class="fg-h"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></svg></i>برامج <bdi>{{ f.mark }}</bdi> في الموقع</h2>
+    {% if g.programsNote %}<p class="fg-sub">{{ g.programsNote }}</p>{% endif %}
+    <div class="fg-shows">
+      {% for p in g.programs %}
+      {% set href = f | libraryProgramHref(p.program) %}
+      <article class="fg-show">
+        <div class="fg-show-top"><h3><bdi>{{ p.name }}</bdi></h3>{% if p.role %}<span class="fg-role">{{ p.role }}</span>{% endif %}</div>
+        {% for para in p.text %}<p>{{ para }}</p>{% endfor %}
+        {% if p.rows.length %}<dl class="fg-rows">{% for row in p.rows %}<div><dt>{{ row[0] }}</dt><dd>{{ row[1] }}</dd></div>{% endfor %}</dl>{% endif %}
+        {% if href %}<a class="fg-go" href="{{ href }}">شاهد عروضه مترجمة ←</a>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
 
   {% if g.week.length or g.weekNote %}
   <section class="fg-sec reveal" id="fg-week">
@@ -217,7 +239,7 @@
   {% if g.titles.length %}
   <section class="fg-sec reveal" id="fg-titles">
     <h2 class="fg-h"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></i>{% if f.key == "ufc" %}الأوزان والأحزمة{% else %}الألقاب{% endif %}</h2>
-    <p class="fg-sub">{% if f.key == "ufc" %}كل وزن له بطل واحد يحمل حزامه.{% else %}الألقاب من الأعلى إلى الأقل في كل قسم. أسماء الأبطال الحاليين تتغير باستمرار، فتابعها في أخبار الموقع.{% endif %}</p>
+    <p class="fg-sub">{% if f.key == "ufc" %}في UFC لكل وزن بطل واحد يحمل حزامه، وفي الملاكمة لكل وزن أربعة أحزمة من أربع هيئات.{% else %}الألقاب من الأعلى إلى الأقل في كل قسم. أسماء الأبطال الحاليين تتغير باستمرار، فتابعها في أخبار الموقع.{% endif %}</p>
     <div class="fg-titles">
       {% for grp in g.titles %}
       <div class="fg-tgroup"><h3>{{ grp.group }}</h3>
