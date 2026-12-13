@@ -26052,16 +26052,16 @@
     "renderedAt": 1797125399507
   },
   {
-    "videoUrl": "/videos/reel-20261213133720-nwa-powerrr-05-12-2026.mp4",
-    "filename": "reel-20261213133720-nwa-powerrr-05-12-2026.mp4",
-    "title": "عرض ان دبليو ايه باور 05.12.2026 مترجم",
-    "secondaryTitle": "NWA Powerrr 05.12.2026",
-    "description": "عرض ان دبليو ايه باور مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261213133720-nwa-powerrr-05-12-2026",
+    "videoUrl": "/videos/reel-20261213134421-mlw-fusion-12-12-2026.mp4",
+    "filename": "reel-20261213134421-mlw-fusion-12-12-2026.mp4",
+    "title": "عرض ام ال دبليو فيوجن 12.12.2026 مترجم",
+    "secondaryTitle": "MLW Fusion 12.12.2026",
+    "description": "عرض ام ال دبليو فيوجن مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261213134421-mlw-fusion-12-12-2026",
     "kind": "show",
-    "slug": "20261213133720-nwa-powerrr-05-12-2026",
-    "image": "/content/images/9q18iiilflrd53rn.jpg",
-    "renderedAt": 1797162161060
+    "slug": "20261213134421-mlw-fusion-12-12-2026",
+    "image": "/content/images/aoubckfkittif2nt.jpg",
+    "renderedAt": 1797162668509
   },
   {
     "videoUrl": "/videos/reel-20261210122147-njpw-world-tag-league-night-12.mp4",
@@ -26073,7 +26073,7 @@
     "kind": "show",
     "slug": "20261210122147-njpw-world-tag-league-night-12",
     "image": "/content/images/hbhpks8ng2g3eba6.jpg",
-    "renderedAt": 1797162262962
+    "renderedAt": 1797162765746
   },
   {
     "videoUrl": "/videos/reel-20261210122324-njpw-world-tag-league-night-13.mp4",
@@ -26085,6 +26085,42 @@
     "kind": "show",
     "slug": "20261210122324-njpw-world-tag-league-night-13",
     "image": "/content/images/1hkqhyohokxlcy3v.jpg",
-    "renderedAt": 1797162363867
+    "renderedAt": 1797162861075
+  },
+  {
+    "videoUrl": "/videos/reel-20261213133720-nwa-powerrr-05-12-2026.mp4",
+    "filename": "reel-20261213133720-nwa-powerrr-05-12-2026.mp4",
+    "title": "عرض ان دبليو ايه باور 05.12.2026 مترجم",
+    "secondaryTitle": "NWA Powerrr 05.12.2026",
+    "description": "عرض ان دبليو ايه باور مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261213133720-nwa-powerrr-05-12-2026",
+    "kind": "show",
+    "slug": "20261213133720-nwa-powerrr-05-12-2026",
+    "image": "/content/images/9q18iiilflrd53rn.jpg",
+    "renderedAt": 1797162953731
+  },
+  {
+    "videoUrl": "/videos/reel-20261213133949-cmll-martes-de-glamour-08-12-2.mp4",
+    "filename": "reel-20261213133949-cmll-martes-de-glamour-08-12-2.mp4",
+    "title": "عرض سي ام ال ال مارتيس دي غلامور 08.12.2026 مترجم",
+    "secondaryTitle": "CMLL Martes De Glamour 08.12.2026",
+    "description": "عرض سي ام ال ال مارتيس دي غلامور مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261213133949-cmll-martes-de-glamour-08-12-2",
+    "kind": "show",
+    "slug": "20261213133949-cmll-martes-de-glamour-08-12-2",
+    "image": "/content/images/h2rx3vot0tlmdj6u.jpg",
+    "renderedAt": 1797163044872
+  },
+  {
+    "videoUrl": "/videos/reel-20261213134251-hog-revelations-2026.mp4",
+    "filename": "reel-20261213134251-hog-revelations-2026.mp4",
+    "title": "عرض اتش او جي ريفيليشنز 11.12.2026 مترجم",
+    "secondaryTitle": "HOG Revelations (2026)",
+    "description": "عرض اتش او جي ريفيليشنز مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261213134251-hog-revelations-2026",
+    "kind": "show",
+    "slug": "20261213134251-hog-revelations-2026",
+    "image": "/content/images/ai86kpsibg0bew21.jpg",
+    "renderedAt": 1797163137753
   }
 ]
