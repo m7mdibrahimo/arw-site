@@ -1,4 +1,54 @@
 {
+ "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-12-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-13T08:31:09.982Z"
+ },
+ "https://www.fightful.com/wrestling/hipersonico-secures-final-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-13T08:29:35.782Z"
+ },
+ "https://www.fightful.com/wrestling/grayson-waller-def-mason-rook-to-retain-nxt-championship-at-tlc-ple": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-13T08:26:13.934Z"
+ },
+ "https://www.fightful.com/wrestling/mercedes-mone-defending-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-13T08:23:21.472Z"
+ },
+ "https://www.fightful.com/wrestling/aj-lee-reacts-to-cm-punk-giving-seth-rollins-a-kiss-after-wwe-wrestlepalooza": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-13T08:23:21.291Z"
+ },
+ "https://www.fightful.com/wrestling/devin-poole-ethan-case-accused-of-pocketing-4000-that-was-meant-for-other-wrestlers": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-13T08:23:21.108Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-offers-to-pay-for-a-fan-to-attend-aew-dynamite-for-a-very-specific-reason": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": true,
+  "at": "2026-12-13T08:21:41.450Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-tlc-results-12-12-2026-kelani-jordan-vs-kendal-grey-grayson-waller-perros-del-mal-more": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T08:20:39.521Z"
+ },
+ "https://www.fightful.com/wrestling/watch-countdown-to-nxt-tlc-dec-12-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-13T08:19:30.057Z"
+ },
+ "https://www.fightful.com/wrestling/glory-pro-wrestlepocalypse-results-and-stream-11-29": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-13T08:19:29.899Z"
+ },
  "https://www.wrestlinginc.com/2344447/wwe-nxt-tlc-3-things-hated-loved-opinion-review": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Vanity Project (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -59,16 +109,6 @@
   "retry": true,
   "at": "2026-12-13T07:55:10.987Z"
  },
- "https://www.fightful.com/wrestling/watch-full-episode-lucha-libre-aaa-december-12-2026": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:10.813Z"
- },
- "https://www.fightful.com/wrestling/hipersonico-secures-final-spot-in-1-contenders-match-at-aaa-guerra-de-titanes": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:10.573Z"
- },
  "https://www.fightful.com/wrestling/six-man-tag-team-match-ek-prosper-vs-tristan-angels-set-for-12-15-wwe-nxt": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -94,11 +134,6 @@
   "retry": true,
   "at": "2026-12-13T07:55:09.570Z"
  },
- "https://www.fightful.com/wrestling/grayson-waller-def-mason-rook-to-retain-nxt-championship-at-tlc-ple": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:09.394Z"
- },
  "https://www.fightful.com/wrestling/nxts-kam-hendrix-sidelined-with-torn-pec": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -109,35 +144,15 @@
   "retry": true,
   "at": "2026-12-13T07:55:08.953Z"
  },
- "https://www.fightful.com/wrestling/mercedes-mone-defending-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:08.803Z"
- },
  "https://www.fightful.com/wrestling/jackson-drake-receives-assist-from-vanity-project-to-retain-north-american-title-at-nxt-tlc": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:08.582Z"
  },
- "https://www.fightful.com/wrestling/aj-lee-reacts-to-cm-punk-giving-seth-rollins-a-kiss-after-wwe-wrestlepalooza": {
-  "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:08.436Z"
- },
  "https://www.fightful.com/wrestling/thea-hail-submits-chantel-monroe-to-score-win-at-nxt-tlc": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:08.278Z"
- },
- "https://www.fightful.com/wrestling/watch-countdown-to-nxt-tlc-dec-12-2026": {
-  "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:06.540Z"
- },
- "https://www.fightful.com/wrestling/glory-pro-wrestlepocalypse-results-and-stream-11-29": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:06.322Z"
  },
  "https://www.fightful.com/wrestling/cheerleader-melissa-returning-to-the-ring-at-marvelous-los-angeles": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",

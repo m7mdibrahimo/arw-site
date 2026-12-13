@@ -1,19 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/cm-punk-begs-fans-to-not-run-up-on-wrestlers-in-the-street-and-touch-them/": {
-    "matchedFile": "20261124020524-سي-ام-بانك-يوجه-رسالة-للجماهير-لا-تلاحقوا-الأشخاص-في-الشوارع-وتلمسوهم.md",
-    "reason": "الخبر الجديد يعبر عن نفس تصريح سي إم بانك عبر إنستغرام بخصوص عدم لمس المصارعين في الشارع، وهو مطابق تماماً للخبر المنشور مسبقاً من حيث الحدث والتفاصيل.",
-    "at": "2026-11-24T00:22:15.830Z"
-  },
-  "https://www.fightful.com/wrestling/el-grande-americano-revealed-as-final-member-of-team-mexico-for-wwe-survivor-series-bout/": {
-    "matchedFile": "20261124021256-الكشف-عن-العضو-الأخير-في-فريق-المكسيك-لعرض-wwe-survivor-series.md",
-    "reason": "الخبر الجديد يتحدث عن نفس واقعة الكشف عن هوية العضو الخامس (إل غراندي أمريكانو) في فريق المكسيك، وهو ما تم تغطيته بالفعل في الخبر السابق.",
-    "at": "2026-11-24T00:36:48.917Z"
-  },
-  "https://www.ringsidenews.com/seth-rollins-returns-wwe-raw-team-usas-final-member-survivor-series/": {
-    "matchedFile": "20261124033036-سي-ام-بانك-ينسحب-من-فريق-أمريكا-في-عرض-wwe-raw-بعد-إعلان-كودي-رودز-عن-العضو-الخامس.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث تماماً (إعلان سيث رولينز كعضو خامس في فريق الولايات المتحدة بعرض RAW وردة فعل سي ام بانك)، وهو مجرد صياغة أخرى لنفس الواقعة التي تم نشرها مسبقاً في الخبر رقم 0.",
-    "at": "2026-11-24T01:03:06.409Z"
-  },
   "https://www.fightful.com/wrestling/340565-seth-rollins-wwe-survivor-series/": {
     "matchedFile": "20261124033036-سي-ام-بانك-ينسحب-من-فريق-أمريكا-في-عرض-wwe-raw-بعد-إعلان-كودي-رودز-عن-العضو-الخامس.md",
     "reason": "الخبر الجديد يغطي نفس واقعة انضمام سيث رولينز لفريق الولايات المتحدة في عرض RAW ومغادرة سي ام بانك للحلبة، وهي نفس تفاصيل الخبر رقم 0.",
@@ -2498,5 +2483,20 @@
     "matchedFile": "20261213052951-غرايسون-والر-يحتفظ-ببطولة-wwe-nxt-في-عرض-tlc.md",
     "reason": "الخبر الجديد يغطي نفس نزال بطولة NXT بين غرايسون والر وميسون روك في عرض WWE NXT TLC، وهو نفس الحدث والنتيجة المذكورة في الخبر المنشور بالفعل من مصدر آخر.",
     "at": "2026-12-13T08:15:05.649Z"
+  },
+  "https://www.fightful.com/wrestling/noam-dar-romeo-moreno-capture-nxt-tag-team-titles-at-tlc-ple/": {
+    "matchedFile": "20261213035101-روميو-مورينو-ونوام-دار-يهزمون-أبطال-wwe-nxt-للفرق-في-نزال-طاولات-وسلالم-وكراسي.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث تماماً (فوز نوم دار وروميو مورينو ببطولة NXT للفرق في عرض TLC 2026) وهو مطابق للخبر المنشور مسبقاً.",
+    "at": "2026-12-13T08:21:42.204Z"
+  },
+  "https://www.fightful.com/wrestling/birthright-attacks-perros-del-mal-after-aaa-world-trios-title-match-at-nxt-tlc/": {
+    "matchedFile": "20261213061342-فريق-دارك-ستيت-يخسر-أمام-أبطال-aaa-للفرق-الثلاثية-في-عرض-wwe-nxt-tlc.md",
+    "reason": "الخبر الجديد يغطي نفس نتيجة نزال بطولة AAA للفرق الثلاثية في عرض NXT TLC والهجوم الذي تلاه، وهو ما تم ذكره بالفعل في الخبر رقم 0.",
+    "at": "2026-12-13T08:26:30.211Z"
+  },
+  "https://www.fightful.com/wrestling/kendal-grey-def-kelani-jordan-to-become-two-time-nxt-womens-champion-at-tlc-ple/": {
+    "matchedFile": "20261213061854-كيندال-غراي-تنتزع-بطولة-nxt-للسيدات-من-كيلاني-جوردان-في-عرض-wwe-nxt-tlc.md",
+    "reason": "الخبر الجديد يغطي نفس نتيجة نزال بطولة NXT للسيدات في عرض TLC، وهو نفس الحدث الذي غطاه الخبر المنشور مسبقاً.",
+    "at": "2026-12-13T08:27:01.988Z"
   }
 }
