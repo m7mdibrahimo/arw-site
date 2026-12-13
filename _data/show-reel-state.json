@@ -6549,7 +6549,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1797170748158,
+    "lastAttempt": 1797171653587,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6991,7 +6991,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض اتش او جي ريفيليشنز 11.12.2026 مترجم",
-    "lastAttempt": 1797170789541,
+    "lastAttempt": 1797171657646,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -7008,9 +7008,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ام ال دبليو فيوجن 12.12.2026 مترجم",
-    "lastAttempt": 1797163873559,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1797171658375,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
