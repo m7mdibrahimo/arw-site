@@ -6549,7 +6549,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ايه ايه ايه 05.12.2026 مترجم",
-    "lastAttempt": 1797162833106,
+    "lastAttempt": 1797163724819,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -6962,18 +6962,94 @@
     "publishedAt": 1797162863117,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان دبليو ايه باور 05.12.2026 مترجم",
-    "lastAttempt": 1797162875634,
+    "lastAttempt": 1797163771102,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213133949-cmll-martes-de-glamour-08-12-2026": {
+    "publishedAt": 1797163793598,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال مارتيس دي غلامور 08.12.2026 مترجم",
+    "lastAttempt": 1797163804705,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213134251-hog-revelations-2026": {
+    "publishedAt": 1797163824880,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض اتش او جي ريفيليشنز 11.12.2026 مترجم",
+    "lastAttempt": 1797163836636,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213134421-mlw-fusion-12-12-2026": {
+    "publishedAt": 1797163862541,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ام ال دبليو فيوجن 12.12.2026 مترجم",
+    "lastAttempt": 1797163873559,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213134859-lucha-libre-aaa-12-12-2026": {
+    "publishedAt": 1797163898586,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ايه ايه ايه 12.12.2026 مترجم",
+    "lastAttempt": 1797163908206,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213135459-aew-collision-12-12-2026": {
+    "publishedAt": 1797163931602,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض كوليجن 12.12.2026 مترجم",
+    "lastAttempt": 1797163943137,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261213135849-ufc-335-oliveira-vs-lopes": {
+    "publishedAt": 1797163970149,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض يو اف سي 335 مترجم",
+    "lastAttempt": 1797163979727,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
