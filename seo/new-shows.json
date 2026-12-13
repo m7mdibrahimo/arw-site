@@ -8921,7 +8921,7 @@
    "pinged": "2026-11-29T04:49:21.964Z",
    "directAt": "2026-11-29T04:49:21.964Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-11-29T10:54:44.463Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -8937,23 +8937,17 @@
     {
      "q": "عرض سيرفايفر سيريس 2026 مترجم",
      "clicks": 0,
-     "impressions": 3,
-     "position": 4
-    },
-    {
-     "q": "تحميل عرض سيرفايفر سيريس 2026",
-     "clicks": 0,
      "impressions": 2,
      "position": 5
     },
     {
      "q": "survivor site:arabseed.show",
      "clicks": 0,
-     "impressions": 2,
+     "impressions": 1,
      "position": 44
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-11-29T18:50:51.787Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -8970,44 +8964,20 @@
     {
      "q": "مشاهدة عرض سيرفايفر سيريس 2026",
      "clicks": 0,
-     "impressions": 7,
-     "position": 6.3
+     "impressions": 6,
+     "position": 5.8
     },
     {
      "q": "عرض سيرفايفر سيريس 2026 مترجم",
-     "clicks": 2,
-     "impressions": 6,
-     "position": 7.5
-    },
-    {
-     "q": "عرض سيرفايفر سيريس 2026 بث مباشر",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 5.6
+     "clicks": 1,
+     "impressions": 3,
+     "position": 4.3
     },
     {
      "q": "عرض سيرفايفر سيريس 2026",
-     "clicks": 1,
-     "impressions": 5,
-     "position": 13
-    },
-    {
-     "q": "عرض سيرفايفر سيريس 2026 كامل",
-     "clicks": 4,
-     "impressions": 4,
-     "position": 11.8
-    },
-    {
-     "q": "survivor series 2026 مترجم",
-     "clicks": 2,
-     "impressions": 3,
-     "position": 9.3
-    },
-    {
-     "q": "تحميل عرض سيرفايفر سيريس 2026",
      "clicks": 0,
-     "impressions": 2,
-     "position": 6
+     "impressions": 3,
+     "position": 12.7
     },
     {
      "q": "تحميل عرض survivor series 2026",
@@ -9016,10 +8986,28 @@
      "position": 7.5
     },
     {
+     "q": "عرض سيرفايفر سيريس 2026 كامل",
+     "clicks": 2,
+     "impressions": 2,
+     "position": 8
+    },
+    {
+     "q": "survivor series 2026 مترجم",
+     "clicks": 1,
+     "impressions": 2,
+     "position": 8.5
+    },
+    {
      "q": "عروض المصارعة الحرة",
      "clicks": 2,
      "impressions": 2,
      "position": 56
+    },
+    {
+     "q": "عرض سيرفايفر سيريس 2026 بث مباشر",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 8
     },
     {
      "q": "مشاهده عرض سيرفايفر سيريس 2026",
@@ -9038,15 +9026,9 @@
      "clicks": 0,
      "impressions": 1,
      "position": 18
-    },
-    {
-     "q": "pixeldrain?",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 88
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-11-29T18:50:51.787Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9059,7 +9041,7 @@
    "lastmod": "2026-12-01",
    "pinged": "2026-11-29T14:52:47.999Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-09T08:17:42.676Z",
    "verdict": "NEUTRAL",
    "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
@@ -9073,7 +9055,7 @@
    "pinged": "2026-11-29T15:25:46.036Z",
    "directAt": "2026-11-29T15:25:46.036Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-11-29T21:49:43.621Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9087,7 +9069,7 @@
    "pinged": "2026-11-30T20:41:58.965Z",
    "directAt": "2026-11-30T20:41:58.965Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T03:16:20.864Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9101,7 +9083,7 @@
    "pinged": "2026-11-30T20:41:58.965Z",
    "directAt": "2026-11-30T20:41:58.965Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T03:16:20.864Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9115,7 +9097,7 @@
    "pinged": "2026-11-30T20:41:58.965Z",
    "directAt": "2026-11-30T20:41:58.965Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T03:16:20.864Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9129,7 +9111,7 @@
    "pinged": "2026-11-30T21:15:57.484Z",
    "directAt": "2026-11-30T21:15:57.484Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T03:16:20.864Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9143,7 +9125,7 @@
    "pinged": "2026-11-30T21:15:57.484Z",
    "directAt": "2026-11-30T21:15:57.484Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T03:16:20.864Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9157,7 +9139,7 @@
    "pinged": "2026-12-01T03:16:20.864Z",
    "directAt": "2026-12-01T03:16:20.864Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T09:33:45.573Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9170,7 +9152,7 @@
    "lastmod": "2026-12-02",
    "pinged": "2026-12-01T04:36:41.029Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T11:19:22.617Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9183,7 +9165,7 @@
    "lastmod": "2026-12-01",
    "pinged": "2026-12-01T04:36:41.029Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T11:19:22.617Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9200,38 +9182,26 @@
     {
      "q": "عرض الرو مترجم",
      "clicks": 0,
-     "impressions": 10,
-     "position": 6.7
-    },
-    {
-     "q": "عرض الرو الاخير",
-     "clicks": 3,
-     "impressions": 10,
-     "position": 9.5
-    },
-    {
-     "q": "تحميل عرض الرو",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 6.8
+     "impressions": 7,
+     "position": 6
     },
     {
      "q": "عرض راو مترجم",
      "clicks": 0,
-     "impressions": 7,
-     "position": 6.9
+     "impressions": 6,
+     "position": 7.2
+    },
+    {
+     "q": "عرض الرو الاخير",
+     "clicks": 1,
+     "impressions": 6,
+     "position": 11.8
     },
     {
      "q": "راسلنج",
      "clicks": 0,
-     "impressions": 6,
-     "position": 5.7
-    },
-    {
-     "q": "wwe مترجم",
-     "clicks": 0,
      "impressions": 5,
-     "position": 8.2
+     "position": 6.6
     },
     {
      "q": "عرض الرو الأخير 2026",
@@ -9240,40 +9210,16 @@
      "position": 9
     },
     {
-     "q": "wwe raw مترجم",
-     "clicks": 0,
-     "impressions": 4,
-     "position": 5.8
-    },
-    {
      "q": "عرض الرو الأخير مترجم كامل",
      "clicks": 0,
-     "impressions": 4,
+     "impressions": 3,
      "position": 6
     },
     {
-     "q": "اخر عرض الرو",
+     "q": "تحميل عرض الرو",
      "clicks": 0,
-     "impressions": 4,
-     "position": 13.3
-    },
-    {
-     "q": "عرض الرو الاخير مترجم كامل",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 5.5
-    },
-    {
-     "q": "raw مترجم",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 6
-    },
-    {
-     "q": "عرض رو الاخير",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 10.5
+     "impressions": 3,
+     "position": 7
     },
     {
      "q": "عروض المصارعة الحرة",
@@ -9282,13 +9228,49 @@
      "position": 62
     },
     {
-     "q": "عرب راسلنج",
+     "q": "wwe مترجم",
      "clicks": 0,
      "impressions": 1,
-     "position": 1
+     "position": 5
+    },
+    {
+     "q": "عرض راو الاخير مترجم",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 5
+    },
+    {
+     "q": "عرض الرو الاخير 2026",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 6
+    },
+    {
+     "q": "عرض الرو الاخير مترجم كامل",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 6
+    },
+    {
+     "q": "عرض الرو كامل",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 8
+    },
+    {
+     "q": "موعد عرض الرو",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 8
+    },
+    {
+     "q": "متى عرض الرو القادم",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 9
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-01T17:28:47.387Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9301,7 +9283,7 @@
    "lastmod": "2026-12-03",
    "pinged": "2026-12-02T04:24:44.936Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-02T11:17:15.584Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9314,7 +9296,7 @@
    "lastmod": "2026-12-02",
    "pinged": "2026-12-02T04:24:44.936Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-02T11:17:15.584Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9328,7 +9310,7 @@
    "pinged": "2026-12-02T14:24:23.029Z",
    "directAt": "2026-12-02T14:24:23.029Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-02T21:15:44.768Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9341,7 +9323,7 @@
    "lastmod": "2026-12-04",
    "pinged": "2026-12-03T07:11:43.517Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-03T13:49:40.820Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9354,7 +9336,7 @@
    "lastmod": "2026-12-04",
    "pinged": "2026-12-03T07:11:43.517Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-03T13:49:40.820Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9368,7 +9350,7 @@
    "pinged": "2026-12-03T19:46:24.000Z",
    "directAt": "2026-12-03T19:46:24.000Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T02:04:54.397Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9382,7 +9364,7 @@
    "pinged": "2026-12-03T19:46:24.000Z",
    "directAt": "2026-12-03T19:46:24.000Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T02:04:54.397Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9396,7 +9378,7 @@
    "pinged": "2026-12-03T19:46:24.000Z",
    "directAt": "2026-12-03T19:46:24.000Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T02:04:54.397Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9409,15 +9391,8 @@
    "lastmod": "2026-12-03",
    "pinged": "2026-12-03T20:10:15.955Z",
    "directAt": "2026-12-03T20:10:15.955Z",
-   "queries": [
-    {
-     "q": "aew مترجم",
-     "clicks": 0,
-     "impressions": 3,
-     "position": 5.7
-    }
-   ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queries": [],
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T03:04:44.036Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9432,19 +9407,13 @@
    "directAt": "2026-12-03T20:10:15.955Z",
    "queries": [
     {
-     "q": "aew مترجم",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 10
-    },
-    {
      "q": "عرض aew مترجم",
      "clicks": 1,
      "impressions": 1,
      "position": 26
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T03:04:44.036Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9458,7 +9427,7 @@
    "pinged": "2026-12-03T20:10:15.955Z",
    "directAt": "2026-12-03T20:10:15.955Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T03:04:44.036Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9472,7 +9441,7 @@
    "pinged": "2026-12-03T20:10:15.955Z",
    "directAt": "2026-12-03T20:10:15.955Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T03:04:44.036Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9485,7 +9454,7 @@
    "lastmod": "2026-12-05",
    "pinged": "2026-12-04T07:02:40.017Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T13:58:44.365Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9498,7 +9467,7 @@
    "lastmod": "2026-12-05",
    "pinged": "2026-12-04T07:02:40.017Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T13:58:44.365Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9511,7 +9480,7 @@
    "lastmod": "2026-12-04",
    "pinged": "2026-12-04T07:02:40.017Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T13:58:44.365Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9525,7 +9494,7 @@
    "pinged": "2026-12-04T12:19:44.707Z",
    "directAt": "2026-12-04T12:19:44.707Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-04T18:57:42.080Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9538,33 +9507,8 @@
    "lastmod": "2026-12-05",
    "pinged": "2026-12-05T00:30:02.645Z",
    "directAt": "2026-12-05T00:30:02.645Z",
-   "queries": [
-    {
-     "q": "راسلنج",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 1
-    },
-    {
-     "q": "المصارعة الحرة",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 11
-    },
-    {
-     "q": "عروض المصارعة الحرة مترجم",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 21
-    },
-    {
-     "q": "موقع المصارعة الحرة",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 84
-    }
-   ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queries": [],
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-05T06:53:40.776Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9577,33 +9521,8 @@
    "lastmod": "2026-12-05",
    "pinged": "2026-12-05T00:30:02.645Z",
    "directAt": "2026-12-05T00:30:02.645Z",
-   "queries": [
-    {
-     "q": "عروض المصارعة مترجم",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 10
-    },
-    {
-     "q": "نزالات ufc اليوم بث مباشر",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 9
-    },
-    {
-     "q": "عروض المصارعة",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 10
-    },
-    {
-     "q": "عروض المصارعة الحرة مترجم",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 36
-    }
-   ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queries": [],
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-05T06:53:40.776Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9616,15 +9535,8 @@
    "lastmod": "2026-12-05",
    "pinged": "2026-12-05T01:54:43.301Z",
    "directAt": "2026-12-05T01:54:43.301Z",
-   "queries": [
-    {
-     "q": "pixeldrain?",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 87
-    }
-   ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queries": [],
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-05T08:24:31.430Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9637,15 +9549,8 @@
    "lastmod": "2026-12-05",
    "pinged": "2026-12-05T01:54:43.301Z",
    "directAt": "2026-12-05T01:54:43.301Z",
-   "queries": [
-    {
-     "q": "pixeldrain?",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 90
-    }
-   ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queries": [],
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-05T08:24:31.430Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9658,7 +9563,7 @@
    "lastmod": "2026-12-06",
    "pinged": "2026-12-05T05:53:40.326Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-05T12:48:34.889Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9671,7 +9576,7 @@
    "lastmod": "2026-12-05",
    "pinged": "2026-12-05T05:53:40.326Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-05T12:48:34.889Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9686,97 +9591,97 @@
    "directAt": "2026-12-05T12:48:34.889Z",
    "queries": [
     {
-     "q": "عرض سماك داون الأخير 2026",
-     "clicks": 4,
-     "impressions": 27,
-     "position": 4.9
-    },
-    {
-     "q": "عرض سماك داون مترجم",
-     "clicks": 3,
-     "impressions": 17,
-     "position": 6
-    },
-    {
      "q": "عرض سماك داون الاخير مترجم",
      "clicks": 0,
-     "impressions": 14,
-     "position": 5.8
+     "impressions": 11,
+     "position": 6.2
+    },
+    {
+     "q": "عرض سماك داون الأخير 2026",
+     "clicks": 1,
+     "impressions": 10,
+     "position": 6.2
     },
     {
      "q": "عرض سماك داون الاخير مترجم كامل",
      "clicks": 1,
-     "impressions": 13,
-     "position": 5.8
+     "impressions": 9,
+     "position": 6.1
     },
     {
-     "q": "تحميل عرض سماك داون",
+     "q": "عرض سماك داون مترجم",
+     "clicks": 1,
+     "impressions": 8,
+     "position": 7.8
+    },
+    {
+     "q": "عرض سماك داون",
      "clicks": 0,
-     "impressions": 11,
-     "position": 5.6
+     "impressions": 4,
+     "position": 8.3
     },
     {
      "q": "عروض المصارعة الحرة",
      "clicks": 1,
-     "impressions": 11,
-     "position": 15
+     "impressions": 4,
+     "position": 26.8
     },
     {
      "q": "عرض سماك داون الأخير",
      "clicks": 0,
-     "impressions": 10,
-     "position": 5.4
-    },
-    {
-     "q": "عرض سماك داون",
-     "clicks": 2,
-     "impressions": 10,
-     "position": 5.8
-    },
-    {
-     "q": "wwe smackdown مترجم",
-     "clicks": 0,
-     "impressions": 6,
-     "position": 2.5
-    },
-    {
-     "q": "مشاهدة عرض سماك داون",
-     "clicks": 0,
-     "impressions": 6,
+     "impressions": 3,
      "position": 6.7
-    },
-    {
-     "q": "سماك داون الاخير مترجم",
-     "clicks": 1,
-     "impressions": 5,
-     "position": 4
-    },
-    {
-     "q": "عروض المصارعة",
-     "clicks": 0,
-     "impressions": 5,
-     "position": 15.8
     },
     {
      "q": "wwe مترجم",
      "clicks": 0,
-     "impressions": 4,
-     "position": 7
+     "impressions": 2,
+     "position": 7.5
+    },
+    {
+     "q": "راسلنج",
+     "clicks": 0,
+     "impressions": 2,
+     "position": 9.5
+    },
+    {
+     "q": "مترجم",
+     "clicks": 0,
+     "impressions": 2,
+     "position": 98
+    },
+    {
+     "q": "مصارعة حرة 2026",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 5
+    },
+    {
+     "q": "سماك داون الاخير مترجم",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 6
+    },
+    {
+     "q": "مشاهدة عرض سماك داون الاخير",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 8
+    },
+    {
+     "q": "arab wrestling",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 10
     },
     {
      "q": "عرض سماك داون الاخير",
      "clicks": 0,
-     "impressions": 4,
-     "position": 8.5
-    },
-    {
-     "q": "عروض المصارعة مترجم",
-     "clicks": 0,
-     "impressions": 3,
-     "position": 8.3
+     "impressions": 1,
+     "position": 10
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-05T19:46:39.522Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9790,7 +9695,7 @@
    "pinged": "2026-12-05T13:22:07.322Z",
    "directAt": "2026-12-05T13:22:07.322Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-05T19:46:39.522Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9803,7 +9708,7 @@
    "lastmod": "2026-12-06",
    "pinged": "2026-12-06T02:43:40.228Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-06T09:41:45.156Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9819,17 +9724,17 @@
     {
      "q": "عرب ريسلينج",
      "clicks": 0,
-     "impressions": 6,
+     "impressions": 5,
      "position": 1
     },
     {
      "q": "عرب ريسلنغ",
      "clicks": 0,
-     "impressions": 3,
+     "impressions": 1,
      "position": 1
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-06T09:41:45.156Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9886,7 +9791,7 @@
      "position": 88
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-06T09:41:45.156Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9907,7 +9812,7 @@
      "position": 7
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-06T19:38:44.709Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9920,7 +9825,7 @@
    "lastmod": "2026-12-08",
    "pinged": "2026-12-07T05:34:42.747Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T22:00:46.615Z",
    "verdict": "NEUTRAL",
    "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
@@ -9934,7 +9839,7 @@
    "pinged": "2026-12-07T12:15:01.294Z",
    "directAt": "2026-12-07T12:15:01.294Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-07T18:28:46.945Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9948,7 +9853,7 @@
    "pinged": "2026-12-07T12:15:01.294Z",
    "directAt": "2026-12-07T12:15:01.294Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-07T18:28:46.945Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9962,7 +9867,7 @@
    "pinged": "2026-12-07T12:15:01.294Z",
    "directAt": "2026-12-07T12:15:01.294Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-07T18:28:46.945Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9976,7 +9881,7 @@
    "pinged": "2026-12-07T12:15:01.294Z",
    "directAt": "2026-12-07T12:15:01.294Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-07T18:28:46.945Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -9990,7 +9895,7 @@
    "pinged": "2026-12-07T12:15:01.294Z",
    "directAt": "2026-12-07T12:15:01.294Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-07T18:28:46.945Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10004,7 +9909,7 @@
    "pinged": "2026-12-07T21:50:49.956Z",
    "directAt": "2026-12-07T21:50:49.956Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-08T04:25:43.223Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10017,7 +9922,7 @@
    "lastmod": "2026-12-09",
    "pinged": "2026-12-08T04:25:43.223Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T21:56:42.708Z",
    "verdict": "NEUTRAL",
    "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
@@ -10030,7 +9935,7 @@
    "lastmod": "2026-12-08",
    "pinged": "2026-12-08T04:25:43.223Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-08T11:23:44.824Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10135,7 +10040,7 @@
      "position": 7
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-08T20:20:40.960Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10149,7 +10054,7 @@
    "pinged": "2026-12-09T05:18:41.053Z",
    "directAt": "2026-12-09T05:18:41.053Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-09T12:15:49.145Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10163,7 +10068,7 @@
    "pinged": "2026-12-09T08:17:42.676Z",
    "directAt": "2026-12-09T08:17:42.676Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-09T15:13:50.065Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10177,7 +10082,7 @@
    "pinged": "2026-12-09T13:43:06.540Z",
    "directAt": "2026-12-09T13:43:06.540Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-09T20:12:42.261Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10191,7 +10096,7 @@
    "pinged": "2026-12-10T06:06:47.748Z",
    "directAt": "2026-12-10T06:06:47.748Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T13:02:44.254Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10205,7 +10110,7 @@
    "pinged": "2026-12-10T08:05:42.360Z",
    "directAt": "2026-12-10T08:05:42.360Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T15:01:42.524Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10219,7 +10124,7 @@
    "pinged": "2026-12-10T08:05:42.360Z",
    "directAt": "2026-12-10T08:05:42.360Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T15:01:42.524Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10233,7 +10138,7 @@
    "pinged": "2026-12-10T08:05:42.360Z",
    "directAt": "2026-12-10T08:05:42.360Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T15:01:42.524Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10247,7 +10152,7 @@
    "pinged": "2026-12-10T10:21:29.676Z",
    "directAt": "2026-12-10T10:21:29.676Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T17:01:47.093Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10261,7 +10166,7 @@
    "pinged": "2026-12-10T10:21:29.676Z",
    "directAt": "2026-12-10T10:21:29.676Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T17:01:47.093Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10275,7 +10180,7 @@
    "pinged": "2026-12-10T10:21:29.676Z",
    "directAt": "2026-12-10T10:21:29.676Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T17:01:47.093Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10289,7 +10194,7 @@
    "pinged": "2026-12-10T10:21:29.676Z",
    "directAt": "2026-12-10T10:21:29.676Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T17:01:47.093Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10303,7 +10208,7 @@
    "pinged": "2026-12-10T10:21:29.676Z",
    "directAt": "2026-12-10T10:21:29.676Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T17:01:47.093Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10317,7 +10222,7 @@
    "pinged": "2026-12-10T11:03:48.584Z",
    "directAt": "2026-12-10T11:03:48.584Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T18:00:51.410Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10331,7 +10236,7 @@
    "pinged": "2026-12-10T11:03:48.584Z",
    "directAt": "2026-12-10T11:03:48.584Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T18:00:51.410Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10345,7 +10250,7 @@
    "pinged": "2026-12-10T13:23:43.176Z",
    "directAt": "2026-12-10T13:23:43.176Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T20:00:51.220Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10359,7 +10264,7 @@
    "pinged": "2026-12-10T15:56:54.957Z",
    "directAt": "2026-12-10T15:56:54.957Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T22:00:46.615Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10373,7 +10278,7 @@
    "pinged": "2026-12-10T15:56:54.957Z",
    "directAt": "2026-12-10T15:56:54.957Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-10T22:00:46.615Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10387,7 +10292,7 @@
    "pinged": "2026-12-10T23:43:55.245Z",
    "directAt": "2026-12-10T23:43:55.245Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T05:59:44.961Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10401,7 +10306,7 @@
    "pinged": "2026-12-11T04:00:41.298Z",
    "directAt": "2026-12-11T04:00:41.298Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-12T21:07:39.765Z",
    "verdict": "NEUTRAL",
    "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
@@ -10414,7 +10319,7 @@
    "pinged": "2026-12-11T05:59:44.961Z",
    "directAt": "2026-12-11T05:59:44.961Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T12:58:51.007Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10428,7 +10333,7 @@
    "pinged": "2026-12-11T11:53:18.761Z",
    "directAt": "2026-12-11T11:53:18.761Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T17:56:45.026Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10442,7 +10347,7 @@
    "pinged": "2026-12-11T11:53:18.761Z",
    "directAt": "2026-12-11T11:53:18.761Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T17:56:45.026Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10456,7 +10361,7 @@
    "pinged": "2026-12-11T11:53:18.761Z",
    "directAt": "2026-12-11T11:53:18.761Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T17:56:45.026Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10470,7 +10375,7 @@
    "pinged": "2026-12-11T12:58:51.007Z",
    "directAt": "2026-12-11T12:58:51.007Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T19:56:44.756Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10484,7 +10389,7 @@
    "pinged": "2026-12-11T12:58:51.007Z",
    "directAt": "2026-12-11T12:58:51.007Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T19:56:44.756Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10498,7 +10403,7 @@
    "pinged": "2026-12-11T14:57:45.024Z",
    "directAt": "2026-12-11T14:57:45.024Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T21:36:51.091Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10512,7 +10417,7 @@
    "pinged": "2026-12-11T15:37:36.864Z",
    "directAt": "2026-12-11T15:37:36.864Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T21:56:42.708Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10526,7 +10431,7 @@
    "pinged": "2026-12-11T15:37:36.864Z",
    "directAt": "2026-12-11T15:37:36.864Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T21:56:42.708Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10540,7 +10445,7 @@
    "pinged": "2026-12-11T16:57:53.304Z",
    "directAt": "2026-12-11T16:57:53.304Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-11T23:55:44.407Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10561,7 +10466,7 @@
      "position": 3
     }
    ],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-12T03:54:42.687Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10575,7 +10480,7 @@
    "pinged": "2026-12-11T22:24:13.744Z",
    "directAt": "2026-12-11T22:24:13.744Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-12T04:54:43.837Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10589,7 +10494,7 @@
    "pinged": "2026-12-11T22:56:43.175Z",
    "directAt": "2026-12-11T22:56:43.175Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-12T05:53:45.790Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -10603,7 +10508,7 @@
    "pinged": "2026-12-12T12:49:53.243Z",
    "directAt": "2026-12-12T12:49:53.243Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-12T19:45:43.421Z",
    "verdict": "NEUTRAL",
    "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
@@ -10616,7 +10521,7 @@
    "pinged": "2026-12-12T15:47:51.979Z",
    "directAt": "2026-12-12T15:47:51.979Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z",
+   "queriesAt": "2026-12-13T00:31:22.898Z",
    "inspected": "2026-12-12T22:43:43.713Z",
    "verdict": "NEUTRAL",
    "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
@@ -10628,7 +10533,7 @@
    "lastmod": "2026-12-12",
    "pinged": "2026-12-12T21:07:39.765Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z"
+   "queriesAt": "2026-12-13T00:31:22.898Z"
   },
   "https://arab-wrestling.com/shows/wwe-wrestlepalooza-perth-2026/": {
    "firstSeen": "2026-12-12T21:07:39.765Z",
@@ -10636,7 +10541,7 @@
    "pinged": "2026-12-12T21:07:39.765Z",
    "directAt": "2026-12-12T21:07:39.765Z",
    "queries": [],
-   "queriesAt": "2026-12-12T23:42:43.573Z"
+   "queriesAt": "2026-12-13T00:31:22.898Z"
   }
  },
  "sitemapPinged": "2026-12-12T21:07:39.765Z",
