@@ -139,11 +139,6 @@
   "retry": true,
   "at": "2026-12-13T01:56:45.566Z"
  },
- "https://www.ringsidenews.com/noam-dar-romeo-moreno-win-nxt-tag-team-titles-nxt-tlc": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T01:41:10.416Z"
- },
  "https://www.fightful.com/wrestling/the-demon-finn-balor-slays-gunther-at-wwe-wrestlepalooza": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
