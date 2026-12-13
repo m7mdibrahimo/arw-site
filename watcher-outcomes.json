@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock": {
+  "reason": "المراجعة رفضته: فعل مثنى («يتذكران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («يبحثان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-13T19:59:44.813Z"
+ },
  "https://www.fightful.com/wrestling/wwe-placing-greater-emphasis-on-main-event-after-moving-it-to-rumble": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -108,11 +113,6 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-13T19:46:01.160Z"
- },
- "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يستعيدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-13T19:41:22.891Z"
  },
  "https://www.ringsidenews.com/izzy-moreno-plans-deactivate-twitter-mass-unfollow-people-instagram-quitting-wrestling": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
