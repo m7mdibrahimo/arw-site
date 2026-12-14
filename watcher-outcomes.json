@@ -124,6 +124,11 @@
   "retry": true,
   "at": "2026-12-14T04:57:15.854Z"
  },
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T04:57:15.854Z"
+ },
  "https://www.fightful.com/wrestling/adam-priest-if-i-see-one-more-cartwheel-into-a-cutter-im-going-to-fucking-lose-my-shit": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
