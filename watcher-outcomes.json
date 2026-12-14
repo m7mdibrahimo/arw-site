@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T02:49:00.135Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-vaquer-i-will-love-to-have-a-match-with-rhea-ripley-in-chile-and-in-australia-im-waiting-for-mami": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
