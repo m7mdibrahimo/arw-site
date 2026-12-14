@@ -1,5 +1,15 @@
 [
   {
+    "id": 1457258041,
+    "link": "https://www.wrestlinginc.com/2344731/wwe-smackdown-viewership-ratings-december-4-2026/",
+    "date": "Mon, 14 Dec 2026 16:30:00 +0000",
+    "date_gmt": "2026-12-14T16:30:00.000Z",
+    "title": {
+      "rendered": "WWE Smackdown Viewership & Ratings Report: 12/4/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-viewership-ratings-report-1242026/l-intro-1797240986.jpg"
+  },
+  {
     "id": 2978736299,
     "link": "https://www.wrestlinginc.com/2344702/aew-evp-young-bucls-reflect-upcoming-sofi-stadium-show/",
     "date": "Mon, 14 Dec 2026 16:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE Hall Of Famer Triple H Says Everyone In Wrestling Suffers From This Condition"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-hall-of-famer-triple-h-says-everyone-in-wrestling-suffers-from-this-condition/l-intro-1797182688.jpg"
-  },
-  {
-    "id": 3144530023,
-    "link": "https://www.wrestlinginc.com/2343933/wwe-nxt-adriana-rizzo-injury-releae-what-comes-next-dangelo-family/",
-    "date": "Sun, 13 Dec 2026 17:00:00 +0000",
-    "date_gmt": "2026-12-13T17:00:00.000Z",
-    "title": {
-      "rendered": "Former WWE NXT Star Adriana Rizzo Talks Injury, Release & What Comes Next"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-nxt-star-adriana-rizzo-talks-injury-release-what-comes-next/l-intro-1797018956.jpg"
   }
 ]
