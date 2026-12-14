@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T03:26:16.021Z"
+ },
  "https://www.fightful.com/wrestling/shiloh-hill-explains-decision-to-leave-tesla-to-join-wwe": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -118,11 +123,6 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T03:17:29.783Z"
- },
- "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T03:05:44.387Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again": {
   "reason": "مكرر مع خبر نزل قبل كده",
