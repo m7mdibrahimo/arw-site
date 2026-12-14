@@ -93,7 +93,10 @@ export function titleDate(title: string): string | null {
   if (written) return written;
   m = t.match(/\b(\d{1,2})\/(\d{1,2})\/(\d{2,4})\b/);
   if (m) {
-    const y = m[3].length === 2 ? 2000 + Number(m[3]) : Number(m[3]);
+    let y = m[3].length === 2 ? 2000 + Number(m[3]) : Number(m[3]);
+    // the year the title writes in full beats a mistyped short one: «WWE Raw John Cena Classic 2026 Live Adfree 12/14/16»
+    const full = (t.match(/\b(20\d\d)\b/) || [])[1];
+    if (full && Number(full) !== y) y = Number(full);
     return iso(y, Number(m[1]), Number(m[2]));
   }
   m = t.match(/\b(20\d\d)[ .-](\d{2})[ .-](\d{2})\b/);

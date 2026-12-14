@@ -10,6 +10,10 @@ const cena = 'Watch WWE Raw John Cena Classic 2026 Live Adfree 12/14/16 December
 
 test('the written-out date wins over a mistyped short one', () => {
   assert.equal(titleDate(cena), '2026-12-14');
+  // 1max's list gives the title alone, without the date written out
+  assert.equal(titleDate('WWE Raw John Cena Classic 2026 Live Adfree 12/14/16'), '2026-12-14');
+  assert.deepEqual(postKeys([{ title: 'WWE Raw Live Adfree 12/14/26' }, { title: 'WWE Raw John Cena Classic 2026 Live Adfree 12/14/16' }]), ['raw-2026-12-14', 'raw-john-cena-classic-2026-12-14']);
+  assert.equal(titleDate('WWE Wrestlepalooza 2026 PPV Live 12/12/26'), '2026-12-12');
   assert.equal(titleDate('WWE Raw Live 12/14/26'), '2026-12-14');
   assert.equal(titleDate('November 27th 2026 – NJPW World Tag League 2026'), '2026-11-27');
 });
