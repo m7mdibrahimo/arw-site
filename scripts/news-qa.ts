@@ -978,6 +978,14 @@ export function winnersNotInMatch(body: string): string[] {
     const first = (x: string) => norm((x.split(/\s+/).find(y => y.length > 1 && !skip.test(y)) || "").replace(/[،,.]/g, ""));
     const said = block.match(/(?:^|\s)(?:تفوق|تفوقت|تغلب|تغلبت|فاز|فازت|هزم|هزمت)\s+(?:فريق\s+|الثنائي\s+|الثلاثي\s+)?([\u0600-\u06FF][^،.]{1,40}?)\s+على\s/);
     const k = first(name), sk = said ? first(said[1]) : "";
+    // A singles finish told with «نجحت بايلي في … وتثبيتها لخطف الفوز» above «🏆 الفائزة: ستيفاني فاكير» —
+    // the text gives the win to the other wrestler (WWE RAW 14/12/2026, INCIDENTS #1655). Singles only: in a
+    // tag match the one who pins is a partner of the winning team.
+    if (k && /^\s*🏆\s*\*\*\s*(?:الفائز|الفائزة)\s*:/.test(line)) {
+      const finishes = [...block.matchAll(/(?<![؀-ۿ])(?<!(?:لم|كاد|كادت|حاول|حاولت|أن)\s)(?:و|ف)?(?:نجح|نجحت|تمكن|تمكنت|استطاع|استطاعت)\s+([؀-ۿ][؀-ۿ ]{1,30}?)\s+(?:في|من)\s+[^.!؟\n]{0,90}?(?:الفوز|الانتصار|تثبيت|إخضاع)/g)];
+      const fin = finishes.length ? first(finishes[finishes.length - 1][1]) : "";
+      if (fin && fin !== k && !/^(?:منافس|خصم|ال)/.test(fin) && norm(block).includes(fin) && !norm(w[1]).includes(fin)) { out.push(name); block = ""; continue; }
+    }
     if (k && sk && k !== sk && !norm(block).includes(k)) out.push(name);
     // The winner line names the LOSER: «فاز فريق بيرسيفوني وبريت بيكر على فريق داني لونا وهايان» above
     // «🏆 الفائز: داني لونا وهايان» (AEW Dynamite/Collision 14/10)
@@ -1614,7 +1622,10 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   for (const para of (body || "").split(/\n\s*\n/)) {
     const t = para.replace(/https?:\/\/\S+/g, "");
     const open = (t.match(/«/g) || []).length, close = (t.match(/»/g) || []).length, straight = (t.match(/"/g) || []).length;
-    if (open !== close || straight % 2) {
+    // «… استثنائي»«.» — a closing mark with no opening one before it (Chad Gable, INCIDENTS #1655): the counts match, the order does not
+    let depth = 0, misordered = false;
+    for (const ch of t) { if (ch === "«") depth++; else if (ch === "»") { if (depth === 0) { misordered = true; break; } depth--; } }
+    if (open !== close || straight % 2 || misordered) {
       issues.push({ code: "unbalanced_quotes", severity: "error", field: "body", message: "علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها", excerpt: excerptAround(t, 0, Math.min(t.length, 120)) });
       break;
     }
