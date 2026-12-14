@@ -1,5 +1,25 @@
 [
   {
+    "id": 1565225700,
+    "link": "https://www.wrestlinginc.com/2345712/wwe-kendal-grey-john-cena-classic-invitation-dream-come-true/",
+    "date": "Mon, 14 Dec 2026 19:18:16 +0000",
+    "date_gmt": "2026-12-14T19:18:16.000Z",
+    "title": {
+      "rendered": "WWE's Kendal Grey Says Invitation To John Cena Classic Was A 'Dream Come True'"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-kendal-grey-says-invitation-to-john-cena-classic-was-a-dream-come-true/l-intro-1797275564.jpg"
+  },
+  {
+    "id": 3892092340,
+    "link": "https://www.wrestlinginc.com/2345704/wwe-announces-first-set-dates-rey-mysterio-retirement-tour/",
+    "date": "Mon, 14 Dec 2026 19:15:57 +0000",
+    "date_gmt": "2026-12-14T19:15:57.000Z",
+    "title": {
+      "rendered": "WWE Announces First Set Of Dates For Rey Mysterio Retirement Tour"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-announces-first-set-of-dates-for-rey-mysterio-retirement-tour/l-intro-1797275466.jpg"
+  },
+  {
     "id": 1740059157,
     "link": "https://www.wrestlinginc.com/2345663/wwe-nxt-shiloh-hill-kevin-owens-john-cena-classic-involvement/",
     "date": "Mon, 14 Dec 2026 18:57:03 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Speedball Mike Bailey Calls Out MJF For Not Being AEW Champion"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/speedball-mike-bailey-calls-out-mjf-for-not-being-aew-champion/l-intro-1797016590.jpg"
-  },
-  {
-    "id": 2792893099,
-    "link": "https://www.wrestlinginc.com/2344026/wwe-jevon-evans-believes-become-youngest-ever-hall-fame-inductee/",
-    "date": "Sun, 13 Dec 2026 21:35:45 +0000",
-    "date_gmt": "2026-12-13T21:35:45.000Z",
-    "title": {
-      "rendered": "Je'Von Evans Believes He Could Become Youngest-Ever WWE Hall Of Fame Inductee"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/jevon-evans-believes-he-could-become-youngest-ever-wwe-hall-of-fame-inductee/l-intro-1797022425.jpg"
-  },
-  {
-    "id": 1032399986,
-    "link": "https://www.wrestlinginc.com/2344592/wwe-wrestlepalooza-2026-biggest-winners-losers-opinion-review/",
-    "date": "Sun, 13 Dec 2026 21:29:09 +0000",
-    "date_gmt": "2026-12-13T21:29:09.000Z",
-    "title": {
-      "rendered": "WWE WrestlePalooza 2026: Biggest Winners & Losers"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-wrestlepalooza-2026-biggest-winners-losers/l-intro-1797197216.jpg"
   }
 ]
