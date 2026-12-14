@@ -83,16 +83,19 @@ const stripTags = (s: string) => decodeEntities(String(s || "").replace(/<[^>]*>
 /** The show's date (its US date, as the sources write it) from a post title: «11/25/26», «November 25th 2026», «25th November 2026» */
 export function titleDate(title: string): string | null {
   const t = decodeEntities(title);
-  let m = t.match(/\b(\d{1,2})\/(\d{1,2})\/(\d{2,4})\b/);
+  // the date written out, with its whole year, before the short one: a post's short date can be mistyped (INCIDENTS
+  // 2026-12-14: «WWE Raw John Cena Classic 2026 Live Adfree 12/14/16 December 14th 2026» read as 2016 and was dropped —
+  // the owner: «وده لسه ما انعرض ومش منضاف»)
+  const mon = MONTHS.join("|");
+  let m = t.match(new RegExp(`\\b(${mon})\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s+(\\d{4})`, "i"));
+  const written = m ? iso(Number(m[3]), MONTHS.indexOf(m[1].toLowerCase()) + 1, Number(m[2]))
+    : (m = t.match(new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+(${mon}),?\\s+(\\d{4})`, "i"))) ? iso(Number(m[3]), MONTHS.indexOf(m[2].toLowerCase()) + 1, Number(m[1])) : null;
+  if (written) return written;
+  m = t.match(/\b(\d{1,2})\/(\d{1,2})\/(\d{2,4})\b/);
   if (m) {
     const y = m[3].length === 2 ? 2000 + Number(m[3]) : Number(m[3]);
     return iso(y, Number(m[1]), Number(m[2]));
   }
-  const mon = MONTHS.join("|");
-  m = t.match(new RegExp(`\\b(${mon})\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s+(\\d{4})`, "i"));
-  if (m) return iso(Number(m[3]), MONTHS.indexOf(m[1].toLowerCase()) + 1, Number(m[2]));
-  m = t.match(new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+(${mon}),?\\s+(\\d{4})`, "i"));
-  if (m) return iso(Number(m[3]), MONTHS.indexOf(m[2].toLowerCase()) + 1, Number(m[1]));
   m = t.match(/\b(20\d\d)[ .-](\d{2})[ .-](\d{2})\b/);
   if (m) return iso(Number(m[1]), Number(m[2]), Number(m[3]));
   return null;
@@ -102,16 +105,16 @@ function iso(y: number, mo: number, d: number): string | null {
   return `${y}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
 }
 
-export interface ShowId { key: string; date: string; program: Program; name: string }
+export interface ShowId { key: string; date: string; program: Program; name: string; extra?: string[] }
 /** Which show a post is about, or null when it isn't a wrestling show (UFC, highlights, a results story…) */
 export function identify(title: string): ShowId | null {
   const t = decodeEntities(title);
   if (NOT_WRESTLING.test(t) || NOT_LIVE_POST.test(t)) return null;
   const date = titleDate(t);
   if (!date) return null;
-  let program: Program | null = null;
+  let program: Program | null = null, weekly: RegExp | null = null;
   for (const [re, key, fed, ar] of PLE) if (re.test(t)) { program = { key, fed, ar, dur: 240, ple: true }; break; }
-  if (!program) for (const [re, p] of WEEKLY) if (re.test(t)) { program = p; break; }
+  if (!program) for (const [re, p] of WEEKLY) if (re.test(t)) { program = p; weekly = re; break; }
   if (!program) {
     // another wrestling event: its own words make its key
     const fed = (t.match(FED) || [])[1];
@@ -139,7 +142,33 @@ export function identify(title: string): ShowId | null {
     .replace(/(?:^|\s)\d{1,2}(?::\d{2})?\s*[ap]\.?m\.?(?:\s*(?:ET|EST|EDT|PT|PST|PDT|CT|GMT|UTC|UK|BST))?(?=\s|$)/gi, " ")
     .replace(/\b(?:watch|live|online|full show|free|stream(?:ing)?|early\s*air|early\s*start|ad[\s-]*free|australia)\b/gi, "")
     .replace(/^[\s–—|:-]+|[\s–—|:-]+$/g, "").replace(/\s+/g, " ").trim() || t;
-  return { key: `${program.key}-${date}`, date, program, name };
+  // a weekly program's name with more words than the program's own («WWE Raw John Cena Classic»): kept, so that a second
+  // show of the same day can be told from the regular one (specialOf)
+  const extra = weekly ? name.toLowerCase().replace(weekly, " ").replace(FED_ALL, " ").replace(/[^a-z]+/g, " ").trim().split(/\s+/)
+    .filter((w) => w.length > 1 && !SHOW_NOISE.has(w)) : [];
+  return { key: `${program.key}-${date}`, date, program, name, ...(extra.length ? { extra } : {}) };
+}
+const FED_ALL = /\b(?:wwe|aew|nxt|tna|impact|roh|njpw|wrestling)\b/gi;
+const SHOW_NOISE = new Set(["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday", "night", "nights", "live", "adfree", "ad", "free", "netflix", "australia", "early", "air", "earlyair", "start", "earlystart", "episode", "edition", "special", "show", "full", "online", "the", "on", "in", "from", "of", "and", "uk", "usa", "hd", "fhd"]);
+/** A second show on a weekly program's day (INCIDENTS 2026-12-14: Raw came live from Perth at 6 AM ET, and the same day
+ *  «WWE Raw John Cena Classic» from Orlando at Raw's 8 PM ET; both read as «raw-2026-12-14», so the Classic's time went
+ *  on the Perth Raw — shown «soon at 3 AM» hours after it had aired — and the Classic had no page of its own; the owner:
+ *  «المبارتين دول ليه مش معمولين»). Its own key and page, named by its own words; the regular show keeps the program's. */
+export function specialOf(id: ShowId): ShowId {
+  if (!id.extra?.length) return id;
+  const key = `${id.program.key}-${id.extra.join("-")}`;
+  return { ...id, key: `${key}-${id.date}`, program: { key, fed: id.program.fed, ar: "", dur: id.program.dur } };
+}
+/** The key of each post, a weekly program's second show of a day apart from the regular one: a post with words of its
+ *  own is split off when the same day has a post of the program with none (or once split, it stays so) */
+export function postKeys(items: { title: string; was?: string }[]): (string | null)[] {
+  const ids = items.map((x) => identify(x.title));
+  const plain = new Set(ids.filter((id) => id && !id.extra?.length).map((id) => id!.key));
+  return ids.map((id, i) => {
+    if (!id) return null;
+    const sp = specialOf(id);
+    return sp !== id && (plain.has(id.key) || items[i].was === sp.key) ? sp.key : id.key;
+  });
 }
 
 // ── Time ───────────────────────────────────────────────────────────────────
@@ -341,8 +370,9 @@ export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: 
   for (const p of posts) { if (!by.has(p.key)) by.set(p.key, []); by.get(p.key)!.push(p); }
   const out: Record<string, Show> = {};
   for (const [key, ps] of by) {
-    const id = identify(ps[0].title);
+    let id = identify(ps[0].title);
     if (!id) continue;
+    if (key !== id.key) { const sp = specialOf(id); if (sp.key === key) id = sp; }
     const old = prev[key];
     const rankOf = (src: string) => (SOURCES.find((s) => s.id === src) || { rank: 9 }).rank;
     ps.sort((a, b) => rankOf(a.src) - rankOf(b.src));
@@ -994,9 +1024,14 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
   const toRead: { p: PostState; host: string }[] = [];
   const minDate = new Date(now - 2 * 86_400_000).toISOString().slice(0, 10), maxDate = new Date(now + HORIZON).toISOString().slice(0, 10);
   for (const { src, st, posts } of lists) {
-    for (const wp of posts) {
-      const id = identify(wp.title);
-      if (!id || id.date < minDate || id.date > maxDate) continue;
+    // the day's posts of a source together, so that a second show of a program's day gets its own key (postKeys)
+    const listed = new Set(posts.map((wp) => `${src.id}:${wp.id}`));
+    const keys = postKeys([...posts.map((wp) => ({ title: wp.title, was: state.posts[`${src.id}:${wp.id}`]?.key })),
+      ...Object.entries(state.posts).filter(([k, p]) => p.src === src.id && !listed.has(k)).map(([, p]) => ({ title: p.title, was: p.key }))]);
+    for (const [i, wp] of posts.entries()) {
+      const id0 = identify(wp.title);
+      if (!id0 || id0.date < minDate || id0.date > maxDate) continue;
+      const id = keys[i] && keys[i] !== id0.key ? specialOf(id0) : id0;
       const k = `${src.id}:${wp.id}`;
       const old = state.posts[k];
       const changed = !old || old.mod !== wp.modified || old.url !== wp.link;
