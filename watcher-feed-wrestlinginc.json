@@ -1,5 +1,15 @@
 [
   {
+    "id": 1257250722,
+    "link": "https://www.wrestlinginc.com/2345780/anthony-bowens-re-signing-aew-love-sickos-too-much/",
+    "date": "Mon, 14 Dec 2026 20:00:59 +0000",
+    "date_gmt": "2026-12-14T20:00:59.000Z",
+    "title": {
+      "rendered": "Anthony Bowens On Re-Signing With AEW: 'I Love You Sickos Too Much'"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/anthony-bowens-on-re-signing-with-aew-i-love-you-sickos-too-much/l-intro-1797278336.jpg"
+  },
+  {
     "id": 1565225700,
     "link": "https://www.wrestlinginc.com/2345712/wwe-kendal-grey-john-cena-classic-invitation-dream-come-true/",
     "date": "Mon, 14 Dec 2026 19:18:16 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE Raw 12/14/26 Results W/ Live Updates: 946 In Action"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-121426-results-w-live-updates/l-intro-1797256353.jpg"
-  },
-  {
-    "id": 4339747719,
-    "link": "https://www.wrestlinginc.com/2343860/speedball-mike-bailey-calls-out-mjf-not-aew-champion/",
-    "date": "Sun, 13 Dec 2026 22:00:00 +0000",
-    "date_gmt": "2026-12-13T22:00:00.000Z",
-    "title": {
-      "rendered": "Speedball Mike Bailey Calls Out MJF For Not Being AEW Champion"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/speedball-mike-bailey-calls-out-mjf-for-not-being-aew-champion/l-intro-1797016590.jpg"
   }
 ]
