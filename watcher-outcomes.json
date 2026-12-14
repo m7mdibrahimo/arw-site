@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/al-snow-reveals-ovw-pulled-fans-aside-told-them-stop-hijacking-wrestling-shows": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T16:35:50.239Z"
+ },
  "https://www.wrestlinginc.com/2344702/aew-evp-young-bucls-reflect-upcoming-sofi-stadium-show": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
