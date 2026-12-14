@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T04:16:46.933Z"
+ },
  "https://www.fightful.com/wrestling/azm-on-facing-mercedes-mone-on-aew-collision-i-do-think-its-meaningless-unless-i-win": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-08T16:05:53.793Z"
- },
- "https://www.wrestlinginc.com/2339318/aew-wwe-tony-khan-bronson-reed-tribute-some-things-bigger-work": {
-  "reason": "المراجعة رفضته: صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».",
-  "retry": true,
-  "at": "2026-12-08T15:58:14.062Z"
  }
 }
