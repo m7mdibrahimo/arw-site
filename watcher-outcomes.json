@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T23:54:12.182Z"
+ },
  "https://www.wrestlinginc.com/2344440/wwe-john-cena-classic-december-14-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-09T14:31:57.385Z"
- },
- "https://www.wrestlinginc.com/2340447/aew-dynamite-viewership-ratings-november-25-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-11-25)",
-  "retry": false,
-  "at": "2026-12-09T14:26:59.014Z"
  }
 }
