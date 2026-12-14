@@ -1,13 +1,8 @@
 {
- "https://www.wrestlinginc.com/2344045/aew-wwe-mjf-cody-rhodes-credits-success": {
+ "https://www.ringsidenews.com/kevin-nash-pushes-back-claims-that-jade-cargills-wwe-hate-racially-motivated": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T13:36:10.636Z"
- },
- "https://www.wrestlinginc.com/2344722/wwe-raw-12-14-2026-results": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-14T13:35:05.835Z"
+  "at": "2026-12-14T14:08:31.968Z"
  },
  "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، المصدر بيتكلم عن Lyra Valkyria (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Lola Vice (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، التحديث شال فقرات الكواليس وتفاصيل النزالات من التقرير المنشور — اكتب التقرير كامل وزوّد الجديد",
@@ -74,25 +69,15 @@
   "retry": true,
   "at": "2026-12-14T13:36:35.166Z"
  },
- "https://www.fightful.com/boxing/boxer-gets-wig-punched-off-his-head": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
-  "retry": false,
-  "at": "2026-12-14T13:33:31.010Z"
- },
- "https://www.fightful.com/wrestling/karen-q-charli-evans-in-action-at-roh-taping": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T13:33:16.975Z"
- },
- "https://www.fightful.com/wrestling/former-tna-world-tag-team-champion-crimson-returns-to-the-ring": {
+ "https://www.wrestlinginc.com/2344045/aew-wwe-mjf-cody-rhodes-credits-success": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T13:32:29.401Z"
+  "at": "2026-12-14T13:36:10.636Z"
  },
- "https://www.fightful.com/wrestling/charlotte-flair-im-looking-at-the-john-cena-classic-like-its-a-wrestlemania": {
-  "reason": "مكرر مع خبر نزل قبل كده",
+ "https://www.wrestlinginc.com/2344722/wwe-raw-12-14-2026-results": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
-  "at": "2026-12-14T13:31:23.283Z"
+  "at": "2026-12-14T13:35:05.835Z"
  },
  "https://www.fightful.com/wrestling/daryl-apparyl-joins-aew-wardrobe-team": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -2013,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T20:40:17.557Z"
- },
- "https://www.ringsidenews.com/mjf-claims-aew-surpassed-wcw-nitro-says-its-bitter-pill-eric-bischoff-swallow": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T20:40:17.181Z"
  }
 }
