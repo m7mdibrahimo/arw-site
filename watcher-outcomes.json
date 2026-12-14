@@ -12,97 +12,102 @@
  "https://www.fightful.com/wrestling/double-title-match-new-japan-ranbo-made-official-for-njpw-wrestle-kingdom-21": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-14T09:18:06.047Z"
+  "at": "2026-12-14T10:55:00.000Z"
  },
  "https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-13-2026-templario-vs-difunto-galeon-fantasma-kira-more": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الرابعة: نزال من 2/3 سقطات — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
-  "at": "2026-12-14T09:17:43.872Z"
+  "at": "2026-12-14T10:54:30.264Z"
  },
  "https://www.fightful.com/wrestling/azm-on-facing-mercedes-mone-on-aew-collision-i-do-think-its-meaningless-unless-i-win": {
-  "reason": "المراجعة رفضته: فعل مثنى («تنتميان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T09:17:12.744Z"
+  "at": "2026-12-14T10:49:40.944Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-aew-surpassing-wcw-nitro-has-got-to-be-kind-of-a-bitter-pill-to-swallow-for-eric-bischoff": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T09:16:44.803Z"
+  "at": "2026-12-14T10:49:10.994Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-explains-decision-to-leave-tesla-to-join-wwe": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T09:16:44.662Z"
+  "at": "2026-12-14T10:49:10.898Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-on-working-with-zilla-fatu-hes-got-super-infectious-energy": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T09:14:12.228Z"
+  "at": "2026-12-14T10:48:04.282Z"
  },
  "https://www.fightful.com/wrestling/stephanie-vaquer-i-will-love-to-have-a-match-with-rhea-ripley-in-chile-and-in-australia-im-waiting-for-mami": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T09:13:51.134Z"
+  "at": "2026-12-14T10:47:32.674Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-15-taped-12-13": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
-  "at": "2026-12-14T09:13:25.414Z"
+  "at": "2026-12-14T10:44:54.413Z"
  },
  "https://www.fightful.com/wrestling/psycho-clown-to-face-el-carnicero-and-pagano-in-handicap-match-at-aaa-guerra-de-titanes": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T09:09:34.029Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T10:44:33.043Z"
  },
  "https://www.fightful.com/wrestling/daryl-apparyl-joins-aew-wardrobe-team": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T09:09:08.335Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T10:43:07.690Z"
  },
  "https://www.fightful.com/boxing/boxer-gets-wig-punched-off-his-head": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T09:08:40.577Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T10:42:49.905Z"
  },
  "https://www.fightful.com/wrestling/karen-q-charli-evans-in-action-at-roh-taping": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T09:07:26.576Z"
+  "at": "2026-12-14T10:42:29.143Z"
  },
  "https://www.fightful.com/wrestling/former-tna-world-tag-team-champion-crimson-returns-to-the-ring": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T09:06:04.990Z"
+  "at": "2026-12-14T10:41:46.672Z"
  },
  "https://www.fightful.com/wrestling/limitless-recipe-for-hate-results-and-stream-12-11": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T09:05:04.596Z"
+  "at": "2026-12-14T10:41:06.260Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-she-never-had-an-expectation-of-who-she-wanted-to-be-like-for-me-it-was-just-man-i-want-to-be-the-best": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T09:03:00.422Z"
+  "at": "2026-12-14T10:40:29.212Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-im-looking-at-the-john-cena-classic-like-its-a-wrestlemania": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T09:00:26.140Z"
+  "at": "2026-12-14T10:38:30.829Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-recalls-being-terrified-of-the-undertaker-as-a-kid-working-with-him-in-wwe-lfg": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T09:00:25.958Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T10:38:30.712Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-says-he-was-a-hornswoggle-fan-growing-up": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-14T08:59:20.695Z"
+  "at": "2026-12-14T10:36:29.953Z"
  },
  "https://www.fightful.com/wrestling/jinsei-shinzaki-recognized-as-oldest-wrestler-to-hit-450-splash": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T10:36:08.134Z"
+ },
+ "https://www.wrestlinginc.com/2344722/wwe-raw-12-14-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T08:58:59.330Z"
+  "at": "2026-12-14T10:23:16.307Z"
  },
  "https://www.fightful.com/wrestling/izzy-moreno-its-gotten-so-much-harder-for-independent-wrestlers-to-get-signed": {
   "reason": "مكرر مع خبر نزل قبل كده",
