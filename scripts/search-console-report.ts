@@ -228,7 +228,9 @@ async function main() {
     ask({ ...win(12, 7), dimensions: ["query"], rowLimit: 500, ...showPage }),
     ask({ ...win(6, 0), dimensions: ["page"], rowLimit: 200, ...showPage }),
     ask({ ...win(12, 7), dimensions: ["page"], rowLimit: 200, ...showPage }),
-    ask({ dimensions: ["date", "searchAppearance"], rowLimit: 500 }),
+    // the kind of result can only be asked alone (Google refuses it beside the date): the same two windows
+    Promise.all([ask({ ...win(6, 0), dimensions: ["searchAppearance"], rowLimit: 50 }), ask({ ...win(12, 7), dimensions: ["searchAppearance"], rowLimit: 50 })])
+      .then(([n, b]) => [...n.map((x: any) => ({ keys: ["الـ٦ أيام دي", x.keys[0]], ...x })), ...b.map((x: any) => ({ keys: ["الـ٦ اللي قبلها", x.keys[0]], ...x }))]),
   ]);
   const diff = (now: any[], before: any[]) => {
     const m = new Map<string, any>();
@@ -279,8 +281,8 @@ async function main() {
     "",
     ...showLoss.pages.map((x: any) => `- ${decodeURI(x.key)}: ${x.before} ← ${x.now} (${x.beforePos ?? "—"} ← ${x.nowPos ?? "—"})`),
     "",
-    "## شكل النتيجة يوم بيوم (فيديو، نتيجة مميزة…)",
-    ...Object.entries(showLoss.appearance.reduce((m: any, x: any) => { (m[x.kind] ||= []).push(x); return m; }, {})).map(([k, v]: any) => `- ${k}: ${v.sort((a: any, b: any) => a.date < b.date ? -1 : 1).map((x: any) => `${x.date.slice(5)} ${x.impressions}/${x.clicks}`).join("، ")}`),
+    "## شكل النتيجة (فيديو، نتيجة مميزة…): الـ٦ أيام دي والـ٦ اللي قبلها — ظهور/نقرات",
+    ...Object.entries(showLoss.appearance.reduce((m: any, x: any) => { (m[x.kind] ||= []).push(x); return m; }, {})).map(([k, v]: any) => `- ${k}: ${v.sort((a: any, b: any) => a.date < b.date ? -1 : 1).map((x: any) => `${x.date} ${x.impressions}/${x.clicks}`).join("، ")}`),
     "",
     "## أكتر عمليات بحث",
     ...queries.slice(0, 20).map((q: any) => `- ${q.keys[0]} — ${q.clicks} نقرة، ${q.impressions} ظهور، ترتيب ${q.position.toFixed(1)}${bestPage[q.keys[0]] ? ` ← ${decodeURI(bestPage[q.keys[0]].keys[1]).replace(ORIGIN, "")}` : ""}`),
