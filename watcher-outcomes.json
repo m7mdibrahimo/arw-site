@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/why-gunther-lost-finn-balor-wwe-wrestlepalooza": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T22:10:10.924Z"
+ },
  "https://www.fightful.com/wrestling/shotaro-ashino-leaving-ajpw": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-09T12:43:33.563Z"
- },
- "https://www.ringsidenews.com/paul-heyman-explains-why-he-refuses-let-wwe-writers-take-heat-his-creative-decisions": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-09T12:34:09.563Z"
  }
 }
