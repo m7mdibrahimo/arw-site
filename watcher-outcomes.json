@@ -1,223 +1,128 @@
 {
+ "https://www.fightful.com/wrestling/gcw-announces-joey-janelas-spring-break-11-is-sold-out": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T20:51:08.496Z"
+ },
  "https://www.fightful.com/wrestling/mystery-wrestling-during-aew-revolution-week-sells-out": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T20:34:31.296Z"
+  "at": "2026-12-14T20:50:16.263Z"
  },
  "https://www.fightful.com/mma/ufc-and-zuffa-boxing-coming-to-kazakhstan-in-2027": {
-  "reason": "المراجعة رفضته: فعل مثنى («يتجهان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-14T20:33:19.239Z"
- },
- "https://www.fightful.com/wrestling/cedric-alexander-announces-he-has-re-signed-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-14T20:32:20.768Z"
+  "at": "2026-12-14T20:48:54.042Z"
+ },
+ "https://www.fightful.com/wrestling/cedric-alexander-announces-he-has-re-signed-with-tna-wrestling": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T20:47:14.622Z"
  },
  "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:31:44.774Z"
+  "at": "2026-12-14T20:46:09.941Z"
  },
  "https://www.fightful.com/wrestling/aew-announces-the-revolution-is-here-tour-dates": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
   "retry": true,
-  "at": "2026-12-14T20:31:44.671Z"
+  "at": "2026-12-14T20:46:09.856Z"
  },
  "https://www.fightful.com/wrestling/anthony-bowens-announces-hes-staying-with-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:31:26.410Z"
+  "at": "2026-12-14T20:45:23.038Z"
  },
  "https://www.fightful.com/wrestling/la-knight-explains-why-his-love-for-pro-wrestling-isnt-unconditional-this-is-the-most-abusive-relationship-ive-ever-been-in-in-my-life": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:31:26.279Z"
+  "at": "2026-12-14T20:45:22.932Z"
  },
  "https://www.fightful.com/wrestling/la-knight-reacts-to-seth-rollins-and-cm-punk-sharing-a-kiss-after-wwe-wrestlepalooza-apparently-theyre-best-friends": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:31:26.178Z"
+  "at": "2026-12-14T20:45:22.847Z"
  },
  "https://www.fightful.com/wrestling/silas-mason-jokes-that-he-is-going-to-sue-rockstar-over-thrillbilly-mud-club-in-gta-6-i-just-want-to-be-in-the-game": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T20:31:26.045Z"
+  "at": "2026-12-14T20:45:22.734Z"
  },
  "https://www.fightful.com/wrestling/new-docuseries-ringleader-vince-mcmahon-and-the-dark-world-of-wrestling-to-premiere-in-january-janel-grant-interviewed": {
-  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T20:29:56.416Z"
+  "at": "2026-12-14T20:44:10.115Z"
  },
  "https://www.fightful.com/wrestling/colton-theron-vaught-is-so-excited-to-show-people-the-improvements-hes-been-making-since-his-wwe-tryout": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:29:41.971Z"
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T20:42:14.159Z"
  },
  "https://www.fightful.com/wrestling/the-usos-and-solo-sikoa-return-on-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:29:20.812Z"
+  "at": "2026-12-14T20:41:09.873Z"
  },
  "https://www.fightful.com/wrestling/john-cena-classic-preview-start-time-how-to-watch-location-12-14": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:29:20.747Z"
- },
- "https://www.fightful.com/mma/cain-velasquez-to-face-ciryl-gane-at-real-american-freestyle": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:29:20.642Z"
- },
- "https://www.fightful.com/wrestling/bayley-becomes-number-one-contender-to-wwe-womens-world-title-on-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:27:03.184Z"
- },
- "https://www.fightful.com/wrestling/bayley-wrestling-with-a-broken-hand": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:27:03.084Z"
- },
- "https://www.fightful.com/wrestling/wwe-pays-tribute-to-jermaine-haley-bronson-reed-to-open-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:27:02.978Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-results-12-14-stephanie-vaquer-vs-bayley-chad-gable-appears": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:27:02.865Z"
- },
- "https://www.fightful.com/wrestling/aaron-wolf-dealing-with-significant-hip-pain-will-not-be-on-njpw-road-to-tokyo-dome-shows": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T20:27:02.798Z"
- },
- "https://www.fightful.com/wrestling/iwgp-tag-team-championship-match-set-for-njpw-new-year-dash-2027": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T20:26:27.981Z"
- },
- "https://www.fightful.com/wrestling/double-title-match-new-japan-ranbo-made-official-for-njpw-wrestle-kingdom-21": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:25:06.149Z"
- },
- "https://www.fightful.com/wrestling/mjf-says-aew-surpassing-wcw-nitro-has-got-to-be-kind-of-a-bitter-pill-to-swallow-for-eric-bischoff": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:24:05.208Z"
- },
- "https://www.ringsidenews.com/mvp-says-miz-would-beat-embarrass-out-shape-wrestling-fans-real-fight": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:07:34.531Z"
- },
- "https://www.ringsidenews.com/cedric-alexander-re-signs-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:03:03.919Z"
- },
- "https://www.fightful.com/wrestling/aew-announces-the-revolution-is-here-tour-dates": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T20:09:19.245Z"
- },
- "https://www.fightful.com/wrestling/anthony-bowens-announces-hes-staying-with-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:08:53.031Z"
- },
- "https://www.fightful.com/wrestling/la-knight-explains-why-his-love-for-pro-wrestling-isnt-unconditional-this-is-the-most-abusive-relationship-ive-ever-been-in-in-my-life": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:08:52.874Z"
- },
- "https://www.fightful.com/wrestling/la-knight-reacts-to-seth-rollins-and-cm-punk-sharing-a-kiss-after-wwe-wrestlepalooza-apparently-theyre-best-friends": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:08:52.753Z"
- },
- "https://www.fightful.com/wrestling/silas-mason-jokes-that-he-is-going-to-sue-rockstar-over-thrillbilly-mud-club-in-gta-6-i-just-want-to-be-in-the-game": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:08:52.592Z"
- },
- "https://www.ringsidenews.com/mvp-says-miz-would-beat-embarrass-out-shape-wrestling-fans-real-fight": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:07:34.531Z"
- },
- "https://www.fightful.com/wrestling/new-docuseries-ringleader-vince-mcmahon-and-the-dark-world-of-wrestling-to-premiere-in-january-janel-grant-interviewed": {
-  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-14T20:07:28.712Z"
- },
- "https://www.fightful.com/wrestling/colton-theron-vaught-is-so-excited-to-show-people-the-improvements-hes-been-making-since-his-wwe-tryout": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:06:08.284Z"
- },
- "https://www.fightful.com/wrestling/the-usos-and-solo-sikoa-return-on-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:04:12.845Z"
- },
- "https://www.fightful.com/wrestling/john-cena-classic-preview-start-time-how-to-watch-location-12-14": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T20:04:12.765Z"
+  "at": "2026-12-14T20:41:09.821Z"
  },
  "https://www.fightful.com/mma/cain-velasquez-to-face-ciryl-gane-at-real-american-freestyle": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T20:04:12.634Z"
- },
- "https://www.ringsidenews.com/cedric-alexander-re-signs-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T20:03:03.919Z"
+  "at": "2026-12-14T20:41:09.733Z"
  },
  "https://www.fightful.com/wrestling/bayley-becomes-number-one-contender-to-wwe-womens-world-title-on-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:01:45.412Z"
+  "at": "2026-12-14T20:40:03.264Z"
  },
  "https://www.fightful.com/wrestling/bayley-wrestling-with-a-broken-hand": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:01:45.292Z"
+  "at": "2026-12-14T20:40:03.184Z"
  },
  "https://www.fightful.com/wrestling/wwe-pays-tribute-to-jermaine-haley-bronson-reed-to-open-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:01:45.173Z"
+  "at": "2026-12-14T20:40:03.103Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-14-stephanie-vaquer-vs-bayley-chad-gable-appears": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T20:01:45.050Z"
+  "at": "2026-12-14T20:40:03.014Z"
  },
  "https://www.fightful.com/wrestling/aaron-wolf-dealing-with-significant-hip-pain-will-not-be-on-njpw-road-to-tokyo-dome-shows": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-14T20:01:44.971Z"
+  "at": "2026-12-14T20:40:02.952Z"
  },
  "https://www.fightful.com/wrestling/iwgp-tag-team-championship-match-set-for-njpw-new-year-dash-2027": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T20:01:24.796Z"
+  "at": "2026-12-14T20:38:13.762Z"
  },
  "https://www.fightful.com/wrestling/double-title-match-new-japan-ranbo-made-official-for-njpw-wrestle-kingdom-21": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-14T19:59:28.769Z"
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T20:37:46.466Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-aew-surpassing-wcw-nitro-has-got-to-be-kind-of-a-bitter-pill-to-swallow-for-eric-bischoff": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-14T19:58:07.354Z"
+  "at": "2026-12-14T20:37:23.411Z"
+ },
+ "https://www.ringsidenews.com/mvp-says-miz-would-beat-embarrass-out-shape-wrestling-fans-real-fight": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T20:07:34.531Z"
+ },
+ "https://www.ringsidenews.com/cedric-alexander-re-signs-tna-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T20:03:03.919Z"
  },
  "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
   "reason": "المراجعة رفضته: صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».، المصدر بيتكلم عن Lyra Valkyria (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Lola Vice (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
