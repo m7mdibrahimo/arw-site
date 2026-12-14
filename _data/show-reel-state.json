@@ -6639,15 +6639,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض الرو 07.12.2026 مترجم",
-    "lastAttempt": 1797276632232,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1797277444131,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261209153336-wwe-nxt-08-12-2026": {
     "publishedAt": 1796824030748,
@@ -7104,16 +7101,14 @@
     "publishedAt": 1797276662972,
     "facebook_reel": true,
     "facebook_story": true,
-    "instagram_reel": false,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض الرو 14.12.2026 مترجم",
-    "lastAttempt": 1797276681209,
+    "lastAttempt": 1797277486324,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
     "reviewPlatforms": [],
