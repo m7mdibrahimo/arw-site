@@ -9,6 +9,11 @@
   "retry": true,
   "at": "2026-12-14T18:15:52.793Z"
  },
+ "https://www.wrestlinginc.com/2344680/aew-signs-star-indie-wrestling-couple-mance-warner-steph-delander": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T18:01:37.474Z"
+ },
  "https://www.wrestlinginc.com/2345474/wwe-janel-grant-vince-mcmahon-ringleader-involved-documentary-series": {
   "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)",
   "retry": false,
