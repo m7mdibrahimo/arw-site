@@ -193,6 +193,32 @@ async function main() {
     } catch (e: any) { gulf.push({ code, name, error: String(e.message).slice(0, 200) }); }
   }
 
+  // Day by day for six weeks (owner 2026-12-14: «انا مش متصدر نهائي … وعروضي مش بتظهر خالص في جوجل»): the 28-day sums
+  // above hide a drop of the last days — the whole site, the show searches («عرض الرو الاخير مترجم»…), and the pages
+  // by section, each day on its own
+  const daily = { startDate: day(44), endDate: day(0) };
+  const SHOW_Q = "(رو|راو|سماك|داون|nxt|اكس تي|داينامايت|كوليجن|raw|smackdown|dynamite|collision).*(مترجم|الاخير|الأخير|اخر|آخر|تحميل|مشاهدة)|(مترجم|الاخير|الأخير|اخر|آخر|تحميل|مشاهدة).*(رو|راو|سماك|داون|raw|smackdown)|عروض المصارع";
+  const qf = (dimension: string, operator: string, expression: string) => ({ dimensionFilterGroups: [{ filters: [{ dimension, operator, expression }] }] });
+  const ask = (body: any) => api(token, `https://searchconsole.googleapis.com/webmasters/v3/sites/${S}/searchAnalytics/query`, { ...daily, dataState: "all", ...body }).then(d => d.rows || []).catch(() => []);
+  const [byDay, showQDay, showPDay, homeDay] = await Promise.all([
+    ask({ dimensions: ["date"], rowLimit: 60 }),
+    ask({ dimensions: ["date"], rowLimit: 60, ...qf("query", "includingRegex", SHOW_Q) }),
+    ask({ dimensions: ["date"], rowLimit: 60, ...qf("page", "includingRegex", "/shows/[^/]+/$") }),
+    ask({ dimensions: ["date"], rowLimit: 60, ...qf("page", "equals", ORIGIN + "/") }),
+  ]);
+  const dayRows = byDay.map((d: any) => {
+    const k = d.keys[0], at = (rows: any[]) => rows.find((x: any) => x.keys[0] === k);
+    const q = at(showQDay), p = at(showPDay), h = at(homeDay);
+    return { date: k, clicks: d.clicks, impressions: d.impressions, position: Number(d.position.toFixed(1)),
+      showSearch: q ? { clicks: q.clicks, impressions: q.impressions, position: Number(q.position.toFixed(1)) } : null,
+      showPages: p ? { clicks: p.clicks, impressions: p.impressions, position: Number(p.position.toFixed(1)) } : null,
+      home: h ? { clicks: h.clicks, impressions: h.impressions, position: Number(h.position.toFixed(1)) } : null };
+  });
+  // the show searches of the last ten days, each with its page and place
+  const recentShowQ = await ask({ startDate: day(10), endDate: day(0), dimensions: ["query", "page"], rowLimit: 300, ...qf("query", "includingRegex", SHOW_Q) })
+    .then(rows => rows.filter((x: any) => x.impressions >= 20).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 40)
+      .map((x: any) => ({ query: x.keys[0], page: x.keys[1].replace(ORIGIN, ""), clicks: x.clicks, impressions: x.impressions, position: Number(x.position.toFixed(1)) })));
+
   // Daily history, to see whether a change moved a search up or down.
   const histFile = path.join(OUT_DIR, "search-history.json");
   let history: any[] = [];
@@ -205,7 +231,7 @@ async function main() {
   fs.writeFileSync(histFile, JSON.stringify(history, null, 1) + "\n");
   const prevDay = history.length > 1 ? history[history.length - 2] : null;
 
-  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
+  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, daily: dayRows, recentShowQ, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
   const problems = findProblems(report);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.rmSync(path.join(OUT_DIR, "search-console-error.txt"), { force: true });
@@ -220,6 +246,13 @@ async function main() {
     `- النقرات: ${t?.clicks ?? 0} (التغيير عن الفترة اللي قبلها: ${pct(t?.clicks, tp?.clicks)})`,
     `- مرات الظهور: ${t?.impressions ?? 0} (${pct(t?.impressions, tp?.impressions)})`,
     `- نسبة النقر: ${t ? (t.ctr * 100).toFixed(2) : 0}٪ — متوسط الترتيب: ${t ? t.position.toFixed(1) : "—"}`,
+    "",
+    "## يوم بيوم (آخر ٦ أسابيع)",
+    "اليوم | نقرات الموقع | ظهور | ترتيب | بحث العروض: نقرات/ظهور/ترتيب | صفحات العروض: نقرات/ظهور/ترتيب | الرئيسية: نقرات/ترتيب",
+    ...dayRows.slice().reverse().map((d: any) => `- ${d.date} | ${d.clicks} | ${d.impressions} | ${d.position} | ${d.showSearch ? `${d.showSearch.clicks}/${d.showSearch.impressions}/${d.showSearch.position}` : "—"} | ${d.showPages ? `${d.showPages.clicks}/${d.showPages.impressions}/${d.showPages.position}` : "—"} | ${d.home ? `${d.home.clicks}/${d.home.position}` : "—"}`),
+    "",
+    "## بحث العروض في آخر ١٠ أيام",
+    ...recentShowQ.map((x: any) => `- «${x.query}» ← ${decodeURI(x.page)} — ترتيب ${x.position}، ${x.impressions} ظهور، ${x.clicks} نقرة`),
     "",
     "## أكتر عمليات بحث",
     ...queries.slice(0, 20).map((q: any) => `- ${q.keys[0]} — ${q.clicks} نقرة، ${q.impressions} ظهور، ترتيب ${q.position.toFixed(1)}${bestPage[q.keys[0]] ? ` ← ${decodeURI(bestPage[q.keys[0]].keys[1]).replace(ORIGIN, "")}` : ""}`),
