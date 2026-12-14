@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T06:15:43.241Z"
+ },
  "https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-13-2026-templario-vs-difunto-galeon-fantasma-kira-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -123,11 +128,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T06:01:14.596Z"
- },
- "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T05:55:45.907Z"
  },
  "https://www.fightful.com/wrestling/japanese-study-shows-evidence-of-more-brain-damage-in-older-veteran-wrestlers": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
