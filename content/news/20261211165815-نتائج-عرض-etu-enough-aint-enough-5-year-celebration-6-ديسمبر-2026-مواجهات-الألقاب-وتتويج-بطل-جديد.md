@@ -39,7 +39,7 @@ layout: post-layout.njk
 
 **المواجهة الرابعة: بطولة ETU Atlantic للفرق**
 
-دافع فريق The Expected (أوستن لوك ومات ماكو) عن لقبهم ضد فريق Dolphin Funeral (رولو وجوليزي).
+دافع فريق The Expected (أوستن لوك ومات ماكو) عن لقبه ضد فريق Dolphin Funeral (رولو وجوليزي).
 
 🏆 **الفائزون:** فريق The Expected
 
