@@ -1,5 +1,15 @@
 [
   {
+    "id": 3611638854,
+    "link": "https://www.wrestlinginc.com/2344691/tna-impact-viewership-ratings-december-3-2026/",
+    "date": "Mon, 14 Dec 2026 15:30:00 +0000",
+    "date_gmt": "2026-12-14T15:30:00.000Z",
+    "title": {
+      "rendered": "TNA Impact Viewership & Ratings Report: 12/3/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-impact-viewership-ratings-report-1232026/l-intro-1797234928.jpg"
+  },
+  {
     "id": 3787716449,
     "link": "https://www.wrestlinginc.com/2344680/aew-signs-star-indie-wrestling-couple-mance-warner-steph-delander/",
     "date": "Mon, 14 Dec 2026 15:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AJ Styles Details Role With WWE NXT"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aj-styles-details-role-with-wwe-nxt/l-intro-1797007708.jpg"
-  },
-  {
-    "id": 1508249001,
-    "link": "https://www.wrestlinginc.com/2343263/wwe-triple-h-death-kayfabe-kids-know-wrestling-isnt-real/",
-    "date": "Sun, 13 Dec 2026 15:30:00 +0000",
-    "date_gmt": "2026-12-13T15:30:00.000Z",
-    "title": {
-      "rendered": "WWE's Triple H Talks Death Of Kayfabe, Says Even Kids Know Wrestling Isn't Real"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-triple-h-talks-death-of-kayfabe-says-even-kids-know-wrestling-isnt-real/l-intro-1796998994.jpg"
   }
 ]
