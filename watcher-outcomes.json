@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/reason-behind-jacob-fatus-absence-december-14-wwe-raw": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T23:09:18.784Z"
+ },
  "https://www.fightful.com/wrestling/amazing-red-talks-upcoming-bout-with-kc-navarro-says-he-isnt-in-tna-to-be-a-transitional-champion": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-09T13:58:17.192Z"
- },
- "https://www.ringsidenews.com/paul-london-calls-out-delusional-wrestlers-who-rely-tony-khans-bottomless-pockets-aew-payday": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T13:49:14.744Z"
  }
 }
