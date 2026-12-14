@@ -222,6 +222,19 @@ export function fixMidCardMainEvent(text: string): string {
 }
 
 /**
+ * «7 PM ET» written «السابعة مساء بالتوقيت المحلي» (John Cena Classic countdown, 2026-12-14, and two AEW watch guides, INCIDENTS #1658):
+ * the source gives US Eastern time and never the venue's local time. When the source says ET/EST/EDT/Eastern and not
+ * «local time», «بالتوقيت المحلي» becomes «بتوقيت شرق أمريكا» (PT/Pacific → «بتوقيت غرب أمريكا»).
+ */
+export function fixEasternTimeAsLocal(text: string, sourceText: string): string {
+  const src = String(sourceText || "");
+  if (!text || !/(?:ب|حسب\s+)?التوقيت\s+المحلي/.test(text) || /local\s+time/i.test(src)) return text;
+  const east = /\b(?:ET|EST|EDT)\b|Eastern/.test(src), west = /\b(?:PT|PST|PDT)\b|Pacific\s+time/i.test(src);
+  if (east === west) return text;
+  const zone = east ? "بتوقيت شرق أمريكا" : "بتوقيت غرب أمريكا";
+  return text.replace(/(?:حسب\s+|ب)التوقيت\s+المحلي/g, zone);
+}
+/**
  * A results report written while the show is still on: the source lists the finishes so far with no «Main Event»
  * label, and the writer called the last finish it had «الحدث الرئيسي». UFC 334: Gane vs. Hokit labelled McKinney vs.
  * Miller (a prelim) the main event an hour before Gane vs. Hokit happened (INCIDENTS #1317). When the source title
