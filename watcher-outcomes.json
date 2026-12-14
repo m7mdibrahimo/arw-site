@@ -1,28 +1,13 @@
 {
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T11:31:24.446Z"
+ },
  "https://www.wrestlinginc.com/2344722/wwe-raw-12-14-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T11:23:18.346Z"
- },
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T11:12:47.687Z"
- },
- "https://www.fightful.com/wrestling/double-title-match-new-japan-ranbo-made-official-for-njpw-wrestle-kingdom-21": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-14T10:55:00.000Z"
- },
- "https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-13-2026-templario-vs-difunto-galeon-fantasma-kira-more": {
-  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الرابعة: نزال من 2/3 سقطات — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-14T10:54:30.264Z"
- },
- "https://www.fightful.com/wrestling/azm-on-facing-mercedes-mone-on-aew-collision-i-do-think-its-meaningless-unless-i-win": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T11:21:26.847Z"
  },
  "https://www.fightful.com/wrestling/iwgp-tag-team-championship-match-set-for-njpw-new-year-dash-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -88,31 +73,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T11:06:41.205Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-im-looking-at-the-john-cena-classic-like-its-a-wrestlemania": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T11:05:09.272Z"
- },
- "https://www.fightful.com/wrestling/shiloh-hill-recalls-being-terrified-of-the-undertaker-as-a-kid-working-with-him-in-wwe-lfg": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T11:05:09.110Z"
- },
- "https://www.fightful.com/wrestling/shiloh-hill-says-he-was-a-hornswoggle-fan-growing-up": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: \"Stone Cold\" Steve Austin، اسم مصارع في العنوان أو المتن غير موجود في المصدر: 'Stone Cold' Steve Austin، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Stone Cold Steve Austin، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Steve Austin",
-  "retry": true,
-  "at": "2026-12-14T11:04:42.641Z"
- },
- "https://www.fightful.com/wrestling/jinsei-shinzaki-recognized-as-oldest-wrestler-to-hit-450-splash": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T11:02:42.784Z"
- },
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T10:53:16.770Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-explains-decision-to-leave-tesla-to-join-wwe": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
