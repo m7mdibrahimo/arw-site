@@ -7,7 +7,32 @@
  "https://www.ringsidenews.com/la-knight-calls-wrestling-most-abusive-relationship-his-life": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T12:16:32.704Z"
+  "at": "2026-12-14T12:29:45.475Z"
+ },
+ "https://www.ringsidenews.com/former-wwe-star-makes-surprise-roh-debut-during-tv-tapings": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T12:28:08.156Z"
+ },
+ "https://www.ringsidenews.com/la-knight-calls-wrestling-most-abusive-relationship-his-life": {
+  "reason": "المراجعة رفضته: فعل مثنى («يدينان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-14T12:26:25.568Z"
+ },
+ "https://www.ringsidenews.com/bayley-defeats-stephanie-vaquer-wwe-raw-despite-wrestling-broken-hand": {
+  "reason": "المراجعة رفضته: صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».",
+  "retry": true,
+  "at": "2026-12-14T12:24:36.724Z"
+ },
+ "https://www.ringsidenews.com/nikki-bella-tells-fans-stop-sending-her-screenshots-her-wardrobe-malfunction-wwe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T12:23:03.837Z"
+ },
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T12:21:17.229Z"
  },
  "https://www.ringsidenews.com/wwe-john-cena-classic-2026-preview-confirmed-matches-start-time-how-watch": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
