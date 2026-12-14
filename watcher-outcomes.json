@@ -1888,15 +1888,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T23:12:50.090Z"
- },
- "https://www.fightful.com/wrestling/tko-announces-long-term-florida-partnership-and-new-state-of-the-art-wwe-peformance-center": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T22:59:38.520Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-preview-start-time-how-to-watch-location-12-8": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T22:00:41.858Z"
  }
 }
