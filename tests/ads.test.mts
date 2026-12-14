@@ -224,13 +224,13 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
   assert.ok(lockJs.includes('أيقونة الدرع'));
   assert.match(lockJs, /setInterval\(function\(\)\{if\(on&&!W\.arwShowAds\(\)\)\{free\(\);return;\}if\(on&&!ok\(\)\)lock\(\);\},1000\)/, 'hidden or removed, it comes back — unless the membership began meanwhile');
   // what it does on a visitor's page: a blocked address locks; an address that only times out never does
-  const run = (path: string, ua: string, blocked: boolean | 'network-only', baitHidden: boolean, open: Function = Function.prototype.bind.call(Math.max, null)) => new Promise<boolean>((resolve) => {
+  const run = (path: string, ua: string, blocked: boolean | 'network-only', baitHidden: boolean, open: Function = Function.prototype.bind.call(Math.max, null), referrer = 'https://arab-wrestling.com/news/') => new Promise<boolean>((resolve) => {
     let locked = false;
     const docEl = { classList: { add: (c: string) => { if (c === 'arw-blk') locked = true; }, contains: () => locked }, appendChild() {} };
     const mk = () => ({ style: {}, setAttribute() {}, className: '', isConnected: true, offsetHeight: baitHidden ? 0 : 24, offsetParent: baitHidden ? null : {}, parentNode: { removeChild() {} }, querySelector: () => ({}), getBoundingClientRect: () => ({ width: 2000, height: 2000 }) });
     const ctx: any = {
-      document: { readyState: 'complete', addEventListener() {}, documentElement: docEl, head: { appendChild() {} }, body: { appendChild() {} }, createElement: mk },
-      navigator: { userAgent: ua, onLine: true }, location: { pathname: path },
+      document: { referrer, readyState: 'complete', addEventListener() {}, documentElement: docEl, head: { appendChild() {} }, body: { appendChild() {} }, createElement: mk },
+      navigator: { userAgent: ua, onLine: true }, location: { pathname: path, host: 'arab-wrestling.com' }, URL,
       fetch: (u: string) => (blocked === true || (blocked === 'network-only' && !u.startsWith(ads.frame)) ? Promise.reject(new TypeError('blocked')) : Promise.resolve({})),
       getComputedStyle: () => ({ display: 'block', visibility: 'visible', opacity: '1' }),
       setTimeout: (f: Function, ms: number) => { setImmediate(f as any); return 1; }, clearTimeout() {}, setInterval: () => 1, Promise, Math, Number,
@@ -247,7 +247,11 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
     // a pop-up blocker extension (Poper Blocker: «newWindowOpenFn» in place of window.open), and an app's own browser
     run('/news/x/', chrome, false, false, function newWindowOpenFn() { return null; }),
     run('/news/x/', 'Mozilla/5.0 (Linux; Android 14; wv) Chrome/131 Mobile Safari/537.36 [FBAN/EMA;FBAV/450.0]', false, false, function wrapped() { return null; }),
-  ]).then(([netBlocked, baitHidden, clean, premiumPage, googlebot, phoneFilter, popBlocker, inApp]) => {
+    // the page a visitor lands on from Google, another site, or typed in: never locked; from the next page of the visit on, it is
+    run('/shows/x/', chrome, true, true, undefined, 'https://www.google.com/'), run('/shows/x/', chrome, true, true, undefined, ''),
+  ]).then(([netBlocked, baitHidden, clean, premiumPage, googlebot, phoneFilter, popBlocker, inApp, fromGoogle, typedIn]) => {
+    assert.equal(fromGoogle, false, 'landed from Google: the page opens (INCIDENTS 2026-12-14)');
+    assert.equal(typedIn, false, 'no referrer: the page opens');
     assert.equal(popBlocker, true, 'a pop-up blocker extension: locked');
     assert.equal(inApp, false, 'an app\'s own browser that wraps window.open: nothing');
     assert.equal(netBlocked, true, 'the ad addresses blocked: locked');

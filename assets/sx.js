@@ -156,6 +156,12 @@
   var sb = null;
   function social() {
     if (!C.social || !/^[a-f0-9]{32}$/.test(C.social)) return;
+    // not on the page a visitor lands on from Google or any other site (INCIDENTS 2026-12-14: from 2026-12-09, the day
+    // the social bar, the lock and the pop came, the show pages lost some 85% of their Google views; the bar's own ads
+    // dress up as the phone's warnings — «You will be protected: Android settings…» — and a visitor from search who
+    // meets one goes back; the owner: «لو في اي حاجة ممكن جوجل بسببها يخلي موقعي يضيع من خانات البحث … شيلها»):
+    // from the second page of a visit on, like the page gate
+    if (!fromSite()) return;
     sb = document.createElement('iframe');
     sb.className = 'arw-sb'; sb.title = 'إعلان'; sb.setAttribute('scrolling', 'no'); sb.setAttribute('frameborder', '0');
     sb.src = F + '/s?k=' + C.social;
@@ -402,6 +408,8 @@
   // before a server, now on every page a visitor opens — a banner, a short count, then «أكمل إلى الصفحة», whose press is
   // a fresh click and so opens one more pop (a click can open one tab only, the browser blocks the rest: tried 2026-12-12,
   // eight asked, one opened). Never for «العضوية المميزة», never on the membership, account or waiting pages.
+  /** Whether this page was opened from another page of this site (not landed on from Google or another site) */
+  function fromSite() { var ref = ''; try { ref = document.referrer ? new URL(document.referrer).host : ''; } catch (x) {} return !!ref && ref === location.host; }
   function pageGate() {
     var G = C.pageGate;
     if (!G || gate || !window.arwShowAds()) return;

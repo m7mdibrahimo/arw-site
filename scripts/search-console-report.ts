@@ -230,7 +230,7 @@ async function main() {
     ask({ ...win(12, 7), dimensions: ["page"], rowLimit: 200, ...showPage }),
     // the kind of result can only be asked alone (Google refuses it beside the date): the same two windows
     Promise.all([ask({ ...win(6, 0), dimensions: ["searchAppearance"], rowLimit: 50 }), ask({ ...win(12, 7), dimensions: ["searchAppearance"], rowLimit: 50 })])
-      .then(([n, b]) => [...n.map((x: any) => ({ keys: ["الـ٦ أيام دي", x.keys[0]], ...x })), ...b.map((x: any) => ({ keys: ["الـ٦ اللي قبلها", x.keys[0]], ...x }))]),
+      .then(([n, b]) => [...n.map((x: any) => ({ ...x, keys: ["الـ٦ أيام دي", x.keys[0]] })), ...b.map((x: any) => ({ ...x, keys: ["الـ٦ اللي قبلها", x.keys[0]] }))]),
   ]);
   const diff = (now: any[], before: any[]) => {
     const m = new Map<string, any>();
