@@ -1,5 +1,15 @@
 [
   {
+    "id": 1065990723,
+    "link": "https://www.wrestlinginc.com/2344440/wwe-john-cena-classic-december-14-2026-results/",
+    "date": "Mon, 14 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-14T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE The John Cena Classic Results 12/14/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-the-john-cena-classic-results-121426-w-live-updates/l-intro-1797134777.jpg"
+  },
+  {
     "id": 1401195392,
     "link": "https://www.wrestlinginc.com/2345932/wwe-john-cena-oba-femi-identifies-frontrunner-take-over-top-guy/",
     "date": "Mon, 14 Dec 2026 21:13:46 +0000",
@@ -188,15 +198,5 @@
       "rendered": "MJF Credits WWE's Cody Rhodes For His Success In AEW"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/mjf-credits-wwes-cody-rhodes-for-his-success-in-aew/l-intro-1797023273.jpg"
-  },
-  {
-    "id": 2368630077,
-    "link": "https://www.wrestlinginc.com/2344795/wwe-raw-bayley-stephanie-vaquer-womens-world-title-beats-will-challenge/",
-    "date": "Mon, 14 Dec 2026 12:14:52 +0000",
-    "date_gmt": "2026-12-14T12:14:52.000Z",
-    "title": {
-      "rendered": "Bayley Beats Stephanie Vaquer On WWE Raw, Will Challenge For Women's World Title"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/bayley-beats-stephanie-vaquer-on-wwe-raw-will-challenge-for-womens-world-title/l-intro-1797250417.jpg"
   }
 ]
