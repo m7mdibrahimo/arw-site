@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T01:08:19.618Z"
+ },
+ "https://www.ringsidenews.com/former-tna-star-returns-ring-four-years-away": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T01:08:01.419Z"
+ },
  "https://www.fightful.com/wrestling/daryl-apparyl-joins-aew-wardrobe-team": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -98,11 +108,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T00:58:39.230Z"
- },
- "https://www.ringsidenews.com/former-tna-star-returns-ring-four-years-away": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T00:47:23.906Z"
  },
  "https://www.fightful.com/wrestling/oleg-boltin-vs-aaron-wolf-double-title-match-set-for-njpw-wrestle-kingdom-21": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -1993,10 +1998,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-08T14:53:57.928Z"
- },
- "https://www.fightful.com/wrestling/chris-jericho-i-still-do-enjoy-wrestling-and-i-can-still-contribute-at-a-fairly-high-level-and-we-saw-that-with-the-nick-wayne-angle": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T14:33:56.766Z"
  }
 }
