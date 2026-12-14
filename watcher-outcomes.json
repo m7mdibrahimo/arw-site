@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mvp-says-miz-would-beat-embarrass-out-shape-wrestling-fans-real-fight": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T20:07:34.531Z"
+ },
  "https://www.ringsidenews.com/cedric-alexander-re-signs-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -1993,10 +1998,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T07:56:37.535Z"
- },
- "https://www.fightful.com/wrestling/mjf-is-still-not-over-brodie-lee-jrs-kendo-stick-shot-the-second-that-kid-turns-18-hes-done": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T07:56:36.275Z"
  }
 }
