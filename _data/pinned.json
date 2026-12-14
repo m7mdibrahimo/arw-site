@@ -1,5 +1,27 @@
 [
   {
+    "url": "/shows/wwe-wrestlepalooza-perth-2026/",
+    "title": "عرض ريسلبالوزا 12.12.2026 مترجم",
+    "subtitle": "WWE Wrestlepalooza Perth (2026)",
+    "image": "/content/images/1hgw0b18y5h1fsg9.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ريسلبالوزا مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
+    "title": "عرض ريسلبالوزا 12.12.2026 (تعليق عربي)",
+    "subtitle": "WWE Wrestlepalooza Perth (2026) تعليق عربي",
+    "image": "/content/images/aynvowgl54rd3duq.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري بتعليق عربي",
+    "description": "عرض ريسلبالوزا (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/aew-collision-12-12-2026/",
     "title": "عرض كوليجن 12.12.2026 مترجم",
     "subtitle": "AEW Collision 12.12.2026",
@@ -22,17 +44,6 @@
     "description": "عرض ان اكس تي تي ال سي مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
-    "url": "/shows/wwe-wrestlepalooza-perth-2026/",
-    "title": "عرض ريسلبالوزا 12.12.2026 مترجم",
-    "subtitle": "WWE Wrestlepalooza Perth (2026)",
-    "image": "/content/images/1hgw0b18y5h1fsg9.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ريسلبالوزا مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
     "url": "/shows/ufc-335-oliveira-vs-lopes/",
     "title": "عرض يو اف سي 335 مترجم",
     "subtitle": "UFC 335: Oliveira vs. Lopes",
@@ -53,17 +64,6 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
-    "title": "عرض ريسلبالوزا 12.12.2026 (تعليق عربي)",
-    "subtitle": "WWE Wrestlepalooza Perth (2026) تعليق عربي",
-    "image": "/content/images/aynvowgl54rd3duq.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري بتعليق عربي",
-    "description": "عرض ريسلبالوزا (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
   },
   {
     "url": "/shows/tyson-fury-vs-anthony-joshua-2026/",
