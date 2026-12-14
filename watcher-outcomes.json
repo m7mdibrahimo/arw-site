@@ -1,8 +1,13 @@
 {
+ "https://www.ringsidenews.com/matt-riddle-reveals-why-he-backed-away-onlyfans": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-14T21:30:40.765Z"
+ },
  "https://www.ringsidenews.com/matt-riddle-says-nothing-would-make-him-happier-than-signing-aew": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T21:25:25.778Z"
+  "at": "2026-12-14T21:28:51.921Z"
  },
  "https://www.fightful.com/wrestling/gcw-announces-joey-janelas-spring-break-11-is-sold-out": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
