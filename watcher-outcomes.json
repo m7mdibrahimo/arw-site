@@ -1993,10 +1993,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T14:33:56.766Z"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-6": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T13:57:54.394Z"
  }
 }
