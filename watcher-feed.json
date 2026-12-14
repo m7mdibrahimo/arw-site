@@ -1,5 +1,15 @@
 [
   {
+    "id": 343905,
+    "link": "https://www.fightful.com/wrestling/wwe-raw-results-12-14-stephanie-vaquer-vs-bayley-chad-gable-appears/",
+    "date": "2026-12-14T06:20:12",
+    "date_gmt": "2026-12-14T11:20:12",
+    "title": {
+      "rendered": "WWE Raw Results (12/14): Stephanie Vaquer vs. Bayley, Chad Gable Appears"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08155213/20241212_New_RAWlogo_16x9_v3-b740f7ebe55e1bac6be3c18159c8ac10.jpg"
+  },
+  {
     "id": 343902,
     "link": "https://www.fightful.com/wrestling/aaron-wolf-dealing-with-significant-hip-pain-will-not-be-on-njpw-road-to-tokyo-dome-shows/",
     "date": "2026-12-14T04:30:02",
@@ -288,15 +298,5 @@
       "rendered": "John Cena And Hiroshi Tanahashi Meet"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13121258/Screenshot-2026-12-13-at-12.09.02-PM.png"
-  },
-  {
-    "id": 343785,
-    "link": "https://www.fightful.com/wrestling/wrestling-open-rhode-island-results-12-7/",
-    "date": "2026-12-13T12:07:20",
-    "date_gmt": "2026-12-13T17:07:20",
-    "title": {
-      "rendered": "Wrestling Open Rhode Island Results (12/7)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/13120659/HYytVw-WoAAF3Na.jpg.webp"
   }
 ]

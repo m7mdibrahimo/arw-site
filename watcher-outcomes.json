@@ -1,5 +1,5 @@
 {
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-14-stephanie-vaquer-vs-bayley-chad-gable-appears": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T11:31:24.446Z"
@@ -88,26 +88,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T10:40:29.212Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-im-looking-at-the-john-cena-classic-like-its-a-wrestlemania": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T10:38:30.829Z"
- },
- "https://www.fightful.com/wrestling/shiloh-hill-recalls-being-terrified-of-the-undertaker-as-a-kid-working-with-him-in-wwe-lfg": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T10:38:30.712Z"
- },
- "https://www.fightful.com/wrestling/shiloh-hill-says-he-was-a-hornswoggle-fan-growing-up": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T10:36:29.953Z"
- },
- "https://www.fightful.com/wrestling/jinsei-shinzaki-recognized-as-oldest-wrestler-to-hit-450-splash": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T10:36:08.134Z"
  },
  "https://www.fightful.com/wrestling/izzy-moreno-its-gotten-so-much-harder-for-independent-wrestlers-to-get-signed": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -1988,10 +1968,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-08T18:55:05.866Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-night-12-results-12-8": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T18:42:06.474Z"
  }
 }
