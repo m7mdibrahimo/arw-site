@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T01:47:09.671Z"
+ },
  "https://www.fightful.com/wrestling/daryl-apparyl-joins-aew-wardrobe-team": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -93,11 +98,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T01:44:07.645Z"
- },
- "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T01:26:29.653Z"
  },
  "https://www.ringsidenews.com/former-tna-star-returns-ring-four-years-away": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
