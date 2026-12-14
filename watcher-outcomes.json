@@ -99,11 +99,6 @@
   "retry": true,
   "at": "2026-12-14T01:24:43.015Z"
  },
- "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T01:08:19.618Z"
- },
  "https://www.ringsidenews.com/former-tna-star-returns-ring-four-years-away": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
