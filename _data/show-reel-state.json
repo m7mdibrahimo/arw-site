@@ -6629,7 +6629,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261208153310-wwe-raw-07-12-2026": {
     "publishedAt": 1796737928511,
@@ -6638,7 +6639,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض الرو 07.12.2026 مترجم",
-    "lastAttempt": 1797238979487,
+    "lastAttempt": 1797239865158,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
