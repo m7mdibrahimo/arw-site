@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2344680/aew-signs-star-indie-wrestling-couple-mance-warner-steph-delander": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T15:17:20.513Z"
+ },
+ "https://www.wrestlinginc.com/2345016/wwe-raw-perth-december-14-2026-loved-opinion-review": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Lyra Valkyria (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-14T15:14:43.400Z"
+ },
  "https://www.wrestlinginc.com/2344668/aew-dynamite-winter-coming-viewership-ratings-december-9-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
