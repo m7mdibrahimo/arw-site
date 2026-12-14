@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T04:37:22.315Z"
+ },
  "https://www.fightful.com/wrestling/azm-says-she-has-absolutely-no-desire-to-move-to-the-united-states-permanently": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -123,11 +128,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T04:24:35.689Z"
- },
- "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T04:16:46.933Z"
  },
  "https://www.fightful.com/wrestling/adam-priest-if-i-see-one-more-cartwheel-into-a-cutter-im-going-to-fucking-lose-my-shit": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
