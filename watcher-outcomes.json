@@ -102,7 +102,12 @@
  "https://www.ringsidenews.com/la-knight-calls-wrestling-most-abusive-relationship-his-life": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T12:29:45.475Z"
+  "at": "2026-12-14T12:38:25.152Z"
+ },
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
+  "reason": "المراجعة رفضته: أول الخبر بيقول إن النزال الرئيسي كان بين ناس مش في آخر نزال في التقرير — اكتب النزال الرئيسي صح أو شيل الجملة، اسمين مصارعين جنب بعض من غير «و» («بين أوستن آريز لابرون كوزون») — اكتب «بين أوستن آريز ولابرون كوزون»، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-14T12:34:04.120Z"
  },
  "https://www.ringsidenews.com/former-wwe-star-makes-surprise-roh-debut-during-tv-tapings": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -114,20 +119,10 @@
   "retry": true,
   "at": "2026-12-14T12:26:25.568Z"
  },
- "https://www.ringsidenews.com/bayley-defeats-stephanie-vaquer-wwe-raw-despite-wrestling-broken-hand": {
-  "reason": "المراجعة رفضته: صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».",
+ "https://www.wrestlinginc.com/2344722/wwe-raw-12-14-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T12:24:36.724Z"
- },
- "https://www.ringsidenews.com/nikki-bella-tells-fans-stop-sending-her-screenshots-her-wardrobe-malfunction-wwe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-14T12:23:03.837Z"
- },
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T12:21:17.229Z"
+  "at": "2026-12-14T12:26:05.421Z"
  },
  "https://www.ringsidenews.com/wwe-john-cena-classic-2026-preview-confirmed-matches-start-time-how-watch": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -143,11 +138,6 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T12:08:00.420Z"
- },
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-14-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T12:01:16.875Z"
  },
  "https://www.fightful.com/wrestling/shiloh-hill-explains-decision-to-leave-tesla-to-join-wwe": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
