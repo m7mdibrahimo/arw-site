@@ -1,5 +1,15 @@
 [
   {
+    "id": 3889977066,
+    "link": "https://www.wrestlinginc.com/2345484/wwe-nxt-star-thea-hail-opens-up-alopecia-struggle/",
+    "date": "Mon, 14 Dec 2026 17:30:08 +0000",
+    "date_gmt": "2026-12-14T17:30:08.000Z",
+    "title": {
+      "rendered": "WWE NXT Star Thea Hail Opens Up About Alopecia Struggle"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-star-thea-hail-opens-up-about-alopecia-struggle/l-intro-1797269185.jpg"
+  },
+  {
     "id": 2052807738,
     "link": "https://www.wrestlinginc.com/2345474/wwe-janel-grant-vince-mcmahon-ringleader-involved-documentary-series/",
     "date": "Mon, 14 Dec 2026 17:25:48 +0000",
@@ -188,15 +198,5 @@
       "rendered": "TNA's Matt And Jeff Hardy Share Favorite WWE Memories Of The Rock"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/tnas-matt-and-jeff-hardy-share-favorite-wwe-memories-of-the-rock/l-intro-1797020449.jpg"
-  },
-  {
-    "id": 1365216018,
-    "link": "https://www.wrestlinginc.com/2344573/wwe-nxt-izzy-moreno-retiring-final-match-kylie-rae/",
-    "date": "Sun, 13 Dec 2026 19:18:09 +0000",
-    "date_gmt": "2026-12-13T19:18:09.000Z",
-    "title": {
-      "rendered": "WWE NXT Superfan Izzy Moreno Is Done With Wrestling"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-superfan-izzy-moreno-is-done-with-wrestling/l-intro-1797189157.jpg"
   }
 ]
