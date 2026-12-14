@@ -14,11 +14,6 @@
   "retry": true,
   "at": "2026-12-14T12:01:16.875Z"
  },
- "https://www.fightful.com/wrestling/wwe-raw-results-12-14-stephanie-vaquer-vs-bayley-chad-gable-appears": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T11:31:24.446Z"
- },
  "https://www.fightful.com/wrestling/shiloh-hill-explains-decision-to-leave-tesla-to-join-wwe": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
