@@ -219,6 +219,25 @@ async function main() {
     .then(rows => rows.filter((x: any) => x.impressions >= 20).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 40)
       .map((x: any) => ({ query: x.keys[0], page: x.keys[1].replace(ORIGIN, ""), clicks: x.clicks, impressions: x.impressions, position: Number(x.position.toFixed(1)) })));
 
+  // what the show pages lost: their searches of the last 6 days beside the 6 days before (a page that drops out of
+  // a search shows here first), and how each kind of result (video, rich result…) did day by day
+  const win = (a: number, b: number) => ({ startDate: day(a), endDate: day(b) });
+  const showPage = qf("page", "includingRegex", "/shows/[^/]+/$");
+  const [lostNow, lostBefore, lostPagesNow, lostPagesBefore, looks] = await Promise.all([
+    ask({ ...win(6, 0), dimensions: ["query"], rowLimit: 500, ...showPage }),
+    ask({ ...win(12, 7), dimensions: ["query"], rowLimit: 500, ...showPage }),
+    ask({ ...win(6, 0), dimensions: ["page"], rowLimit: 200, ...showPage }),
+    ask({ ...win(12, 7), dimensions: ["page"], rowLimit: 200, ...showPage }),
+    ask({ dimensions: ["date", "searchAppearance"], rowLimit: 500 }),
+  ]);
+  const diff = (now: any[], before: any[]) => {
+    const m = new Map<string, any>();
+    for (const x of before) m.set(x.keys[0], { key: x.keys[0], before: x.impressions, beforeClicks: x.clicks, beforePos: Number(x.position.toFixed(1)), now: 0, nowClicks: 0, nowPos: null });
+    for (const x of now) { const o = m.get(x.keys[0]) || { key: x.keys[0], before: 0, beforeClicks: 0, beforePos: null }; Object.assign(o, { now: x.impressions, nowClicks: x.clicks, nowPos: Number(x.position.toFixed(1)) }); m.set(x.keys[0], o); }
+    return [...m.values()].sort((a, b) => (b.before - b.now) - (a.before - a.now)).slice(0, 25);
+  };
+  const showLoss = { queries: diff(lostNow, lostBefore), pages: diff(lostPagesNow, lostPagesBefore).map((p: any) => ({ ...p, key: p.key.replace(ORIGIN, "") })), appearance: looks.map((x: any) => ({ date: x.keys[0], kind: x.keys[1], clicks: x.clicks, impressions: x.impressions, position: Number(x.position.toFixed(1)) })) };
+
   // Daily history, to see whether a change moved a search up or down.
   const histFile = path.join(OUT_DIR, "search-history.json");
   let history: any[] = [];
@@ -231,7 +250,7 @@ async function main() {
   fs.writeFileSync(histFile, JSON.stringify(history, null, 1) + "\n");
   const prevDay = history.length > 1 ? history[history.length - 2] : null;
 
-  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, daily: dayRows, recentShowQ, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
+  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, daily: dayRows, recentShowQ, showLoss, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
   const problems = findProblems(report);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.rmSync(path.join(OUT_DIR, "search-console-error.txt"), { force: true });
@@ -253,6 +272,15 @@ async function main() {
     "",
     "## بحث العروض في آخر ١٠ أيام",
     ...recentShowQ.map((x: any) => `- «${x.query}» ← ${decodeURI(x.page)} — ترتيب ${x.position}، ${x.impressions} ظهور، ${x.clicks} نقرة`),
+    "",
+    "## صفحات العروض: آخر ٦ أيام قصاد الـ٦ اللي قبلهم",
+    "الأكتر خسارة فوق — ظهور قبل ← ظهور دلوقتي (ترتيب قبل ← ترتيب دلوقتي)",
+    ...showLoss.queries.map((x: any) => `- «${x.key}»: ${x.before} ← ${x.now} (${x.beforePos ?? "—"} ← ${x.nowPos ?? "—"})`),
+    "",
+    ...showLoss.pages.map((x: any) => `- ${decodeURI(x.key)}: ${x.before} ← ${x.now} (${x.beforePos ?? "—"} ← ${x.nowPos ?? "—"})`),
+    "",
+    "## شكل النتيجة يوم بيوم (فيديو، نتيجة مميزة…)",
+    ...Object.entries(showLoss.appearance.reduce((m: any, x: any) => { (m[x.kind] ||= []).push(x); return m; }, {})).map(([k, v]: any) => `- ${k}: ${v.sort((a: any, b: any) => a.date < b.date ? -1 : 1).map((x: any) => `${x.date.slice(5)} ${x.impressions}/${x.clicks}`).join("، ")}`),
     "",
     "## أكتر عمليات بحث",
     ...queries.slice(0, 20).map((q: any) => `- ${q.keys[0]} — ${q.clicks} نقرة، ${q.impressions} ظهور، ترتيب ${q.position.toFixed(1)}${bestPage[q.keys[0]] ? ` ← ${decodeURI(bestPage[q.keys[0]].keys[1]).replace(ORIGIN, "")}` : ""}`),
