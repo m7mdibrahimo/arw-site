@@ -1,5 +1,15 @@
 [
   {
+    "id": 1364861268,
+    "link": "https://www.wrestlinginc.com/2344722/wwe-raw-12-14-2026-results/",
+    "date": "Mon, 14 Dec 2026 09:10:29 +0000",
+    "date_gmt": "2026-12-14T09:10:29.000Z",
+    "title": {
+      "rendered": "WWE Raw 12/14/26 Results W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-121426-results-w-live-updates/l-intro-1797239314.jpg"
+  },
+  {
     "id": 4339747719,
     "link": "https://www.wrestlinginc.com/2343860/speedball-mike-bailey-calls-out-mjf-not-aew-champion/",
     "date": "Sun, 13 Dec 2026 22:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Izzi Dame Escapes Five-Way Tables Match With WWE NXT Women's NA Title"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/izzi-dame-escapes-five-way-tables-match-with-wwe-nxt-womens-na-title/l-intro-1797127785.jpg"
-  },
-  {
-    "id": 1474145002,
-    "link": "https://www.wrestlinginc.com/2344423/jackson-drake-hangs-wwe-nxt-north-american-title-tlc/",
-    "date": "Sun, 13 Dec 2026 01:30:14 +0000",
-    "date_gmt": "2026-12-13T01:30:14.000Z",
-    "title": {
-      "rendered": "Jackson Drake Hangs On To WWE NXT North American Title At TLC"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/jackson-drake-hangs-on-to-wwe-nxt-north-american-title-at-tlc/l-intro-1797125320.jpg"
   }
 ]
