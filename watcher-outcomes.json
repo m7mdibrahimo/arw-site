@@ -10,9 +10,79 @@
   "at": "2026-12-14T12:56:37.641Z"
  },
  "https://www.fightful.com/wrestling/roh-tv-spoilers-taped-on-12-13": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Angelico، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Ariya Daivari، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال Proving Ground على بطولة ROH بيور للسيدات، المواجهة الرابعة: نزال على بطولة ROH بيور، المواجهة الخامسة: نزال فرق للسيدات، المواجهة السادسة: نزال فردي للسيدات، المواجهة السابعة: نزال على بطولة ROH للفرق الثلاثية، المواجهة الثامنة: نزال فرق، المواجهة التاسعة: نزال فردي، المواجهة العاشرة: نزال على بطولة ROH التلفزيونية للسيدات، المواجهة الحادية عشرة: نزال فردي للسيدات، المواجهة الثالثة عشرة: نزال فردي للسيدات، المواجهة الرابعة عشرة: نزال على بطولة ROH التلفزيونية، المواجهة السادسة عشرة: نزال فردي، المواجهة السابعة عشرة: نزال فردي للسيدات، المواجهة التاسعة عشرة: نزال فرق، المواجهة الحادية والعشرون: نزال فرق، المواجهة الثانية والعشرون: نزال فردي، المواجهة الثالثة والعشرون: نزال فردي، المواجهة الخامسة والعشرون: نزال فردي للسيدات، المواجهة السادسة والعشرون: نزال فرق، المواجهة السابعة والعشرون: نزال فردي، المواجهة الثامنة والعشرون: نزال فرق، المواجهة التاسعة والعشرون: نزال فرق، المواجهة الثلاثون: نزال فردي للسيدات، المواجهة الحادية والثلاثون: نزال فردي للسيدات، المواجهة الثانية والثلاثون: نزال فردي، المواجهة الثالثة والثلاثون: نزال فردي، المواجهة الرابعة والثلاثون: نزال فرق، المواجهة الخامسة والثلاثون: نزال فرق، الحدث الرئيسي (Main Event): نزال على بطولة ROH العالمية — اكتب الفائز زي المصدر وبالماضي",
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-14T12:37:44.980Z"
+  "at": "2026-12-14T13:12:09.936Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-pays-tribute-to-jermaine-haley-bronson-reed-to-open-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-14T13:09:51.191Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-14-stephanie-vaquer-vs-bayley-chad-gable-appears": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T13:09:51.098Z"
+ },
+ "https://www.fightful.com/wrestling/aaron-wolf-dealing-with-significant-hip-pain-will-not-be-on-njpw-road-to-tokyo-dome-shows": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيتكلم عن Tokyo Dome (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-14T13:08:47.495Z"
+ },
+ "https://www.fightful.com/wrestling/iwgp-tag-team-championship-match-set-for-njpw-new-year-dash-2027": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T13:07:29.470Z"
+ },
+ "https://www.fightful.com/wrestling/double-title-match-new-japan-ranbo-made-official-for-njpw-wrestle-kingdom-21": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-14T13:06:03.739Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-aew-surpassing-wcw-nitro-has-got-to-be-kind-of-a-bitter-pill-to-swallow-for-eric-bischoff": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-14T12:54:22.591Z"
+ },
+ "https://www.fightful.com/wrestling/shiloh-hill-on-working-with-zilla-fatu-hes-got-super-infectious-energy": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-14T12:54:22.476Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-15-taped-12-13": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T12:53:14.213Z"
+ },
+ "https://www.fightful.com/wrestling/psycho-clown-to-face-el-carnicero-and-pagano-in-handicap-match-at-aaa-guerra-de-titanes": {
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
+  "retry": false,
+  "at": "2026-12-14T12:51:24.351Z"
+ },
+ "https://www.fightful.com/wrestling/daryl-apparyl-joins-aew-wardrobe-team": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T12:50:22.325Z"
+ },
+ "https://www.fightful.com/boxing/boxer-gets-wig-punched-off-his-head": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-14T12:48:54.218Z"
+ },
+ "https://www.fightful.com/wrestling/karen-q-charli-evans-in-action-at-roh-taping": {
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
+  "retry": false,
+  "at": "2026-12-14T12:47:55.276Z"
+ },
+ "https://www.fightful.com/wrestling/former-tna-world-tag-team-champion-crimson-returns-to-the-ring": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-14T12:43:09.214Z"
+ },
+ "https://www.fightful.com/wrestling/charlotte-flair-im-looking-at-the-john-cena-classic-like-its-a-wrestlemania": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-14T12:41:26.921Z"
  },
  "https://www.fightful.com/wrestling/bayley-becomes-number-one-contender-to-wwe-womens-world-title-on-wwe-raw": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
