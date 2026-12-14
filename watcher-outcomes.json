@@ -99,11 +99,6 @@
   "retry": false,
   "at": "2026-12-14T02:43:15.599Z"
  },
- "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-15-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T02:25:47.707Z"
- },
  "https://www.fightful.com/wrestling/charlotte-flair-lists-her-immediate-future-goals-including-main-eventing-wrestlemania-again": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
