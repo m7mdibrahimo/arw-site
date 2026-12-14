@@ -1908,20 +1908,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-08T21:21:31.562Z"
- },
- "https://www.ringsidenews.com/nikki-bella-says-todays-wrestlers-cant-touch-star-power-previous-generations": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-08T21:10:02.313Z"
- },
- "https://www.ringsidenews.com/nikki-bella-reveals-secret-backstage-agreement-paige-john-cena-chants": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-08T20:48:57.764Z"
- },
- "https://www.fightful.com/wrestling/torrie-wilson-recalls-disc-in-her-spine-completely-collapsing-and-resulting-surgery-falling-into-the-wrestling-industry": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-08T20:40:17.557Z"
  }
 }
