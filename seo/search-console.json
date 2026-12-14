@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T21:00:22.964Z",
+ "generatedAt": "2026-12-14T22:32:44.815Z",
  "site": "https://arab-wrestling.com/",
  "range": {
   "startDate": "2026-11-14",
@@ -1255,22 +1255,22 @@
   },
   {
    "date": "2026-12-14",
-   "clicks": 453,
-   "impressions": 1224,
-   "position": 4.5,
+   "clicks": 524,
+   "impressions": 1379,
+   "position": 4.4,
    "showSearch": {
-    "clicks": 57,
-    "impressions": 186,
+    "clicks": 68,
+    "impressions": 211,
     "position": 3.1
    },
    "showPages": {
-    "clicks": 3,
-    "impressions": 81,
-    "position": 2.6
+    "clicks": 5,
+    "impressions": 103,
+    "position": 2.8
    },
    "home": {
-    "clicks": 428,
-    "impressions": 1207,
+    "clicks": 494,
+    "impressions": 1360,
     "position": 4.5
    }
   }
@@ -1279,22 +1279,22 @@
   {
    "query": "عروض المصارعة الحرة",
    "page": "/",
-   "clicks": 305,
-   "impressions": 898,
+   "clicks": 306,
+   "impressions": 903,
    "position": 2
   },
   {
    "query": "عروض المصارعة",
    "page": "/",
-   "clicks": 227,
-   "impressions": 731,
+   "clicks": 229,
+   "impressions": 735,
    "position": 2.1
   },
   {
    "query": "عرض الرو الاخير",
    "page": "/",
-   "clicks": 143,
-   "impressions": 537,
+   "clicks": 144,
+   "impressions": 541,
    "position": 3.6
   },
   {
@@ -1392,7 +1392,7 @@
    "query": "عرض رو الاخير",
    "page": "/",
    "clicks": 11,
-   "impressions": 76,
+   "impressions": 77,
    "position": 4.5
   },
   {
@@ -1403,18 +1403,18 @@
    "position": 2.8
   },
   {
+   "query": "عرض الرو مترجم",
+   "page": "/",
+   "clicks": 24,
+   "impressions": 70,
+   "position": 1.8
+  },
+  {
    "query": "تحميل عرض الرو",
    "page": "/",
    "clicks": 23,
    "impressions": 68,
    "position": 2.3
-  },
-  {
-   "query": "عرض الرو مترجم",
-   "page": "/",
-   "clicks": 23,
-   "impressions": 67,
-   "position": 1.8
   },
   {
    "query": "عروض المصارعه الحره",
@@ -1466,6 +1466,13 @@
    "position": 2.2
   },
   {
+   "query": "تحميل عرض سماك داون الاخير",
+   "page": "/",
+   "clicks": 22,
+   "impressions": 48,
+   "position": 2.5
+  },
+  {
    "query": "عرض سماكداون الاخير",
    "page": "/",
    "clicks": 10,
@@ -1478,13 +1485,6 @@
    "clicks": 4,
    "impressions": 48,
    "position": 3.4
-  },
-  {
-   "query": "تحميل عرض سماك داون الاخير",
-   "page": "/",
-   "clicks": 21,
-   "impressions": 47,
-   "position": 2.5
   },
   {
    "query": "تحميل عروض المصارعة",
@@ -1522,18 +1522,18 @@
    "position": 1.8
   },
   {
+   "query": "عرض الرو مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 2,
+   "impressions": 39,
+   "position": 4.1
+  },
+  {
    "query": "عروض المصارعة aew",
    "page": "/",
    "clicks": 11,
    "impressions": 38,
    "position": 4.3
-  },
-  {
-   "query": "عرض الرو مترجم",
-   "page": "/library/wwe-raw/",
-   "clicks": 1,
-   "impressions": 38,
-   "position": 4.2
   },
   {
    "query": "عرض الرو الأخير مترجم",
@@ -1695,15 +1695,6 @@
     "nowPos": null
    },
    {
-    "key": "عرض الرو مترجم",
-    "before": 20,
-    "beforeClicks": 1,
-    "beforePos": 8.6,
-    "now": 8,
-    "nowClicks": 0,
-    "nowPos": 16.8
-   },
-   {
     "key": "عرض سماك داون الاخير مترجم كامل",
     "before": 14,
     "beforeClicks": 1,
@@ -1711,6 +1702,15 @@
     "now": 2,
     "nowClicks": 0,
     "nowPos": 7
+   },
+   {
+    "key": "عرض الرو مترجم",
+    "before": 20,
+    "beforeClicks": 1,
+    "beforePos": 8.6,
+    "now": 9,
+    "nowClicks": 0,
+    "nowPos": 17.1
    },
    {
     "key": "عرض كراون جول 2026 مترجم",
@@ -1818,7 +1818,7 @@
     "before": 130,
     "beforeClicks": 14,
     "beforePos": 7.7,
-    "now": 17,
+    "now": 18,
     "nowClicks": 0,
     "nowPos": 8.1
    },
@@ -1935,9 +1935,9 @@
     "before": 63,
     "beforeClicks": 6,
     "beforePos": 8.4,
-    "now": 28,
+    "now": 29,
     "nowClicks": 1,
-    "nowPos": 4.4
+    "nowPos": 4.6
    },
    {
     "key": "/shows/wwe-main-event-02-12-2026/",
@@ -1985,15 +1985,6 @@
     "nowPos": 10
    },
    {
-    "key": "/shows/wwe-smackdown-02-10-2026/",
-    "before": 23,
-    "beforeClicks": 1,
-    "beforePos": 20,
-    "now": 9,
-    "nowClicks": 0,
-    "nowPos": 4.4
-   },
-   {
     "key": "/shows/aew-all-out-2026/",
     "before": 13,
     "beforeClicks": 2,
@@ -2001,6 +1992,15 @@
     "now": 0,
     "nowClicks": 0,
     "nowPos": null
+   },
+   {
+    "key": "/shows/wwe-smackdown-02-10-2026/",
+    "before": 23,
+    "beforeClicks": 1,
+    "beforePos": 20,
+    "now": 10,
+    "nowClicks": 0,
+    "nowPos": 5.1
    },
    {
     "key": "/en/shows/aew-full-gear-tailgate-brawl-2026/",
@@ -2016,9 +2016,9 @@
    {
     "date": "الـ٦ أيام دي",
     "kind": "VIDEO",
-    "clicks": 32,
-    "impressions": 298,
-    "position": 4.7
+    "clicks": 33,
+    "impressions": 306,
+    "position": 4.8
    },
    {
     "date": "الـ٦ اللي قبلها",
@@ -15965,18 +15965,18 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-13T19:24:24.683Z",
+   "lastDownloaded": "2026-12-14T21:00:33.051Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "2697",
+     "submitted": "2671",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "2517",
+     "submitted": "2490",
      "indexed": "0"
     }
    ]
@@ -16026,13 +16026,13 @@
    "url": "https://arab-wrestling.com/",
    "published": 0,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ZvwZzORrrnc-fNekSfH1sQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=e7aYRa2SpAdehSVwdCR5EA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
      "robotsTxtState": "ALLOWED",
      "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-14T20:22:47Z",
+     "lastCrawlTime": "2026-12-14T21:04:44Z",
      "pageFetchState": "SUCCESSFUL",
      "googleCanonical": "https://arab-wrestling.com/",
      "userCanonical": "https://arab-wrestling.com/",
@@ -16053,16 +16053,118 @@
    }
   },
   {
+   "url": "https://arab-wrestling.com/news/%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%B1%D8%AF-%D9%81%D8%B9%D9%84-wwe-%D8%AA%D8%AC%D8%A7%D9%87-%D9%82%D8%A8%D9%84%D8%A9-%D8%B3%D9%8A-%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D9%83-%D9%88%D8%B3%D9%8A%D8%AB-%D8%B1%D9%88%D9%84%D9%8A%D9%86%D8%B2-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wrestlepalooza/",
+   "published": 1797284650770,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=xsyZMUTIG_321k1UyKfj9g&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
+   "url": "https://arab-wrestling.com/news/%D9%85%D8%A7%D8%AA-%D8%B1%D9%8A%D8%AF%D9%84-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%B1%D9%81%D8%B6%D9%87-%D9%81%D8%B1%D8%B5%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-power-slap-%D8%A8%D9%85%D8%A8%D9%84%D8%BA-10-%D8%A2%D9%84%D8%A7%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1/",
+   "published": 1797284552816,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=LQlcZd1IJNrWqosY8AknJA&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
+   "url": "https://arab-wrestling.com/news/%D9%85%D8%A7%D8%AA-%D8%B1%D9%8A%D8%AF%D9%84-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9%D9%87-%D8%B9%D9%86-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D9%85%D9%86%D8%B5%D8%A9-onlyfans/",
+   "published": 1797284155299,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=kZD9_ckQ3dKDM_E60XnZ4g&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
+   "url": "https://arab-wrestling.com/news/%D9%85%D8%A7%D8%AA-%D8%B1%D9%8A%D8%AF%D9%84-%D9%84%D8%A7-%D8%B4%D9%8A%D8%A1-%D9%8A%D8%B3%D8%B9%D8%AF%D9%86%D9%8A-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B9-aew/",
+   "published": 1797284089657,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=VT6NCNx-EPA0jR-JUJxSdQ&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
+   "url": "https://arab-wrestling.com/news/%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D9%8A%D8%AD%D8%AF%D8%AF-%D8%A3%D9%88%D8%A8%D8%A7-%D9%81%D9%8A%D9%85%D9%8A-%D9%83%D9%85%D8%B1%D8%B4%D8%AD-%D8%A3%D8%A8%D8%B1%D8%B2-%D9%84%D9%8A%D9%83%D9%88%D9%86-%D8%A7%D9%84%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%A3%D8%A8%D8%B1%D8%B2-%D9%81%D9%8A-wwe/",
+   "published": 1797284028340,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Evm5_NgoGfeTbFk6nKeNhA&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
+   "url": "https://arab-wrestling.com/news/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-wwe-%D9%8A%D8%B6%D9%8A%D9%81-%D8%B9%D8%B1%D8%B6%D8%A7-%D8%AA%D9%85%D9%87%D9%8A%D8%AF%D9%8A%D8%A7-%D9%88%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A%D8%A9-%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9/",
+   "published": 1797282576144,
+   "result": {
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=CKwnJGuSTbChii2U1U5i1A&utm_medium=link&utm_source=api",
+    "indexStatusResult": {
+     "verdict": "NEUTRAL",
+     "coverageState": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+     "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
+     "indexingState": "INDEXING_STATE_UNSPECIFIED",
+     "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED"
+    },
+    "mobileUsabilityResult": {
+     "verdict": "VERDICT_UNSPECIFIED"
+    }
+   }
+  },
+  {
    "url": "https://arab-wrestling.com/news/%D9%81%D9%8A%D9%86%D8%B3-%D8%B1%D9%88%D8%B3%D9%88-%D9%82%D8%A8%D9%84%D8%A9-%D8%B3%D9%8A-%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D9%83-%D9%88%D8%B3%D9%8A%D8%AB-%D8%B1%D9%88%D9%84%D9%8A%D9%86%D8%B2-%D8%AC%D8%B9%D9%84%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D9%85%D9%87%D8%B2%D9%84%D8%A9-%D8%AA%D8%A7%D9%85%D8%A9/",
    "published": 1797277773456,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=F2NRYfLhuHhzxok4K-cphA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=g0v02IaIVA0nMf81lwodZg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
      "robotsTxtState": "ALLOWED",
      "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-14T20:17:10Z",
+     "lastCrawlTime": "2026-12-14T21:02:44Z",
      "pageFetchState": "SUCCESSFUL",
      "googleCanonical": "https://arab-wrestling.com/news/%D9%81%D9%8A%D9%86%D8%B3-%D8%B1%D9%88%D8%B3%D9%88-%D9%82%D8%A8%D9%84%D8%A9-%D8%B3%D9%8A-%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D9%83-%D9%88%D8%B3%D9%8A%D8%AB-%D8%B1%D9%88%D9%84%D9%8A%D9%86%D8%B2-%D8%AC%D8%B9%D9%84%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D9%85%D9%87%D8%B2%D9%84%D8%A9-%D8%AA%D8%A7%D9%85%D8%A9/",
      "userCanonical": "https://arab-wrestling.com/news/%D9%81%D9%8A%D9%86%D8%B3-%D8%B1%D9%88%D8%B3%D9%88-%D9%82%D8%A8%D9%84%D8%A9-%D8%B3%D9%8A-%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D9%83-%D9%88%D8%B3%D9%8A%D8%AB-%D8%B1%D9%88%D9%84%D9%8A%D9%86%D8%B2-%D8%AC%D8%B9%D9%84%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D9%85%D9%87%D8%B2%D9%84%D8%A9-%D8%AA%D8%A7%D9%85%D8%A9/",
@@ -16090,7 +16192,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D9%8A%D9%86%D8%AF%D8%A7%D9%84-%D8%BA%D8%B1%D8%A7%D9%8A-%D8%AA%D9%84%D9%82%D9%8A-%D8%AF%D8%B9%D9%88%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9-%D8%AD%D9%84%D9%85-%D9%8A%D8%AA%D8%AD%D9%82%D9%82/",
    "published": 1797276685373,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=V46bj3kOV-KAEba6t6KXqw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=9QoX-hq-PX1nVvM-SICUaw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16124,7 +16226,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D9%8A%D8%B9%D8%AA%D8%B1%D9%81-%D8%A8%D8%A3%D9%86-%D9%83%D9%88%D8%AF%D9%8A-%D8%B1%D9%88%D8%AF%D8%B2-%D9%8A%D9%81%D8%B9%D9%84-%D8%A3%D9%85%D9%88%D8%B1%D8%A7-%D9%81%D9%8A-wwe-%D9%84%D9%85-%D9%8A%D8%B3%D8%AA%D8%B7%D8%B9-%D9%81%D8%B9%D9%84%D9%87%D8%A7-%D8%A3%D8%A8%D8%AF%D8%A7/",
    "published": 1797273770140,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=MvEuMXyJZOhgF8minCCe3w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=aXt3OwzAnnycKYwbTj5YUQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16158,7 +16260,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D9%8A%D9%83%D8%B4%D9%81-%D8%B3%D8%A8%D8%A8-%D9%82%D8%B5%D8%B1-%D8%A7%D9%84%D8%AA%D8%B5%D9%88%D9%8A%D8%AA-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%A3%D8%B9%D8%B6%D8%A7%D8%A1-club-wwe/",
    "published": 1797272893601,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=QoScPlLE44bwSeB9TXM8fQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=c4qXnAyw1hetZW1-5OzF1Q&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16192,7 +16294,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A3%D9%86%D8%AA%D9%88%D9%86%D9%8A-%D8%A8%D8%A7%D9%88%D9%8A%D9%86%D8%B2-%D9%8A%D8%B4%D9%8A%D8%B1-%D8%A5%D9%84%D9%89-%D8%A8%D9%82%D8%A7%D8%A6%D9%87-%D9%81%D9%8A-aew-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D8%A1-%D8%B9%D9%82%D8%AF%D9%87/",
    "published": 1797271610660,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=isrM5okc9GUXejqTDjxAAA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=4g6cvIJ_ZYqdHV9pkQnf7w&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16226,7 +16328,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84-%D8%A7%D9%8A%D9%87-%D9%86%D8%A7%D9%8A%D8%AA-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D8%B9%D8%B1%D8%B6%D9%87-%D9%84%D8%A5%D8%B5%D8%A7%D8%A8%D8%A9-%D9%83%D8%A7%D8%AF%D8%AA-%D8%AA%D9%83%D8%B3%D8%B1-%D9%83%D8%A7%D8%AD%D9%84%D9%87-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-raw-%D9%8A%D9%88%D9%85-7-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/",
    "published": 1797276606440,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=BMCcDkoEz567b0SFdAxqFQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=4KeWMD67bavZuu3ZX7wlxg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16260,7 +16362,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AF%D9%8A%D9%81-%D9%85%D9%8A%D9%84%D8%AA%D8%B2%D8%B1-%D9%8A%D8%AA%D9%88%D9%82%D8%B9-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A3%D9%88%D8%A8%D8%A7-%D9%81%D9%8A%D9%85%D9%8A-%D8%A5%D9%84%D9%89-wwe/",
    "published": 1797271366263,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=WV7mzPoHw7L5siKB7ceWiA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=rw2ezshJYKb4TR4dM8SWkw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16294,7 +16396,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D9%88%D8%AF%D9%8A-%D8%B1%D9%88%D8%AF%D8%B2-%D9%8A%D8%B5%D9%81-%D9%82%D8%A8%D9%84%D8%A9-%D8%B3%D9%8A-%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D9%83-%D9%88%D8%B3%D9%8A%D8%AB-%D8%B1%D9%88%D9%84%D9%8A%D9%86%D8%B2-%D8%A8%D8%A7%D9%84%D8%B1%D8%A7%D8%A6%D8%B9%D8%A9-%D9%88%D9%8A%D8%B9%D8%AA%D8%A8%D8%B1%D9%87%D8%A7-%D9%85%D9%86-%D8%A3%D9%81%D8%B6%D9%84-%D8%A7%D9%84%D9%84%D8%AD%D8%B8%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9/",
    "published": 1797270614592,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=k_lTVE3PDlxKFn08GGH6rg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=qH9Rtlg_PEfaS1j_Pz6cDg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16328,7 +16430,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D9%8A%D9%81-%D8%A7%D8%B3%D8%AA%D9%84%D9%87%D9%85-%D9%83%D9%8A%D8%B1%D8%AA-%D8%A3%D9%86%D8%BA%D9%84-%D9%81%D9%83%D8%B1%D8%A9-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9/",
    "published": 1797270263878,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Tc_NQlmDqqwOk32Sd38KYg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=weNC-lNrX626ShI90596lg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16362,7 +16464,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AC%D9%85%D8%A9-%D8%B9%D8%B1%D8%B6-wwe-nxt-%D8%AB%D9%8A%D8%A7-%D9%87%D9%8A%D9%84-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D9%85%D8%B9%D8%A7%D9%86%D8%A7%D8%AA%D9%87%D8%A7-%D9%85%D8%B9-%D9%85%D8%B1%D8%B6-%D8%A7%D9%84%D8%AB%D8%B9%D9%84%D8%A8%D8%A9/",
    "published": 1797270391739,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=AKXQ1tCW_1nNGGr9P_d9FQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=fcbq9-_31HYhcTmd0FKF6A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16399,7 +16501,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D9%8A%D8%B1%D8%B4%D8%AD-%D8%B4%D8%A7%D8%B1%D9%84%D9%88%D8%AA-%D9%81%D9%84%D9%8A%D8%B1-%D9%84%D9%84%D9%81%D9%88%D8%B2-%D8%A8%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9/",
    "published": 1797270173038,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ZZorftvqJT3OeqnFsW74Jw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=pa0sorXU_mr5Xd639SOg_A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16433,7 +16535,7 @@
    "url": "https://arab-wrestling.com/news/tko-%D9%8A%D8%B9%D9%82%D8%AF-%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D8%A7-%D8%B5%D8%AD%D9%81%D9%8A%D8%A7-%D9%84%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D8%AE%D8%B7%D8%B7-wwe-%D9%81%D9%8A-%D8%A3%D9%88%D8%B1%D9%84%D8%A7%D9%86%D8%AF%D9%88-%D8%A8%D8%AE%D8%B5%D9%88%D8%B5-wrestlemania-%D9%88%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1/",
    "published": 1797269707550,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=OfZqlBYVcKOWOAqkoBjEWg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=s7Ux0MworcwyYXrr_qckVw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16467,7 +16569,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84-%D8%A7%D9%8A%D9%87-%D9%86%D8%A7%D9%8A%D8%AA-%D9%8A%D8%B9%D9%84%D9%82-%D8%B9%D9%84%D9%89-%D8%B1%D8%AD%D9%8A%D9%84-%D8%A8%D8%B1%D9%88%D9%86%D8%B3%D9%88%D9%86-%D8%B1%D9%8A%D8%AF-%D9%84%D8%A7-%D8%AA%D9%88%D8%AC%D8%AF-%D9%83%D9%84%D9%85%D8%A7%D8%AA-%D8%AA%D9%83%D9%81%D9%8A-%D9%84%D9%84%D8%AA%D8%B9%D8%A8%D9%8A%D8%B1-%D8%B9%D9%86-%D8%AD%D8%AC%D9%85-%D8%A7%D9%84%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D9%86%D8%B4%D8%B9%D8%B1-%D8%A8%D9%87%D8%A7-%D8%AC%D9%85%D9%8A%D8%B9%D8%A7/",
    "published": 1797269345043,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=cn_h9XiHskPFas8CQUJHKA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=RxsljTLQlalF1MqsKblOhw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16501,7 +16603,7 @@
    "url": "https://arab-wrestling.com/news/wwe-%D8%AA%D8%B9%D9%84%D9%86-%D8%B9%D9%86-26-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D9%84%D8%AC%D9%88%D9%84%D8%A9-%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D9%84-%D8%B1%D9%8A-%D9%85%D9%8A%D8%B3%D8%AA%D9%8A%D8%B1%D9%8A%D9%88-619-forever/",
    "published": 1797266517081,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=rSdgZLzKaSChFwvw7-RGMQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=pa3neqH9xOdbfFHDZgTZzA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16535,7 +16637,7 @@
    "url": "https://arab-wrestling.com/news/%D9%81%D8%B1%D9%8A%D9%82-%D8%B0%D8%A7-%D9%8A%D8%A7%D9%86%D8%BA-%D8%A8%D8%A7%D9%83%D8%B3-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%B9%D8%B1%D8%B6-aew-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D9%85-%D9%81%D9%8A-%D9%85%D9%84%D8%B9%D8%A8-sofi-stadium/",
    "published": 1797268929378,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=qK8cwMc1jV2_M8wY6UTIqQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=8uY8H2RTJNLdq1aU_WKcig&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16569,7 +16671,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84%D8%AE%D8%B7%D8%B7-%D8%A7%D9%84%D8%A3%D8%B5%D9%84%D9%8A%D8%A9-%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-wwe-%D9%84%D9%84%D8%AA%D8%B9%D8%A7%D9%82%D8%AF-%D9%85%D8%B9-%D8%AC%D8%A7%D9%83%D9%88%D8%A8-%D9%81%D8%A7%D8%AA%D9%88-%D9%82%D8%A8%D9%84-%D8%B8%D9%87%D9%88%D8%B1%D9%87-%D8%A7%D9%84%D8%A3%D9%88%D9%84/",
    "published": 1797262778452,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=cWvxtHZWFB_pw-eNr9JHZQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=MHwESjSqr8Y04VQ2h8m_sA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16603,7 +16705,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D8%AD%D8%AF%D9%8A%D8%AF-%D8%A3%D9%88%D9%84-%D9%86%D8%B2%D8%A7%D9%84-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-raw-%D9%8A%D9%88%D9%85-21-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%85%D8%B9-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%B6-%D9%81%D9%8A-%D8%AA%D9%88%D9%82%D9%8A%D8%AA-%D8%AE%D8%A7%D8%B5/",
    "published": 1797261525381,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=_owpyXbG44wKqOMiGQf69g&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=WMU424eKjrRiby39FfSMzA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16637,7 +16739,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A8%D9%8A%D9%83%D9%8A-%D9%84%D9%8A%D9%86%D8%B4-%D8%AA%D9%88%D8%A7%D8%AC%D9%87-%D8%B1%D9%88%D9%83%D8%B3%D8%A7%D9%86-%D8%A8%D9%8A%D8%B1%D9%8A%D8%B2-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-raw-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D9%85/",
    "published": 1797271551980,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=IggS67rVF8k4b-UKVJ_DJw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=K-lSIrD1jOZCRq41WjaEOw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16671,7 +16773,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B9%D8%B1%D8%B6-wwe-raw-%D9%81%D9%8A-%D8%A8%D9%8A%D8%B1%D8%AB-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D9%85%D9%88%D8%B1-%D9%83%D8%B1%D9%87%D9%86%D8%A7%D9%87%D8%A7-%D9%88%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A3%D9%85%D9%88%D8%B1-%D8%A3%D8%AD%D8%A8%D8%A8%D9%86%D8%A7%D9%87%D8%A7/",
    "published": 1797266116971,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=go0Z3oMgm-L8weuGWLMl5Q&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=CrMh0JgDXyIg8F5FbatIDA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16705,7 +16807,7 @@
    "url": "https://arab-wrestling.com/news/%D9%84%D9%8A%D9%84-%D9%8A%D8%A7%D8%AA%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%A3%D9%86%D9%87-%D9%84%D9%85-%D9%8A%D8%B4%D8%A7%D9%87%D8%AF-aew-%D8%A3%D8%A8%D8%AF%D8%A7/",
    "published": 1797260396109,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Bvoi1r66GghtMhR3Hn-dDg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ZCLF9zDZuImPWwasZ8f1KA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16739,7 +16841,7 @@
    "url": "https://arab-wrestling.com/news/%D9%84%D9%82%D8%B7%D8%A7%D8%AA-%D9%85%D9%86-%D9%83%D9%88%D8%A7%D9%84%D9%8A%D8%B3-%D8%B9%D8%B1%D8%B6-wwe-raw-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9-%D8%AA%D8%B8%D9%87%D8%B1-%D9%85%D8%A7-%D8%AD%D8%AF%D8%AB-%D9%85%D8%B9-%D8%B1%D9%8A-%D9%85%D9%8A%D8%B3%D8%AA%D9%8A%D8%B1%D9%8A%D9%88-%D8%A8%D8%B9%D8%AF-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D8%AB/",
    "published": 1797258693716,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=jmH790VEHuQFFK59RYi5Zw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=qaqI4hhGQ836niga3svqJA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16773,7 +16875,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D9%8A%D9%81%D9%86-%D9%86%D8%A7%D8%B4-%D9%8A%D9%86%D9%81%D9%8A-%D8%A3%D9%86-%D8%AA%D9%83%D9%88%D9%86-%D9%83%D8%B1%D8%A7%D9%87%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-%D9%84%D8%AC%D8%A7%D9%8A%D8%AF-%D9%83%D8%A7%D8%B1%D8%BA%D9%8A%D9%84-%D9%81%D9%8A-wwe-%D9%86%D8%A7%D8%A8%D8%B9%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%86%D8%B5%D8%B1%D9%8A%D8%A9/",
    "published": 1797257484587,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=BpfQiWeEWj4lwiLRrCW7Yg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=2lz-56cMYkCjV1Q38W7jwg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16807,7 +16909,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D8%B4%D8%A7%D8%AF-%D8%BA%D9%8A%D8%A8%D9%84-%D9%8A%D9%81%D9%83%D8%B1-%D9%81%D9%8A-%D8%AA%D8%B1%D9%83-%D8%A3%D9%86%D9%81%D9%87-%D8%A7%D9%84%D9%85%D9%83%D8%B3%D9%88%D8%B1-%D8%AF%D9%88%D9%86-%D8%B9%D9%84%D8%A7%D8%AC/",
    "published": 1797257672146,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=SeN2EmgDgcma6ets0dQGvw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=yUfNpUbSB0Y6rg_XKKb-iA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16841,7 +16943,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D9%8A%D9%81%D9%86-%D9%86%D8%A7%D8%B4-%D9%8A%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D8%AC%D8%B1%D9%8A%D8%A6%D8%A9-%D9%84%D8%AA%D9%88%D8%B6%D9%8A%D8%AD-%D8%A3%D9%83%D8%A8%D8%B1-%D9%85%D8%B4%D8%A7%D9%83%D9%84%D9%87-%D9%85%D8%B9-aew/",
    "published": 1797256903476,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=J8ihxTQYj10THgHccZp6wQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=5oXlf_H6GIGg-WgC-bRVNQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16875,7 +16977,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D8%B1%D9%8A%D8%A8%D9%84-%D8%A5%D8%AA%D8%B4-%D9%8A%D8%A4%D9%83%D8%AF-%D8%A3%D9%86%D9%87-%D9%83%D8%A7%D9%86-%D9%85%D8%B1%D8%B4%D8%AD%D8%A7-%D9%84%D9%84%D9%81%D9%88%D8%B2-%D8%A8%D8%A8%D8%B7%D9%88%D9%84%D8%A9-wwe-king-of-the-ring-%D9%84%D8%B9%D8%A7%D9%85-1996-%D9%88%D9%8A%D8%B9%D8%AA%D8%B1%D9%81-%D8%A8%D8%A3%D9%86%D9%87-%D9%84%D9%85-%D9%8A%D9%83%D9%86-%D8%AC%D8%A7%D9%87%D8%B2%D8%A7/",
    "published": 1797255877902,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Rix_bduevjH_m8H6G95g7w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=9X1y4uAlena2H3Lf5RKBbw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16909,7 +17011,7 @@
    "url": "https://arab-wrestling.com/news/%D9%81%D8%B1%D9%8A%D9%82-%D8%B0%D8%A7-%D8%A8%D9%84%D9%88%D8%AF%D9%84%D8%A7%D9%8A%D9%86-%D9%8A%D8%B9%D9%88%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A-%D9%84%D8%B9%D8%B1%D8%B6-wwe-raw-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9/",
    "published": 1797254925723,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=tLVksSnhZ7CiK2DCI5P1WA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=upqFsnTLtfLL-eUz3MOhsw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16943,7 +17045,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%85-%D8%AC%D9%8A%D9%87-%D8%A7%D9%81-%D9%8A%D9%86%D8%B3%D8%A8-%D8%A7%D9%84%D9%81%D8%B6%D9%84-%D9%81%D9%8A-%D9%86%D8%AC%D8%A7%D8%AD%D9%87-%D9%85%D8%B9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-aew-%D8%A5%D9%84%D9%89-%D9%83%D9%88%D8%AF%D9%8A-%D8%B1%D9%88%D8%AF%D8%B2/",
    "published": 1797255761212,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=SJZS-joh_1GxcQTwZ0_b5w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=G8n-c8bXlK9i0H3s46BoMw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -16977,7 +17079,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A5%D9%8A%D8%AB%D8%A7%D9%86-%D8%A8%D8%A7%D9%8A%D8%AC-%D9%8A%D9%87%D8%A7%D8%AC%D9%85-%D8%A3%D9%86%D9%81-%D8%AA%D8%B4%D8%A7%D8%AF-%D8%BA%D9%8A%D8%A8%D9%84-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%A8-%D8%A8%D8%A8%D8%B1%D8%BA%D9%8A-%D8%B2%D8%A7%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%AD%D9%84%D8%A8%D8%A9-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-raw/",
    "published": 1797252366114,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=FNHB-uwT_x53AtmGAJwl4A&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=eLxcM3BQ7hTtI6Ttxmedzw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17011,7 +17113,7 @@
    "url": "https://arab-wrestling.com/news/%D9%84%D9%88%D9%84%D8%A7-%D9%81%D8%A7%D9%8A%D8%B3-%D8%AA%D8%B9%D9%88%D8%AF-%D8%A5%D9%84%D9%89-%D8%B9%D8%B1%D8%B6-wwe-raw-%D8%A8%D8%B9%D8%AF-%D8%BA%D9%8A%D8%A7%D8%A8-%D8%AB%D9%85%D8%A7%D9%86%D9%8A%D8%A9-%D8%A3%D8%B3%D8%A7%D8%A8%D9%8A%D8%B9-%D8%AA%D9%82%D8%B1%D9%8A%D8%A8%D8%A7-%D8%AE%D9%84%D8%A7%D9%84-%D8%A7%D9%84%D9%81%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D9%8A%D8%A9/",
    "published": 1797252298306,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=sidDPVI3lT8mEtwiMjIXMw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=XFKlRGsuN6pKEnUnUc55SQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17045,7 +17147,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84-%D8%A7%D9%8A%D9%87-%D9%86%D8%A7%D9%8A%D8%AA-%D9%8A%D9%88%D8%B6%D8%AD-%D8%A5%D9%84%D9%89-%D8%A3%D9%8A-%D9%85%D8%AF%D9%89-%D9%82%D8%AF-%D9%8A%D8%B0%D9%87%D8%A8-%D9%84%D8%A5%D8%B1%D8%B6%D8%A7%D8%A1-%D8%AC%D9%85%D8%A7%D9%87%D9%8A%D8%B1-wwe-%D8%A8%D8%B9%D8%AF-%D9%82%D8%A8%D9%84%D8%A9-%D8%B3%D9%8A-%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D9%83-%D9%88%D8%B3%D9%8A%D8%AB-%D8%B1%D9%88%D9%84%D9%8A%D9%86%D8%B2/",
    "published": 1797251820334,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=E6Tjqv9YaY8n1JW7dXUXrQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=pRWwOgdmNy84ICWovMF5lA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17079,7 +17181,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A8%D8%A7%D9%8A%D9%84%D9%8A-%D8%AA%D9%87%D8%B2%D9%85-%D8%B3%D8%AA%D9%8A%D9%81%D8%A7%D9%86%D9%8A-%D9%81%D8%A7%D9%83%D9%8A%D8%B1-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-raw-%D9%88%D8%AA%D8%AA%D8%A3%D9%87%D9%84-%D9%84%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%AA%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA/",
    "published": 1797251181939,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=SZXxx15V0LASQT6Zwpk__w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=iNr1YUnEgi4tAt97HxJy6w&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17113,7 +17215,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B9%D8%B1%D8%B6-roh-tv-13-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/",
    "published": 1797272433803,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=KhHGqqM4R4dhATsBHVk8bA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=IOTDlvPyObZLLSJFfgvDAQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17147,7 +17249,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84-%D8%A7%D9%8A%D9%87-%D9%86%D8%A7%D9%8A%D8%AA-%D9%8A%D8%B5%D9%81-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D8%A8%D8%A3%D9%86%D9%87%D8%A7-%D8%A7%D9%84%D8%B9%D9%84%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D8%A5%D8%B3%D8%A7%D8%A1%D8%A9-%D9%81%D9%8A-%D8%AD%D9%8A%D8%A7%D8%AA%D9%87/",
    "published": 1797251755533,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=J_ECHDrJFDyba5RWDxHBRQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=vnE7qDcH4S2ldUMUUI-Tqw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17181,7 +17283,7 @@
    "url": "https://arab-wrestling.com/news/%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D9%88%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-wwe-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9-%D8%A7%D9%84%D9%84%D9%8A%D9%84%D8%A9/",
    "published": 1797251094712,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=3bPmjxnRiY_BpR4-lk0fog&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=F2Ql4Z7oC6ZnH5rmKS6NIQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17215,7 +17317,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%B9%D9%86-%D9%87%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%B1%D8%A3%D8%A9-%D8%A7%D9%84%D8%AA%D9%8A-%D8%A7%D9%84%D8%AA%D9%82%D8%B7%D8%AA-%D8%B5%D9%88%D8%B1%D8%A9-%D8%B3%D9%8A%D9%84%D9%81%D9%8A-%D9%85%D8%B9-%D8%A3%D9%86%D8%AF%D8%B1%D8%A7%D8%AF%D9%8A-%D9%88%D9%85%D8%A7%D9%8A%D9%83-%D8%A8%D9%8A%D9%84%D9%8A-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-collision-%D9%8A%D9%88%D9%85-12-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1/",
    "published": 1797249092375,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=k61JNYxSQgEclbI5RwFCzA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=0iglMJOMVcH2xyrPc_oViQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17249,7 +17351,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-wwe-raw-14-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%B3%D9%8A%D8%AB-%D8%B1%D9%88%D9%84%D9%8A%D9%86%D8%B2-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-946-%D9%88%D8%A8%D8%A7%D9%8A%D9%84%D9%8A-%D8%AA%D9%86%D8%AA%D8%B2%D8%B9-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A9/",
    "published": 1797252734138,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=JtCWL6GQ1DsbHnRScPPkJQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=458-V5oUMy46jlR2dXBRqg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17283,7 +17385,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-cmll-domingo-familiar-13-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%81%D9%88%D8%B2-%D8%AA%D9%85%D8%A8%D9%84%D8%A7%D8%B1%D9%8A%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A/",
    "published": 1797249914896,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=kBj7zCe0y8vK0JTkE9Cc7A&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=rREa2Y_4FEnoY3SMgRJqFw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17317,7 +17419,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D8%B2%D9%88%D9%85-%D8%AA%D8%A4%D9%83%D8%AF-%D8%B9%D8%AF%D9%85-%D8%B1%D8%BA%D8%A8%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%82%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A8%D8%B4%D9%83%D9%84-%D8%AF%D8%A7%D8%A6%D9%85-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9/",
    "published": 1797236991740,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=eUB9WSnzlE5tu0BMSE_SIg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=RIMk16kPQxQCsWHamZ9x8Q&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17351,7 +17453,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D8%B2%D9%88%D9%85-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D8%B1%D8%B3%D9%8A%D8%AF%D8%B3-%D9%85%D9%88%D9%86%D9%8A-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-aew-collision/",
    "published": 1797252917991,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=J2MvX3bFfAxQQDa5ImGCtQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=t2oSzYCZioA2te17Zax-wQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17385,7 +17487,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D9%8A%D9%84%D9%88-%D9%87%D9%8A%D9%84-%D9%8A%D9%88%D8%B6%D8%AD-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D9%82%D8%B1%D8%A7%D8%B1%D9%87-%D8%A8%D8%AA%D8%B1%D9%83-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B3%D9%84%D8%A7-%D9%88%D8%A7%D9%84%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D8%A5%D9%84%D9%89-wwe/",
    "published": 1797247051942,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=M6TVL1Qk7iUBVWw3VZIBZA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=oo3cyRp8Sy-40ucsbK-39A&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17419,7 +17521,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D9%8A%D9%84%D9%88-%D9%87%D9%8A%D9%84-%D9%8A%D8%B4%D9%8A%D8%AF-%D8%A8%D8%B2%D9%85%D9%8A%D9%84%D9%87-%D8%B2%D9%8A%D9%84%D8%A7-%D9%81%D8%A7%D8%AA%D9%88-%D8%A5%D9%86%D9%87-%D9%8A%D9%85%D8%AA%D9%84%D9%83-%D8%B7%D8%A7%D9%82%D8%A9-%D9%85%D8%B9%D8%AF%D9%8A%D8%A9-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9/",
    "published": 1797269926296,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=0-G1wUC1HY-0OWX0KMka-Q&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=txKGfTIIqjZOx3NIYyNDNQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17453,7 +17555,7 @@
    "url": "https://arab-wrestling.com/news/%D9%83%D8%B1%D9%88%D8%B2-%D9%85%D9%88%D9%86%D8%AA%D8%A7%D9%86%D8%A7-%D9%8A%D8%B9%D9%84%D9%82-%D8%A8%D8%B9%D8%AF-%D9%81%D9%88%D8%B2%D9%87-%D8%B9%D9%84%D9%89-%D8%B3%D9%8A-%D8%A7%D9%85-%D8%A8%D8%A7%D9%86%D9%83-%D9%88%D8%B3%D9%8A%D8%AB-%D8%B1%D9%88%D9%84%D9%8A%D9%86%D8%B2-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-wrestlepalooza/",
    "published": 1797236701281,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=R_CDa2NykFxAEA4F_9duvw&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=m5kFuNbWM_nq7k6NMCsCnQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17487,7 +17589,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B3%D8%AA%D9%8A%D9%81%D8%A7%D9%86%D9%8A-%D9%81%D8%A7%D9%83%D9%8A%D8%B1-%D8%A3%D8%AA%D9%85%D9%86%D9%89-%D8%AE%D9%88%D8%B6-%D9%86%D8%B2%D8%A7%D9%84-%D8%B6%D8%AF-%D8%B1%D9%8A%D8%A7-%D8%B1%D9%8A%D8%A8%D9%84%D9%8A-%D9%81%D9%8A-%D8%AA%D8%B4%D9%8A%D9%84%D9%8A-%D9%88%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D9%88%D8%A3%D9%86%D8%A7-%D9%81%D9%8A-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D9%85%D8%A7%D9%85%D9%8A/",
    "published": 1797246946345,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=3Ti6VxtEetkxaMrlT8oy4A&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=_r5PelATpnj3tYUjnOnVGQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17521,7 +17623,7 @@
    "url": "https://arab-wrestling.com/news/%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D8%AF%D8%A7%D8%B1%D9%8A%D9%84-%D8%A3%D8%A8%D8%A7%D8%B1%D9%8A%D9%88-%D8%A5%D9%84%D9%89-%D9%81%D8%B1%D9%8A%D9%82-%D8%A3%D8%B2%D9%8A%D8%A7%D8%A1-aew/",
    "published": 1797255270638,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Ti3RlpT_U-e0j0aGq7fa-A&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=5CY3ofEgQ9LC9-a2u2Pxug&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17555,7 +17657,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-%D9%84%D9%8A%D9%85%D8%AA%D9%84%D8%B3-wrestling-recipe-for-hate-11-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%BA%D8%A7%D8%A8%D9%8A-%D9%81%D9%88%D8%B1%D8%B2%D8%A7-%D8%AA%D8%AF%D8%A7%D9%81%D8%B9-%D8%B9%D9%86-%D9%84%D9%82%D8%A8%D9%87%D8%A7/",
    "published": 1797249459735,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=E-wRcbjNb7AT9dRxtd3vnQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=1P6EQXfiqtNnGREiQi8isQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17589,7 +17691,7 @@
    "url": "https://arab-wrestling.com/news/%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9-%D8%B9%D8%B1%D8%B6-wwe-raw-%D9%88%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D8%AB-%D9%88%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9-%D9%88%D9%85%D9%83%D8%A7%D9%86-%D8%A5%D9%82%D8%A7%D9%85%D8%AA%D9%87/",
    "published": 1797236156884,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=hjUWmLkxG4J5G7eloKAMxQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=eSVv53KHK5vxReDn2v99bw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17623,7 +17725,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B3%D8%A8%D9%8A%D8%AF%D8%A8%D9%88%D9%84-%D9%85%D8%A7%D9%8A%D9%83-%D8%A8%D9%8A%D9%84%D9%8A-%D9%8A%D9%86%D8%AA%D9%82%D8%AF-%D8%A7%D9%85-%D8%AC%D9%8A%D9%87-%D8%A7%D9%81-%D9%84%D8%B9%D8%AF%D9%85-%D8%AD%D9%85%D9%84%D9%87-%D9%84%D9%82%D8%A8-aew/",
    "published": 1797199928023,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=JQcpenYksrIGAtcsBu3YTg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=wWLDunxkLsrcnCMRzWzzUw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17657,7 +17759,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B1%D8%AF-%D8%AC%D9%8A-%D8%AA%D9%8A-%D8%AC%D9%8A-%D8%B9%D9%84%D9%89-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D9%84-%D8%A5%D9%8A%D8%B2%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%88-%D8%A8%D9%82%D8%B5%D8%A9-%D8%B1%D9%81%D8%B6%D9%87-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D9%82%D8%A9-%D9%81%D9%8A-wwe/",
    "published": 1797199015097,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=I03ExnDFdo__2mF0o8NyZQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=sec8HLmupElV9J8hlfytcg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17691,7 +17793,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AC%D9%8A%D9%81%D9%88%D9%86-%D8%A5%D9%8A%D9%81%D8%A7%D9%86%D8%B2-%D9%8A%D8%B7%D9%85%D8%AD-%D9%84%D9%8A%D9%83%D9%88%D9%86-%D8%A3%D8%B5%D8%BA%D8%B1-%D9%85%D8%B5%D8%A7%D8%B1%D8%B9-%D9%8A%D9%86%D8%B6%D9%85-%D8%A5%D9%84%D9%89-%D9%82%D8%A7%D8%B9%D8%A9-%D9%85%D8%B4%D8%A7%D9%87%D9%8A%D8%B1-wwe/",
    "published": 1797198080340,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=ocTKyhifpaQrSqojM4mrQA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=UVZRit-KYuMD94JHc31xjA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17725,7 +17827,7 @@
    "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-pro-wrestling-eve-158-a-night-on-the-naughty-list-11-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026/",
    "published": 1797239021310,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=kI6u1T6yLTKHy4Sz55t69w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=nRuzWLqQjwVaSqY5fRvTtw&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17759,7 +17861,7 @@
    "url": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D8%B1%D9%84%D9%88%D8%AA-%D9%81%D9%84%D9%8A%D8%B1-%D9%84%D9%85-%D8%A3%D9%83%D9%86-%D8%A3%D8%B7%D9%85%D8%AD-%D9%84%D9%85%D8%AD%D8%A7%D9%83%D8%A7%D8%A9-%D8%A3%D8%AD%D8%AF-%D9%87%D8%AF%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF-%D9%83%D8%A7%D9%86-%D8%A3%D9%86-%D8%A3%D9%83%D9%88%D9%86-%D8%A7%D9%84%D8%A3%D9%81%D8%B6%D9%84/",
    "published": 1797246320119,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=bM13nLjGsW2Vmdqb6izGSg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=B58AaFIG9fzQaDS6QJBbrQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17793,7 +17895,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1%D8%A7%D8%AA-%D9%83%D8%A8%D8%B1%D9%89-%D9%8A%D8%AC%D8%B1%D9%8A%D9%87%D8%A7-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-wwe-%D8%B9%D9%84%D9%89-%D8%B9%D8%B1%D8%B6-wwe-main-event-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84-%D8%A5%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-rumble/",
    "published": 1797195152209,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=cJvWVnuKwfoVqUMxk_U2gA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=Uldn4voJ0A3SOo7__c2Kvg&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17827,7 +17929,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AC%D9%8A-%D8%A8%D9%8A-%D8%A5%D9%84-%D9%8A%D8%AD%D9%84%D9%84-%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D9%86%D8%AC%D8%A7%D8%AD-%D9%85%D8%A7%D9%8A%D9%83%D9%84-%D9%83%D9%88%D9%84-%D9%81%D9%8A-wwe/",
    "published": 1797192652568,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=fp3iZ8SgY2SDhiKvo4exYg&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=a-kteGYZxY1KOQdHFYZmUA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17861,7 +17963,7 @@
    "url": "https://arab-wrestling.com/news/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AD%D9%88%D9%84-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D8%B1%D8%B6-wwe-main-event/",
    "published": 1797193598615,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=pnnfrKJDpHtwUuNMriwlWQ&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=QsyHPPYpWTq8Ty_q4N1tWQ&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
@@ -17871,210 +17973,6 @@
      "pageFetchState": "SUCCESSFUL",
      "googleCanonical": "https://arab-wrestling.com/news/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AD%D9%88%D9%84-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D8%B1%D8%B6-wwe-main-event/",
      "userCanonical": "https://arab-wrestling.com/news/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%AD%D9%88%D9%84-%D8%AA%D8%AC%D8%AF%D9%8A%D8%AF-%D8%B9%D8%B1%D8%B6-wwe-main-event/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D9%85%D8%B1%D8%B3%D9%8A%D8%AF%D8%B3-%D9%85%D9%88%D9%86%D9%8A-%D8%AA%D8%B3%D8%AE%D8%B1-%D9%85%D9%86-%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D9%84-%D8%A5%D9%8A%D8%B2%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%88-%D9%84%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D9%88%D8%AA%D9%88%D8%AC%D9%87-%D8%B7%D8%B9%D9%86%D8%A9-%D9%84%D8%A8%D8%A7%D9%8A%D9%84%D9%8A/",
-   "published": 1797191028748,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=bqF9lWj1ckRV-Hq3WHCUQw&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-13T20:19:24Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D9%85%D8%B1%D8%B3%D9%8A%D8%AF%D8%B3-%D9%85%D9%88%D9%86%D9%8A-%D8%AA%D8%B3%D8%AE%D8%B1-%D9%85%D9%86-%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D9%84-%D8%A5%D9%8A%D8%B2%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%88-%D9%84%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D9%88%D8%AA%D9%88%D8%AC%D9%87-%D8%B7%D8%B9%D9%86%D8%A9-%D9%84%D8%A8%D8%A7%D9%8A%D9%84%D9%8A/",
-     "userCanonical": "https://arab-wrestling.com/news/%D9%85%D8%B1%D8%B3%D9%8A%D8%AF%D8%B3-%D9%85%D9%88%D9%86%D9%8A-%D8%AA%D8%B3%D8%AE%D8%B1-%D9%85%D9%86-%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D9%84-%D8%A5%D9%8A%D8%B2%D9%8A-%D9%85%D9%88%D8%B1%D9%8A%D9%86%D9%88-%D9%84%D9%84%D9%85%D8%B5%D8%A7%D8%B1%D8%B9%D8%A9-%D9%88%D8%AA%D9%88%D8%AC%D9%87-%D8%B7%D8%B9%D9%86%D8%A9-%D9%84%D8%A8%D8%A7%D9%8A%D9%84%D9%8A/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D9%85%D8%A7%D8%AA-%D9%88%D8%AC%D9%8A%D9%81-%D9%87%D8%A7%D8%B1%D8%AF%D9%8A-%D9%8A%D8%AA%D8%B0%D9%83%D8%B1%D9%88%D9%86-%D8%A3%D9%81%D8%B6%D9%84-%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA%D9%87%D9%85-%D9%85%D8%B9-%D8%B0%D8%A7-%D8%B1%D9%88%D9%83-%D9%81%D9%8A-wwe/",
-   "published": 1797237473789,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=6T2rQ69qeIckL4wD4tOVRw&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-14T09:02:03Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D9%85%D8%A7%D8%AA-%D9%88%D8%AC%D9%8A%D9%81-%D9%87%D8%A7%D8%B1%D8%AF%D9%8A-%D9%8A%D8%AA%D8%B0%D9%83%D8%B1%D9%88%D9%86-%D8%A3%D9%81%D8%B6%D9%84-%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA%D9%87%D9%85-%D9%85%D8%B9-%D8%B0%D8%A7-%D8%B1%D9%88%D9%83-%D9%81%D9%8A-wwe/",
-     "userCanonical": "https://arab-wrestling.com/news/%D9%85%D8%A7%D8%AA-%D9%88%D8%AC%D9%8A%D9%81-%D9%87%D8%A7%D8%B1%D8%AF%D9%8A-%D9%8A%D8%AA%D8%B0%D9%83%D8%B1%D9%88%D9%86-%D8%A3%D9%81%D8%B6%D9%84-%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA%D9%87%D9%85-%D9%85%D8%B9-%D8%B0%D8%A7-%D8%B1%D9%88%D9%83-%D9%81%D9%8A-wwe/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D9%8A%D9%84%D9%88-%D9%87%D9%8A%D9%84-%D9%8A%D8%AA%D8%B0%D9%83%D8%B1-%D8%AE%D9%88%D9%81%D9%87-%D9%85%D9%86-%D8%B0%D8%A7-%D8%A3%D9%86%D8%AF%D8%B1%D8%AA%D9%8A%D9%83%D8%B1-%D9%81%D9%8A-%D8%B5%D8%BA%D8%B1%D9%87-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%85%D8%B9%D9%87-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-lfg/",
-   "published": 1797252046874,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=UgPkvdU6V1w7OBvhvQEfJQ&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-14T19:17:43Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D9%8A%D9%84%D9%88-%D9%87%D9%8A%D9%84-%D9%8A%D8%AA%D8%B0%D9%83%D8%B1-%D8%AE%D9%88%D9%81%D9%87-%D9%85%D9%86-%D8%B0%D8%A7-%D8%A3%D9%86%D8%AF%D8%B1%D8%AA%D9%8A%D9%83%D8%B1-%D9%81%D9%8A-%D8%B5%D8%BA%D8%B1%D9%87-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%85%D8%B9%D9%87-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-lfg/",
-     "userCanonical": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D9%8A%D9%84%D9%88-%D9%87%D9%8A%D9%84-%D9%8A%D8%AA%D8%B0%D9%83%D8%B1-%D8%AE%D9%88%D9%81%D9%87-%D9%85%D9%86-%D8%B0%D8%A7-%D8%A3%D9%86%D8%AF%D8%B1%D8%AA%D9%8A%D9%83%D8%B1-%D9%81%D9%8A-%D8%B5%D8%BA%D8%B1%D9%87-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%85%D8%B9%D9%87-%D9%81%D9%8A-%D8%B9%D8%B1%D8%B6-wwe-lfg/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-wrestling-open-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%83%D8%A7%D9%8A%D9%84%D9%8A-%D8%A3%D9%84%D9%8A%D9%83%D8%B3%D8%A7-%D8%AA%D8%AF%D8%A7%D9%81%D8%B9-%D8%B9%D9%86-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D8%A2%D9%84%D9%8A-%D9%83%D8%A7%D8%AA%D8%B4/",
-   "published": 1797235550515,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=m5ZuP37r_XSTsA5AQD5MoQ&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-14T09:02:04Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-wrestling-open-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%83%D8%A7%D9%8A%D9%84%D9%8A-%D8%A3%D9%84%D9%8A%D9%83%D8%B3%D8%A7-%D8%AA%D8%AF%D8%A7%D9%81%D8%B9-%D8%B9%D9%86-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D8%A2%D9%84%D9%8A-%D9%83%D8%A7%D8%AA%D8%B4/",
-     "userCanonical": "https://arab-wrestling.com/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-wrestling-open-10-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%83%D8%A7%D9%8A%D9%84%D9%8A-%D8%A3%D9%84%D9%8A%D9%83%D8%B3%D8%A7-%D8%AA%D8%AF%D8%A7%D9%81%D8%B9-%D8%B9%D9%86-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%AF%D8%A7%D8%AA-%D8%A3%D9%85%D8%A7%D9%85-%D8%A2%D9%84%D9%8A-%D9%83%D8%A7%D8%AA%D8%B4/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D9%8A%D9%84%D9%88-%D9%87%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%83%D9%8A%D9%81%D9%86-%D8%A3%D9%88%D9%8A%D9%86%D8%B2-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9-%D8%AA%D8%B4%D8%A8%D9%87-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B4%D8%B9%D9%84%D8%A9/",
-   "published": 1797197028462,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=8sLg2p31JgYzXqD5jDbzYw&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-13T22:28:40Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D9%8A%D9%84%D9%88-%D9%87%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%83%D9%8A%D9%81%D9%86-%D8%A3%D9%88%D9%8A%D9%86%D8%B2-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9-%D8%AA%D8%B4%D8%A8%D9%87-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B4%D8%B9%D9%84%D8%A9/",
-     "userCanonical": "https://arab-wrestling.com/news/%D8%B4%D8%A7%D9%8A%D9%84%D9%88-%D9%87%D9%8A%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%83%D9%8A%D9%81%D9%86-%D8%A3%D9%88%D9%8A%D9%86%D8%B2-%D9%81%D9%8A-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%AC%D9%88%D9%86-%D8%B3%D9%8A%D9%86%D8%A7-%D8%A7%D9%84%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%8A%D8%A9-%D8%AA%D8%B4%D8%A8%D9%87-%D8%AA%D8%B3%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D8%B4%D8%B9%D9%84%D8%A9/",
-     "crawledAs": "MOBILE"
-    },
-    "mobileUsabilityResult": {
-     "verdict": "VERDICT_UNSPECIFIED"
-    },
-    "richResultsResult": {
-     "verdict": "PASS",
-     "detectedItems": [
-      {
-       "richResultType": "مسارات التنقل",
-       "items": [
-        {
-         "name": "عنصر بدون اسم"
-        }
-       ]
-      }
-     ]
-    }
-   }
-  },
-  {
-   "url": "https://arab-wrestling.com/news/%D8%B1%D9%8A-%D9%85%D9%8A%D8%B3%D8%AA%D9%8A%D8%B1%D9%8A%D9%88-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A7%D8%A8%D9%86%D8%AA%D9%87-%D8%A3%D9%84%D9%8A%D8%A7%D9%87-%D8%BA%D9%88%D8%AA%D9%8A%D9%8A%D8%B1%D8%B2-%D9%81%D9%8A-wwe-%D9%88%D8%B8%D9%87%D9%88%D8%B1-%D8%B4%D9%8A%D8%B1%D9%8A%D9%84%D9%8A%D9%86-%D8%BA%D9%8A%D8%B1%D9%8A%D8%B1%D9%88-%D8%A7%D9%84%D8%A3%D9%88%D9%84/",
-   "published": 1797187768700,
-   "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=e5CwuYRPQTB3koY94r8nTg&utm_medium=link&utm_source=api",
-    "indexStatusResult": {
-     "verdict": "PASS",
-     "coverageState": "تم إرسال الصفحة وتمت فهرستها",
-     "robotsTxtState": "ALLOWED",
-     "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-13T20:19:24Z",
-     "pageFetchState": "SUCCESSFUL",
-     "googleCanonical": "https://arab-wrestling.com/news/%D8%B1%D9%8A-%D9%85%D9%8A%D8%B3%D8%AA%D9%8A%D8%B1%D9%8A%D9%88-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A7%D8%A8%D9%86%D8%AA%D9%87-%D8%A3%D9%84%D9%8A%D8%A7%D9%87-%D8%BA%D9%88%D8%AA%D9%8A%D9%8A%D8%B1%D8%B2-%D9%81%D9%8A-wwe-%D9%88%D8%B8%D9%87%D9%88%D8%B1-%D8%B4%D9%8A%D8%B1%D9%8A%D9%84%D9%8A%D9%86-%D8%BA%D9%8A%D8%B1%D9%8A%D8%B1%D9%88-%D8%A7%D9%84%D8%A3%D9%88%D9%84/",
-     "userCanonical": "https://arab-wrestling.com/news/%D8%B1%D9%8A-%D9%85%D9%8A%D8%B3%D8%AA%D9%8A%D8%B1%D9%8A%D9%88-%D9%8A%D8%AA%D8%AD%D8%AF%D8%AB-%D8%B9%D9%86-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%A7%D8%A8%D9%86%D8%AA%D9%87-%D8%A3%D9%84%D9%8A%D8%A7%D9%87-%D8%BA%D9%88%D8%AA%D9%8A%D9%8A%D8%B1%D8%B2-%D9%81%D9%8A-wwe-%D9%88%D8%B8%D9%87%D9%88%D8%B1-%D8%B4%D9%8A%D8%B1%D9%8A%D9%84%D9%8A%D9%86-%D8%BA%D9%8A%D8%B1%D9%8A%D8%B1%D9%88-%D8%A7%D9%84%D8%A3%D9%88%D9%84/",
      "crawledAs": "MOBILE"
     },
     "mobileUsabilityResult": {
