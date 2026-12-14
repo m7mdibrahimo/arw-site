@@ -1893,15 +1893,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-09T01:40:27.188Z"
- },
- "https://www.fightful.com/wrestling/mybookie-betting-odds-for-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-09T00:53:11.631Z"
- },
- "https://www.fightful.com/wrestling/jinsei-shinzaki-trying-to-set-world-record-as-oldest-wrestler-to-hit-a-firebird-splash": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T00:41:35.518Z"
  }
 }
