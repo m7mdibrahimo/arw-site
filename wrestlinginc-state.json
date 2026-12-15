@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    3146873819,
     4739233679,
     5112233219,
     1560732205,
@@ -999,16 +998,9 @@
     4663230221,
     4658566761,
     4918874538,
-    5068115010
+    5068115010,
+    4842416590
   ],
-  "lastChecked": "2026-12-15T20:12:34.051Z",
-  "waiting": [
-    {
-      "title": "WWE NXT's Shiloh Hill Comments On Coming Up Short In John Cena Classic",
-      "link": "https://www.wrestlinginc.com/2347131/wwe-nxt-shiloh-hill-john-cena-classic-comments-coming-up-short/",
-      "guid": "https://www.wrestlinginc.com/2347131/wwe-nxt-shiloh-hill-john-cena-classic-comments-coming-up-short/",
-      "pubDate": "Tue, 15 Dec 2026 19:39:53 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-nxts-shiloh-hill-comments-on-coming-up-short-in-john-cena-classic/l-intro-1797363126.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-15T20:32:20.112Z",
+  "waiting": []
 }
