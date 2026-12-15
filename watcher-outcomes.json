@@ -1,4 +1,11 @@
 {
+ "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T05:23:28.309Z",
+  "tries": 5,
+  "lastTry": "2026-12-15T04:46:08.057Z"
+ },
  "https://www.fightful.com/wrestling/njpw-issues-storyline-fine-to-callum-newman": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -139,13 +146,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T04:51:40.208Z"
- },
- "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، المصدر بيتكلم عن Stephanie McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Shawn Michaels (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Cathy Kelley (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Jacy Jayne (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Vic Joseph (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-15T04:46:08.057Z",
-  "tries": 5,
-  "lastTry": "2026-12-15T04:46:08.057Z"
  },
  "https://www.fightful.com/wrestling/masato-tanaka-set-for-josh-barnetts-revolution-week-show-john-cena-classic-cold-open-more-fight-size": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
