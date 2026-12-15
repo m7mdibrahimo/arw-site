@@ -26517,7 +26517,7 @@
     "kind": "show",
     "slug": "20261211232725-wwe-smackdown-11-12-2026",
     "image": "/content/images/ztt7923gzonjdr88.jpg",
-    "renderedAt": 1797293243829
+    "renderedAt": 1797293742994
   },
   {
     "videoUrl": "/videos/reel-20261212001449-wwe-smackdown-11-12-2026-تعليق.mp4",
@@ -26529,7 +26529,7 @@
     "kind": "show",
     "slug": "20261212001449-wwe-smackdown-11-12-2026-تعليق",
     "image": "/content/images/5iqnbf2r0it0brdg.jpg",
-    "renderedAt": 1797293343801
+    "renderedAt": 1797293826707
   },
   {
     "videoUrl": "/videos/reel-20261215020128-wwe-nxt-tlc-tables-ladders-cha.mp4",
@@ -26541,6 +26541,18 @@
     "kind": "show",
     "slug": "20261215020128-wwe-nxt-tlc-tables-ladders-cha",
     "image": "/content/images/08sf6fby14rgir6k.jpg",
-    "renderedAt": 1797293443876
+    "renderedAt": 1797293909030
+  },
+  {
+    "videoUrl": "/videos/reel-20261215020533-wwe-raw-30-11-2026-تعليق-عربي.mp4",
+    "filename": "reel-20261215020533-wwe-raw-30-11-2026-تعليق-عربي.mp4",
+    "title": "عرض الرو 30.11.2026 (تعليق عربي)",
+    "secondaryTitle": "WWE RAW 30.11.2026 (تعليق عربي)",
+    "description": "عرض الرو (تعليق عربي) بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261215020533-wwe-raw-30-11-2026-تعليق-عربي",
+    "kind": "show",
+    "slug": "20261215020533-wwe-raw-30-11-2026-تعليق-عربي",
+    "image": "/content/images/928nvi7jj2p2z5rb.jpg",
+    "renderedAt": 1797293992532
   }
 ]
