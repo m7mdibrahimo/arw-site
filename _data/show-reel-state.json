@@ -6654,7 +6654,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 08.12.2026 مترجم",
-    "lastAttempt": 1797293153429,
+    "lastAttempt": 1797294042473,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -7106,6 +7106,38 @@
     "instagram_story": true,
     "title": "عرض الرو 14.12.2026 مترجم",
     "lastAttempt": 1797279265558,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261215020128-wwe-nxt-tlc-tables-ladders-chairs-2026-تعليق-عربي": {
+    "publishedAt": 1797294071057,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان اكس تي تي ال سي 12.12.2026 (تعليق عربي)",
+    "lastAttempt": 1797294085066,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261215020533-wwe-raw-30-11-2026-تعليق-عربي": {
+    "publishedAt": 1797294108189,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض الرو 30.11.2026 (تعليق عربي)",
+    "lastAttempt": 1797294118615,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
