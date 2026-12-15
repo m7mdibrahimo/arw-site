@@ -1,5 +1,15 @@
 [
   {
+    "id": 344112,
+    "link": "https://www.fightful.com/wrestling/chris-hemsworth-narrates-promo-package-for-the-wwe-x-aaa-worlds-collide-doomsday-event/",
+    "date": "2026-12-15T10:10:48",
+    "date_gmt": "2026-12-15T15:10:48",
+    "title": {
+      "rendered": "Chris Hemsworth Narrates Promo Package For The WWE x AAA Worlds Collide Doomsday Event"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15101026/Screenshot-2026-12-15-143322.png"
+  },
+  {
     "id": 344111,
     "link": "https://www.fightful.com/wrestling/john-cena-says-there-is-a-sincere-debt-of-gratitude-that-goes-to-the-in-ring-performers-and-referees-who-made-the-john-cena-classic-happen/",
     "date": "2026-12-15T09:49:58",
@@ -288,15 +298,5 @@
       "rendered": "Freelance Thunderbrawl Results (12/11)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14161430/Screenshot-2026-12-14-at-4.14.16-PM.png"
-  },
-  {
-    "id": 343986,
-    "link": "https://www.fightful.com/wrestling/marigolds-chika-goto-to-undergo-surgery-for-left-hand-fracture/",
-    "date": "2026-12-14T16:09:00",
-    "date_gmt": "2026-12-14T21:09:00",
-    "title": {
-      "rendered": "Marigold&#8217;s Chika Goto To Undergo Surgery For Left Hand Fracture"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/10/17111539/0842d423ddd4971ea3a23d42670cd4a6.jpg"
   }
 ]
