@@ -6654,7 +6654,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 08.12.2026 مترجم",
-    "lastAttempt": 1797361446135,
+    "lastAttempt": 1797362285691,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -7154,20 +7154,19 @@
     "needsReview": false
   },
   "20261215200815-wwe-raw-14-12-2026-تعليق-عربي": {
-    "publishedAt": null,
-    "facebook_reel": false,
-    "facebook_story": false,
-    "instagram_reel": false,
+    "publishedAt": 1797362312845,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض الرو 14.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797358793351,
+    "lastAttempt": 1797362372183,
     "errors": {
-      "facebook_reel": "النشر متاح للمحتوى الجديد فقط من وقت بدء التشغيل؛ المحتوى القديم أو غير المؤكد مستبعد.",
-      "facebook_story": "النشر متاح للمحتوى الجديد فقط من وقت بدء التشغيل؛ المحتوى القديم أو غير المؤكد مستبعد.",
-      "instagram_reel": "النشر متاح للمحتوى الجديد فقط من وقت بدء التشغيل؛ المحتوى القديم أو غير المؤكد مستبعد.",
-      "instagram_story": "النشر متاح للمحتوى الجديد فقط من وقت بدء التشغيل؛ المحتوى القديم أو غير المؤكد مستبعد."
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
-    "processing": [],
+    "processing": [
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
