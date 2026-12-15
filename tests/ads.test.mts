@@ -306,7 +306,13 @@ test('Google first: no pop from a close button, a 3 s gap, no ad box over the pa
   assert.match(sx, /if \(!ref \|\| ref !== location\.host\) return;/, 'never on a page reached from Google or another site');
   // the pop on a click: never on the page a visitor lands on from outside (owner 2026-12-15: «أيوه أوقفه»)
   assert.match(sx, /if \(closeLike\(t\)\) return;\n(?:\s*\/\/[^\n]*\n)*\s*if \(!fromSite\(\)\) return;\n\s*popNow\(false\);/, 'no pop on a click on the landing page');
-  assert.match(sx, /function popNow\(server, force\) \{[\s\S]{0,700}?if \(!fromSite\(\)\) return false;/, 'no pop at all on the landing page, not on a server or a download either (#1686)');
+  assert.match(sx, /function popNow\(server, force\) \{[\s\S]{0,700}?if \(!force && !fromSite\(\)\) return false;/, 'no pop on the landing page, not on a server either (#1686); a download press still opens one (#1691)');
+  // the waiting page before a download opens without a referrer: never taken for a landing page (#1691)
+  const from = (pathname: string, referrer: string) => new Function('location', 'document', sx.match(/  (function fromSite\(\) \{.*\})/)![1] + ';return fromSite();')({ pathname, host: 'arab-wrestling.com' }, { referrer });
+  assert.equal(from('/go/', ''), true);
+  assert.equal(from('/shows/x/', ''), false);
+  assert.equal(from('/shows/x/', 'https://www.google.com/'), false);
+  assert.equal(from('/shows/x/', 'https://arab-wrestling.com/'), true);
 });
 
 test('the safe extras: a pinned phone strip and a «tired of ads?» note every 5th pop (owner 2026-12-12)', async () => {
@@ -325,11 +331,13 @@ test('the safe extras: a pinned phone strip and a «tired of ads?» note every 5
 test('INCIDENTS #1686: the second network\'s over-the-page ads never load on the page a visitor lands on', () => {
   const njk = fs.readFileSync(path.join(__dirname, '../_includes/theme-init.njk'), 'utf8');
   const cond = njk.match(/<script>if\((window\.arwShowAds\(\)&&\(function\(\)\{.*?\}\)\(\))\)\{ /)![1];
-  const run = (referrer: string, ads = true) => new Function('window', 'document', 'location', 'return ' + cond)({ arwShowAds: () => ads }, { referrer }, { host: 'arab-wrestling.com' });
+  const run = (referrer: string, ads = true, pathname = '/shows/x/') => new Function('window', 'document', 'location', 'return ' + cond)({ arwShowAds: () => ads }, { referrer }, { host: 'arab-wrestling.com', pathname });
   assert.equal(run('https://www.google.com/'), false);
   assert.equal(run(''), false);
   assert.equal(run('https://arab-wrestling.com/shows/'), true);
   assert.equal(run('https://arab-wrestling.com/shows/', false), false, 'never for the membership');
+  assert.equal(run('', true, '/go/'), true, 'the waiting page before a download (#1691)');
+  assert.equal(run('', false, '/go/'), false);
 });
 
 test('INCIDENTS #1690: the page a visitor lands on has three banners at most, none above the content, no strip, no side rails', () => {

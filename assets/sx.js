@@ -213,10 +213,10 @@
   function popNow(server, force) {
     var P = C.pop;
     if (!window.arwShowAds()) return false; // the membership began during this visit: no more pops, from this moment
-    // none at all on the page a visitor lands on from Google or any other site — not on a server, play or download
-    // either (owner 2026-12-16, after the show pages fell out of Google: «شيل اي حاجة تخليني مش متصدر», «ايا كانت
+    // none at all on the page a visitor lands on from Google or any other site — not on a server or play either; only a
+    // press of a download («force», window.arwPop) still opens one: that visitor is staying (#1691) (owner 2026-12-16, after the show pages fell out of Google: «شيل اي حاجة تخليني مش متصدر», «ايا كانت
     // الخساير»; INCIDENTS #1686). From the visit's second page on, as before.
-    if (!fromSite()) return false;
+    if (!force && !fromSite()) return false;
     var U = (P && P.urls && P.urls.length ? P.urls : [P && P.url]).filter(function (u) { return /^https:\/\//.test(u || ''); });
     if (!U.length) return false;
     var now = Date.now(), every = Math.max(1, Number(P.every) || 3), gap = Math.max(0, Number(P.seconds) || 0) * 1e3;
@@ -423,7 +423,9 @@
   // a fresh click and so opens one more pop (a click can open one tab only, the browser blocks the rest: tried 2026-12-12,
   // eight asked, one opened). Never for «العضوية المميزة», never on the membership, account or waiting pages.
   /** Whether this page was opened from another page of this site (not landed on from Google or another site) */
-  function fromSite() { var ref = ''; try { ref = document.referrer ? new URL(document.referrer).host : ''; } catch (x) {} return !!ref && ref === location.host; }
+  // (the waiting page before a download, /go/, always is: the download card opens it with «noreferrer», so it looked like a
+  // landing page and lost its ads — INCIDENTS #1691; it's noindex, Google never sends anyone to it)
+  function fromSite() { if (/^\/go(\/|$)/.test(location.pathname)) return true; var ref = ''; try { ref = document.referrer ? new URL(document.referrer).host : ''; } catch (x) {} return !!ref && ref === location.host; }
   function pageGate() {
     var G = C.pageGate;
     if (!G || gate || !window.arwShowAds()) return;
