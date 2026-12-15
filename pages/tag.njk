@@ -16,7 +16,9 @@ permalink: "{{ tagPage.permalink }}"
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {# One robots tag only: thin tags (<3 articles) and page 2+ (sitelinks, 2026-11-09) stay out of the index, the rest are indexable. #}
 {% if tagObj.count < 3 or tagPage.pageNumber > 1 %}<meta name="robots" content="noindex, follow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endif %}
-<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
+{#- a tag with nothing but news stories leaves Google with them (INCIDENTS #1688) -#}
+{% if not newsInGoogle and tagObj.newsOnly %}<meta name="googlebot" content="noindex, follow">
+{% endif %}<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="icon" type="image/png" href="/favicon.png?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 {# A wrestler's name is what people search («درو ماكنتاير», 391 impressions at #11 — INCIDENTS #284): it leads the title, with a real description #}

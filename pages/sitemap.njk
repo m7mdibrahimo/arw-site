@@ -103,10 +103,13 @@ eleventyExcludeFromCollections: true
     <priority>0.8</priority>
   </url>
   {% endfor %}
-  {% for item in collections.allContent %}
+  {#- News hidden from Google (_data/newsInGoogle.js, INCIDENTS #1688): a story Google may already have stays listed until
+      15 January 2027 with the day its head changed, so that Google comes back and reads the «noindex»; newer stories are
+      not listed at all. -#}
+  {% for item in collections.allContent %}{% set hiddenNews = not newsInGoogle and item.url and item.url.startsWith('/news/') %}{% set itemDay = (item.inputPath | pageDates(item.date, item.data)).modifiedMs | isoDay %}{% if not hiddenNews or (itemDay <= "2026-12-16" and (buildTime | isoDay) < "2027-01-15") %}
   <url>
     <loc>https://arab-wrestling.com{{ item.url | cleanUrl }}</loc>
-    <lastmod>{{ (item.inputPath | pageDates(item.date, item.data)).modifiedMs | isoDay }}</lastmod>
+    <lastmod>{{ "2026-12-16" if hiddenNews else itemDay }}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     {% if item.data.image %}
@@ -116,7 +119,7 @@ eleventyExcludeFromCollections: true
     </image:image>
     {% endif %}
   </url>
-  {% endfor %}
+  {% endif %}{% endfor %}
   {#- «بث مباشر» (INCIDENTS #1537): the section, each program's standing page, and each show's live page while it is up -#}
   {%- set liveNow = liveIndex[0].start.slice(0, 10) if (liveIndex and liveIndex.length) else latestDate %}
   <url>

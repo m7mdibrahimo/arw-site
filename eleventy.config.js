@@ -2466,7 +2466,7 @@ module.exports = function(eleventyConfig) {
         }
 
         pages.push({
-          tagObj: { name: tagObj.name, slug: tagObj.slug, count: tagItems.length },
+          tagObj: { name: tagObj.name, slug: tagObj.slug, count: tagItems.length, newsOnly: tagItems.every((i) => String(i.url || "").startsWith("/news/")) },
           pageNumber: p,
           totalPages: totalPages,
           items: pageItems,

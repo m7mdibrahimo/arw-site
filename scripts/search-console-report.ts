@@ -53,6 +53,8 @@ const day = (offset: number) => new Date(Date.now() - offset * 86400_000).toISOS
 
 /** The site's newest article URLs (permalink, or the title slug the build uses). */
 function newestUrls(limit: number): { url: string; published: number }[] {
+  // hidden from Google on purpose: «not indexed» is what they should be, never a problem to fix (INCIDENTS #1688)
+  if (require(path.join(process.cwd(), "_data", "newsInGoogle.js")) === false) return [];
   const { arabicSlug } = require(path.join(process.cwd(), "lib", "slug.cjs"));
   const dir = path.join(process.cwd(), "content", "news");
   return fs.readdirSync(dir).filter(f => /^\d{14}-.*\.md$/.test(f)).sort().reverse().slice(0, limit).map(f => {
