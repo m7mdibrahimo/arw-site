@@ -1,4 +1,16 @@
 {
+ "https://www.ringsidenews.com/onion-ceo-reacts-cw-refuses-air-aews-holiday-bowl-match": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T03:24:45.708Z"
+ },
+ "https://www.ringsidenews.com/carmelo-hayes-says-hes-trying-get-wife-kelani-jordans-level-john-cena-classic": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-15T03:24:04.942Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T03:24:04.942Z"
+ },
  "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -167,13 +179,6 @@
   "at": "2026-12-15T03:03:45.918Z",
   "tries": 2,
   "lastTry": "2026-12-15T03:03:45.918Z"
- },
- "https://www.ringsidenews.com/carmelo-hayes-says-hes-trying-get-wife-kelani-jordans-level-john-cena-classic": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T02:48:08.669Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T02:48:08.669Z"
  },
  "https://www.fightful.com/wrestling/mystery-wrestling-during-aew-revolution-week-sells-out": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -2021,10 +2026,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-09T18:23:59.018Z"
- },
- "https://www.ringsidenews.com/matt-jeff-hardy-staying-tna-wrestling-2027-exit-report-proven-wrong": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T18:22:27.375Z"
  }
 }

@@ -1,5 +1,15 @@
 [
   {
+    "id": 802283302,
+    "link": "https://www.ringsidenews.com/drew-mcintyre-attends-avengers-doomsday-world-premiere/",
+    "date": "Tue, 15 Dec 2026 03:20:23 +0000",
+    "date_gmt": "2026-12-15T03:20:23.000Z",
+    "title": {
+      "rendered": "Drew McIntyre Attends Avengers: Doomsday World Premiere"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/drew-mcintyre-attends-avengers-doomsday-world-premiere-37.jpg?x24493"
+  },
+  {
     "id": 802283067,
     "link": "https://www.ringsidenews.com/wwe-announces-wrestlemania-43-dates-start-time/",
     "date": "Tue, 15 Dec 2026 02:44:29 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Spoiler: Closing Match for WWE John Cena Classic 2026"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/11/spoiler-two-more-john-cena-classic-participants-revealed-for-november-13-wwe-smackdown-51.jpg?x24493"
-  },
-  {
-    "id": 802282938,
-    "link": "https://www.ringsidenews.com/spoiler-opening-match-wwe-john-cena-classic-2026/",
-    "date": "Mon, 14 Dec 2026 22:31:12 +0000",
-    "date_gmt": "2026-12-14T22:31:12.000Z",
-    "title": {
-      "rendered": "Spoiler: Opening Match for WWE John Cena Classic 2026"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/11/john-cena-classic-winners-may-not-get-any-wwe-push-despite-winning-fan-vote-28.jpg?x24493"
   }
 ]
