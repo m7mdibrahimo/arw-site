@@ -1984,7 +1984,7 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   const hype = (body || "").match(/[^.\n]{0,60}(?:أن|ان) (?:تضفي|يضفي|تضيف|يضيف|تمنح|يمنح)[^.\n]{0,50}(?:مزيدا|المزيد) من (?:الإثارة|الحماس|التشويق|الندية)[^.\n]{0,80}/);
   if (hype) issues.push({ code: "hype_closing", severity: "error", field: "body", message: "جملة حماس من عندك («تضفي مزيدا من الإثارة») مش في المصدر — احذفها", excerpt: hype[0].trim().slice(0, 90) });
   // «Fans can check out the lineup here» is a link in the source, not a fact: «يمكن للجماهير الاطلاع على قائمة النزالات عبر الموقع الرسمي» / «يمكنكم متابعة التغطية عبر موقعنا» (INCIDENTS #1314).
-  const linkClaim = (body || "").match(/(?:يمكن\S*|بإمكان\S*)\s+(?:لل\S+\s+)?(?:الاطلاع على|متابعة)\s+[^.\n]{0,60}?(?:قائمة|بطاقة|التغطية|النتائج|تفاصيل)[^.\n]{0,60}?(?:عبر|على|من خلال|في)\s+(?:الموقع الرسمي|موقعنا|موقع\S* الرسمي)/);
+  const linkClaim = (body || "").match(/(?:يمكن\S*|بإمكان\S*)\s+(?:لل\S+\s+)?(?:الاطلاع على|متابعة)\s+[^.\n]{0,60}?(?:قائمة|بطاقة|التغطية|النتائج|تفاصيل|أحداث(?![^.\n]*(?:مباشر|بث))|ملخص|ما فات)[^.\n]{0,60}?(?:عبر|على|من خلال|في)\s+(?:الموقع الرسمي|موقعنا|موقع\S* الرسمي)/);
   // The source's own coverage written as ours: «تتوفر تغطية حية للعرض عبر موقعنا… عبر قناة اليوتيوب الخاصة بنا»
   // (Fightful's «Fightful will have live coverage… post-show on YouTube», AEW Collision preview 21/11).
   const selfPromo = (body || "").match(/[^.\n]{0,60}(?:(?:عبر|على|في|من خلال)\s+(?:موقعنا|قناتنا|صفحتنا|حساباتنا)|(?:قناة|صفحة|موقع|بودكاست|برنامج)\s+(?:اليوتيوب\s+)?(?:ال)?خاص(?:ة)?\s+بنا|(?<![ء-ي])(?:تغطيتنا|بودكاستنا|برنامجنا)(?![ء-ي]))[^.\n]{0,40}/);
@@ -2875,8 +2875,11 @@ export function splitGluedBlocks(text: string): string {
  * went live in the CJ Perry story (INCIDENTS #1226). The sentence goes; a sentence inside a quote stays.
  */
 export function dropLinkPointerSentences(text: string): string {
-  if (!text || !/الرابط/.test(text)) return text;
-  const out = text.replace(/(?<=^|[.؟!»"][ \t]+)[^.؟!\n«»"]*(?:متاح|متاحة|متوفر|متوفرة|يتوفر|تتوفر)[^.؟!\n«»"]{0,50}?(?:عبر|من خلال|على|في)\s+(?:هذا\s+)?الرابط(?:\s+(?:المخصص(?:\s+(?:له|لها))?|التالي|المرفق))?\.?[ \t]*(?=$|\n|[ء-ي])/gm, "");
+  if (!text || !/الرابط|الموقع الرسمي|موقعنا/.test(text)) return text;
+  // «If you missed anything from this week's episode, catch up by clicking here» became «يمكنكم متابعة أحداث العرض الأخيرة
+  // عبر الموقع الرسمي لاتحاد WWE.» (Cena on LA Knight, INCIDENTS #1678). A live broadcast on the official site is real
+  // viewing information and stays.
+  const out = text.replace(/(?<=^|[.؟!»"][ \t]+)و?(?:يمكن|بإمكان)[^.؟!\n«»"]*?(?:الاطلاع على|متابعة)\s+(?![^.؟!\n]*(?:مباشر|بث))[^.؟!\n«»"]{0,60}?(?:أحداث|قائمة|بطاقة|التغطية|تغطية|النتائج|نتائج|تفاصيل|ملخص|ما فات)[^.؟!\n«»"]{0,60}?(?:عبر|على|من خلال|في)\s+(?:الموقع الرسمي|موقعنا)[^.؟!\n«»"]*\.?[ \t]*(?=$|\n|[ء-ي])/gm, "").replace(/(?<=^|[.؟!»"][ \t]+)[^.؟!\n«»"]*(?:متاح|متاحة|متوفر|متوفرة|يتوفر|تتوفر)[^.؟!\n«»"]{0,50}?(?:عبر|من خلال|على|في)\s+(?:هذا\s+)?الرابط(?:\s+(?:المخصص(?:\s+(?:له|لها))?|التالي|المرفق))?\.?[ \t]*(?=$|\n|[ء-ي])/gm, "");
   return out === text ? text : out.replace(/\n{3,}/g, "\n\n").trim();
 }
 
