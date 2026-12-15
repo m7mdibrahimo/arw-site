@@ -14262,6 +14262,8 @@
  {"wrong":"الأخوان سايتو","right":"الإخوة سايتو","note":"Saito Brothers: المثنى ممنوع والخبر اترفض بسببه (INCIDENTS #1671)"},
  {"wrong":"الأخوين سايتو","right":"الإخوة سايتو","note":"Saito Brothers (INCIDENTS #1671)"},
  {"wrong":"Cross-Rhodes","right":"Cross Rhodes","note":"اسم الحركة من غير شرطة (INCIDENTS #1672)"},
- {"wrong":"إي إس بي إن وايد وورلد أوف سبورتس","right":"ESPN Wide World of Sports","note":"اسم المجمع بيتكتب إنجليزي (INCIDENTS #1672)"}
+ {"wrong":"إي إس بي إن وايد وورلد أوف سبورتس","right":"ESPN Wide World of Sports","note":"اسم المجمع بيتكتب إنجليزي (INCIDENTS #1672)"},
+ {"wrong":"والقصيري","right":"والقصير","note":"غلطة كتابة (خبر مارك بريسكو، INCIDENTS #1676)"},
+ {"wrong":"القصيري","right":"القصير","note":"غلطة كتابة (INCIDENTS #1676)"}
  ]
 }
