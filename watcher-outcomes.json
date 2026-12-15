@@ -1,4 +1,16 @@
 {
+ "https://www.ringsidenews.com/wwe-announces-wrestlemania-43-dates-start-time": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-15T08:12:53.460Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T08:12:53.460Z"
+ },
+ "https://www.ringsidenews.com/onion-ceo-reacts-cw-refuses-air-aews-holiday-bowl-match": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T08:07:48.207Z"
+ },
  "https://www.wrestlinginc.com/2346196/john-cena-wwe-wrestlemania-43-dates-times-saudi-arabia": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -17,6 +29,18 @@
   "at": "2026-12-15T08:01:38.043Z",
   "tries": 6,
   "lastTry": "2026-12-15T08:01:38.043Z"
+ },
+ "https://www.ringsidenews.com/kelani-jordan-zilla-fatu-crowned-inaugural-wwe-john-cena-classic-champions": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T08:01:29.307Z"
+ },
+ "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Stephanie McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Shawn Michaels (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Cathy Kelley (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Jacy Jayne (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Vic Joseph (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-15T08:01:29.260Z",
+  "tries": 7,
+  "lastTry": "2026-12-15T08:01:29.260Z"
  },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-14-2026-mascara-dorada-templario-xelhua-vs-soberano-jr-averno-yutani-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -114,13 +138,6 @@
   "tries": 8,
   "lastTry": "2026-12-15T07:16:18.462Z"
  },
- "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T07:40:13.066Z",
-  "tries": 6,
-  "lastTry": "2026-12-15T05:43:56.138Z"
- },
  "https://www.fightful.com/wrestling/shotaro-ashino-leaving-ajpw": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
@@ -200,11 +217,6 @@
   "at": "2026-12-15T04:35:06.293Z",
   "tries": 2,
   "lastTry": "2026-12-15T04:07:10.343Z"
- },
- "https://www.ringsidenews.com/onion-ceo-reacts-cw-refuses-air-aews-holiday-bowl-match": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T04:28:07.011Z"
  },
  "https://www.fightful.com/mma/ufc-and-zuffa-boxing-coming-to-kazakhstan-in-2027": {
   "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
@@ -2038,15 +2050,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-09T20:21:06.163Z"
- },
- "https://www.ringsidenews.com/backstage-details-hardys-staying-tna-wrestling-false-departure-report": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-09T20:10:13.004Z"
- },
- "https://www.wrestlinginc.com/2341322/wwe-nxt-viewership-ratings-november-24-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
-  "retry": false,
-  "at": "2026-12-09T19:52:32.430Z"
  }
 }
