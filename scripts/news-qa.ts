@@ -422,6 +422,31 @@ export function mvpIsWholeRoster(text: string, source: string): string {
   return text.replace(/(?<![\u0621-\u064A])ك?أفضل مصارعة في ((?:اتحاد )?[A-Z]{3,4})(?![A-Za-z])/g, "الأفضل بين نجوم $1");
 }
 
+/** «أشاد بإيليا دراغونوف على أدائه الحالي في WWE» for "for his current work in AEW" (Tony Khan story, INCIDENTS #1685): the
+ *  promotion was swapped. When the source ties every "current work/run in X" to one promotion, the Arabic says that one. */
+export function currentWorkPromotion(text: string, source: string): string {
+  const promos = new Set([...String(source || "").matchAll(/\b(?:current|recent) (?:\w+ )?(?:work|run|stint|performances?|form) (?:in|with|at|for) (?:the )?(WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|MLW|NXT)\b/g)].map((m) => m[1]));
+  if (promos.size !== 1) return text;
+  const [right] = promos;
+  return text.replace(/((?:أدائ|عمل|مستوا|مسيرت|فترت)(?:ه|ها|هم)\s+(?:الحالي|الحالية|الأخير|الأخيرة)\s+(?:في|مع|داخل)\s+(?:اتحاد\s+)?)(?:WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|MLW|NXT)(?![A-Za-z ]*[A-Za-z])/g, `$1${right}`);
+}
+
+/** «يوم 25 ديسمبر المقبل» in a story published on 15 December (The Rock story, INCIDENTS #1685) reads as next year's
+ *  December: a day still ahead in the month of publishing is «الجاري». */
+export function nextMonthIsThisMonth(text: string, now: Date): string {
+  const month = AR_MONTHS[now.getUTCMonth()];
+  return text.replace(new RegExp(`(?<!\\d)(\\d{1,2}) (${month}) (?:المقبل|القادم)(?![\\u0621-\\u064A])(?! (?:عام )?\\d{4})`, "g"),
+    (m, d, mo) => Number(d) >= now.getUTCDate() && Number(d) <= 31 ? `${d} ${mo} الجاري` : m);
+}
+
+/** Two quotes one after the other with nothing between them, when the source has them from two people
+ *  («Levesque: “…” DeSantis: “…”», INCIDENTS #1685): the reader gives both to the first one. Returns the second quote. */
+export function quoteSpeakerMissing(body: string, source: string): string {
+  const speakers = new Set([...String(source || "").matchAll(/(?:^|[\n.!?”"] *)([A-Z][\w'’.-]+(?: [A-Z][\w'’.-]+){0,2}): ?["“]/g)].map((m) => m[1]));
+  if (speakers.size < 2) return "";
+  return /^>[^\n]*[ء-ي][^\n]*\n(?:\s*\n)+>\s*(["“«][^\n]{0,80})/m.exec(body)?.[1] || "";
+}
+
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
   let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))));

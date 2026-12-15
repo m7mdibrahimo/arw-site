@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -5179,6 +5179,14 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     blocking.push({ code: "claim_not_in_source", severity: "error", field: "body", message: `معلومة في الخبر غير موجودة في المصدر: ${badClaims.join("، ")}`, excerpt: badClaims.join(" ") });
     lastPostRetryable = true;
   }
+  // Two people's quotes one under the other with no name between them (Triple H / DeSantis, INCIDENTS #1685).
+  {
+    const orphan = quoteSpeakerMissing(draft.body, plainText);
+    if (orphan) {
+      blocking.push({ code: "quote_speaker_missing", severity: "error", field: "body", message: `اقتباسين ورا بعض لشخصين مختلفين من غير اسم صاحب التاني — اكتب «وقال فلان:» قبل كل اقتباس: ${orphan}`, excerpt: orphan });
+      lastPostRetryable = true;
+    }
+  }
   // «his Kliq This podcast» written «برنامج الكواليس الخاص به»: a podcast keeps its English name (INCIDENTS #1259).
   {
     const lost = podcastNameTranslated(`${draft.title}\n${draft.body}`, `${rawTitle}\n${plainText}`);
@@ -5330,6 +5338,11 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
   // "Shelved" is a pause, never «يلغي» (INCIDENTS #291).
   draft = { ...draft, title: mvpIsWholeRoster(shelvedNotCancelled(draft.title, plainText), plainText), body: mvpIsWholeRoster(forumIsAVenue(shelvedNotCancelled(draft.body, plainText), plainText), plainText) };
+  // «أدائه الحالي في WWE» for "his current work in AEW", and «25 ديسمبر المقبل» in December (INCIDENTS #1685).
+  {
+    const fix = (t: string) => nextMonthIsThisMonth(currentWorkPromotion(t, plainText), new Date());
+    draft = { ...draft, title: fix(draft.title), body: fix(draft.body) };
+  }
   // "Walks away from Team USA" is leaving the ring, never «ينسحب من فريق» (INCIDENTS #1513).
   draft = { ...draft, title: walkedAwayNotQuit(draft.title, plainText), body: walkedAwayNotQuit(draft.body, plainText) };
   // A story about Vince Russo is never «فينس مكمان» (INCIDENTS #294).
