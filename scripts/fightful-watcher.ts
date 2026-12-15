@@ -4266,7 +4266,11 @@ export function findSameShowResults(rawTitle: string, hoursWindow: number = 30, 
       const src = content.match(/^source_title:\s*(.+)$/m);
       if (!src) continue;
       const other = showResultsKey(JSON.parse(src[1].trim().startsWith('"') ? src[1].trim() : JSON.stringify(src[1].trim())));
-      if (other.name !== key.name) continue;
+      // «WWE Raw John Cena Classic» (Wrestling Inc) and «WWE John Cena Classic» (Fightful) on one date are one show: a
+      // special's name is compared without the weekly show it aired under (INCIDENTS #1672).
+      const special = (n: string) => n.replace(/\b(?:raw|smackdown|nxt|dynamite|collision|impact)\b/g, " ").replace(/\s+/g, " ").trim();
+      const sameSpecial = !!key.md && key.md === other.md && special(key.name).split(" ").length >= 3 && special(key.name) === special(other.name);
+      if (other.name !== key.name && !sameSpecial) continue;
       if (key.md && other.md ? key.md === other.md : Date.now() - dateMs < 20 * 3600_000) return { isDuplicate: true, matchedFile: file };
     } catch { continue; }
   }
