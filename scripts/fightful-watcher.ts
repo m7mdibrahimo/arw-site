@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -5004,7 +5004,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   let draft: ArticleDraft = {
     title: applyCorrections(autoFix(applyCorrections(rewritten.title))),
     body: endProseParagraphs(applyCorrections(autoFix(applyCorrections(finalBody)))),
-    tags: rewritten.tags.map(t => applyCorrections(autoFix(applyCorrections(t)))).filter(t => !isJunkTag(t)),
+    tags: splitGluedTags(rewritten.tags).map(t => applyCorrections(autoFix(applyCorrections(t)))).filter(t => !isJunkTag(t)),
   };
 
   if (guardDuplicates) {
@@ -5340,7 +5340,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   draft = { ...draft, title: mvpIsWholeRoster(shelvedNotCancelled(draft.title, plainText), plainText), body: mvpIsWholeRoster(forumIsAVenue(shelvedNotCancelled(draft.body, plainText), plainText), plainText) };
   // «أدائه الحالي في WWE» for "his current work in AEW", and «25 ديسمبر المقبل» in December (INCIDENTS #1685).
   {
-    const fix = (t: string) => nextMonthIsThisMonth(currentWorkPromotion(t, plainText), new Date());
+    const fix = (t: string) => nextMonthIsThisMonth(currentWorkPromotion(womensTitleFromSource(t, `${rawTitle}\n${plainText}`), plainText), new Date());
     draft = { ...draft, title: fix(draft.title), body: fix(draft.body) };
   }
   // "Walks away from Team USA" is leaving the ring, never «ينسحب من فريق» (INCIDENTS #1513).

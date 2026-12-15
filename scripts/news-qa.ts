@@ -431,6 +431,20 @@ export function currentWorkPromotion(text: string, source: string): string {
   return text.replace(/((?:أدائ|عمل|مستوا|مسيرت|فترت)(?:ه|ها|هم)\s+(?:الحالي|الحالية|الأخير|الأخيرة)\s+(?:في|مع|داخل)\s+(?:اتحاد\s+)?)(?:WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|MLW|NXT)(?![A-Za-z ]*[A-Za-z])/g, `$1${right}`);
 }
 
+/** «بطولة WWE العالمية للسيدات» mixes the two women's titles (Bayley story and eleven others, INCIDENTS #1687): the Women's
+ *  World Championship (RAW) is «بطولة العالم للسيدات», the WWE Women's Championship (SmackDown) is «بطولة WWE للسيدات». */
+export function womensTitleFromSource(text: string, source: string): string {
+  const world = /\bWomen['’]?s World (?:Champion|Title)/i.test(source);
+  const wwe = /\bWWE Women['’]?s (?:Champion|Title)/i.test(source);
+  if (!world && !wwe) return text;
+  return text.replace(/(بطول[ةات]+|لقب) WWE العالمي(?:ة)? للسيدات/g, (_m, w) => world ? `${w} العالم للسيدات` : `${w} WWE للسيدات`);
+}
+
+/** «ذا أوسوز | فريق ذا 946» is two tags glued in one (three stories, INCIDENTS #1687): each name is its own tag page. */
+export function splitGluedTags(tags: string[]): string[] {
+  return [...new Set(tags.flatMap((t) => String(t || "").split(/\s*[|｜]\s*/)).map((t) => t.trim()).filter(Boolean))];
+}
+
 /** «يوم 25 ديسمبر المقبل» in a story published on 15 December (The Rock story, INCIDENTS #1685) reads as next year's
  *  December: a day still ahead in the month of publishing is «الجاري». */
 export function nextMonthIsThisMonth(text: string, now: Date): string {
@@ -3418,7 +3432,9 @@ export const FAMOUS_TEAMS_AR: [string, string][] = [
 
 export function wrestlerNotInSource(body: string, source: string, glossary: Record<string, string>): string[] {
   const text = String(body || "").replace(/https?:\/\/\S+/g, " ");
-  const src = String(source || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  // "American" is no wrestler: the stem «america» of «El Grande Americano» matched "AAA Latin American Champion La Parka",
+  // so «إل غراندي أمريكانو» written in La Parka's place went live (Kevin Owens story, INCIDENTS #1687).
+  const src = String(source || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/\bamerica(?:ns?)?\b/g, " ");
   if (src.length < 200) return [];
   const found: string[] = [];
   // A one-word stable the source never names, written once in place of another: «فريق بيرثرايت» for the source's

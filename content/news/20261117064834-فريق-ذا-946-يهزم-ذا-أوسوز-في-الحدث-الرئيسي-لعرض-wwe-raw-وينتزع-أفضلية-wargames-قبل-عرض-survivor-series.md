@@ -16,7 +16,8 @@ tags:
   - WWE RAW
   - ذا أوسوز
   - Survivor Series
-  - ذا أوسوز | فريق ذا 946
+  - ذا أوسوز
+  - فريق ذا 946
   - سولو سيكوا
   - جاكوب فاتو
 image: /content/images/yetzuwj4jh1w1tf8.jpg
