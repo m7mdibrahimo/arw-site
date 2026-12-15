@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/logan-paul-doesnt-understand-why-anyone-pays-onlyfans-content": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T22:48:57.334Z"
+ },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2093,10 +2098,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T20:22:26.204Z"
- },
- "https://www.wrestlinginc.com/2342676/wwe-nxt-viewership-ratings-december-1-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-12-01)",
-  "retry": false,
-  "at": "2026-12-10T20:21:12.105Z"
  }
 }
