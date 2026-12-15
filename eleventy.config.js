@@ -1624,7 +1624,7 @@ module.exports = function(eleventyConfig) {
         const jimBare = jimSaid.replace(/^(?:(?:ان|إن|جيه|جي|بي|دبليو|اي|إي|ايه|إيه|تي|اتش|إتش|ار|آر|او|أو|ام|إم|ال|إل|سي|اس|إس|اكس|إكس)\s+){2,}/, "");
         const jim = jimSaid ? [jimSaid, "عرض " + jimSaid].concat(jimBare !== jimSaid && /[\u0600-\u06FF]{3}/.test(jimBare) ? [jimBare] : []) : [];
         const withGenerated = baseAliases.concat(tildeFree.concat(generated, asked, jim).filter(function(g, i, a) { return baseAliases.indexOf(g) === -1 && a.indexOf(g) === i; }));
-        return { slug: p.slug, name: p.name, aliases: withGenerated, arName: /[\u0600-\u06FF]/.test(arName) ? arName : "", arSearchName: /[\u0600-\u06FF]/.test(searchArName) ? searchArName : "", arLibTitle: arLibTitle, arHeadTitle: arHeadTitle, arabicCommentary: arabicCommentary, federation: federation, shows: shows, count: shows.length, latest: shows[0] || null, firstAdded: firstAdded,
+        return { slug: p.slug, name: p.name, aliases: withGenerated, arName: /[\u0600-\u06FF]/.test(arName) ? arName : "", arSearchName: /[\u0600-\u06FF]/.test(searchArName) ? searchArName : "", arLibTitle: arLibTitle, arHeadTitle: arHeadTitle, arabicCommentary: arabicCommentary, federation: federation, shows: shows, count: shows.length, latest: shows[0] || null, newest: require("./lib/newest-show.cjs").newestShow(shows), firstAdded: firstAdded,
           promo: (function(x) { return { key: x.key, mark: x.mark, name: x.name, h: x.h, s: x.s, custom: !!x.custom }; })(libraryPromotionOf({
             name: p.name, federation: federation,
             chosen: (shows.find(function(e) { return e.libraryFederation; }) || {}).libraryFederation })) };
@@ -1676,7 +1676,8 @@ module.exports = function(eleventyConfig) {
       const href = function(n) { return "/library/" + prog.slug + "/" + (n > 1 ? n + "/" : ""); };
       for (let i = 0; i < total; i++) {
         pages.push({
-          prog: prog,
+          // the page's head says «الأخير» of the newest show by air date; its picture stays the last added one's (INCIDENTS #1680)
+          prog: { ...prog, latest: prog.newest, lastAdded: prog.latest },
           siblings: siblings,
           pageNumber: i + 1,
           totalPages: total,
@@ -1914,7 +1915,8 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addNunjucksFilter("latestCardName", function(name, url, library) {
     const n = String(name || "");
     if (!n || /الأخير|الاخير/.test(n) || PART_MARK.test(n)) return n;
-    const prog = (library || []).find(p => p.latest && p.latest.url === url);
+    if (!require("./lib/newest-show.cjs").isNewestUrl(library, url)) return n;
+    const prog = (library || []).find(p => p.newest && p.newest.url === url);
     if (!prog || (prog.count || 0) < 4) return n;
     const m = n.match(/^(.*?)\s+(\d{1,2}[.\/-]\d{1,2}[.\/-]\d{2,4}.*)$/);
     return m && /[\u0600-\u06FF]/.test(m[1]) ? `${m[1]} الأخير ${m[2]}` : n;
@@ -1929,13 +1931,16 @@ module.exports = function(eleventyConfig) {
   });
   eleventyConfig.addNunjucksGlobal("showSeo", function(headline, title, programName, eventDate, url, library, description, commentary) {
     const day = eventDate ? formatDate(eventDate) : "";
-    const isLatest = (library || []).some(p => p.latest && p.latest.url === url);
+    const isLatest = require("./lib/newest-show.cjs").isNewestUrl(library, url);
+    // the visible H1 keeps the word it had: only the head follows the air date (INCIDENTS #1680)
+    const h1Latest = (library || []).some(p => p.latest && p.latest.url === url);
+    programName = require("./lib/newest-show.cjs").headProgramName(programName, title);
     const owner = (library || []).find(p => (p.shows || []).some(s => s.url === url));
     const aliases = owner && owner.aliases ? owner.aliases : [];
     // Nostalgia episodes carry an Arabic series name as program_name: the English name is the front-matter title without its year («WWE Money in the Bank (2010)»), INCIDENTS #495.
     if (String(url || "").startsWith("/nostalgia/") && /^[A-Za-z]/.test(String(title || ""))) programName = String(title).replace(/\s*\(\s*\d{4}\s*\)\s*$/, "").replace(/\s*\d{1,2}[.\/-]\d{1,2}[.\/-]\d{4}\s*$/, "").trim();
     // The dotted date people search with («عرض الرو 05.10.2026 مترجم») joins the title (INCIDENTS #296).
-    return require("./lib/show-seo.cjs").showSeoText({ headline, title, programName, eventDate, day, isLatest, description, aliases, commentary: !!commentary });
+    return { ...require("./lib/show-seo.cjs").showSeoText({ headline, title, programName, eventDate, day, isLatest, description, aliases, commentary: !!commentary }), h1Latest };
   });
   // An Arabic-commentary show's / program's search forms («عرض الرو بالتعليق العربي», «رو بالصوت العربي»…) before its own names (INCIDENTS #1393)
   eleventyConfig.addNunjucksGlobal("withCommentaryForms", (names, eventDate, programName, isLatest) =>
@@ -1977,6 +1982,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addNunjucksGlobal("showNameForms", function(headline, title, programName, eventDate, aliases, isShow, archive, isLatest) {
     // each spelling once: the spelling variants repeated «عرض سماك داون» and the «2026» forms in a show's alternateName/keywords
     const seen = new Set(aliases || []);
+    programName = require("./lib/newest-show.cjs").headProgramName(programName, title);
     return require("./lib/show-seo.cjs").showNameForms({ headline, title, programName, eventDate, aliases, isShow, archive, isLatest }).filter((n) => !seen.has(n) && seen.add(n));
   });
 

@@ -3484,7 +3484,7 @@ test('a show page title carries the dotted date people search with, only in the 
   // a written description is kept
   assert.equal(showSeoText({ ...raw, description: 'وصف خاص', isLatest: true }).description, 'وصف خاص');
   // nothing on the page itself changes: the heading still strips the date
-  assert.match(layoutSource(), /\{\{ headline \| arabicShowName \| stripDate( \| latestH1\(showSeoData and showSeoData\.isLatest\))? \}\}/);
+  assert.match(layoutSource(), /\{\{ headline \| arabicShowName \| stripDate( \| latestH1\(showSeoData and showSeoData\.h1Latest\))? \}\}/);
 });
 
 test('weekly roundups dated today are not tonight\'s show, and their fixes reach the model (INCIDENTS #277)', () => {
@@ -5185,7 +5185,7 @@ test("the newest episode's visible H1 says «الأخير» like its title (INCI
   const cfg = fs.readFileSync('eleventy.config.js', 'utf-8');
   assert.match(cfg, /addNunjucksFilter\("latestH1"/);
   const layout = fs.readFileSync('_includes/post-layout.njk', 'utf-8');
-  assert.equal((layout.match(/latestH1\(showSeoData and showSeoData\.isLatest\)/g) || []).length, 2);
+  assert.equal((layout.match(/latestH1\(showSeoData and showSeoData\.h1Latest\)/g) || []).length, 2);
 });
 
 test("a tournament night's H1 and cards never say «الأخير» (INCIDENTS #1528)", () => {

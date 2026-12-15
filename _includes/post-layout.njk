@@ -272,10 +272,10 @@
         {{ title }}
       {% else %}
         {% if headline %}
-          {{ headline | arabicShowName | stripDate | latestH1(showSeoData and showSeoData.isLatest) }}
+          {{ headline | arabicShowName | stripDate | latestH1(showSeoData and showSeoData.h1Latest) }}
         {% elif title %}
           {% if "عرض" in title or "تغطية" in title or "ملخص" in title or "برنامج" in title or "مسلسل" in title %}
-            {{ title | arabicShowName | stripDate | latestH1(showSeoData and showSeoData.isLatest) }}
+            {{ title | arabicShowName | stripDate | latestH1(showSeoData and showSeoData.h1Latest) }}
           {% else %}
             {{ show_type or "عرض" }} {{ title | arabicShowName | stripDate }}{% if not arabicCommentary %} مترجم{% endif %}
           {% endif %}

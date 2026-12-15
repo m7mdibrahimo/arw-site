@@ -422,7 +422,7 @@ eleventyComputed:
     </ul>
   </nav>
 </header>
-<div class="hero" style="background: linear-gradient(180deg, rgba(10,12,16,.65) 0%, rgba(10,12,16,.82) 55%, var(--bg) 100%), url('{% optImg lp.prog.latest.image, "https://i.ibb.co/1fd4qVfY/9ovb3phc5b2u3q4d.jpg" %}') center 30%/cover no-repeat;">
+<div class="hero" style="background: linear-gradient(180deg, rgba(10,12,16,.65) 0%, rgba(10,12,16,.82) 55%, var(--bg) 100%), url('{% optImg lp.prog.lastAdded.image, "https://i.ibb.co/1fd4qVfY/9ovb3phc5b2u3q4d.jpg" %}') center 30%/cover no-repeat;">
   <div class="hero-inner">
     <span class="eyebrow">مكتبة العروض</span>
     <h1 class="hero-title"><bdi>{% if lp.prog.arLibTitle and lp.pageNumber == 1 %}{{ lp.prog.arLibTitle }}{% else %}{{ lp.prog.name }}{% endif %}</bdi><span class="u">{% if lp.prog.arabicCommentary %}{{ lp.prog.count | arCount("عرض واحد", "عرضان", "عروض", "عرض") }}{% else %}{{ lp.prog.count | arCount("عرض واحد مترجم", "عرضان مترجمان", "عروض مترجمة", "عرض مترجم") }}{% endif %}</span></h1>
