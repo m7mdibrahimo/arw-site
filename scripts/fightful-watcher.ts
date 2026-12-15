@@ -2026,6 +2026,15 @@ const exhaustedKeys = new Set<string>(); // out of the MAIN model's daily quota 
 const invalidKeys = new Set<string>(); // rejected (400/401/403): no model gets it again this run
 const fallbackOut = new Set<string>(); // «key|model» pairs out of that fallback's quota
 let geminiBlocked = false;
+// A fallback over its PER-MINUTE limit still has quota for the day: the request waits and asks again instead of the
+// story being dropped for the run (INCIDENTS #1665). Bounded, so a run never hangs on it.
+const MAX_FALLBACK_WAITS = 8;
+let fallbackWaits = 0;
+/** Seconds Google asks to wait in a 429 body («retryDelay: 34s» / «Please retry in 34.2s»), 5–60; 30 when it doesn't say. */
+export function retryDelaySeconds(body: string): number {
+  const m = body.match(/"retryDelay":\s*"([\d.]+)s"/) || body.match(/retry in ([\d.]+)s/i);
+  return Math.min(60, Math.max(5, m ? Math.ceil(Number(m[1])) + 1 : 30));
+}
 
 /** True once this run can no longer reach Gemini (every key out of quota, or the
  *  daily safety cap hit). A processPost() failure after this point says nothing
@@ -2070,6 +2079,7 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
     return null;
   }
 
+  let minuteWait = 0; // seconds until a fallback that is only over its per-minute limit answers again
   for (const [index, apiKey] of API_KEYS.entries()) {
     if (invalidKeys.has(apiKey)) continue;
     let overloaded = false;
@@ -2150,7 +2160,11 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
           });
           if (!res.ok) {
             console.warn(`[Watcher] Fallback ${model} returned ${res.status} on key #${index + 1}.`);
-            if (res.status === 429 && isDailyQuotaError(await res.text().catch(() => ""))) fallbackOut.add(`${apiKey}|${model}`);
+            if (res.status === 429) {
+              const body = await res.text().catch(() => "");
+              if (isDailyQuotaError(body)) fallbackOut.add(`${apiKey}|${model}`);
+              else minuteWait = Math.min(minuteWait || 60, retryDelaySeconds(body));
+            }
             continue;
           }
           const data: any = await res.json();
@@ -2166,6 +2180,13 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
         }
       }
     }
+  }
+
+  if (minuteWait && fallbackWaits < MAX_FALLBACK_WAITS) {
+    fallbackWaits++;
+    console.warn(`[Watcher] ⏳ Only a per-minute limit is left in the way; waiting ${minuteWait}s (${fallbackWaits}/${MAX_FALLBACK_WAITS})...`);
+    await new Promise(r => setTimeout(r, minuteWait * 1000));
+    return queryGemini(prompt, jsonMode, temperature, maxOutputTokens);
   }
 
   if (API_KEYS.length && API_KEYS.every(k => exhaustedKeys.has(k))) {
