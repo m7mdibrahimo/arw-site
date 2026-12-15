@@ -24,7 +24,7 @@ test("#1553 the watcher waits before the fallback and repairs icon covers every 
   const src = fs.readFileSync(new URL("../scripts/fightful-watcher.ts", import.meta.url), "utf-8");
   const wait = src.indexOf("shouldWaitForCover(post.date_gmt || post.date)");
   const fallback = src.indexOf("using reliable site fallback banner");
-  const rewrite = src.indexOf("const rewritten = await rewriteWithGemini(");
+  const rewrite = src.indexOf("await rewriteWithGemini(rawTitle");
   assert.ok(wait > 0 && wait < fallback && fallback < rewrite, "the wait sits before the fallback and before Gemini");
   const run = src.slice(src.indexOf("export async function runWatcher("));
   assert.match(run.slice(0, 600), /await healMissingCovers\(\)/);

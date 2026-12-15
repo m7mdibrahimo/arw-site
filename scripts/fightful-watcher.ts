@@ -5,6 +5,7 @@ import crypto from "crypto";
 import { execFileSync } from "child_process";
 import sharp from "sharp";
 import matter from "gray-matter";
+import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
 import { stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
@@ -474,6 +475,8 @@ export function applyNamesGlossary(text: string): string {
         // Behind «و» only people are translated: «عروض GCW وEVOLVE» and «وWarner Bros. Discovery» are companies and stay English (INCIDENTS #1226)
         if (/[\u0600-\u06FF]$/.test(before) && KEEP_ENGLISH_AFTER_WAW.test(english.trim())) return m;
         if (/[A-Za-z]\s$|[A-Za-z]$/.test(before) && /^(?:['’]s\b|\s+[A-Za-z])/.test(after)) return m;
+        // «Joey Janela's Spring Break» became «جوي جانيلا's Spring Break»: a possessive before a capital is a show's name (INCIDENTS #1669)
+        if (/^['’]s\s+[A-Z]/.test(whole.slice(offset + m.length, offset + m.length + 6))) return m;
         // A name followed by a lower-case English connector and another English word opens an English event or match
         // name: «نزال Anarchy in the Arena» became «نزال أناركي in the Arena» (Marina Shafir story, INCIDENTS #1265).
         if (/^\s+(?:in|of|at|on|for|from|to|the)\s+(?:the\s+)?[A-Z]/.test(whole.slice(offset + m.length, offset + m.length + 24))) return m;
@@ -4743,11 +4746,15 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     lastPostRetryable = true;
     return false;
   }
+  // Written by an earlier run, only its copy editor was missing (INCIDENTS #1668)
+  const draftSource = `${rawTitle}\n${plainText}`;
+  const waiting = guardDuplicates ? loadDraft<RewrittenArticle>(postUrl, draftSource) : null;
+  const checkedAgainst = new Set(waiting?.checkedAgainst || []);
   // Results reports are never judged by title words (every episode of a show
   // shares them); the content + Gemini check below handles them.
   if (guardDuplicates && !isShowResultsArticle(rawTitle, plainText)) {
     const dupe = findLikelyDuplicateStory(rawTitle);
-    if (dupe.isDuplicate) {
+    if (dupe.isDuplicate && !checkedAgainst.has(dupe.matchedFile || "")) {
       // Title words shared with a recent story are names more often than news: «No Indications Of
       // Foul Play Or Trauma In Death Of PAC (Benjamin Satterley)» was dropped as a copy of the death
       // announcement (INCIDENTS #115). One short same-story question, on the source text, decides.
@@ -4767,6 +4774,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
         recordDuplicate(postUrl, dupe.matchedFile || "", verdict?.reason || "تشابه العنوان مع خبر منشور حديثاً");
         return false;
       }
+      if (answer && dupe.matchedFile) checkedAgainst.add(dupe.matchedFile);
       console.log(`[Watcher] ↪️ Title shares words with ${dupe.matchedFile}, but it is new news — writing it.`);
     }
   }
@@ -4808,8 +4816,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
 
   // 2. Rewrite with Gemini AI
-  console.log(`[Watcher] Calling Gemini for Arabic rewriting & title crafting...`);
-  const rewritten = await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl);
+  console.log(waiting ? `[Watcher] 📝 Post #${postId} was written by an earlier run — going straight to the copy editor.` : `[Watcher] Calling Gemini for Arabic rewriting & title crafting...`);
+  const rewritten = waiting?.article || await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl);
   if (!rewritten || !rewritten.title || !rewritten.body_markdown) {
     console.error(`[Watcher] Failed to rewrite post #${postId} with Gemini.`);
     noteOutcome(postUrl, NO_GEMINI, true, !geminiQuotaExhausted());
@@ -4817,6 +4825,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     return false;
   }
 
+  const asWritten: RewrittenArticle = structuredClone(rewritten);
+  const keepDraft = () => { if (guardDuplicates) saveDraft(postUrl, draftSource, asWritten, [...checkedAgainst]); };
   console.log(`[Watcher] Generated Arabic Title (AI): "${rewritten.title}"`);
 
   // 2b. Override AI title with deterministic translation if confidence is high enough
@@ -4973,12 +4983,13 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
 
   if (guardDuplicates) {
     const recentNews = loadNews(NEWS_DIR);
-    const candidates = withSuspect(findDuplicateCandidates(draft, recentNews), recentNews, suspectedDuplicate);
+    const candidates = withSuspect(findDuplicateCandidates(draft, recentNews), recentNews, suspectedDuplicate).filter(c => !checkedAgainst.has(c.file));
     if (candidates.length) {
       const answer = await queryGemini(duplicatePrompt(draft, candidates), true, 0.1);
       if (!answer && suspectedDuplicate && !options.manual) {
         console.warn(`[Watcher] ⏳ Looks like ${suspectedDuplicate} but the same-story check didn't answer — retry next run.`);
-        noteOutcome(postUrl, "شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني", true, true);
+        noteOutcome(postUrl, "شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني", true, !geminiQuotaExhausted());
+        keepDraft();
         lastPostRetryable = true;
         return false;
       }
@@ -4997,8 +5008,10 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
       } else if (verdict) {
         recordDuplicate(postUrl, verdict.file, verdict.reason);
         console.log(`[Watcher] 🔁 Gemini: same story as ${verdict.file} (${verdict.reason}): Post #${postId} ("${rawTitle}") skipped.`);
+        dropDraft(postUrl);
         return false;
       }
+      if (answer) for (const c of candidates) checkedAgainst.add(c.file);
     }
   }
 
@@ -5024,11 +5037,13 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     if (answer && !edits) console.warn(`[Watcher] Copy editor's answer is unreadable (${answer.length} chars): ${answer.slice(0, 120)} … ${answer.slice(-80)}`);
   }
   if (edits) {
+    dropDraft(postUrl); // goes out below, or a check refuses it and it is written again from zero
     ({ article: draft, applied: proofEdits } = applyProofEdits(draft, edits, `${rawTitle}\n${plainText}`));
     console.log(`[Watcher] ✍️ Copy editor applied ${proofEdits.length}/${edits.length} fixes.`);
   } else if (!options.manual) {
     console.warn(`[Watcher] ⏳ Copy editor unavailable for post #${postId} — not publishing unreviewed; retry next run.`);
-    noteOutcome(postUrl, "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني", true, true);
+    noteOutcome(postUrl, "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني", true, !geminiQuotaExhausted());
+    keepDraft();
     lastPostRetryable = true;
     return false;
   } else {
