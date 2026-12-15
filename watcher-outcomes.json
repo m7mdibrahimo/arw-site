@@ -1,4 +1,11 @@
 {
+ "https://www.ringsidenews.com/kevin-hart-blames-rock-their-constant-disrespect-revealing-nsfw-microphone-joke": {
+  "reason": "المراجعة رفضته: كلمة مقطوعة بعد «ال» + حرف واحد («أناركي في الأ» بدل «أناركي إن ذا أرينا») — اكتب الكلمة كاملة",
+  "retry": true,
+  "at": "2026-12-15T18:04:40.833Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T18:04:40.833Z"
+ },
  "https://www.ringsidenews.com/oba-femi-reveals-what-his-relationship-bronson-reed-really-behind-scenes": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
@@ -2069,10 +2076,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T07:57:18.015Z"
- },
- "https://www.fightful.com/wrestling/five-continental-classic-matches-set-for-12-16-aew-dynamite-collision": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T07:53:58.371Z"
  }
 }
