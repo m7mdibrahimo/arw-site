@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2346230/wwe-nxt-viewership-ratings-december-8-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T15:10:39.911Z"
+ },
  "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2063,10 +2068,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T02:16:29.495Z"
- },
- "https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-8-2026-mistico-brillante-jr-vs-depredadores-two-title-matches-more": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T02:13:30.782Z"
  }
 }
