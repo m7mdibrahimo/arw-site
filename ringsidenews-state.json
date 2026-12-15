@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802272668,
-    802272667,
     802272669,
     802272684,
     802272697,
@@ -999,9 +997,11 @@
     802283067,
     802282755,
     802282932,
-    802283380
+    802283380,
+    802283390,
+    802283416
   ],
-  "lastChecked": "2026-12-15T13:13:52.534Z",
+  "lastChecked": "2026-12-15T13:26:53.080Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1015,18 +1015,6 @@
         "CM Punk",
         "Seth Rollins",
         "WWE WrestlePalooza"
-      ]
-    },
-    {
-      "title": "Tony Khan Not Worried About Major AEW Contracts Expiring in 2027",
-      "link": "https://www.ringsidenews.com/tony-khan-not-worried-about-major-aew-contracts-expiring-2027/",
-      "guid": "https://www.ringsidenews.com/?p=2283390",
-      "pubDate": "Tue, 15 Dec 2026 12:43:25 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/tony-khan-not-worried-about-major-aew-contracts-expiring-in-2027-18.jpg?x24493",
-      "categories": [
-        "AEW News",
-        "AEW Featured",
-        "Tony Khan"
       ]
     }
   ]
