@@ -331,3 +331,21 @@ test('INCIDENTS #1686: the second network\'s over-the-page ads never load on the
   assert.equal(run('https://arab-wrestling.com/shows/'), true);
   assert.equal(run('https://arab-wrestling.com/shows/', false), false, 'never for the membership');
 });
+
+test('INCIDENTS #1690: the page a visitor lands on has three banners at most, none above the content, no strip, no side rails', () => {
+  const sx = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
+  const src = sx.slice(sx.indexOf('  var LANDING_ADS'), sx.indexOf('  // the social bar: the network'));
+  const run = (inSite: boolean) => {
+    const el = (name: string) => ({ name, kids: [] as any[], clientWidth: 360, get firstChild() { return this.kids[0]; }, getAttribute: () => name, appendChild(k: any) { this.kids.push(k); } });
+    const spots = ['top', 'top', 'inline', 'strip', 'native', 'strip', 'inline', 'native'].map(el);
+    const doc = { querySelectorAll: () => spots, documentElement: { clientWidth: 390 }, createElement: () => ({ style: {}, setAttribute() {} }) };
+    const S = Object.fromEntries(['top', 'inline', 'strip', 'native'].map((k) => [k, { t: 'b', k: 'x', w: 300, h: 250 }]));
+    const fill = new Function('document', 'window', 'S', 'F', 'fromSite', 'var n = 0;' + src + ';return fill;')(doc, { innerWidth: 390 }, S, 'https://f', () => inSite);
+    fill(); fill();
+    return spots.filter((s) => s.kids.length).map((s) => s.name);
+  };
+  assert.deepEqual(run(false), ['inline', 'strip', 'native']);
+  assert.equal(run(true).length, 8, 'every spot from the second page on');
+  assert.match(sx, /if \(!A \|\| !A\.k \|\| !fromSite\(\)/);
+  assert.match(sx, /function rails\(\) \{\n\s*if \(!fromSite\(\)\) return;/);
+});

@@ -82,7 +82,7 @@ eleventyExcludeFromCollections: true
   {% for v in collections.libraryViews %}{% if v.promo %}
   <url>
     <loc>https://arab-wrestling.com{{ v.href }}</loc>
-    <lastmod>{{ v.promo.latest.timestamp | isoDay }}</lastmod>
+    <lastmod>{% set d = v.promo.latest.timestamp | isoDay %}{{ "2026-12-16" if d < "2026-12-16" else d }}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -90,7 +90,7 @@ eleventyExcludeFromCollections: true
   {% for prog in collections.library %}
   <url>
     <loc>https://arab-wrestling.com/library/{{ prog.slug }}/</loc>
-    <lastmod>{{ prog.latest.timestamp | isoDay }}</lastmod>
+    <lastmod>{% set d = prog.latest.timestamp | isoDay %}{{ "2026-12-16" if d < "2026-12-16" else d }}</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -109,7 +109,8 @@ eleventyExcludeFromCollections: true
   {% for item in collections.allContent %}{% set hiddenNews = not newsInGoogle and item.url and item.url.startsWith('/news/') %}{% set itemDay = (item.inputPath | pageDates(item.date, item.data)).modifiedMs | isoDay %}{% if not hiddenNews or (itemDay <= "2026-12-16" and (buildTime | isoDay) < "2027-01-15") %}
   <url>
     <loc>https://arab-wrestling.com{{ item.url | cleanUrl }}</loc>
-    <lastmod>{{ "2026-12-16" if hiddenNews else itemDay }}</lastmod>
+    {#- every show's and nostalgia page's head changed on 2026-12-16 (names, keywords, description — INCIDENTS #1686): an older day here would tell Google there is nothing new to read -#}
+    <lastmod>{{ "2026-12-16" if (hiddenNews or itemDay < "2026-12-16") else itemDay }}</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     {% if item.data.image %}

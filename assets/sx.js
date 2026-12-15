@@ -102,12 +102,17 @@
     }
   }
 
+  // the page a visitor lands on from Google or any other site: three banners at most and none above the content (a show
+  // page had nine). Google's rules on pages with more ads than content; the owner, 2026-12-16: «شيل اي حاجة تخليني مش
+  // متصدر», «ايا كانت الخساير» (INCIDENTS #1690). From the visit's second page on, every spot as before.
+  var LANDING_ADS = 3, shown = 0;
   function fill() {
-    var els = document.querySelectorAll('[data-arw-ad]');
+    var els = document.querySelectorAll('[data-arw-ad]'), landing = !fromSite();
     for (var i = 0; i < els.length; i++) (function (el) {
       if (el.firstChild) return;
       var name = el.getAttribute('data-arw-ad'), s = S[name];
       if (!s) return;
+      if (landing && (name === 'top' || shown >= LANDING_ADS)) return;
       // the biggest of the slot's sizes that fits the room it really has, so a banner is never squeezed and cut on a
       // phone (owner 2026-12-09: «الاعلانات … مش مظبوطة علي الموبيل خالص»)
       if (s.desktop || s.mobile) {
@@ -125,7 +130,7 @@
       f.style.cssText = 'border:0;display:block;margin:0 auto;max-width:100%;' + (s.w ? 'width:' + s.w + 'px;height:' + s.h + 'px' : 'width:100%;height:0');
       // the word «إعلان» and, beside it, the way to have none (owner 2026-12-09: «ادعو دايما الزائر للاشتراك»)
       var tag = document.createElement('span'); tag.className = 'arw-ad-tag'; tag.innerHTML = 'إعلان · <a href="/premium/">أزل الإعلانات</a>';
-      el.appendChild(tag); el.appendChild(f);
+      el.appendChild(tag); el.appendChild(f); shown++;
     })(els[i]);
   }
 
@@ -137,7 +142,7 @@
   var an = null;
   function anchor() {
     var A = S.anchor;
-    if (!A || !A.k || (window.innerWidth || 1e4) >= 760) return;
+    if (!A || !A.k || !fromSite() || (window.innerWidth || 1e4) >= 760) return; // not on a landing page either (#1690)
     if (/^\/(premium|account|go|login|signup)(\/|$)/.test(location.pathname)) return;
     try { if (sessionStorage.getItem('arw-anchor-x')) return; } catch (x) {}
     an = document.createElement('div');
@@ -461,6 +466,7 @@
   // the side banners (C.rails): pinned beside the page on a wide screen, each shown only while nothing of the page's
   // own is under it — looked at again on every scroll and resize, as the page moves under them
   function rails() {
+    if (!fromSite()) return; // the landing page has its three banners only (#1690)
     var R = C.rails;
     if (!R || !R.tall || !R.short || !document.elementsFromPoint) return;
     var box = {}, busy = false;

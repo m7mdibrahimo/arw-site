@@ -69,7 +69,7 @@ test("the page head never dates the page or its video by the air date; the air d
   }
   assert.match(tpl, /\{% set ldStart = \(eventDate or event_date\) \| airStart\(page\.url\) %\}"startDate": \{\{ ldStart \| jsonify \| safe \}\}/);
   assert.doesNotMatch(tpl, /page\.date\.toISOString\(\)/);
-  assert.match(fs.readFileSync("pages/sitemap.njk", "utf8"), /set itemDay = \(item\.inputPath \| pageDates\(item\.date, item\.data\)\)\.modifiedMs \| isoDay %\}[\s\S]*<lastmod>\{\{ "2026-12-16" if hiddenNews else itemDay \}\}<\/lastmod>/);
+  assert.match(fs.readFileSync("pages/sitemap.njk", "utf8"), /set itemDay = \(item\.inputPath \| pageDates\(item\.date, item\.data\)\)\.modifiedMs \| isoDay %\}[\s\S]*<lastmod>\{\{ "2026-12-16" if \(hiddenNews or itemDay < "2026-12-16"\) else itemDay \}\}<\/lastmod>/);
 });
 
 test("the panel stamps created_at on a new page and edited_at on a real edit", async () => {
