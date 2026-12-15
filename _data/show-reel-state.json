@@ -6654,7 +6654,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 08.12.2026 مترجم",
-    "lastAttempt": 1797365744964,
+    "lastAttempt": 1797366648967,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -7173,9 +7173,9 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض الرو بطولة جون سينا كلاسيك 14.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797365792172,
+    "lastAttempt": 1797366652244,
     "errors": {
-      "instagram_story": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا."
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
       "instagram_story"
