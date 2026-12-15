@@ -43,6 +43,8 @@ const PLE: [RegExp, string, string, string][] = [
   [/night of champions/i, "night-of-champions", "WWE", "نايت أوف تشامبيونز"], [/backlash/i, "backlash", "WWE", "باكلاش"],
   [/bad blood/i, "bad-blood", "WWE", "باد بلود"], [/wrestlepalooza/i, "wrestlepalooza", "WWE", "راسلبالوزا"], [/clash in /i, "clash", "WWE", "كلاش"],
   [/evolution/i, "evolution", "WWE", "إيفولوشن"],
+  // the joint WWE and AAA show: its post names NXT too, so it read as that week's NXT (INCIDENTS 2026-12-15)
+  [/worlds?\s+collide/i, "worlds-collide", "WWE", "وورلدز كولايد"],
   [/deadline/i, "nxt-deadline", "NXT", "ان اكس تي ديدلاين"], [/stand (?:&|and|&amp;) deliver/i, "stand-deliver", "NXT", "ستاند آند ديليفر"],
   [/battleground/i, "nxt-battleground", "NXT", "باتلجراوند"], [/heat\s*wave/i, "nxt-heatwave", "NXT", "هيت ويف"], [/no mercy/i, "nxt-no-mercy", "NXT", "نو ميرسي"],
   [/halloween havoc/i, "halloween-havoc", "NXT", "هالوين هافوك"], [/vengeance day/i, "vengeance-day", "NXT", "فينجنس داي"], [/\btlc\b/i, "nxt-tlc", "NXT", "تي إل سي"],
@@ -136,8 +138,9 @@ export function identify(title: string): ShowId | null {
   // a title that starts with its date («November 27th 2026 – NJPW World Tag League 2026») is named by what follows it
   // (owner 2026-11-27: «وشيل November 27th 2026 كمان»)
   const lead = new RegExp(`^\\s*(?:(?:${MONTHS.join("|")})\\s+\\d{1,2}(?:st|nd|rd|th)?,?\\s+20\\d{2}|\\d{1,2}(?:st|nd|rd|th)?\\s+(?:${MONTHS.join("|")}),?\\s+20\\d{2}|\\d{1,2}/\\d{1,2}/\\d{2,4})\\s*[–—:|-]?\\s*`, "i");
-  const body = t.replace(lead, "");
-  const cut = body.search(new RegExp(`\\s[–-]\\s*\\d|\\b\\d{1,2}/\\d{1,2}/\\d{2,4}\\b|\\b\\d{1,2}(?:st|nd|rd|th)\\b|\\b(?:${MONTHS.join("|")})\\b${body === t ? "|\\b20\\d{2}\\b" : ""}`, "i"));
+  // the source's own note about its post is no part of the name («Date Fix – WWE AAA NXT Worlds Collide Doomsday»)
+  const body = t.replace(/^\s*(?:(?:date|time|link)s?\s+)?(?:fix(?:ed)?|updated?|corrected|correction)\s*[–—:|-]+\s*/i, "").replace(lead, "");
+  const cut = body.search(new RegExp(`\\s[–-]\\s*\\d|\\b\\d{1,2}/\\d{1,2}/\\d{2,4}\\b|\\b\\d{1,2}(?:st|nd|rd|th)\\b|\\b(?:${MONTHS.join("|")})\\b${lead.test(t) ? "" : "|\\b20\\d{2}\\b"}`, "i"));
   // the source's own words about its upload left out too (INCIDENTS 2026-12-11: «6AM EarlyAir WWE Smackdown Australia
   // Adfree» under SmackDown's title): the hour (it is the show's start, read by titleStart), «EarlyAir»/«EarlyStart»,
   // «Adfree», «Australia» (1max's early Australian airing of the same show)
@@ -343,12 +346,14 @@ export function ogImage(html: string): string | null {
 
 // ── State ──────────────────────────────────────────────────────────────────
 export interface SourceState { id: string; host: string; okAt?: number; fails?: number; err?: string; movedFrom?: string; movedAt?: number; fp?: { name: string; desc: string }; fpAt?: number; sweepAt?: number; sweepIdx?: number }
-export interface PostState { src: string; id: number; url: string; title: string; mod: string; key: string; date: string; seenAt: number; readAt?: number; start?: StartGuess | null; links?: RawLink[]; img?: string | null }
+export interface PostState { src: string; id: number; url: string; title: string; mod: string; key: string; date: string; seenAt: number; readAt?: number; start?: StartGuess | null; links?: RawLink[]; img?: string | null; was?: string[] }
 export interface PubLink { u: string; q: string; s: number; n: number; e?: 1; at: number }
 export interface Show {
   key: string; slug: string; date: string; fed: string; prog: string; ar: string; name: string; ple?: boolean;
   start: number; how: string; end: number; img?: string | null; srcImg?: string | null; srcs: string[]; links: PubLink[];
   firstAt: number; page?: "pending" | "done" | "gone"; pageAt?: number; pageRev?: number; pageV?: number; pageStart?: number; imgTry?: number;
+  /** the source picture `img` was made from: another one now means the show's picture is to be made again */
+  imgSrc?: string; moved?: 1;
 }
 export interface LiveState { sources: Record<string, SourceState>; posts: Record<string, PostState>; shows: Record<string, Show>; manual: Manual; health?: Health; fights?: FightState }
 /** Each server as the check found it (.github/workflows/live-check.yml opens it like a visitor, every ten minutes around
@@ -421,9 +426,14 @@ export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: 
       ...(id.program.ple ? { ple: true } : {}),
       start, how, end, srcImg, img: old?.img || null, srcs,
       links, firstAt: old?.firstAt || now, ...(old?.page ? { page: old.page, pageAt: old.pageAt, ...(old.pageRev ? { pageRev: old.pageRev } : {}), ...(old.pageV ? { pageV: old.pageV } : {}), ...(old.pageStart ? { pageStart: old.pageStart } : {}) } : {}),
-      ...(old?.imgTry ? { imgTry: old.imgTry } : {}),
+      ...(old?.imgTry ? { imgTry: old.imgTry } : {}), ...(old?.imgSrc ? { imgSrc: old.imgSrc } : {}),
     };
   }
+  // a show no post is about any more, because its post was corrected to another date or show: off the section at once and
+  // its page away (INCIDENTS 2026-12-15: Worlds Collide, first posted for the 15th then corrected to the 16th, stood
+  // twice beside NXT; the owner: «وفي تكرار في البثوث»)
+  const left = new Set(posts.flatMap((p) => p.was || []));
+  for (const [key, s] of Object.entries(prev)) if (!out[key] && left.has(key) && now < s.end + ENDED_KEEP) out[key] = { ...s, moved: 1 };
   // a show whose posts left the sources' first page stays until its end (and its page's three days)
   for (const [key, s] of Object.entries(prev)) if (!out[key] && now < s.end + ENDED_KEEP) out[key] = s;
   return out;
@@ -827,7 +837,7 @@ export type EffShow = Show & { ownT?: 1; hide?: 1; note?: string; vod?: string; 
 /** The shows as the site shows them: the sources' merge with the owner's changes on top */
 export function applyManual(auto: Record<string, Show>, m: Manual | null | undefined): Record<string, EffShow> {
   const out: Record<string, EffShow> = {};
-  for (const [k, s] of Object.entries(auto)) out[k] = { ...s };
+  for (const [k, s] of Object.entries(auto)) out[k] = { ...s, ...(s.moved ? { hide: 1 as const } : {}) };
   for (const [k, o] of Object.entries(m?.shows || {})) {
     let s = out[k];
     if (!s && o.def && o.start) {
@@ -845,7 +855,7 @@ export function applyManual(auto: Record<string, Show>, m: Manual | null | undef
     if (o.t) { s.ar = o.t; s.ownT = 1; }   // the owner's name, word for word
     if (o.start && o.start !== s.start) { s.end = o.end || s.end - s.start + o.start; s.start = o.start; s.how = "manual"; }
     else if (o.end) s.end = o.end;
-    if (o.img) s.img = o.img;
+    if (o.img) { s.img = o.img; delete s.imgSrc; }   // the owner's picture stays whatever the source does
     if (o.imgTry) s.imgTry = o.imgTry;
     if (o.hide) s.hide = 1;
     if (o.note) s.note = o.note;
@@ -1039,6 +1049,12 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
       const old = state.posts[k];
       const changed = !old || old.mod !== wp.modified || old.url !== wp.link;
       const p: PostState = old ? { ...old, url: wp.link, title: wp.title, mod: wp.modified, key: id.key, date: id.date } : { src: src.id, id: wp.id, url: wp.link, title: wp.title, mod: wp.modified, key: id.key, date: id.date, seenAt: now };
+      // corrected by the source to another date or show: what it was is remembered (mergeShows takes that show away), and
+      // the old date's time is not carried over
+      if (old && old.key !== id.key) {
+        p.was = [...(old.was || []), old.key].filter((x, n, a) => x !== id.key && a.indexOf(x) === n);
+        if (old.date !== id.date) p.start = null;
+      }
       const ts = titleStart(wp.title, id.date);
       if (ts) p.start = ts;
       state.posts[k] = p;
@@ -1124,7 +1140,9 @@ export const PAGE_V = 7;   // 7: the English line without the source's upload wo
 // was 6:   // 6: every page written once more with the start it shows, kept as pageStart (2026-12-11)
 // was 5:   // 5: an event outside the programs named in Arabic by its federation (owner 2026-11-27)
 // was 4:   // 4: the year in a monthly show's name, the date beside the English name (owner 2026-11-26)
-interface PageMark { key: string; set: Partial<Pick<Show, "page" | "pageAt" | "pageRev" | "pageV" | "pageStart" | "img" | "imgTry">> }
+/** A short tag of a picture's address, for its file name */
+export function picTag(u: string): string { let h = 5381; for (let i = 0; i < u.length; i++) h = ((h * 33) ^ u.charCodeAt(i)) >>> 0; return h.toString(36); }
+interface PageMark { key: string; set: Partial<Pick<Show, "page" | "pageAt" | "pageRev" | "pageV" | "pageStart" | "img" | "imgTry" | "imgSrc">> }
 /** Each fight card without a picture of its own gets 1max's for it, to be kept on the site's store with its page */
 export function withFightImages(eff: Record<string, EffShow>, fights: FightState | undefined): Record<string, EffShow> {
   const cards = Object.values(eff).filter((s) => FIGHT_FEDS.has(String(s.fed || "").toUpperCase()) && !s.hide);
@@ -1146,24 +1164,31 @@ async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDep
   // a page on the site whose show got its picture only later (a fight card's, from 1max's post): written again with it,
   // tried again three hours after a picture that wouldn't download
   const late = shows.filter((s) => !s.hide && s.page === "done" && !s.img && s.srcImg && now < s.end && !update.includes(s) && (!s.imgTry || now - s.imgTry > 3 * 3_600_000));
-  if (!create.length && !update.length && !remove.length && !late.length) return [];
+  // a picture made from a post that is no longer this show's, or that the source replaced: made again (INCIDENTS 2026-12-15:
+  // Worlds Collide's post came first and was read as NXT; NXT's own came after, and the page kept Worlds Collide's picture —
+  // the owner: «الصورة بتاعت العرضين نفس الصورة»)
+  const repic = shows.filter((s) => !s.hide && s.page === "done" && !!s.img && !!s.srcImg && !!s.imgSrc && s.imgSrc !== s.srcImg && now < s.end && (!s.imgTry || now - s.imgTry > 3 * 3_600_000));
+  if (!create.length && !update.length && !remove.length && !late.length && !repic.length) return [];
   // a show's picture: the source's, kept on the site's own picture store (sources change domains, hotlinks break)
   const uploaded = new Map<string, string>();
   const tried: EffShow[] = [];
-  for (const s of create.concat(late)) {
-    if (s.srcImg && !s.img && deps.uploadImage) {
+  for (const s of create.concat(late, repic)) {
+    const again = repic.includes(s);
+    if (s.srcImg && (!s.img || again) && deps.uploadImage) {
       const r = await get(s.srcImg, 10000);
       const type = r?.headers.get("content-type") || "";
       if (r && r.ok && /^image\//.test(type)) {
         const ext = /png/.test(type) ? "png" : /webp/.test(type) ? "webp" : "jpg";
-        const path = `content/images/live-${s.slug}.${ext}`;
+        // a new address for a new picture: the old one stays in the visitors' and Google's caches
+        const path = `content/images/live-${s.slug}${again ? `-${picTag(s.srcImg)}` : ""}.${ext}`;
         if (await deps.uploadImage(path, await r.arrayBuffer(), type).catch(() => false)) { s.img = "/" + path; uploaded.set(s.key, s.img); }
       }
       if (!s.img) tried.push(s);
     }
   }
   for (const s of late) if (s.img) update.push(s);
-  const failed: PageMark[] = late.filter((s) => !s.img).map((s) => ({ key: s.key, set: { imgTry: now } }));
+  for (const s of repic) if (uploaded.has(s.key) && !update.includes(s)) update.push(s);
+  const failed: PageMark[] = late.filter((s) => !s.img).concat(repic.filter((s) => !uploaded.has(s.key))).map((s) => ({ key: s.key, set: { imgTry: now } }));
   if (!create.length && !update.length && !remove.length) return failed;
   const changes = [
     ...create.concat(update).map((s) => ({ path: `content/live/${s.slug}.md`, text: pageFile(s) })),
@@ -1174,7 +1199,7 @@ async function pages(shows0: Record<string, EffShow>, now: number, deps: LiveDep
   await deps.commit(changes, `${verb} بث مباشر “${names}” (لوحة التحكم — البث المباشر)`);
   const marks: PageMark[] = [];
   // the picture uploaded for a new show is the show's own from now on
-  for (const s of create.concat(update)) marks.push({ key: s.key, set: { page: "done", pageAt: now, pageRev: s.rev || 0, pageV: PAGE_V, pageStart: s.start, ...(uploaded.has(s.key) ? { img: uploaded.get(s.key) } : {}) } });
+  for (const s of create.concat(update)) marks.push({ key: s.key, set: { page: "done", pageAt: now, pageRev: s.rev || 0, pageV: PAGE_V, pageStart: s.start, ...(uploaded.has(s.key) ? { img: uploaded.get(s.key), ...(s.srcImg ? { imgSrc: s.srcImg } : {}) } : {}) } });
   for (const s of remove) marks.push({ key: s.key, set: { page: "gone", pageAt: now } });
   return marks.concat(failed);
 }
