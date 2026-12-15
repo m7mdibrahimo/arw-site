@@ -5527,7 +5527,9 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
     return;
   }
 
-  const batchLimit = options.maxCount || 30;
+  // 60, not 30: a busy day has about 40 posts, and one still waiting for its next try fell out of the batch and was lost
+  // before its 24 hours were over (INCIDENTS #1673)
+  const batchLimit = options.maxCount || 60;
   console.log(`[Watcher] Checking for new posts at ${new Date().toLocaleTimeString()} (Batch: ${batchLimit}, Max Age: ${MAX_AUTO_PUBLISH_AGE_HOURS}h)...`);
 
   try {

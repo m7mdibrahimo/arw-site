@@ -7,6 +7,7 @@
 import fs from "fs";
 import path from "path";
 import { newsBotsPaused, processPost, writingOrder, deduplicateNewsFiles, findKnownArabicNames, geminiQuotaExhausted, lastPostShouldRetry, englishCatchUp } from "./fightful-watcher";
+import { waitingAfter, withWaiting, type WaitingStory } from "./waiting-stories";
 
 if (fs.existsSync(".env")) {
   try {
@@ -106,14 +107,14 @@ async function fetchRingsideNewsFeed(): Promise<RsnFeedItem[]> {
   throw last;
 }
 
-function loadState(): { processedIds: number[]; lastChecked: string; feedFailures?: number } {
+function loadState(): { processedIds: number[]; lastChecked: string; feedFailures?: number; waiting?: WaitingStory[] } {
   try {
     if (fs.existsSync(STATE_FILE)) return JSON.parse(fs.readFileSync(STATE_FILE, "utf-8"));
   } catch (e) {}
   return { processedIds: [], lastChecked: "" };
 }
 
-function saveState(state: { processedIds: number[]; lastChecked: string; feedFailures?: number }) {
+function saveState(state: { processedIds: number[]; lastChecked: string; feedFailures?: number; waiting?: WaitingStory[] }) {
   fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2), "utf-8");
 }
 
@@ -170,6 +171,16 @@ export function extractRingsideArticle(page: string): string | null {
   // or Gemini receives a half tag («<div class="rsn-laai-ad …») as article text.
   if (end > start) { const tagOpen = page.lastIndexOf("<", end); if (tagOpen > start) end = tagOpen; }
   return page.slice(start, end > start ? end : start + 80000);
+}
+
+async function fetchRingsideArticle(url: string): Promise<string | null> {
+  try {
+    const res = await fetch(url, {
+      signal: AbortSignal.timeout(20000),
+      headers: { "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36" },
+    });
+    return res.ok ? extractRingsideArticle(await res.text()) : null;
+  } catch { return null; }
 }
 
 function toWpPost(item: { title: string; link: string; pubDate: string; contentHtml: string; thumbnail: string; categories?: string[] }, id: number) {
@@ -247,7 +258,11 @@ export async function runRingsideNewsWatcher(options: { dryRun?: boolean; maxPer
   let processedCount = 0;
   const maxPerRun = options.maxPerRun ?? 5;
 
-  for (const item of writingOrder([...items].reverse(), (i) => i.title, (i) => i.link)) {
+  // Unfinished stories that already left the short feed are still tried, until they are 24 hours old (INCIDENTS #1673)
+  const candidates = withWaiting(items, state, idFromGuid);
+  if (!options.dryRun) state.waiting = waitingAfter(candidates, state, idFromGuid);
+
+  for (const item of writingOrder([...candidates].reverse(), (i) => i.title, (i) => i.link)) {
     const id = idFromGuid(item.guid);
     if (state.processedIds.includes(id)) continue;
 
@@ -267,7 +282,14 @@ export async function runRingsideNewsWatcher(options: { dryRun?: boolean; maxPer
       continue;
     }
 
-    const fakeWpPost = toWpPost(item, id);
+    // Out of the feed, so its text comes from its page (the cover is outside the article body there)
+    let contentHtml = "contentHtml" in item ? item.contentHtml : "";
+    if (!contentHtml) {
+      const text = await fetchRingsideArticle(item.link);
+      if (!text) { console.warn(`[RSN Watcher] ⏭️ Full text unavailable, skipping for now: "${item.title}"`); continue; }
+      contentHtml = (item.thumbnail ? `<img src="${item.thumbnail}">` : "") + text;
+    }
+    const fakeWpPost = toWpPost({ ...item, contentHtml }, id);
 
     const ok = await processPost(fakeWpPost);
     if (!ok && geminiQuotaExhausted()) {
@@ -287,6 +309,7 @@ export async function runRingsideNewsWatcher(options: { dryRun?: boolean; maxPer
     if (processedCount >= maxPerRun) break;
   }
 
+  if (!options.dryRun) state.waiting = waitingAfter(candidates, state, idFromGuid);
   state.lastChecked = new Date().toISOString();
   saveState(state);
   deduplicateNewsFiles();

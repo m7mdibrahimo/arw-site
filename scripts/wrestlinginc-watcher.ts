@@ -13,6 +13,7 @@
 import fs from "fs";
 import path from "path";
 import { newsBotsPaused, processPost, writingOrder, deduplicateNewsFiles, findKnownArabicNames, geminiQuotaExhausted, lastPostShouldRetry, englishCatchUp } from "./fightful-watcher";
+import { waitingAfter, withWaiting, type WaitingStory } from "./waiting-stories";
 
 if (fs.existsSync(".env")) {
   try {
@@ -102,14 +103,14 @@ async function fetchWrestlingIncFeed(): Promise<WiFeedItem[]> {
   throw last;
 }
 
-function loadState(): { processedIds: number[]; lastChecked: string; feedFailures?: number } {
+function loadState(): { processedIds: number[]; lastChecked: string; feedFailures?: number; waiting?: WaitingStory[] } {
   try {
     if (fs.existsSync(STATE_FILE)) return JSON.parse(fs.readFileSync(STATE_FILE, "utf-8"));
   } catch (e) {}
   return { processedIds: [], lastChecked: "" };
 }
 
-function saveState(state: { processedIds: number[]; lastChecked: string; feedFailures?: number }) {
+function saveState(state: { processedIds: number[]; lastChecked: string; feedFailures?: number; waiting?: WaitingStory[] }) {
   fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2), "utf-8");
 }
 
@@ -275,7 +276,11 @@ export async function runWrestlingIncWatcher(options: { dryRun?: boolean; maxPer
   let processedCount = 0;
   const maxPerRun = options.maxPerRun ?? 5;
 
-  for (const item of writingOrder([...items].reverse(), (i) => i.title, (i) => i.link)) {
+  // Unfinished stories that already left the short feed are still tried, until they are 24 hours old (INCIDENTS #1673)
+  const candidates = withWaiting(items, state, stableIdFromGuid);
+  if (!options.dryRun) state.waiting = waitingAfter(candidates, state, stableIdFromGuid);
+
+  for (const item of writingOrder([...candidates].reverse(), (i) => i.title, (i) => i.link)) {
     const id = stableIdFromGuid(item.guid);
     if (state.processedIds.includes(id)) continue;
 
@@ -321,6 +326,7 @@ export async function runWrestlingIncWatcher(options: { dryRun?: boolean; maxPer
     if (processedCount >= maxPerRun) break;
   }
 
+  if (!options.dryRun) state.waiting = waitingAfter(candidates, state, stableIdFromGuid);
   state.lastChecked = new Date().toISOString();
   saveState(state);
   deduplicateNewsFiles();
