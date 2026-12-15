@@ -2,68 +2,90 @@
  "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:08.358Z"
+  "at": "2026-12-15T11:48:31.875Z"
  },
  "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:08.256Z",
+  "at": "2026-12-15T11:48:31.755Z",
   "tries": 4,
   "lastTry": "2026-12-15T08:19:46.126Z"
  },
  "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:08.155Z"
+  "at": "2026-12-15T11:48:31.636Z"
  },
  "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:07.965Z"
+  "at": "2026-12-15T11:48:31.407Z"
  },
  "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:07.770Z"
+  "at": "2026-12-15T11:48:31.181Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:07.603Z",
+  "at": "2026-12-15T11:48:30.988Z",
   "tries": 1,
   "lastTry": "2026-12-15T03:11:41.585Z"
  },
  "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:07.471Z"
+  "at": "2026-12-15T11:48:30.832Z"
  },
  "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:07.115Z"
+  "at": "2026-12-15T11:48:30.407Z"
  },
  "https://www.fightful.com/wrestling/anthony-bowens-announces-hes-staying-with-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:06.983Z"
+  "at": "2026-12-15T11:48:30.251Z"
  },
  "https://www.fightful.com/wrestling/la-knight-explains-why-his-love-for-pro-wrestling-isnt-unconditional-this-is-the-most-abusive-relationship-ive-ever-been-in-in-my-life": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:06.847Z"
+  "at": "2026-12-15T11:48:30.095Z"
  },
  "https://www.fightful.com/wrestling/la-knight-reacts-to-seth-rollins-and-cm-punk-sharing-a-kiss-after-wwe-wrestlepalooza-apparently-theyre-best-friends": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T11:45:06.744Z"
+  "at": "2026-12-15T11:48:29.973Z"
  },
  "https://www.fightful.com/wrestling/new-docuseries-ringleader-vince-mcmahon-and-the-dark-world-of-wrestling-to-premiere-in-january-janel-grant-interviewed": {
   "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
-  "at": "2026-12-15T11:45:06.578Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T11:45:06.578Z"
+  "at": "2026-12-15T11:48:29.773Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T11:48:29.773Z"
+ },
+ "https://www.fightful.com/wrestling/john-cena-classic-preview-start-time-how-to-watch-location-12-14": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T11:48:17.430Z"
+ },
+ "https://www.fightful.com/wrestling/bayley-becomes-number-one-contender-to-wwe-womens-world-title-on-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T11:48:17.234Z"
+ },
+ "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T11:48:16.618Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T08:06:42.682Z"
+ },
+ "https://www.fightful.com/wrestling/the-usos-and-solo-sikoa-return-on-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T11:48:16.462Z"
  },
  "https://www.fightful.com/wrestling/colton-theron-vaught-is-so-excited-to-show-people-the-improvements-hes-been-making-since-his-wwe-tryout": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -77,20 +99,10 @@
   "tries": 5,
   "lastTry": "2026-12-15T11:35:07.744Z"
  },
- "https://www.fightful.com/wrestling/john-cena-classic-preview-start-time-how-to-watch-location-12-14": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T11:32:08.587Z"
- },
  "https://www.fightful.com/mma/cain-velasquez-to-face-ciryl-gane-at-real-american-freestyle": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T11:32:08.481Z"
- },
- "https://www.fightful.com/wrestling/bayley-becomes-number-one-contender-to-wwe-womens-world-title-on-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T11:30:51.386Z"
  },
  "https://www.fightful.com/wrestling/bayley-wrestling-with-a-broken-hand": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -101,18 +113,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T11:30:51.180Z"
- },
- "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T11:30:50.707Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T08:06:42.682Z"
- },
- "https://www.fightful.com/wrestling/the-usos-and-solo-sikoa-return-on-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T11:30:50.578Z"
  },
  "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
