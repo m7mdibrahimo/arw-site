@@ -6,6 +6,13 @@
   "tries": 3,
   "lastTry": "2026-12-15T15:28:31.552Z"
  },
+ "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Cruiserweight Championship",
+  "retry": true,
+  "at": "2026-12-15T15:28:04.625Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T15:28:04.625Z"
+ },
  "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -117,13 +124,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T14:44:27.657Z"
- },
- "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تعكسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Gabe Sapolsky، المصدر بيتكلم عن Canyon Ceman (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-15T14:33:15.610Z",
-  "tries": 3,
-  "lastTry": "2026-12-15T14:33:15.610Z"
  },
  "https://www.ringsidenews.com/real-reason-rock-honored-his-mom-wwe-survivor-series": {
   "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
