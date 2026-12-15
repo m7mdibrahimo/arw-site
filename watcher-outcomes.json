@@ -2,63 +2,70 @@
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-14-2026-mascara-dorada-templario-xelhua-vs-soberano-jr-averno-yutani-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-15T07:34:40.595Z"
+  "at": "2026-12-15T07:39:38.379Z"
  },
  "https://www.fightful.com/wrestling/freelance-thunderbrawl-results-12-11": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-15T07:34:40.258Z",
+  "at": "2026-12-15T07:39:38.035Z",
   "tries": 6,
   "lastTry": "2026-12-15T05:14:09.318Z"
  },
  "https://www.fightful.com/wrestling/njpw-issues-storyline-fine-to-callum-newman": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-15T07:34:38.769Z"
+  "at": "2026-12-15T07:39:36.688Z"
  },
  "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T07:34:37.508Z"
+  "at": "2026-12-15T07:39:35.585Z"
  },
  "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T07:34:37.275Z"
+  "at": "2026-12-15T07:39:35.325Z"
  },
  "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T07:34:36.802Z"
+  "at": "2026-12-15T07:39:34.814Z"
  },
  "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T07:34:36.502Z"
+  "at": "2026-12-15T07:39:34.489Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T07:34:36.318Z",
+  "at": "2026-12-15T07:39:34.283Z",
   "tries": 1,
   "lastTry": "2026-12-15T03:11:41.585Z"
  },
  "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T07:34:36.077Z"
+  "at": "2026-12-15T07:39:34.031Z"
  },
  "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T07:34:35.656Z"
+  "at": "2026-12-15T07:39:33.586Z"
  },
  "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
   "reason": "شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-15T07:34:35.441Z",
+  "at": "2026-12-15T07:39:33.412Z",
   "tries": 3,
   "lastTry": "2026-12-15T06:28:49.309Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-john-cena-classic-results-12-14-2026-cody-rhodes-zilla-fatu-penta-kevin-owens-liv-morgan-ultranueva-more": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T07:39:27.654Z",
+  "tries": 8,
+  "lastTry": "2026-12-15T07:16:18.462Z"
  },
  "https://www.wrestlinginc.com/2344440/wwe-john-cena-classic-december-14-2026-results": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -73,13 +80,6 @@
   "at": "2026-12-15T07:20:49.043Z",
   "tries": 6,
   "lastTry": "2026-12-15T05:43:56.138Z"
- },
- "https://www.fightful.com/wrestling/wwe-john-cena-classic-results-12-14-2026-cody-rhodes-zilla-fatu-penta-kevin-owens-liv-morgan-ultranueva-more": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T07:16:18.462Z",
-  "tries": 8,
-  "lastTry": "2026-12-15T07:16:18.462Z"
  },
  "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
