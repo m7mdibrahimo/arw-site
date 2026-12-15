@@ -208,6 +208,10 @@
   function popNow(server, force) {
     var P = C.pop;
     if (!window.arwShowAds()) return false; // the membership began during this visit: no more pops, from this moment
+    // none at all on the page a visitor lands on from Google or any other site — not on a server, play or download
+    // either (owner 2026-12-16, after the show pages fell out of Google: «شيل اي حاجة تخليني مش متصدر», «ايا كانت
+    // الخساير»; INCIDENTS #1686). From the visit's second page on, as before.
+    if (!fromSite()) return false;
     var U = (P && P.urls && P.urls.length ? P.urls : [P && P.url]).filter(function (u) { return /^https:\/\//.test(u || ''); });
     if (!U.length) return false;
     var now = Date.now(), every = Math.max(1, Number(P.every) || 3), gap = Math.max(0, Number(P.seconds) || 0) * 1e3;
@@ -271,7 +275,7 @@
       // not on the page a visitor lands on from Google or any other site (owner 2026-12-15: «أيوه أوقفه», asked
       // whether to stop the pop on the first click of a visitor from Google): a new tab on the first tap is what sends
       // a searcher straight back to Google, and the show pages lost some 85% of their Google views after 12-09 (see
-      // social()). From the visit's second page every click counts again; a press of a server or play still opens one.
+      // social()). From the visit's second page every click counts again.
       if (!fromSite()) return;
       popNow(false);
     }, true);
@@ -394,7 +398,7 @@
       var t = e.target && e.target.closest && e.target.closest(PLAYER);
       if (!t || !e.isTrusted) return;
       popNow(true);
-      if (gate || Q.preroll === false || !window.arwShowAds()) return;
+      if (gate || Q.preroll === false || !fromSite() || !window.arwShowAds()) return; // never before the first page's show (#1686)
       e.preventDefault(); e.stopImmediatePropagation();
       preroll(t);
     }, true);

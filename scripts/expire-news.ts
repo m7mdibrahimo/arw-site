@@ -6,7 +6,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { deleteMedia } from "./media-store";
 
-export const KEEP_DAYS = 30;
+// 30 until 2026-12-16: the daily deletion had just begun (92 stories on 14 December, 108 on the 15th), right after the show
+// pages fell out of Google, and the owner asked for nothing to be deleted while the site recovers («اي حاجة بتتمسح من
+// الموقع ده بياثر جدا علي جوجل»). At 120 nothing goes before mid-March 2027 (INCIDENTS #1686).
+export const KEEP_DAYS = 120;
 const NEWS_DIR = "content/news";
 const PICTURE = /\/content\/images\/([A-Za-z0-9._-]+\.(?:jpe?g|png|webp|gif|avif))/gi;
 

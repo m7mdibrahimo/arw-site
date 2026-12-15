@@ -2499,6 +2499,13 @@ module.exports = function(eleventyConfig) {
     return outputPath && outputPath.endsWith(".html") && content.includes('name="arw-commentary"') ? require("./lib/arabic-commentary.cjs").commentaryHead(content) : content;
   });
 
+  // The head's names, keywords and description say what the page is, not every way it may be searched (lib/plain-head.cjs,
+  // INCIDENTS #1686). After arabicCommentary. The home page keeps its own: it kept its rank.
+  eleventyConfig.addTransform("plainHead", function(content, outputPath) {
+    if (!outputPath || !outputPath.endsWith(".html") || /(?:^|[\\/])_site[\\/]index\.html$/.test(outputPath)) return content;
+    return require("./lib/plain-head.cjs").plainHead(content);
+  });
+
   // Transform to strip all internal developer HTML comments from published pages for privacy & cleaner code
   eleventyConfig.addTransform("stripComments", function(content, outputPath) {
     if (outputPath && outputPath.endsWith(".html") && !outputPath.includes("/admin/")) {

@@ -120,8 +120,7 @@ test('a built Arabic-commentary show and its program page have no «مترجم»
       assert.ok(!ar.includes('مترجم'), `${slug}: «${(ar.match(/.{60}مترجم.{30}/) || [''])[0]}»`);
       assert.ok(!/subtitleLanguage/.test(ar), slug);
       assert.match(ar, /<title>[^<]*تعليق (?:ال)?عربي[^<]*<\/title>/, slug);
-      // the search forms (INCIDENTS #1393): first in the keywords and alternate names, the audio in Arabic on the broadcast
-      assert.match(ar, /"keywords": ?"[^"]*بالتعليق العربي[^"]*بالصوت العربي/, slug);
+      // the commentary is in its names; the long keyword lists went (INCIDENTS #1686)
       assert.match(ar, /"alternateName": ?\["[^"\]]*بالتعليق العربي"/, slug);
       assert.match(ar, /"@type": ?"BroadcastEvent"[^}]*"inLanguage": ?"ar"/, slug);
       assert.match(ar, /<h2 id="show-about-h">[^<]*بتعليق عربي/, slug);
@@ -131,7 +130,7 @@ test('a built Arabic-commentary show and its program page have no «مترجم»
     const normal = built('zz-test-1350-normal.md');
     assert.ok(!normal.includes('arw-commentary'));
     assert.match(normal, /<title>[^<]*كامل مترجم[^<]*<\/title>/);
-    assert.match(normal, /"subtitleLanguage": "ar"/);
+    assert.match(normal, /"subtitleLanguage": ?"ar"/);
     assert.match(normal, /<h2 id="show-about-h">[^<]*كامل مترجم/);
 
     // the program's library page: H1, count, intro, «الأخير» heading, head and JSON-LD — and its English copy
@@ -144,7 +143,6 @@ test('a built Arabic-commentary show and its program page have no «مترجم»
     // its head (INCIDENTS #1393): «… بالتعليق العربي … بالصوت العربي», the search forms in its keywords
     assert.match(lib, /<title>عروض الرو بالتعليق العربي \(عرض واحد\) — مشاهدة وتحميل WWE Test 1390 بالصوت العربي \| عرب راسلنج<\/title>/);
     assert.match(lib, /<meta name="description" content="كل عروض الرو بالتعليق العربي[^"]*بالصوت العربي/);
-    assert.match(lib, /"keywords": ?"[^"]*الرو بالتعليق العربي/);
     // the home page names these shows as a whole in its structured data, head only
     assert.match(fs.readFileSync('_site/index.html', 'utf8'), /"عروض المصارعة بالتعليق العربي"/);
     const libNormal = fs.readFileSync(path.join('_site', LIB_NORMAL), 'utf8');

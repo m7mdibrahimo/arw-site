@@ -10,12 +10,12 @@ import { ENGLISH_EDITION } from '../scripts/fightful-watcher';
 const story = (head: string, body = '') => `---\ntitle: "x"\n${head}\n---\n${body}`;
 const now = Date.parse('2026-11-22T12:00:00Z');
 
-test('INCIDENTS #1481: a story is expired 30 days after it reached the site (published_at, else date)', () => {
-  assert.equal(KEEP_DAYS, 30);
+test('INCIDENTS #1481: a story is expired KEEP_DAYS after it reached the site (published_at, else date)', () => {
+  assert.equal(KEEP_DAYS, 120); // 30 until 2026-12-16: nothing is deleted while the site recovers in Google (#1686)
   assert.equal(publishedAt(story('date: 2026-10-01T10:00:00.000+03:00\npublished_at: 2026-10-02T07:00:00.000Z')), Date.parse('2026-10-02T07:00:00.000Z'));
   assert.equal(publishedAt(story('date: "2026-10-01T10:00:00.000+03:00"')), Date.parse('2026-10-01T10:00:00.000+03:00'));
-  assert.equal(expired(story('published_at: 2026-10-22T11:00:00.000Z'), now), true);
-  assert.equal(expired(story('published_at: 2026-10-23T13:00:00.000Z'), now), false);
+  assert.equal(expired(story('published_at: 2026-07-25T11:00:00.000Z'), now), true);
+  assert.equal(expired(story('published_at: 2026-07-26T13:00:00.000Z'), now), false);
   assert.equal(expired(story('title2: no date at all'), now), false, 'a story with no date is never deleted');
 });
 

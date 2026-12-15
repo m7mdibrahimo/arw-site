@@ -20,8 +20,8 @@ function run(member: any, search = '', view?: string) {
   const el = () => ({ attrs: {} as any, setAttribute(k: string, v: string) { this.attrs[k] = v; } });
   const ctx: any = {
     localStorage: { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; }, removeItem: (k: string) => { delete store[k]; } },
-    location: { search },
-    document: { cookie: '', documentElement: { classList: { add: (c: string) => classes.add(c), contains: (c: string) => classes.has(c) } }, createElement: () => el(), head: { appendChild: (x: any) => { if (!String(x.src || '').startsWith('/assets/')) added.push(x); } } }, // the network scripts only (the site's own files — the snow, the frames' loader — are counted elsewhere)
+    URL, location: { search, host: 'arab-wrestling.com' }, // the visit's second page: a landing page gets none of these (INCIDENTS #1686)
+    document: { referrer: 'https://arab-wrestling.com/', cookie: '', documentElement: { classList: { add: (c: string) => classes.add(c), contains: (c: string) => classes.has(c) } }, createElement: () => el(), head: { appendChild: (x: any) => { if (!String(x.src || '').startsWith('/assets/')) added.push(x); } } }, // the network scripts only (the site's own files — the snow, the frames' loader — are counted elsewhere)
     Date,
   };
   ctx.window = ctx;
@@ -48,7 +48,7 @@ test('a member with the membership gets no ad scripts and no ad spots; everyone 
   // and if it begins mid-visit, the pop and the box before the show stop at once
   const sxjs = fs.readFileSync(path.join(__dirname, '../assets/sx.js'), 'utf8');
   assert.ok(sxjs.includes("if (!window.arwShowAds()) return false; // the membership began"));
-  assert.ok(sxjs.includes("if (gate || Q.preroll === false || !window.arwShowAds()) return;"));
+  assert.ok(sxjs.includes("if (gate || Q.preroll === false || !fromSite() || !window.arwShowAds()) return;"));
   // the spots, hidden for them from the first paint: the site's own and the usual networks'
   for (const sel of ['html.arw-is-prem .arw-ad', 'html.arw-is-prem [data-arw-ad]', 'html.arw-is-prem ins.adsbygoogle', 'html.arw-is-prem [id^="div-gpt-ad"]']) assert.ok(prem.html.includes(sel), sel);
   const none = env.render('theme-init.njk', { ads: { scripts: [] } });
@@ -91,7 +91,7 @@ test('the ad spots: frames on ads.arab-wrestling.com, never for «العضوية
   assert.ok(ads.player.wait >= 3 && ads.player.wait <= 10);
   assert.match(sx, /if \(!t \|\| !e\.isTrusted\) return;/, 'the play it starts afterwards isn\'t stopped again');
   assert.match(sx, /target\.click\(\)/);
-  assert.match(sx, /if \(gate \|\| Q\.preroll === false \|\| !window\.arwShowAds\(\)\) return;/, 'every server, one box at a time');
+  assert.match(sx, /if \(gate \|\| Q\.preroll === false \|\| !fromSite\(\) \|\| !window\.arwShowAds\(\)\) return;/, 'every server, one box at a time');
   assert.ok(!/shown = true/.test(sx), 'not only the first play');
   // the page loads it only for those who see ads, and not on the membership's own pages
   const init = env.render('theme-init.njk', { ads });
@@ -126,7 +126,7 @@ test('the pop: the first click of a visit, then every third click and every serv
   let now = Date.parse('2026-12-10T18:00:00');
   const opened: number[] = [];
   const mk = (S: Record<string, string>) => ({ getItem: (k: string) => S[k] ?? null, setItem: (k: string, v: string) => { S[k] = v; } });
-  const load = () => new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', src + 'return popNow;')(
+  const load = () => new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', 'var fromSite = function () { return true; };' + src + 'return popNow;')(
     { pop: { url: 'https://ad.example/x', every: 3, seconds: 30 } }, { open: () => opened.push(now), arwShowAds: () => true }, mk(store), mk(sess), { now: () => now });
   let popNow = load();
   const click = (server = false) => { now += 15e3; return popNow(server); };
@@ -145,7 +145,7 @@ test('the pop: the first click of a visit, then every third click and every serv
   assert.equal(opened.length, 6);
   // two networks take turns, one pop each
   { const urls: string[] = []; const S2: Record<string, string> = {}, T2: Record<string, string> = {}; let t2 = Date.parse('2026-12-12T18:00:00');
-    const pn = new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', src + 'return popNow;')(
+    const pn = new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', 'var fromSite = function () { return true; };' + src + 'return popNow;')(
       { pop: { urls: ['https://a.example/1', 'https://b.example/2'], every: 1, seconds: 5 } }, { open: (u: string) => urls.push(u), arwShowAds: () => true }, mk(S2), mk(T2), { now: () => t2 });
     for (let i = 0; i < 4; i++) { t2 += 6000; pn(false); }
     assert.deepEqual(urls, ['https://a.example/1', 'https://b.example/2', 'https://a.example/1', 'https://b.example/2']); }
@@ -306,6 +306,7 @@ test('Google first: no pop from a close button, a 3 s gap, no ad box over the pa
   assert.match(sx, /if \(!ref \|\| ref !== location\.host\) return;/, 'never on a page reached from Google or another site');
   // the pop on a click: never on the page a visitor lands on from outside (owner 2026-12-15: «أيوه أوقفه»)
   assert.match(sx, /if \(closeLike\(t\)\) return;\n(?:\s*\/\/[^\n]*\n)*\s*if \(!fromSite\(\)\) return;\n\s*popNow\(false\);/, 'no pop on a click on the landing page');
+  assert.match(sx, /function popNow\(server, force\) \{[\s\S]{0,700}?if \(!fromSite\(\)\) return false;/, 'no pop at all on the landing page, not on a server or a download either (#1686)');
 });
 
 test('the safe extras: a pinned phone strip and a «tired of ads?» note every 5th pop (owner 2026-12-12)', async () => {
@@ -319,4 +320,14 @@ test('the safe extras: a pinned phone strip and a «tired of ads?» note every 5
   assert.match(sx, /\.arw-pr,\.arw-go,\.arw-nudge,/, 'the note\'s own link opens no pop');
   assert.match(sx, /html\.arw-is-prem \.arw-anchor,html\.arw-is-prem \.arw-nudge\{display:none!important\}/);
   assert.match(sx, /if \(nb\) \{ nb\.style\.bottom/);
+});
+
+test('INCIDENTS #1686: the second network\'s over-the-page ads never load on the page a visitor lands on', () => {
+  const njk = fs.readFileSync(path.join(__dirname, '../_includes/theme-init.njk'), 'utf8');
+  const cond = njk.match(/<script>if\((window\.arwShowAds\(\)&&\(function\(\)\{.*?\}\)\(\))\)\{ /)![1];
+  const run = (referrer: string, ads = true) => new Function('window', 'document', 'location', 'return ' + cond)({ arwShowAds: () => ads }, { referrer }, { host: 'arab-wrestling.com' });
+  assert.equal(run('https://www.google.com/'), false);
+  assert.equal(run(''), false);
+  assert.equal(run('https://arab-wrestling.com/shows/'), true);
+  assert.equal(run('https://arab-wrestling.com/shows/', false), false, 'never for the membership');
 });
