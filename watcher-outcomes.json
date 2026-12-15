@@ -134,16 +134,6 @@
   "retry": true,
   "at": "2026-12-15T00:21:43.115Z"
  },
- "https://www.ringsidenews.com/stephanie-mcmahon-returns-wwe-during-john-cena-classic-raw-pre-show": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T00:11:45.534Z"
- },
- "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T00:11:09.784Z"
- },
  "https://www.fightful.com/wrestling/bayley-wrestling-with-a-broken-hand": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
