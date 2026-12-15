@@ -68,15 +68,41 @@ interface WatcherState {
  * الأخبار» (the owner asked for a reason next to every «اتخطى»). Bookkeeping only: keyed by the
  * source link, newest 400 kept. `retry` = the bot will try it again on its own.
  */
+/** `tries`/`lastTry`: how many times Gemini was used on it without a story going out, and when last. */
+export interface OutcomeNote { reason: string; retry: boolean; at: string; tries?: number; lastTry?: string }
 const OUTCOMES_FILE = path.join(process.cwd(), "watcher-outcomes.json");
-export function noteOutcome(link: string, reason: string, retry = false): void {
+export function noteOutcome(link: string, reason: string, retry = false, spent = false): void {
   if (!link) return;
   try {
-    const all: Record<string, { reason: string; retry: boolean; at: string }> = fs.existsSync(OUTCOMES_FILE) ? JSON.parse(fs.readFileSync(OUTCOMES_FILE, "utf-8")) : {};
-    all[link.replace(/\/+$/, "")] = { reason, retry, at: new Date().toISOString() };
+    const all: Record<string, OutcomeNote> = fs.existsSync(OUTCOMES_FILE) ? JSON.parse(fs.readFileSync(OUTCOMES_FILE, "utf-8")) : {};
+    const key = link.replace(/\/+$/, "");
+    const before = all[key];
+    const now = new Date().toISOString();
+    const tries = (before?.tries || 0) + (spent ? 1 : 0);
+    const lastTry = spent ? now : before?.lastTry;
+    all[key] = { reason, retry, at: now, ...(tries ? { tries, lastTry } : {}) };
     const kept = Object.entries(all).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at))).slice(0, 400);
     fs.writeFileSync(OUTCOMES_FILE, JSON.stringify(Object.fromEntries(kept), null, 1) + "\n", "utf-8");
   } catch { /* informational only */ }
+}
+
+/**
+ * A story that used Gemini and still didn't go out (refused by a check, no copy editor…) waits longer before each new
+ * try. Every run used to write the same stuck stories again from zero, every 3 minutes for 24 hours: the day's quota of
+ * the four keys was gone by midnight UTC and no news at all went up until it reset at 08:00 (INCIDENTS #1663). A new
+ * quota day (midnight in Los Angeles) opens every story again; a results report is live, so it never waits over 20 min.
+ */
+const RETRY_WAIT_MINUTES = [10, 20, 45, 90, 180, 360];
+const quotaDay = (ms: number) => new Date(ms).toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
+export function retryWaitMinutes(note: OutcomeNote | undefined, isResults = false, now = Date.now()): number {
+  const last = Date.parse(note?.lastTry || "");
+  if (!note?.tries || Number.isNaN(last) || quotaDay(last) !== quotaDay(now)) return 0;
+  const step = RETRY_WAIT_MINUTES[Math.min(note.tries, RETRY_WAIT_MINUTES.length) - 1];
+  const wait = isResults ? Math.min(step, 20) : step;
+  return Math.max(0, Math.ceil(wait - (now - last) / 60000));
+}
+function outcomeOf(link: string): OutcomeNote | undefined {
+  try { return JSON.parse(fs.readFileSync(OUTCOMES_FILE, "utf-8"))[link.replace(/\/+$/, "")]; } catch { return undefined; }
 }
 
 /** The panel's «إيقاف سحب الأخبار» switch (watcher-state.json → enabled), shared by all three news bots. */
@@ -2564,6 +2590,11 @@ export function dropUnfinishedLastMatch(plainText: string, modifiedGmt?: string)
 }
 
 let lastPostRetryable = false;
+let lastPostFinal = false;
+/** True when the last processPost() call decided the story never goes up (not important enough): mark it processed. */
+export function lastPostIsFinal(): boolean {
+  return lastPostFinal;
+}
 /** True when the last processPost() call skipped an article that is expected to
  *  become publishable later (e.g. results not filled in yet): don't mark it processed. */
 export function lastPostShouldRetry(): boolean {
@@ -4541,6 +4572,7 @@ export function newsWorthPublishing(priority: string | undefined, federation: st
 
 export async function processPost(post: any, customDate?: Date | string, bypassSpoilerFilter: boolean = false, options: { manual?: boolean; keepUrl?: boolean } = {}): Promise<boolean> {
   lastPostRetryable = false;
+  lastPostFinal = false;
   const postId = post.id;
   const rawTitle = post.title?.rendered?.replace(/&#8217;/g, "'").replace(/&#8216;/g, "'").replace(/&amp;/g, "&") || "News";
   const postUrl = post.link || "";
@@ -4652,6 +4684,13 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
       return false;
     }
   }
+  // Gemini was already used on it a moment ago and it didn't go out: wait before paying for it again (INCIDENTS #1663)
+  const wait = guardDuplicates ? retryWaitMinutes(outcomeOf(postUrl), isShowResultsArticle(rawTitle, plainText)) : 0;
+  if (wait) {
+    console.log(`[Watcher] 💤 Post #${postId} was tried a short while ago — next try in ${wait} min.`);
+    lastPostRetryable = true;
+    return false;
+  }
   // Results reports are never judged by title words (every episode of a show
   // shares them); the content + Gemini check below handles them.
   if (guardDuplicates && !isShowResultsArticle(rawTitle, plainText)) {
@@ -4721,7 +4760,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   const rewritten = await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl);
   if (!rewritten || !rewritten.title || !rewritten.body_markdown) {
     console.error(`[Watcher] Failed to rewrite post #${postId} with Gemini.`);
-    noteOutcome(postUrl, "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني", true);
+    noteOutcome(postUrl, "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني", true, !geminiQuotaExhausted());
+    lastPostRetryable = true; // without it Ringside/Wrestling Inc marked the story done and lost it
     return false;
   }
 
@@ -4754,7 +4794,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // instead of shipping an English-only headline live.
   if (!rewritten.title || !hasArabicScript(rewritten.title)) {
     console.error(`[Watcher] Refusing to publish post #${postId}: no valid Arabic title could be produced for "${rawTitle}".`);
-    noteOutcome(postUrl, "مقدرش يطلع عنوان عربي سليم، هيتحاول تاني", true);
+    noteOutcome(postUrl, "مقدرش يطلع عنوان عربي سليم، هيتحاول تاني", true, true);
+    lastPostRetryable = true;
     return false;
   }
 
@@ -4885,7 +4926,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
       const answer = await queryGemini(duplicatePrompt(draft, candidates), true, 0.1);
       if (!answer && suspectedDuplicate && !options.manual) {
         console.warn(`[Watcher] ⏳ Looks like ${suspectedDuplicate} but the same-story check didn't answer — retry next run.`);
-        noteOutcome(postUrl, "شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني", true);
+        noteOutcome(postUrl, "شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني", true, true);
         lastPostRetryable = true;
         return false;
       }
@@ -4925,15 +4966,17 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   let edits: ProofEdit[] | null = null;
   for (let attempt = 0; attempt < 2 && !edits; attempt++) {
     if (attempt) await new Promise(r => setTimeout(r, 5000));
-    edits = parseProofEdits(await queryGemini(
-      proofreadPrompt(draft, rawTitle, plainText, buildNamesGlossaryHint(`${rawTitle}\n${plainText}`), preIssues), true, 0.1));
+    const answer = await queryGemini(
+      proofreadPrompt(draft, rawTitle, plainText, buildNamesGlossaryHint(`${rawTitle}\n${plainText}`), preIssues), true, 0.1, 5000);
+    edits = parseProofEdits(answer);
+    if (answer && !edits) console.warn(`[Watcher] Copy editor's answer is unreadable (${answer.length} chars): ${answer.slice(0, 120)} … ${answer.slice(-80)}`);
   }
   if (edits) {
     ({ article: draft, applied: proofEdits } = applyProofEdits(draft, edits, `${rawTitle}\n${plainText}`));
     console.log(`[Watcher] ✍️ Copy editor applied ${proofEdits.length}/${edits.length} fixes.`);
   } else if (!options.manual) {
     console.warn(`[Watcher] ⏳ Copy editor unavailable for post #${postId} — not publishing unreviewed; retry next run.`);
-    noteOutcome(postUrl, "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني", true);
+    noteOutcome(postUrl, "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني", true, true);
     lastPostRetryable = true;
     return false;
   } else {
@@ -5197,7 +5240,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     // These are one-off Gemini glitches: a fresh translation next run usually comes out clean.
     if (blocking.some(i => RETRYABLE_QA_CODES.includes(i.code))) lastPostRetryable = true;
     console.error(`[Watcher] 🛑 Refusing to publish post #${postId}: ${blocking.map(i => `${i.message} «${i.excerpt}»`).join(" | ")}`);
-    noteOutcome(postUrl, `المراجعة رفضته: ${blocking.map(i => i.message).join("، ")}`, lastPostRetryable);
+    noteOutcome(postUrl, `المراجعة رفضته: ${blocking.map(i => i.message).join("، ")}`, lastPostRetryable, true);
     return false;
   }
   // A man's name with a feminine title verb («بروس بريتشارد تطالب») takes «ي» (INCIDENTS #1279).
@@ -5246,6 +5289,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // Only the news people read (INCIDENTS #1483): automatic runs skip the rest — remembered as done, never tried again
   if (!options.manual && !options.keepUrl && !newsWorthPublishing(socialVerdict?.priority, rewritten.federation || "WWE", isShowResultsArticle(rawTitle, plainText))) {
     console.log(`[Watcher] ⏭️ Post #${postId} skipped: not important enough (${socialVerdict?.priority || "unrated"}, ${rewritten.federation || "WWE"}) — «${rewritten.title}»`);
+    lastPostFinal = true;
     noteOutcome(postUrl, "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس");
     return false;
   }
@@ -5458,6 +5502,11 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
 
         // Pause 3.5 seconds between posts to respect API rate limits
         await new Promise(r => setTimeout(r, 3500));
+      } else if (lastPostIsFinal() && !state.processedIds.includes(postId)) {
+        // Judged not important: never written again. Only the other two bots recorded it, so this one wrote the same
+        // unimportant stories again on every run (INCIDENTS #1663).
+        state.processedIds.push(postId);
+        saveState(state);
       }
 
       if (options.forceLatest && processedCount >= 1) {

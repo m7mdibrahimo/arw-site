@@ -7,6 +7,7 @@
 // reset their social state, re-posting them to Telegram/Facebook (2026-09-24).
 //   npx tsx scripts/merge-watcher-state.ts <saved-local-copy> <state-file>
 import fs from "fs";
+import { execFileSync } from "child_process";
 
 export function mergeStates(local: any, remote: any): any {
   const ids: number[] = [...(remote.processedIds || [])];
@@ -23,6 +24,20 @@ export function mergeStates(local: any, remote: any): any {
   return merged;
 }
 
+/** Both bots' notes on the source stories: the newer note of each story wins, with the higher count of tries (the count
+ *  decides how long a stuck story waits — INCIDENTS #1663). Newest 400, as noteOutcome keeps them. */
+export function mergeOutcomes(local: Record<string, any>, remote: Record<string, any>): Record<string, any> {
+  const out: Record<string, any> = { ...remote };
+  for (const [link, mine] of Object.entries(local)) {
+    const theirs = out[link];
+    if (!theirs) { out[link] = mine; continue; }
+    const newer = String(mine.at) >= String(theirs.at) ? mine : theirs;
+    const tries = Math.max(mine.tries || 0, theirs.tries || 0);
+    out[link] = tries ? { ...newer, tries, lastTry: [mine.lastTry, theirs.lastTry].filter(Boolean).sort().pop() } : newer;
+  }
+  return Object.fromEntries(Object.entries(out).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at))).slice(0, 400));
+}
+
 if (require.main === module) {
   const [savedLocal, target] = process.argv.slice(2);
   if (!fs.existsSync(savedLocal) || !fs.existsSync(target)) process.exit(0);
@@ -30,4 +45,13 @@ if (require.main === module) {
     const merged = mergeStates(JSON.parse(fs.readFileSync(savedLocal, "utf-8")), JSON.parse(fs.readFileSync(target, "utf-8")));
     fs.writeFileSync(target, JSON.stringify(merged, null, 2), "utf-8");
   } catch (e) { console.error("state merge skipped:", e); }
+  // This run's notes as they were before the rebase (ORIG_HEAD): the remote copy wins the conflict and dropped them.
+  if (target === "watcher-state.json") {
+    try {
+      const mine = JSON.parse(execFileSync("git", ["show", "ORIG_HEAD:watcher-outcomes.json"], { encoding: "utf-8", stdio: ["ignore", "pipe", "ignore"], maxBuffer: 32e6 }));
+      let theirs: Record<string, any> = {};
+      try { theirs = JSON.parse(fs.readFileSync("watcher-outcomes.json", "utf-8")); } catch { /* broken by the conflict: ours alone */ }
+      fs.writeFileSync("watcher-outcomes.json", JSON.stringify(mergeOutcomes(mine, theirs), null, 1) + "\n", "utf-8");
+    } catch { /* nothing was rebased */ }
+  }
 }

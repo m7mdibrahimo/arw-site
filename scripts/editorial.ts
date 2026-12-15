@@ -81,14 +81,22 @@ ${article.body}
 
 export function parseProofEdits(raw: string | null): ProofEdit[] | null {
   if (!raw) return null;
+  const valid = (list: any[]): ProofEdit[] => list.filter((e: any) => e && ["title", "body", "tags"].includes(e.field)
+    && typeof e.find === "string" && typeof e.replace === "string");
+  const text = raw.trim().replace(/^```(?:json)?\s*|\s*```$/g, "");
   try {
-    const json = JSON.parse(raw.replace(/^```(?:json)?\s*|\s*```$/g, ""));
-    if (!Array.isArray(json?.edits)) return null;
-    return json.edits.filter((e: any) => e && ["title", "body", "tags"].includes(e.field)
-      && typeof e.find === "string" && typeof e.replace === "string");
-  } catch {
-    return null;
+    const json = JSON.parse(text);
+    const list = Array.isArray(json) ? json : json?.edits; // the backup models answer with the bare list at times
+    return Array.isArray(list) ? valid(list) : null;
+  } catch { /* cut short or with words around it: below */ }
+  // An answer cut in the middle still holds whole corrections: throwing it away threw the whole written story with it,
+  // and the next run paid for all of it again (INCIDENTS #1663). At least one whole correction, or it isn't a review.
+  const whole: any[] = [];
+  for (const m of text.match(/\{[^{}]*"field"(?:[^"{}]|"(?:[^"\\]|\\.)*")*\}/g) || []) {
+    try { whole.push(JSON.parse(m)); } catch { /* not whole */ }
   }
+  const edits = valid(whole);
+  return edits.length ? edits : null;
 }
 
 const latinWords = (t: string) => (t.match(/[A-Za-z][A-Za-z'’.-]*/g) || []).map(w => w.toLowerCase());
