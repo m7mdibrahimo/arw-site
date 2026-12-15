@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-raw-ranks-9-globally-netflix-december-7-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:52:31.079Z"
+ },
  "https://www.fightful.com/wrestling/speedball-mike-bailey-declares-mistico-the-greatest-wrestler-of-all-time-discusses-who-is-aews-ace": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2085,10 +2090,5 @@
   "reason": "المراجعة رفضته: فعل مثنى («يحظيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
   "at": "2026-12-10T14:24:03.863Z"
- },
- "https://www.ringsidenews.com/lars-sullivan-accuses-kayla-braxton-lying-about-sexually-assaulted": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T14:11:40.769Z"
  }
 }
