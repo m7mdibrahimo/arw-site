@@ -6654,7 +6654,7 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان اكس تي 08.12.2026 مترجم",
-    "lastAttempt": 1797357959284,
+    "lastAttempt": 1797358787842,
     "errors": {
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
     },
@@ -7149,6 +7149,24 @@
     "title": "عرض الرو بطولة جون سينا كلاسيك 14.12.2026 مترجم",
     "lastAttempt": 1797355353692,
     "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261215200815-wwe-raw-14-12-2026-تعليق-عربي": {
+    "publishedAt": null,
+    "facebook_reel": false,
+    "facebook_story": false,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض الرو 14.12.2026 (تعليق عربي)",
+    "lastAttempt": 1797358793351,
+    "errors": {
+      "facebook_reel": "النشر متاح للمحتوى الجديد فقط من وقت بدء التشغيل؛ المحتوى القديم أو غير المؤكد مستبعد.",
+      "facebook_story": "النشر متاح للمحتوى الجديد فقط من وقت بدء التشغيل؛ المحتوى القديم أو غير المؤكد مستبعد.",
+      "instagram_reel": "النشر متاح للمحتوى الجديد فقط من وقت بدء التشغيل؛ المحتوى القديم أو غير المؤكد مستبعد.",
+      "instagram_story": "النشر متاح للمحتوى الجديد فقط من وقت بدء التشغيل؛ المحتوى القديم أو غير المؤكد مستبعد."
+    },
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
