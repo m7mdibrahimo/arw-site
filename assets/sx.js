@@ -268,6 +268,11 @@
       // يضيع من خانات البحث … شيلها»): an ad opening from «×» or «Close» is the «misleading» element Chrome's review
       // names, and a site found doing it loses its pops and may be marked in Google — the close buttons of 12-10 are out
       if (closeLike(t)) return;
+      // not on the page a visitor lands on from Google or any other site (owner 2026-12-15: «أيوه أوقفه», asked
+      // whether to stop the pop on the first click of a visitor from Google): a new tab on the first tap is what sends
+      // a searcher straight back to Google, and the show pages lost some 85% of their Google views after 12-09 (see
+      // social()). From the visit's second page every click counts again; a press of a server or play still opens one.
+      if (!fromSite()) return;
       popNow(false);
     }, true);
     // a click inside a player (owner 2026-12-12: «ده غير المشغلات نفسها يكون فيها صفحات منبثقة»): the player is another

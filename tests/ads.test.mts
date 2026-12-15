@@ -304,6 +304,8 @@ test('Google first: no pop from a close button, a 3 s gap, no ad box over the pa
   assert.equal(ads.pop.seconds, 3);
   assert.deepEqual(ads.pageGate, { wait: 0 }, 'the box between pages: no countdown');
   assert.match(sx, /if \(!ref \|\| ref !== location\.host\) return;/, 'never on a page reached from Google or another site');
+  // the pop on a click: never on the page a visitor lands on from outside (owner 2026-12-15: «أيوه أوقفه»)
+  assert.match(sx, /if \(closeLike\(t\)\) return;\n(?:\s*\/\/[^\n]*\n)*\s*if \(!fromSite\(\)\) return;\n\s*popNow\(false\);/, 'no pop on a click on the landing page');
 });
 
 test('the safe extras: a pinned phone strip and a «tired of ads?» note every 5th pop (owner 2026-12-12)', async () => {
