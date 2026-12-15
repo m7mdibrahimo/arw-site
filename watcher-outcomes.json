@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwes-946-faction-failing-boost-ratings-ticket-sales-despite-youtube-success": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T14:44:27.657Z"
+ },
  "https://www.wrestlinginc.com/2346225/tna-matt-hardy-reacts-report-departure-source": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -2061,10 +2066,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T01:35:36.904Z"
- },
- "https://www.wrestlinginc.com/2341627/snoop-dogg-aew-revolution-2027-biopic-unavailable-mercedes-mone": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-10T00:25:48.427Z"
  }
 }
