@@ -1,4 +1,128 @@
 {
+ "https://www.fightful.com/wrestling/speedball-mike-bailey-declares-mistico-the-greatest-wrestler-of-all-time-discusses-who-is-aews-ace": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:35:19.385Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-announces-match-card-for-radio-crazy-rock-festival": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-15T20:35:02.795Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T20:35:02.795Z"
+ },
+ "https://www.fightful.com/wrestling/colton-theron-vaught-talks-signing-with-mlw-says-he-is-chomping-at-the-bit-to-get-in-the-ring-for-them": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:33:41.918Z"
+ },
+ "https://www.fightful.com/wrestling/speedball-mike-bailey-says-he-and-andrade-el-idolo-are-keeping-united-empire-united-in-the-us-says-things-in-japan-are-a-little-bit-weird": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:31:21.465Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-doesnt-understand-the-antonio-inoki-hype-says-hes-a-lanky-bumbling-loser": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:30:14.444Z"
+ },
+ "https://www.fightful.com/wrestling/charlotte-flair-i-wanted-to-be-best-version-of-myself-for-izzi-dame-at-wwe-john-cena-classic": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-15T20:29:56.914Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T20:29:56.914Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-on-ryohei-oiwa-match-to-prove-that-youre-the-best-wrestler-in-the-world-you-have-to-wrestle-everybody-around-the-world": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:25:37.773Z"
+ },
+ "https://www.fightful.com/wrestling/jevon-evans-says-he-trick-williams-and-oba-femi-have-their-own-group-chat-called-nxt3": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:22:40.671Z"
+ },
+ "https://www.fightful.com/wrestling/aew-files-to-trademark-three-count-club": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:21:59.305Z"
+ },
+ "https://www.fightful.com/wrestling/jevon-evans-says-jey-uso-has-low-key-been-his-day-one-since-hes-been-at-nxt-tells-me-what-im-doing-right-and-doing-wrong": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:20:26.867Z"
+ },
+ "https://www.fightful.com/wrestling/never-6-man-tag-title-match-njpw-world-tv-title-bout-added-to-road-to-tokyo-dome-shows": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيتكلم عن Tokyo Dome (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-15T20:19:06.957Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T20:19:06.957Z"
+ },
+ "https://www.fightful.com/wrestling/jevon-evans-says-he-unplugs-from-wrestling-through-music-and-cartoons-says-jey-uso-and-trick-williams-be-watching-cartoons-too": {
+  "reason": "المراجعة رفضته: فعل مثنى («يتابعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-15T20:15:44.041Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T20:15:44.041Z"
+ },
+ "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:13:55.322Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:12:47.785Z"
+ },
+ "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:12:47.494Z"
+ },
+ "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:12:47.340Z"
+ },
+ "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:12:47.217Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T08:19:46.126Z"
+ },
+ "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:12:47.093Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:12:46.853Z"
+ },
+ "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:12:46.619Z"
+ },
+ "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:12:46.418Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T03:11:41.585Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه LA Knight، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فردي، المواجهة الرابعة: نزال فرق، المواجهة الخامسة: نزال على بطولة WWE للفرق، المواجهة السادسة: نزال ثلاثي، الحدث الرئيسي (Main Event): نزال فرق — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-15T20:12:46.281Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T20:12:46.281Z"
+ },
  "https://www.wrestlinginc.com/2347131/wwe-nxt-shiloh-hill-john-cena-classic-comments-coming-up-short": {
   "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)، اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي",
   "retry": true,
@@ -6,12 +130,24 @@
   "tries": 2,
   "lastTry": "2026-12-15T20:10:50.692Z"
  },
+ "https://www.fightful.com/wrestling/alisha-edwards-re-signs-with-tna-wrestling-2": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T20:10:49.111Z"
+ },
  "https://www.ringsidenews.com/tony-khan-admits-wwe-nxt-playing-backstage-during-aews-wednesday-night-wars": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-15T20:10:48.621Z",
   "tries": 3,
   "lastTry": "2026-12-15T20:10:48.621Z"
+ },
+ "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:08:42.747Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T08:06:42.682Z"
  },
  "https://www.ringsidenews.com/stephanie-vaquer-shuts-down-la-hiedra-speculation-missing-wwe-john-cena-classic": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -59,55 +195,6 @@
   "retry": false,
   "at": "2026-12-15T17:02:39.522Z"
  },
- "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:50.631Z"
- },
- "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:50.393Z"
- },
- "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:50.137Z"
- },
- "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:50.003Z"
- },
- "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:49.899Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T08:19:46.126Z"
- },
- "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:49.794Z"
- },
- "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:49.599Z"
- },
- "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:49.404Z"
- },
- "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:49.238Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T03:11:41.585Z"
- },
  "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -132,13 +219,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T17:00:48.432Z"
- },
- "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:47.895Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T08:06:42.682Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
@@ -2010,75 +2090,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T14:11:40.769Z"
- },
- "https://www.ringsidenews.com/rhea-ripley-pushes-wwe-bring-wrestlemania-australia": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T14:06:44.422Z"
- },
- "https://www.ringsidenews.com/ethan-case-arrested-felony-charge-allegedly-pocketing-money-meant-wrestlers": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T13:17:35.107Z"
- },
- "https://www.ringsidenews.com/how-wwe-turned-every-inch-its-product-advertising-space": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T12:47:55.208Z"
- },
- "https://www.fightful.com/boxing/tyson-fury-vs-anthony-joshua-betting-odds-courtesy-of-mybookie": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T12:39:26.199Z"
- },
- "https://www.ringsidenews.com/izzi-dame-reveals-current-relationship-status": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T12:33:17.858Z"
- },
- "https://www.fightful.com/wrestling/julissa-mexa-signs-with-aew": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T10:20:57.944Z"
- },
- "https://www.fightful.com/wrestling/uprising-womens-athletes-12-results-12-4-results": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T09:29:02.200Z"
- },
- "https://www.fightful.com/wrestling/road-dogg-reveals-his-mount-rushmore-of-professional-wrestling": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T09:24:39.260Z"
- },
- "https://www.wrestlinginc.com/2341760/aew-dynamite-winter-coming-december-9-2026-hated-loved-opinion-review": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T08:53:59.144Z"
- },
- "https://www.fightful.com/wrestling/roman-gladiator-death-match-set-for-produce-event-wwe-nxt-highlights-more-fight-size": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T08:52:09.796Z"
- },
- "https://www.wrestlinginc.com/2338627/aew-nick-wayne-pulls-back-curtain-streamer-persona": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Agent Zero",
-  "retry": true,
-  "at": "2026-12-10T08:47:57.976Z"
- },
- "https://www.fightful.com/wrestling/road-dogg-reveals-his-favorite-part-of-wrestling-in-wwe": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T08:42:36.381Z"
- },
- "https://www.ringsidenews.com/penta-breaks-silence-backlash-controversial-rey-mysterio-comments": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T08:37:31.445Z"
- },
- "https://www.ringsidenews.com/deonna-purrazzos-aew-contract-set-expire-soon": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T08:24:11.242Z"
  }
 }
