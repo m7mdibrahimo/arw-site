@@ -1,5 +1,35 @@
 [
   {
+    "id": 343222,
+    "link": "https://www.fightful.com/wrestling/izzy-moreno-recalls-support-from-tjp-and-reby-hardy-during-2018-controversy/",
+    "date": "2026-12-15T11:00:00",
+    "date_gmt": "2026-12-15T16:00:00",
+    "title": {
+      "rendered": "Izzy Moreno Recalls Support From TJP And Reby Hardy During 2018 Controversy"
+    },
+    "featured_image": ""
+  },
+  {
+    "id": 344121,
+    "link": "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns/",
+    "date": "2026-12-15T10:33:08",
+    "date_gmt": "2026-12-15T15:33:08",
+    "title": {
+      "rendered": "The Rock Says He Is Not Retired, Will Pick Up The Microphone When He Returns"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/30224654/maxresdefault-161.jpg"
+  },
+  {
+    "id": 344118,
+    "link": "https://www.fightful.com/wrestling/ryan-nemeth-re-signs-with-tna/",
+    "date": "2026-12-15T10:30:53",
+    "date_gmt": "2026-12-15T15:30:53",
+    "title": {
+      "rendered": "Ryan Nemeth Re-Signs With TNA"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15101620/Ryan-Nemeth-e1797347816717.jpg"
+  },
+  {
     "id": 344112,
     "link": "https://www.fightful.com/wrestling/chris-hemsworth-narrates-promo-package-for-the-wwe-x-aaa-worlds-collide-doomsday-event/",
     "date": "2026-12-15T10:10:48",
@@ -268,35 +298,5 @@
       "rendered": "Watch: Countdown to The John Cena Classic: Dec. 14, 2026"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14170641/maxresdefault-77.jpg"
-  },
-  {
-    "id": 343992,
-    "link": "https://www.fightful.com/wrestling/shotaro-ashino-leaving-ajpw/",
-    "date": "2026-12-14T16:35:45",
-    "date_gmt": "2026-12-14T21:35:45",
-    "title": {
-      "rendered": "Shotaro Ashino Leaving AJPW"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/04172438/Screenshot-119.png"
-  },
-  {
-    "id": 343990,
-    "link": "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens/",
-    "date": "2026-12-14T16:30:37",
-    "date_gmt": "2026-12-14T21:30:37",
-    "title": {
-      "rendered": "Details On New AEW Contract For Anthony Bowens"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/07/02104755/maxresdefault-56.jpg"
-  },
-  {
-    "id": 343993,
-    "link": "https://www.fightful.com/wrestling/freelance-thunderbrawl-results-12-11/",
-    "date": "2026-12-14T16:15:02",
-    "date_gmt": "2026-12-14T21:15:02",
-    "title": {
-      "rendered": "Freelance Thunderbrawl Results (12/11)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14161430/Screenshot-2026-12-14-at-4.14.16-PM.png"
   }
 ]
