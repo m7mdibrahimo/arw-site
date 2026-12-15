@@ -1602,6 +1602,10 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   // names no show — the promotion alone is not a show. Name the show («في عرض WWE RAW») or drop the phrase.
   const bareShow = /(?<![ء-ي])(?:في|خلال|ضمن)\s+(?:عرض|عروض)\s+(?:WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|GCW|MLW)\s*$/.exec((title || "").trim());
   if (bareShow) issues.push({ code: "title_vague_topic", severity: "error", field: "title", message: "العنوان بيخلص بـ«في عرض WWE» من غير اسم العرض — اسم الاتحاد مش عرض: اكتب العرض («في عرض WWE RAW») أو احذف العبارة", excerpt: bareShow[0] });
+  // «أبرز الرابحين والخاسرين لهذا الأسبوع 2026» (2026-12-15): the source's date «(December 14, 2026)» became a bare
+  // year after «هذا الأسبوع» — a relative period needs no year and the year tells the reader nothing.
+  const periodYear = /(?:هذا|لهذا|خلال|في)\s+(?:الأسبوع|الشهر|اليوم|الليلة)(?:\s+(?:الجاري|الحالي|الماضي))?\s*\(?\s*20\d\d\)?\s*$/.exec((title || "").trim());
+  if (periodYear) issues.push({ code: "title_vague_topic", severity: "error", field: "title", message: "سنة بعد «هذا الأسبوع/الشهر» في آخر العنوان ملهاش معنى — احذف السنة واكتب الخبر نفسه (أسماء أبرز الرابحين/الخاسرين)", excerpt: periodYear[0] });
   const missingPrep = titleMissingPreposition(title || "");
   const champsOnly = titleChampionsWithoutName(title || "");
   if (champsOnly) issues.push({ code: "title_champions_no_name", severity: "error", field: "title", message: "العنوان بيذكر صاحب الكلام بلقبه بس («أبطال AEW العالمي للفرق:») — اكتب اسمه («ذا يانغ باكس:»)", excerpt: champsOnly });
