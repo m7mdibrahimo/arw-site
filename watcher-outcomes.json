@@ -1,4 +1,90 @@
 {
+ "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:57:01.277Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:57:01.167Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:57:01.025Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:57:00.774Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:57:00.601Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:57:00.257Z"
+ },
+ "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:59.772Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:59.663Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T16:47:10.746Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:59.522Z"
+ },
+ "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:59.255Z"
+ },
+ "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:59.114Z"
+ },
+ "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:59.005Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T08:19:46.126Z"
+ },
+ "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:58.896Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:58.686Z"
+ },
+ "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:58.480Z"
+ },
+ "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T20:56:58.103Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T08:06:42.682Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-12-7-records-2-3m-global-views-on-netflix": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -37,48 +123,6 @@
   "tries": 2,
   "lastTry": "2026-12-15T20:46:55.372Z"
  },
- "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:46:04.116Z"
- },
- "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:45:07.935Z"
- },
- "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:45:07.682Z"
- },
- "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:45:07.547Z"
- },
- "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:45:07.442Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T08:19:46.126Z"
- },
- "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:45:07.338Z"
- },
- "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:45:07.142Z"
- },
- "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:45:06.944Z"
- },
  "https://www.fightful.com/wrestling/gran-cochisse-passes-away": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -90,13 +134,6 @@
   "at": "2026-12-15T20:43:37.466Z",
   "tries": 2,
   "lastTry": "2026-12-15T20:43:37.466Z"
- },
- "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:42:27.990Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T08:06:42.682Z"
  },
  "https://www.fightful.com/wrestling/speedball-mike-bailey-declares-mistico-the-greatest-wrestler-of-all-time-discusses-who-is-aews-ace": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -234,13 +271,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T17:00:48.432Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-15T16:47:10.746Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T16:47:10.746Z"
  },
  "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2060,35 +2090,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T17:02:29.681Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-to-face-baron-corbin-on-12-11-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-10T16:45:00.394Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-winter-coming-broadcast-botched-major-technical-issues-tbs": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-10T16:17:51.051Z"
- },
- "https://www.fightful.com/wrestling/andrade-el-idolo-returning-to-cmll-at-arena-coliseo": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T15:43:49.766Z"
- },
- "https://www.wrestlinginc.com/2341804/wwe-smackdown-viewership-ratings-november-27-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-11-27)",
-  "retry": false,
-  "at": "2026-12-10T15:35:08.158Z"
- },
- "https://www.ringsidenews.com/mjf-defends-john-cena-against-people-judging-him-not-wanting-kids": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-10T14:55:59.486Z"
- },
- "https://www.fightful.com/wrestling/la-knight-when-this-ride-is-over-its-over": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-10T14:27:41.588Z"
  }
 }
