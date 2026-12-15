@@ -12,7 +12,7 @@
 // isLikelyDuplicateOfRecentCoverage().
 import fs from "fs";
 import path from "path";
-import { newsBotsPaused, processPost, deduplicateNewsFiles, findKnownArabicNames, geminiQuotaExhausted, lastPostShouldRetry, englishCatchUp } from "./fightful-watcher";
+import { newsBotsPaused, processPost, writingOrder, deduplicateNewsFiles, findKnownArabicNames, geminiQuotaExhausted, lastPostShouldRetry, englishCatchUp } from "./fightful-watcher";
 
 if (fs.existsSync(".env")) {
   try {
@@ -275,7 +275,7 @@ export async function runWrestlingIncWatcher(options: { dryRun?: boolean; maxPer
   let processedCount = 0;
   const maxPerRun = options.maxPerRun ?? 5;
 
-  for (const item of [...items].reverse()) {
+  for (const item of writingOrder([...items].reverse(), (i) => i.title, (i) => i.link)) {
     const id = stableIdFromGuid(item.guid);
     if (state.processedIds.includes(id)) continue;
 

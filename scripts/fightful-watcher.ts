@@ -105,6 +105,27 @@ function outcomeOf(link: string): OutcomeNote | undefined {
   try { return JSON.parse(fs.readFileSync(OUTCOMES_FILE, "utf-8"))[link.replace(/\/+$/, "")]; } catch { return undefined; }
 }
 
+/** 0 = a big show's results, a title change, a return, a death, a release…; 1 = other news; 2 = a small show's results. */
+export function storyRank(title: string): number {
+  const big = /\b(WWE|NXT|Raw|SmackDown|WrestleMania|SummerSlam|Royal Rumble|Survivor Series|AEW|Dynamite|Collision|TNA|UFC)\b/i.test(title);
+  if (/\bresults\b/i.test(title)) return big ? 0 : 2;
+  if (/\b(wins?|won|captures?|crowned|new)\b.*\b(championships?|champions?|titles?)\b/i.test(title)) return 0;
+  if (/\b(dies|died|dead|death|passes away|passed away|released|retires|retirement)\b/i.test(title)) return 0;
+  if (big && /\b(returns?|debuts?|signs?|injury|injured)\b/i.test(title)) return 0;
+  return 1;
+}
+
+/**
+ * The order the bots write in: oldest first. But when stories are already waiting because Gemini had no quota, what is
+ * left of it goes to the biggest first: on 2026-12-15 the day's last requests went to a small independent show's results
+ * while Zilla Fatu's John Cena Classic win and the show's own results waited until morning (INCIDENTS #1667).
+ */
+const NO_GEMINI = "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني";
+export function writingOrder<T>(oldestFirst: T[], title: (x: T) => string, link: (x: T) => string, note = outcomeOf): T[] {
+  const starved = oldestFirst.some((x) => { const n = note(link(x) || ""); return n?.retry && n.reason === NO_GEMINI; });
+  return starved ? [...oldestFirst].sort((a, b) => storyRank(title(a) || "") - storyRank(title(b) || "")) : oldestFirst;
+}
+
 /** The panel's «إيقاف سحب الأخبار» switch (watcher-state.json → enabled), shared by all three news bots. */
 export function newsBotsPaused(): boolean {
   try { return JSON.parse(fs.readFileSync(STATE_FILE, "utf-8")).enabled === false; } catch { return false; }
@@ -4791,7 +4812,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   const rewritten = await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl);
   if (!rewritten || !rewritten.title || !rewritten.body_markdown) {
     console.error(`[Watcher] Failed to rewrite post #${postId} with Gemini.`);
-    noteOutcome(postUrl, "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني", true, !geminiQuotaExhausted());
+    noteOutcome(postUrl, NO_GEMINI, true, !geminiQuotaExhausted());
     lastPostRetryable = true; // without it Ringside/Wrestling Inc marked the story done and lost it
     return false;
   }
@@ -5475,7 +5496,7 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
     let processedCount = 0;
 
     // Process from oldest to newest among the fetched batch
-    const candidatePosts = [...posts].reverse();
+    const candidatePosts = writingOrder([...posts].reverse(), (p) => p.title?.rendered, (p) => p.link);
 
     for (const post of candidatePosts) {
       const postId = post.id;
