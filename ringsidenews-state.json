@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802273127,
     802273167,
     802273209,
     802273062,
@@ -999,11 +998,23 @@
     802283622,
     802283629,
     802283648,
-    802283637
+    802283637,
+    802283660
   ],
-  "lastChecked": "2026-12-15T19:23:19.729Z",
+  "lastChecked": "2026-12-15T19:29:57.898Z",
   "feedFailures": 0,
   "waiting": [
+    {
+      "title": "Tony Khan Admits WWE NXT Was Playing Backstage During AEW’s Wednesday Night Wars",
+      "link": "https://www.ringsidenews.com/tony-khan-admits-wwe-nxt-playing-backstage-during-aews-wednesday-night-wars/",
+      "guid": "https://www.ringsidenews.com/?p=2283646",
+      "pubDate": "Tue, 15 Dec 2026 19:24:55 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/tony-khan-admits-wwe-nxt-was-playing-backstage-during-aews-wednesday-night-wars-42.jpg?x24493",
+      "categories": [
+        "AEW News",
+        "Tony Khan"
+      ]
+    },
     {
       "title": "Lince Dorado Exposes Brutal Rejection Email From Former WWE Executive",
       "link": "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive/",

@@ -1,4 +1,11 @@
 {
+ "https://www.ringsidenews.com/tony-khan-admits-wwe-nxt-playing-backstage-during-aews-wednesday-night-wars": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-15T19:29:57.895Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T19:29:57.895Z"
+ },
  "https://www.ringsidenews.com/another-tna-wrestling-star-signs-new-contract-ahead-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2071,10 +2078,5 @@
   "reason": "المراجعة رفضته: كلمة عربية مقطوعة من حرفين («لت») — اكتب الكلمة كاملة، المصدر بيتكلم عن Renee Paquette (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kyle Fletcher (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
   "at": "2026-12-10T08:21:44.829Z"
- },
- "https://www.ringsidenews.com/wwe-smackdown-viewership-sees-slight-increase-december-4-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-10T08:20:23.894Z"
  }
 }
