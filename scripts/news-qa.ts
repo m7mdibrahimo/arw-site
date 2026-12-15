@@ -2112,7 +2112,11 @@ export function tonightInTitle(title: string, now = Date.now()): string {
   const re = new RegExp(`\\s*(?:يوم|ليلة|بتاريخ)?\\s*(?:(?:الأحد|الاثنين|الإثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت)\\s+)?\\(?(\\d{1,2})\\s+(${months.join("|")})(?:\\s+\\d{4})?\\)?`, "g");
   // «WWE RAW ال 12 أكتوبر» (the date came after a stray «ال») must not become «ال الليلة» (INCIDENTS #466),
   // nor «WWE RAW ل 16 نوفمبر» «ل الليلة» (INCIDENTS #1370)
-  return title.replace(re, (all, day, month, offset: number, whole: string) => (+day === d && months.indexOf(month) === m && !/(الأسبوع|الشهر|اليوم)\s*$/.test(whole.slice(0, offset)) ? " الليلة" : all)).replace(/(^|\s)(?:ال|لـ?)\s+الليلة/g, "$1الليلة").replace(/\s{2,}/g, " ").trim();
+  // A title that already says «الليلة» just loses the date: «عرض WWE NXT الليلة: … والموقع (15 ديسمبر)» went live with
+  // «الليلة» twice, after the repeated-word check had passed (INCIDENTS #1677)
+  let said = /(?<![ء-ي])الليلة(?![ء-ي])/.test(title);
+  const tonight = () => (said ? "" : ((said = true), " الليلة"));
+  return title.replace(re, (all, day, month, offset: number, whole: string) => (+day === d && months.indexOf(month) === m && !/(الأسبوع|الشهر|اليوم)\s*$/.test(whole.slice(0, offset)) ? tonight() : all)).replace(/(^|\s)(?:ال|لـ?)\s+الليلة/g, "$1الليلة").replace(/\s{2,}/g, " ").trim();
 }
 
 /**

@@ -14264,6 +14264,8 @@
  {"wrong":"Cross-Rhodes","right":"Cross Rhodes","note":"اسم الحركة من غير شرطة (INCIDENTS #1672)"},
  {"wrong":"إي إس بي إن وايد وورلد أوف سبورتس","right":"ESPN Wide World of Sports","note":"اسم المجمع بيتكتب إنجليزي (INCIDENTS #1672)"},
  {"wrong":"والقصيري","right":"والقصير","note":"غلطة كتابة (خبر مارك بريسكو، INCIDENTS #1676)"},
- {"wrong":"القصيري","right":"القصير","note":"غلطة كتابة (INCIDENTS #1676)"}
+ {"wrong":"القصيري","right":"القصير","note":"غلطة كتابة (INCIDENTS #1676)"},
+ {"wrong":"بطاقة النزال الليلة","right":"بطاقة العرض الليلة","note":"البطاقة بتاعة العرض كله مش نزال واحد (دليل NXT، INCIDENTS #1677)"},
+ {"wrong":"من داخل صالة مركز أداء WWE","right":"من داخل مركز أداء WWE","note":"المركز نفسه هو المكان (INCIDENTS #1677)"}
  ]
 }
