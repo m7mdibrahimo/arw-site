@@ -2515,6 +2515,14 @@ const SOURCE_CLAIMS: { label: string; ar: RegExp; en: RegExp; source: RegExp }[]
     en: /\bintegrity of\b/i,
     source: /\bintegrity\b|\blegitima|\bcredib|\brigg(?:ed|ing)\b|\bfraud|\bcorrupt|\bscandal|\bcheat(?:ed|ing)\b|\b(?:un)?fair(?:ness)?\b|\bhonest/i,
   },
+  {
+    // MJF / WrestleMania 43 story: "naming Riyadh right in the opening paragraph" became «البيان الرسمي … ذكر الرياض صراحة
+    // منذ البداية», the opposite of a story about a location first left out (INCIDENTS #1682).
+    label: "بيان أو إعلان ذكر الأمر «منذ البداية» / statement said it from the start",
+    ar: /(?<![ء-ي])(?:و|ف)?(?:ال)?(?:بيان|إعلان)(?![ء-ي])[^.\n]{0,90}?(?<![ء-ي])(?:منذ|من)\s+البداية(?![ء-ي])/,
+    en: /\b(?:statement|press release|announcement)\b[^.\n]{0,90}\bfrom the (?:start|beginning|outset)\b/i,
+    source: /\b(?:from|since|at) (?:the )?(?:very )?(?:start|beginning|outset|get-go|jump|day one)\b|\ball along\b|\bin the first place\b/i,
+  },
 ];
 /**
  * «Hangman Adam Page, Brody King, and Bandido defended their belts against Swerve Strickland and the New Level …
