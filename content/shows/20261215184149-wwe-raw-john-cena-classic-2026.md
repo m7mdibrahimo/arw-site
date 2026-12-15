@@ -20,6 +20,7 @@ servers:
   - url: https://ok.ru/video/18584031857248
   - url: https://vidmoly.me/v/zo97tucr1jtc
   - url: https://vidtube.one/foia6gyw9a31.html
+  - url: https://fembed.co/embed/YyQV_3zO-08yZ
 downloads_light: |-
   https://1fichier.com/?vkzzdnw8kksxejjrh173
   https://gofile.io/d/bozQPQu0
@@ -73,4 +74,5 @@ downloads_high: |-
   https://1cloudfile.com/4UK5v
 layout: post-layout.njk
 created_at: 2026-12-15T16:41:50.897Z
+edited_at: 2026-12-15T16:43:24.302Z
 ---
