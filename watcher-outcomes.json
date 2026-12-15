@@ -1,40 +1,47 @@
 {
+ "https://www.fightful.com/wrestling/freelance-thunderbrawl-results-12-11": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال سكرامبل سداسي، المواجهة الثانية: نزال فردي، المواجهة الثالثة: بطولة Freelance Legacy، المواجهة الرابعة: نزال بلا قيود، المواجهة الخامسة: مسيرة إيزي مورينو على المحك، الحدث الرئيسي (Main Event): بطولة Freelance العالمية — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-15T08:45:02.209Z",
+  "tries": 8,
+  "lastTry": "2026-12-15T08:45:02.209Z"
+ },
  "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T08:41:27.924Z"
+  "at": "2026-12-15T08:44:40.568Z"
  },
  "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T08:41:27.697Z"
+  "at": "2026-12-15T08:44:40.404Z"
  },
  "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T08:41:27.405Z"
+  "at": "2026-12-15T08:44:40.194Z"
  },
  "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T08:41:27.193Z"
+  "at": "2026-12-15T08:44:40.040Z"
  },
  "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T08:41:27.012Z",
+  "at": "2026-12-15T08:44:39.910Z",
   "tries": 1,
   "lastTry": "2026-12-15T03:11:41.585Z"
  },
  "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T08:41:26.862Z"
+  "at": "2026-12-15T08:44:39.798Z"
  },
  "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-15T08:41:26.459Z"
+  "at": "2026-12-15T08:44:39.507Z"
  },
  "https://www.fightful.com/wrestling/saito-brothers-win-2026-ajpw-real-world-tag-league-tournament-defending-tag-titles-on-12-31": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -77,13 +84,6 @@
   "at": "2026-12-15T08:22:07.273Z",
   "tries": 1,
   "lastTry": "2026-12-15T08:22:07.273Z"
- },
- "https://www.fightful.com/wrestling/freelance-thunderbrawl-results-12-11": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Unsanctioned Match",
-  "retry": true,
-  "at": "2026-12-15T08:21:28.897Z",
-  "tries": 7,
-  "lastTry": "2026-12-15T08:21:28.897Z"
  },
  "https://www.fightful.com/wrestling/njpw-issues-storyline-fine-to-callum-newman": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
