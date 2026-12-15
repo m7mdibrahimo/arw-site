@@ -1,5 +1,15 @@
 [
   {
+    "id": 344024,
+    "link": "https://www.fightful.com/wrestling/match-card-announced-for-shinjiro-otanis-35th-anniversary-show/",
+    "date": "2026-12-14T19:23:31",
+    "date_gmt": "2026-12-15T00:23:31",
+    "title": {
+      "rendered": "Match Card Announced For Shinjiro Otani&#8217;s 35th Anniversary Show"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14190313/HZhm87sbAAAl1AO-e1797293039214.jpg"
+  },
+  {
     "id": 344016,
     "link": "https://www.fightful.com/wrestling/wwe-john-cena-classic-results-12-14-2026-cody-rhodes-zilla-fatu-penta-kevin-owens-liv-morgan-ultranueva-more/",
     "date": "2026-12-14T19:15:00",
@@ -288,15 +298,5 @@
       "rendered": "ROH TV Spoilers (Taped On 12/13)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/06/25192514/roh_13.png"
-  },
-  {
-    "id": 343917,
-    "link": "https://www.fightful.com/wrestling/bayley-becomes-number-one-contender-to-wwe-womens-world-title-on-wwe-raw/",
-    "date": "2026-12-14T06:58:58",
-    "date_gmt": "2026-12-14T11:58:58",
-    "title": {
-      "rendered": "Bayley Becomes Number One Contender To WWE Women&#8217;s World Title On WWE Raw"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14065824/HZf2J_nWgAAoGJi.jpeg"
   }
 ]
