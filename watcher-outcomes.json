@@ -1,10 +1,22 @@
 {
+ "https://www.wrestlinginc.com/2347420/wwe-john-cena-classic-backstage-update-plans-inaugural-participants": {
+  "reason": "المراجعة رفضته: معلومة في الخبر غير موجودة في المصدر: تفاصيل هتتكشف قريب / details to come",
+  "retry": true,
+  "at": "2026-12-15T23:12:39.970Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T23:12:39.970Z"
+ },
  "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-15T23:11:49.901Z",
   "tries": 7,
   "lastTry": "2026-12-15T23:11:49.901Z"
+ },
+ "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T23:10:28.088Z"
  },
  "https://www.fightful.com/wrestling/harley-hudson-announces-she-has-re-signed-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -119,11 +131,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T22:49:52.746Z"
- },
- "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T22:49:21.572Z"
  },
  "https://www.ringsidenews.com/logan-paul-doesnt-understand-why-anyone-pays-onlyfans-content": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2093,10 +2100,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T20:59:30.735Z"
- },
- "https://www.fightful.com/wrestling/aew-continental-classic-night-seven-recap": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-10T20:37:25.385Z"
  }
 }
