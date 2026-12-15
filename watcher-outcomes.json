@@ -1,4 +1,23 @@
 {
+ "https://www.wrestlinginc.com/2346196/john-cena-wwe-wrestlemania-43-dates-times-saudi-arabia": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-15T08:04:28.491Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T08:04:28.491Z"
+ },
+ "https://www.wrestlinginc.com/2346203/wwe-raw-john-cena-classic-zilla-fatu-kelani-jordan-title-belts-losses": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T08:01:38.168Z"
+ },
+ "https://www.wrestlinginc.com/2344440/wwe-john-cena-classic-december-14-2026-results": {
+  "reason": "المراجعة رفضته: الخبر بيبدأ بسطر عنوان فرعي (** أو #) بدل أول جملة، تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Charlotte Flair، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-15T08:01:38.043Z",
+  "tries": 6,
+  "lastTry": "2026-12-15T08:01:38.043Z"
+ },
  "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-14-2026-mascara-dorada-templario-xelhua-vs-soberano-jr-averno-yutani-more": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -94,13 +113,6 @@
   "at": "2026-12-15T07:53:48.632Z",
   "tries": 8,
   "lastTry": "2026-12-15T07:16:18.462Z"
- },
- "https://www.wrestlinginc.com/2344440/wwe-john-cena-classic-december-14-2026-results": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T07:40:21.197Z",
-  "tries": 5,
-  "lastTry": "2026-12-15T06:42:36.212Z"
  },
  "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -2036,15 +2048,5 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-11-24)",
   "retry": false,
   "at": "2026-12-09T19:52:32.430Z"
- },
- "https://www.fightful.com/wrestling/hangman-page-i-begrudgingly-at-times-have-a-tremendous-amount-of-respect-for-mox-and-the-things-hes-done-in-aew": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يلتقيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-09T19:37:46.094Z"
- },
- "https://www.fightful.com/wrestling/hangman-page-believes-his-current-theme-music-is-extremely-cool-notes-another-orville-peck-song-he-considered": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T19:35:42.944Z"
  }
 }
