@@ -1400,12 +1400,13 @@ module.exports = function(eleventyConfig) {
     const programs = Array.from(map.values());
 
     programs.forEach(function(prog) {
+      const aired = require("./lib/newest-show.cjs").byAired(prog.name);
       prog.episodes.sort(function(a, b) {
         if (a.groupKey !== b.groupKey) return a.groupKey - b.groupKey;
         const ea = a.episodeSortNum === null ? Infinity : a.episodeSortNum;
         const eb = b.episodeSortNum === null ? Infinity : b.episodeSortNum;
         if (ea !== eb) return ea - eb;
-        return a.timestamp - b.timestamp;
+        return prog.isNostalgia ? a.timestamp - b.timestamp : aired(b, a); // by air date, like its library section
       });
 
       const seasonsMap = new Map();
@@ -1624,7 +1625,7 @@ module.exports = function(eleventyConfig) {
         const jimBare = jimSaid.replace(/^(?:(?:ان|إن|جيه|جي|بي|دبليو|اي|إي|ايه|إيه|تي|اتش|إتش|ار|آر|او|أو|ام|إم|ال|إل|سي|اس|إس|اكس|إكس)\s+){2,}/, "");
         const jim = jimSaid ? [jimSaid, "عرض " + jimSaid].concat(jimBare !== jimSaid && /[\u0600-\u06FF]{3}/.test(jimBare) ? [jimBare] : []) : [];
         const withGenerated = baseAliases.concat(tildeFree.concat(generated, asked, jim).filter(function(g, i, a) { return baseAliases.indexOf(g) === -1 && a.indexOf(g) === i; }));
-        return { slug: p.slug, name: p.name, aliases: withGenerated, arName: /[\u0600-\u06FF]/.test(arName) ? arName : "", arSearchName: /[\u0600-\u06FF]/.test(searchArName) ? searchArName : "", arLibTitle: arLibTitle, arHeadTitle: arHeadTitle, arabicCommentary: arabicCommentary, federation: federation, shows: shows, count: shows.length, latest: shows[0] || null, newest: require("./lib/newest-show.cjs").newestShow(shows), firstAdded: firstAdded,
+        return { slug: p.slug, name: p.name, aliases: withGenerated, arName: /[\u0600-\u06FF]/.test(arName) ? arName : "", arSearchName: /[\u0600-\u06FF]/.test(searchArName) ? searchArName : "", arLibTitle: arLibTitle, arHeadTitle: arHeadTitle, arabicCommentary: arabicCommentary, federation: federation, shows: shows.slice().sort(require("./lib/newest-show.cjs").byAired(p.name)), count: shows.length, latest: shows[0] || null, newest: require("./lib/newest-show.cjs").newestShow(shows), firstAdded: firstAdded,
           promo: (function(x) { return { key: x.key, mark: x.mark, name: x.name, h: x.h, s: x.s, custom: !!x.custom }; })(libraryPromotionOf({
             name: p.name, federation: federation,
             chosen: (shows.find(function(e) { return e.libraryFederation; }) || {}).libraryFederation })) };

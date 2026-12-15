@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import ns from "../lib/newest-show.cjs";
-const { newestShow, isNewestUrl, headProgramName } = ns as any;
+const { byAired, newestShow, isNewestUrl, headProgramName } = ns as any;
 
 // INCIDENTS #1680: «الأخير» in the head went to the show whose file was added last, not the newest one
 const show = (url: string, aired: string, added: string) => ({ url, eventDate: new Date(aired), timestamp: Date.parse(added) });
@@ -31,4 +31,16 @@ test("the library page's head names the newest show by air date; its picture sta
   assert.match(fs.readFileSync("eleventy.config.js", "utf8"), /prog: \{ \.\.\.prog, latest: prog\.newest, lastAdded: prog\.latest \}/);
   const src = fs.readFileSync("pages/library-program.njk", "utf8");
   assert.doesNotMatch(src.slice(src.indexOf("</head>")), /lp\.prog\.latest\./);
+});
+
+test("a program's list goes by the day each show aired, whenever it was uploaded (owner 2026-12-15)", () => {
+  const shows = [show("/raw-30-11/", "2026-11-30", "2026-12-15T00:02:16Z"), show("/raw-07-12/", "2026-12-07", "2026-12-11T11:46:34Z"), show("/raw-23-11/", "2026-11-23", "2026-11-24T19:16:27Z"),
+    show("/raw-14-12/", "2026-12-14", "2026-12-14T19:03:00Z"), show("/cena-14-12/", "2026-12-14", "2026-12-15T16:30:00Z")];
+  const urls = (name: string) => shows.slice().sort(byAired(name)).map((s) => s.url);
+  assert.deepEqual(urls("WWE RAW (تعليق للعربي)"), ["/cena-14-12/", "/raw-14-12/", "/raw-07-12/", "/raw-30-11/", "/raw-23-11/"]);
+  assert.equal(urls("طلبات الاعضاء المميزين")[0], "/cena-14-12/");
+  assert.equal(urls("طلبات الاعضاء المميزين")[1], "/raw-30-11/", "the requests section: the last added first");
+  const cfg = fs.readFileSync("eleventy.config.js", "utf8");
+  assert.match(cfg, /shows: shows\.slice\(\)\.sort\(require\("\.\/lib\/newest-show\.cjs"\)\.byAired\(p\.name\)\), count/);
+  assert.match(cfg, /latest: shows\[0\] \|\| null/, "its picture stays the last added one's");
 });
