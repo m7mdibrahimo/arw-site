@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802273260,
-    802273265,
     802273274,
     802273287,
     802273302,
@@ -999,9 +997,11 @@
     802283684,
     802283695,
     802283700,
-    802283698
+    802283698,
+    802283385,
+    802283711
   ],
-  "lastChecked": "2026-12-15T21:05:42.146Z",
+  "lastChecked": "2026-12-15T21:19:24.674Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1012,19 +1012,6 @@
       "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/lince-dorado-exposes-brutal-rejection-email-from-former-wwe-executive-27.jpg?x24493",
       "categories": [
         "WWE News"
-      ]
-    },
-    {
-      "title": "Why The 946 Beat CM Punk and Seth Rollins at WWE WrestlePalooza",
-      "link": "https://www.ringsidenews.com/why-946-beat-cm-punk-seth-rollins-wwe-wrestlepalooza/",
-      "guid": "https://www.ringsidenews.com/?p=2283385",
-      "pubDate": "Tue, 15 Dec 2026 12:50:11 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/why-the-946-beat-cm-punk-and-seth-rollins-at-wwe-wrestlepalooza-27.jpg?x24493",
-      "categories": [
-        "WWE News",
-        "CM Punk",
-        "Seth Rollins",
-        "WWE WrestlePalooza"
       ]
     }
   ]
