@@ -3473,6 +3473,9 @@ export function fixEventCalledMovie(text: string, source: string): string {
     // «John Travolta's famous scene from Pulp Fiction» (no «movie» word) became «عرض Pulp Fiction» (Chad Gable story,
     // INCIDENTS #1570): a scene, clip or cast is a film signal, and only a name the source puts at an event becomes «عرض».
     if (new RegExp(`\\b(?:scenes?|clips?|cast|starred|stars|starring|actor|actress|sequel|trailer)\\b[^.\\n]{0,30}?\\b(?:from|in|of)\\s+(?:the\\s+)?${n}`, "i").test(src)) return m;
+    // «showed up at the Avengers: Doomsday world premiere» turned a right «فيلم» into «لعرض Avengers: Doomsday» (Drew
+    // McIntyre story, INCIDENTS #1670): a premiere or a screening is a film signal.
+    if (new RegExp(`${n}['’]?s?\\s+(?:(?:world|red[- ]carpet|film|movie|Hollywood)\\s+)?(?:premiere|screening)\\b|\\b(?:premiere|screening)\\s+(?:of|for)\\s+(?:the\\s+)?${n}`, "i").test(src)) return m;
     const event = new RegExp(`\\b(?:at|during|attended|attend|attending)\\s+(?:the\\s+)?${n}|${n}\\s+(?:event|show|PPV|pay-per-view|card|tapings?)\\b`, "i");
     return event.test(src) ? `${pre}${pfx}عرض${sp}${name}` : m;
   });

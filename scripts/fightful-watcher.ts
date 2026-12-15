@@ -3430,6 +3430,15 @@ export function isListOrReviewArticle(title: string): boolean {
   return /\b\d+\s+(?:things|reasons|takeaways|moments|matches|thoughts|questions|winners|losers|biggest|best|worst|stars|ways|storylines)\b|\bwe (?:hated|loved)\b|\bhated\b.*\bloved\b|\bwinners\b.*\blosers\b|\b(?:grades?|ratings?|ranked|rankings?|report card|power rankings)\b/i.test(title || "");
 }
 
+// «3 Things We Hated & 3 Things We Loved» puts «Hated: …» / «Loved: …» over every item. The John Cena Classic review
+// came out with one item split in two and the last one («focuses on wrestling») dropped, so the count still looked
+// right (INCIDENTS #1670). The headings go to Gemini as a numbered list, one bullet each.
+export function reviewHeadings(plainText: string): string[] {
+  const out: string[] = [];
+  for (const m of String(plainText || "").matchAll(/(?<=^|[.!?"”)\s])(Hated|Loved):\s+((?:(?!\b(?:Hated|Loved):)[^\n]){5,90})/g)) out.push(`${m[1]}: ${m[2].trim()}`);
+  return out.length >= 2 ? out : [];
+}
+
 async function rewriteWithGemini(
   originalTitle: string,
   plainText: string,
@@ -3629,7 +3638,7 @@ ${timing.isTonight || (timing.isPreview && !timing.isFuture) ? `     - 🚨 **ت
 ${isListOrReviewArticle(originalTitle) ? `   - **مقال قائمة/تقييم (List / Review)**: عنوان المصدر يعد القارئ بعدد من النقاط (مثل "3 Things We Hated & 3 We Loved" أو "5 Takeaways")، لذلك يجب أن يغطي المتن **كل نقطة منها بالترتيب** حتى لا يَعِد العنوان بما لا يقدمه الخبر:
      - فقرة افتتاحية قصيرة (سطرين) تذكر الحدث.
      - ثم عنوان فرعي بخط عريض لكل قسم (مثل **ما أعجبنا** و**ما لم يعجبنا**)، وتحته كل نقطة في سطر مستقل يبدأ بـ "- " مع جملة أو جملتين تشرح النقطة كما وردت في المصدر بالضبط.
-     - الطول المسموح حتى 400 كلمة؛ لا تحذف أي نقطة ولا تضف نقاطاً غير موجودة.` : `   - **قاعدة الإيجاز المشوق (Punchy & Concise)**: الزائر يمل بسرعة من النصوص الطويلة؛ اجعل الخبر مختصراً ومكثفاً في **فقرتين إلى 3 فقرات قصيرة فقط** (ما بين 120 إلى 180 كلمة):
+     - الطول المسموح حتى 400 كلمة؛ لا تحذف أي نقطة ولا تضف نقاطاً غير موجودة، ولا تقسم نقطة واحدة إلى نقطتين.${reviewHeadings(plainText).length ? `\n     - بدايات نقاط المصدر بالترتيب (كل واحدة = نقطة واحدة في المتن، لا أكثر ولا أقل):\n${reviewHeadings(plainText).map((h, i) => `       ${i + 1}. ${h}`).join("\n")}` : ""}` : `   - **قاعدة الإيجاز المشوق (Punchy & Concise)**: الزائر يمل بسرعة من النصوص الطويلة؛ اجعل الخبر مختصراً ومكثفاً في **فقرتين إلى 3 فقرات قصيرة فقط** (ما بين 120 إلى 180 كلمة):
      - **الفقرة الأولى (جوهر الحدث)**: ادخل في صلب الحدث مباشرة وبوضوح تام ينقل الواقعة الرئيسية دون مقدمات إنشائية ميتة.
      - **الفقرة الثانية (تفاصيل ما جرى والكواليس)**: كيف وقع الحدث، وتفاصيل النزال أو التصريحات الحقيقية المذكورة في المصدر بدقة.
      - **الفقرة الثالثة (ماذا بعد؟)**: سطرين ختاميين عن الأثر المرتقب في العروض القادمة والسيناريوهات المشتعلة.
