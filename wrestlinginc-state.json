@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    5112233219,
     1560732205,
     3393412269,
     1507473774,
@@ -999,8 +998,17 @@
     4918874538,
     5068115010,
     4842416590,
-    2293688184
+    2293688184,
+    1490708508
   ],
-  "lastChecked": "2026-12-15T21:59:46.041Z",
-  "waiting": []
+  "lastChecked": "2026-12-15T22:11:47.618Z",
+  "waiting": [
+    {
+      "title": "WWE NXT Results 12/15/26 W/ Live Updates",
+      "link": "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results/",
+      "guid": "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results/",
+      "pubDate": "Tue, 15 Dec 2026 22:00:00 +0000",
+      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-121526-w-live-updates/l-intro-1797310623.jpg"
+    }
+  ]
 }

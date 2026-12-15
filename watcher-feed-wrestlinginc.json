@@ -1,5 +1,25 @@
 [
   {
+    "id": 3553843557,
+    "link": "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results/",
+    "date": "Tue, 15 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-15T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE NXT Results 12/15/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-121526-w-live-updates/l-intro-1797310623.jpg"
+  },
+  {
+    "id": 1490708508,
+    "link": "https://www.wrestlinginc.com/2347368/tna-ryan-nemeth-cedric-alexander-alisha-edwards-more-stars-announce-re-signed-company/",
+    "date": "Tue, 15 Dec 2026 21:56:34 +0000",
+    "date_gmt": "2026-12-15T21:56:34.000Z",
+    "title": {
+      "rendered": "More TNA Stars Announce They Have Re-Signed With The Company"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/more-tna-stars-announce-they-have-re-signed-with-the-company/l-intro-1797371676.jpg"
+  },
+  {
     "id": 2293688184,
     "link": "https://www.wrestlinginc.com/2347306/wwe-dave-meltzer-bayley-remain-at-least-for-now/",
     "date": "Tue, 15 Dec 2026 21:27:48 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Dave Meltzer Speculates On Future Of WWE SmackDown World Title Picture, Kevin Owens"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-speculates-on-future-of-wwe-smackdown-world-title-picture-kevin-owens/l-intro-1797290237.jpg"
-  },
-  {
-    "id": 3292010485,
-    "link": "https://www.wrestlinginc.com/2346017/aew-dave-meltzer-will-ospreay-update-injury-status/",
-    "date": "Mon, 14 Dec 2026 22:13:14 +0000",
-    "date_gmt": "2026-12-14T22:13:14.000Z",
-    "title": {
-      "rendered": "Dave Meltzer Offers Update On Will Ospreay's Injury Status In AEW"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-offers-update-on-will-ospreays-injury-status-in-aew/l-intro-1797286199.jpg"
-  },
-  {
-    "id": 1065990723,
-    "link": "https://www.wrestlinginc.com/2344440/wwe-john-cena-classic-december-14-2026-results/",
-    "date": "Mon, 14 Dec 2026 22:00:00 +0000",
-    "date_gmt": "2026-12-14T22:00:00.000Z",
-    "title": {
-      "rendered": "WWE Raw John Cena Classic Results 12/14/26 W/ Live Updates: Zilla Fatu & Kelani Jordan Win John Cena Classic Gold"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-the-john-cena-classic-results-121426-w-live-updates/l-intro-1797307564.jpg"
   }
 ]

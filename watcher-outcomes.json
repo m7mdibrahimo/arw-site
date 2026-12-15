@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2347368/tna-ryan-nemeth-cedric-alexander-alisha-edwards-more-stars-announce-re-signed-company": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T22:11:47.616Z"
+ },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -10,6 +15,11 @@
   "at": "2026-12-15T22:11:22.165Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
+ },
+ "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T22:11:22.128Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2088,15 +2098,5 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-01)",
   "retry": false,
   "at": "2026-12-10T20:21:12.105Z"
- },
- "https://www.fightful.com/wrestling/wwe-evolve-results-12-9": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-10T19:19:07.784Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-12-4-viewership-increases-demo-rating-drops": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T18:40:42.624Z"
  }
 }
