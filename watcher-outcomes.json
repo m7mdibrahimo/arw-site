@@ -1,4 +1,11 @@
 {
+ "https://www.ringsidenews.com/carmelo-hayes-says-hes-trying-get-wife-kelani-jordans-level-john-cena-classic": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-15T03:47:31.368Z",
+  "tries": 3,
+  "lastTry": "2026-12-15T03:47:31.368Z"
+ },
  "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -174,13 +181,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T03:24:45.708Z"
- },
- "https://www.ringsidenews.com/carmelo-hayes-says-hes-trying-get-wife-kelani-jordans-level-john-cena-classic": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-15T03:24:04.942Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T03:24:04.942Z"
  },
  "https://www.wrestlinginc.com/2344680/aew-signs-star-indie-wrestling-couple-mance-warner-steph-delander": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
