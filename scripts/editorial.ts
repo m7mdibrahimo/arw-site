@@ -306,6 +306,16 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
 }
 
 // ── Cross-source duplicate confirmation ──────────────────────────────────────
+// A signing or a departure is told again by another source days later: «AEW تضم مانس وارنر وزوجته» went up on 12 December and
+// Wrestling Inc's story about it came 55 hours later, past the two-day window, so it was never compared (INCIDENTS #1675).
+const CONTRACT_NEWS = /(?:^|\s)[وفل]?(?:[يت]تعاقد|تعاقد|توقيع|[يت]?وقع|عقد[هاهم]*|[يت]?ضم|[يت]نضم|انضمام|رحيل|[يت]غادر|مغادرة|تجديد|[يت]جدد)(?=\s|$)/;
+export function olderContractStories(draft: ArticleDraft, news: NewsFile[], now = Date.now(), days = 7): NewsFile[] {
+  if (!CONTRACT_NEWS.test(draft.title)) return [];
+  const names = new Set(draft.tags.filter(tag => /[\u0600-\u06FF]/.test(tag) && !/مصارعة|عروض|أخبار|توني خان|تريبل إتش/.test(tag)));
+  return news.filter(n => now - n.date > 48 * 3600_000 && now - n.date <= days * 86400_000 && CONTRACT_NEWS.test(n.title)
+    && n.tags.some(tag => names.has(tag) && n.title.includes(tag))).slice(0, 2);
+}
+
 export function findDuplicateCandidates(draft: ArticleDraft, news: NewsFile[], now = Date.now(), hours = 48): NewsFile[] {
   const t = tokens(draft.title);
   const b = tokens(draft.body.slice(0, 1500));
@@ -327,7 +337,8 @@ export function findDuplicateCandidates(draft: ArticleDraft, news: NewsFile[], n
     .filter(x => x.score >= 0.15)
     .sort((x, y) => y.score - x.score)
     .slice(0, 5)
-    .map(x => x.n);
+    .map(x => x.n)
+    .concat(olderContractStories(draft, news, now));
 }
 
 export function duplicatePrompt(draft: ArticleDraft, candidates: NewsFile[]): string {
@@ -338,7 +349,7 @@ export function duplicatePrompt(draft: ArticleDraft, candidates: NewsFile[]): st
 العنوان: ${draft.title}
 بداية المتن: ${draft.body.replace(/\s+/g, " ").slice(0, 900)}
 
-أخبار منشورة بالفعل خلال آخر يومين:
+أخبار منشورة بالفعل خلال الأيام الأخيرة:
 ${list}
 
 هل الخبر الجديد يغطي **نفس الخبر/الحدث** لأحد الأخبار المنشورة (حتى لو بصياغة أو عنوان مختلف أو من مصدر آخر)؟
