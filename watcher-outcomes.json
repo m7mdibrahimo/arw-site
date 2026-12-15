@@ -1988,15 +1988,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-09T16:46:34.688Z"
- },
- "https://www.ringsidenews.com/la-knight-plans-disappear-wrestling-wwe-career-ends": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T16:24:53.929Z"
- },
- "https://www.ringsidenews.com/hangman-adam-page-doesnt-care-if-fans-hate-his-new-aew-entrance-music": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-09T16:18:51.232Z"
  }
 }
