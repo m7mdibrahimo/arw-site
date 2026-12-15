@@ -1,4 +1,11 @@
 {
+ "https://www.ringsidenews.com/why-946-beat-cm-punk-seth-rollins-wwe-wrestlepalooza": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة",
+  "retry": true,
+  "at": "2026-12-15T15:03:28.290Z",
+  "tries": 5,
+  "lastTry": "2026-12-15T15:03:28.290Z"
+ },
  "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -129,13 +136,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T14:06:02.542Z"
- },
- "https://www.ringsidenews.com/why-946-beat-cm-punk-seth-rollins-wwe-wrestlepalooza": {
-  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-15T13:30:11.550Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T13:30:11.550Z"
  },
  "https://www.fightful.com/wrestling/the-usos-and-solo-sikoa-return-on-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
