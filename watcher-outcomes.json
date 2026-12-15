@@ -1,17 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2347131/wwe-nxt-shiloh-hill-john-cena-classic-comments-coming-up-short": {
+  "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)، اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي",
+  "retry": true,
+  "at": "2026-12-15T20:10:50.692Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T20:10:50.692Z"
+ },
  "https://www.ringsidenews.com/tony-khan-admits-wwe-nxt-playing-backstage-during-aews-wednesday-night-wars": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-15T20:10:48.621Z",
   "tries": 3,
   "lastTry": "2026-12-15T20:10:48.621Z"
- },
- "https://www.wrestlinginc.com/2347131/wwe-nxt-shiloh-hill-john-cena-classic-comments-coming-up-short": {
-  "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)، اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي",
-  "retry": true,
-  "at": "2026-12-15T19:55:53.185Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T19:55:53.185Z"
  },
  "https://www.ringsidenews.com/stephanie-vaquer-shuts-down-la-hiedra-speculation-missing-wwe-john-cena-classic": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
