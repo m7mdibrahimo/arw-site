@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/stone-cold-steve-austin-doesnt-want-to-hog-up-a-bunch-of-tv-time-trying-to-get-himself-back-over-with-a-wwe-return/": {
-    "matchedFile": "20261125155924-ستيف-أوستن-يتحدث-عن-إمكانية-العودة-إلى-wwe-لتنفيذ-حركة-ستانر-أخيرة.md",
-    "reason": "الخبر الجديد يعيد صياغة نفس التصريحات التي وردت في الخبر رقم 3 حول رفض أوستن شغل وقت العروض التلفزيونية، وتفاصيل نزاله مع كيفن أوينز، ورأيه في الأجيال الجديدة، ولا يقدم أي تطور أو معلومة جديدة.",
-    "at": "2026-11-25T18:40:58.764Z"
-  },
   "https://www.fightful.com/wrestling/cody-rhodes-wished-he-couldve-said-hi-to-drake-at-wwe-elimination-chamber-2025/": {
     "matchedFile": "20261124192221-كودي-رودز-شعر-بالحزن-لعدم-تمكنه-من-لقاء-دريك-في-عرض-wwe-elimination-chamber.md",
     "reason": "الخبر الجديد يتطابق كلياً مع الخبر المنشور برقم [0]، حيث يناقش نفس التصريح لكودي رودز حول عدم تمكنه من تحية دريك في عرض Elimination Chamber 2025.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261215033524-الكشف-عن-موعد-ومكان-عرض-wwe-saturday-nights-main-event-في-شهر-مارس-2027.md",
     "reason": "الخبر الجديد يتحدث عن نفس الحدث (إعلان إقامة عرض Saturday Night's Main Event في أورلاندو يوم 6 مارس 2027) الذي تم تغطيته بالفعل في الخبر المنشور.",
     "at": "2026-12-15T01:49:10.060Z"
+  },
+  "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026/": {
+    "matchedFile": "20261215000550-اتحاد-wwe-يضيف-عرضا-تمهيديا-واحتفالية-تتويج-لبطولة-جون-سينا-الكلاسيكية.md",
+    "reason": "الخبر الجديد هو مجرد رابط لمشاهدة احتفالية التتويج التي تم الإعلان عنها مسبقاً في الخبر رقم 0، ولا يقدم أي تطور جديد أو نتيجة أو تصريح إضافي.",
+    "at": "2026-12-15T02:39:13.947Z"
   }
 }
