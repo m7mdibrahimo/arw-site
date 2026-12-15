@@ -481,6 +481,9 @@ export function applyNamesGlossary(text: string): string {
         // A name followed by a lower-case English connector and another English word opens an English event or match
         // name: «نزال Anarchy in the Arena» became «نزال أناركي in the Arena» (Marina Shafir story, INCIDENTS #1265).
         if (/^\s+(?:in|of|at|on|for|from|to|the)\s+(?:the\s+)?[A-Z]/.test(whole.slice(offset + m.length, offset + m.length + 24))) return m;
+        // «Ringleader: Vince McMahon and the Dark World of Wrestling» became «Ringleader: فينس مكمان and the Dark World…»: English
+        // before the colon and after the name is one English title (INCIDENTS #1674)
+        if (/[A-Za-z]:\s$/.test(whole.slice(Math.max(0, offset - 3), offset)) && /^\s+[A-Za-z]/.test(after)) return m;
         // …and when an English word other than a federation code or «vs/and» leads into it: «Being The
         // Elite» became «Being ذا إيليت», «The Extreme Life of Matt Hardy» «…of مات هاردي» (INCIDENTS #234)
         const lead = whole.slice(Math.max(0, offset - 24), offset).match(/([A-Za-z]+)\s+$/)?.[1] || "";
@@ -599,7 +602,13 @@ export function sanitizeWrestlingTerms(text: string): string {
   const textShielded = text.replace(/<\/p>\s*<p>/gi, "\n\n").replace(/https?:\/\/[^\s"'<>]+/gi, (url) => {
     safeUrls.push(url);
     return `__ARW_SAFE_URL_${safeUrls.length - 1}__`;
-  });
+  })
+  // …and a quoted English title with a colon («Ringleader: Vince McMahon and the Dark World of Wrestling»): the names in it
+  // are part of the title; half of it came out in Arabic and the story was refused every time (INCIDENTS #1674)
+    .replace(/(?<=[«"“‘'])[A-Z][\w &’'.,-]{0,40}: [A-Z][\w &’'.,-]{0,60} (?:and|of|the|in|to) [\w &’'.,-]{0,60}\w(?=[»"”’'])/g, (title) => {
+      safeUrls.push(title);
+      return `__ARW_SAFE_URL_${safeUrls.length - 1}__`;
+    });
 
   // Letters only: the whole \u0600-\u06FF block also holds the Arabic comma «،», so
   // «اتحاد دبليو دبليو إف، قبل» never matched and stayed transliterated (INCIDENTS #1209).
@@ -1051,8 +1060,8 @@ export function sanitizeWrestlingTerms(text: string): string {
     .replace(/\bRohit\s*Raju\b/gi, "روهيت راجو")
     .replace(/\bTony\s*Schiavone\b/gi, "توني شيفاني")
     .replace(/(?<![\u0600-\u06FF])(?:و)?(?:توني\s*)?(?:كيفاني|سكيافوني|شيافوني)(?![\u0600-\u06FF])/g, (m) => m.startsWith("و") ? "وتوني شيفاني" : (m.includes("توني") ? "توني شيفاني" : "شيفاني"))
-    .replace(/\bDeonna\s*Purrazzo\b/gi, "ديونا بوراتزو")
-    .replace(/(?<![\u0600-\u06FF])(?:و)?(?:ديونا\s*)?(?:بوراكزو|بورازو)(?![\u0600-\u06FF])/g, (m) => m.startsWith("و") ? "وديونا بوراتزو" : (m.includes("ديونا") ? "ديونا بوراتزو" : "بوراتزو"))
+    .replace(/\bDeonna\s*Purrazzo\b/gi, "ديونا بورازو")
+    .replace(/(?<![\u0600-\u06FF])(?:و)?(?:ديونا\s*)?(?:بوراكزو|بوراتزو)(?![\u0600-\u06FF])/g, (m) => m.startsWith("و") ? "وديونا بورازو" : (m.includes("ديونا") ? "ديونا بورازو" : "بورازو"))
     .replace(/\bSteven\s*Borden\b/gi, "ستيفن بوردن")
     .replace(/\bGarrett\s*Borden\b/gi, "غاريت بوردن")
     .replace(/\bSting\b/gi, "ستينغ")
@@ -1335,7 +1344,7 @@ export function translateTitleDeterministic(englishTitle: string): string | null
     [/\bToni\s*Storm\b/gi, "توني ستورم"],
     [/\bMariah\s*May\b/gi, "ماريا ماي"],
     [/\bThunder\s*Rosa\b/gi, "ثاندر روزا"],
-    [/\bDeonna\s*Purrazzo\b/gi, "ديونا بوراتزو"],
+    [/\bDeonna\s*Purrazzo\b/gi, "ديونا بورازو"],
     [/\bMasha\s*Slamovich\b/gi, "ماشا سلاموفيتش"],
     [/\bGisele\s*Shaw\b/gi, "جيزيل شو"],
     [/\bAsh\s*By\s*Elegance\b/gi, "آش باي إليغانس"],
@@ -2365,7 +2374,7 @@ export async function optimizeTitleForSEOAndCTR(
       - **Adam Copeland** يُكتب بالعربية حصراً: **آدم كوبلاند** (ممنوع كتابة: "أدم كوبلند").
       - **Money In The Bank** تُكتب بالعربية حصراً: **موني إن ذا بانك** (ممنوع منعاً باتاً كتابة: "موني إن دي بانك" أو "ماني إن دي").
       - **Lil Yachty** يُكتب بالعربية حصراً: **ليل ياتي** (ممنوع منعاً باتاً كتابة: "ليل ياشتي" أو "ليلت ياشتي"؛ اسمه المعتمد حصراً هو: **ليل ياتي**).
-      - **Deonna Purrazzo** يُكتب بالعربية حصراً: **ديونا بوراتزو** (ممنوع منعاً باتاً كتابة: "ديونا بوراكزو" أو "بورازو").
+      - **Deonna Purrazzo** يُكتب بالعربية حصراً: **ديونا بورازو** (ممنوع منعاً باتاً كتابة: "ديونا بوراكزو" أو "بوراتزو").
       - **Tony Schiavone** يُكتب بالعربية حصراً: **توني شيفاني** (ممنوع منعاً باتاً كتابة: "توني كيفاني" أو "سكيافوني").
       - **Paige** يُكتب بالعربية حصراً: **بايج** (ممنوع منعاً باتاً كتابة: "بايد" أو "بيج" أو "بيدج"؛ اسمها المعتمد حصراً هو: **بايج**).
       - **Natalya / Nattie / Natty** يُكتب بالعربية حصراً: **ناتاليا** (ممنوع منعاً باتاً كتابة: "ناتي" أو "نتاليا"؛ اسمها المعتمد حصراً هو: **ناتاليا**).
@@ -3686,7 +3695,7 @@ ${isListOrReviewArticle(originalTitle) ? `   - **مقال قائمة/تقييم 
          - **Adam Copeland** يُكتب بالعربية: **آدم كوبلاند** (ممنوع كتابة "أدم كوبلند").
          - **Money In The Bank** تُكتب بالعربية حصراً: **موني إن ذا بانك** (ممنوع كتابة: "موني إن دي بانك" أو "ماني").
          - **Lil Yachty** يُكتب بالعربية حصراً: **ليل ياتي** (ممنوع منعاً باتاً كتابة "ليل ياشتي" أو "ليلت ياشتي" أو "ياشتي"؛ اسمه المعتمد حصراً في الموقع هو: **ليل ياتي**).
-         - **Deonna Purrazzo** تُكتب بالعربية حصراً: **ديونا بوراتزو** (ممنوع منعاً باتاً كتابة: "ديونا بوراكزو" أو "بورازو"؛ اسمها المعتمد حصراً في الموقع هو: **ديونا بوراتزو**).
+         - **Deonna Purrazzo** تُكتب بالعربية حصراً: **ديونا بورازو** (ممنوع منعاً باتاً كتابة: "ديونا بوراكزو" أو "بوراتزو"؛ اسمها المعتمد حصراً في الموقع هو: **ديونا بورازو**).
          - **Tony Schiavone** يُكتب بالعربية حصراً: **توني شيفاني** (ممنوع منعاً باتاً كتابة: "توني كيفاني" أو "سكيافوني"؛ اسمه المعتمد حصراً في الموقع هو: **توني شيفاني**).
          - **Paul Heyman** يُكتب بالعربية: **بول هيمان** (ممنوع كتابة "بول هيمن" أو "سبيشل بول هيمن").
          - **Logan Paul** يُكتب بالعربية حصراً: **لوغان بول** (ممنوع منعاً باتاً كتابة: "لغان بول" أو "لوجن بول" أو "لوجان بول"؛ اسمه المعتمد حصراً في الموقع هو: **لوغان بول**).
