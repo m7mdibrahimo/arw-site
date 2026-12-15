@@ -390,6 +390,28 @@ export function fixArabicSingleQuotes(text: string): string {
     (_m, pre: string | undefined, inner: string) => ` «${pre || ""}${inner}»`);
 }
 
+/** «علاقته برونسون ريد» (Oba Femi story, INCIDENTS #1683): the name starts with «ب», so the preposition «ب» was
+ *  swallowed. Only full glossary names, and never one that reads right without its «ب» («علاقته بريا ريبلي»). */
+let B_NAMES_RE: RegExp | null = null;
+export function fixDroppedBeforeB(text: string): string {
+  if (!/علاقت(?:ه|ها|هم|ي) ب/.test(text)) return text;
+  if (!B_NAMES_RE) {
+    try {
+      const names = new Set(Object.values(JSON.parse(fs.readFileSync(path.join(process.cwd(), "scripts", "wrestler-names.json"), "utf-8")) as Record<string, string>).map(String));
+      const list = [...names].filter((v) => /^ب[\u0621-\u064A]+(?: [\u0621-\u064A]+)+$/.test(v) && !names.has(v.slice(1))).sort((a, b) => b.length - a.length);
+      B_NAMES_RE = list.length ? new RegExp(`(علاقت(?:ه|ها|هم|ي) )(${list.join("|")})(?![\\u0621-\\u064A])`, "g") : /(?!)/g;
+    } catch { B_NAMES_RE = /(?!)/g; }
+  }
+  return text.replace(B_NAMES_RE, "$1ب$2");
+}
+
+/** «الحضور القوي في الصالة» for "incredible crowds at the Forum" (Tony Khan story, INCIDENTS #1683): the venue is
+ *  called "the Forum", and it was translated as a plain «the arena». The name comes back when the story lost it. */
+export function forumIsAVenue(text: string, source: string): string {
+  if (!/\b(?:at|in|inside|from) the (?:Kia )?Forum\b/.test(source) || /Forum|فورم|فوروم/.test(text)) return text;
+  return text.replace(/(?<![\u0621-\u064A])((?:في|داخل|من) )الصالة(?= و|[،.؛]|$)/m, "$1صالة The Forum");
+}
+
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
   let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))));
@@ -406,7 +428,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     // a rule that deletes a phrase leaves a double space behind
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
-  return fixPeopleDuals(out); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixDroppedBeforeB(fixPeopleDuals(out)); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
