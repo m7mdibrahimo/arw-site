@@ -1,4 +1,18 @@
 {
+ "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-and-flammer-for-supporting-el-cuatrero": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-15T23:17:05.978Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T23:17:05.978Z"
+ },
+ "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-15T23:16:17.086Z",
+  "tries": 8,
+  "lastTry": "2026-12-15T23:16:17.086Z"
+ },
  "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -10,13 +24,6 @@
   "at": "2026-12-15T23:12:39.970Z",
   "tries": 1,
   "lastTry": "2026-12-15T23:12:39.970Z"
- },
- "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-15T23:11:49.901Z",
-  "tries": 7,
-  "lastTry": "2026-12-15T23:11:49.901Z"
  },
  "https://www.fightful.com/wrestling/harley-hudson-announces-she-has-re-signed-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2095,10 +2102,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T22:27:46.203Z"
- },
- "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-10T20:59:30.735Z"
  }
 }
