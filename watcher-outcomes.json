@@ -1,10 +1,15 @@
 {
+ "https://www.ringsidenews.com/oba-femi-breaks-silence-bronson-reeds-death-sends-message-his-family": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T17:13:40.997Z"
+ },
  "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-15T17:03:50.361Z",
-  "tries": 5,
-  "lastTry": "2026-12-15T17:03:50.361Z"
+  "at": "2026-12-15T17:09:01.875Z",
+  "tries": 6,
+  "lastTry": "2026-12-15T17:09:01.875Z"
  },
  "https://www.fightful.com/wrestling/andrade-el-idolo-vs-mistico-vs-volador-jr-made-official-for-cmlls-12-18-show": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2067,10 +2072,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T07:53:57.725Z"
- },
- "https://www.fightful.com/wrestling/aew-roh-contract-of-deonna-purrazzo-up-next-month": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T07:53:57.540Z"
  }
 }
