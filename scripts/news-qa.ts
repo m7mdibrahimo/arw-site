@@ -461,6 +461,20 @@ export function quoteSpeakerMissing(body: string, source: string): string {
   return /^>[^\n]*[ء-ي][^\n]*\n(?:\s*\n)+>\s*(["“«][^\n]{0,80})/m.exec(body)?.[1] || "";
 }
 
+/** «أوضح المصدر أن…» for a speaker the source names («Self Made Pro addressed…», Kevin Knight story, INCIDENTS #1689): the
+ *  reader never learns who said it. Quiet when the source itself talks about a source, an insider or a report. */
+export function speakerCalledSource(body: string, source: string): string {
+  if (/\b(?:sources?|insiders?|report(?:s|ed|edly)?)\b/i.test(String(source || ""))) return "";
+  return /(?<![ء-ي])[وف]?(?:أوضح|أكد|ذكر|أضاف|أشار|قال|كشف|صرح|تابع)\s+المصدر(?![ء-ي])[^\n.]{0,60}/.exec(body)?.[0] || "";
+}
+
+/** "not as far along in the process as Kyle" written «في مرحلة تطوير تسبق زميله كايل» (INCIDENTS #1689): the one who is
+ *  behind reads as the one ahead. */
+export function behindWrittenAsAhead(body: string, source: string): string {
+  if (!/\bnot (?:quite )?as far along\b/i.test(String(source || ""))) return "";
+  return /(?<![ء-ي])مرحلة(?:\s+[ء-ي]+){0,2}\s+(?:تسبق|تتقدم|متقدمة)(?![ء-ي])[^\n.،]{0,40}/.exec(body)?.[0] || "";
+}
+
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
   let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))));

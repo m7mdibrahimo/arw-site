@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -5184,6 +5184,19 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     const orphan = quoteSpeakerMissing(draft.body, plainText);
     if (orphan) {
       blocking.push({ code: "quote_speaker_missing", severity: "error", field: "body", message: `اقتباسين ورا بعض لشخصين مختلفين من غير اسم صاحب التاني — اكتب «وقال فلان:» قبل كل اقتباس: ${orphan}`, excerpt: orphan });
+      lastPostRetryable = true;
+    }
+  }
+  // «أوضح المصدر» for a speaker the source names, and "not as far along as Kyle" turned round (INCIDENTS #1689).
+  {
+    const nameless = speakerCalledSource(draft.body, plainText);
+    if (nameless) {
+      blocking.push({ code: "speaker_called_source", severity: "error", field: "body", message: `صاحب الكلام اسمه موجود في المصدر — اكتب اسمه بدل «المصدر»: ${nameless}`, excerpt: nameless });
+      lastPostRetryable = true;
+    }
+    const ahead = behindWrittenAsAhead(draft.body, plainText);
+    if (ahead) {
+      blocking.push({ code: "behind_written_as_ahead", severity: "error", field: "body", message: `المصدر بيقول إنه لسه متأخر عن زميله (not as far along) والخبر كتب العكس — اكتب «لم يصل بعد إلى المرحلة التي وصل إليها فلان»: ${ahead}`, excerpt: ahead });
       lastPostRetryable = true;
     }
   }
