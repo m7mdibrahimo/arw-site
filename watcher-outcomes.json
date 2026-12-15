@@ -1,4 +1,75 @@
 {
+ "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:27.183Z"
+ },
+ "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:27.052Z"
+ },
+ "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:26.949Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T08:19:46.126Z"
+ },
+ "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:26.847Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:26.657Z"
+ },
+ "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:26.464Z"
+ },
+ "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:26.302Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T03:11:41.585Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:26.169Z"
+ },
+ "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:25.891Z"
+ },
+ "https://www.fightful.com/wrestling/anthony-bowens-announces-hes-staying-with-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:25.758Z"
+ },
+ "https://www.fightful.com/wrestling/la-knight-explains-why-his-love-for-pro-wrestling-isnt-unconditional-this-is-the-most-abusive-relationship-ive-ever-been-in-in-my-life": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:25.624Z"
+ },
+ "https://www.fightful.com/wrestling/la-knight-reacts-to-seth-rollins-and-cm-punk-sharing-a-kiss-after-wwe-wrestlepalooza-apparently-theyre-best-friends": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:25.520Z"
+ },
+ "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T15:29:24.907Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T08:06:42.682Z"
+ },
  "https://www.wrestlinginc.com/2346225/tna-matt-hardy-reacts-report-departure-source": {
   "reason": "المراجعة رفضته: فعل مثنى («سيغادران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -12,77 +83,6 @@
   "at": "2026-12-15T15:28:04.625Z",
   "tries": 4,
   "lastTry": "2026-12-15T15:28:04.625Z"
- },
- "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:43.437Z"
- },
- "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:43.275Z"
- },
- "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:43.149Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T08:19:46.126Z"
- },
- "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:43.023Z"
- },
- "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:42.787Z"
- },
- "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:42.551Z"
- },
- "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:42.352Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T03:11:41.585Z"
- },
- "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:42.187Z"
- },
- "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:41.834Z"
- },
- "https://www.fightful.com/wrestling/anthony-bowens-announces-hes-staying-with-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:41.668Z"
- },
- "https://www.fightful.com/wrestling/la-knight-explains-why-his-love-for-pro-wrestling-isnt-unconditional-this-is-the-most-abusive-relationship-ive-ever-been-in-in-my-life": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:41.496Z"
- },
- "https://www.fightful.com/wrestling/la-knight-reacts-to-seth-rollins-and-cm-punk-sharing-a-kiss-after-wwe-wrestlepalooza-apparently-theyre-best-friends": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:41.359Z"
- },
- "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T15:26:40.582Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T08:06:42.682Z"
  },
  "https://www.wrestlinginc.com/2346230/wwe-nxt-viewership-ratings-december-8-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
