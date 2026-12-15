@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T22:49:21.572Z"
+ },
  "https://www.ringsidenews.com/logan-paul-doesnt-understand-why-anyone-pays-onlyfans-content": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -105,11 +110,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T22:39:34.213Z"
- },
- "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T22:30:07.541Z"
  },
  "https://www.fightful.com/wrestling/yoh-says-he-might-join-vietnam-pro-wrestling-if-he-loses-to-sho-at-njpw-wrestle-kingdom-21": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
