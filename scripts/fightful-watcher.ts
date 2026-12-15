@@ -2064,6 +2064,16 @@ export function geminiQuotaExhausted(): boolean {
   return geminiBlocked || (API_KEYS.length > 0 && API_KEYS.every(k => exhaustedKeys.has(k)));
 }
 
+/** What a 429 body says ran out («GenerateRequestsPerDay…=500 (retry in 34s)»): the log tells the day's limit from the minute's. */
+export function quotaIds(body: string): string {
+  let ids: string[] = [];
+  try {
+    for (const d of JSON.parse(body)?.error?.details || []) for (const v of d?.violations || []) ids.push([v.quotaId, v.quotaDimensions?.model, v.quotaValue].filter(Boolean).join("="));
+  } catch { /* not JSON: the raw text below */ }
+  const wait = body.match(/"retryDelay":\s*"([^"]+)"/)?.[1];
+  return `${[...new Set(ids)].join(", ") || body.replace(/\s+/g, " ").slice(0, 200)}${wait ? ` (retry in ${wait})` : ""}`;
+}
+
 function isDailyQuotaError(body: string): boolean {
   return /per.?day|PerDay|daily|RESOURCE_EXHAUSTED[\s\S]*(?:Day|day)/.test(body);
 }
@@ -2105,7 +2115,7 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
           const body = await res.text();
           if (isDailyQuotaError(body) || attempt === 2) {
             exhaustedKeys.add(apiKey);
-            console.warn(`[Watcher] 🔑 Gemini key #${index + 1} is out of quota — switching to the next key.`);
+            console.warn(`[Watcher] 🔑 Gemini key #${index + 1} is out of quota — switching to the next key. [${quotaIds(body)}]`);
             break;
           }
           console.warn(`[Watcher] Rate limit (429, per-minute) on key #${index + 1}; waiting 20s and retrying...`);
@@ -2159,9 +2169,9 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
             }),
           });
           if (!res.ok) {
-            console.warn(`[Watcher] Fallback ${model} returned ${res.status} on key #${index + 1}.`);
+            const body = res.status === 429 ? await res.text().catch(() => "") : "";
+            console.warn(`[Watcher] Fallback ${model} returned ${res.status} on key #${index + 1}.${body ? ` [${quotaIds(body)}]` : ""}`);
             if (res.status === 429) {
-              const body = await res.text().catch(() => "");
               if (isDailyQuotaError(body)) fallbackOut.add(`${apiKey}|${model}`);
               else minuteWait = Math.min(minuteWait || 60, retryDelaySeconds(body));
             }
