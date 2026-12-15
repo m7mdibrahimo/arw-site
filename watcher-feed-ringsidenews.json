@@ -1,5 +1,15 @@
 [
   {
+    "id": 802283067,
+    "link": "https://www.ringsidenews.com/wwe-announces-wrestlemania-43-dates-start-time/",
+    "date": "Tue, 15 Dec 2026 02:44:29 +0000",
+    "date_gmt": "2026-12-15T02:44:29.000Z",
+    "title": {
+      "rendered": "WWE Announces WrestleMania 43 Dates and Start Time"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2025/09/wwe-unveils-official-logo-for-wrestlemania-43-in-saudi-arabia-49.jpg?x31515"
+  },
+  {
     "id": 802283091,
     "link": "https://www.ringsidenews.com/onion-ceo-reacts-cw-refuses-air-aews-holiday-bowl-match/",
     "date": "Tue, 15 Dec 2026 01:55:27 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Spoiler: Opening Match for WWE John Cena Classic 2026"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/11/john-cena-classic-winners-may-not-get-any-wwe-push-despite-winning-fan-vote-28.jpg?x31515"
-  },
-  {
-    "id": 802282927,
-    "link": "https://www.ringsidenews.com/why-gunther-lost-finn-balor-wwe-wrestlepalooza/",
-    "date": "Mon, 14 Dec 2026 22:05:46 +0000",
-    "date_gmt": "2026-12-14T22:05:46.000Z",
-    "title": {
-      "rendered": "Why GUNTHER Lost to Finn Bálor at WWE WrestlePalooza"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/why-gunther-lost-to-finn-balor-at-wwe-wrestlepalooza-00.jpg?x31515"
   }
 ]
