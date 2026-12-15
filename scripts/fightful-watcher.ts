@@ -121,6 +121,7 @@ export function storyRank(title: string): number {
  * left of it goes to the biggest first: on 2026-12-15 the day's last requests went to a small independent show's results
  * while Zilla Fatu's John Cena Classic win and the show's own results waited until morning (INCIDENTS #1667).
  */
+const REFUSED = "المراجعة رفضته:";
 const NO_GEMINI = "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني";
 export function writingOrder<T>(oldestFirst: T[], title: (x: T) => string, link: (x: T) => string, note = outcomeOf): T[] {
   const starved = oldestFirst.some((x) => { const n = note(link(x) || ""); return n?.retry && n.reason === NO_GEMINI; });
@@ -4749,15 +4750,17 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     }
   }
   // Gemini was already used on it a moment ago and it didn't go out: wait before paying for it again (INCIDENTS #1663)
-  const wait = guardDuplicates ? retryWaitMinutes(outcomeOf(postUrl), isShowResultsArticle(rawTitle, plainText)) : 0;
+  const draftSource = `${rawTitle}\n${plainText}`;
+  const waiting = guardDuplicates ? loadDraft<RewrittenArticle>(postUrl, draftSource) : null;
+  // …unless a check just refused its wording: the next run only asks the copy editor to repair it (INCIDENTS #1671)
+  const repairNow = waiting?.refused && outcomeOf(postUrl)?.reason.startsWith(REFUSED);
+  const wait = guardDuplicates && !repairNow ? retryWaitMinutes(outcomeOf(postUrl), isShowResultsArticle(rawTitle, plainText)) : 0;
   if (wait) {
     console.log(`[Watcher] 💤 Post #${postId} was tried a short while ago — next try in ${wait} min.`);
     lastPostRetryable = true;
     return false;
   }
   // Written by an earlier run, only its copy editor was missing (INCIDENTS #1668)
-  const draftSource = `${rawTitle}\n${plainText}`;
-  const waiting = guardDuplicates ? loadDraft<RewrittenArticle>(postUrl, draftSource) : null;
   const checkedAgainst = new Set(waiting?.checkedAgainst || []);
   // Results reports are never judged by title words (every episode of a show
   // shares them); the content + Gemini check below handles them.
@@ -4835,7 +4838,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
 
   const asWritten: RewrittenArticle = structuredClone(rewritten);
-  const keepDraft = () => { if (guardDuplicates) saveDraft(postUrl, draftSource, asWritten, [...checkedAgainst]); };
+  const keepDraft = () => { if (guardDuplicates) saveDraft(postUrl, draftSource, asWritten, [...checkedAgainst], undefined, waiting?.refused); };
   console.log(`[Watcher] Generated Arabic Title (AI): "${rewritten.title}"`);
 
   // 2b. Override AI title with deterministic translation if confidence is high enough
@@ -5046,7 +5049,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     if (answer && !edits) console.warn(`[Watcher] Copy editor's answer is unreadable (${answer.length} chars): ${answer.slice(0, 120)} … ${answer.slice(-80)}`);
   }
   if (edits) {
-    dropDraft(postUrl); // goes out below, or a check refuses it and it is written again from zero
+    dropDraft(postUrl); // goes out below, or a check refuses it
     ({ article: draft, applied: proofEdits } = applyProofEdits(draft, edits, `${rawTitle}\n${plainText}`));
     console.log(`[Watcher] ✍️ Copy editor applied ${proofEdits.length}/${edits.length} fixes.`);
   } else if (!options.manual) {
@@ -5096,8 +5099,15 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     draft = { ...draft, title: fixEasternTimeAsLocal(draft.title, src), body: fixEasternTimeAsLocal(draft.body, src) };
   }
 
+  // The headline's date is put right from the source BEFORE the checks: «(15 ديسمبر 2026)», the UTC day, on the results of
+  // 14 December refused the John Cena Classic report again and again, though the line that fixes it was further down (INCIDENTS #1671).
+  draft.title = alignTitleDateToSource(draft.title, `${postUrl} ${rawTitle}`, draft.body);
+  const sourceDay = sourceShowMonthDay(`${postUrl} ${rawTitle}`);
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })
-    .filter(i => BLOCKING_QA_CODES.includes(i.code));
+    .filter(i => BLOCKING_QA_CODES.includes(i.code))
+    // a date the source itself gives is not a made-up one, even when the body doesn't repeat it
+    .filter(i => !(i.code === "title_date_not_in_body" && sourceDay && i.excerpt === `${sourceDay.d} ${AR_MONTHS[sourceDay.m]}`));
+  const wordingIssues = blocking.length; // what is added below comes from comparing with the source
   // the match called «الحدث الرئيسي» is not the source's last result (WWE Raw 16 Nov, INCIDENTS #1376).
   const lastWinner = mainEventNotLastResult(draft.body, plainText, WRESTLER_NAMES_MAP);
   if (lastWinner) {
@@ -5316,7 +5326,13 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     // These are one-off Gemini glitches: a fresh translation next run usually comes out clean.
     if (blocking.some(i => RETRYABLE_QA_CODES.includes(i.code))) lastPostRetryable = true;
     console.error(`[Watcher] 🛑 Refusing to publish post #${postId}: ${blocking.map(i => `${i.message} «${i.excerpt}»`).join(" | ")}`);
-    noteOutcome(postUrl, `المراجعة رفضته: ${blocking.map(i => i.message).join("، ")}`, lastPostRetryable, true);
+    // Only the wording is wrong (a dual, a weekday…): the edited text is kept and the copy editor is asked once to repair the
+    // named mistakes, instead of a whole new text with new duals — the John Cena Classic results were written 11 times (INCIDENTS #1671).
+    if (guardDuplicates && !waiting?.refused && blocking.length === wordingIssues && !blocking.some(i => /result|winner|short/.test(i.code))) {
+      const text = draft.body.split("\n").filter(l => !embeds.includes(l.trim())).join("\n").trim();
+      saveDraft(postUrl, draftSource, { ...asWritten, title: draft.title, body_markdown: text, tags: draft.tags }, [...checkedAgainst], waiting ? Date.parse(waiting.at) : undefined, true);
+    }
+    noteOutcome(postUrl, `${REFUSED} ${blocking.map(i => i.message).join("، ")}`, lastPostRetryable, true);
     return false;
   }
   // A man's name with a feminine title verb («بروس بريتشارد تطالب») takes «ي» (INCIDENTS #1279).

@@ -1138,7 +1138,7 @@ test("return to the ring, Weapons Wild and two name spellings are corrected (rou
   const { applyCorrections } = await import("../scripts/news-qa");
   assert.equal(applyCorrections("عاد تشانينج لورينزو إلى الأحداث من جديد"), "عاد تشانينج لورينزو إلى الحلبة من جديد");
   assert.equal(applyCorrections("عاد إلى الأحداث بعد غياب طويل"), "عاد إلى الحلبة بعد غياب طويل");
-  assert.equal(applyCorrections("يتواجهان في نزال سلح بسلاح"), "يتواجهان في نزال أسلحة مفتوحة");
+  assert.equal(applyCorrections("يتواجهان في نزال سلح بسلاح"), "يتواجهون في نزال أسلحة مفتوحة");
   assert.equal(applyCorrections("أوريان كونورز وتشارلي دمبسي"), "أوريا كونورز وتشارلي ديمبسي");
   assert.equal(applyCorrections("فريق برايت رايت المكون من ليكسيس كينغ"), "فريق بيرثرايت المكون من ليكسيس كينغ");
   const glossary = JSON.parse(fs.readFileSync("scripts/wrestler-names.json", "utf-8")) as Record<string, string>;

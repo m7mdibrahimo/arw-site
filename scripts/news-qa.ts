@@ -159,6 +159,20 @@ export function fixSubjunctiveDuals(text: string): string {
 }
 
 /**
+ * Duals about people with one plain plural: «زيلا فاتو وكيلاني جوردان يفوزان» → «يفوزون», «رفع سينا يديهما» → «أيديهم»,
+ * «بطلا العالم للفرق» → «أبطال العالم للفرق». They refused the John Cena Classic results in every rewrite (INCIDENTS #1671).
+ * Only verbs whose subject is a person; the rest is left to the dual_form check. Idempotent.
+ */
+const PEOPLE_DUAL_VERBS = "فوز|هزم|تغلب|حتفظ|تأهل|واجه|تواجه|خوض|شارك|دافع|حتفل|نتظر|ستعد|تعاون|تنافس|تحالف|تزوج|علن|دخل|خسر|نتصر|صارع";
+export function fixPeopleDuals(text: string): string {
+  if (!text) return text;
+  return text
+    .replace(new RegExp(`(?<![${AR}])([وف]?س?)ي(${PEOPLE_DUAL_VERBS})ان(?![${AR}])`, "g"), "$1ي$2ون")
+    .replace(new RegExp(`(?<![${AR}])([وفب]|وب)?يديهما(?![${AR}])`, "g"), (_m, pre = "") => `${pre}أيديهم`)
+    .replace(new RegExp(`(?<![${AR}])([وفبل])?بطل[اي]\\s+(العالم\\s+للفرق|الفرق)(?![${AR}])`, "g"), (_m, pre = "", of: string) => `${pre}أبطال ${of}`);
+}
+
+/**
  * A rule written with «ال» («المصارعة الحرة→المصارعة») never matched its «لل» form: «ل» + «المصارعة»
  * is written «للمصارعة», so «كل ما يمكن للمصارعة الحرة» was published (INCIDENTS #1213). Every plain
  * rule whose wrong AND right start with «ال» also gets its «لل» twin («للمصارعة الحرة→للمصارعة»).
@@ -392,7 +406,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     // a rule that deletes a phrase leaves a double space behind
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
-  return out;
+  return fixPeopleDuals(out); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
@@ -807,7 +821,7 @@ const RULES: Rule[] = [
   // Reaction verbs with two people as the subject, and «أمام عيني X وY» (the Hardys story, INCIDENTS #1219).
   // the feminine dual subjunctive «لتحصلا على الأحزمة»، «لتنضما إلى البطاقة» (INCIDENTS #1251); the masculine one is rewritten by fixSubjunctiveDuals
   { code: "dual_form", severity: "error", re: new RegExp(`(?<![ء-ي])(?:[لفوك]|ول)?(?:ت|ي)(?:${SUBJ_DUAL_VERBS}|لتقي|حظي|بقي|نهي|مضي|سعي|رتقي|نتهي|كتفي)ا(?![ء-ي])`, "g"), message: "فعل مثنى منصوب (لتحصلا/ليحسما/أن يلتقيا) ممنوع — اجمع الفعل («ليحسموا») أو استخدم المفرد لغير العاقل («لتنضم إلى البطاقة»)", fields: ["title", "body"] },
-  { code: "dual_form", severity: "error", re: /(?<![ء-ي])(?:[وف]?(?:صفقا|هتفا|احتفلا|تعانقا|تبادلا|حرصا(?=\s+(?:بشدة|كثيرا|دائما|جميعا)))|أمام\s+عيني\s+[ء-ي]+\s+و[ء-ي]+)(?![ء-ي])/g, message: "صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY»." },
+  { code: "dual_form", severity: "error", re: /(?<![ء-ي])(?:[وف]?(?:صفقا|هتفا|احتفلا|تعانقا|تبادلا(?!\s+(?:[ء-ي]+ا\s+)?ل)|حرصا(?=\s+(?:بشدة|كثيرا|دائما|جميعا)))|أمام\s+عيني\s+[ء-ي]+\s+و[ء-ي]+)(?![ء-ي])/g, message: "صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY»." },
   // Dual verbs and the dual verb with a pronoun glued on, which the lists above miss: «يقدمانها»، «يخوضانه»، «انتقدا»، «يخططان»، «واتفقا»، «أنهيا» (INCIDENTS #812)
   { code: "dual_form", severity: "error", re: /(?<![ء-ي])(?:(?:ي|ت)(?:قدم|خوض|خطط|نتقد|طلب|واجه|شارك|عمل|لعب|حقق)ان(?:ه|ها|هم|ته|تها)?|[وف]?(?:قدماه|قدماها|قدمتاه|قدمتاها|انتقدا|أعجبا|ابتكرا|اتفقا|اختلفا|أنهيا|أكملا|وافقا|بدأا))(?![ء-ي])/g, message: "صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة", fields: ["title", "body"] },
   // «لأننا مجنونان بما يكفي» (Young Bucks quote) and «الوقت الذي قضياه معا» (Eddie Guerrero's daughter; also two older stories with «قضياها»)
@@ -937,23 +951,31 @@ function arabicDay(word: string): number | null {
   return u > 0 ? u : null;
 }
 const AR_WEEKDAYS = ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"];
+/** The year a date written without one means: the closest to today. In December «السبت 10 أبريل» is next April — judged in
+ *  the current year, every WrestleMania 43 story was refused for a right weekday (INCIDENTS #1671). */
+function nearestYear(month: number, day: number, now: Date): number {
+  const y = now.getUTCFullYear(), away = (yr: number) => Math.abs(Date.UTC(yr, month, day) - now.getTime());
+  return [y, y - 1, y + 1].reduce((best, yr) => (away(yr) < away(best) ? yr : best));
+}
 /** «الثلاثاء الثلاثين من سبتمبر» when the 30th was a Wednesday (INCIDENTS #198): the excerpt, else null. */
-export function weekdayNotOnDate(text: string, year = new Date().getUTCFullYear()): string | null {
+export function weekdayNotOnDate(text: string, year?: number, now = new Date()): string | null {
   const re = new RegExp(`(${AR_WEEKDAYS.join("|")})،?\\s+(?:الموافق\\s+)?(\\d{1,2}|ال[\\u0600-\\u06FF]+(?: (?!من )و?[\\u0600-\\u06FF]+)?)\\s+(?:من\\s+)?(${AR_MONTHS.join("|")})(?:\\s+(\\d{4}))?`, "g");
   for (const m of text.matchAll(re)) {
     const day = arabicDay(m[2]), month = AR_MONTHS.indexOf(m[3]);
     if (!day || day > 31 || month < 0) continue;
-    if (new Date(Date.UTC(m[4] ? +m[4] : year, month, day)).getUTCDay() !== AR_WEEKDAYS.indexOf(m[1])) return m[0];
+    const yr = m[4] ? +m[4] : year ?? nearestYear(month, day, now);
+    if (new Date(Date.UTC(yr, month, day)).getUTCDay() !== AR_WEEKDAYS.indexOf(m[1])) return m[0];
   }
   return null;
 }
 /** The excerpt when a weekly show is dated to a day it doesn't air on (this year), else null. */
-export function showOnWrongWeekday(text: string, year = new Date().getUTCFullYear()): string | null {
+export function showOnWrongWeekday(text: string, year?: number, now = new Date()): string | null {
   const re = new RegExp(`(WWE RAW|WWE NXT|AEW Dynamite|TNA iMPACT|WWE SmackDown|AEW Collision)[^.،\\n]{0,40}?(?:يوم|مساء|ليلة|صباح) (\\d{1,2}|ال[\\u0600-\\u06FF]+(?: و?[\\u0600-\\u06FF]+)?) (?:من )?(${AR_MONTHS.join("|")})(?: (20\\d\\d))?`, "gi");
   for (const m of text.matchAll(re)) {
     const day = arabicDay(m[2]);
-    const yr = m[4] ? Number(m[4]) : year; // «18 يناير 2027» is judged in 2027, not in the current year
     const month = AR_MONTHS.indexOf(m[3]);
+    // «18 يناير 2027» is judged in 2027; with no year, the closest one
+    const yr = m[4] ? Number(m[4]) : year ?? nearestYear(Math.max(month, 0), day || 1, now);
     const want = SHOW_WEEKDAY.find(([r]) => r.test(m[1]))?.[1];
     if (!day || day > 31 || month < 0 || want === undefined) continue;
     if (/Live|المحلي|الحي|جولة|house/i.test(m[0])) continue; // house shows run any night

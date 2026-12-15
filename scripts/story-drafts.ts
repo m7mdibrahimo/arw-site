@@ -12,19 +12,20 @@ const DIR = () => path.join(process.cwd(), "editorial", "drafts");
 const USABLE_HOURS = 12; // «الليلة» and «غدا» are written into the text
 const KEEP_HOURS = 36;
 
-interface Saved<T> { source: string; at: string; link: string; checkedAgainst: string[]; article: T }
+/** `refused`: written and edited, then stopped by a language check; the copy editor gets one more go at it (INCIDENTS #1671). */
+interface Saved<T> { source: string; at: string; link: string; checkedAgainst: string[]; article: T; refused?: boolean }
 
 const hash = (s: string) => crypto.createHash("sha1").update(s).digest("hex").slice(0, 16);
 const fileOf = (link: string) => path.join(DIR(), `${hash(link.replace(/\/+$/, ""))}.json`);
 
 /** `sourceText` = title + text at the source: a page that changed since (live results) is written again. */
-export function saveDraft<T>(link: string, sourceText: string, article: T, checkedAgainst: string[] = [], now = Date.now()): void {
+export function saveDraft<T>(link: string, sourceText: string, article: T, checkedAgainst: string[] = [], now = Date.now(), refused = false): void {
   if (!link) return;
   try {
     fs.mkdirSync(DIR(), { recursive: true });
     // a draft used again keeps its first date, so it can't outlive USABLE_HOURS
     const at = loadDraft<T>(link, sourceText, now)?.at || new Date(now).toISOString();
-    const saved: Saved<T> = { source: hash(sourceText), at, link, checkedAgainst, article };
+    const saved: Saved<T> = { source: hash(sourceText), at, link, checkedAgainst, article, ...(refused ? { refused } : {}) };
     fs.writeFileSync(fileOf(link), JSON.stringify(saved, null, 1) + "\n", "utf-8");
     for (const f of fs.readdirSync(DIR())) {
       const p = path.join(DIR(), f);
