@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2328994/aew-dynamite-november-25-2026-3-things-hated-loved-opinion-review/": {
-    "matchedFile": "20261126054207-تفاصيل-الليلة-الثالثة-من-بطولة-continental-classic-في-عرض-aew-dynamite.md",
-    "reason": "الخبر الجديد يغطي نفس نتائج مباريات بطولة Continental Classic في عرض AEW Dynamite (مثل فوز جون موكسلي على كيفن نايت ونزال الحدث الرئيسي)، والتي تم نشر تفاصيلها بالفعل في الخبر رقم 3.",
-    "at": "2026-11-26T08:38:06.618Z"
-  },
   "https://www.ringsidenews.com/aew-dynamite-thanksgiving-eve-results-highlights-key-moments-november-25-2026/": {
     "matchedFile": "20261126054207-تفاصيل-الليلة-الثالثة-من-بطولة-continental-classic-في-عرض-aew-dynamite.md",
     "reason": "الخبر الجديد يغطي نفس نتائج نزالات بطولة Continental Classic في عرض AEW Dynamite والتي تم نشر تفاصيل نتائجها مسبقاً في الخبر رقم 1 والخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261215062023-درو-ماكنتاير-يحضر-العرض-العالمي-الأول-لعرض-avengers-doomsday.md",
     "reason": "الخبر الجديد يتناول نفس الحدث تماماً وهو حضور درو ماكنتاير العرض العالمي الأول لفيلم Avengers: Doomsday وظهوره في لوس أنجلوس مع الإشارة إلى Battleworld، وهو مطابق للخبر المنشور مسبقاً.",
     "at": "2026-12-15T12:47:05.537Z"
+  },
+  "https://www.ringsidenews.com/cm-punk-seth-rollins-kiss-lands-front-page-australian-newspaper/": {
+    "matchedFile": "20261215003841-كواليس-رد-فعل-wwe-تجاه-قبلة-سي-ام-بانك-وسيث-رولينز-في-عرض-wrestlepalooza.md",
+    "reason": "الخبر الجديد يعيد تكرار تفاصيل موقف إدارة WWE من قبلة سي ام بانك وسيث رولينز وتعليقات فينس روسو وكودي رودز وسيورث رولينز والمذكورة بالفعل في الخبر [0]",
+    "at": "2026-12-15T12:55:02.370Z"
   }
 }
