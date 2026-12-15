@@ -5484,6 +5484,9 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
         }
         continue;
       }
+      // Done with, and nothing on the site: judged not important (or taken off it). This line was missing, so the list was
+      // written but never read here and the same stories were written again on every run (INCIDENTS #1666).
+      if (!options.forceLatest && isAlreadyProcessed) continue;
 
       // Check age: strictly skip old news in automated watcher mode
       const rawTitle = post.title?.rendered?.replace(/&#8217;/g, "'").replace(/&#8216;/g, "'").replace(/&amp;/g, "&") || `Post #${postId}`;
