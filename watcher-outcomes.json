@@ -1,4 +1,11 @@
 {
+ "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تعكسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Gabe Sapolsky، المصدر بيتكلم عن Canyon Ceman (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-15T14:33:15.610Z",
+  "tries": 3,
+  "lastTry": "2026-12-15T14:33:15.610Z"
+ },
  "https://www.ringsidenews.com/real-reason-rock-honored-his-mom-wwe-survivor-series": {
   "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
@@ -86,13 +93,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T14:06:02.542Z"
- },
- "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-15T14:02:49.599Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T14:02:49.599Z"
  },
  "https://www.ringsidenews.com/why-946-beat-cm-punk-seth-rollins-wwe-wrestlepalooza": {
   "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
