@@ -1,5 +1,15 @@
 [
   {
+    "id": 344016,
+    "link": "https://www.fightful.com/wrestling/wwe-john-cena-classic-results-12-14-2026-cody-rhodes-zilla-fatu-penta-kevin-owens-liv-morgan-ultranueva-more/",
+    "date": "2026-12-14T19:15:00",
+    "date_gmt": "2026-12-15T00:15:00",
+    "title": {
+      "rendered": "WWE John Cena Classic Results (12/14/2026): Cody Rhodes, Zilla Fatu, Penta, Kevin Owens, Liv Morgan, Ultranueva, More"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/02165106/dchicenaclassic2026_01_yt.jpg"
+  },
+  {
     "id": 344021,
     "link": "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless/",
     "date": "2026-12-14T18:49:07",
@@ -288,15 +298,5 @@
       "rendered": "Bayley Becomes Number One Contender To WWE Women&#8217;s World Title On WWE Raw"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14065824/HZf2J_nWgAAoGJi.jpeg"
-  },
-  {
-    "id": 343914,
-    "link": "https://www.fightful.com/wrestling/bayley-wrestling-with-a-broken-hand/",
-    "date": "2026-12-14T06:44:25",
-    "date_gmt": "2026-12-14T11:44:25",
-    "title": {
-      "rendered": "Bayley Wrestling With A Broken Hand"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14064359/HZfxJFLaQAAdYFt.jpeg"
   }
 ]
