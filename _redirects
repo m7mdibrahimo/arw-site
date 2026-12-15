@@ -746,3 +746,6 @@ http://arab-wrestling.pages.dev/* https://arab-wrestling.com/:splat 301!
 # the fights' library federation is one, «MMA» (owner 2026-12-13): boxing and the old MMA page go to it
 /library/federation/boxing/ /library/federation/ufc/ 301
 /library/federation/mma/ /library/federation/ufc/ 301
+/tag/ذا-كوليكتيف/* /tag/the-collective/:splat 301!
+/tag/ليمتلس-wrestling/* /tag/limitless-wrestling/:splat 301!
+/tag/ليمتلس/* /tag/limitless/:splat 301!

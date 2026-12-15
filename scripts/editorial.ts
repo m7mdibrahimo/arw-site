@@ -207,6 +207,22 @@ function isApprovedLatin(text: string): boolean {
   return latinApproved.has(text.trim().toLowerCase());
 }
 
+/**
+ * Without the source, one name's word must not become another known name's word: the copy editor turned «وايدن أغرو»
+ * (و + Aiden Aggro) into «وايلد أغرو», borrowing «وايلد» from «لايلا وايلد» in the same report (INCIDENTS #1664).
+ * Refused: a new word taken from a known name that is elsewhere in the article, unless the edit spells that name in full.
+ */
+export function editBorrowsAName(find: string, replace: string, text: string): boolean {
+  const split = (t: string) => t.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+  const had = new Set(split(find).map(normAr));
+  const names = approvedNames().filter(n => text.includes(n) && /^[\u0621-\u064A\s]+$/.test(n) && n.split(/\s+/).length <= 3 && !/بطول|لقب|نزال|فريق|عرض|اتحاد/.test(n));
+  return split(replace).some(w => {
+    if (w.length < 4 || had.has(normAr(w))) return false;
+    const owners = names.filter(n => n.split(/\s+/).includes(w));
+    return owners.length > 0 && !owners.some(n => replace.includes(n));
+  });
+}
+
 export function editIsAnImprovement(find: string, replace: string): boolean {
   if (find.replace(DIACRITICS, "") === replace.replace(DIACRITICS, "")) return false;
   // «الراحل» before a known deceased legend is correct — never remove it (seen:
@@ -257,6 +273,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if (!find || find === replace || find.length > 400 || replace.length > find.length * 2 + 40) continue;
     if (!editIsGrounded(find, replace, sourceText)) continue;
     if (!sourceText && !editStaysClose(find, replace)) continue;
+    if (!sourceText && editBorrowsAName(find, replace, `${article.title}\n${article.body}`)) continue;
     // The owner's rule: Paige is «بايج» and Saraya is «سارايا», each exactly as the source says.
     if ((/بايج/.test(find) && !/بايج/.test(replace) && /سارايا/.test(replace)) || (/سارايا/.test(find) && !/سارايا/.test(replace) && /بايج/.test(replace))) continue;
     if (!editIsAnImprovement(find, replace)) continue;
