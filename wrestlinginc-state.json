@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    5018824748,
     1761639071,
     2122682649,
     2544319194,
@@ -999,16 +998,9 @@
     3871800103,
     4774473626,
     2964436716,
-    2551657560
+    2551657560,
+    4201592212
   ],
-  "lastChecked": "2026-12-15T16:17:48.985Z",
-  "waiting": [
-    {
-      "title": "GCW Promoter Provides Update On Ticket Sales For AEW Revolution Weekend Indie Shows",
-      "link": "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales/",
-      "guid": "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales/",
-      "pubDate": "Tue, 15 Dec 2026 15:30:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/gcw-promoter-provides-update-on-ticket-sales-for-aew-revolution-weekend-indie-shows/l-intro-1797323235.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-15T16:40:01.529Z",
+  "waiting": []
 }

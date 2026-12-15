@@ -1,4 +1,11 @@
 {
+ "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T16:40:01.526Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T15:59:49.271Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -84,13 +91,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T16:09:54.364Z"
- },
- "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales": {
-  "reason": "المراجعة رفضته: اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة",
-  "retry": true,
-  "at": "2026-12-15T15:59:49.271Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T15:59:49.271Z"
  },
  "https://www.wrestlinginc.com/2346225/tna-matt-hardy-reacts-report-departure-source": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
