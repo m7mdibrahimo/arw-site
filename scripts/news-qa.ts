@@ -2505,6 +2505,14 @@ const SOURCE_CLAIMS: { label: string; ar: RegExp; en: RegExp; source: RegExp }[]
     en: /(?<!\bnot\s)\bthe only (?:way|path|route|solution|option)\b/i,
     source: /\bonly\b|\bsole(?:ly)?\b|\bnothing else\b|\bthe one (?:way|thing)\b|\bexclusive(?:ly)?\b/i,
   },
+  {
+    // Meltzer on the John Cena Classic voting: the source says there is no evidence WWE touched the vote totals, and the
+    // story closed with «وهو ما يثير التساؤلات حول نزاهة العرض» — an accusation nobody made (INCIDENTS #1679).
+    label: "التشكيك في نزاهة العرض أو التصويت / integrity in question",
+    ar: /(?<![ء-ي])[وبل]?نزاهة\s+(?:هذا\s+|هذه\s+|نتائج\s+|نظام\s+)?(?:ال)?(?:عرض|تصويت|بطولة|نتيجة|نتائج|نزال|نزالات|مسابقة|منافسة|منافسات|حدث|تحكيم|اتحاد|شركة)(?![ء-ي])/,
+    en: /\bintegrity of\b/i,
+    source: /\bintegrity\b|\blegitima|\bcredib|\brigg(?:ed|ing)\b|\bfraud|\bcorrupt|\bscandal|\bcheat(?:ed|ing)\b|\b(?:un)?fair(?:ness)?\b|\bhonest/i,
+  },
 ];
 /**
  * «Hangman Adam Page, Brody King, and Bandido defended their belts against Swerve Strickland and the New Level …

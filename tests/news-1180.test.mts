@@ -6,7 +6,7 @@ import fs from "node:fs";
 test("#1180 wording mistakes are corrected automatically", async () => {
   const { applyCorrections } = await import("../scripts/news-qa");
   assert.equal(applyCorrections("هذا ما استحققه على ما يبدو"), "هذا ما أستحقه على ما يبدو");
-  assert.equal(applyCorrections("مواجهات بين نجوم WWE والقسم الرئيسي وعرض NXT"), "مواجهات بين نجوم القسم الرئيسي في WWE وعرض NXT");
+  assert.equal(applyCorrections("مواجهات بين نجوم WWE والقسم الرئيسي وعرض NXT"), "مواجهات بين نجوم القائمة الرئيسية في WWE وعرض NXT");
   // the past tense stays as it is
   assert.equal(applyCorrections("لقد استحققته"), "لقد استحققته");
   const bad = fs.readdirSync("content/news").filter(f => f.endsWith(".md") &&
