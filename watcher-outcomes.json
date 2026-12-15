@@ -1,4 +1,18 @@
 {
+ "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales": {
+  "reason": "المراجعة رفضته: اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة",
+  "retry": true,
+  "at": "2026-12-15T15:41:02.981Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T15:41:02.981Z"
+ },
+ "https://www.wrestlinginc.com/2346225/tna-matt-hardy-reacts-report-departure-source": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-15T15:39:35.127Z",
+  "tries": 3,
+  "lastTry": "2026-12-15T15:28:31.552Z"
+ },
  "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -69,13 +83,6 @@
   "at": "2026-12-15T15:29:24.907Z",
   "tries": 4,
   "lastTry": "2026-12-15T08:06:42.682Z"
- },
- "https://www.wrestlinginc.com/2346225/tna-matt-hardy-reacts-report-departure-source": {
-  "reason": "المراجعة رفضته: فعل مثنى («سيغادران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-15T15:28:31.552Z",
-  "tries": 3,
-  "lastTry": "2026-12-15T15:28:31.552Z"
  },
  "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Cruiserweight Championship",
@@ -2063,10 +2070,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-10T02:39:59.317Z"
- },
- "https://www.fightful.com/wrestling/jacy-jayne-pulled-from-six-woman-tag-match-at-wwe-melbourne-live-event": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-10T02:16:29.495Z"
  }
 }
