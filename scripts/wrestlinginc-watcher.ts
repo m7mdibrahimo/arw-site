@@ -13,7 +13,7 @@
 import fs from "fs";
 import path from "path";
 import { newsBotsPaused, processPost, writingOrder, deduplicateNewsFiles, findKnownArabicNames, geminiQuotaExhausted, lastPostShouldRetry, englishCatchUp } from "./fightful-watcher";
-import { waitingAfter, withWaiting, type WaitingStory } from "./waiting-stories";
+import { RUN_MINUTES, runTimeUp, waitingAfter, withWaiting, type WaitingStory } from "./waiting-stories";
 
 if (fs.existsSync(".env")) {
   try {
@@ -300,6 +300,10 @@ export async function runWrestlingIncWatcher(options: { dryRun?: boolean; maxPer
       continue;
     }
 
+    if (runTimeUp()) {
+      console.log(`[WI Watcher] ⏱️ ${RUN_MINUTES} minutes used — the remaining stories wait for the next run (INCIDENTS #1684).`);
+      break;
+    }
     const full = await fetchWrestlingIncFullHtml(item.link);
     if (!full) {
       // Not marked processed: a transient fetch failure is retried next run.

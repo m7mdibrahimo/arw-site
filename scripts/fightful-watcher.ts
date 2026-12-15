@@ -6,8 +6,9 @@ import { execFileSync } from "child_process";
 import sharp from "sharp";
 import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
+import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -5328,7 +5329,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     draft = { ...draft, title: dropUrgency(draft.title), body: dropUrgency(draft.body) };
   }
   // "Shelved" is a pause, never «يلغي» (INCIDENTS #291).
-  draft = { ...draft, title: shelvedNotCancelled(draft.title, plainText), body: forumIsAVenue(shelvedNotCancelled(draft.body, plainText), plainText) };
+  draft = { ...draft, title: mvpIsWholeRoster(shelvedNotCancelled(draft.title, plainText), plainText), body: mvpIsWholeRoster(forumIsAVenue(shelvedNotCancelled(draft.body, plainText), plainText), plainText) };
   // "Walks away from Team USA" is leaving the ring, never «ينسحب من فريق» (INCIDENTS #1513).
   draft = { ...draft, title: walkedAwayNotQuit(draft.title, plainText), body: walkedAwayNotQuit(draft.body, plainText) };
   // A story about Vince Russo is never «فينس مكمان» (INCIDENTS #294).
@@ -5601,6 +5602,10 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
         continue;
       }
 
+      if (!options.forceLatest && runTimeUp()) {
+        console.log(`[Watcher] ⏱️ ${RUN_MINUTES} minutes used — saving what is done; the remaining posts wait for the next run (INCIDENTS #1684).`);
+        break;
+      }
       const success = await processPost(post);
       if (success) {
         if (!state.processedIds.includes(postId)) {

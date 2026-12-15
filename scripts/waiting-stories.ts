@@ -23,3 +23,12 @@ export function waitingAfter(items: (WaitingStory & { contentHtml?: string })[],
   return items.filter((i) => fresh(i.pubDate, now) && !state.processedIds.includes(idOf(i.guid)))
     .map(({ contentHtml: _text, ...rest }) => rest);
 }
+
+/**
+ * A bot run starts no new story after this many minutes; the rest wait for the next run, minutes away. With Gemini busy
+ * (429/503 on every key) one Fightful run went on for 35 minutes until GitHub cut it off: nothing is saved then, so the
+ * five stories it had published, its drafts and its outcomes were lost and paid for again (INCIDENTS #1684).
+ * Well under the workflows' own limits (20, 25 and 35 minutes): one slow story can take five minutes by itself.
+ */
+export const RUN_MINUTES = 10;
+export const runTimeUp = (seconds = process.uptime()) => seconds >= RUN_MINUTES * 60;

@@ -95,6 +95,9 @@ export function fixTimeDuals(text: string): string {
   text = text
     .replace(new RegExp(`(أيام(?:\\s+(?:أسبوعيا|في الأسبوع|كل أسبوع))?\\s+(?:إلى|الى))\\s+يوم(?:ين|ان)(?![${AR}])`, "g"), "$1 اثنين")
     .replace(new RegExp(`(?<![${AR}])(و|ف|ب|ل)?يوم(?:ين|ان)\\s+(?:أسبوعيا|في الأسبوع|كل أسبوع|من كل أسبوع)(?![${AR}])`, "g"), (_m, pre = "") => `${pre}اثنين من أيام الأسبوع`);
+  // «had surgery a couple of days ago» became «قبل ثماني وأربعين ساعة», an exact hour count nobody gave (INCIDENTS #1684).
+  // With «فقط» or «من كذا» after it the two days are the news, so the exact form stays.
+  text = text.replace(new RegExp(`(?<![${AR}])قبل (?:(?:نحو|حوالي) )?يومين(?=\\s*(?:[.،؛!؟\\n]|$))`, "g"), "قبل أيام قليلة");
   const adj = Object.keys(DUAL_SPAN_ADJ).join("|");
   // group 1: «لل» / «وال» / «بال»… (definite) or a bare joined letter; group 2: the unit; group 3: an adjective
   const re = new RegExp(`(?<![${AR}])((?:و|ف)?لل|(?:و|ف|ب|ك|وب|فب)?ال|(?:و|ف|ب|ل|ك|وب|ول|فب|فل)?)(شهر|أسبوع|يوم)(?:ين|ان)(?![${AR}])(?!\\s+(?:ونصف|\\d))(?:\\s+(${adj})(?![${AR}]))?`, "g");
@@ -410,6 +413,13 @@ export function fixDroppedBeforeB(text: string): string {
 export function forumIsAVenue(text: string, source: string): string {
   if (!/\b(?:at|in|inside|from) the (?:Kia )?Forum\b/.test(source) || /Forum|فورم|فوروم/.test(text)) return text;
   return text.replace(/(?<![\u0621-\u064A])((?:في|داخل|من) )الصالة(?= و|[،.؛]|$)/m, "$1صالة The Forum");
+}
+
+/** «يختار مرسيدس موني كأفضل مصارعة في AEW» for "AEW's MVP of 2026" (INCIDENTS #1684): the MVP is picked from the whole
+ *  roster (Jon Moxley was the runner-up), and «أفضل مصارعة» says best among the women only. Not the wrestler named MVP. */
+export function mvpIsWholeRoster(text: string, source: string): string {
+  if (!/\bmost valuable (?:wrestler|performer|player)\b|['’]s (?:\d{4} )?MVP\b|\bMVP (?:of|for) (?:the year|\d{4}|AEW|WWE|TNA)\b/i.test(source) || /\bwom[ae]n['’]s MVP\b/i.test(source)) return text;
+  return text.replace(/(?<![\u0621-\u064A])ك?أفضل مصارعة في ((?:اتحاد )?[A-Z]{3,4})(?![A-Za-z])/g, "الأفضل بين نجوم $1");
 }
 
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
