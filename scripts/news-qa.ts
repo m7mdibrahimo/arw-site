@@ -593,6 +593,8 @@ const RULES: Rule[] = [
   { code: "glued_latin_arabic", severity: "error", re: new RegExp(`[A-Za-z][${AR}]|[${AR}]{2}[A-Za-z]|(?<![${AR}])[بلك](?=[A-Z]{2,})`, "g"), message: "حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)" },
   { code: "glued_prefix_quote", severity: "error", re: new RegExp(`(?<![${AR}])[بلك]["“«](?=[${AR}])`, "g"), message: "حرف جر ملزوق بعلامة اقتباس (ب\"الصدمة\") — اكتب «بالصدمة» بدون اقتباس أو الاقتباس كله بين علامتين" },
   { code: "broken_word", severity: "error", re: /(?<![ء-ي\w])(?:ص|ث|ج|ح|خ|ذ|ز|ش|ض|ط|ظ|غ|ق|ك)(?![ء-ي\w])(?=\s+(?:من|في|على|عن|إلى|الى)\s)/g, message: "كلمة مكسورة: حرف عربي واحد لوحده (غالبا «ص» بدل «صورة»)", fields: ["title", "body"] },
+  // A pronoun ending typed twice — «وانتهى الشجار بينهمامم» reached the site (INCIDENTS #1681); no Arabic word ends in «امم» (الأمم has a hamza)
+  { code: "broken_word", severity: "error", re: /(?<![ء-ي])[ء-ي]{2,}امم(?![ء-ي])/g, message: "كلمة مكسورة: آخر الضمير متكرر («بينهمامم» ← «بينهما»)", fields: ["title", "body"] },
   // An English common noun spelled in Arabic letters — «سلالته ودونسته الخاصة» for «my own dynasty» (INCIDENTS #944)
   { code: "broken_word", severity: "error", re: /(?<![ء-ي])(?:[وفبل]?(?:ال)?)(?:دونست|داينست|دايناست|لينياج)[ء-ي]*/g, message: "كلمة إنجليزية مكتوبة بحروف عربية (dynasty ← سلالة، lineage ← نسب)", fields: ["title", "body"] },
   { code: "broken_word", severity: "error", re: /(?<![ء-ي])(?:أنها|أنه|إنها|إنه|بأنها|بأنه|وأنها|وأنه)\s+لست(?![ء-ي])/g, message: "نحو: «لست» مع ضمير الغائب — الصح «ليست/ليس»", fields: ["title", "body"] },
