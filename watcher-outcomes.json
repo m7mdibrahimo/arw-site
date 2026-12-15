@@ -1,4 +1,11 @@
 {
+ "https://www.wrestlinginc.com/2344440/wwe-john-cena-classic-december-14-2026-results": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T05:57:22.876Z",
+  "tries": 4,
+  "lastTry": "2026-12-15T05:37:07.432Z"
+ },
  "https://www.fightful.com/wrestling/freelance-thunderbrawl-results-12-11": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
@@ -108,13 +115,6 @@
   "at": "2026-12-15T05:39:36.924Z",
   "tries": 2,
   "lastTry": "2026-12-15T05:39:36.924Z"
- },
- "https://www.wrestlinginc.com/2344440/wwe-john-cena-classic-december-14-2026-results": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T05:37:07.432Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T05:37:07.432Z"
  },
  "https://www.fightful.com/wrestling/dominia-villano-iii-jr-expecting-a-child-together": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
