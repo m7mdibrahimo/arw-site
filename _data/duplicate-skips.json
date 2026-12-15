@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/aew-dynamite-thanksgiving-eve-results-highlights-key-moments-november-25-2026/": {
-    "matchedFile": "20261126054207-تفاصيل-الليلة-الثالثة-من-بطولة-continental-classic-في-عرض-aew-dynamite.md",
-    "reason": "الخبر الجديد يغطي نفس نتائج نزالات بطولة Continental Classic في عرض AEW Dynamite والتي تم نشر تفاصيل نتائجها مسبقاً في الخبر رقم 1 والخبر رقم 0.",
-    "at": "2026-11-26T08:50:47.913Z"
-  },
   "https://www.ringsidenews.com/two-new-matches-announced-wwe-smackdown-before-survivor-series/": {
     "matchedFile": "20261124133321-نتائج-تسريبات-عرض-wwe-smackdown-27-نوفمبر-2026-سي-ام-بانك-يفتتح-العرض-وبطولة-جديدة-في-نزال-الفرق.md",
     "reason": "الخبر الجديد يتحدث عن الإعلان عن مواجهات في عرض SmackDown، بينما الخبر رقم 0 هو تقرير نتائج كامل لنفس العرض يتضمن بالفعل نتائج هذه المواجهات التي تم الإعلان عنها.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261215003841-كواليس-رد-فعل-wwe-تجاه-قبلة-سي-ام-بانك-وسيث-رولينز-في-عرض-wrestlepalooza.md",
     "reason": "الخبر الجديد يعيد تكرار تفاصيل موقف إدارة WWE من قبلة سي ام بانك وسيث رولينز وتعليقات فينس روسو وكودي رودز وسيورث رولينز والمذكورة بالفعل في الخبر [0]",
     "at": "2026-12-15T12:55:02.370Z"
+  },
+  "https://www.wrestlinginc.com/2346218/wwe-saturday-nights-main-event-date-location-march-6-orlando/": {
+    "matchedFile": "20261215033524-الكشف-عن-موعد-ومكان-عرض-wwe-saturday-nights-main-event-في-شهر-مارس-2027.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث (موعد ومكان عرض Saturday Night's Main Event في 6 مارس 2027) مع تفاصيل إضافية بسيطة حول مواعيد طرح التذاكر، وهي لا تعتبر تطوراً جوهرياً يمنع كونه تكراراً.",
+    "at": "2026-12-15T14:08:50.709Z"
   }
 }
