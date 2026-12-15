@@ -1,5 +1,15 @@
 [
   {
+    "id": 4003044282,
+    "link": "https://www.wrestlinginc.com/2346223/wwe-raw-john-cena-classic-december-14-2026-hated-loved-opinion-review/",
+    "date": "Tue, 15 Dec 2026 05:58:10 +0000",
+    "date_gmt": "2026-12-15T05:58:10.000Z",
+    "title": {
+      "rendered": "WWE RAW John Cena Classic 12/14/2026: 3 Things We Hated & 3 Things We Loved"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-john-cena-classic-12142026-3-things-we-hated-3-things-we-loved/l-intro-1797314131.jpg"
+  },
+  {
     "id": 1095117353,
     "link": "https://www.wrestlinginc.com/2346203/wwe-raw-john-cena-classic-zilla-fatu-kelani-jordan-title-belts-losses/",
     "date": "Tue, 15 Dec 2026 04:08:25 +0000",
@@ -188,15 +198,5 @@
       "rendered": "TNA Impact Viewership & Ratings Report: 12/3/2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-impact-viewership-ratings-report-1232026/l-intro-1797234928.jpg"
-  },
-  {
-    "id": 3787716449,
-    "link": "https://www.wrestlinginc.com/2344680/aew-signs-star-indie-wrestling-couple-mance-warner-steph-delander/",
-    "date": "Mon, 14 Dec 2026 15:00:00 +0000",
-    "date_gmt": "2026-12-14T15:00:00.000Z",
-    "title": {
-      "rendered": "AEW Signs Star Indie Wrestling Couple"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-signs-star-indie-wrestling-couple/l-intro-1797233154.jpg"
   }
 ]
