@@ -1,4 +1,72 @@
 {
+ "https://www.fightful.com/wrestling/freelance-thunderbrawl-results-12-11": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T05:47:34.831Z",
+  "tries": 6,
+  "lastTry": "2026-12-15T05:14:09.318Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-issues-storyline-fine-to-callum-newman": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T05:47:34.504Z"
+ },
+ "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T05:47:33.890Z"
+ },
+ "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T05:47:33.335Z"
+ },
+ "https://www.fightful.com/wrestling/bayley-ive-put-other-people-before-me-in-the-last-couple-of-years-i-think-this-is-the-time-when-i-have-to-put-myself-first": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T05:47:33.004Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T05:25:43.987Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T05:47:31.409Z"
+ },
+ "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T05:47:31.051Z"
+ },
+ "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T05:47:30.884Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T03:11:41.585Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T05:47:30.672Z"
+ },
+ "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T05:47:30.296Z"
+ },
+ "https://www.fightful.com/wrestling/anthony-bowens-announces-hes-staying-with-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-15T05:47:30.155Z"
+ },
+ "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
+  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-15T05:47:30.033Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T05:47:30.033Z"
+ },
  "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
   "reason": "المراجعة رفضته: «لعب… ضد» تعبير كرة — في المصارعة «واجه» أو «فاز على»، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، المصدر بيتكلم عن Stephanie McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Shawn Michaels (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Cathy Kelley (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Jacy Jayne (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Vic Joseph (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -6,66 +74,12 @@
   "tries": 6,
   "lastTry": "2026-12-15T05:43:56.138Z"
  },
- "https://www.fightful.com/wrestling/freelance-thunderbrawl-results-12-11": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T05:43:11.328Z",
-  "tries": 6,
-  "lastTry": "2026-12-15T05:14:09.318Z"
- },
- "https://www.fightful.com/wrestling/njpw-issues-storyline-fine-to-callum-newman": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T05:43:10.962Z"
- },
- "https://www.fightful.com/wrestling/john-cena-doesnt-want-to-head-creative-praises-cody-rhodes-for-being-way-more-into-the-minutia-of-wrestling": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T05:43:09.959Z"
- },
  "https://www.fightful.com/wrestling/dates-and-start-time-announced-for-wwe-wrestlemania-43": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-15T05:43:09.435Z",
   "tries": 2,
   "lastTry": "2026-12-15T05:43:09.435Z"
- },
- "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T05:42:47.527Z"
- },
- "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T05:42:47.077Z"
- },
- "https://www.fightful.com/wrestling/kendal-grey-says-john-cena-classic-opportunity-makes-her-speechless": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T05:42:46.708Z"
- },
- "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T05:42:46.531Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T03:11:41.585Z"
- },
- "https://www.fightful.com/wrestling/details-on-new-aew-contract-for-anthony-bowens": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T05:42:46.305Z"
- },
- "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T05:42:45.911Z"
- },
- "https://www.fightful.com/wrestling/anthony-bowens-announces-hes-staying-with-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T05:42:45.762Z"
  },
  "https://www.fightful.com/wrestling/john-cena-classic-at-disney-world-was-not-john-cenas-idea": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
@@ -88,26 +102,12 @@
   "tries": 2,
   "lastTry": "2026-12-15T05:36:46.934Z"
  },
- "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T05:33:14.603Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T05:33:14.603Z"
- },
  "https://www.fightful.com/wrestling/wwe-john-cena-classic-results-12-14-2026-cody-rhodes-zilla-fatu-penta-kevin-owens-liv-morgan-ultranueva-more": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-15T05:28:32.364Z",
   "tries": 4,
   "lastTry": "2026-12-15T05:28:32.364Z"
- },
- "https://www.fightful.com/wrestling/bayley-ive-put-other-people-before-me-in-the-last-couple-of-years-i-think-this-is-the-time-when-i-have-to-put-myself-first": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T05:25:43.987Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T05:25:43.987Z"
  },
  "https://www.fightful.com/wrestling/shotaro-ashino-leaving-ajpw": {
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
