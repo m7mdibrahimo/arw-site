@@ -750,3 +750,19 @@ http://arab-wrestling.pages.dev/* https://arab-wrestling.com/:splat 301!
 /tag/ذا-كوليكتيف/* /tag/the-collective/:splat 301!
 /tag/ليمتلس-wrestling/* /tag/limitless-wrestling/:splat 301!
 /tag/ليمتلس/* /tag/limitless/:splat 301!
+
+# An address without its last slash moves for good (INCIDENTS #1720): Cloudflare's own answer is a temporary 307, and Google
+# kept «/shows/tna-lockdown-2026» as the original and the real page as its copy. Keep these last: the moves above come first.
+/shows /shows/ 301!
+/news /news/ 301!
+/library /library/ 301!
+/nostalgia /nostalgia/ 301!
+/live /live/ 301!
+/shows/:page /shows/:page/ 301!
+/news/:page /news/:page/ 301!
+/library/:page /library/:page/ 301!
+/library/federation/:page /library/federation/:page/ 301!
+/nostalgia/:page /nostalgia/:page/ 301!
+/live/:page /live/:page/ 301!
+/federation/:page /federation/:page/ 301!
+/tag/:page /tag/:page/ 301!
