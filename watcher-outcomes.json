@@ -1,4 +1,129 @@
 {
+ "https://www.fightful.com/wrestling/shaul-guerrero-set-for-tna-impact-tapings-in-el-paso-tx": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T00:47:46.546Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T00:47:46.546Z"
+ },
+ "https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Masha Slamovich، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": true,
+  "at": "2026-12-16T00:47:11.398Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T00:47:11.398Z"
+ },
+ "https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-16T00:45:53.407Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T00:45:53.407Z"
+ },
+ "https://www.fightful.com/wrestling/stephanie-vaquer-calls-out-flammer-la-hiedra-for-supporting-cuatrero": {
+  "reason": "المراجعة رفضته: فعل مثنى («تدعمانه») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T00:44:49.823Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T00:44:49.823Z"
+ },
+ "https://www.fightful.com/wrestling/masato-tanaka-vs-bear-bronson-set-for-nhb-114-john-cena-classic-highlights-more-fight-size": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T00:44:21.527Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:44:00.644Z"
+ },
+ "https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Devious Cass، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "retry": true,
+  "at": "2026-12-16T00:44:00.473Z",
+  "tries": 6,
+  "lastTry": "2026-12-16T00:44:00.473Z"
+ },
+ "https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T00:42:59.393Z",
+  "tries": 5,
+  "lastTry": "2026-12-16T00:42:59.393Z"
+ },
+ "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:45.797Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T21:15:51.660Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:45.480Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:45.308Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:45.170Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:44.998Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:44.831Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:44.691Z",
+  "tries": 6,
+  "lastTry": "2026-12-15T22:15:51.016Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:44.469Z"
+ },
+ "https://www.fightful.com/wrestling/never-6-man-tag-title-match-njpw-world-tv-title-bout-added-to-road-to-tokyo-dome-shows": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيتكلم عن Tokyo Dome (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-16T00:41:44.256Z",
+  "tries": 5,
+  "lastTry": "2026-12-16T00:41:44.256Z"
+ },
+ "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:21.315Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:21.173Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T16:47:10.746Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:21.034Z"
+ },
+ "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T00:41:20.745Z"
+ },
  "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -44,83 +169,12 @@
   "retry": false,
   "at": "2026-12-15T22:57:39.015Z"
  },
- "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:18.900Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:18.615Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T21:15:51.660Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:18.403Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:18.324Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:18.222Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:18.098Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:17.971Z"
- },
- "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:17.865Z",
-  "tries": 6,
-  "lastTry": "2026-12-15T22:15:51.016Z"
- },
- "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:17.699Z"
- },
  "https://www.fightful.com/wrestling/jevon-evans-says-he-unplugs-from-wrestling-through-music-and-cartoons-says-jey-uso-and-trick-williams-be-watching-cartoons-too": {
   "reason": "المراجعة رفضته: فعل مثنى («يشاهدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
   "at": "2026-12-15T22:57:17.436Z",
   "tries": 6,
   "lastTry": "2026-12-15T22:57:17.436Z"
- },
- "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:09.686Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:09.582Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T16:47:10.746Z"
- },
- "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:09.477Z"
- },
- "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:09.262Z"
  },
  "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -158,13 +212,6 @@
   "retry": false,
   "at": "2026-12-15T22:48:57.334Z"
  },
- "https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Devious Cass، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق خماسي، المواجهة الثانية: نزال فرق، المواجهة الثالثة: نزال فرق، المواجهة الرابعة: نزال هاردكور، المواجهة السادسة: بطولة JCW العالمية، المواجهة السابعة: نزال شجار في الأزقة وسقوط في أي مكان، المواجهة الثامنة: نزال فردي، الحدث الرئيسي (Main Event): نزال ديفماكس على بطولة GCW العالمية — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-15T22:40:43.195Z",
-  "tries": 5,
-  "lastTry": "2026-12-15T22:40:43.195Z"
- },
  "https://www.fightful.com/wrestling/yoh-says-he-might-join-vietnam-pro-wrestling-if-he-loses-to-sho-at-njpw-wrestle-kingdom-21": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -181,20 +228,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T22:03:26.578Z"
- },
- "https://www.fightful.com/wrestling/never-6-man-tag-title-match-njpw-world-tv-title-bout-added-to-road-to-tokyo-dome-shows": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيتكلم عن Tokyo Dome (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-15T21:56:02.674Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T21:56:02.674Z"
- },
- "https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-15T21:51:40.850Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T21:51:40.850Z"
  },
  "https://www.fightful.com/wrestling/undefeated-boxer-stephanie-han-to-corner-indi-hartwell-for-tna-knockouts-world-title-match": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2081,30 +2114,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T02:23:14.334Z"
- },
- "https://www.wrestlinginc.com/2342990/tko-president-mark-shapiro-wwe-events-middle-east-ufc-zuffa-boxing": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T02:07:17.690Z"
- },
- "https://www.fightful.com/wrestling/semifinals-set-in-njpw-world-tag-league-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T02:00:41.283Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-2026-standings-and-results-archive": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T02:00:41.162Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-spoilers-taped-on-12-9": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T00:05:10.827Z"
- },
- "https://www.fightful.com/wrestling/athena-hits-four-years-as-roh-womens-champion": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-10T23:34:33.057Z"
  }
 }
