@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chief Content Officer",
+  "retry": true,
+  "at": "2026-12-16T16:28:20.953Z",
+  "tries": 4,
+  "lastTry": "2026-12-16T16:28:20.953Z",
+  "checks": "ae3d467089"
+ },
  "https://www.fightful.com/wrestling/izzy-moreno-recalls-competing-at-wwe-id-show-after-being-told-the-company-wouldnt-want-to-bring-her-in-for-the-foreseeable-future": {
   "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
   "retry": true,
@@ -119,14 +127,6 @@
   "at": "2026-12-16T15:36:37.726Z",
   "tries": 2,
   "lastTry": "2026-12-16T15:36:37.726Z",
-  "checks": "ae3d467089"
- },
- "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chief Content Officer",
-  "retry": true,
-  "at": "2026-12-16T15:36:27.747Z",
-  "tries": 3,
-  "lastTry": "2026-12-16T15:36:27.747Z",
   "checks": "ae3d467089"
  },
  "https://www.ringsidenews.com/aew-dynamite-preview-december-16-2026-confirmed-matches-start-time-how-watch": {
