@@ -178,13 +178,20 @@ const PEOPLE_PAST_DUALS = "اعتزل|اجتمع|التق|فاز|خسر|شارك
 const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف";
 const PEOPLE_DUAL_VERBS_WEAK = "بق|سع|لتق|كتف";
 // Feminine duals of verbs only people do; «تكشفان/تؤكدان» can have things as their subject and stay with the check.
-const WOMEN_DUAL_VERBS = "سافر|نسق|تحدث|تقاسم|تدرب|تصارع|تنافس|تعاون|ضحك|مزح|صارع";
+const WOMEN_DUAL_VERBS = "تعامل|سافر|نسق|تحدث|تقاسم|تدرب|تصارع|تنافس|تعاون|ضحك|مزح|صارع";
 export function fixPeopleDuals(text: string): string {
   if (!text) return text;
   return text
     // «وبينما غادر النجمان حاملين اللقب», «تحدثت النجمتان عن… حيث تسافران معا» (INCIDENTS #1724). A dual word right after it is left to the check.
     .replace(new RegExp(`(?<![${AR}])([وفبك]?ال)نجم(تان|ان)(?![${AR}])(?!\\s+[${AR}]+ان(?![${AR}]))`, "g"), (_m, pre: string, end: string) => `${pre}${end === "ان" ? "نجوم" : "نجمات"}`)
     .replace(new RegExp(`(?<![${AR}])([وف]?س?)ت(${WOMEN_DUAL_VERBS})[اآ]ن(?![${AR}])`, "g"), "$1ي$2ن")
+    // «أضافت النجمات أنهما تتشاركان طريقة تفكير»، «يتعاملان»، «غادر النجوم بلقبهم الجديدين»، «أوضحت كاميرون…، معربتان عن»،
+    // «أخذ أحدهم الحزام بينما أمسك الآخر بقميصه» (INCIDENTS #1725)
+    .replace(new RegExp(`(?<=(?<![${AR}])النجمات\\s+)([أإ])نهما\\s+تتشاركان(?![${AR}])`, "g"), "$1نهن يتشاركن")
+    .replace(new RegExp(`(?<![${AR}])([وف]?س?)يتعاملان(?![${AR}])`, "g"), "$1يتعاملون")
+    .replace(new RegExp(`(?<![${AR}])([وفبل]?لقبهم)\\s+الجديد(?:ين|ان)(?![${AR}])`, "g"), "$1 الجديد")
+    .replace(new RegExp(`(?<![${AR}])(و)?معرب(?:تان|تين|ان)\\s+عن(?![${AR}])`, "g"), "$1مع التعبير عن")
+    .replace(new RegExp(`(?<![${AR}])أحدهم(\\s[^.،\\n]{1,30}\\sبينما\\s+[${AR}]+\\s+)الآخر(?=\\s+[بعفلإ])`, "g"), "واحد منهم$1واحد آخر")
     .replace(new RegExp(`(?<![${AR}])([وف]?)اعتزلا(?![${AR}])`, "g"), "$1اعتزلوا")
     .replace(new RegExp(`(?<![${AR}])((?:[وف]?ال|[وف])?(?:نجوم|مصارعون|مصارعين|أبطال|أساطير)\\s+(?:قد\\s+)?)(${PEOPLE_PAST_DUALS})(?:ي)?ا(?![${AR}])`, "g"), "$1$2وا")
     .replace(new RegExp(`(?<![${AR}])([وف]?س?)ي(${PEOPLE_DUAL_VERBS})ان(?![${AR}])`, "g"), "$1ي$2ون")
