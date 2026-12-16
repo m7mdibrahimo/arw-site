@@ -1,38 +1,38 @@
 {
+ "https://www.fightful.com/wrestling/wwe-trademarks-fight-or-ride-for-gaming-purposes": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما، صفة مثنى مؤنث (الأخيرتين/الأولتين/السابقتين…) ممنوعة — اكتب «ختام» أو «آخر الجولات» بدون مثنى (INCIDENTS #850)، نص الخبر قصير جدًا أو فاضي",
+  "retry": true,
+  "at": "2026-12-16T20:13:24.545Z",
+  "tries": 3,
+  "lastTry": "2026-12-16T20:13:24.545Z",
+  "checks": "24dc240a18"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:08:33.193Z"
+  "at": "2026-12-16T20:12:15.904Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:08:32.102Z"
+  "at": "2026-12-16T20:12:15.193Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:08:31.805Z"
+  "at": "2026-12-16T20:12:15.001Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:08:31.366Z"
+  "at": "2026-12-16T20:12:14.717Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:08:31.096Z",
+  "at": "2026-12-16T20:12:14.535Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
- },
- "https://www.fightful.com/wrestling/wwe-trademarks-fight-or-ride-for-gaming-purposes": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-16T19:51:52.711Z",
-  "tries": 2,
-  "lastTry": "2026-12-16T19:51:52.711Z",
-  "checks": "24dc240a18"
  },
  "https://www.fightful.com/wrestling/espn-vp-hopes-for-more-wwe-and-disney-collaborations": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
