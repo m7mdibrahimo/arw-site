@@ -1,8 +1,16 @@
 {
+ "https://www.fightful.com/wrestling/yota-tsuji-wins-2026-tokyo-sports-mvp-hiroshi-tanahashi-vs-kazuchika-okada-wins-match-of-the-year": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T21:04:54.977Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T20:41:18.644Z",
+  "checks": "84c4b75320"
+ },
  "https://www.fightful.com/wrestling/wwe-trademarks-fight-or-ride-for-gaming-purposes": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-16T20:59:49.352Z",
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T21:04:19.747Z",
   "tries": 4,
   "lastTry": "2026-12-16T20:59:49.352Z",
   "checks": "84c4b75320"
@@ -10,27 +18,27 @@
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:59:20.649Z"
+  "at": "2026-12-16T21:04:08.178Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:59:19.870Z"
+  "at": "2026-12-16T21:04:07.250Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:59:19.655Z"
+  "at": "2026-12-16T21:04:06.997Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:59:19.346Z"
+  "at": "2026-12-16T21:04:06.624Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T20:59:19.157Z",
+  "at": "2026-12-16T21:04:06.399Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
  },
@@ -53,14 +61,6 @@
   "at": "2026-12-16T20:54:37.442Z",
   "tries": 10,
   "lastTry": "2026-12-16T20:54:37.442Z",
-  "checks": "84c4b75320"
- },
- "https://www.fightful.com/wrestling/yota-tsuji-wins-2026-tokyo-sports-mvp-hiroshi-tanahashi-vs-kazuchika-okada-wins-match-of-the-year": {
-  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)",
-  "retry": false,
-  "at": "2026-12-16T20:41:18.644Z",
-  "tries": 2,
-  "lastTry": "2026-12-16T20:41:18.644Z",
   "checks": "84c4b75320"
  },
  "https://www.ringsidenews.com/d-von-dudley-blames-cancel-culture-changing-how-wrestlers-trained": {
