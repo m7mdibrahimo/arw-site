@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    3510765419,
     1127562702,
     4362988698,
     5055348162,
@@ -999,16 +998,9 @@
     2895759242,
     4517162911,
     2254223136,
-    2914696159
+    2914696159,
+    3553843557
   ],
-  "lastChecked": "2026-12-16T03:28:12.357Z",
-  "waiting": [
-    {
-      "title": "WWE NXT Results 12/15/26 W/ Live Updates: Trios Titles Defend, Title Matches Made, More",
-      "link": "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results/",
-      "guid": "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results/",
-      "pubDate": "Tue, 15 Dec 2026 22:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-121526-w-live-updates/l-intro-1797382676.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-16T03:47:35.695Z",
+  "waiting": []
 }
