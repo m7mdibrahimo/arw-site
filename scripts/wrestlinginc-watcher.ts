@@ -12,7 +12,7 @@
 // isLikelyDuplicateOfRecentCoverage().
 import fs from "fs";
 import path from "path";
-import { newsBotsPaused, processPost, writingOrder, deduplicateNewsFiles, findKnownArabicNames, geminiQuotaExhausted, lastPostShouldRetry, englishCatchUp } from "./fightful-watcher";
+import { namedAsResults, newsBotsPaused, processPost, writingOrder, deduplicateNewsFiles, findKnownArabicNames, geminiQuotaExhausted, lastPostShouldRetry, englishCatchUp } from "./fightful-watcher";
 import { RUN_MINUTES, runTimeUp, waitingAfter, withWaiting, type WaitingStory } from "./waiting-stories";
 
 if (fs.existsSync(".env")) {
@@ -73,7 +73,7 @@ export function parseWrestlingIncFeed(xml: string): WiFeedItem[] {
     if (!link || !guid) continue;
     const thumbMatch = block.match(/<media:thumbnail[^>]+url=["']([^"']+)["']/i);
     items.push({
-      title: extractTag(block, "title"),
+      title: namedAsResults(extractTag(block, "title")),
       link,
       guid,
       pubDate: extractTag(block, "pubDate"),

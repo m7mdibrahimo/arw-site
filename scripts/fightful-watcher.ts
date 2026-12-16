@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixWeekendAsWeekly, fixGuessedNiece, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixWeekendAsWeekly, fixGuessedNiece, fixWrongWorldChampion, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -2694,6 +2694,17 @@ export function lastPostShouldRetry(): boolean {
   return lastPostRetryable;
 }
 
+/**
+ * «AEW Dynamite & Collision 12/16/26 W/ Live Updates»: Wrestling Inc's live results page with the word «Results» left out.
+ * It missed every results rule, so its pre-show stub went out as a story (INCIDENTS #1727). A title with a show date and
+ * «live updates/coverage/blog» is named like the others («… Results 12/16/26 W/ Live Updates»).
+ */
+export function namedAsResults(title: string): string {
+  const t = String(title || "");
+  if (/\b(?:results?|spoilers?|recap|preview|how to watch|start time)\b/i.test(t) || !/\blive (?:updates|coverage|blog)\b/i.test(t)) return t;
+  return t.replace(/\s+(\(?\d{1,2}\/\d{1,2}(?:\/\d{2,4})?\)?)(?!\d)/, " Results $1");
+}
+
 export function isShowResultsArticle(originalTitle: string, plainText: string = ""): boolean {
   const title = (originalTitle || "").trim();
 
@@ -4722,7 +4733,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   lastPostRetryable = false;
   lastPostFinal = false;
   const postId = post.id;
-  const rawTitle = post.title?.rendered?.replace(/&#8217;/g, "'").replace(/&#8216;/g, "'").replace(/&amp;/g, "&") || "News";
+  const rawTitle = namedAsResults(post.title?.rendered?.replace(/&#8217;/g, "'").replace(/&#8216;/g, "'").replace(/&amp;/g, "&") || "News");
   const postUrl = post.link || "";
   const sourceDate = post.date_gmt || post.date;
   // When the source published it, in UTC — for the 24-hour spoiler rule's «how long ago»
@@ -5186,6 +5197,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     draft = { ...draft, title: fixJustOverAWeek(draft.title, src), body: fixJustOverAWeek(draft.body, src) };
     // «weekend event» written «حدث أسبوعي», and «niece» guessed as «ابنة أخيها» (INCIDENTS #1721).
     draft = { ...draft, title: fixGuessedNiece(fixWeekendAsWeekly(draft.title, src), src), body: fixGuessedNiece(fixWeekendAsWeekly(draft.body, src), src) };
+    // «Continental Champion Jon Moxley» written «بطل AEW العالمي» (INCIDENTS #1727).
+    draft = { ...draft, title: fixWrongWorldChampion(draft.title, src, WRESTLER_NAMES_MAP), body: fixWrongWorldChampion(draft.body, src, WRESTLER_NAMES_MAP) };
     // a second «قالت فلانة» with nothing after it, at the end of a paragraph (INCIDENTS #1723).
     // before the blocking check: «فلانة وفلانة تكشفان» is a plural, not a refusal (INCIDENTS #1724)
     draft = { ...draft, title: fixTwoNamesSingularVerb(draft.title, draft.body), body: dropDanglingSpeaker(draft.body) };

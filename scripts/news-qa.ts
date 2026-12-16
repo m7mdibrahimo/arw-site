@@ -3911,6 +3911,26 @@ export function fixGuessedNiece(text: string, source: string): string {
   return String(text || "").replace(/(^|[^ء-ي])([وبل]?)ابنة\s+(?:أخي|أخت|شقيق|شقيقت)(ها|ه)(?![ء-ي])/g, "$1$2إحدى قريبات$3");
 }
 
+// «Continental Champion Jon Moxley» came out «بطل AEW العالمي جون موكسلي» while the world title was vacant (Dynamite 16/12,
+// INCIDENTS #1727). The belt the source puts before the name wins, unless it also calls that person a World Champion.
+const BELT_AR: Record<string, string> = { continental: "القاري", national: "الوطني", international: "الدولي" };
+export function fixWrongWorldChampion(text: string, source: string, names: Record<string, string>): string {
+  let out = String(text || "");
+  if (!/بطل\s+AEW\s+العالمي/.test(out)) return out;
+  for (const m of String(source || "").matchAll(/(former\s+)?(?:AEW\s+)?\b(Continental|National|International) Champion ((?:[A-Z][\w.'’-]*)(?: [A-Z][\w.'’-]*){0,3})/g)) {
+    if (m[1]) continue;
+    const words = m[3].split(" ");
+    let en = "";
+    for (let n = words.length; n > 0 && !en; n--) if (names[words.slice(0, n).join(" ")]) en = words.slice(0, n).join(" ");
+    const ar = en && names[en];
+    if (!ar || !/[ء-ي]/.test(ar)) continue;
+    const esc = (x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    if (new RegExp(`World Champion,? ${esc(en)}|${esc(en)}[^.]{0,60}\\bWorld Champion`).test(source)) continue;
+    out = out.replace(new RegExp(`(بطل\\s+AEW\\s+)العالمي(\\s+${esc(ar)})(?![ء-ي])`, "g"), `$1${BELT_AR[m[2].toLowerCase()]}$2`);
+  }
+  return out;
+}
+
 // «…ولسنا نحن». قالت هارلي كاميرون..» — the quote was already given to her, then a second «قالت فلانة» with nothing
 // after it closed the paragraph (Toni Storm story, INCIDENTS #1723). Cut after a finished quote, at the end of a line only.
 export function dropDanglingSpeaker(body: string): string {
