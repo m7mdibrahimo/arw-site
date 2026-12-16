@@ -26628,16 +26628,16 @@
     "renderedAt": 1797377404217
   },
   {
-    "videoUrl": "/videos/reel-20261216044224-cmll-viernes-espectacular-11-1.mp4",
-    "filename": "reel-20261216044224-cmll-viernes-espectacular-11-1.mp4",
-    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 11.12.2026 مترجم",
-    "secondaryTitle": "CMLL Viernes Espectacular 11.12.2026",
-    "description": "عرض سي ام ال ال فيرنس اسبكتكيولار مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261216044224-cmll-viernes-espectacular-11-1",
+    "videoUrl": "/videos/reel-20261216045019-njpw-world-tag-league-night-16.mp4",
+    "filename": "reel-20261216045019-njpw-world-tag-league-night-16.mp4",
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة عشر) 13.12.2026 مترجم",
+    "secondaryTitle": "NJPW World Tag League Night 16 13.12.2026",
+    "description": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة عشر) مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261216045019-njpw-world-tag-league-night-16",
     "kind": "show",
-    "slug": "20261216044224-cmll-viernes-espectacular-11-1",
-    "image": "/content/images/fdsp9icbf5rvn4yo.jpg",
-    "renderedAt": 1797389301638
+    "slug": "20261216045019-njpw-world-tag-league-night-16",
+    "image": "/content/images/ejg1kzmibkjfun2w.jpg",
+    "renderedAt": 1797389865873
   },
   {
     "videoUrl": "/videos/reel-20261213024809-wwe-wrestlepalooza-perth-2026-.mp4",
@@ -26649,7 +26649,7 @@
     "kind": "show",
     "slug": "20261213024809-wwe-wrestlepalooza-perth-2026-",
     "image": "/content/images/aynvowgl54rd3duq.jpg",
-    "renderedAt": 1797389406077
+    "renderedAt": 1797389967191
   },
   {
     "videoUrl": "/videos/reel-20261213030637-tyson-fury-vs-anthony-joshua-2.mp4",
@@ -26661,6 +26661,42 @@
     "kind": "show",
     "slug": "20261213030637-tyson-fury-vs-anthony-joshua-2",
     "image": "/content/images/ityo82u7ddssq4uj.jpg",
-    "renderedAt": 1797389504994
+    "renderedAt": 1797390063359
+  },
+  {
+    "videoUrl": "/videos/reel-20261216044224-cmll-viernes-espectacular-11-1.mp4",
+    "filename": "reel-20261216044224-cmll-viernes-espectacular-11-1.mp4",
+    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 11.12.2026 مترجم",
+    "secondaryTitle": "CMLL Viernes Espectacular 11.12.2026",
+    "description": "عرض سي ام ال ال فيرنس اسبكتكيولار مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261216044224-cmll-viernes-espectacular-11-1",
+    "kind": "show",
+    "slug": "20261216044224-cmll-viernes-espectacular-11-1",
+    "image": "/content/images/fdsp9icbf5rvn4yo.jpg",
+    "renderedAt": 1797390161229
+  },
+  {
+    "videoUrl": "/videos/reel-20261216044416-cmll-sabados-de-coliseo-12-12-.mp4",
+    "filename": "reel-20261216044416-cmll-sabados-de-coliseo-12-12-.mp4",
+    "title": "عرض سي ام ال ال سابادوس دي كوليسيو 12.12.2026 مترجم",
+    "secondaryTitle": "CMLL Sabados De Coliseo 12.12.2026",
+    "description": "عرض سي ام ال ال سابادوس دي كوليسيو مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261216044416-cmll-sabados-de-coliseo-12-12-",
+    "kind": "show",
+    "slug": "20261216044416-cmll-sabados-de-coliseo-12-12-",
+    "image": "/content/images/ol9x46nm1tfzknmj.jpg",
+    "renderedAt": 1797390260932
+  },
+  {
+    "videoUrl": "/videos/reel-20261216044731-gcw-deck-the-halls-with-light-.mp4",
+    "filename": "reel-20261216044731-gcw-deck-the-halls-with-light-.mp4",
+    "title": "عرض جي سي دبليو ديك ذا هولز وذ لايت تيوبز 12.12.2026 مترجم",
+    "secondaryTitle": "GCW Deck The Halls With Light Tubes (2026)",
+    "description": "عرض جي سي دبليو ديك ذا هولز وذ لايت تيوبز مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261216044731-gcw-deck-the-halls-with-light-",
+    "kind": "show",
+    "slug": "20261216044731-gcw-deck-the-halls-with-light-",
+    "image": "/content/images/b2h3pdr7cc0751h5.jpg",
+    "renderedAt": 1797390360812
   }
 ]
