@@ -1,35 +1,40 @@
 {
- "https://www.fightful.com/wrestling/dann-read-i-never-look-back-we-always-look-forward-at-pro-wrestling-eve": {
+ "https://www.fightful.com/wrestling/shayna-baszler-i-kind-of-want-to-do-an-ultimate-x-match-again-i-just-want-it-to-be-for-a-reason": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-16T19:03:50.262Z"
+  "at": "2026-12-16T19:09:22.472Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:02:02.176Z"
+  "at": "2026-12-16T19:07:36.546Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:02:01.140Z"
+  "at": "2026-12-16T19:06:29.255Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:02:00.884Z"
+  "at": "2026-12-16T19:06:28.999Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:02:00.496Z"
+  "at": "2026-12-16T19:06:28.633Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:02:00.264Z",
+  "at": "2026-12-16T19:06:28.404Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
+ },
+ "https://www.fightful.com/wrestling/dann-read-i-never-look-back-we-always-look-forward-at-pro-wrestling-eve": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T19:03:50.262Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2170,10 +2175,5 @@
   "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
   "retry": true,
   "at": "2026-12-11T16:26:07.121Z"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-3-learning-the-ropes": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:20:48.199Z"
  }
 }
