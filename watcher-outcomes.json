@@ -1,72 +1,79 @@
 {
+ "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-spoilers-12-15-26": {
+  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-16T04:01:02.114Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T04:01:02.114Z"
+ },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:22.727Z"
+  "at": "2026-12-16T03:59:50.669Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:22.439Z"
+  "at": "2026-12-16T03:59:50.377Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:22.118Z"
+  "at": "2026-12-16T03:59:50.055Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:21.852Z",
+  "at": "2026-12-16T03:59:49.791Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:21.649Z"
+  "at": "2026-12-16T03:59:49.585Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:21.575Z"
+  "at": "2026-12-16T03:59:49.508Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:21.479Z"
+  "at": "2026-12-16T03:59:49.411Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:21.360Z"
+  "at": "2026-12-16T03:59:49.294Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:21.241Z"
+  "at": "2026-12-16T03:59:49.175Z"
  },
  "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:21.145Z",
+  "at": "2026-12-16T03:59:49.077Z",
   "tries": 6,
   "lastTry": "2026-12-15T22:15:51.016Z"
  },
  "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:20.987Z"
+  "at": "2026-12-16T03:59:48.908Z"
  },
  "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:20.649Z"
+  "at": "2026-12-16T03:59:48.525Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:57:20.553Z",
+  "at": "2026-12-16T03:59:48.425Z",
   "tries": 2,
   "lastTry": "2026-12-15T16:47:10.746Z"
  },
@@ -2119,10 +2126,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T08:02:56.104Z"
- },
- "https://www.fightful.com/wrestling/mjfs-sister-alex-continues-to-troll-mjf-rates-his-dynamite-fit-0-10": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T07:49:51.277Z"
  }
 }
