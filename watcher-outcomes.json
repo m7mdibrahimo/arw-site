@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/espn-executive-hints-future-wwe-disney-crossovers-worlds-collide-doomsday": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T16:16:39.308Z"
+ },
+ "https://www.ringsidenews.com/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T16:16:11.411Z",
+  "tries": 4,
+  "lastTry": "2026-12-16T16:16:11.411Z",
+  "checks": "ae3d467089"
+ },
  "https://www.fightful.com/wrestling/izzy-moreno-recalls-competing-at-wwe-id-show-after-being-told-the-company-wouldnt-want-to-bring-her-in-for-the-foreseeable-future": {
   "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
   "retry": true,
@@ -45,14 +58,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-16T16:15:51.034Z"
- },
- "https://www.ringsidenews.com/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-16T16:12:36.348Z",
-  "tries": 3,
-  "lastTry": "2026-12-16T16:12:36.348Z",
-  "checks": "ae3d467089"
  },
  "https://www.fightful.com/wrestling/report-dralisticos-contract-with-aew-ends-remains-in-negotiations-with-aew": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
@@ -2158,10 +2163,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T13:29:53.457Z"
- },
- "https://www.ringsidenews.com/thea-hail-shuts-down-accusations-shes-faking-alopecia-wwe-storyline": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T13:14:29.462Z"
  }
 }
