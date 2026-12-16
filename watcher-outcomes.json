@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T11:58:19.711Z",
+  "tries": 10,
+  "lastTry": "2026-12-16T11:58:19.711Z",
+  "checks": "f5e7c680bb"
+ },
+ "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
+  "reason": "المراجعة رفضته: فعل مثنى («تعكسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T11:58:04.854Z",
+  "tries": 13,
+  "lastTry": "2026-12-16T11:58:04.854Z",
+  "checks": "f5e7c680bb"
+ },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -76,22 +92,6 @@
   "at": "2026-12-16T11:44:47.252Z",
   "tries": 9,
   "lastTry": "2026-12-16T11:44:47.252Z",
-  "checks": "cb09084ffb"
- },
- "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-16T11:40:45.970Z",
-  "tries": 9,
-  "lastTry": "2026-12-16T11:40:45.970Z",
-  "checks": "cb09084ffb"
- },
- "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
-  "reason": "المراجعة رفضته: فعل مثنى («تعكسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T11:38:57.364Z",
-  "tries": 12,
-  "lastTry": "2026-12-16T11:38:57.364Z",
   "checks": "cb09084ffb"
  },
  "https://www.wrestlinginc.com/2347641/wwe-nxt-december-15-2026-3-things-hated-loved-opinion-review": {
