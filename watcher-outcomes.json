@@ -1,4 +1,11 @@
 {
+ "https://www.wrestlinginc.com/2347641/wwe-nxt-december-15-2026-3-things-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، نفس العنوان منشور قبل كده — الخبر مكرر",
+  "retry": false,
+  "at": "2026-12-16T10:01:44.486Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T10:01:44.486Z"
+ },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2123,10 +2130,5 @@
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
   "at": "2026-12-11T08:32:10.206Z"
- },
- "https://www.ringsidenews.com/important-netflix-streaming-details-wwe-john-cena-classic-revealed": {
-  "reason": "المراجعة رفضته: اسم الاتحاد متبوع بـ«بطولة» — الاتحاد مش بطولة (اكتب «الوصول إلى NJPW سهل» أو اسم البطولة الحقيقي)",
-  "retry": true,
-  "at": "2026-12-11T08:09:05.148Z"
  }
 }
