@@ -1,79 +1,79 @@
 {
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-spoilers-12-15-26": {
-  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-16T04:01:02.114Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T04:01:02.114Z"
+  "at": "2026-12-16T04:06:06.485Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T04:06:06.485Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:50.669Z"
+  "at": "2026-12-16T04:05:36.975Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:50.377Z"
+  "at": "2026-12-16T04:04:14.188Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:50.055Z"
+  "at": "2026-12-16T04:04:13.717Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:49.791Z",
+  "at": "2026-12-16T04:04:13.331Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:49.585Z"
+  "at": "2026-12-16T04:04:13.039Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:49.508Z"
+  "at": "2026-12-16T04:04:12.931Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:49.411Z"
+  "at": "2026-12-16T04:04:12.792Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:49.294Z"
+  "at": "2026-12-16T04:04:12.622Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:49.175Z"
+  "at": "2026-12-16T04:04:12.453Z"
  },
  "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:49.077Z",
+  "at": "2026-12-16T04:04:12.314Z",
   "tries": 6,
   "lastTry": "2026-12-15T22:15:51.016Z"
  },
  "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:48.908Z"
+  "at": "2026-12-16T04:04:12.092Z"
  },
  "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:48.525Z"
+  "at": "2026-12-16T04:04:11.606Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T03:59:48.425Z",
+  "at": "2026-12-16T04:04:11.460Z",
   "tries": 2,
   "lastTry": "2026-12-15T16:47:10.746Z"
  },
