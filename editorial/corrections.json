@@ -14312,6 +14312,9 @@
  {"wrong":"سوء التنسيق بينهم وأكد","right":"سوء التنسيق بينهم. وأكد","note":"نقطة ناقصة بين جملتين (خبر ال ايه نايت، INCIDENTS #1716)"},
  {"wrong":"قنوات (?<c>TBS|TNT)(?= (?:ومنصة (?:HBO )?Max|وHBO Max))","right":"قناة $<c>","regex":true,"note":"قناة واحدة مش قنوات (مواعيد عرض AEW Dynamite، INCIDENTS #1719)"},
  {"wrong":"المقرر إقامتهم","right":"المقرر إقامتها","note":"العروض مش ناس (مواعيد عرض AEW Dynamite، INCIDENTS #1719)"},
-  {"wrong":"(?<p>قررت?(?: [^\\s،.]+){1,3}) ملأه(?= ب)","right":"$<p> ملءه","regex":true,"note":"«قرر ملء الفراغ» مصدر مش فعل: ملءه (خبر ام جيه اف، INCIDENTS #1721)"}
+  {"wrong":"(?<p>قررت?(?: [^\\s،.]+){1,3}) ملأه(?= ب)","right":"$<p> ملءه","regex":true,"note":"«قرر ملء الفراغ» مصدر مش فعل: ملءه (خبر ام جيه اف، INCIDENTS #1721)"},
+ {"wrong":"(?<p>و?)(?:تواجه|واجه)(?<t>ت?) نظريا (?:مع|أمام)","right":"$<p>وقف$<t> وجها لوجه أمام","regex":true,"note":"«staring down» = وقفت وجها لوجه أمام (خبر روندا روزي، INCIDENTS #1723)"},
+ {"wrong":"خاوي الوفاض","right":"دون جوائز","note":"تعبير تقيل؛ «didn't leave empty-handed» (جوائز Sports Illustrated، INCIDENTS #1723)"},
+ {"wrong":"كانت تجربة خارج الجسد","right":"شعرت وكأنني خارج جسدي","note":"«out-of-body experience» (خبر زيلا فاتو، INCIDENTS #1723)"}
  ]
 }

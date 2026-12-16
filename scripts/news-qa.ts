@@ -3893,6 +3893,27 @@ export function fixGuessedNiece(text: string, source: string): string {
   return String(text || "").replace(/(^|[^ء-ي])([وبل]?)ابنة\s+(?:أخي|أخت|شقيق|شقيقت)(ها|ه)(?![ء-ي])/g, "$1$2إحدى قريبات$3");
 }
 
+// «…ولسنا نحن». قالت هارلي كاميرون..» — the quote was already given to her, then a second «قالت فلانة» with nothing
+// after it closed the paragraph (Toni Storm story, INCIDENTS #1723). Cut after a finished quote, at the end of a line only.
+export function dropDanglingSpeaker(body: string): string {
+  return String(body || "").replace(/([»”"][.!؟]|[.!؟][»”"])[ \t]+و?(?:قالت?|أضافت?|صرحت?|أوضحت?|أكدت?|تابعت?)(?:[ \t]+[ء-ي]+){1,4}[ \t]*(?:\.{1,3}|…)?[ \t]*$/gm, "$1");
+}
+
+// «هارلي كاميرون وكريس ستاتلاندر تنفي» (INCIDENTS #1723, the rule is #682): two people open the title, the verb after them is
+// plural. Only when both are glossary names; hollow verbs («تعود/يريد») change their stem and are left alone.
+export function fixTwoNamesSingularVerb(title: string, body: string): string {
+  const m = String(title || "").match(/^((?:[ء-ي]+ ){1,4}?)و((?:[ء-ي]+ ){1,4}?)([يت][ء-ي]{2,6})(?= )/);
+  if (!m) return title;
+  noWawRe();
+  const [a, b, verb] = [m[1].trim(), m[2].trim(), m[3]];
+  if (!ALL_AR_NAMES.includes(a) || !ALL_AR_NAMES.includes(b) || !FEM_PRESENT_TITLE_VERBS.has(`ت${verb.slice(1)}`)) return title;
+  if (/[اوي][ء-ي]$/.test(verb)) return title;
+  const aMan = new RegExp(`(?<![ء-ي])[وف]?(?:${MASC_SPEECH})\\s+(?:${a}|${b})(?![ء-ي])`).test(body);
+  const stem = `ي${verb.slice(1)}`;
+  const plural = verb[0] === "ت" && !aMan ? `${stem.replace(/ى$/, "ي")}ن` : `${stem.replace(/[ىيو]$/, "")}ون`;
+  return title.replace(m[0], m[0].slice(0, -verb.length) + plural);
+}
+
 // «Elijah» (Elias's musical persona in TNA) came out «إيليا» again and again (INCIDENTS #1268, #1274) — the glossary
 // and the site say «إلياس». When the source names Elijah (not Elijah Holyfield/Dragon) and no Ilja, a lone «إيليا»
 // is him. «إيليا دراغونوف»/«إيليا هوليفيلد»/«إيليا سميث» are other people and stay.
