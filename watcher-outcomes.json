@@ -1,4 +1,11 @@
 {
+ "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
+  "reason": "المراجعة رفضته: نفس العبارة (٣ كلمات أو أكتر) مكتوبة مرتين ورا بعض («في مركز أداء WWE في مركز أداء WWE») — اكتبها مرة واحدة، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
+  "retry": true,
+  "at": "2026-12-16T02:15:33.891Z",
+  "tries": 5,
+  "lastTry": "2026-12-16T02:15:33.891Z"
+ },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -97,13 +104,6 @@
   "at": "2026-12-16T01:56:44.253Z",
   "tries": 9,
   "lastTry": "2026-12-16T01:56:44.253Z"
- },
- "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-16T01:55:48.811Z",
-  "tries": 4,
-  "lastTry": "2026-12-16T01:55:48.811Z"
  },
  "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
