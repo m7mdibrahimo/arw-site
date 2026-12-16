@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-16T00:11:59.179Z"
+ },
  "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
   "reason": "المراجعة رفضته: صيغة مثنى («كفاي/يداه/تبدآن») ممنوعة — اكتب «يدي» أو «بدأ العرق يتصبب من يدي»، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
   "retry": true,
@@ -12,11 +17,6 @@
   "at": "2026-12-16T00:04:38.414Z",
   "tries": 4,
   "lastTry": "2026-12-16T00:04:38.414Z"
- },
- "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T23:51:44.663Z"
  },
  "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-and-flammer-for-supporting-el-cuatrero": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
