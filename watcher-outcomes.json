@@ -1,8 +1,84 @@
 {
+ "https://www.fightful.com/wrestling/shelton-benjamin-announced-for-gcw-bloodsport-reborn": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T01:29:38.913Z"
+ },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T01:26:24.142Z"
+  "at": "2026-12-16T01:29:16.581Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:16.240Z"
+ },
+ "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:15.960Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T21:15:51.660Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:15.745Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:15.665Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:15.562Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:15.439Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:15.314Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:15.212Z",
+  "tries": 6,
+  "lastTry": "2026-12-15T22:15:51.016Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:15.051Z"
+ },
+ "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:14.704Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:14.598Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T16:47:10.746Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:14.495Z"
+ },
+ "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T01:29:14.273Z"
  },
  "https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
@@ -10,77 +86,6 @@
   "at": "2026-12-16T01:25:13.967Z",
   "tries": 4,
   "lastTry": "2026-12-16T01:25:13.967Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:04.373Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:04.087Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T21:15:51.660Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:03.874Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:03.796Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:03.694Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:03.568Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:03.444Z"
- },
- "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:03.341Z",
-  "tries": 6,
-  "lastTry": "2026-12-15T22:15:51.016Z"
- },
- "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:03.179Z"
- },
- "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:02.828Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:02.726Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T16:47:10.746Z"
- },
- "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:02.622Z"
- },
- "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T01:25:02.405Z"
  },
  "https://www.fightful.com/wrestling/shaul-guerrero-set-for-tna-impact-tapings-in-el-paso-tx": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2109,10 +2114,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T06:00:13.446Z"
- },
- "https://www.fightful.com/wrestling/matt-hardy-confirms-short-term-extension-with-tna-expects-to-sign-through-the-end-of-2027": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T04:29:14.644Z"
  }
 }
