@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/chad-gable-addresses-why-he-and-kurt-angle-never-grappled-together-ive-got-nothing-to-prove-to-anybody/": {
-    "matchedFile": "20261127203621-تشاد-غيبل-يوضح-لماذا-لم-يتحد-كيرت-أنغل-في-نزال-مصارعة-حقيقي-داخل-wwe.md",
-    "reason": "الخبر الجديد يتناول نفس التصريح الذي أدلى به تشاد غيبل في بودكاست The Wrestling Classic حول سبب عدم مواجهته لكيرت أنغل، وهو نفس المحتوى المذكور في الخبر رقم 0.",
-    "at": "2026-11-28T15:59:42.385Z"
-  },
   "https://www.fightful.com/wrestling/jacy-jayne-i-have-a-master-plan-for-wargames-its-going-to-turn-out-perfectly/": {
     "matchedFile": "20261127202608-جايسي-جاين-تناقش-استراتيجيتها-لخوض-نزال-wargames-الثاني-في-wwe.md",
     "reason": "الخبر الجديد يتناول نفس تصريحات جايسي جاين حول استعدادها لنزال WarGames واستراتيجيتها للحدث، وهو ما تم تغطيته بالفعل في الخبر رقم 1.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261216065755-نتائج-عرض-wwe-worlds-collide-15-ديسمبر-2026-فوز-كودي-رودز-في-الحدث-الرئيسي.md",
     "reason": "الخبر الجديد يغطي نفس الحدث الخاص بعرض WWE Worlds Collide: Doomsday وتسجيلاته وتفاصيل تنكرهما بشخصيات مارفل، والذي تم تغطيته بالفعل في الخبر المنشور رقم 0.",
     "at": "2026-12-16T22:12:37.749Z"
+  },
+  "https://www.ringsidenews.com/eyewitness-claims-police-singled-out-wwe-fan-during-john-cena-classic-arrest/": {
+    "matchedFile": "20261217001528-تفاصيل-جديدة-عن-مشجع-wwe-الذي-احتجزته-الشرطة-بعد-بطولة-جون-سينا-الكلاسيكية.md",
+    "reason": "الخبر الجديد يعيد سرد نفس الواقعة الخاصة باحتجاز المشجع في بطولة جون سينا الكلاسيكية بناءً على شهادة عيان أخرى لتفاصيل نفس الحدث المنشور مسبقاً دون تقديم تطور قضائي أو تصريح رسمي جديد يغير جوهر الخبر.",
+    "at": "2026-12-16T22:24:31.895Z"
   }
 }
