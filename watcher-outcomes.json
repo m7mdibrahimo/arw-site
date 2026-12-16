@@ -2,7 +2,80 @@
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T08:11:29.980Z"
+  "at": "2026-12-16T08:16:07.090Z"
+ },
+ "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:16:06.732Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:48.899Z"
+ },
+ "https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T08:15:48.685Z",
+  "tries": 9,
+  "lastTry": "2026-12-16T08:08:44.310Z"
+ },
+ "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:27.633Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T21:15:51.660Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:27.314Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:27.201Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:27.054Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:26.871Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:26.689Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:26.540Z",
+  "tries": 6,
+  "lastTry": "2026-12-15T22:15:51.016Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:26.302Z"
+ },
+ "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:25.858Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T08:15:25.701Z",
+  "tries": 2,
+  "lastTry": "2026-12-15T16:47:10.746Z"
  },
  "https://www.fightful.com/wrestling/aew-tnt-and-tbs-title-bouts-added-to-12-16-aew-dynamite-collision": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، نص الخبر قصير جدًا أو فاضي",
@@ -25,11 +98,6 @@
   "tries": 7,
   "lastTry": "2026-12-16T08:10:23.508Z"
  },
- "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:10:06.134Z"
- },
  "https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
@@ -37,80 +105,12 @@
   "tries": 7,
   "lastTry": "2026-12-16T08:10:05.983Z"
  },
- "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:08:44.461Z"
- },
- "https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T08:08:44.310Z",
-  "tries": 9,
-  "lastTry": "2026-12-16T08:08:44.310Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:06:44.624Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T21:15:51.660Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:06:44.409Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:06:44.331Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:06:44.231Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:06:44.109Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:06:43.988Z"
- },
- "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:06:43.887Z",
-  "tries": 6,
-  "lastTry": "2026-12-15T22:15:51.016Z"
- },
- "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:06:43.722Z"
- },
  "https://www.fightful.com/wrestling/never-6-man-tag-title-match-njpw-world-tv-title-bout-added-to-road-to-tokyo-dome-shows": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيتكلم عن Tokyo Dome (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
   "at": "2026-12-16T08:06:43.568Z",
   "tries": 7,
   "lastTry": "2026-12-16T08:06:43.568Z"
- },
- "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:05:05.870Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T08:05:05.762Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T16:47:10.746Z"
  },
  "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Cruiserweight Championship",
