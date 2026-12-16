@@ -2,10 +2,18 @@
  "https://www.ringsidenews.com/kam-hendrix-undergoes-successful-surgery-suffering-torn-pec": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
   "retry": true,
-  "at": "2026-12-16T15:17:07.034Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T15:17:07.034Z",
-  "checks": "e82b9891f3"
+  "at": "2026-12-16T15:36:37.726Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T15:36:37.726Z",
+  "checks": "ae3d467089"
+ },
+ "https://www.ringsidenews.com/aew-dynamite-preview-december-16-2026-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Mark Davis (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Skye Blue (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-16T15:35:07.839Z",
+  "tries": 5,
+  "lastTry": "2026-12-16T15:35:07.839Z",
+  "checks": "ae3d467089"
  },
  "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -35,14 +43,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-16T14:48:33.794Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-preview-december-16-2026-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة رفضته: العنوان بيوعد بـ«موعد الانطلاق» والخبر مفيهوش — اكتبه من المصدر (الساعة والمنصة) أو شيله من العنوان، المصدر بيتكلم عن Mark Davis (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-16T14:46:46.653Z",
-  "tries": 4,
-  "lastTry": "2026-12-16T14:46:46.653Z",
-  "checks": "e82b9891f3"
  },
  "https://www.wrestlinginc.com/2345896/wwe-spike-dudley-turn-down-hall-of-fame-induction-saudi-arabia": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
