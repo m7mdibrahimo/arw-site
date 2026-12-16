@@ -10,47 +10,47 @@
  "https://www.fightful.com/wrestling/harley-cameron-and-kris-statlander-deny-attacking-toni-storm-were-the-good-guys": {
   "reason": "المراجعة رفضته: فعل مثنى («تنفيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-16T17:25:10.809Z",
-  "tries": 4,
-  "lastTry": "2026-12-16T17:25:10.809Z",
+  "at": "2026-12-16T17:28:42.567Z",
+  "tries": 5,
+  "lastTry": "2026-12-16T17:28:42.567Z",
   "checks": "07ad29a4e9"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T17:23:57.925Z"
+  "at": "2026-12-16T17:28:27.142Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T17:23:57.669Z"
+  "at": "2026-12-16T17:28:26.857Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T17:23:57.297Z"
+  "at": "2026-12-16T17:28:26.433Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T17:23:57.081Z",
+  "at": "2026-12-16T17:28:26.182Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T17:23:56.805Z"
+  "at": "2026-12-16T17:28:25.844Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T17:23:56.701Z"
+  "at": "2026-12-16T17:28:25.725Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T17:23:56.566Z"
+  "at": "2026-12-16T17:28:25.565Z"
  },
  "https://www.fightful.com/wrestling/matt-jackson-reflects-on-the-young-bucks-first-ever-match-with-the-motor-city-machine-guns": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
