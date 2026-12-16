@@ -45,6 +45,19 @@ permalink: "{{ fedPage.permalink }}"
 <meta name="description" content="مصارعة {{ fed.code }}{% if fedWrestling %} الحرة ({{ fedAr }}){% endif %} بالعربي: شاهد وحمّل جميع عروض وأخبار {{ fed.code }} ({{ fed.name }}) مترجمة باللغة العربية بجودة عالية.{% if fedPage.pageNumber > 1 %} صفحة {{ fedPage.pageNumber }}.{% endif %}">
 {% endif %}
 <link rel="canonical" href="https://arab-wrestling.com{{ fedPage.url }}">
+{% set fedShare = "UFC" if fedMma else ("الاتحادات المستقلة" if fedIndie else fed.code) %}
+{#- the link's own title and words when it is shared: the page had no share tags (INCIDENTS #1715) -#}
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arab-wrestling.com{{ fedPage.url }}">
+<meta property="og:title" content="عروض {{ fedShare }} مترجمة بالعربي | عرب راسلنج">
+<meta property="og:description" content="كل عروض {{ fedShare }} مترجمة بالعربي في مكان واحد على عرب راسلنج.">
+<meta property="og:image" content="https://arab-wrestling.com/assets/logo.png">
+<meta property="og:site_name" content="عرب راسلنج">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="عروض {{ fedShare }} مترجمة بالعربي | عرب راسلنج">
+<meta name="twitter:description" content="كل عروض {{ fedShare }} مترجمة بالعربي في مكان واحد على عرب راسلنج.">
+<meta name="twitter:image" content="https://arab-wrestling.com/assets/logo.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

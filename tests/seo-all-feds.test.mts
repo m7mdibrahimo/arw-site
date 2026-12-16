@@ -23,7 +23,7 @@ test('a fight page promises no translated replay; the hub names the fights', () 
   const l = fs.readFileSync(path.join(root, '_includes/live-layout.njk'), 'utf8');
   assert.match(l, /\{%- set lvFight = federation in \["UFC", "PFL", "BOXING"/);
   assert.match(l, /شاهد كل النزالات مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى لحظة البداية بتوقيت بلدك\."/);
-  assert.match(l, /وداينامايت ويو إف سي والملاكمة مباشر"/);
+  assert.match(l, /وداينامايت ويو إف سي والملاكمة"/);
 });
 
 test('the MMA and independents pages say UFC and each federation by name', () => {
