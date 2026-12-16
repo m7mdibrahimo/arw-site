@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T16:12:36.348Z",
+  "tries": 3,
+  "lastTry": "2026-12-16T16:12:36.348Z",
+  "checks": "ae3d467089"
+ },
  "https://www.fightful.com/wrestling/izzy-moreno-recalls-competing-at-wwe-id-show-after-being-told-the-company-wouldnt-want-to-bring-her-in-for-the-foreseeable-future": {
   "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
   "retry": true,
@@ -89,14 +97,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-16T15:53:07.372Z"
- },
- "https://www.ringsidenews.com/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-16T15:49:38.903Z",
-  "tries": 2,
-  "lastTry": "2026-12-16T15:49:38.903Z",
-  "checks": "ae3d467089"
  },
  "https://www.wrestlinginc.com/2347656/wwe-raw-ratings-viewership-report-december-7-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-07)",

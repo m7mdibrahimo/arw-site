@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802273404,
     802273407,
     802273413,
     802273420,
@@ -999,9 +998,10 @@
     802283788,
     802283845,
     802283808,
-    802283866
+    802283866,
+    802283852
   ],
-  "lastChecked": "2026-12-16T15:50:52.089Z",
+  "lastChecked": "2026-12-16T16:12:36.351Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1014,16 +1014,6 @@
         "AEW News",
         "MJF",
         "WWE WrestleMania"
-      ]
-    },
-    {
-      "title": "Kam Hendrix Undergoes Successful Surgery After Suffering Torn Pec",
-      "link": "https://www.ringsidenews.com/kam-hendrix-undergoes-successful-surgery-suffering-torn-pec/",
-      "guid": "https://www.ringsidenews.com/?p=2283852",
-      "pubDate": "Wed, 16 Dec 2026 15:12:08 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/kam-hendrix-undergoes-successful-surgery-after-suffering-torn-pec-02.jpg?x24493",
-      "categories": [
-        "WWE News"
       ]
     },
     {
