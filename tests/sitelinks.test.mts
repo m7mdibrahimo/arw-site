@@ -59,6 +59,15 @@ test("the pages that kept taking the four slots are noindex, follow", () => {
   for (const f of ["pages/about.njk", "pages/apps.njk", "support.njk"]) assert.ok(noindex(robots(f, {})), f);
 });
 
+test("the community and tags pages leave Google only, the membership page stays (INCIDENTS #1717)", () => {
+  const hidden = /<meta name="googlebot" content="noindex, follow">/;
+  for (const f of ["pages/community.njk", "pages/tags.njk"]) {
+    assert.match(fs.readFileSync(f, "utf-8"), hidden, f);
+    assert.match(fs.readFileSync(f, "utf-8"), /<meta name="robots" content="index, follow/, f);
+  }
+  assert.doesNotMatch(fs.readFileSync("pages/premium.njk", "utf-8"), hidden);
+});
+
 test("the four sections stay indexable", () => {
   assert.ok(indexable(robots("pages/shows.njk", { pagination: { pageNumber: 0 } })));
   assert.ok(indexable(robots("pages/news.njk", { pagination: { pageNumber: 0 } })));
@@ -83,7 +92,7 @@ test("the sitemap lists the four sections at 0.9 and never a noindex page", () =
   const sm = fs.readFileSync("pages/sitemap.njk", "utf-8");
   const prio = (u: string) => (sm.match(new RegExp(`<loc>https://arab-wrestling\\.com${u.replace(/\//g, "\\/")}</loc>[\\s\\S]*?<priority>([\\d.]+)</priority>`)) || [])[1];
   for (const [, url] of FOUR) assert.equal(prio(url), "0.9", url);
-  for (const u of ["/federations/", "/about/", "/apps/", "/support/"]) assert.ok(!sm.includes(`<loc>https://arab-wrestling.com${u}</loc>`), `${u} is noindex and must not be in the sitemap`);
+  for (const u of ["/federations/", "/about/", "/apps/", "/support/", "/tags/", "/community/"]) assert.ok(!sm.includes(`<loc>https://arab-wrestling.com${u}</loc>`), `${u} is noindex and must not be in the sitemap`);
   assert.ok(!/<loc>[^<]*\/(shows|news|federations)\/\{\{/.test(sm), "no paginated listing in the sitemap");
 });
 
