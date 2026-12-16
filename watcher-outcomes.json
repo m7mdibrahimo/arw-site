@@ -1,4 +1,11 @@
 {
+ "https://www.wrestlinginc.com/2347476/mason-rook-tricks-grayson-waller-wwe-nxt-title-match": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-16T01:57:21.229Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T01:57:21.229Z"
+ },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2113,10 +2120,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T07:49:49.362Z"
- },
- "https://www.fightful.com/wrestling/jay-lethal-when-i-was-let-go-from-tna-i-signed-to-ring-of-honor-shortly-after-mainly-due-to-the-young-bucks": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T07:49:48.982Z"
  }
 }
