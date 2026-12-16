@@ -39,11 +39,12 @@ if(window.arwShowAds()&&typeof location!=='undefined'&&!/^\/(premium|account|stu
     engines and link previews (their crawlers load no ads, and the page must stay readable to them), never on the page a
     visitor lands on from Google or another site — only from the second page of a visit (INCIDENTS 2026-12-14: the show
     pages lost some 85% of their Google views from 2026-12-09, the day the lock came; a full-screen lock on the page a
-    search sent someone to is the «intrusive interstitial» Google lowers pages for), and never on the
+    search sent someone to is the «intrusive interstitial» Google lowers pages for; the waiting page before a download, /go/,
+    opens without a referrer and is no landing page: it keeps the lock, INCIDENTS #1692), and never on the
     pages that explain the site or sell the membership — the lock offers the membership as the way to browse without ads. -#}
 <script>(function(){var D=document,W=window;if(!D.addEventListener||typeof navigator==='undefined'||!W.arwShowAds||!W.arwShowAds())return;
 if(/^\/(premium|account|studio|privacy|terms|contact|dmca|about|support|apps)(\/|$)/.test(location.pathname))return;
-try{if(!D.referrer||new URL(D.referrer).host!==location.host)return;}catch(e){return;}
+if(!/^\/go(\/|$)/.test(location.pathname)){try{if(!D.referrer||new URL(D.referrer).host!==location.host)return;}catch(e){return;}}
 if(navigator.webdriver||/bot|crawl|spider|slurp|google|bing|yandex|baidu|duckduck|facebookexternalhit|facebot|twitter|whatsapp|telegram|discord|skype|linkedin|pinterest|embedly|lighthouse|pagespeed|headless|preview/i.test(navigator.userAgent||''))return;
 var C=W.arwAdsCfg||{},U=[(C.frame||'https://ads.arab-wrestling.com')+'/f?probe=1'];if(C.social)U.push('https://czernik.org/14/'+C.social);
 function one(u){return new Promise(function(r){var d=0,t=setTimeout(function(){if(!d){d=1;r(true);}},8000);try{fetch(u,{mode:'no-cors',cache:'no-store',credentials:'omit'}).then(function(){if(!d){d=1;clearTimeout(t);r(true);}},function(){if(!d){d=1;clearTimeout(t);r(false);}});}catch(e){d=1;clearTimeout(t);r(true);}});}

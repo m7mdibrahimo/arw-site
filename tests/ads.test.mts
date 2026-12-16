@@ -249,7 +249,11 @@ test('the ad-blocker lock: never for «العضوية المميزة», crawlers
     run('/news/x/', 'Mozilla/5.0 (Linux; Android 14; wv) Chrome/131 Mobile Safari/537.36 [FBAN/EMA;FBAV/450.0]', false, false, function wrapped() { return null; }),
     // the page a visitor lands on from Google, another site, or typed in: never locked; from the next page of the visit on, it is
     run('/shows/x/', chrome, true, true, undefined, 'https://www.google.com/'), run('/shows/x/', chrome, true, true, undefined, ''),
-  ]).then(([netBlocked, baitHidden, clean, premiumPage, googlebot, phoneFilter, popBlocker, inApp, fromGoogle, typedIn]) => {
+    // the waiting page before a download opens without a referrer, and is no landing page (#1692)
+    run('/go/', chrome, true, true, undefined, ''), run('/go/', chrome, false, false, undefined, ''),
+  ]).then(([netBlocked, baitHidden, clean, premiumPage, googlebot, phoneFilter, popBlocker, inApp, fromGoogle, typedIn, goBlocked, goClean]) => {
+    assert.equal(goBlocked, true, 'the waiting page before a download keeps the lock');
+    assert.equal(goClean, false);
     assert.equal(fromGoogle, false, 'landed from Google: the page opens (INCIDENTS 2026-12-14)');
     assert.equal(typedIn, false, 'no referrer: the page opens');
     assert.equal(popBlocker, true, 'a pop-up blocker extension: locked');
