@@ -100,9 +100,16 @@
     x.send();
   }
   /** The full show on the site, once it is published: the owner's own link first, else the same program within a day */
+  var pageVod = (function () {
+    var a = typeof document === 'undefined' ? null : document.querySelector('#lvShow a.lv-vod[data-t]');
+    return a ? { k: a.getAttribute('data-k'), u: a.getAttribute('href'), t: a.getAttribute('data-t'), img: a.getAttribute('data-img') } : null;
+  })();
   var ALIAS = { tna: ['tna', 'impact'], roh: ['roh', 'ringofhonor'], snme: ['saturdaynightsmainevent', 'snme'] };
   function vodOf(s) {
     if (!s) return null;
+    // this page's own full show, written in the page (_includes/live-layout.njk): it stays right after the broadcast has left
+    // the worker's list, when this page knew only its title and wiped the link (#1695)
+    if (pageVod && (!s.k || s.k === pageVod.k)) return pageVod;
     if (s.vod) return { u: s.vod, t: s.t, img: s.img };
     if (!recent || !s.p || !s.d) return null;
     var keys = ALIAS[s.p] || [s.p.replace(/-/g, '')], day = Date.parse(s.d + 'T12:00:00Z'), best = null, top = 0, en = plainEn(s.en);

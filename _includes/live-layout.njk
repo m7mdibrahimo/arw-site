@@ -381,7 +381,7 @@
 {%- elif live_key %}
   {#- the full show once it's here, in the page itself: the script draws the same box over it (assets/live.js vodHtml, INCIDENTS #1695) -#}
   {%- set lvFull = collections.shows | liveFullShow(program_en, event_date) %}
-  <div id="lvShow">{% if lvFull %}<a class="lv-vod" href="{{ lvFull.url | cleanUrl }}"><span class="tx"><small>متاح الآن على الموقع</small><b>نُشر العرض كاملًا: {{ lvFull.title }}</b></span><span class="go">شاهد الآن</span></a>{% endif %}<noscript><div class="lv-ended"><b>{{ title }}</b><p>تحتاج هذه الصفحة إلى تفعيل جافاسكربت لعرض العدّاد وروابط البث.</p></div></noscript></div>
+  <div id="lvShow">{% if lvFull %}<a class="lv-vod" href="{{ lvFull.url | cleanUrl }}" data-k="{{ live_key }}" data-t="{{ lvFull.title }}" data-img="{{ lvFull.image }}"><span class="tx"><small>متاح الآن على الموقع</small><b>نُشر العرض كاملًا: {{ lvFull.title }}</b></span><span class="go">شاهد الآن</span></a>{% endif %}<noscript><div class="lv-ended"><b>{{ title }}</b><p>تحتاج هذه الصفحة إلى تفعيل جافاسكربت لعرض العدّاد وروابط البث.</p></div></noscript></div>
   <section class="lv-more" id="lvMore"></section>
 {%- else %}
   <div class="lv-head"><div><h1><i></i>بث مباشر</h1><p>كل عرض مصارعة يُبثّ مباشرة: عدّاد حتى دقّ الجرس، ثم سيرفرات المشاهدة تعمل داخل الصفحة.</p><p class="lv-zone" id="lvZone"></p></div></div>
@@ -389,7 +389,7 @@
   <nav class="lv-progs" aria-label="صفحات البث المباشر للعروض"><h2>صفحات البث المباشر الدائمة</h2><div>{% for p in livePrograms %}<a href="/live/{{ p.key }}/" title="بث مباشر عرض {{ p.ar }} — {{ p.en }} Live"><small>{{ p.fed }}</small>{{ p.ar }}</a>{% endfor %}</div></nav>
 {%- endif %}
 </main>
-<script src="/assets/live.js?v=1694" defer></script>
+<script src="/assets/live.js?v=1695b" defer></script>
 
 <footer>
   <div class="social-row">

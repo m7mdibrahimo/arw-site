@@ -32,11 +32,17 @@ test('a finished broadcast leads to its own show, not another of the same progra
   assert.equal(liveFullShow(shows, 'AEW Dynamite', '2026-12-14'), null);
   // the script in the page: same order
   const js = fs.readFileSync('assets/live.js', 'utf8');
-  const src = js.slice(js.indexOf('  var ALIAS ='), js.indexOf('  // ── cards (the section'));
+  const src = js.slice(js.indexOf('  var pageVod ='), js.indexOf('  // ── cards (the section'));
   const recent = shows.map((s) => ({ u: s.url, e: s.data.title, p: s.data.program_name, t: s.url.includes('-ar') ? '(تعليق عربي)' : 'مترجم', d: '2026-12-14' }));
   const vodOf = new Function('recent', src + ';return vodOf;')(recent);
   assert.equal(vodOf({ p: 'raw', d: '2026-12-14', en: 'WWE Raw' }).u, '/raw/');
   assert.equal(vodOf({ p: 'raw', d: '2026-12-14', en: 'WWE Raw John Cena Classic' }).u, '/cena/');
   assert.equal(vodOf({ p: 'raw', d: '2026-12-14' }).u, '/cena/', 'no English name: never the commentary one first');
   assert.equal(vodOf({ p: 'nxt', d: '2026-12-14', en: 'WWE NXT' }), null);
+  // the broadcast is gone from the worker's list: the link written in the page stays
+  const attrs: Record<string, string> = { 'data-k': 'raw-14-12-2026', href: '/raw/', 'data-t': 'عرض الرو', 'data-img': '/i.jpg' };
+  const document = { querySelector: () => ({ getAttribute: (n: string) => attrs[n] }) };
+  const own = new Function('recent', 'document', src + ';return vodOf;')(null, document);
+  assert.equal(own({ t: 'عرض الرو' }).u, '/raw/');
+  assert.equal(own({ k: 'nxt-15-12-2026', p: 'nxt', d: '2026-12-15' }), null, 'never on another show\'s card');
 });
