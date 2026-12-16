@@ -407,6 +407,17 @@ export function htmlToPlainText(html: string): string {
     .trim();
 }
 
+/**
+ * A results LIST with one result per line, for the checks that read the source line by line: htmlToPlainText joins the whole
+ * page into one line (INCIDENTS #1701). A page that is not a list (play-by-play, fewer than two «def.» lines) comes back as
+ * the plain text, as before.
+ */
+export function htmlToResultLines(html: string): string {
+  const lines = htmlToPlainText(String(html || "").replace(/<\/(?:p|li|h[1-6]|div|tr)>|<br\s*\/?>/gi, "$& \u2424 "))
+    .split("\u2424").map(l => l.trim()).filter(Boolean);
+  return lines.filter(l => /\bdef\./i.test(l)).length >= 2 ? lines.join("\n") : lines.join(" ");
+}
+
 interface RewrittenArticle {
   title: string;
   federation: string;
@@ -4706,6 +4717,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
       plainText = finished;
     }
   }
+  const sourceLines = htmlToResultLines(contentHtml); // the line-by-line checks (INCIDENTS #1701)
   if (plainText.length < 25) {
     console.warn(`[Watcher] Post #${postId} has insufficient text content, skipping.`);
     noteOutcome(postUrl, "المصدر مفيهوش نص كفاية يتكتب منه خبر");
@@ -5115,7 +5127,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     // «World Welterweight Championship» written «بطولة العالم للوزن الخفيف» (INCIDENTS #1595).
     draft = { ...draft, title: fixWelterweightAsLightweight(draft.title, src), body: fixWelterweightAsLightweight(draft.body, src) };
     // a results page still growing: the last finish so far is not «الحدث الرئيسي» while the headliner is unplayed (INCIDENTS #1317).
-    draft = { ...draft, body: demoteUnplayedMainEvent(draft.body, rawTitle, plainText) };
+    draft = { ...draft, body: demoteUnplayedMainEvent(draft.body, rawTitle, sourceLines) };
     // «7 PM ET» written «بالتوقيت المحلي» (John Cena Classic countdown, INCIDENTS #1658).
     draft = { ...draft, title: fixEasternTimeAsLocal(draft.title, src), body: fixEasternTimeAsLocal(draft.body, src) };
   }
@@ -5130,7 +5142,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     .filter(i => !(i.code === "title_date_not_in_body" && sourceDay && i.excerpt === `${sourceDay.d} ${AR_MONTHS[sourceDay.m]}`));
   const wordingIssues = blocking.length; // what is added below comes from comparing with the source
   // the match called «الحدث الرئيسي» is not the source's last result (WWE Raw 16 Nov, INCIDENTS #1376).
-  const lastWinner = mainEventNotLastResult(draft.body, plainText, WRESTLER_NAMES_MAP);
+  const lastWinner = mainEventNotLastResult(draft.body, sourceLines, WRESTLER_NAMES_MAP);
   if (lastWinner) {
     blocking.push({ code: "main_event_not_last", severity: "error", field: "body", message: `آخر نزال في المصدر (الحدث الرئيسي) فاز فيه ${lastWinner}، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه`, excerpt: lastWinner });
     lastPostRetryable = true;
@@ -5165,7 +5177,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     if (threeWay) { blocking.push({ code: "three_way_as_count", severity: "error", field: "body", message: `المصدر بيقول three-way (نزال ثلاثي، يعني ٣ مصارعين) والخبر كتبها عدد نزالات: «${threeWay}» — اكتب «نزال ثلاثي» وعدد النزالات زي المصدر`, excerpt: threeWay }); lastPostRetryable = true; }
   }
   // "def. … via time limit expiration" is a win, not a draw (INCIDENTS #1199).
-  const tlDraw = timeLimitWinAsDraw(draft.body, `${rawTitle}\n${plainText}`);
+  const tlDraw = timeLimitWinAsDraw(draft.body, `${rawTitle}\n${sourceLines}`);
   if (tlDraw) {
     blocking.push({ code: "time_limit_win_as_draw", severity: "error", field: "body", message: "المصدر بيقول إن النزال له فائز بعد انتهاء الوقت (def. … via time limit) — مش تعادل", excerpt: tlDraw });
     lastPostRetryable = true;

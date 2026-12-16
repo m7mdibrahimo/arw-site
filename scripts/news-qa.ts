@@ -79,6 +79,8 @@ const DUAL_SPANS: Record<string, { count: string; plural: string; defCount: stri
   "أسبوع": { count: "أربعة عشر يوما", plural: "الأيام", defCount: "الأربعة عشر" },
   // «two days» came out as «أربعة وعشرين ساعة» (DDP story) because «يومين» is blocked: convert it instead
   "يوم": { count: "ثماني وأربعين ساعة", plural: "الساعات", defCount: "الثماني والأربعين" },
+  // «بعد عامين تقريبا» refused the Lince Dorado story ten times (INCIDENTS #1701)
+  "عام": { count: "أربعة وعشرين شهرا", plural: "الأشهر", defCount: "الأربعة والعشرين" },
 };
 const DUAL_SPAN_ADJ: Record<string, string> = {
   "الماضيين": "الماضية", "الماضيان": "الماضية", "الأخيرين": "الأخيرة", "الأخيران": "الأخيرة",
@@ -100,7 +102,7 @@ export function fixTimeDuals(text: string): string {
   text = text.replace(new RegExp(`(?<![${AR}])قبل (?:(?:نحو|حوالي) )?يومين(?=\\s*(?:[.،؛!؟\\n]|$))`, "g"), "قبل أيام قليلة");
   const adj = Object.keys(DUAL_SPAN_ADJ).join("|");
   // group 1: «لل» / «وال» / «بال»… (definite) or a bare joined letter; group 2: the unit; group 3: an adjective
-  const re = new RegExp(`(?<![${AR}])((?:و|ف)?لل|(?:و|ف|ب|ك|وب|فب)?ال|(?:و|ف|ب|ل|ك|وب|ول|فب|فل)?)(شهر|أسبوع|يوم)(?:ين|ان)(?![${AR}])(?!\\s+(?:ونصف|\\d))(?:\\s+(${adj})(?![${AR}]))?`, "g");
+  const re = new RegExp(`(?<![${AR}])((?:و|ف)?لل|(?:و|ف|ب|ك|وب|فب)?ال|(?:و|ف|ب|ل|ك|وب|ول|فب|فل)?)(شهر|أسبوع|يوم|(?<!مدير(?:ين|ون)?\\s+(?:ال)?)عام)(?:ين|ان)(?![${AR}])(?!\\s+(?:ونصف|\\d))(?:\\s+(${adj})(?![${AR}]))?`, "g");
   return text.replace(re, (m, pre: string, unit: string, a?: string) => {
     const f = DUAL_SPANS[unit];
     const tail = a ? ` ${DUAL_SPAN_ADJ[a]}` : "";
@@ -166,13 +168,29 @@ export function fixSubjunctiveDuals(text: string): string {
  * «بطلا العالم للفرق» → «أبطال العالم للفرق». They refused the John Cena Classic results in every rewrite (INCIDENTS #1671).
  * Only verbs whose subject is a person; the rest is left to the dual_form check. Idempotent.
  */
-const PEOPLE_DUAL_VERBS = "فوز|هزم|تغلب|حتفظ|تأهل|واجه|تواجه|خوض|شارك|دافع|حتفل|نتظر|ستعد|تعاون|تنافس|تحالف|تزوج|علن|دخل|خسر|نتصر|صارع";
+const PEOPLE_DUAL_VERBS = "فوز|هزم|تغلب|حتفظ|تأهل|واجه|تواجه|خوض|شارك|دافع|حتفل|نتظر|ستعد|تعاون|تنافس|تحالف|تزوج|علن|دخل|خسر|نتصر|صارع|شاهد";
 export function fixPeopleDuals(text: string): string {
   if (!text) return text;
   return text
     .replace(new RegExp(`(?<![${AR}])([وف]?س?)ي(${PEOPLE_DUAL_VERBS})ان(?![${AR}])`, "g"), "$1ي$2ون")
     .replace(new RegExp(`(?<![${AR}])([وفب]|وب)?يديهما(?![${AR}])`, "g"), (_m, pre = "") => `${pre}أيديهم`)
     .replace(new RegExp(`(?<![${AR}])([وفبل])?بطل[اي]\\s+(العالم\\s+للفرق|الفرق)(?![${AR}])`, "g"), (_m, pre = "", of: string) => `${pre}أبطال ${of}`);
+}
+
+/**
+ * Duals with one plain rewording that refused the same stories again and again (INCIDENTS #1701): «نزال من جولتين من
+ * أصل ثلاث» (2/3 falls), «عبر منصتي ESPN Unlimited وDisney+», «في ليلتين بمدينة…», «لم تطأ قدماها», «في عرضين بمدينة…».
+ * A noun followed by a dual adjective is left to the dual_noun check. Idempotent.
+ */
+export function fixPlainDuals(text: string): string {
+  if (!text) return text;
+  const noDualAfter = `(?![${AR}])(?!\\s+[${AR}]+(?:ين|ان)(?![${AR}]))`;
+  return text
+    .replace(/(?:(?<=(?:نزال|نزالا|نزالات|مواجهة|مباراة)\s)(?:من\s+|على\s+|بنظام\s+)?|بنظام\s+)(?:جولتين|سقطتين)\s+من\s+(?:أصل\s+)?(?:ثلاثة?|3)(?:\s+(?:جولات|سقطات))?(?![\u0621-\u064A])/g, "بنظام 2 من 3 سقطات")
+    .replace(/(?<![\u0621-\u064A])([وفبل])?منصتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}منصة ${a} ومنصة ${b}`)
+    .replace(new RegExp(`(?<![${AR}])(و)?(?:في|خلال|لمدة|على مدار|على مدى)\\s+ليلتين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}على مدار أكثر من ليلة`)
+    .replace(new RegExp(`(?<=(?<![${AR}])تطأ\\s)قدما(ه|ها)(?![${AR}])`, "g"), "قدم$1")
+    .replace(new RegExp(`(?<![${AR}])(في|خلال|على مدار|بعد|قبل|ضمن)\\s+عرضين${noDualAfter}`, "g"), "$1 اثنين من العروض");
 }
 
 /**
@@ -286,15 +304,21 @@ export function demoteUnplayedMainEvent(body: string, sourceTitle: string, sourc
  * (INCIDENTS #1376). The source's last result line (or the last one it calls «main event») names the headliner's
  * winner: when none of its glossary names is in the report's «الحدث الرئيسي» block but one is in another match
  * block, the report is out of order. Returns the English winner, or null.
+ * The source must come in lines (htmlToResultLines): htmlToPlainText is ONE line, so the «last result» was the whole page
+ * and its winner the OPENER's — correct GCW and CMLL reports were refused 20 times (INCIDENTS #1701). A line holding two
+ * results proves nothing. A closing «A vs. B ends in a no contest» is the last match too, with both sides its names.
  */
 export function mainEventNotLastResult(body: string, sourceText: string, glossary: Record<string, string>): string | null {
   if (!body || !body.includes("الحدث الرئيسي")) return null;
-  const isResult = (l: string) => /\bdef\.|\bdefeat(?:s|ed)\b/i.test(l) && !/\b(?:dark match|pre-?show|post-?show|kickoff|after the show|before the show)\b/i.test(l);
+  const unfinished = (l: string) => /\bvs\b.*\b(?:no contest|draw)\b/i.test(l);
+  const isResult = (l: string) => (/\bdef\.|\bdefeat(?:s|ed)\b/i.test(l) || unfinished(l)) && !/\b(?:dark match|pre-?show|post-?show|kickoff|after the show|before the show)\b/i.test(l);
   const lines = String(sourceText || "").split(/\n+/).filter(isResult);
   if (!lines.length) return null;
   const labelled = lines.filter(l => /main[\s-]*event/i.test(l));
   const line = (labelled.length ? labelled : lines).pop()!;
-  const winnerSide = line.replace(/^.*?main[\s-]*event\s*[:\-–]?\s*/i, "").split(/\s+(?:def\.|defeat(?:s|ed)\b)/i)[0]
+  if ((line.match(/\bdef\.|\bdefeat(?:s|ed)\b|\bno contest\b/gi) || []).length > 1) return null;
+  const card = line.replace(/^.*?main[\s-]*event\s*[:\-–]?\s*/i, "").replace(/^[^:]*\b(?:Match|Championships?|Deathmatch|Brawl|Fight)\s*:\s*/i, "");
+  const winnerSide = (unfinished(card) ? card.replace(/\s+(?:ends?|ended|goes|went)\b.*$/i, "").replace(/\s+vs\.?\s+/gi, " & ") : card.split(/\s+(?:def\.|defeat(?:s|ed)\b)/i)[0])
     .replace(/\((?:w\/|with)[^)]*\)/gi, " ").replace(/\((?:c|cc)\)/gi, " ");
   const byLower = new Map(Object.entries(glossary).map(([en, ar]) => [en.toLowerCase(), String(ar)]));
   const names = winnerSide.split(/[()&,]|\s+and\s+/i).map(x => x.trim()).filter(Boolean)
@@ -592,7 +616,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     // a rule that deletes a phrase leaves a double space behind
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
-  return fixDroppedBeforeB(fixPeopleDuals(out)); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(out))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
@@ -2598,7 +2622,7 @@ export function agoSpanNotInSource(body: string, source: string): string[] {
     src.get(u)!.add(n);
   }
   const found: string[] = [];
-  const re = /(?<![\u0621-\u064A])(?:قبل|منذ)\s+(?:أكثر\s+من\s+|نحو\s+|حوالي\s+|قرابة\s+)?(?:(\d{1,2})\s+(أشهر|شهور|اشهر|أسابيع|اسابيع|سنوات|أعوام)|(شهرين|أسبوعين|اسبوعين|سنتين|عامين)|(شهر|أسبوع|اسبوع|سنة|عام)(?![\u0621-\u064A]))/g;
+  const re = /(?<![\u0621-\u064A])(?:قبل|منذ)\s+(?:أكثر\s+من\s+|نحو\s+|حوالي\s+|قرابة\s+)?(?:(\d{1,2})\s+(أشهر|شهور|اشهر|أسابيع|اسابيع|سنوات|أعوام)|(شهرين|أسبوعين|اسبوعين|سنتين|عامين)|(شهر|أسبوع|اسبوع|سنة|عام)(?![\u0621-\u064A])(?!\s+\d{4}))/g; // «منذ عام 2004» is a date (INCIDENTS #1701)
   for (const m of text.matchAll(re)) {
     const word = m[2] || m[3] || m[4];
     const u = /شهر|شهور|أشهر|اشهر/.test(word) ? "m" : /سبوع|سابيع/.test(word) ? "w" : "y";
