@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802273426,
-    802273431,
     802273444,
     802273454,
     802273461,
@@ -999,9 +997,11 @@
     802283852,
     802283874,
     802283799,
-    802283885
+    802283885,
+    802283862,
+    802283897
   ],
-  "lastChecked": "2026-12-16T17:50:47.584Z",
+  "lastChecked": "2026-12-16T18:06:31.187Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1026,18 +1026,6 @@
         "AEW News",
         "Harley Cameron",
         "Kris Statlander"
-      ]
-    },
-    {
-      "title": "MJF Explains Why He Doesn’t Want AEW Running Against WrestleMania Every Year",
-      "link": "https://www.ringsidenews.com/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year/",
-      "guid": "https://www.ringsidenews.com/?p=2283862",
-      "pubDate": "Wed, 16 Dec 2026 15:35:21 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year-46.jpg?x24493",
-      "categories": [
-        "AEW News",
-        "MJF",
-        "WWE WrestleMania"
       ]
     }
   ]
