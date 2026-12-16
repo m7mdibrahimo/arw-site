@@ -169,9 +169,13 @@ export function fixSubjunctiveDuals(text: string): string {
  * Only verbs whose subject is a person; the rest is left to the dual_form check. Idempotent.
  */
 const PEOPLE_DUAL_VERBS = "فوز|هزم|تغلب|حتفظ|تأهل|واجه|تواجه|خوض|شارك|دافع|حتفل|نتظر|ستعد|تعاون|تنافس|تحالف|تزوج|علن|دخل|خسر|نتصر|صارع|شاهد";
+// «يذكر أن النجوم اعتزلا المصارعة» (Cena/Tanahashi, INCIDENTS #1704): the noun was made plural and its verb stayed dual.
+const PEOPLE_PAST_DUALS = "اعتزل|اجتمع|التق|فاز|خسر|شارك|ظهر|واجه|تواجه|دخل|خرج|غادر|أعلن|أكد|حقق|قدم|وصل|حصل|انضم|تنافس|تصافح|تحدث|احتفل";
 export function fixPeopleDuals(text: string): string {
   if (!text) return text;
   return text
+    .replace(new RegExp(`(?<![${AR}])([وف]?)اعتزلا(?![${AR}])`, "g"), "$1اعتزلوا")
+    .replace(new RegExp(`(?<![${AR}])((?:[وف]?ال|[وف])?(?:نجوم|مصارعون|مصارعين|أبطال|أساطير)\\s+(?:قد\\s+)?)(${PEOPLE_PAST_DUALS})(?:ي)?ا(?![${AR}])`, "g"), "$1$2وا")
     .replace(new RegExp(`(?<![${AR}])([وف]?س?)ي(${PEOPLE_DUAL_VERBS})ان(?![${AR}])`, "g"), "$1ي$2ون")
     .replace(new RegExp(`(?<![${AR}])([وفب]|وب)?يديهما(?![${AR}])`, "g"), (_m, pre = "") => `${pre}أيديهم`)
     .replace(new RegExp(`(?<![${AR}])([وفبل])?بطل[اي]\\s+(العالم\\s+للفرق|الفرق)(?![${AR}])`, "g"), (_m, pre = "", of: string) => `${pre}أبطال ${of}`);
