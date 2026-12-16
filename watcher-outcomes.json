@@ -1,4 +1,72 @@
 {
+ "https://www.fightful.com/wrestling/izzy-moreno-recalls-competing-at-wwe-id-show-after-being-told-the-company-wouldnt-want-to-bring-her-in-for-the-foreseeable-future": {
+  "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
+  "retry": true,
+  "at": "2026-12-16T16:10:36.563Z"
+ },
+ "https://www.fightful.com/wrestling/report-dralisticos-contract-with-aew-ends-remains-in-negotiations-with-aew": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
+  "retry": true,
+  "at": "2026-12-16T16:10:36.323Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T16:10:36.323Z",
+  "checks": "ae3d467089"
+ },
+ "https://www.fightful.com/wrestling/harley-cameron-and-kris-statlander-deny-attacking-toni-storm-were-the-good-guys": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-16T16:10:05.217Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T16:10:05.217Z",
+  "checks": "ae3d467089"
+ },
+ "https://www.fightful.com/wrestling/zer0-re-signs-with-tna": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T16:09:59.696Z"
+ },
+ "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T16:09:29.044Z"
+ },
+ "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T16:09:28.834Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T16:09:28.522Z"
+ },
+ "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T16:09:28.334Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T21:15:51.660Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T16:09:28.094Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T16:09:28.004Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T16:09:27.890Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T16:09:27.748Z"
+ },
  "https://www.fightful.com/wrestling/jeff-jarrett-discusses-his-acting-roles-hollywoods-not-for-me": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -11,48 +79,6 @@
   "tries": 2,
   "lastTry": "2026-12-16T15:56:51.558Z",
   "checks": "ae3d467089"
- },
- "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:56:25.598Z"
- },
- "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:56:25.313Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:56:24.883Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:56:24.630Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T21:15:51.660Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:56:24.308Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:56:24.191Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:56:24.031Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:56:23.842Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2137,25 +2163,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T13:14:29.462Z"
- },
- "https://www.ringsidenews.com/thea-hail-responds-fan-saying-she-giant-man-head-shaving-her-hair": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T12:38:11.734Z"
- },
- "https://www.ringsidenews.com/izzi-dame-reacts-mason-rook-shooting-his-shot-her": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T12:06:31.069Z"
- },
- "https://www.fightful.com/wrestling/rhea-ripley-confirms-she-is-not-in-gta-vi-i-havent-been-dancing-in-a-bikini-top-in-nightclubs": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T11:36:31.462Z"
- },
- "https://www.wrestlinginc.com/2342645/tna-thursday-night-impact-december-10-2026-results": {
-  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، المصدر بيتكلم عن Santino Marella (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Shayna Baszler (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kiera Hogan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Trey Miguel (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Jason Hotch (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Leon Slater (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Rich Swann (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-11T11:29:48.238Z"
  }
 }
