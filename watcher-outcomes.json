@@ -2,71 +2,78 @@
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:27.299Z"
+  "at": "2026-12-16T06:59:45.171Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:27.029Z"
+  "at": "2026-12-16T06:59:44.808Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:26.659Z"
+  "at": "2026-12-16T06:59:44.298Z"
+ },
+ "https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-16T06:59:44.075Z",
+  "tries": 7,
+  "lastTry": "2026-12-16T06:59:44.075Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:26.419Z",
+  "at": "2026-12-16T06:58:26.152Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:26.188Z"
+  "at": "2026-12-16T06:58:25.838Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:26.103Z"
+  "at": "2026-12-16T06:58:25.724Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:25.994Z"
+  "at": "2026-12-16T06:58:25.570Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:25.837Z"
+  "at": "2026-12-16T06:58:25.389Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:25.689Z"
+  "at": "2026-12-16T06:58:25.208Z"
  },
  "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:25.579Z",
+  "at": "2026-12-16T06:58:25.060Z",
   "tries": 6,
   "lastTry": "2026-12-15T22:15:51.016Z"
  },
  "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:25.403Z"
+  "at": "2026-12-16T06:58:24.822Z"
  },
  "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:25.024Z"
+  "at": "2026-12-16T06:58:24.306Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T06:50:24.912Z",
+  "at": "2026-12-16T06:58:24.152Z",
   "tries": 2,
   "lastTry": "2026-12-15T16:47:10.746Z"
  },
@@ -213,13 +220,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-16T00:58:15.056Z"
- },
- "https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T00:53:11.301Z",
-  "tries": 6,
-  "lastTry": "2026-12-16T00:53:11.301Z"
  },
  "https://www.fightful.com/wrestling/masato-tanaka-vs-bear-bronson-set-for-nhb-114-john-cena-classic-highlights-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
