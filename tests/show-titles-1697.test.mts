@@ -42,3 +42,9 @@ test('a show has one date in its headline and its data (#1697)', () => {
   }
   assert.deepEqual(off, []);
 });
+
+test('the visible H1 says «الأخير» only where the Google title does (#1698)', () => {
+  const cfg = fs.readFileSync('eleventy.config.js', 'utf8');
+  assert.match(cfg, /h1Latest: \/الأخير\/\.test\(seo\.title\)/);
+  assert.doesNotMatch(cfg, /h1Latest = \(library/);
+});

@@ -1919,8 +1919,11 @@ module.exports = function(eleventyConfig) {
     if (!require("./lib/newest-show.cjs").isNewestUrl(library, url)) return n;
     const prog = (library || []).find(p => p.newest && p.newest.url === url);
     if (!prog || (prog.count || 0) < 4) return n;
+    // a named event of the year («GCW Deck The Halls … (2026)»), as in its own page's title (INCIDENTS #1698)
+    if (/\(\s*20\d\d\s*\)/.test(String(prog.newest.title || ""))) return n;
     const m = n.match(/^(.*?)\s+(\d{1,2}[.\/-]\d{1,2}[.\/-]\d{2,4}.*)$/);
-    return m && /[\u0600-\u06FF]/.test(m[1]) ? `${m[1]} الأخير ${m[2]}` : n;
+    // nor a numbered name («… فينديتا 4 الأخير», #1697)
+    return m && /[\u0600-\u06FF]/.test(m[1]) && !/\d$|(?:الحلقة|شابتر)\s+\d/.test(m[1]) ? `${m[1]} الأخير ${m[2]}` : n;
   });
   // The newest episode is searched as «عرض الرو الأخير مترجم»: its visible H1 says «الأخير» too, like its title (INCIDENTS #565)
   eleventyConfig.addNunjucksFilter("latestH1", function(text, isLatest) {
@@ -1933,15 +1936,16 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addNunjucksGlobal("showSeo", function(headline, title, programName, eventDate, url, library, description, commentary) {
     const day = eventDate ? formatDate(eventDate) : "";
     const isLatest = require("./lib/newest-show.cjs").isNewestUrl(library, url);
-    // the visible H1 keeps the word it had: only the head follows the air date (INCIDENTS #1680)
-    const h1Latest = (library || []).some(p => p.latest && p.latest.url === url);
     programName = require("./lib/newest-show.cjs").headProgramName(programName, title);
     const owner = (library || []).find(p => (p.shows || []).some(s => s.url === url));
     const aliases = owner && owner.aliases ? owner.aliases : [];
     // Nostalgia episodes carry an Arabic series name as program_name: the English name is the front-matter title without its year («WWE Money in the Bank (2010)»), INCIDENTS #495.
     if (String(url || "").startsWith("/nostalgia/") && /^[A-Za-z]/.test(String(title || ""))) programName = String(title).replace(/\s*\(\s*\d{4}\s*\)\s*$/, "").replace(/\s*\d{1,2}[.\/-]\d{1,2}[.\/-]\d{4}\s*$/, "").trim();
     // The dotted date people search with («عرض الرو 05.10.2026 مترجم») joins the title (INCIDENTS #296).
-    return { ...require("./lib/show-seo.cjs").showSeoText({ headline, title, programName, eventDate, day, isLatest, description, aliases, commentary: !!commentary }), h1Latest };
+    const seo = require("./lib/show-seo.cjs").showSeoText({ headline, title, programName, eventDate, day, isLatest, description, aliases, commentary: !!commentary });
+    // the visible H1 says «الأخير» exactly where the head's title does: it followed the last file added, and SmackDown of
+    // 16 July 2021 read «عرض سماك داون الأخير» to visitors (owner 2026-12-16: «أيوه شيلها», INCIDENTS #1698)
+    return { ...seo, h1Latest: /الأخير/.test(seo.title) };
   });
   // An Arabic-commentary show's / program's search forms («عرض الرو بالتعليق العربي», «رو بالصوت العربي»…) before its own names (INCIDENTS #1393)
   eleventyConfig.addNunjucksGlobal("withCommentaryForms", (names, eventDate, programName, isLatest) =>
