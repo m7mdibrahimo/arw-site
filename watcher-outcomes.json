@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/aew-dynamite-preview-december-16-2026-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Lainey Reid، المصدر بيتكلم عن Mark Davis (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Skye Blue (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-16T13:14:30.884Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T13:14:30.884Z",
+  "checks": "d3db86ccae"
+ },
  "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -2131,10 +2139,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T08:34:45.981Z"
- },
- "https://www.ringsidenews.com/how-wwe-contracts-could-shield-company-wrongful-death-lawsuit-bronson-reed": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T08:34:05.645Z"
  }
 }
