@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jonathan-coachman-claims-wwe-rigged-john-cena-classic-fan-voting": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T18:25:42.232Z",
+  "tries": 3,
+  "lastTry": "2026-12-16T18:25:42.232Z",
+  "checks": "d926e1fbc0"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -36,6 +44,14 @@
   "retry": false,
   "at": "2026-12-16T18:25:39.472Z"
  },
+ "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans": {
+  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تكشفان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («وتتشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T18:23:53.822Z",
+  "tries": 6,
+  "lastTry": "2026-12-16T18:23:53.822Z",
+  "checks": "d926e1fbc0"
+ },
  "https://www.fightful.com/wrestling/harley-cameron-and-kris-statlander-deny-attacking-toni-storm-were-the-good-guys": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فعل مثنى («تنفيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -44,26 +60,10 @@
   "lastTry": "2026-12-16T18:20:18.496Z",
   "checks": "21084412b7"
  },
- "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans": {
-  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تكشفان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («وتتشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T18:05:49.191Z",
-  "tries": 5,
-  "lastTry": "2026-12-16T18:05:49.191Z",
-  "checks": "21084412b7"
- },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-16T17:52:43.545Z"
- },
- "https://www.ringsidenews.com/jonathan-coachman-claims-wwe-rigged-john-cena-classic-fan-voting": {
-  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
-  "retry": true,
-  "at": "2026-12-16T17:50:47.581Z",
-  "tries": 2,
-  "lastTry": "2026-12-16T17:50:47.581Z",
-  "checks": "21084412b7"
  },
  "https://www.fightful.com/wrestling/matt-jackson-reflects-on-the-young-bucks-first-ever-match-with-the-motor-city-machine-guns": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
