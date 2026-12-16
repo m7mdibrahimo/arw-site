@@ -21,8 +21,9 @@ permalink: "{{ tagPage.permalink }}"
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 {# One robots tag only: thin tags (<3 articles) and page 2+ (sitelinks, 2026-11-09) stay out of the index, the rest are indexable. #}
 {% if tagObj.count < 3 or tagPage.pageNumber > 1 %}<meta name="robots" content="noindex, follow">{% else %}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">{% endif %}
-{#- a tag with nothing but news stories leaves Google with them (INCIDENTS #1688) -#}
-{% if not newsInGoogle and tagObj.newsOnly %}<meta name="googlebot" content="noindex, follow">
+{#- a tag with nothing but news stories leaves Google with them (INCIDENTS #1688); one with shows only repeats a library section and
+    competes with the show pages, so it leaves Google too (owner 2026-12-16, INCIDENTS #1714). A story in it brings it back. -#}
+{% if not newsInGoogle and tagObj.newsOnly or tagObj.showsOnly %}<meta name="googlebot" content="noindex, follow">
 {% endif %}<link rel="icon" type="image/svg+xml" href="/favicon.svg?v=3">
 <link rel="icon" type="image/png" href="/favicon.png?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
