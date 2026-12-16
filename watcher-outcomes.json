@@ -1,23 +1,31 @@
 {
+ "https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال بقواعد لوتشا، المواجهة السادسة: نزال على بطولة Dusk Pro للوزن الثقيل — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-16T23:38:09.442Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T23:38:09.442Z",
+  "checks": "1f7fce2b8d"
+ },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T23:34:21.303Z"
+  "at": "2026-12-16T23:37:06.872Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T23:34:20.992Z"
+  "at": "2026-12-16T23:37:06.649Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T23:34:19.988Z"
+  "at": "2026-12-16T23:37:05.913Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T23:34:19.716Z"
+  "at": "2026-12-16T23:37:05.708Z"
  },
  "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -2179,10 +2187,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T20:49:33.010Z"
- },
- "https://www.ringsidenews.com/layla-got-backstage-heat-wwe-throwing-shoe-cm-punk": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T20:19:18.541Z"
  }
 }
