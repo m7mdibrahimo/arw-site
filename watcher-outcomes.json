@@ -1,10 +1,17 @@
 {
+ "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
+  "reason": "المراجعة رفضته: صيغة مثنى («كفاي/يداه/تبدآن») ممنوعة — اكتب «يدي» أو «بدأ العرق يتصبب من يدي»، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
+  "retry": true,
+  "at": "2026-12-16T00:04:58.003Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T00:04:58.003Z"
+ },
  "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-16T00:00:46.356Z",
-  "tries": 3,
-  "lastTry": "2026-12-16T00:00:46.356Z"
+  "at": "2026-12-16T00:04:38.414Z",
+  "tries": 4,
+  "lastTry": "2026-12-16T00:04:38.414Z"
  },
  "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -2099,10 +2106,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-10T23:34:33.057Z"
- },
- "https://www.wrestlinginc.com/2342884/wwe-marvel-set-co-promote-worlds-collide-event": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-10T23:07:37.478Z"
  }
 }
