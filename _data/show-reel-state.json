@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797390107390,
+    "lastAttempt": 1797391013230,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7188,15 +7188,56 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 11.12.2026 مترجم",
-    "lastAttempt": 1797390149269,
+    "lastAttempt": 1797391047817,
     "errors": {
-      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_reel": "انقطع الاتصال؛ راجع المنصة قبل إعادة المحاولة.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_reel",
       "instagram_story"
     ],
+    "reviewPlatforms": [
+      "instagram_reel"
+    ],
+    "needsReview": true,
+    "reviewNotified": false
+  },
+  "20261216044416-cmll-sabados-de-coliseo-12-12-2026": {
+    "publishedAt": 1797391073619,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال سابادوس دي كوليسيو 12.12.2026 مترجم",
+    "lastAttempt": 1797391084275,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261216044731-gcw-deck-the-halls-with-light-tubes-2026": {
+    "publishedAt": 1797391111083,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض جي سي دبليو ديك ذا هولز وذ لايت تيوبز 12.12.2026 مترجم",
+    "lastAttempt": 1797391121344,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261216045019-njpw-world-tag-league-night-16-13-12-2026": {
+    "publishedAt": 1797391149546,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة السادسة عشر) 13.12.2026 مترجم",
+    "lastAttempt": 1797391160237,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   }
