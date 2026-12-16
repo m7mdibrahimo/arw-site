@@ -723,6 +723,15 @@ function halfNames(): { re: RegExp; ar: string }[] {
     const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
     for (const [en, ar] of Object.entries(names)) {
       const e = en.trim().split(/\s+/), a = String(ar).trim().split(/\s+/);
+      // Longer names, cut at any word: «لوس بيروس del Mal» for Los Perros del Mal refused four stories (INCIDENTS #1706).
+      if (e.length > 2 && e.length === a.length && e.every(w => /^[A-Za-z][A-Za-z'.-]+$/.test(w)) && a.every(w => /^[\u0621-\u064A]{2,}$/.test(w))) {
+        const cuts = e.slice(1).map((_w, i) => i + 1);
+        const join = (w: string[]) => w.map(esc).join("\\s+");
+        const arFirst = cuts.map(k => `${join(a.slice(0, k))}\\s+${join(e.slice(k))}`).join("|");
+        const enFirst = cuts.map(k => `${join(e.slice(0, k))}\\s+${join(a.slice(k))}`).join("|");
+        HALF_NAMES.push({ re: new RegExp(`(?:(?<![\\u0621-\\u064A])([وفبل]?)(?:${arFirst})|(?<![A-Za-z])(?:${enFirst}))(?![\\p{L}])`, "giu"), ar: String(ar).trim() });
+        continue;
+      }
       if (e.length !== 2 || a.length !== 2 || !e.every(w => /^[A-Za-z][A-Za-z'.-]{2,}$/.test(w)) || !a.every(w => /^[\u0621-\u064A]{2,}$/.test(w))) continue;
       // An optional «و/ف/ب/ل» before the Arabic half: «وجادا Stone» went live (INCIDENTS #1333) — the prefix is kept.
       HALF_NAMES.push({ re: new RegExp(`(?:(?<![\\u0621-\\u064A])([وفبل]?)${esc(a[0])}\\s+${esc(e[1])}|(?<![A-Za-z])${esc(e[0])}\\s+${esc(a[1])})(?![\\p{L}])`, "giu"), ar: String(ar).trim() });

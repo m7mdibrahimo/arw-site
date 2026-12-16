@@ -4310,6 +4310,16 @@ export function titleAlreadyPublished(title: string, newsDir: string = NEWS_DIR)
   return false;
 }
 
+/**
+ * The weekly «three things we hated and loved» column has the same headline for every episode, so the NXT one of 15 December
+ * was refused for good as a duplicate (INCIDENTS #1706). When the source names its show's day, the headline takes it.
+ */
+export function datedColumnTitle(title: string, rawTitle: string, postUrl: string, newsDir: string = NEWS_DIR): string {
+  if (storyKind(rawTitle) !== "review" || !titleAlreadyPublished(title, newsDir)) return title;
+  const day = sourceShowMonthDay(`${postUrl} ${rawTitle}`, true);
+  return day ? `${title} (${day.d} ${AR_MONTHS[day.m]})` : title;
+}
+
 /** The kind of legal or death event a headline reports, or "" — the same person with the same event within a day is one story. */
 export function legalOrDeathEvent(title: string): string {
   const t = " " + (title || "").toLowerCase().replace(/[-_]/g, " ") + " ";
@@ -5135,6 +5145,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // The headline's date is put right from the source BEFORE the checks: «(15 ديسمبر 2026)», the UTC day, on the results of
   // 14 December refused the John Cena Classic report again and again, though the line that fixes it was further down (INCIDENTS #1671).
   draft.title = alignTitleDateToSource(draft.title, `${postUrl} ${rawTitle}`, draft.body);
+  if (!options.manual) draft.title = datedColumnTitle(draft.title, decodeHtmlEntities(rawTitle), postUrl);
   const sourceDay = sourceShowMonthDay(`${postUrl} ${rawTitle}`);
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })
     .filter(i => BLOCKING_QA_CODES.includes(i.code))
