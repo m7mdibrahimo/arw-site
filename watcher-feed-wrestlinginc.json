@@ -1,5 +1,15 @@
 [
   {
+    "id": 4556993201,
+    "link": "https://www.wrestlinginc.com/2347656/wwe-raw-ratings-viewership-report-december-7-2026/",
+    "date": "Wed, 16 Dec 2026 15:30:00 +0000",
+    "date_gmt": "2026-12-16T15:30:00.000Z",
+    "title": {
+      "rendered": "WWE Raw Ratings & Viewership Report: 12/7/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-ratings-viewership-report-1272026/l-intro-1797419502.jpg"
+  },
+  {
     "id": 991284038,
     "link": "https://www.wrestlinginc.com/2347569/wwe-john-cena-classic-clarifies-elements-his-idea/",
     "date": "Wed, 16 Dec 2026 15:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Backstage Report On Injury Status Of AEW's Tommaso Ciampa"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-injury-status-of-aews-tommaso-ciampa/l-intro-1797361802.jpg"
-  },
-  {
-    "id": 4918874538,
-    "link": "https://www.wrestlinginc.com/2347097/wwe-wrestlemania-43-backstage-report-not-announcing-venue/",
-    "date": "Tue, 15 Dec 2026 19:22:19 +0000",
-    "date_gmt": "2026-12-15T19:22:19.000Z",
-    "title": {
-      "rendered": "Backstage Report On WWE Not Announcing WrestleMania 43 Venue"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-wwe-not-announcing-wrestlemania-43-venue/l-intro-1797363916.jpg"
   }
 ]
