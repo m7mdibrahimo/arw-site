@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/gretta-addresses-possibility-signing-wwe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T19:35:30.576Z"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -29,9 +34,17 @@
  "https://www.ringsidenews.com/backstage-update-several-tna-contracts-amid-wwe-interest-possible-exits": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-16T19:30:28.437Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T19:30:28.437Z",
+  "at": "2026-12-16T19:34:04.224Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T19:34:04.224Z",
+  "checks": "24dc240a18"
+ },
+ "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans": {
+  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تكشفان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («تسافران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T19:33:57.705Z",
+  "tries": 8,
+  "lastTry": "2026-12-16T19:33:57.705Z",
   "checks": "24dc240a18"
  },
  "https://www.ringsidenews.com/footage-shows-wwe-fan-arrested-john-cena-classic": {
@@ -49,14 +62,6 @@
   "tries": 4,
   "lastTry": "2026-12-16T18:37:30.116Z",
   "checks": "d926e1fbc0"
- },
- "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans": {
-  "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («تكشفان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («تسافران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T19:27:31.478Z",
-  "tries": 7,
-  "lastTry": "2026-12-16T19:27:31.478Z",
-  "checks": "24dc240a18"
  },
  "https://www.fightful.com/wrestling/shayna-baszler-i-kind-of-want-to-do-an-ultimate-x-match-again-i-just-want-it-to-be-for-a-reason": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2173,10 +2178,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-11T16:59:11.490Z"
- },
- "https://www.wrestlinginc.com/2343479/aew-bandido-provids-graphic-update-c2-injury": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T16:47:56.801Z"
  }
 }
