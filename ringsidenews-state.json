@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802273413,
     802273420,
     802273426,
     802273431,
@@ -999,11 +998,24 @@
     802283808,
     802283866,
     802283852,
-    802283874
+    802283874,
+    802283799
   ],
-  "lastChecked": "2026-12-16T16:16:39.310Z",
+  "lastChecked": "2026-12-16T16:37:41.958Z",
   "feedFailures": 0,
   "waiting": [
+    {
+      "title": "Harley Cameron and Kris Statlander Reveal How They Deal With Creepy Wrestling Fans",
+      "link": "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans/",
+      "guid": "https://www.ringsidenews.com/?p=2283880",
+      "pubDate": "Wed, 16 Dec 2026 16:33:37 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/harley-cameron-and-kris-statlander-reveal-how-they-deal-with-creepy-wrestling-fans-01.jpg?x24493",
+      "categories": [
+        "AEW News",
+        "Harley Cameron",
+        "Kris Statlander"
+      ]
+    },
     {
       "title": "MJF Explains Why He Doesn’t Want AEW Running Against WrestleMania Every Year",
       "link": "https://www.ringsidenews.com/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year/",
@@ -1014,16 +1026,6 @@
         "AEW News",
         "MJF",
         "WWE WrestleMania"
-      ]
-    },
-    {
-      "title": "AEW Dynamite Preview for December 16, 2026: Confirmed Matches, Start Time and How to Watch",
-      "link": "https://www.ringsidenews.com/aew-dynamite-preview-december-16-2026-confirmed-matches-start-time-how-watch/",
-      "guid": "https://www.ringsidenews.com/?p=2283799",
-      "pubDate": "Wed, 16 Dec 2026 13:04:36 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aew-dynamite-preview-for-december-16-2026-confirmed-matches-start-time-and-how-to-watch-46.jpg?x24493",
-      "categories": [
-        "AEW News"
       ]
     }
   ]
