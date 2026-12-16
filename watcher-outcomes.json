@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/footage-shows-wwe-fan-arrested-john-cena-classic": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يجمعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T19:00:12.186Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T19:00:12.186Z",
+  "checks": "d926e1fbc0"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -35,14 +43,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-16T18:58:10.326Z"
- },
- "https://www.ringsidenews.com/footage-shows-wwe-fan-arrested-john-cena-classic": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يجمعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T18:57:04.072Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T18:57:04.072Z",
-  "checks": "d926e1fbc0"
  },
  "https://www.ringsidenews.com/harley-hudson-re-signs-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
