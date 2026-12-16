@@ -1,8 +1,5 @@
 {
   "processedIds": [
-    802273505,
-    802273512,
-    802273522,
     802273521,
     802273520,
     802273532,
@@ -999,35 +996,12 @@
     802283930,
     802283943,
     802283948,
-    802283916
+    802283916,
+    802283880,
+    802283917,
+    802283961
   ],
-  "lastChecked": "2026-12-16T21:38:47.839Z",
+  "lastChecked": "2026-12-16T21:51:40.083Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Footage Shows WWE Fan Being Arrested at John Cena Classic",
-      "link": "https://www.ringsidenews.com/footage-shows-wwe-fan-arrested-john-cena-classic/",
-      "guid": "https://www.ringsidenews.com/?p=2283917",
-      "pubDate": "Wed, 16 Dec 2026 18:50:36 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/footage-shows-wwe-fan-being-arrested-at-john-cena-classic-48.jpg?x17468",
-      "categories": [
-        "WWE News",
-        "WWE Videos",
-        "John Cena",
-        "WWE Featured"
-      ]
-    },
-    {
-      "title": "Harley Cameron and Kris Statlander Reveal How They Deal With Creepy Wrestling Fans",
-      "link": "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans/",
-      "guid": "https://www.ringsidenews.com/?p=2283880",
-      "pubDate": "Wed, 16 Dec 2026 16:33:37 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/harley-cameron-and-kris-statlander-reveal-how-they-deal-with-creepy-wrestling-fans-01.jpg?x17468",
-      "categories": [
-        "AEW News",
-        "Harley Cameron",
-        "Kris Statlander"
-      ]
-    }
-  ]
+  "waiting": []
 }

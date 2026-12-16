@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/stephanie-mcmahon-explains-why-she-uses-ai-read-nasty-comments-her": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T21:51:40.081Z"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -13,6 +18,14 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-16T21:50:52.871Z"
+ },
+ "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T21:50:21.984Z",
+  "tries": 10,
+  "lastTry": "2026-12-16T20:54:37.442Z",
+  "checks": "84c4b75320"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -53,14 +66,6 @@
   "at": "2026-12-16T20:55:12.099Z",
   "tries": 6,
   "lastTry": "2026-12-16T20:55:12.099Z",
-  "checks": "84c4b75320"
- },
- "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans": {
-  "reason": "المراجعة رفضته: فعل مثنى («تتعاملان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T20:54:37.442Z",
-  "tries": 10,
-  "lastTry": "2026-12-16T20:54:37.442Z",
   "checks": "84c4b75320"
  },
  "https://www.ringsidenews.com/d-von-dudley-blames-cancel-culture-changing-how-wrestlers-trained": {
@@ -2179,10 +2184,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T18:56:15.049Z"
- },
- "https://www.ringsidenews.com/hulk-hogans-widow-charged-underage-drinking-party-tied-sexual-assault-lawsuit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T18:40:57.073Z"
  }
 }
