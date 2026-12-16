@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -5087,6 +5087,13 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     const src = `${rawTitle}\n${plainText}`;
     if (want.length) draft = { title: fixSwappedSurnames(draft.title, want, src), body: fixSwappedSurnames(draft.body, want, src), tags: canonicalTags(draft.tags.map(t => fixSwappedSurnames(t, want, src))) };
   }
+  // «جوش بيجاك» = Josh Bishop + Dijak melted into one name, and "CCO" written as COO (INCIDENTS #1693).
+  {
+    const src = `${rawTitle}\n${plainText}`;
+    const people = Object.entries(WRESTLER_NAMES_MAP).filter(([en]) => en.includes(" ") && src.includes(en)).map(([, ar]) => ar);
+    const fix = (t: string) => ccoNotOperations(fixBlendedSurnames(t, people), src);
+    draft = { title: fix(draft.title), body: fix(draft.body), tags: canonicalTags(draft.tags.map(fix)) };
+  }
   // «Alexis» written «أليكس»: a full first name in the source keeps its full spelling (INCIDENTS #1235).
   {
     const src = `${rawTitle}\n${plainText}`;
@@ -5197,6 +5204,19 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     const ahead = behindWrittenAsAhead(draft.body, plainText);
     if (ahead) {
       blocking.push({ code: "behind_written_as_ahead", severity: "error", field: "body", message: `المصدر بيقول إنه لسه متأخر عن زميله (not as far along) والخبر كتب العكس — اكتب «لم يصل بعد إلى المرحلة التي وصل إليها فلان»: ${ahead}`, excerpt: ahead });
+      lastPostRetryable = true;
+    }
+  }
+  // Who hit whom turned round, and an older statement told as the end of this interview (INCIDENTS #1693).
+  {
+    const given = shotsTakenWrittenAsGiven(draft.body, plainText, WRESTLER_NAMES_MAP);
+    if (given) {
+      blocking.push({ code: "shots_taken_as_given", severity: "error", field: "body", message: `المصدر بيقول إنه اتضرب (takes shots from) والخبر كتب إنه هو اللي ضرب — اكتب «تلقى فلان ضربات من فلان»: ${given}`, excerpt: given });
+      lastPostRetryable = true;
+    }
+    const closing = earlierStatementAsClosing(draft.body, plainText);
+    if (closing) {
+      blocking.push({ code: "earlier_statement_as_closing", severity: "error", field: "body", message: `المصدر بيقول had previously (كلام قديم) والخبر كتبه ختام للمقابلة — اكتب «وكان فلان قد قال في وقت سابق»: ${closing}`, excerpt: closing });
       lastPostRetryable = true;
     }
   }

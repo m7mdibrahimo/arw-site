@@ -475,6 +475,51 @@ export function behindWrittenAsAhead(body: string, source: string): string {
   return /(?<![ء-ي])مرحلة(?:\s+[ء-ي]+){0,2}\s+(?:تسبق|تتقدم|متقدمة)(?![ء-ي])[^\n.،]{0,40}/.exec(body)?.[0] || "";
 }
 
+/** «جوش بيجاك» for Josh Bishop in a report that also names Donovan Dijak «ديجاك» (MLW Fusion title, INCIDENTS #1693): the
+ *  surname is two surnames of the source melted into one. `names` are the Arabic names of the source's people. Only a word
+ *  that starts like the right surname and ends (3+ letters) like another person's surname is changed. */
+export function fixBlendedSurnames(text: string, names: string[]): string {
+  const people = names.map((n) => String(n || "").split(" ")).filter((w) => w.length === 2 && w.every((x) => /^[ء-ي]{2,}$/.test(x)));
+  const known = new Set(people.map((w) => w.join(" ")));
+  let out = String(text || "");
+  for (const [first, last] of people) {
+    out = out.replace(new RegExp(`(?<![ء-ي])([وبلفك]?)${first} ([ء-ي]{4,})(?![ء-ي])`, "g"), (all, pre: string, w: string) => {
+      if (known.has(`${first} ${w}`) || w[0] !== last[0]) return all;
+      const melted = people.some(([, other]) => other !== last && other !== w && other.length >= 4 && w.endsWith(other.slice(-Math.max(3, other.length - 1))));
+      return melted ? `${pre}${first} ${last}` : all;
+    });
+  }
+  return out;
+}
+
+/** Triple H is "WWE CCO" (content), written «المدير التنفيذي للعمليات» (COO, INCIDENTS #1693). */
+export function ccoNotOperations(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\bCCO\b|\bChief Content Officer\b/i.test(src) || /\bCOO\b|\bChief Operati(?:ng|ons) Officer\b/i.test(src)) return text;
+  return text.replace(/(?<![ء-ي])(?:المدير التنفيذي للعمليات|مدير العمليات(?: التنفيذي)?|(?:ال)?رئيس (?:ال)?تنفيذي للعمليات)(?![ء-ي])/g, "المسؤول الإبداعي الأول");
+}
+
+/** "Brick Savage takes kendo shots from Everett" written «وجه بريك سافاج ضربات … لإيفريت» (INCIDENTS #1693): the one who
+ *  was hit reads as the one who hit. Returns the Arabic phrase, or "". */
+export function shotsTakenWrittenAsGiven(body: string, source: string, glossary: Record<string, string>): string {
+  for (const m of String(source || "").matchAll(/([A-Z][\w'’.-]+(?: [A-Z][\w'’.-]+){0,2}) (?:takes|took|eats|ate) (?:[\w-]+ ){0,4}(?:shots?|strikes?|punches|kicks|blows) from /g)) {
+    const words = m[1].split(" ");
+    const ar = words.map((_w, i) => glossary[words.slice(i).join(" ")]).find(Boolean);
+    const hit = ar && new RegExp(`(?<![ء-ي])[وف]?(?:وجه|وجهت|سدد|سددت)\\s+${ar}\\s+[^\\n.،]{0,40}?(?:ضرب|لكم|ركل)[^\\n.،]{0,50}`).exec(String(body || ""));
+    if (hit) return hit[0];
+  }
+  return "";
+}
+
+/** "had previously urged people to…" at the end of a source written «وختم حديثه بالتأكيد…» (Triple H story, INCIDENTS
+ *  #1693): an older statement reads as the end of this interview. */
+export function earlierStatementAsClosing(body: string, source: string): string {
+  const src = String(source || "");
+  if (!/\bhad (?:previously|earlier) (?:urged|said|stated|asked|told|called|claimed|advised|encouraged)\b/i.test(src)) return "";
+  if (/\b(?:conclud|clos(?:ed|ing)|end(?:ed|ing) (?:by|with|his|her)|finished (?:by|with|his|her)|wrapped up|lastly|finally)/i.test(src)) return "";
+  return /(?<![ء-ي])[وف]?(?:ختم|ختمت|اختتم|اختتمت)\s+(?:حديث|كلام|تصريحات)[ء-ي]*[^\n.]{0,60}/.exec(String(body || ""))?.[0] || "";
+}
+
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
   let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))));

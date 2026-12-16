@@ -14286,6 +14286,7 @@
  {"wrong":"الذي دعموني","right":"الذي دعمني","note":"«فريق العمل الذي دعمني» (خبر كيفين باوكوسي، INCIDENTS #1685)"},
  {"wrong":"واجه (?<n>[ء-ي ]{3,25}?) ميكروفونيا","right":"واجه $<n> بالكلام على الميكروفون","regex":true,"note":"toe-to-toe on the microphone (خبر كيفن أوينز وجون سينا، INCIDENTS #1687)"},
  {"wrong":"تصاميم (?:الترويج الدعائية|الغرافيك)","right":"الصور الدعائية","regex":true,"note":"promotional graphic = صورة دعائية (خبر كيفن أوينز، INCIDENTS #1687)"},
- {"wrong":"إصابات بالخطيرة","right":"إصابات خطيرة","note":"خبر تيفاني ستراتون (INCIDENTS #1687)"}
+ {"wrong":"إصابات بالخطيرة","right":"إصابات خطيرة","note":"خبر تيفاني ستراتون (INCIDENTS #1687)"},
+ {"wrong":"(?<p>[وفي]?)نفذ عليه حركة سلام","right":"$<p>طرحه أرضا","regex":true,"note":"slamming him = طرحه أرضا (MLW Fusion، INCIDENTS #1693)"}
  ]
 }
