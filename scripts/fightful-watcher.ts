@@ -5187,7 +5187,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     // «weekend event» written «حدث أسبوعي», and «niece» guessed as «ابنة أخيها» (INCIDENTS #1721).
     draft = { ...draft, title: fixGuessedNiece(fixWeekendAsWeekly(draft.title, src), src), body: fixGuessedNiece(fixWeekendAsWeekly(draft.body, src), src) };
     // a second «قالت فلانة» with nothing after it, at the end of a paragraph (INCIDENTS #1723).
-    draft = { ...draft, body: dropDanglingSpeaker(draft.body) };
+    // before the blocking check: «فلانة وفلانة تكشفان» is a plural, not a refusal (INCIDENTS #1724)
+    draft = { ...draft, title: fixTwoNamesSingularVerb(draft.title, draft.body), body: dropDanglingSpeaker(draft.body) };
     // «Elijah» written «إيليا» instead of the glossary's «إلياس» (INCIDENTS #1274).
     draft = { ...draft, title: fixElijahAsIlya(draft.title, src), body: fixElijahAsIlya(draft.body, src), tags: draft.tags.map(t => fixElijahAsIlya(t, src)) };
     // «backstage at Natural Born Killers» (an event) written «في كواليس فيلم Natural Born Killers» (INCIDENTS #1267).

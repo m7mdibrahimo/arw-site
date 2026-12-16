@@ -177,9 +177,14 @@ const PEOPLE_PAST_DUALS = "اعتزل|اجتمع|التق|فاز|خسر|شارك
 // Verbs only people do, «مات وجيف هاردي سيبقيان مع TNA» / «سيستمران»: refused one story again and again (INCIDENTS #1713).
 const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف";
 const PEOPLE_DUAL_VERBS_WEAK = "بق|سع|لتق|كتف";
+// Feminine duals of verbs only people do; «تكشفان/تؤكدان» can have things as their subject and stay with the check.
+const WOMEN_DUAL_VERBS = "سافر|نسق|تحدث|تقاسم|تدرب|تصارع|تنافس|تعاون|ضحك|مزح|صارع";
 export function fixPeopleDuals(text: string): string {
   if (!text) return text;
   return text
+    // «وبينما غادر النجمان حاملين اللقب», «تحدثت النجمتان عن… حيث تسافران معا» (INCIDENTS #1724). A dual word right after it is left to the check.
+    .replace(new RegExp(`(?<![${AR}])([وفبك]?ال)نجم(تان|ان)(?![${AR}])(?!\\s+[${AR}]+ان(?![${AR}]))`, "g"), (_m, pre: string, end: string) => `${pre}${end === "ان" ? "نجوم" : "نجمات"}`)
+    .replace(new RegExp(`(?<![${AR}])([وف]?س?)ت(${WOMEN_DUAL_VERBS})[اآ]ن(?![${AR}])`, "g"), "$1ي$2ن")
     .replace(new RegExp(`(?<![${AR}])([وف]?)اعتزلا(?![${AR}])`, "g"), "$1اعتزلوا")
     .replace(new RegExp(`(?<![${AR}])((?:[وف]?ال|[وف])?(?:نجوم|مصارعون|مصارعين|أبطال|أساطير)\\s+(?:قد\\s+)?)(${PEOPLE_PAST_DUALS})(?:ي)?ا(?![${AR}])`, "g"), "$1$2وا")
     .replace(new RegExp(`(?<![${AR}])([وف]?س?)ي(${PEOPLE_DUAL_VERBS})ان(?![${AR}])`, "g"), "$1ي$2ون")
@@ -202,6 +207,10 @@ export function fixPlainDuals(text: string): string {
     .replace(/(?:(?<=(?:نزال|نزالا|نزالات|مواجهة|مباراة)\s)(?:من\s+|على\s+|بنظام\s+)?|بنظام\s+)(?:جولتين|سقطتين)\s+من\s+(?:أصل\s+)?(?:ثلاثة?|3)(?:\s+(?:جولات|سقطات))?(?![\u0621-\u064A])/g, "بنظام 2 من 3 سقطات")
     .replace(/(?<![\u0621-\u064A])([وفبل])?منصتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}منصة ${a} ومنصة ${b}`)
     .replace(new RegExp(`(?<![${AR}])(و)?(?:في|خلال|عبر|طوال|طيلة|لمدة|على مدار|على مدى|على امتداد)\\s+ليلتين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}على مدار أكثر من ليلة`)
+    // «تسجيل علامتين تجاريتين جديدتين», «إضافة مواجهتين على الألقاب» refused their stories in every try (INCIDENTS #1724)
+    .replace(new RegExp(`(?<![${AR}])([وفبل])?علامتين\\s+تجاريتين(\\s+جديدتين)?${noDualAfter}`, "g"), (_m, pre = "", fresh = "") => `${pre}علامات تجارية${fresh ? " جديدة" : ""}`)
+    .replace(new RegExp(`(?<![${AR}])([وفبل])?مواجهتين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}أكثر من مواجهة`)
+    .replace(new RegExp(`(?<![${AR}])([وفبك]?ال|[وف]?لل)عرضين${noDualAfter}`, "g"), "$1عروض")
     .replace(new RegExp(`(?<=(?<![${AR}])تطأ\\s)قدما(ه|ها)(?![${AR}])`, "g"), "قدم$1")
     .replace(new RegExp(`(?<![${AR}])(في|خلال|على مدار|بعد|قبل|ضمن)\\s+عرضين${noDualAfter}`, "g"), "$1 اثنين من العروض")
     .replace(new RegExp(`(?<![${AR}])([وفبل])?نزالين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}اثنين من النزالات`)
@@ -1365,7 +1374,7 @@ function dualSkip(): Set<string> {
   return DUAL_SKIP;
 }
 export function presentDualVerb(text: string): string | null {
-  const re = /(?<![ء-ي])[وفل]?س?(?:ي|ت(?![اويرث]))[ء-ي]{3,6}ان(?:ه|ها|هم|ني|نا)?(?![ء-ي])/g;
+  const re = /(?<![ء-ي])[وفل]?س?(?:ي|ت(?![اويرث]))[ء-ي]{3,6}[اآ]ن(?:ه|ها|هم|ني|نا)?(?![ء-ي])/g;
   const skip = dualSkip();
   for (const m of String(text || "").matchAll(re)) {
     const w = m[0];
@@ -3901,7 +3910,16 @@ export function dropDanglingSpeaker(body: string): string {
 
 // «هارلي كاميرون وكريس ستاتلاندر تنفي» (INCIDENTS #1723, the rule is #682): two people open the title, the verb after them is
 // plural. Only when both are glossary names; hollow verbs («تعود/يريد») change their stem and are left alone.
+// The dual after them («تكشفان», «تنفيان») refused two stories 7–8 times and takes the same plural (INCIDENTS #1724).
 export function fixTwoNamesSingularVerb(title: string, body: string): string {
+  const d = String(title || "").match(/^((?:[ء-ي]+ ){1,4}?)و((?:[ء-ي]+ ){1,4}?)([يت])([ء-ي]{2,6})ان(?= )/);
+  if (d) {
+    noWawRe();
+    if (ALL_AR_NAMES.includes(d[1].trim()) && ALL_AR_NAMES.includes(d[2].trim()) && !/[اوي][ء-ي]$/.test(d[4])) {
+      const people = d[3] === "ت" ? `ي${d[4]}ن` : `ي${d[4].replace(/ي$/, "")}ون`;
+      return title.replace(d[0], `${d[1]}و${d[2]}${people}`);
+    }
+  }
   const m = String(title || "").match(/^((?:[ء-ي]+ ){1,4}?)و((?:[ء-ي]+ ){1,4}?)([يت][ء-ي]{2,6})(?= )/);
   if (!m) return title;
   noWawRe();
