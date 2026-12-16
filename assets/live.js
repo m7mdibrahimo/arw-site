@@ -105,14 +105,21 @@
     if (!s) return null;
     if (s.vod) return { u: s.vod, t: s.t, img: s.img };
     if (!recent || !s.p || !s.d) return null;
-    var keys = ALIAS[s.p] || [s.p.replace(/-/g, '')], day = Date.parse(s.d + 'T12:00:00Z');
+    var keys = ALIAS[s.p] || [s.p.replace(/-/g, '')], day = Date.parse(s.d + 'T12:00:00Z'), best = null, top = 0, en = plainEn(s.en);
     for (var i = 0; i < recent.length; i++) {
       var r = recent[i], name = String(r.p || r.t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
       if (!r.d || Math.abs(Date.parse(r.d + 'T12:00:00Z') - day) > 36 * 3600000) continue;
-      for (var j = 0; j < keys.length; j++) if (name.indexOf(keys[j]) > -1) return r;
+      for (var j = 0; j < keys.length; j++) if (name.indexOf(keys[j]) > -1) {
+        // two shows of a program the same day, each also with Arabic commentary: the one with the broadcast's own name first,
+        // then the translated one, then the day's own — the first in the list sent Raw's visitors to another show (#1695)
+        var sc = 1 + (en && plainEn(r.e) === en ? 8 : 0) + (/تعليق/.test((r.t || '') + (r.p || '')) ? 0 : 4) + (r.d === s.d ? 2 : 0);
+        if (sc > top) { top = sc; best = r; }
+      }
     }
-    return null;
+    return best;
   }
+  // an English show name without its date, year and night (lib/live-full.cjs plain)
+  function plainEn(x) { return String(x || '').toLowerCase().replace(/\(.*?\)|\d{1,2}[.\/-]\d{1,2}[.\/-]\d{2,4}|\b20\d\d\b|\bnight \d+\b|\b(?:live|adfree|ad-free)\b/g, ' ').replace(/[^a-z0-9]/g, ''); }
 
   // ── cards (the section, and «عروض أخرى» under a show) ──
   // the show's name as the owner wants it written (2026-11-25): «عرض داينامايت», and its English name beside it for
