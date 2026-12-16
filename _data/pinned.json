@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/wwe-nxt-15-12-2026/",
+    "title": "عرض ان اكس تي 15.12.2026 مترجم",
+    "subtitle": "WWE NXT 15.12.2026",
+    "image": "/content/images/opppb570jj8rv4q8.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ان اكس تي مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-raw-john-cena-classic-2026/",
     "title": "عرض الرو بطولة جون سينا كلاسيك 14.12.2026 مترجم",
     "subtitle": "WWE RAW John Cena Classic (2026)",
@@ -88,17 +99,6 @@
     "description": "عرض ان اكس تي تي ال سي مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
-    "url": "/shows/ufc-335-oliveira-vs-lopes/",
-    "title": "عرض يو اف سي 335 مترجم",
-    "subtitle": "UFC 335: Oliveira vs. Lopes",
-    "image": "/content/images/0yep253v48ffdnbt.jpg?w=800",
-    "federation": "MMA",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض يو اف سي 335 مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
     "url": "/shows/lucha-libre-aaa-12-12-2026/",
     "title": "عرض ايه ايه ايه 12.12.2026 مترجم",
     "subtitle": "Lucha Libre AAA 12.12.2026",
@@ -108,17 +108,6 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/tyson-fury-vs-anthony-joshua-2026/",
-    "title": "عرض تايسون فيوري ضد أنتوني جوشوا 11.12.2026 مترجم",
-    "subtitle": "Tyson Fury vs. Anthony Joshua (2026)",
-    "image": "/content/images/ityo82u7ddssq4uj.jpg?w=800",
-    "federation": "MMA",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض تايسون فيوري ضد أنتوني جوشوا مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
     "url": "/shows/wwe-smackdown-11-12-2026/",
@@ -141,17 +130,6 @@
     "kindLabel": "عرض",
     "badge": "حصري بتعليق عربي",
     "description": "عرض سماك داون (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/njpw-world-tag-league-night-15-11-12-2026/",
-    "title": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الخامسة عشر) 11.12.2026 مترجم",
-    "subtitle": "NJPW World Tag League Night 15 11.12.2026",
-    "image": "/content/images/d51sy4rdni9o7c90.jpg?w=800",
-    "federation": "NJPW",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ان جيه بي دبليو وورلد تاج ليج (الليلة الخامسة عشر) مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
     "url": "/shows/tna-impact-10-12-2026/",
@@ -185,16 +163,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-nxt-08-12-2026/",
-    "title": "عرض ان اكس تي 08.12.2026 مترجم",
-    "subtitle": "WWE NXT 08.12.2026",
-    "image": "/content/images/q2rojncmw0pczyyt.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ان اكس تي مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
