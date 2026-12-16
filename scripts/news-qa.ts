@@ -3821,6 +3821,16 @@ export function fixUnsourcedSurgerySuccess(text: string, source: string): string
   return String(text || "").replace(/((?:عملية\s+جراحية|عملية|جراحة)(?:\s+(?:في|على)\s+\S+)?)\s+ناجحة(?![ء-ي])/g, "$1");
 }
 
+// «ولم يصدر أي تعليق رسمي من WWE أو شركة ديزني» closed a story whose source never spoke of a statement (Disney security,
+// INCIDENTS #1711): nobody checked, so the site can't say it. A sentence that is only that claim goes when the source has
+// no word about a statement, a reply or silence. A sentence that carries anything else («بينما…»، «كما…») stays.
+export function dropUnsourcedNoComment(body: string, source: string): string {
+  if (/\b(?:statements?|respon(?:d|ds|ded|se|ses)|repl(?:y|ied)|publicly|official(?:ly)?|confirm(?:ed|ation)?|announce(?:d|ment)?|address(?:ed)?|comment(?:ed|ing)?\s+(?:on|about|publicly)|no\s+(?:word|comment|update)|silen(?:t|ce)|declined|reached\s+out|yet\s+to|(?:has|have)(?:n['’]t|\s+not)\s+(?:said|spoken|commented|issued|released))\b/i.test(source)) return String(body || "");
+  return String(body || "")
+    .replace(/(^|[.!؟\n])([ \t]*)(?:و?(?:حتى\s+(?:الآن|اللحظة)|إلى\s+الآن)،?\s+)?و?لم\s+[يت]صدر\s+(?:حتى\s+الآن\s+)?(?:أي\s+)?(?:تعليق|بيان|رد|توضيح)(?![ء-ي])(?:(?!\s(?:بينما|كما|لكن|ولكن|فيما|حيث|مما|إلا)(?![ء-ي]))[^.!؟\n]){0,160}\.(?=\s|$)/g, "$1")
+    .replace(/\n{3,}/g, "\n\n").trimEnd();
+}
+
 // «Elijah» (Elias's musical persona in TNA) came out «إيليا» again and again (INCIDENTS #1268, #1274) — the glossary
 // and the site say «إلياس». When the source names Elijah (not Elijah Holyfield/Dragon) and no Ilja, a lone «إيليا»
 // is him. «إيليا دراغونوف»/«إيليا هوليفيلد»/«إيليا سميث» are other people and stay.
