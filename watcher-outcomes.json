@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-16T23:51:49.624Z"
+ },
  "https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال قواعد لوتشا، المواجهة السادسة: نزال على بطولة Dusk Pro للوزن الثقيل — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
@@ -26,11 +31,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-16T23:49:20.241Z"
- },
- "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-16T23:32:00.566Z"
  },
  "https://www.ringsidenews.com/stephanie-mcmahon-reacts-triple-h-growing-his-hair-back-years-shaving-it": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
