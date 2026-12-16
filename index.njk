@@ -284,6 +284,11 @@ section.content{ padding:40px 24px 70px; }
 .fed-card .info{ padding:16px 18px; text-align:center; }
 .fed-card p{ color:var(--muted); font-size:13px; }
 /* Show Cards Animations */
+.home-progs{ display:grid; grid-template-columns:repeat(8,1fr); gap:10px; margin:0 0 26px; }
+.home-progs a{ font-family:'Cairo',sans-serif; font-weight:800; font-size:14.5px; text-align:center; white-space:nowrap; color:var(--ink); background:var(--card); border:1px solid var(--line); border-radius:12px; padding:10px 4px; text-decoration:none; transition:color .2s ease, border-color .2s ease; }
+.home-progs a:hover, .home-progs a:focus-visible{ color:var(--teal); border-color:var(--teal); }
+@media (max-width:1150px){ .home-progs{ grid-template-columns:repeat(4,1fr); } }
+@media (max-width:700px){ .home-progs{ grid-template-columns:repeat(2,1fr); gap:8px; margin-bottom:20px; } .home-progs a{ font-size:14px; padding:10px 8px; } }
 .show-card{ background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden; transition:transform 0.35s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.35s ease, border-color 0.3s ease; display:block; text-decoration:none; color:var(--ink); }
 .show-card:hover{ transform:translateY(-8px) scale(1.015); box-shadow:0 20px 36px -16px rgba(14,149,148,.28); border-color:var(--teal); }
 .show-thumb{ height:160px; background-size:cover; background-position:center; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; transition:transform 0.6s cubic-bezier(0.25,1,0.5,1); }
@@ -1648,6 +1653,14 @@ html.arw-dark .fresh-tag{ background:rgba(74,222,128,.14); color:#86efac; box-sh
 <div class="section-head reveal">
 <div class="head-text"><h2 style="color:var(--gold);"><span class="dot" style="background:var(--gold)"></span>عروض المصارعة</h2><p>العروض الكاملة مترجمة بالعربية</p></div>
 </div>
+{#- the main programs' own pages, one press from the home page (owner's pick of two pictures, 2026-12-16): here, never in the footer (INCIDENTS #601). A program without a page is left out. -#}
+<nav class="home-progs" aria-label="عروض البرامج">
+{%- for prog in [["wwe-raw", "الرو"], ["wwe-smackdown", "سماك داون"], ["wwe-nxt", "ان اكس تي"], ["aew-dynamite", "داينامايت"], ["aew-collision", "كوليجن"], ["tna-impact", "امباكت"], ["roh-on-honorclub", "ار او اتش"], ["ufc", "يو اف سي"]] %}
+{%- for p in collections.library %}{% if p.slug == prog[0] %}
+<a href="/library/{{ p.slug }}/">عروض {{ prog[1] }}</a>
+{%- endif %}{% endfor %}
+{%- endfor %}
+</nav>
 <div class="grid-12">
 {% set showCount = 0 %}
 {% for item in collections.shows | homeFirst(8) %}
