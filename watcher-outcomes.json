@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jonathan-coachman-claims-wwe-rigged-john-cena-classic-fan-voting": {
+  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-16T17:30:32.627Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T17:30:32.627Z",
+  "checks": "07ad29a4e9"
+ },
  "https://www.fightful.com/wrestling/harley-cameron-and-kris-statlander-deny-attacking-toni-storm-were-the-good-guys": {
   "reason": "المراجعة رفضته: فعل مثنى («تنفيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -2164,10 +2172,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-11T14:49:57.381Z"
- },
- "https://www.fightful.com/wrestling/idea-discussed-internally-at-wwe-to-move-up-announcement-for-summerslam-2027-details": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T14:49:57.206Z"
  }
 }
