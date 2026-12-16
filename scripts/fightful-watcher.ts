@@ -70,8 +70,16 @@ interface WatcherState {
  * الأخبار» (the owner asked for a reason next to every «اتخطى»). Bookkeeping only: keyed by the
  * source link, newest 400 kept. `retry` = the bot will try it again on its own.
  */
-/** `tries`/`lastTry`: how many times Gemini was used on it without a story going out, and when last. */
-export interface OutcomeNote { reason: string; retry: boolean; at: string; tries?: number; lastTry?: string }
+/** `tries`/`lastTry`: how many times Gemini was used on it without a story going out, and when last; `checks`: which checks judged that try. */
+export interface OutcomeNote { reason: string; retry: boolean; at: string; tries?: number; lastTry?: string; checks?: string }
+let checksHash: string | undefined;
+/** Changes whenever a check or an automatic repair in news-qa.ts does. */
+export function checksVersion(): string {
+  if (checksHash === undefined) {
+    try { checksHash = crypto.createHash("sha1").update(fs.readFileSync(path.join(process.cwd(), "scripts", "news-qa.ts"))).digest("hex").slice(0, 10); } catch { checksHash = ""; }
+  }
+  return checksHash;
+}
 const OUTCOMES_FILE = path.join(process.cwd(), "watcher-outcomes.json");
 export function noteOutcome(link: string, reason: string, retry = false, spent = false): void {
   if (!link) return;
@@ -82,7 +90,8 @@ export function noteOutcome(link: string, reason: string, retry = false, spent =
     const now = new Date().toISOString();
     const tries = (before?.tries || 0) + (spent ? 1 : 0);
     const lastTry = spent ? now : before?.lastTry;
-    all[key] = { reason, retry, at: now, ...(tries ? { tries, lastTry } : {}) };
+    const checks = spent ? checksVersion() : before?.checks;
+    all[key] = { reason, retry, at: now, ...(tries ? { tries, lastTry } : {}), ...(tries && checks ? { checks } : {}) };
     const kept = Object.entries(all).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at))).slice(0, 400);
     fs.writeFileSync(OUTCOMES_FILE, JSON.stringify(Object.fromEntries(kept), null, 1) + "\n", "utf-8");
   } catch { /* informational only */ }
@@ -93,14 +102,17 @@ export function noteOutcome(link: string, reason: string, retry = false, spent =
  * try. Every run used to write the same stuck stories again from zero, every 3 minutes for 24 hours: the day's quota of
  * the four keys was gone by midnight UTC and no news at all went up until it reset at 08:00 (INCIDENTS #1663). A new
  * quota day (midnight in Los Angeles) opens every story again; a results report is live, so it never waits over 20 min.
+ * A story refused by checks that were repaired since waits 45 minutes at most: two title-match stories sat for hours on
+ * refusals the bot could already fix by itself (INCIDENTS #1707). The next refusal records the new checks: full wait again.
  */
 const RETRY_WAIT_MINUTES = [10, 20, 45, 90, 180, 360];
 const quotaDay = (ms: number) => new Date(ms).toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
-export function retryWaitMinutes(note: OutcomeNote | undefined, isResults = false, now = Date.now()): number {
+export function retryWaitMinutes(note: OutcomeNote | undefined, isResults = false, now = Date.now(), checks = ""): number {
   const last = Date.parse(note?.lastTry || "");
   if (!note?.tries || Number.isNaN(last) || quotaDay(last) !== quotaDay(now)) return 0;
   const step = RETRY_WAIT_MINUTES[Math.min(note.tries, RETRY_WAIT_MINUTES.length) - 1];
-  const wait = isResults ? Math.min(step, 20) : step;
+  const repaired = !!checks && note.reason.startsWith(REFUSED) && note.checks !== checks;
+  const wait = Math.min(step, isResults ? 20 : repaired ? 45 : step);
   return Math.max(0, Math.ceil(wait - (now - last) / 60000));
 }
 function outcomeOf(link: string): OutcomeNote | undefined {
@@ -4790,7 +4802,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   const waiting = guardDuplicates ? loadDraft<RewrittenArticle>(postUrl, draftSource) : null;
   // …unless a check just refused its wording: the next run only asks the copy editor to repair it (INCIDENTS #1671)
   const repairNow = waiting?.refused && outcomeOf(postUrl)?.reason.startsWith(REFUSED);
-  const wait = guardDuplicates && !repairNow ? retryWaitMinutes(outcomeOf(postUrl), isShowResultsArticle(rawTitle, plainText)) : 0;
+  const wait = guardDuplicates && !repairNow ? retryWaitMinutes(outcomeOf(postUrl), isShowResultsArticle(rawTitle, plainText), Date.now(), checksVersion()) : 0;
   if (wait) {
     console.log(`[Watcher] 💤 Post #${postId} was tried a short while ago — next try in ${wait} min.`);
     lastPostRetryable = true;
