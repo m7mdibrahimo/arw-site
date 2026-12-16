@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/d-von-dudley-blames-cancel-culture-changing-how-wrestlers-trained": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T20:19:40.956Z"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2176,10 +2181,5 @@
   "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
   "at": "2026-12-11T17:40:03.816Z"
- },
- "https://www.fightful.com/uncategorized/former-wwe-tag-team-champions-return-on-wwe-smackdown": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-11T17:11:52.326Z"
  }
 }
