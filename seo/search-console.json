@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T01:06:18.531Z",
+ "generatedAt": "2026-12-16T05:42:32.624Z",
  "site": "https://arab-wrestling.com/",
  "range": {
   "startDate": "2026-11-16",
@@ -130,7 +130,7 @@
   {
    "query": "عرض سماك داون الاخير",
    "impressions": 768,
-   "clicks": 196,
+   "clicks": 197,
    "position": 4.299479166666666,
    "page": "https://arab-wrestling.com/",
    "score": 2533.9999999999995
@@ -1213,12 +1213,12 @@
   },
   {
    "date": "2026-12-14",
-   "clicks": 1423,
+   "clicks": 1431,
    "impressions": 3703,
    "position": 4.2,
    "showSearch": {
-    "clicks": 205,
-    "impressions": 669,
+    "clicks": 206,
+    "impressions": 666,
     "position": 3.2
    },
    "showPages": {
@@ -1227,30 +1227,30 @@
     "position": 3.1
    },
    "home": {
-    "clicks": 1339,
+    "clicks": 1346,
     "impressions": 3668,
     "position": 4.2
    }
   },
   {
    "date": "2026-12-15",
-   "clicks": 1258,
-   "impressions": 2720,
-   "position": 3.8,
+   "clicks": 1510,
+   "impressions": 3433,
+   "position": 3.9,
    "showSearch": {
-    "clicks": 184,
-    "impressions": 510,
+    "clicks": 225,
+    "impressions": 649,
     "position": 3.2
    },
    "showPages": {
-    "clicks": 16,
-    "impressions": 138,
-    "position": 3.3
+    "clicks": 17,
+    "impressions": 189,
+    "position": 3.6
    },
    "home": {
-    "clicks": 1192,
-    "impressions": 2703,
-    "position": 3.8
+    "clicks": 1429,
+    "impressions": 3409,
+    "position": 4
    }
   }
  ],
@@ -1258,92 +1258,92 @@
   {
    "query": "عروض المصارعة الحرة",
    "page": "/",
-   "clicks": 303,
-   "impressions": 881,
+   "clicks": 306,
+   "impressions": 898,
    "position": 2
   },
   {
    "query": "عروض المصارعة",
    "page": "/",
-   "clicks": 222,
-   "impressions": 712,
+   "clicks": 224,
+   "impressions": 728,
    "position": 2.1
   },
   {
    "query": "عرض الرو الاخير",
    "page": "/",
-   "clicks": 173,
-   "impressions": 619,
-   "position": 3.7
+   "clicks": 178,
+   "impressions": 646,
+   "position": 3.8
   },
   {
    "query": "عرض سماك داون الاخير",
    "page": "/",
-   "clicks": 73,
-   "impressions": 264,
+   "clicks": 75,
+   "impressions": 270,
    "position": 3.6
   },
   {
    "query": "عروض المصارعه",
    "page": "/",
-   "clicks": 90,
-   "impressions": 197,
+   "clicks": 92,
+   "impressions": 204,
    "position": 1.8
   },
   {
    "query": "عروض المصارعة",
    "page": "/shows/",
    "clicks": 11,
-   "impressions": 192,
+   "impressions": 193,
    "position": 4.8
+  },
+  {
+   "query": "عرض الرو الاخير مترجم",
+   "page": "/",
+   "clicks": 89,
+   "impressions": 192,
+   "position": 2.3
   },
   {
    "query": "عرض سماك داون الاخير اليوم",
    "page": "/",
    "clicks": 60,
-   "impressions": 186,
+   "impressions": 187,
    "position": 4
   },
   {
    "query": "عروض المصارعة الحرة",
    "page": "/shows/",
    "clicks": 7,
-   "impressions": 178,
+   "impressions": 179,
    "position": 5.8
-  },
-  {
-   "query": "عرض الرو الاخير مترجم",
-   "page": "/",
-   "clicks": 81,
-   "impressions": 177,
-   "position": 2.2
   },
   {
    "query": "تحميل عرض الرو الاخير",
    "page": "/",
-   "clicks": 31,
-   "impressions": 95,
+   "clicks": 32,
+   "impressions": 101,
    "position": 2.7
   },
   {
    "query": "عرض رو الاخير",
    "page": "/",
    "clicks": 16,
-   "impressions": 94,
-   "position": 4.3
+   "impressions": 98,
+   "position": 4.4
   },
   {
    "query": "عرض الرو مترجم",
    "page": "/",
    "clicks": 29,
-   "impressions": 91,
+   "impressions": 94,
    "position": 1.8
   },
   {
    "query": "عرض سماك داون الأخير 2026",
    "page": "/",
    "clicks": 13,
-   "impressions": 89,
+   "impressions": 91,
    "position": 4.7
   },
   {
@@ -1356,36 +1356,36 @@
   {
    "query": "عروض المصارعة الحرة مترجم",
    "page": "/",
-   "clicks": 19,
-   "impressions": 72,
+   "clicks": 20,
+   "impressions": 79,
    "position": 2.2
   },
   {
    "query": "اخر عروض المصارعه",
    "page": "/",
    "clicks": 15,
-   "impressions": 72,
+   "impressions": 74,
    "position": 1.9
   },
   {
    "query": "عرض سماك داون الاخير مترجم",
    "page": "/",
    "clicks": 20,
-   "impressions": 68,
+   "impressions": 71,
    "position": 2.3
   },
   {
    "query": "تحميل عرض الرو",
    "page": "/",
-   "clicks": 23,
-   "impressions": 67,
+   "clicks": 24,
+   "impressions": 69,
    "position": 2.3
   },
   {
    "query": "عرض سماك داون مترجم",
    "page": "/",
-   "clicks": 33,
-   "impressions": 62,
+   "clicks": 34,
+   "impressions": 63,
    "position": 1.4
   },
   {
@@ -1396,18 +1396,25 @@
    "position": 2.2
   },
   {
+   "query": "اخر عرض الرو",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 61,
+   "position": 6.6
+  },
+  {
+   "query": "نتائج عرض الرو الاخير",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 61,
+   "position": 8.6
+  },
+  {
    "query": "تحميل عروض المصارعة",
    "page": "/",
    "clicks": 19,
    "impressions": 60,
    "position": 2.4
-  },
-  {
-   "query": "اخر عرض الرو",
-   "page": "/",
-   "clicks": 7,
-   "impressions": 60,
-   "position": 6.5
   },
   {
    "query": "عرض الرو الاخير مترجم",
@@ -1417,11 +1424,11 @@
    "position": 5
   },
   {
-   "query": "نتائج عرض الرو الاخير",
+   "query": "عرض الرو الأخير مترجم",
    "page": "/",
-   "clicks": 4,
-   "impressions": 56,
-   "position": 8.4
+   "clicks": 31,
+   "impressions": 54,
+   "position": 2.7
   },
   {
    "query": "مشاهدة عرض سماك داون الاخير",
@@ -1434,22 +1441,29 @@
    "query": "تحميل عرض الرو",
    "page": "/library/wwe-raw/",
    "clicks": 6,
-   "impressions": 47,
+   "impressions": 48,
    "position": 3.9
   },
   {
-   "query": "عرض الرو الأخير مترجم",
-   "page": "/",
-   "clicks": 26,
-   "impressions": 46,
-   "position": 2.8
+   "query": "عرض الرو مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 6,
+   "impressions": 48,
+   "position": 4.4
   },
   {
    "query": "عرض رو الاخير مترجم",
    "page": "/",
-   "clicks": 26,
-   "impressions": 46,
+   "clicks": 27,
+   "impressions": 47,
    "position": 3.7
+  },
+  {
+   "query": "wwe raw مترجم",
+   "page": "/",
+   "clicks": 16,
+   "impressions": 47,
+   "position": 2.4
   },
   {
    "query": "تحميل عرض سماك داون الاخير",
@@ -1459,20 +1473,6 @@
    "position": 2.3
   },
   {
-   "query": "wwe raw مترجم",
-   "page": "/",
-   "clicks": 16,
-   "impressions": 45,
-   "position": 2.4
-  },
-  {
-   "query": "عرض الرو مترجم",
-   "page": "/library/wwe-raw/",
-   "clicks": 6,
-   "impressions": 45,
-   "position": 4.4
-  },
-  {
    "query": "عروض المصارعه",
    "page": "/shows/",
    "clicks": 4,
@@ -1480,32 +1480,46 @@
    "position": 4.9
   },
   {
+   "query": "تحميل عرض الرو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 11,
+   "impressions": 42,
+   "position": 2.9
+  },
+  {
    "query": "عروض المصارعة الحرة مترجم",
    "page": "/shows/",
    "clicks": 9,
-   "impressions": 40,
+   "impressions": 41,
    "position": 1.8
+  },
+  {
+   "query": "عرض الرو الأخير مترجم كامل",
+   "page": "/",
+   "clicks": 11,
+   "impressions": 39,
+   "position": 2.8
   },
   {
    "query": "عروض المصارعة aew",
    "page": "/",
    "clicks": 11,
-   "impressions": 38,
+   "impressions": 39,
    "position": 4.2
-  },
-  {
-   "query": "تحميل عرض الرو الاخير",
-   "page": "/library/wwe-raw/",
-   "clicks": 10,
-   "impressions": 38,
-   "position": 2.9
   },
   {
    "query": "عرض سماكداون الاخير",
    "page": "/",
    "clicks": 6,
+   "impressions": 39,
+   "position": 3.3
+  },
+  {
+   "query": "مشاهدة عروض المصارعة الحرة",
+   "page": "/",
+   "clicks": 4,
    "impressions": 38,
-   "position": 3.2
+   "position": 2.9
   },
   {
    "query": "تحميل عروض المصارعة",
@@ -1513,20 +1527,6 @@
    "clicks": 23,
    "impressions": 37,
    "position": 1.2
-  },
-  {
-   "query": "مشاهدة عروض المصارعة الحرة",
-   "page": "/",
-   "clicks": 4,
-   "impressions": 37,
-   "position": 2.9
-  },
-  {
-   "query": "عرض الرو الأخير مترجم كامل",
-   "page": "/",
-   "clicks": 11,
-   "impressions": 35,
-   "position": 2.7
   },
   {
    "query": "عروض المصارعة الحرة wwe",
@@ -1779,9 +1779,9 @@
     "before": 402,
     "beforeClicks": 60,
     "beforePos": 8.1,
-    "now": 4,
+    "now": 7,
     "nowClicks": 0,
-    "nowPos": 7
+    "nowPos": 5.3
    },
    {
     "key": "/shows/wwe-raw-07-12-2026/",
@@ -1806,18 +1806,18 @@
     "before": 100,
     "beforeClicks": 13,
     "beforePos": 7.9,
-    "now": 18,
+    "now": 20,
     "nowClicks": 0,
-    "nowPos": 6.8
+    "nowPos": 7
    },
    {
     "key": "/shows/wwe-raw-09-11-2026/",
     "before": 72,
     "beforeClicks": 7,
     "beforePos": 10.5,
-    "now": 5,
+    "now": 6,
     "nowClicks": 0,
-    "nowPos": 9
+    "nowPos": 9.3
    },
    {
     "key": "/shows/wwe-raw-07-09-2026/",
@@ -1842,18 +1842,9 @@
     "before": 70,
     "beforeClicks": 5,
     "beforePos": 11.6,
-    "now": 21,
+    "now": 24,
     "nowClicks": 4,
-    "nowPos": 8.6
-   },
-   {
-    "key": "/shows/raw-17-08-2026/",
-    "before": 140,
-    "beforeClicks": 2,
-    "beforePos": 9.8,
-    "now": 97,
-    "nowClicks": 2,
-    "nowPos": 2.1
+    "nowPos": 8.5
    },
    {
     "key": "/shows/wwe-crown-jewel-2026/",
@@ -1865,13 +1856,22 @@
     "nowPos": 4.7
    },
    {
+    "key": "/shows/raw-17-08-2026/",
+    "before": 140,
+    "beforeClicks": 2,
+    "beforePos": 9.8,
+    "now": 99,
+    "nowClicks": 2,
+    "nowPos": 2.1
+   },
+   {
     "key": "/shows/wwe-raw-02-11-2026/",
     "before": 46,
     "beforeClicks": 2,
     "beforePos": 9.5,
-    "now": 5,
+    "now": 6,
     "nowClicks": 0,
-    "nowPos": 8
+    "nowPos": 8.3
    },
    {
     "key": "/shows/wwe-smackdown-20-11-2026/",
@@ -1910,15 +1910,6 @@
     "nowPos": 7.5
    },
    {
-    "key": "/shows/wwe-raw-16-11-2026/",
-    "before": 36,
-    "beforeClicks": 7,
-    "beforePos": 6.9,
-    "now": 4,
-    "nowClicks": 0,
-    "nowPos": 5.3
-   },
-   {
     "key": "/shows/wwe-main-event-02-12-2026/",
     "before": 30,
     "beforeClicks": 1,
@@ -1944,6 +1935,15 @@
     "now": 11,
     "nowClicks": 0,
     "nowPos": 6
+   },
+   {
+    "key": "/shows/wwe-raw-16-11-2026/",
+    "before": 36,
+    "beforeClicks": 7,
+    "beforePos": 6.9,
+    "now": 8,
+    "nowClicks": 0,
+    "nowPos": 4.9
    },
    {
     "key": "/shows/aew-dynamite-02-12-2026/",
@@ -1996,7 +1996,7 @@
     "date": "الـ٦ أيام دي",
     "kind": "VIDEO",
     "clicks": 34,
-    "impressions": 298,
+    "impressions": 311,
     "position": 4.5
    },
    {
@@ -2009,10 +2009,10 @@
   ]
  },
  "totals": {
-  "clicks": 36237,
+  "clicks": 36245,
   "impressions": 130404,
-  "ctr": 0.2778825802889482,
-  "position": 6.632112511886138
+  "ctr": 0.277943928100365,
+  "position": 6.632097174933285
  },
  "totalsPrev": {
   "clicks": 31232,
@@ -2025,18 +2025,18 @@
    "keys": [
     "عرب ريسلينج"
    ],
-   "clicks": 4917,
+   "clicks": 4919,
    "impressions": 5806,
-   "ctr": 0.8468825353083017,
+   "ctr": 0.8472270065449535,
    "position": 1.0005167068549776
   },
   {
    "keys": [
     "عرب ريسلنغ"
    ],
-   "clicks": 3439,
+   "clicks": 3440,
    "impressions": 4021,
-   "ctr": 0.8552598856005968,
+   "ctr": 0.855508579955235,
    "position": 1.003233026610296
   },
   {
@@ -2160,9 +2160,9 @@
    "keys": [
     "عرض سماك داون الاخير"
    ],
-   "clicks": 196,
+   "clicks": 197,
    "impressions": 768,
-   "ctr": 0.2552083333333333,
+   "ctr": 0.2565104166666667,
    "position": 4.299479166666666
   },
   {
@@ -2523,7 +2523,7 @@
    "clicks": 54,
    "impressions": 86,
    "ctr": 0.627906976744186,
-   "position": 3.186046511627907
+   "position": 3.1627906976744184
   },
   {
    "keys": [
@@ -3031,6 +3031,15 @@
   },
   {
    "keys": [
+    "تحميل عروض المصارعة الحرة"
+   ],
+   "clicks": 25,
+   "impressions": 32,
+   "ctr": 0.78125,
+   "position": 1.09375
+  },
+  {
+   "keys": [
     "مشاهدة المصارعة"
    ],
    "clicks": 25,
@@ -3055,15 +3064,6 @@
    "impressions": 42,
    "ctr": 0.5952380952380952,
    "position": 1.7380952380952381
-  },
-  {
-   "keys": [
-    "تحميل عروض المصارعة الحرة"
-   ],
-   "clicks": 24,
-   "impressions": 31,
-   "ctr": 0.7741935483870968,
-   "position": 1.096774193548387
   },
   {
    "keys": [
@@ -3193,6 +3193,15 @@
   },
   {
    "keys": [
+    "اخبار المصارعه"
+   ],
+   "clicks": 18,
+   "impressions": 120,
+   "ctr": 0.15,
+   "position": 7.116666666666666
+  },
+  {
+   "keys": [
     "عرض راو"
    ],
    "clicks": 18,
@@ -3211,15 +3220,6 @@
   },
   {
    "keys": [
-    "مشاهدة عروض wwe"
-   ],
-   "clicks": 18,
-   "impressions": 51,
-   "ctr": 0.35294117647058826,
-   "position": 2.0392156862745097
-  },
-  {
-   "keys": [
     "مشاهدة مصارعة"
    ],
    "clicks": 18,
@@ -3229,12 +3229,12 @@
   },
   {
    "keys": [
-    "اخبار المصارعه"
+    "مشاهدة عروض wwe"
    ],
    "clicks": 17,
-   "impressions": 120,
-   "ctr": 0.14166666666666666,
-   "position": 7.116666666666666
+   "impressions": 47,
+   "ctr": 0.3617021276595745,
+   "position": 2.042553191489362
   },
   {
    "keys": [
@@ -3385,9 +3385,9 @@
     "مصارعة حرة مترجمة"
    ],
    "clicks": 13,
-   "impressions": 14,
-   "ctr": 0.9285714285714286,
-   "position": 1.5714285714285714
+   "impressions": 15,
+   "ctr": 0.8666666666666667,
+   "position": 1.5333333333333332
   },
   {
    "keys": [
@@ -3487,6 +3487,15 @@
    "impressions": 25,
    "ctr": 0.4,
    "position": 2.6399999999999997
+  },
+  {
+   "keys": [
+    "عرب راسينج"
+   ],
+   "clicks": 9,
+   "impressions": 11,
+   "ctr": 0.8181818181818182,
+   "position": 1
   },
   {
    "keys": [
@@ -3604,6 +3613,15 @@
    "impressions": 33,
    "ctr": 0.21212121212121213,
    "position": 28.939393939393938
+  },
+  {
+   "keys": [
+    "عرب راسيلنج"
+   ],
+   "clicks": 7,
+   "impressions": 7,
+   "ctr": 1,
+   "position": 1
   },
   {
    "keys": [
@@ -3865,24 +3883,6 @@
    "impressions": 12,
    "ctr": 0.4166666666666667,
    "position": 5.333333333333333
-  },
-  {
-   "keys": [
-    "عرب راسيلنج"
-   ],
-   "clicks": 5,
-   "impressions": 5,
-   "ctr": 1,
-   "position": 1
-  },
-  {
-   "keys": [
-    "عرب راسينج"
-   ],
-   "clicks": 5,
-   "impressions": 6,
-   "ctr": 0.8333333333333334,
-   "position": 1
   },
   {
    "keys": [
@@ -4342,6 +4342,15 @@
    "impressions": 33,
    "ctr": 0.09090909090909091,
    "position": 8.393939393939394
+  },
+  {
+   "keys": [
+    "مصارعة عرب راسيلنج"
+   ],
+   "clicks": 3,
+   "impressions": 3,
+   "ctr": 1,
+   "position": 1
   },
   {
    "keys": [
@@ -11011,15 +11020,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 63
-  },
-  {
-   "keys": [
-    "is elayna black single"
-   ],
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
   }
  ],
  "pages": [
@@ -11027,18 +11027,18 @@
    "keys": [
     "https://arab-wrestling.com/"
    ],
-   "clicks": 26995,
+   "clicks": 27002,
    "impressions": 80561,
-   "ctr": 0.33508769752113304,
-   "position": 4.340474919626121
+   "ctr": 0.33517458820024576,
+   "position": 4.340450093717804
   },
   {
    "keys": [
     "https://arab-wrestling.com/shows/"
    ],
-   "clicks": 3233,
+   "clicks": 3234,
    "impressions": 34208,
-   "ctr": 0.0945100561272217,
+   "ctr": 0.09453928905519177,
    "position": 3.7961587932647336
   },
   {
@@ -15529,18 +15529,18 @@
    "keys": [
     "egy"
    ],
-   "clicks": 16663,
+   "clicks": 16667,
    "impressions": 46711,
-   "ctr": 0.35672539658752755,
-   "position": 4.402688874140995
+   "ctr": 0.35681102952195415,
+   "position": 4.402646057673781
   },
   {
    "keys": [
     "sau"
    ],
-   "clicks": 6073,
+   "clicks": 6075,
    "impressions": 21083,
-   "ctr": 0.2880519850116207,
+   "ctr": 0.2881468481715126,
    "position": 5.326898448987336
   },
   {
@@ -15628,9 +15628,9 @@
    "keys": [
     "tun"
    ],
-   "clicks": 417,
+   "clicks": 418,
    "impressions": 1124,
-   "ctr": 0.3709964412811388,
+   "ctr": 0.3718861209964413,
    "position": 7.437722419928826
   },
   {
@@ -15727,9 +15727,9 @@
    "keys": [
     "qat"
    ],
-   "clicks": 170,
+   "clicks": 171,
    "impressions": 679,
-   "ctr": 0.2503681885125184,
+   "ctr": 0.25184094256259204,
    "position": 6.664212076583211
   },
   {
@@ -15891,18 +15891,18 @@
    "keys": [
     "MOBILE"
    ],
-   "clicks": 26354,
+   "clicks": 26360,
    "impressions": 92876,
-   "ctr": 0.2837546836642405,
-   "position": 6.239362160299755
+   "ctr": 0.2838192859296266,
+   "position": 6.239340626211292
   },
   {
    "keys": [
     "DESKTOP"
    ],
-   "clicks": 8495,
+   "clicks": 8497,
    "impressions": 33180,
-   "ctr": 0.2560277275467149,
+   "ctr": 0.256088004822182,
    "position": 7.869680530440024
   },
   {
@@ -15918,22 +15918,22 @@
  "sitemaps": [
   {
    "path": "https://arab-wrestling.com/sitemap.xml",
-   "lastSubmitted": "2026-12-16T00:21:13.047Z",
+   "lastSubmitted": "2026-12-16T03:59:12.947Z",
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-16T00:21:13.794Z",
+   "lastDownloaded": "2026-12-16T03:59:13.445Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "2649",
+     "submitted": "2663",
      "indexed": "0"
     },
     {
      "type": "image",
-     "submitted": "2467",
+     "submitted": "2481",
      "indexed": "0"
     }
    ]
@@ -15966,7 +15966,7 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "rssFeed",
-   "lastDownloaded": "2026-12-15T01:43:55.157Z",
+   "lastDownloaded": "2026-12-16T02:41:33.215Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
@@ -16005,13 +16005,13 @@
    "url": "https://arab-wrestling.com/",
    "published": 0,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=qsXbv5k4Nn-b_Q8_bjBjeA&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=S1CmgayhUH7B3C-ynq10nA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
      "robotsTxtState": "ALLOWED",
      "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-16T00:15:37Z",
+     "lastCrawlTime": "2026-12-16T03:18:08Z",
      "pageFetchState": "SUCCESSFUL",
      "googleCanonical": "https://arab-wrestling.com/",
      "userCanonical": "https://arab-wrestling.com/",
@@ -16038,9 +16038,9 @@
     "عرب ريسلينج",
     "https://arab-wrestling.com/"
    ],
-   "clicks": 4810,
+   "clicks": 4811,
    "impressions": 5806,
-   "ctr": 0.8284533241474337,
+   "ctr": 0.8286255597657596,
    "position": 1.0005167068549776
   },
   "عرب ريسلنغ": {
@@ -16048,9 +16048,9 @@
     "عرب ريسلنغ",
     "https://arab-wrestling.com/"
    ],
-   "clicks": 3360,
+   "clicks": 3361,
    "impressions": 4019,
-   "ctr": 0.8360288629012192,
+   "ctr": 0.8362776810151779,
    "position": 1.0004976362279174
   },
   "arab wrestling": {
@@ -16089,9 +16089,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 769,
-   "impressions": 2409,
-   "ctr": 0.31921959319219595,
-   "position": 2.012453300124533
+   "impressions": 2413,
+   "ctr": 0.3186904268545379,
+   "position": 2.0132615002072107
   },
   "عروض المصارعة": {
    "keys": [
@@ -16099,9 +16099,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 610,
-   "impressions": 2021,
-   "ctr": 0.30183077684314696,
-   "position": 2.17367639782286
+   "impressions": 2025,
+   "ctr": 0.3012345679012346,
+   "position": 2.1733333333333333
   },
   "عرض الرو الاخير": {
    "keys": [
@@ -16109,9 +16109,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 418,
-   "impressions": 1628,
-   "ctr": 0.25675675675675674,
-   "position": 3.85012285012285
+   "impressions": 1637,
+   "ctr": 0.25534514355528404,
+   "position": 3.8576664630421504
   },
   "موقع عرب ريسلنغ": {
    "keys": [
@@ -16149,9 +16149,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 233,
-   "impressions": 608,
-   "ctr": 0.3832236842105263,
-   "position": 3.3815789473684212
+   "impressions": 611,
+   "ctr": 0.381342062193126,
+   "position": 3.379705400981997
   },
   "عروض المصارعه": {
    "keys": [
@@ -16159,9 +16159,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 228,
-   "impressions": 589,
-   "ctr": 0.3870967741935484,
-   "position": 1.9847198641765704
+   "impressions": 590,
+   "ctr": 0.3864406779661017,
+   "position": 1.9847457627118645
   },
   "عروض مصارعة": {
    "keys": [
@@ -16169,19 +16169,19 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 216,
-   "impressions": 548,
-   "ctr": 0.39416058394160586,
-   "position": 1.844890510948905
+   "impressions": 550,
+   "ctr": 0.3927272727272727,
+   "position": 1.8454545454545455
   },
   "عرض سماك داون الاخير": {
    "keys": [
     "عرض سماك داون الاخير",
     "https://arab-wrestling.com/"
    ],
-   "clicks": 186,
-   "impressions": 759,
-   "ctr": 0.2450592885375494,
-   "position": 4.24901185770751
+   "clicks": 187,
+   "impressions": 762,
+   "ctr": 0.24540682414698162,
+   "position": 4.2506561679790025
   },
   "عرض الرو الاخير مترجم": {
    "keys": [
@@ -16229,9 +16229,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 130,
-   "impressions": 411,
-   "ctr": 0.31630170316301703,
-   "position": 3.67639902676399
+   "impressions": 412,
+   "ctr": 0.3155339805825243,
+   "position": 3.6771844660194173
   },
   "مصارعه حره": {
    "keys": [
@@ -16239,9 +16239,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 125,
-   "impressions": 1726,
-   "ctr": 0.07242178447276941,
-   "position": 7.485515643105446
+   "impressions": 1730,
+   "ctr": 0.07225433526011561,
+   "position": 7.483236994219653
   },
   "واتش ريسلينج": {
    "keys": [
@@ -16259,9 +16259,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 120,
-   "impressions": 1393,
-   "ctr": 0.08614501076812635,
-   "position": 6.990667623833453
+   "impressions": 1398,
+   "ctr": 0.08583690987124463,
+   "position": 6.994992846924178
   },
   "عرض الرو": {
    "keys": [
@@ -16269,9 +16269,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 119,
-   "impressions": 432,
-   "ctr": 0.27546296296296297,
-   "position": 5.368055555555555
+   "impressions": 434,
+   "ctr": 0.27419354838709675,
+   "position": 5.370967741935484
   },
   "واتش ريسلينج مترجم": {
    "keys": [
@@ -16289,9 +16289,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 112,
-   "impressions": 1283,
-   "ctr": 0.08729540140296181,
-   "position": 7.93842556508184
+   "impressions": 1288,
+   "ctr": 0.08695652173913043,
+   "position": 7.943322981366459
   },
   "عرض سماك داون": {
    "keys": [
@@ -16299,9 +16299,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 109,
-   "impressions": 390,
-   "ctr": 0.2794871794871795,
-   "position": 3.7435897435897436
+   "impressions": 391,
+   "ctr": 0.27877237851662406,
+   "position": 3.7570332480818416
   },
   "مصارعة اون لاين": {
    "keys": [
@@ -16309,9 +16309,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 99,
-   "impressions": 3266,
-   "ctr": 0.030312308634415187,
-   "position": 5.639926515615432
+   "impressions": 3277,
+   "ctr": 0.03021055843759536,
+   "position": 5.639914555996338
   },
   "عرض الرو مترجم": {
    "keys": [
@@ -16319,9 +16319,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 98,
-   "impressions": 234,
-   "ctr": 0.4188034188034188,
-   "position": 1.9230769230769231
+   "impressions": 236,
+   "ctr": 0.4152542372881356,
+   "position": 1.923728813559322
   },
   "مصارعة": {
    "keys": [
@@ -16329,9 +16329,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 87,
-   "impressions": 575,
-   "ctr": 0.15130434782608695,
-   "position": 8.704347826086956
+   "impressions": 580,
+   "ctr": 0.15,
+   "position": 8.71551724137931
   },
   "موقع مصارعه": {
    "keys": [
@@ -16339,9 +16339,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 86,
-   "impressions": 347,
-   "ctr": 0.2478386167146974,
-   "position": 2.7319884726224783
+   "impressions": 349,
+   "ctr": 0.24641833810888253,
+   "position": 2.7363896848137537
   },
   "تحميل عروض المصارعة": {
    "keys": [
@@ -16389,9 +16389,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 77,
-   "impressions": 216,
-   "ctr": 0.35648148148148145,
-   "position": 2.638888888888889
+   "impressions": 218,
+   "ctr": 0.3532110091743119,
+   "position": 2.6422018348623855
   },
   "عروض aew": {
    "keys": [
@@ -16409,9 +16409,9 @@
     "https://arab-wrestling.com/"
    ],
    "clicks": 66,
-   "impressions": 218,
-   "ctr": 0.30275229357798167,
-   "position": 2.229357798165138
+   "impressions": 219,
+   "ctr": 0.3013698630136986,
+   "position": 2.2420091324200913
   },
   "عروض المصارعة الحرة مترجم": {
    "keys": [
@@ -16503,8 +16503,8 @@
     {
      "query": "عرب ريسلينج",
      "clicks": 1,
-     "impressions": 3252,
-     "position": 1.0009225092250922
+     "impressions": 3253,
+     "position": 1.0009222256378727
     },
     {
      "query": "شبكة اخباركم",
@@ -16773,7 +16773,7 @@
     {
      "query": "عرب راسيلنج",
      "clicks": 0,
-     "impressions": 2,
+     "impressions": 3,
      "position": 1
     }
    ]
@@ -17296,7 +17296,7 @@
   {
    "code": "sau",
    "name": "السعودية",
-   "clicks": 6073,
+   "clicks": 6075,
    "impressions": 21083,
    "position": 5.326898448987336,
    "queries": [
@@ -17368,7 +17368,7 @@
     },
     {
      "query": "عرض سماك داون الاخير",
-     "clicks": 39,
+     "clicks": 40,
      "impressions": 148,
      "position": 4.655405405405405
     },
@@ -17773,7 +17773,7 @@
   {
    "code": "qat",
    "name": "قطر",
-   "clicks": 170,
+   "clicks": 171,
    "impressions": 679,
    "position": 6.664212076583211,
    "queries": [
@@ -18128,8 +18128,8 @@
     {
      "query": "واتش ريسلينج",
      "clicks": 2,
-     "impressions": 39,
-     "position": 3.9743589743589745
+     "impressions": 40,
+     "position": 4.075
     },
     {
      "query": "عروض المصارعة الحرة",
@@ -18252,7 +18252,7 @@
   {
    "query": "عرب ريسلينج",
    "page": "/",
-   "clicks": 4810,
+   "clicks": 4811,
    "impressions": 5806,
    "position": 1
   },
@@ -18266,14 +18266,14 @@
   {
    "query": "عرب ريسلنغ",
    "page": "/",
-   "clicks": 3360,
+   "clicks": 3361,
    "impressions": 4019,
    "position": 1
   },
   {
    "query": "عرب ريسلينج",
    "page": "/shows/",
-   "clicks": 119,
+   "clicks": 120,
    "impressions": 3982,
    "position": 1
   },
@@ -18281,14 +18281,14 @@
    "query": "مصارعة اون لاين",
    "page": "/",
    "clicks": 99,
-   "impressions": 3266,
+   "impressions": 3277,
    "position": 5.6
   },
   {
    "query": "عرب ريسلينج",
    "page": "/news/",
    "clicks": 1,
-   "impressions": 3252,
+   "impressions": 3253,
    "position": 1
   },
   {
@@ -18309,7 +18309,7 @@
    "query": "عروض المصارعة الحرة",
    "page": "/",
    "clicks": 769,
-   "impressions": 2409,
+   "impressions": 2413,
    "position": 2
   },
   {
@@ -18323,7 +18323,7 @@
    "query": "عروض المصارعة",
    "page": "/",
    "clicks": 610,
-   "impressions": 2021,
+   "impressions": 2025,
    "position": 2.2
   },
   {
@@ -18341,6 +18341,13 @@
    "position": 4.4
   },
   {
+   "query": "مصارعه حره",
+   "page": "/",
+   "clicks": 125,
+   "impressions": 1730,
+   "position": 7.5
+  },
+  {
    "query": "عرب ريسلينج",
    "page": "/library/",
    "clicks": 1,
@@ -18348,24 +18355,17 @@
    "position": 1
   },
   {
-   "query": "مصارعه حره",
-   "page": "/",
-   "clicks": 125,
-   "impressions": 1726,
-   "position": 7.5
-  },
-  {
    "query": "عرض الرو الاخير",
    "page": "/",
    "clicks": 418,
-   "impressions": 1628,
+   "impressions": 1637,
    "position": 3.9
   },
   {
    "query": "عروض المصارعة الحرة",
    "page": "/shows/",
    "clicks": 72,
-   "impressions": 1591,
+   "impressions": 1592,
    "position": 5.7
   },
   {
@@ -18379,14 +18379,14 @@
    "query": "عروض المصارعة",
    "page": "/shows/",
    "clicks": 81,
-   "impressions": 1444,
+   "impressions": 1445,
    "position": 4.7
   },
   {
    "query": "مصارعة حرة",
    "page": "/",
    "clicks": 120,
-   "impressions": 1393,
+   "impressions": 1398,
    "position": 7
   },
   {
@@ -18414,7 +18414,7 @@
    "query": "المصارعة الحرة",
    "page": "/",
    "clicks": 112,
-   "impressions": 1283,
+   "impressions": 1288,
    "position": 7.9
   },
   {
@@ -18428,7 +18428,7 @@
    "query": "مصارعه اون لاين",
    "page": "/",
    "clicks": 21,
-   "impressions": 939,
+   "impressions": 949,
    "position": 5.2
   },
   {
@@ -18456,7 +18456,7 @@
    "query": "مصارعة حرة جديدة",
    "page": "/",
    "clicks": 47,
-   "impressions": 884,
+   "impressions": 889,
    "position": 6.8
   },
   {
@@ -18469,57 +18469,57 @@
   {
    "query": "عرض سماك داون الاخير",
    "page": "/",
-   "clicks": 186,
-   "impressions": 759,
-   "position": 4.2
+   "clicks": 187,
+   "impressions": 762,
+   "position": 4.3
   },
   {
    "query": "موقع المصارعة الحرة",
    "page": "/",
    "clicks": 233,
-   "impressions": 608,
+   "impressions": 611,
    "position": 3.4
   },
   {
    "query": "عروض المصارعه",
    "page": "/",
    "clicks": 228,
-   "impressions": 589,
+   "impressions": 590,
    "position": 2
   },
   {
    "query": "مصارعة",
    "page": "/",
    "clicks": 87,
-   "impressions": 575,
+   "impressions": 580,
    "position": 8.7
   },
   {
    "query": "المصارعة الحرة اليوم",
    "page": "/",
    "clicks": 48,
-   "impressions": 573,
-   "position": 6.8
+   "impressions": 579,
+   "position": 6.9
   },
   {
    "query": "عرب ريسلينج",
    "page": "/federations/286/",
    "clicks": 2,
-   "impressions": 567,
+   "impressions": 569,
    "position": 1
   },
   {
    "query": "عروض مصارعة",
    "page": "/",
    "clicks": 216,
-   "impressions": 548,
+   "impressions": 550,
    "position": 1.8
   },
   {
    "query": "مصارعه",
    "page": "/",
    "clicks": 60,
-   "impressions": 546,
+   "impressions": 549,
    "position": 9.8
   },
   {
@@ -18533,7 +18533,7 @@
    "query": "شبكة اخباركم",
    "page": "/",
    "clicks": 22,
-   "impressions": 488,
+   "impressions": 489,
    "position": 5.8
   },
   {
@@ -18575,21 +18575,21 @@
    "query": "عروض مصارعة",
    "page": "/shows/",
    "clicks": 23,
-   "impressions": 444,
-   "position": 4.3
+   "impressions": 446,
+   "position": 4.4
   },
   {
    "query": "عرض الرو",
    "page": "/",
    "clicks": 119,
-   "impressions": 432,
+   "impressions": 434,
    "position": 5.4
   },
   {
    "query": "عرض سماك داون الاخير اليوم",
    "page": "/",
    "clicks": 130,
-   "impressions": 411,
+   "impressions": 412,
    "position": 3.7
   },
   {
@@ -18603,8 +18603,8 @@
    "query": "عرض سماك داون",
    "page": "/",
    "clicks": 109,
-   "impressions": 390,
-   "position": 3.7
+   "impressions": 391,
+   "position": 3.8
   },
   {
    "query": "موقع عرب ريسلنغ",
@@ -18628,18 +18628,18 @@
    "position": 9.4
   },
   {
+   "query": "موقع مصارعه",
+   "page": "/",
+   "clicks": 86,
+   "impressions": 349,
+   "position": 2.7
+  },
+  {
    "query": "عرب ريسلنغ",
    "page": "/en/",
    "clicks": 1,
    "impressions": 349,
    "position": 1
-  },
-  {
-   "query": "موقع مصارعه",
-   "page": "/",
-   "clicks": 86,
-   "impressions": 347,
-   "position": 2.7
   },
   {
    "query": "عرب ريسلنغ",
@@ -18673,7 +18673,7 @@
    "query": "مصارعة حرة 2026",
    "page": "/",
    "clicks": 35,
-   "impressions": 306,
+   "impressions": 308,
    "position": 7.1
   },
   {
@@ -18687,7 +18687,7 @@
    "query": "اخبار المصارعة",
    "page": "/",
    "clicks": 45,
-   "impressions": 296,
+   "impressions": 297,
    "position": 6.9
   },
   {
@@ -18715,7 +18715,7 @@
    "query": "موقع مصارعة",
    "page": "/",
    "clicks": 73,
-   "impressions": 261,
+   "impressions": 263,
    "position": 3
   },
   {
@@ -18750,7 +18750,7 @@
    "query": "مصارعة اون لاين wwe",
    "page": "/",
    "clicks": 2,
-   "impressions": 242,
+   "impressions": 244,
    "position": 4.2
   },
   {
@@ -18764,14 +18764,14 @@
    "query": "عرض الرو مترجم",
    "page": "/",
    "clicks": 98,
-   "impressions": 234,
+   "impressions": 236,
    "position": 1.9
   },
   {
    "query": "اخباركم مصارعة",
    "page": "/",
    "clicks": 22,
-   "impressions": 230,
+   "impressions": 231,
    "position": 4.3
   },
   {
@@ -18799,29 +18799,36 @@
    "query": "wwe مترجم",
    "page": "/",
    "clicks": 37,
-   "impressions": 222,
+   "impressions": 223,
    "position": 3.1
   },
   {
    "query": "عروض المصارعة الحرة مترجم",
    "page": "/",
    "clicks": 35,
-   "impressions": 221,
+   "impressions": 223,
    "position": 2.6
   },
   {
    "query": "عرض سماك داون الاخير مترجم",
    "page": "/",
    "clicks": 66,
-   "impressions": 218,
+   "impressions": 219,
    "position": 2.2
   },
   {
    "query": "تحميل عرض الرو الاخير",
    "page": "/",
    "clicks": 77,
-   "impressions": 216,
+   "impressions": 218,
    "position": 2.6
+  },
+  {
+   "query": "عرض سماك داون الأخير 2026",
+   "page": "/",
+   "clicks": 26,
+   "impressions": 216,
+   "position": 4.7
   },
   {
    "query": "عرض سيرفايفر سيريس 2026 بث مباشر",
@@ -18829,13 +18836,6 @@
    "clicks": 36,
    "impressions": 215,
    "position": 5.5
-  },
-  {
-   "query": "عرض سماك داون الأخير 2026",
-   "page": "/",
-   "clicks": 26,
-   "impressions": 215,
-   "position": 4.7
   },
   {
    "query": "عروض مصارعه",
@@ -18852,6 +18852,13 @@
    "position": 1.1
   },
   {
+   "query": "واتش ريسلينج مترجم",
+   "page": "/",
+   "clicks": 37,
+   "impressions": 209,
+   "position": 3.6
+  },
+  {
    "query": "مصارعة حرة wwe",
    "page": "/",
    "clicks": 36,
@@ -18866,11 +18873,11 @@
    "position": 1
   },
   {
-   "query": "واتش ريسلينج مترجم",
+   "query": "واتش ريسلينج",
    "page": "/",
-   "clicks": 37,
+   "clicks": 17,
    "impressions": 208,
-   "position": 3.6
+   "position": 9.3
   },
   {
    "query": "عروض المصارعه الحره",
@@ -18885,13 +18892,6 @@
    "clicks": 45,
    "impressions": 203,
    "position": 6.2
-  },
-  {
-   "query": "واتش ريسلينج",
-   "page": "/",
-   "clicks": 17,
-   "impressions": 203,
-   "position": 9.2
   },
   {
    "query": "موقع عرب ريسلينج",
@@ -18932,8 +18932,15 @@
    "query": "المصارعه الحره",
    "page": "/",
    "clicks": 10,
-   "impressions": 185,
+   "impressions": 186,
    "position": 9.3
+  },
+  {
+   "query": "اخبار المصارعة الحرة wwe",
+   "page": "/",
+   "clicks": 16,
+   "impressions": 185,
+   "position": 8.2
   },
   {
    "query": "اخر عروض المصارعه",
@@ -18941,13 +18948,6 @@
    "clicks": 20,
    "impressions": 182,
    "position": 2.4
-  },
-  {
-   "query": "اخبار المصارعة الحرة wwe",
-   "page": "/",
-   "clicks": 16,
-   "impressions": 182,
-   "position": 8.3
   },
   {
    "query": "عرض الرو الاخير مترجم",
@@ -18971,6 +18971,20 @@
    "position": 7.5
   },
   {
+   "query": "تحميل عرض الرو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 21,
+   "impressions": 166,
+   "position": 4.8
+  },
+  {
+   "query": "مصارعة حرة اون لاين",
+   "page": "/",
+   "clicks": 6,
+   "impressions": 166,
+   "position": 5.3
+  },
+  {
    "query": "موقع مصارعه",
    "page": "/shows/",
    "clicks": 5,
@@ -18985,24 +18999,10 @@
    "position": 1
   },
   {
-   "query": "تحميل عرض الرو الاخير",
-   "page": "/library/wwe-raw/",
-   "clicks": 21,
-   "impressions": 165,
-   "position": 4.8
-  },
-  {
-   "query": "مصارعة حرة اون لاين",
-   "page": "/",
-   "clicks": 6,
-   "impressions": 165,
-   "position": 5.4
-  },
-  {
    "query": "تحميل عرض الرو",
    "page": "/",
    "clicks": 69,
-   "impressions": 164,
+   "impressions": 165,
    "position": 2.1
   },
   {
@@ -19023,15 +19023,22 @@
    "query": "نتائج عرض الرو الاخير",
    "page": "/",
    "clicks": 7,
-   "impressions": 160,
+   "impressions": 163,
    "position": 8.2
   },
   {
    "query": "أحدث مصارعة هذا الأسبوع",
    "page": "/",
    "clicks": 7,
-   "impressions": 158,
+   "impressions": 159,
    "position": 8.8
+  },
+  {
+   "query": "مصارعة أون لاين",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 158,
+   "position": 5.6
   },
   {
    "query": "عرض سماك داون الاخير مترجم",
@@ -19041,17 +19048,10 @@
    "position": 6.1
   },
   {
-   "query": "مصارعة أون لاين",
-   "page": "/",
-   "clicks": 7,
-   "impressions": 156,
-   "position": 5.6
-  },
-  {
    "query": "شبكه اخباركم",
    "page": "/",
    "clicks": 5,
-   "impressions": 154,
+   "impressions": 156,
    "position": 5.8
   },
   {
@@ -19086,21 +19086,21 @@
    "query": "عروض wwe",
    "page": "/",
    "clicks": 38,
-   "impressions": 146,
+   "impressions": 147,
    "position": 4.1
   },
   {
    "query": "شبكة اخباركم مصارعة",
    "page": "/",
    "clicks": 6,
-   "impressions": 146,
+   "impressions": 147,
    "position": 3.4
   },
   {
    "query": "تحميل عرض الرو",
    "page": "/library/wwe-raw/",
    "clicks": 7,
-   "impressions": 143,
+   "impressions": 144,
    "position": 5.6
   },
   {
@@ -19139,18 +19139,18 @@
    "position": 1.4
   },
   {
+   "query": "wwe raw مترجم",
+   "page": "/",
+   "clicks": 52,
+   "impressions": 134,
+   "position": 2.2
+  },
+  {
    "query": "عرض الرو الاخير",
    "page": "/shows/wwe-raw-16-11-2026/",
    "clicks": 14,
    "impressions": 134,
    "position": 6.9
-  },
-  {
-   "query": "wwe raw مترجم",
-   "page": "/",
-   "clicks": 52,
-   "impressions": 132,
-   "position": 2.2
   },
   {
    "query": "عرض الرو الاخير مترجم",
@@ -19160,18 +19160,18 @@
    "position": 6.8
   },
   {
+   "query": "عرض الرو مترجم",
+   "page": "/library/wwe-raw/",
+   "clicks": 5,
+   "impressions": 132,
+   "position": 5.4
+  },
+  {
    "query": "عروض مصارعة حرة",
    "page": "/",
    "clicks": 29,
    "impressions": 131,
    "position": 2.2
-  },
-  {
-   "query": "عرض الرو مترجم",
-   "page": "/library/wwe-raw/",
-   "clicks": 5,
-   "impressions": 129,
-   "position": 5.4
   },
   {
    "query": "مشاهدة عروض المصارعة الحرة",
@@ -19237,18 +19237,18 @@
    "position": 2.1
   },
   {
+   "query": "اخبار المصارعه",
+   "page": "/",
+   "clicks": 18,
+   "impressions": 119,
+   "position": 6.6
+  },
+  {
    "query": "تحميل عروض المصارعة",
    "page": "/shows/",
    "clicks": 82,
    "impressions": 118,
    "position": 1.1
-  },
-  {
-   "query": "اخبار المصارعه",
-   "page": "/",
-   "clicks": 17,
-   "impressions": 118,
-   "position": 6.6
   },
   {
    "query": "مشاهدة عروض المصارعة الحرة",
@@ -19265,6 +19265,13 @@
    "position": 3.1
   },
   {
+   "query": "مشاهدة المصارعة الحرة",
+   "page": "/",
+   "clicks": 30,
+   "impressions": 115,
+   "position": 3
+  },
+  {
    "query": "عرض سيرفايفر سيريس 2026 مباشر",
    "page": "/live/survivor-series/",
    "clicks": 27,
@@ -19272,17 +19279,10 @@
    "position": 6
   },
   {
-   "query": "مشاهدة المصارعة الحرة",
-   "page": "/",
-   "clicks": 30,
-   "impressions": 114,
-   "position": 3
-  },
-  {
    "query": "عرب ريسلنغ",
    "page": "/federations/286/",
    "clicks": 2,
-   "impressions": 113,
+   "impressions": 115,
    "position": 1
   },
   {
@@ -19373,7 +19373,7 @@
    "query": "عروض المصارعة aew",
    "page": "/shows/",
    "clicks": 64,
-   "impressions": 93,
+   "impressions": 94,
    "position": 2
   },
   {
@@ -19389,6 +19389,13 @@
    "clicks": 43,
    "impressions": 91,
    "position": 4.8
+  },
+  {
+   "query": "عرض المصارعه",
+   "page": "/",
+   "clicks": 35,
+   "impressions": 90,
+   "position": 2.2
   },
   {
    "query": "مشاهدة المصارعة الحرة",
@@ -19412,13 +19419,6 @@
    "position": 4.8
   },
   {
-   "query": "عرض المصارعه",
-   "page": "/",
-   "clicks": 35,
-   "impressions": 88,
-   "position": 2.2
-  },
-  {
    "query": "مشاهدة مصارعة حرة",
    "page": "/shows/",
    "clicks": 33,
@@ -19426,18 +19426,18 @@
    "position": 3.3
   },
   {
-   "query": "عرض سماكداون الاخير",
-   "page": "/",
-   "clicks": 19,
-   "impressions": 85,
-   "position": 3.2
-  },
-  {
    "query": "عرض رو",
    "page": "/",
    "clicks": 18,
-   "impressions": 85,
+   "impressions": 87,
    "position": 5.4
+  },
+  {
+   "query": "عرض سماكداون الاخير",
+   "page": "/",
+   "clicks": 19,
+   "impressions": 86,
+   "position": 3.2
   },
   {
    "query": "عرض الرو الاخير مترجم كامل",
@@ -19447,18 +19447,18 @@
    "position": 3.1
   },
   {
+   "query": "عرض سماك داون الأخير",
+   "page": "/",
+   "clicks": 27,
+   "impressions": 84,
+   "position": 4
+  },
+  {
    "query": "arab-wrestling",
    "page": "/",
    "clicks": 62,
    "impressions": 83,
    "position": 1.2
-  },
-  {
-   "query": "عرض سماك داون الأخير",
-   "page": "/",
-   "clicks": 27,
-   "impressions": 82,
-   "position": 3.9
   },
   {
    "query": "عرض الرو الاخير 2026",
@@ -19496,6 +19496,13 @@
    "position": 3.6
   },
   {
+   "query": "موقع المصارعه",
+   "page": "/",
+   "clicks": 4,
+   "impressions": 81,
+   "position": 3.6
+  },
+  {
    "query": "wwe smackdown مترجم",
    "page": "/",
    "clicks": 27,
@@ -19503,18 +19510,32 @@
    "position": 1.8
   },
   {
-   "query": "موقع المصارعه",
-   "page": "/",
-   "clicks": 4,
-   "impressions": 80,
-   "position": 3.6
-  },
-  {
    "query": "ريسلينج",
    "page": "/",
    "clicks": 26,
-   "impressions": 79,
+   "impressions": 80,
    "position": 3.8
+  },
+  {
+   "query": "مصارعة مترجمة",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 80,
+   "position": 3.5
+  },
+  {
+   "query": "عرض الرو الأخير مترجم كامل",
+   "page": "/",
+   "clicks": 26,
+   "impressions": 79,
+   "position": 2.6
+  },
+  {
+   "query": "عروض المصارعة مترجمة",
+   "page": "/",
+   "clicks": 16,
+   "impressions": 79,
+   "position": 2.4
   },
   {
    "query": "مصارعه حره",
@@ -19522,13 +19543,6 @@
    "clicks": 8,
    "impressions": 79,
    "position": 11.9
-  },
-  {
-   "query": "مصارعة مترجمة",
-   "page": "/",
-   "clicks": 3,
-   "impressions": 79,
-   "position": 3.4
   },
   {
    "query": "عروض المصارعة مترجمة",
@@ -19550,20 +19564,6 @@
    "clicks": 30,
    "impressions": 78,
    "position": 7.6
-  },
-  {
-   "query": "عرض الرو الأخير مترجم كامل",
-   "page": "/",
-   "clicks": 26,
-   "impressions": 78,
-   "position": 2.6
-  },
-  {
-   "query": "عروض المصارعة مترجمة",
-   "page": "/",
-   "clicks": 16,
-   "impressions": 78,
-   "position": 2.4
   },
   {
    "query": "عرض الرو الاخير 2026",
@@ -19639,8 +19639,8 @@
    "query": "عروض المصارعة aew",
    "page": "/",
    "clicks": 14,
-   "impressions": 72,
-   "position": 4.4
+   "impressions": 73,
+   "position": 4.5
   },
   {
    "query": "مشاهدة عرض سيرفايفر سيريس 2026",
@@ -19664,6 +19664,13 @@
    "position": 3.2
   },
   {
+   "query": "مصارعة wwe",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 71,
+   "position": 11.3
+  },
+  {
    "query": "راسلينج مصارعة",
    "page": "/",
    "clicks": 46,
@@ -19678,18 +19685,18 @@
    "position": 2
   },
   {
-   "query": "مصارعة wwe",
-   "page": "/",
-   "clicks": 5,
-   "impressions": 70,
-   "position": 11.3
-  },
-  {
    "query": "تحميل عروض مصارعه",
    "page": "/shows/",
    "clicks": 16,
    "impressions": 69,
    "position": 2.9
+  },
+  {
+   "query": "مشاهدة المصارعة",
+   "page": "/",
+   "clicks": 10,
+   "impressions": 69,
+   "position": 4.1
   },
   {
    "query": "مصارعة اون لاين مترجم",
@@ -19706,13 +19713,6 @@
    "position": 5.3
   },
   {
-   "query": "مشاهدة المصارعة",
-   "page": "/",
-   "clicks": 10,
-   "impressions": 68,
-   "position": 4.1
-  },
-  {
    "query": "عرض الرو الاخير مترجم",
    "page": "/shows/wwe-raw-16-11-2026/",
    "clicks": 8,
@@ -19727,6 +19727,13 @@
    "position": 6.6
   },
   {
+   "query": "المصارعة الحرة العالمية",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 67,
+   "position": 8.1
+  },
+  {
    "query": "شبكة المصارعة",
    "page": "/",
    "clicks": 1,
@@ -19739,13 +19746,6 @@
    "clicks": 8,
    "impressions": 66,
    "position": 4.8
-  },
-  {
-   "query": "المصارعة الحرة العالمية",
-   "page": "/",
-   "clicks": 2,
-   "impressions": 66,
-   "position": 8.1
   },
   {
    "query": "عرض سيرفايفر سيريس 2026 مترجم",
@@ -19825,11 +19825,32 @@
    "position": 4.3
   },
   {
+   "query": "موقع مصارعة اون لاين",
+   "page": "/",
+   "clicks": 7,
+   "impressions": 61,
+   "position": 8.7
+  },
+  {
    "query": "مصارعة",
    "page": "/shows/",
    "clicks": 2,
    "impressions": 61,
    "position": 7.5
+  },
+  {
+   "query": "عرض راو",
+   "page": "/",
+   "clicks": 17,
+   "impressions": 60,
+   "position": 5.8
+  },
+  {
+   "query": "مشاهده عرض الرو الاخير",
+   "page": "/",
+   "clicks": 16,
+   "impressions": 60,
+   "position": 5.1
   },
   {
    "query": "بث مصارعه",
@@ -19858,27 +19879,6 @@
    "clicks": 1,
    "impressions": 60,
    "position": 6.6
-  },
-  {
-   "query": "عرض راو",
-   "page": "/",
-   "clicks": 17,
-   "impressions": 59,
-   "position": 5.8
-  },
-  {
-   "query": "مشاهده عرض الرو الاخير",
-   "page": "/",
-   "clicks": 16,
-   "impressions": 59,
-   "position": 5.1
-  },
-  {
-   "query": "موقع مصارعة اون لاين",
-   "page": "/",
-   "clicks": 7,
-   "impressions": 59,
-   "position": 8.7
   },
   {
    "query": "عروض aew",
@@ -19930,6 +19930,13 @@
    "position": 5.8
   },
   {
+   "query": "اخبار مصارعه",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 58,
+   "position": 6.2
+  },
+  {
    "query": "عرب ريسلنغ",
    "page": "/shows/raw-17-08-2026/",
    "clicks": 1,
@@ -19979,11 +19986,11 @@
    "position": 8.5
   },
   {
-   "query": "اخبار مصارعه",
-   "page": "/",
+   "query": "wwe raw مترجم",
+   "page": "/library/wwe-raw/",
    "clicks": 1,
    "impressions": 57,
-   "position": 6.2
+   "position": 4.9
   },
   {
    "query": "تحميل عرض سماك داون",
@@ -19998,6 +20005,13 @@
    "clicks": 25,
    "impressions": 56,
    "position": 1
+  },
+  {
+   "query": "مصارعه مترجم",
+   "page": "/",
+   "clicks": 16,
+   "impressions": 56,
+   "position": 2.7
   },
   {
    "query": "عرض سيرفايفر سيريس 2026",
@@ -20028,13 +20042,6 @@
    "position": 1
   },
   {
-   "query": "wwe raw مترجم",
-   "page": "/library/wwe-raw/",
-   "clicks": 1,
-   "impressions": 56,
-   "position": 4.9
-  },
-  {
    "query": "عرب راسلينج",
    "page": "/federations/274/",
    "clicks": 1,
@@ -20047,13 +20054,6 @@
    "clicks": 0,
    "impressions": 56,
    "position": 8.3
-  },
-  {
-   "query": "مصارعه مترجم",
-   "page": "/",
-   "clicks": 16,
-   "impressions": 55,
-   "position": 2.7
   },
   {
    "query": "ملخص عرض سماك داون الاخير مترجم",
@@ -20189,6 +20189,13 @@
    "position": 14.5
   },
   {
+   "query": "عرض الرو الاخير مترجم كامل",
+   "page": "/library/wwe-raw/",
+   "clicks": 4,
+   "impressions": 51,
+   "position": 4.9
+  },
+  {
    "query": "jacob henry",
    "page": "/en/news/mark-henrys-son-jacobs-timeline-for-wwe-arrival/",
    "clicks": 0,
@@ -20203,18 +20210,18 @@
    "position": 2.3
   },
   {
-   "query": "مشاهدة عروض wwe",
-   "page": "/",
-   "clicks": 15,
-   "impressions": 50,
-   "position": 2.5
-  },
-  {
    "query": "عرض سيرفايفر سيريس 2026 مترجم",
    "page": "/live/survivor-series-28-11-2026/",
    "clicks": 11,
    "impressions": 50,
    "position": 8
+  },
+  {
+   "query": "مصارعه مترجم",
+   "page": "/shows/",
+   "clicks": 11,
+   "impressions": 50,
+   "position": 2
   },
   {
    "query": "ملخص عرض الرو الاخير كامل",
@@ -20231,13 +20238,6 @@
    "position": 2.5
   },
   {
-   "query": "عرض الرو الاخير مترجم كامل",
-   "page": "/library/wwe-raw/",
-   "clicks": 4,
-   "impressions": 50,
-   "position": 5
-  },
-  {
    "query": "macoo.lol -maco4d",
    "page": "/news/%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%B9%D8%B1%D8%B6-lol-wrestling-mischief-night-mayhem-5-%D9%81%D9%88%D8%B2-%D9%85%D8%A7%D8%AA-%D9%85%D8%A7%D9%83%D9%88-%D9%81%D9%8A-%D8%A7%D9%84%D8%AD%D8%AF%D8%AB-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A/",
    "clicks": 0,
@@ -20252,11 +20252,11 @@
    "position": 1.1
   },
   {
-   "query": "مصارعه مترجم",
-   "page": "/shows/",
-   "clicks": 11,
+   "query": "عرض الرو الأخير",
+   "page": "/",
+   "clicks": 16,
    "impressions": 49,
-   "position": 2
+   "position": 6.2
   },
   {
    "query": "عرض سماك داون الأخير 2026",
@@ -20294,11 +20294,11 @@
    "position": 1.4
   },
   {
-   "query": "عرض الرو الأخير",
+   "query": "ملخص عرض الرو الاخير",
    "page": "/",
-   "clicks": 16,
+   "clicks": 7,
    "impressions": 48,
-   "position": 6.3
+   "position": 8.3
   },
   {
    "query": "المصارعة",
@@ -20329,11 +20329,11 @@
    "position": 6.7
   },
   {
-   "query": "ملخص عرض الرو الاخير",
+   "query": "مشاهدة عروض wwe",
    "page": "/",
-   "clicks": 7,
+   "clicks": 14,
    "impressions": 47,
-   "position": 8.4
+   "position": 2.5
   },
   {
    "query": "مصارعه حرة",
@@ -20427,6 +20427,20 @@
    "position": 6.1
   },
   {
+   "query": "عروض مصارعة عرب سيد",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 44,
+   "position": 7.4
+  },
+  {
+   "query": "wwe arabic",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 44,
+   "position": 6.9
+  },
+  {
    "query": "عرض الرو الاخير كامل مترجم",
    "page": "/",
    "clicks": 15,
@@ -20455,13 +20469,6 @@
    "position": 5
   },
   {
-   "query": "عروض مصارعة عرب سيد",
-   "page": "/",
-   "clicks": 2,
-   "impressions": 43,
-   "position": 7.4
-  },
-  {
    "query": "عرب راسلنغ",
    "page": "/",
    "clicks": 26,
@@ -20476,6 +20483,13 @@
    "position": 3.5
   },
   {
+   "query": "عرض الرو اليوم",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 42,
+   "position": 8.8
+  },
+  {
    "query": "عرض المصارعه الاخير",
    "page": "/",
    "clicks": 7,
@@ -20483,18 +20497,25 @@
    "position": 3.2
   },
   {
+   "query": "اخر عرض رو",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 42,
+   "position": 6.5
+  },
+  {
+   "query": "عرض المصارعه اليوم",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 42,
+   "position": 3.4
+  },
+  {
    "query": "tokyo dome beer vendor video",
    "page": "/en/news/tokyo-dome-considering-legal-action-after-unauthorized-video/",
    "clicks": 2,
    "impressions": 42,
    "position": 12.4
-  },
-  {
-   "query": "wwe arabic",
-   "page": "/",
-   "clicks": 1,
-   "impressions": 42,
-   "position": 6.9
   },
   {
    "query": "عرض سيرفايفر سيريس 2026 كامل",
@@ -20511,20 +20532,6 @@
    "position": 3.3
   },
   {
-   "query": "اخر عرض رو",
-   "page": "/",
-   "clicks": 5,
-   "impressions": 41,
-   "position": 6.5
-  },
-  {
-   "query": "عرض المصارعه اليوم",
-   "page": "/",
-   "clicks": 5,
-   "impressions": 41,
-   "position": 3.4
-  },
-  {
    "query": "عرض المصارعه",
    "page": "/shows/",
    "clicks": 2,
@@ -20537,6 +20544,13 @@
    "clicks": 0,
    "impressions": 41,
    "position": 10.4
+  },
+  {
+   "query": "عرض الرو كامل",
+   "page": "/",
+   "clicks": 15,
+   "impressions": 40,
+   "position": 3.9
   },
   {
    "query": "عرض سماك داون الاخير مترجم كامل",
@@ -20574,25 +20588,11 @@
    "position": 1.1
   },
   {
-   "query": "عرض الرو كامل",
-   "page": "/",
-   "clicks": 15,
-   "impressions": 39,
-   "position": 3.9
-  },
-  {
    "query": "مشاهدة عروض المصارعة",
    "page": "/",
    "clicks": 11,
    "impressions": 39,
    "position": 2.7
-  },
-  {
-   "query": "عرض الرو اليوم",
-   "page": "/",
-   "clicks": 8,
-   "impressions": 39,
-   "position": 8.9
   },
   {
    "query": "عرض سيرفايفر سيريس بث مباشر",
@@ -20756,6 +20756,13 @@
    "position": 1
   },
   {
+   "query": "عرض wwe اليوم",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 34,
+   "position": 6.4
+  },
+  {
    "query": "واتش راسلينج",
    "page": "/shows/",
    "clicks": 3,
@@ -20798,13 +20805,6 @@
    "position": 9.2
   },
   {
-   "query": "عرض wwe اليوم",
-   "page": "/",
-   "clicks": 3,
-   "impressions": 33,
-   "position": 6.4
-  },
-  {
    "query": "مشاهدة عروض wwe",
    "page": "/shows/",
    "clicks": 3,
@@ -20840,6 +20840,13 @@
    "position": 7.7
   },
   {
+   "query": "تحميل عروض المصارعة الحرة",
+   "page": "/shows/",
+   "clicks": 24,
+   "impressions": 32,
+   "position": 1.1
+  },
+  {
    "query": "wwe survivor series 2026 مترجم",
    "page": "/live/survivor-series/",
    "clicks": 6,
@@ -20861,6 +20868,13 @@
    "position": 4.2
   },
   {
+   "query": "مصارعة حرة عرب سيد",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 32,
+   "position": 8
+  },
+  {
    "query": "wwe عربي",
    "page": "/federation/wwe/",
    "clicks": 1,
@@ -20873,6 +20887,13 @@
    "clicks": 1,
    "impressions": 32,
    "position": 5.5
+  },
+  {
+   "query": "تحميل عروض المصارعة الحرة",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 32,
+   "position": 3.5
   },
   {
    "query": "تحميل مصارعه",
@@ -20889,13 +20910,6 @@
    "position": 8.8
   },
   {
-   "query": "تحميل عروض المصارعة الحرة",
-   "page": "/shows/",
-   "clicks": 23,
-   "impressions": 31,
-   "position": 1.1
-  },
-  {
    "query": "wwe crown jewel 2026 download",
    "page": "/en/shows/wwe-crown-jewel-2026/",
    "clicks": 6,
@@ -20910,13 +20924,6 @@
    "position": 4.6
   },
   {
-   "query": "مصارعة حرة عرب سيد",
-   "page": "/",
-   "clicks": 3,
-   "impressions": 31,
-   "position": 8.2
-  },
-  {
    "query": "اخر عرض مصارعه",
    "page": "/",
    "clicks": 2,
@@ -20929,13 +20936,6 @@
    "clicks": 1,
    "impressions": 31,
    "position": 6.2
-  },
-  {
-   "query": "تحميل عروض المصارعة الحرة",
-   "page": "/",
-   "clicks": 1,
-   "impressions": 31,
-   "position": 3.5
   },
   {
    "query": "مشاهدة عرض الرو الاخير",
@@ -21015,6 +21015,13 @@
    "position": 10.4
   },
   {
+   "query": "مصارعة بث مباشر",
+   "page": "/",
+   "clicks": 2,
+   "impressions": 29,
+   "position": 7.3
+  },
+  {
    "query": "arab-wrestling",
    "page": "/shows/",
    "clicks": 1,
@@ -21085,14 +21092,14 @@
    "position": 8.3
   },
   {
-   "query": "مصارعة اليوم",
+   "query": "عرض raw",
    "page": "/",
    "clicks": 2,
    "impressions": 28,
-   "position": 7.4
+   "position": 6.4
   },
   {
-   "query": "مصارعة بث مباشر",
+   "query": "مصارعة اليوم",
    "page": "/",
    "clicks": 2,
    "impressions": 28,
@@ -21118,6 +21125,13 @@
    "clicks": 0,
    "impressions": 28,
    "position": 5.6
+  },
+  {
+   "query": "مشاهده عرض الرو الاخير",
+   "page": "/library/wwe-raw/",
+   "clicks": 6,
+   "impressions": 27,
+   "position": 6.2
   },
   {
    "query": "عرض سماك داون الاخير",
@@ -21153,13 +21167,6 @@
    "clicks": 3,
    "impressions": 27,
    "position": 8.6
-  },
-  {
-   "query": "عرض raw",
-   "page": "/",
-   "clicks": 2,
-   "impressions": 27,
-   "position": 6.2
   },
   {
    "query": "عرض الرو مترجم",
@@ -21216,13 +21223,6 @@
    "clicks": 7,
    "impressions": 26,
    "position": 7.3
-  },
-  {
-   "query": "مشاهده عرض الرو الاخير",
-   "page": "/library/wwe-raw/",
-   "clicks": 6,
-   "impressions": 26,
-   "position": 6.1
   },
   {
    "query": "بث مباشر مصارعه",
@@ -21575,6 +21575,13 @@
    "position": 7.5
   },
   {
+   "query": "نتائج عرض الرو الأخير 2026",
+   "page": "/",
+   "clicks": 3,
+   "impressions": 20,
+   "position": 9.1
+  },
+  {
    "query": "ريسلينج",
    "page": "/shows/",
    "clicks": 2,
@@ -21652,13 +21659,6 @@
    "position": 2.6
   },
   {
-   "query": "نتائج عرض الرو الأخير 2026",
-   "page": "/",
-   "clicks": 3,
-   "impressions": 19,
-   "position": 9.1
-  },
-  {
    "query": "survivor series 2026",
    "page": "/en/news/possible-wwe-survivor-series-wargames-2026-plans-revealed/",
    "clicks": 1,
@@ -21701,6 +21701,13 @@
    "position": 8.6
   },
   {
+   "query": "عرض راو الاخير",
+   "page": "/",
+   "clicks": 1,
+   "impressions": 19,
+   "position": 3.8
+  },
+  {
    "query": "موقع المصارعه",
    "page": "/shows/",
    "clicks": 1,
@@ -21734,6 +21741,13 @@
    "clicks": 6,
    "impressions": 18,
    "position": 3.1
+  },
+  {
+   "query": "عرض ريسلبالوزا",
+   "page": "/",
+   "clicks": 5,
+   "impressions": 18,
+   "position": 7.7
   },
   {
    "query": "بث مباشر مصارعة",
@@ -21834,13 +21848,6 @@
    "position": 5.6
   },
   {
-   "query": "عرض راو الاخير",
-   "page": "/",
-   "clicks": 1,
-   "impressions": 17,
-   "position": 3.6
-  },
-  {
    "query": "عرض سماكداون الاخير",
    "page": "/library/wwe-smackdown/",
    "clicks": 1,
@@ -21874,13 +21881,6 @@
    "clicks": 5,
    "impressions": 16,
    "position": 10.6
-  },
-  {
-   "query": "عرض ريسلبالوزا",
-   "page": "/",
-   "clicks": 5,
-   "impressions": 16,
-   "position": 7.7
   },
   {
    "query": "عرض مصارعة",
@@ -21958,6 +21958,13 @@
    "clicks": 0,
    "impressions": 16,
    "position": 8.8
+  },
+  {
+   "query": "مصارعة حرة مترجمة",
+   "page": "/",
+   "clicks": 8,
+   "impressions": 15,
+   "position": 2.5
   },
   {
    "query": "عرض سماك داون الاخير كامل ومترجم",
