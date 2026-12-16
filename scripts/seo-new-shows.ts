@@ -175,10 +175,18 @@ export function inspectionQueue(pages: Record<string, Page>, now: number, has: (
 
 /** The weekly look at every listed page (stories aside: they are out of Google on purpose, _data/newsInGoogle.js): never
  *  asked about first, then the one asked longest ago. The new-page queue keeps its own faster rhythm (INCIDENTS #1718). */
+/** A page Google lacks is not left for a week: asked about again half an hour after a notice, and every six hours until it is
+ *  in (INCIDENTS #1722). */
+function coverageDue(p: Page | undefined, now: number): boolean {
+  const asked = Date.parse(p?.inspected || "") || 0, sent = Date.parse(p?.directAt || "") || 0;
+  if (!p || !asked || p.indexedAt) return now - asked >= COVERAGE_EVERY_MS;
+  return now - asked >= 6 * H || (sent >= asked && now - sent >= H / 2);
+}
+
 export function coverageQueue(listed: string[], pages: Record<string, Page>, now: number, max = COVERAGE_PER_RUN): string[] {
   const at = (u: string) => Date.parse(pages[u]?.inspected || "") || 0;
-  return listed.filter(u => !/\/news\/[^/]+\/$/.test(u) && now - at(u) >= COVERAGE_EVERY_MS)
-    .sort((a, b) => at(a) - at(b)).slice(0, max);
+  return listed.filter(u => !/\/news\/[^/]+\/$/.test(u) && coverageDue(pages[u], now))
+    .sort((a, b) => Number(!!pages[b]?.inspected && !pages[b]?.indexedAt) - Number(!!pages[a]?.inspected && !pages[a]?.indexedAt) || at(a) - at(b)).slice(0, max);
 }
 
 /** Write Google's answer on a page. A page that was in Google and is not any more loses its «indexedAt», so the notices for
