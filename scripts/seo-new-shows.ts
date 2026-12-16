@@ -8,6 +8,8 @@
 //   4. every hour, what people search when Google shows each new page — every query, its position, impressions
 //      and clicks (INCIDENTS #365) — and a problem for each query people use where the page isn't in the first 3,
 //      so the monitoring round knows exactly which words to work on, show by show
+//   5. every page in the sitemap asked about once a week, old shows too: the ones that fell out of Google, or that it never
+//      came to, are named in the report and get a notice again (INCIDENTS #1718)
 // Only search engines see any of this — nothing on the page changes (the owner's rule).
 //   npx tsx scripts/seo-new-shows.ts      (GSC_SERVICE_ACCOUNT for steps 1–2 on Google; IndexNow needs nothing)
 // Writes seo/new-shows.json (state) and seo/new-shows.md (what to fix), read by the monitoring rounds.
@@ -25,9 +27,15 @@ const READ_SCOPE = "https://www.googleapis.com/auth/webmasters.readonly";
 const INDEXING_SCOPE = "https://www.googleapis.com/auth/indexing";
 const H = 3600_000;
 const INSPECT_PER_RUN = 40;
+// Every page of the site Google should have, not only the new ones: asked about again every week, so an old show that falls
+// out of Google is seen (INCIDENTS #1718). ~800 pages: two runs a week, far under Google's 2,000 questions a day.
+const COVERAGE_PER_RUN = 400;
+export const COVERAGE_EVERY_MS = 7 * 24 * H;
+/** the day every show's head was cleaned (INCIDENTS #1686): pages Google has not read since still show it the old one */
+const CLEANED_AT = Date.parse("2026-12-16T04:00:00Z");
 
 export interface QueryStat { q: string; clicks: number; impressions: number; position: number }
-interface Page { firstSeen: string; lastmod: string; pinged?: string; inspected?: string; verdict?: string; coverage?: string; indexedAt?: string; queries?: QueryStat[]; queriesAt?: string; googleCanonical?: string; crawledAt?: string; directAt?: string }
+interface Page { firstSeen: string; lastmod: string; pinged?: string; inspected?: string; verdict?: string; coverage?: string; indexedAt?: string; queries?: QueryStat[]; queriesAt?: string; googleCanonical?: string; crawledAt?: string; directAt?: string; lostAt?: string }
 interface State { pages: Record<string, Page>; sitemapPinged?: string; indexingApi?: { at: string; sent: number; error?: string } }
 
 /** Watch pages: one show, recap or nostalgia episode, a program's library page, and a live page («بث مباشر», INCIDENTS #1537). */
@@ -165,6 +173,38 @@ export function inspectionQueue(pages: Record<string, Page>, now: number, has: (
     .slice(0, max).map(([u]) => u);
 }
 
+/** The weekly look at every listed page (stories aside: they are out of Google on purpose, _data/newsInGoogle.js): never
+ *  asked about first, then the one asked longest ago. The new-page queue keeps its own faster rhythm (INCIDENTS #1718). */
+export function coverageQueue(listed: string[], pages: Record<string, Page>, now: number, max = COVERAGE_PER_RUN): string[] {
+  const at = (u: string) => Date.parse(pages[u]?.inspected || "") || 0;
+  return listed.filter(u => !/\/news\/[^/]+\/$/.test(u) && now - at(u) >= COVERAGE_EVERY_MS)
+    .sort((a, b) => at(a) - at(b)).slice(0, max);
+}
+
+/** Write Google's answer on a page. A page that was in Google and is not any more loses its «indexedAt», so the notices for
+ *  stuck and stale pages take it up again, and the report names it. */
+export function applyInspection(p: Page, r: any, url: string, now: number): void {
+  p.inspected = new Date(now).toISOString();
+  p.verdict = r.verdict || "";
+  p.coverage = r.coverageState || "";
+  // the page Google chose as the original, when it isn't this one: why «Duplicate, Google chose a different
+  // canonical» happens, page by page (INCIDENTS #366)
+  p.googleCanonical = r.googleCanonical && r.googleCanonical !== url ? r.googleCanonical : "";
+  p.crawledAt = r.lastCrawlTime || p.crawledAt || "";
+  if (r.verdict === "PASS") { p.indexedAt = p.indexedAt || new Date(now).toISOString(); delete p.lostAt; }
+  else if (r.verdict && p.indexedAt) { delete p.indexedAt; p.lostAt = new Date(now).toISOString(); }
+}
+
+/** A show or nostalgia page Google knows of but never came to, long after its first days: it got its one notice (or none —
+ *  /shows/cmll-93-aniversario-2026/ sat «discovered, not indexed» from October) and nobody asked again. One notice a week. */
+export function stuckShowPages(pages: Record<string, Page>, now: number, max = 10, listed: (u: string) => boolean = () => true): string[] {
+  return Object.entries(pages)
+    .filter(([u, p]) => /^https:\/\/arab-wrestling\.com\/(?:shows|nostalgia)\/[^/]+\/$/.test(u) && listed(u) && !p.indexedAt && !p.crawledAt && !!p.inspected
+      && now - Date.parse(p.firstSeen) > 72 * H && (!p.directAt || now - Date.parse(p.directAt) > DIRECT_RETRY_MS))
+    .sort((a, b) => (Date.parse(a[1].directAt || "") || 0) - (Date.parse(b[1].directAt || "") || 0))
+    .slice(0, max).map(([u]) => u);
+}
+
 /** Google's Indexing API: «this URL is new or changed, crawl it». Failure (API not enabled for the service account's
  *  project, or the account isn't an owner of the property) is logged in the report and the sitemap still goes. */
 async function notifyGoogle(token: string, urls: string[]): Promise<{ ok: number; error?: string }> {
@@ -213,7 +253,7 @@ async function main() {
     // New pages, and pages from the last 3 days Google still doesn't have that never got the direct notice
     const waiting = Object.entries(state.pages).filter(([u, p]) => !p.indexedAt && !p.directAt && lastmodOf.has(u)
       && now - Date.parse(p.firstSeen) < 72 * H).map(([u]) => u);
-    const direct = [...new Set([...indexingCandidates([...new Set([...ready, ...waiting])]), ...stuckLibraryPages(state.pages, now, 5, u => lastmodOf.has(u)), ...staleCrawlPages(state.pages, now, 5, u => lastmodOf.has(u))])];
+    const direct = [...new Set([...indexingCandidates([...new Set([...ready, ...waiting])]), ...stuckLibraryPages(state.pages, now, 5, u => lastmodOf.has(u)), ...stuckShowPages(state.pages, now, 10, u => lastmodOf.has(u)), ...staleCrawlPages(state.pages, now, 5, u => lastmodOf.has(u))])];
     if (site && direct.length) {
       const res = await accessToken(sa, INDEXING_SCOPE).then(t => notifyGoogle(t, direct)).catch((e: any) => ({ ok: 0, error: String(e?.message || e).slice(0, 300) }));
       state.indexingApi = { at: new Date(now).toISOString(), sent: res.ok, ...(res.error ? { error: res.error } : {}) };
@@ -235,17 +275,31 @@ async function main() {
       const p = state.pages[u];
       try {
         const d = await api(readToken, "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", { inspectionUrl: u, siteUrl: site, languageCode: "ar" });
-        const r = d.inspectionResult?.indexStatusResult || {};
-        p.inspected = new Date(now).toISOString();
-        p.verdict = r.verdict || "";
-        p.coverage = r.coverageState || "";
-        // the page Google chose as the original, when it isn't this one: why «Duplicate, Google chose a different
-        // canonical» happens, page by page (INCIDENTS #366)
-        p.googleCanonical = r.googleCanonical && r.googleCanonical !== u ? r.googleCanonical : "";
-        p.crawledAt = r.lastCrawlTime || p.crawledAt || "";
-        if (r.verdict === "PASS") p.indexedAt = p.indexedAt || new Date(now).toISOString();
+        applyInspection(p, d.inspectionResult?.indexStatusResult || {}, u, now);
       } catch (e: any) { console.log(`[SEO] inspect ${path_(u)}: ${e.message}`); }
     }
+  }
+
+  // 2b. the weekly look at every other page
+  if (site && readToken) {
+    const queue = coverageQueue(entries.map(e => e.loc), state.pages, now);
+    let asked = 0, stop = "";
+    const worker = async () => {
+      while (queue.length && !stop) {
+        const u = queue.shift()!;
+        try {
+          const d = await api(readToken, "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect", { inspectionUrl: u, siteUrl: site, languageCode: "ar" });
+          const p = (state.pages[u] ||= { firstSeen: new Date(now).toISOString(), lastmod: lastmodOf.get(u) || "", pinged: "before tracking" });
+          applyInspection(p, d.inspectionResult?.indexStatusResult || {}, u, now); asked++;
+        } catch (e: any) {
+          // over the day's or the minute's allowance: the rest wait for the next run
+          if (/429|quota|rate/i.test(String(e?.message))) stop = String(e.message).slice(0, 160);
+          else console.log(`[SEO] inspect ${path_(u)}: ${String(e?.message).slice(0, 160)}`);
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: 5 }, worker));
+    console.log(`[SEO] coverage: ${asked} page(s) asked about${stop ? ` — stopped: ${stop}` : ""}`);
   }
 
   // 4. what people search when Google shows each page of the last 14 days (the last 7 days, fresh data included)
@@ -283,6 +337,23 @@ async function main() {
     if (p.indexedAt && age >= 5 * 24 && pf && pf.impressions >= 30 && pf.position > 3) problems.push(`- متفهرسة بس ترتيبها ${pf.position.toFixed(1)} (${pf.impressions} ظهور): ${path_(u)} — حسّن العنوان والوصف والبيانات المنظمة`);
     for (const w of weakQueries(p.queries)) problems.push(`- «${w.q}» ترتيبها ${w.position.toFixed(1)} (${w.impressions} ظهور، ${w.clicks} نقرة): ${path_(u)} — خليها في أول ٣`);
   }
+  // every listed page, by section: how many Google has, how many it read since the heads were cleaned, and which it lacks
+  const SECTIONS: [string, string][] = [["shows", "العروض"], ["nostalgia", "النوستالجيا"], ["library", "المكتبة"], ["live", "البث المباشر"], ["", "باقي الصفحات"]];
+  const sectionOf = (u: string) => { const k = u.replace(ORIGIN, "").split("/")[1] || ""; return SECTIONS.some(x => x[0] === k) ? k : ""; };
+  const listedPages = entries.map(e => e.loc).filter(u => !/\/news\/[^/]+\/$/.test(u));
+  const missing = listedPages.filter(u => state.pages[u]?.inspected && !state.pages[u].indexedAt);
+  const coverage = [
+    `## كل صفحات الموقع في جوجل`,
+    `| القسم | الصفحات | في جوجل | مش في جوجل | لسه ماتسألش عنها | جوجل قراها بعد تنظيف ١٦ ديسمبر |`,
+    `|---|---|---|---|---|---|`,
+    ...SECTIONS.map(([k, name]) => {
+      const l = listedPages.filter(u => sectionOf(u) === k), n = (f: (p: Page) => boolean) => l.filter(u => state.pages[u] && f(state.pages[u])).length;
+      const known = n(p => !!p.inspected);
+      return `| ${name} | ${l.length} | ${n(p => !!p.indexedAt)} | ${n(p => !!p.inspected && !p.indexedAt)} | ${l.length - known} | ${n(p => Date.parse(p.crawledAt || "") >= CLEANED_AT)} |`;
+    }),
+    ...missing.map(u => { const p = state.pages[u]; return `- مش في جوجل: ${path_(u)} — ${p.coverage || p.verdict || "؟"}${p.lostAt ? ` (كانت فيه وخرجت، اتعرف ${p.lostAt.slice(0, 10)})` : ""}${p.crawledAt ? ` (آخر زحف ${p.crawledAt.slice(0, 10)})` : ""}`; }),
+    ``,
+  ];
   if (state.indexingApi?.error) problems.unshift(`- إشعار جوجل المباشر (Indexing API) فشل ${state.indexingApi.at}: ${state.indexingApi.error} — فعّل «Web Search Indexing API» لمشروع حساب الخدمة وخليه «مالك» (Owner) في Search Console`);
   const lines = [
     `# الصفحات الجديدة في البحث`,
@@ -292,6 +363,7 @@ async function main() {
     `## مشاكل لازم تتصلح`,
     problems.length ? problems.join("\n") : "- مفيش",
     ``,
+    ...coverage,
     `## آخر ١٤ يوم`,
     `| الصفحة | ظهرت | اتبعتت | جوجل | نقرات | ظهور | الترتيب |`,
     `|---|---|---|---|---|---|---|`,

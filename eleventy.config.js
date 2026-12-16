@@ -1668,9 +1668,10 @@ module.exports = function(eleventyConfig) {
       .filter(function(x, n, all) { return all.findIndex(function(y) { return y.ar === x.ar; }) === n; });
     return [];
   });
-  // One entry per page of a program's shows (20 per page, like «عروض المصارعة»):
-  // /library/<slug>/, /library/<slug>/2/, …
-  const LIBRARY_PAGE_SIZE = 20;
+  // One entry per page of a program's shows: /library/<slug>/, /library/<slug>/2/, …
+  // 60 per page, over a year of a weekly show: page 2 is out of Google (sitelinks), so at 20 the 21st RAW (03.08.2026) had no
+  // link left on any page Google reads, and every weekly program would have followed it (INCIDENTS #1718)
+  const LIBRARY_PAGE_SIZE = 60;
   eleventyConfig.addCollection("libraryPages", function(collectionApi) {
     const pages = [];
     const allProgs = buildLibrary(collectionApi);
