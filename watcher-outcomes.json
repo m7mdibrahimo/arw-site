@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2348309/wwe-worlds-collide-doomsday-spoilers-december-15-orlando-espn": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2026-12-16T18:30:14.069Z"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2167,10 +2172,5 @@
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ شهر، منذ شهر",
   "retry": true,
   "at": "2026-12-11T15:35:17.589Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-results-12-11-26-tournament-final-set": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T15:00:29.516Z"
  }
 }
