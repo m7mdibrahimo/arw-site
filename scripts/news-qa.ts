@@ -923,6 +923,8 @@ const RULES: Rule[] = [
   // «المواجهة لم تذكر نتائجها تفصيليا في النص المتاح، وتصحيح الخطأ الإملائي: «…»» went live as a match's text (INCIDENTS #1672)
   { code: "editor_note", severity: "error", re: /(?:وتصحيح|تصحيح)\s+(?:ال)?(?:خطأ|أخطاء)\s+(?:ال)?(?:إملائي|نحوي|لغوي)|الخطأ\s+(?:الإملائي|النحوي|اللغوي)|(?:في|من|حسب)\s+(?:النص|المصدر)\s+(?:المتاح|المتوفر|المرفق|الإنجليزي|الأصلي)(?![ء-ي])/g, message: "ملاحظة من المحرر عن النص أو المصدر اتكتبت جوه الخبر («في النص المتاح»، «تصحيح الخطأ الإملائي») — احذفها واكتب الجملة نفسها بس", fields: ["title", "body"] },
   { code: "editor_note", severity: "error", re: /(?:حسب|بحسب|وفق|وفقا\s+ل|طبقا\s+ل)\s*(?:ال)?قواعد\s+(?:اللغة|النحو|الدليل|التحرير|الإملاء|الأسلوب|جمع|المثنى)|قواعد\s+(?:جمع|المثنى|النحو|الإملاء|الدليل|التحرير)|جمع\s+(?:المؤنث|المذكر)(?:\s+(?:السالم|والمثنى))?|صيغة\s+(?:المثنى|الجمع)|(?<![\u0600-\u06FF])(?:وال|ال)مثنى(?![\u0600-\u06FF])|تكرار\s+الاسم/g, message: "ملاحظة نحوية من المحرر اتكتبت جوه الخبر (مثل: حسب قواعد جمع المؤنث والمثنى) — احذفها", fields: ["title", "body"] },
+  // «دون … إضافات خارج المصدر»: the writer's rule told to the reader (Worlds Collide: Doomsday, INCIDENTS #1700)
+  { code: "editor_note", severity: "error", re: /(?:إضاف(?:ة|ات)|معلومات|تفاصيل|شيء|نتائج|كلام)\s+(?:من\s+)?خارج\s+المصدر(?![ء-ي])/g, message: "قاعدة من تعليمات الكاتب اتكتبت جوه الخبر («دون إضافات خارج المصدر») — احذفها", fields: ["title", "body"] },
   { code: "empty_brackets", severity: "error", re: /\(\s*\)|\[\s*\]|«\s*»|""/g, message: "أقواس أو علامات تنصيص فاضية" },
   { code: "english_jargon", severity: "error", re: new RegExp(`[${AR}]\\s+(?:segment|promo|promoter|heel|babyface|face turn|heel turn|feud|spot|push|booking|booker|squash|botch|kayfabe|go-home|angle|storyline|run-in|pop(?!['’])|heat|tag team(?!\\s+classic)|finisher|jobber|mic skills|main event|midcard|house show)\\b|(?<!عرض|TNA)\\s+impact\\s+(?=ال)|\\b(?:segment|promo|heel|babyface|feud|booking|squash|botch|kayfabe|go-home|storyline)\\s+[${AR}]`, "gi"), message: "مصطلح مصارعة إنجليزي داخل جملة عربية (مثل segment ← فقرة، promo ← خطاب/حوار)", fields: ["title", "body"] },
   { code: "english_title_name", severity: "error", re: new RegExp(`[${AR}]\\s+(?:[A-Z][A-Za-z']+\\s+){0,4}(?:(?<!Fighting\\s)Championships?(?!\\s+Wrestling)|Titles?)\\b`, "g"), message: "اسم لقب بالإنجليزي داخل النص (يُكتب بالعربية: بطولة العالم للوزن الثقيل...). أسماء الدورات (Cup/Classic/Tournament) تبقى بالإنجليزي", fields: ["title", "body"] },
@@ -2497,6 +2499,15 @@ export function liveEventInResults(title: string, body: string, sourceTitle: str
   return { title: fixedTitle, body: fixedBody };
 }
 
+/** The results of a taping that hasn't aired («WWE Worlds Collide: Doomsday Spoilers (12/15/26)», on air the next day) went out
+ *  titled «نتائج عرض … فوز كودي رودز في الحدث الرئيسي» (INCIDENTS #1700): the title says it is a taping and never names a winner. */
+export function tapingResultsTitle(title: string, sourceTitle: string): string {
+  if (!/\bspoilers?\b|\btap(?:ing|ings|ed)\b/i.test(sourceTitle || "") || !/^نتائج\s+(?:تسجيل\s+|تسريبات\s+|تسجيلات\s+)?عرض\s/.test(title || "")) return title;
+  const t = title.replace(/^نتائج\s+(?:تسجيل\s+|تسريبات\s+|تسجيلات\s+)?عرض\s/, "نتائج تسجيلات عرض ");
+  const m = t.match(/^(.*\)|[^:]*):\s*([^:]+)$/);
+  return m && /(?<![ء-ي])(?:و|ب)?(?:فوز|[يت]فوز(?:ون|ان)?|[يت]توج(?:ون)?|تتويج|[يت]حتفظ(?:ون)?|احتفاظ|[يت]هزم(?:ون)?|هزيمة|[يت]نتزع(?:ون)?|[يت]تغلب(?:ون)?|[يت]خسر(?:ون)?|خسارة|[يت]سقط|بطل(?:ة)?\s+جديد(?:ة)?|أبطال\s+جدد)(?![ء-ي])/.test(m[2]) ? m[1].trim() : t;
+}
+
 export function resultsTitleOutcome(title: string, body: string): string {
   if (!/^نتائج\s+(?:عرض|نهائي|الليلة|تسريبات)/.test(title)) return title;
   const byMain = mainEventTitle(title, body);
@@ -3283,6 +3294,10 @@ export function autoFix(text: string): string {
     // المواجهات كما وردت في العرض---» (CMLL Lunes Clásico 02/11 — INCIDENTS #1029). It says nothing and its
     // «---» glued to the end (and the lone separator before it) rendered as stray lines on the page.
     .replace(/(?:(?:^|\n)[ \t]*-{3,}[ \t]*\n+)?(?:^|\n)[ \t]*لا\s+(?:توجد\s+)?(?:أي\s+)?تفاصيل\s+(?:أخرى|إضافية)[^\n]*(?=\n|$)/g, "\n")
+    // The prompt's own rule copied into the report: «دون تكرار أي نتيجة أو إضافات خارج المصدر، إليكم تفاصيل المواجهات…: ---»
+    // (Worlds Collide: Doomsday, INCIDENTS #1700). The rule goes, the sentence stays; a «---» glued to its end goes too.
+    .replace(/(^|\n|[.!؟][ \t])([ \t]*)(?:دون|بدون|من غير)\s+(?:تكرار|إضافة|أي\s+إضاف)[^\n.،]{0,60}خارج\s+المصدر[ \t]*[،:.]?[ \t]*/g, "$1$2")
+    .replace(/([ء-ي»)][^\n]*?[ء-ي»)][ \t]*[.:]?)[ \t]+-{3,}[ \t]*(?=\n|$)/g, "$1")
     // Self-promotion lines («لا تنسى زيارة موقعنا باستمرار…», «لا تنسى الفواصل…»)
     .replace(/(^|\n)[ \t]*لا\s+تنس[ىي][^\n]*(?=\n|$)/g, "$1")
     // Leftovers of the old glossary: «(بطولة WWE الموحدة - بطل (الاتحاد))», «بطولة X (بطل (الاتحاد للفرق))»

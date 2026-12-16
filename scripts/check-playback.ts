@@ -12,6 +12,10 @@
 import fs from "fs";
 import path from "path";
 import { spawn } from "child_process";
+import matter from "gray-matter";
+import { pageTimes } from "../lib/page-dates.cjs";
+import { showPath } from "../lib/show-permalink.cjs";
+import { arabicSlug } from "../lib/slug.cjs";
 
 const ORIGIN = "https://arab-wrestling.com";
 const OUT = path.join(process.cwd(), "_data", "videoLinks.json");
@@ -189,17 +193,40 @@ async function fetchText(u: string, tries = 3): Promise<string> {
   throw err;
 }
 
-async function recentPages(days: number): Promise<string[]> {
-  const xml = await fetchText(`${ORIGIN}/sitemap.xml`);
-  const cut = Date.now() - days * 86400_000;
-  const out: string[] = [];
-  for (const m of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
-    const loc = (m[1].match(/<loc>\s*([^<\s]+)\s*<\/loc>/) || [])[1] || "";
-    const lastmod = (m[1].match(/<lastmod>\s*([^<\s]+)\s*<\/lastmod>/) || [])[1] || "";
-    if (/^https:\/\/arab-wrestling\.com\/(shows|recaps|nostalgia)\/[^/]+\/$/.test(loc) && lastmod && Date.parse(lastmod) >= cut) out.push(loc);
+/** Every show and nostalgia page's address and when its file last really changed. */
+export function contentPages(root = process.cwd()): Map<string, number> {
+  const out = new Map<string, number>();
+  for (const kind of ["shows", "nostalgia"]) {
+    const dir = path.join(root, "content", kind);
+    if (!fs.existsSync(dir)) continue;
+    for (const f of fs.readdirSync(dir).filter(x => x.endsWith(".md"))) {
+      const data: any = matter(fs.readFileSync(path.join(dir, f), "utf-8")).data;
+      const url = data.permalink ? String(data.permalink).replace(/index\.html$/, "")
+        : kind === "shows" ? showPath(f, data.title, dir) : `/nostalgia/${arabicSlug(data.title || f.replace(/\.md$/, ""))}/`;
+      out.set(url, pageTimes(`./content/${kind}/${f}`, data.date, data).modified);
+    }
   }
   return out;
 }
+
+/** The live pages whose own file changed inside the window. The day comes from the file, never from the sitemap's <lastmod>:
+ *  that one says «16 December» on every old show since their heads changed (INCIDENTS #1690), so the check played all 620
+ *  pages, ran out of its 90 minutes and saved nothing (INCIDENTS #1700). */
+export function pagesInWindow(xml: string, changed: Map<string, number>, days: number, now = Date.now()): string[] {
+  const cut = now - days * 86400_000;
+  return [...xml.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map(m => m[1]).filter(loc => {
+    let p = loc.replace(ORIGIN, "");
+    try { p = decodeURI(p); } catch {}
+    return (changed.get(p) ?? 0) >= cut;
+  });
+}
+
+async function recentPages(days: number): Promise<string[]> {
+  return pagesInWindow(await fetchText(`${ORIGIN}/sitemap.xml`), contentPages(), days);
+}
+
+/** No new server is started after this long, so what was checked is always saved before the job's 90 minutes end (INCIDENTS #1700). */
+export const RUN_LIMIT_MS = 60 * 60_000;
 
 class Browser {
   ws!: WebSocket; id = 0; pend = new Map<number, (m: any) => void>(); proc: any;
@@ -310,6 +337,7 @@ async function main() {
   prev.links = prev.links || {};
   const pages = pagesArg.length ? pagesArg : await recentPages(days);
   const b = new Browser(); await b.start();
+  const startedAt = Date.now();
   const results: { url: string; page: string; status: string; reason: string }[] = [];
   try {
     const jobs: { page: string; url: string; index: number }[] = [];
@@ -323,7 +351,7 @@ async function main() {
     const workers = Math.max(1, Number(args[args.indexOf("--parallel") + 1]) || 4);
     let next = 0;
     await Promise.all(Array.from({ length: workers }, async () => {
-      while (next < jobs.length) {
+      while (next < jobs.length && Date.now() - startedAt < RUN_LIMIT_MS) {
         const { page, url, index } = jobs[next++];
         const ev = await b.play(page, url, index).catch((e: Error) => ({ mediaOk: [], mediaFail: [], playerErrors: [], frameText: `checker error ${e.message}`, progressed: false }));
         let c = classify(ev, url);
