@@ -1,74 +1,86 @@
 {
+ "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T02:45:47.769Z"
+ },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:27.526Z"
+  "at": "2026-12-16T02:45:47.477Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:27.020Z"
+  "at": "2026-12-16T02:45:47.145Z"
+ },
+ "https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12": {
+  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Devious Cass، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
+  "retry": true,
+  "at": "2026-12-16T02:45:47.020Z",
+  "tries": 11,
+  "lastTry": "2026-12-16T02:45:47.020Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:26.601Z",
+  "at": "2026-12-16T02:44:55.881Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:26.283Z"
+  "at": "2026-12-16T02:44:55.676Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:26.167Z"
+  "at": "2026-12-16T02:44:55.595Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:26.018Z"
+  "at": "2026-12-16T02:44:55.498Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:25.834Z"
+  "at": "2026-12-16T02:44:55.379Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:25.650Z"
+  "at": "2026-12-16T02:44:55.260Z"
  },
  "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:25.501Z",
+  "at": "2026-12-16T02:44:55.161Z",
   "tries": 6,
   "lastTry": "2026-12-15T22:15:51.016Z"
  },
  "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:25.260Z"
+  "at": "2026-12-16T02:44:55.006Z"
  },
  "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:24.736Z"
+  "at": "2026-12-16T02:44:54.667Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:24.588Z",
+  "at": "2026-12-16T02:44:54.569Z",
   "tries": 2,
   "lastTry": "2026-12-15T16:47:10.746Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T02:40:24.432Z"
+  "at": "2026-12-16T02:44:54.464Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-15-kendal-grey-appears-aaa-trios-titles-bout": {
   "reason": "المراجعة رفضته: اسمين مصارعين جنب بعض من غير «و» («بين أوستن آريز لابرون كوزون») — اكتب «بين أوستن آريز ولابرون كوزون»، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
@@ -83,13 +95,6 @@
   "at": "2026-12-16T02:22:23.727Z",
   "tries": 1,
   "lastTry": "2026-12-16T02:22:23.727Z"
- },
- "https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Devious Cass، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-12-16T02:20:39.981Z",
-  "tries": 10,
-  "lastTry": "2026-12-16T02:20:39.981Z"
  },
  "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
   "reason": "المراجعة رفضته: نفس العبارة (٣ كلمات أو أكتر) مكتوبة مرتين ورا بعض («في مركز أداء WWE في مركز أداء WWE») — اكتبها مرة واحدة، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
@@ -2119,10 +2124,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T07:49:51.277Z"
- },
- "https://www.fightful.com/wrestling/wrestlemania-46-in-2030-believed-to-be-target-for-both-wwe-orlando": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T07:49:50.083Z"
  }
 }
