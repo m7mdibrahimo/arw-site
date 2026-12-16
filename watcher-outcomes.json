@@ -1,28 +1,33 @@
 {
+ "https://www.fightful.com/wrestling/espn-vp-hopes-for-more-wwe-and-disney-collaborations": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T19:43:49.824Z"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:39:49.417Z"
+  "at": "2026-12-16T19:42:29.518Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:39:48.707Z"
+  "at": "2026-12-16T19:42:28.778Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:39:48.511Z"
+  "at": "2026-12-16T19:42:28.575Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:39:48.228Z"
+  "at": "2026-12-16T19:42:28.282Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T19:39:48.054Z",
+  "at": "2026-12-16T19:42:28.103Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
  },
@@ -2173,10 +2178,5 @@
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
   "at": "2026-12-11T17:11:45.612Z"
- },
- "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-to-air-on-espn-unlimited-and-disney-on-december-16": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-11T16:59:11.490Z"
  }
 }
