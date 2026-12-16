@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Charlotte Flair",
+  "retry": true,
+  "at": "2026-12-16T15:09:52.382Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T15:09:52.382Z",
+  "checks": "e82b9891f3"
+ },
  "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
   "reason": "المراجعة رفضته: فعل مثنى («سيبقيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -11,14 +19,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-16T14:48:33.794Z"
- },
- "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Charlotte Flair",
-  "retry": true,
-  "at": "2026-12-16T14:46:47.201Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T14:46:47.201Z",
-  "checks": "e82b9891f3"
  },
  "https://www.ringsidenews.com/aew-dynamite-preview-december-16-2026-confirmed-matches-start-time-how-watch": {
   "reason": "المراجعة رفضته: العنوان بيوعد بـ«موعد الانطلاق» والخبر مفيهوش — اكتبه من المصدر (الساعة والمنصة) أو شيله من العنوان، المصدر بيتكلم عن Mark Davis (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
