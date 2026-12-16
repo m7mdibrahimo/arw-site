@@ -1,4 +1,25 @@
 {
+ "https://www.ringsidenews.com/paige-details-wild-unaired-total-divas-fight-where-she-headbutted-woman": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T20:55:40.346Z"
+ },
+ "https://www.ringsidenews.com/footage-shows-wwe-fan-arrested-john-cena-classic": {
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-16T20:55:12.099Z",
+  "tries": 6,
+  "lastTry": "2026-12-16T20:55:12.099Z",
+  "checks": "84c4b75320"
+ },
+ "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans": {
+  "reason": "المراجعة رفضته: فعل مثنى («تتعاملان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T20:54:37.442Z",
+  "tries": 10,
+  "lastTry": "2026-12-16T20:54:37.442Z",
+  "checks": "84c4b75320"
+ },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -32,22 +53,6 @@
   "at": "2026-12-16T20:41:18.644Z",
   "tries": 2,
   "lastTry": "2026-12-16T20:41:18.644Z",
-  "checks": "84c4b75320"
- },
- "https://www.ringsidenews.com/footage-shows-wwe-fan-arrested-john-cena-classic": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-16T20:40:32.089Z",
-  "tries": 5,
-  "lastTry": "2026-12-16T20:40:32.089Z",
-  "checks": "84c4b75320"
- },
- "https://www.ringsidenews.com/harley-cameron-kris-statlander-reveal-how-they-deal-creepy-wrestling-fans": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («تتعاملان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («تتشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T20:39:30.622Z",
-  "tries": 9,
-  "lastTry": "2026-12-16T20:39:30.622Z",
   "checks": "84c4b75320"
  },
  "https://www.ringsidenews.com/d-von-dudley-blames-cancel-culture-changing-how-wrestlers-trained": {
@@ -2179,10 +2184,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T18:40:57.073Z"
- },
- "https://www.wrestlinginc.com/2343610/wwe-wrestlemania-sources-believe-company-look-weak-moving-weekend": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-11T17:42:55.809Z"
  }
 }
