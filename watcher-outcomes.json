@@ -1,4 +1,18 @@
 {
+ "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T05:27:30.926Z",
+  "tries": 6,
+  "lastTry": "2026-12-16T05:27:30.926Z"
+ },
+ "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T05:25:05.094Z",
+  "tries": 9,
+  "lastTry": "2026-12-16T05:25:05.094Z"
+ },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -138,13 +152,6 @@
   "tries": 1,
   "lastTry": "2026-12-16T02:22:23.727Z"
  },
- "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
-  "reason": "المراجعة رفضته: نفس العبارة (٣ كلمات أو أكتر) مكتوبة مرتين ورا بعض («في مركز أداء WWE في مركز أداء WWE») — اكتبها مرة واحدة، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
-  "retry": true,
-  "at": "2026-12-16T02:15:33.891Z",
-  "tries": 5,
-  "lastTry": "2026-12-16T02:15:33.891Z"
- },
  "https://www.wrestlinginc.com/2347476/mason-rook-tricks-grayson-waller-wwe-nxt-title-match": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
@@ -218,13 +225,6 @@
   "at": "2026-12-15T23:17:05.978Z",
   "tries": 1,
   "lastTry": "2026-12-15T23:17:05.978Z"
- },
- "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-15T23:16:17.086Z",
-  "tries": 8,
-  "lastTry": "2026-12-15T23:16:17.086Z"
  },
  "https://www.wrestlinginc.com/2347420/wwe-john-cena-classic-backstage-update-plans-inaugural-participants": {
   "reason": "المراجعة رفضته: معلومة في الخبر غير موجودة في المصدر: تفاصيل هتتكشف قريب / details to come",
