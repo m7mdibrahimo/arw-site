@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2347569/wwe-john-cena-classic-clarifies-elements-his-idea": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": true,
+  "at": "2026-12-16T15:14:54.927Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T15:14:54.927Z",
+  "checks": "e82b9891f3"
+ },
  "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Charlotte Flair",
   "retry": true,
@@ -2140,10 +2148,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T10:17:31.816Z"
- },
- "https://www.ringsidenews.com/wwe-sees-big-potential-brad-baylor-ricky-smokes": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-11T09:18:21.985Z"
  }
 }
