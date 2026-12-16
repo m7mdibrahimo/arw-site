@@ -1,5 +1,15 @@
 [
   {
+    "id": 344107,
+    "link": "https://www.fightful.com/wrestling/dann-read-i-never-look-back-we-always-look-forward-at-pro-wrestling-eve/",
+    "date": "2026-12-16T14:00:00",
+    "date_gmt": "2026-12-16T19:00:00",
+    "title": {
+      "rendered": "Dann Read: I Never Look Back, We Always Look Forward At Pro Wrestling EVE"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15093331/maxresdefault-83.jpg"
+  },
+  {
     "id": 344340,
     "link": "https://www.fightful.com/wrestling/shayna-baszler-on-a-potential-ronda-rousey-wrestling-return-shes-in-full-time-mom-mode-at-the-moment/",
     "date": "2026-12-16T13:41:03",
@@ -288,15 +298,5 @@
       "rendered": "Zilla Fatu States That He&#8217;s Trying To Separate Himself From Samoan Dynasty: &#8220;I&#8217;m Trying To Figure Out Who I Am&#8221;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14224927/HZjPEf0XUAAId5c-scaled.jpg"
-  },
-  {
-    "id": 344279,
-    "link": "https://www.fightful.com/wrestling/three-championship-matches-christmas-chaos-mixed-tag-match-made-official-for-12-22-wwe-nxt/",
-    "date": "2026-12-15T22:08:22",
-    "date_gmt": "2026-12-16T03:08:22",
-    "title": {
-      "rendered": "Three Championship Matches, Christmas Chaos Mixed Tag Match Made Official For 12/22 WWE NXT"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1.jpg"
   }
 ]
