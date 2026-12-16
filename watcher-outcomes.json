@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/kam-hendrix-undergoes-successful-surgery-suffering-torn-pec": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-16T15:17:07.034Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T15:17:07.034Z",
+  "checks": "e82b9891f3"
+ },
+ "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T15:15:26.614Z",
+  "tries": 3,
+  "lastTry": "2026-12-16T15:06:50.952Z",
+  "checks": "e82b9891f3"
+ },
  "https://www.wrestlinginc.com/2347569/wwe-john-cena-classic-clarifies-elements-his-idea": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": true,
@@ -13,14 +29,6 @@
   "at": "2026-12-16T15:09:52.382Z",
   "tries": 2,
   "lastTry": "2026-12-16T15:09:52.382Z",
-  "checks": "e82b9891f3"
- },
- "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
-  "reason": "المراجعة رفضته: فعل مثنى («سيبقيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T15:06:50.952Z",
-  "tries": 3,
-  "lastTry": "2026-12-16T15:06:50.952Z",
   "checks": "e82b9891f3"
  },
  "https://www.ringsidenews.com/shayna-baszler-addresses-ronda-rousey-potentially-returning-wrestling": {
@@ -2143,10 +2151,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T10:27:36.484Z"
- },
- "https://www.ringsidenews.com/mjfs-sister-breaks-silence-aew-dynamite-appearance": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T10:17:31.816Z"
  }
 }
