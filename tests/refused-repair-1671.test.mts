@@ -47,7 +47,7 @@ test('a story refused for its wording is repaired by the copy editor once, not w
   const post = { id: 333, date: at, date_gmt: at, modified_gmt: at, slug: 'bob-example-talks', link: 'https://www.fightful.com/wrestling/bob-example-talks/',
     title: { rendered: 'Bob Example Talks About A Match' }, content: { rendered: '<p>Bob Example talked about a match on a podcast this week and said he enjoyed it. He added that he hopes to do it again soon and thanked the fans for their support over the last months.</p><p>Bob Example said this is the best time of his career so far, that he works every day on getting better in the ring, and that he is waiting for a new chance in front of the fans soon.</p>' }, excerpt: { rendered: '' } };
   const story = JSON.stringify({ title: 'بوب إكزامبل يتحدث عن نزاله الأخير في برنامج صوتي', federation: 'WWE', tags: ['WWE'],
-    body_markdown: 'تحدث المصارع بوب إكزامبل عن نزالين في برنامج صوتي هذا الأسبوع، وقال إنه استمتع بالمواجهة كثيرا. وأضاف أنه يتمنى تكرار التجربة في أقرب وقت، وشكر الجماهير على دعمهم الكبير له طوال الفترة الماضية.\n\nوأوضح بوب إكزامبل أن هذه الفترة هي الأفضل في مسيرته حتى الآن، وأنه يعمل كل يوم على تطوير نفسه داخل الحلبة، وينتظر فرصة جديدة أمام الجماهير قريبا.' });
+    body_markdown: 'تحدث المصارع بوب إكزامبل عن لقبين في برنامج صوتي هذا الأسبوع، وقال إنه استمتع بالمواجهة كثيرا. وأضاف أنه يتمنى تكرار التجربة في أقرب وقت، وشكر الجماهير على دعمهم الكبير له طوال الفترة الماضية.\n\nوأوضح بوب إكزامبل أن هذه الفترة هي الأفضل في مسيرته حتى الآن، وأنه يعمل كل يوم على تطوير نفسه داخل الحلبة، وينتظر فرصة جديدة أمام الجماهير قريبا.' });
   const run = async () => {
     const real = globalThis.fetch, saved = { log: console.log, warn: console.warn, error: console.error }, lines: string[] = [], prompts: string[] = [];
     globalThis.fetch = (async (url: any, init: any) => {
@@ -66,7 +66,7 @@ test('a story refused for its wording is repaired by the copy editor once, not w
   const second = await run(); // straight away: no waiting, no new writing
   assert.match(second.out, /going straight to the copy editor/);
   assert.doesNotMatch(second.out, /Calling Gemini for Arabic rewriting|next try in/);
-  assert.match(second.prompts.at(-1)!, /مشاكل رصدها الفحص الآلي[^]*نزالين/);
+  assert.match(second.prompts.at(-1)!, /مشاكل رصدها الفحص الآلي[^]*لقبين/);
   assert.equal(fs.readdirSync('editorial/drafts').length, 0, 'one repair only');
   const third = await run();
   assert.match(third.out, /next try in/);

@@ -81,8 +81,11 @@ const DUAL_SPANS: Record<string, { count: string; plural: string; defCount: stri
   "يوم": { count: "ثماني وأربعين ساعة", plural: "الساعات", defCount: "الثماني والأربعين" },
   // «بعد عامين تقريبا» refused the Lince Dorado story ten times (INCIDENTS #1701)
   "عام": { count: "أربعة وعشرين شهرا", plural: "الأشهر", defCount: "الأربعة والعشرين" },
+  // «بعد مرور سنتين تماما» refused the same story again (INCIDENTS #1705)
+  "سنت": { count: "أربعة وعشرين شهرا", plural: "الأشهر", defCount: "الأربعة والعشرين" },
 };
 const DUAL_SPAN_ADJ: Record<string, string> = {
+  "الماضيتين": "الماضية", "الأخيرتين": "الأخيرة", "القادمتين": "القادمة", "المقبلتين": "المقبلة", "كاملتين": "كاملة",
   "الماضيين": "الماضية", "الماضيان": "الماضية", "الأخيرين": "الأخيرة", "الأخيران": "الأخيرة",
   "القادمين": "القادمة", "القادمان": "القادمة", "المقبلين": "المقبلة", "المقبلان": "المقبلة",
   "الأولين": "الأولى", "الأولان": "الأولى", "السابقين": "السابقة", "السابقان": "السابقة",
@@ -102,7 +105,7 @@ export function fixTimeDuals(text: string): string {
   text = text.replace(new RegExp(`(?<![${AR}])قبل (?:(?:نحو|حوالي) )?يومين(?=\\s*(?:[.،؛!؟\\n]|$))`, "g"), "قبل أيام قليلة");
   const adj = Object.keys(DUAL_SPAN_ADJ).join("|");
   // group 1: «لل» / «وال» / «بال»… (definite) or a bare joined letter; group 2: the unit; group 3: an adjective
-  const re = new RegExp(`(?<![${AR}])((?:و|ف)?لل|(?:و|ف|ب|ك|وب|فب)?ال|(?:و|ف|ب|ل|ك|وب|ول|فب|فل)?)(شهر|أسبوع|يوم|(?<!مدير(?:ين|ون)?\\s+(?:ال)?)عام)(?:ين|ان)(?![${AR}])(?!\\s+(?:ونصف|\\d))(?:\\s+(${adj})(?![${AR}]))?`, "g");
+  const re = new RegExp(`(?<![${AR}])((?:و|ف)?لل|(?:و|ف|ب|ك|وب|فب)?ال|(?:و|ف|ب|ل|ك|وب|ول|فب|فل)?)(شهر|أسبوع|يوم|سنت|(?<!مدير(?:ين|ون)?\\s+(?:ال)?)عام)(?:ين|ان)(?![${AR}])(?!\\s+(?:ونصف|\\d))(?:\\s+(${adj})(?![${AR}]))?`, "g");
   return text.replace(re, (m, pre: string, unit: string, a?: string) => {
     const f = DUAL_SPANS[unit];
     const tail = a ? ` ${DUAL_SPAN_ADJ[a]}` : "";
@@ -147,7 +150,7 @@ export function fixCountDuals(text: string): string {
  * feminine one («لتحصلا») has no single right form and is blocked by dual_form. «يضمنا» is left out: it is
  * also «يضم» + «نا» («آمن بنا بما يكفي ليضمنا إلى صفوفه»). Idempotent.
  */
-const SUBJ_DUAL_VERBS = "تواجه|حسم|حقق|فوز|توج|حافظ|حتفظ|صبح|تأهل|واجه|عود|نتزع|ستعيد|نال|كمل|خطف|ثبت|حصل|خوض|نجح|تغلب|هزم|دافع|نضم|ظهر|شارك|قتنص|نتصر|خرج|حجز|عزل|تمكن|ستطيع|نفصل|فترق|تحالف|تعاون|عتذر|تصالح|شتبك|تشاجر";
+const SUBJ_DUAL_VERBS = "تواجه|تواجد|حسم|حقق|فوز|توج|حافظ|حتفظ|صبح|تأهل|واجه|عود|نتزع|ستعيد|نال|كمل|خطف|ثبت|حصل|خوض|نجح|تغلب|هزم|دافع|نضم|ظهر|شارك|قتنص|نتصر|خرج|حجز|عزل|تمكن|ستطيع|نفصل|فترق|تحالف|تعاون|عتذر|تصالح|شتبك|تشاجر";
 // «قبل أن ينفصلا في WrestleMania 37» (Alexa Bliss/Bray Wyatt story) — «نفصل|فترق|تحالف|تعاون» added in INCIDENTS #1558.
 // «دون أن يتواجها» (Mr. Kennedy story, Gemini wrote it broken as «يتواها») — «تواجه» added in INCIDENTS #1359.
 // «لن يتمكنا من اللحاق» (Destination X travel story) — «تمكن|ستطيع» added in INCIDENTS #1335; the feminine «لن تتمكنا» is blocked by dual_form.
@@ -185,6 +188,7 @@ export function fixPeopleDuals(text: string): string {
  * Duals with one plain rewording that refused the same stories again and again (INCIDENTS #1701): «نزال من جولتين من
  * أصل ثلاث» (2/3 falls), «عبر منصتي ESPN Unlimited وDisney+», «في ليلتين بمدينة…», «لم تطأ قدماها», «في عرضين بمدينة…».
  * A noun followed by a dual adjective is left to the dual_noun check. Idempotent.
+ * «إضافة نزالين على بطولتي TNT وTBS» and Vaquer's one-word reply «"كلاهما"» refused three stories 7–8 times (INCIDENTS #1705).
  */
 export function fixPlainDuals(text: string): string {
   if (!text) return text;
@@ -194,7 +198,11 @@ export function fixPlainDuals(text: string): string {
     .replace(/(?<![\u0621-\u064A])([وفبل])?منصتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}منصة ${a} ومنصة ${b}`)
     .replace(new RegExp(`(?<![${AR}])(و)?(?:في|خلال|لمدة|على مدار|على مدى)\\s+ليلتين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}على مدار أكثر من ليلة`)
     .replace(new RegExp(`(?<=(?<![${AR}])تطأ\\s)قدما(ه|ها)(?![${AR}])`, "g"), "قدم$1")
-    .replace(new RegExp(`(?<![${AR}])(في|خلال|على مدار|بعد|قبل|ضمن)\\s+عرضين${noDualAfter}`, "g"), "$1 اثنين من العروض");
+    .replace(new RegExp(`(?<![${AR}])(في|خلال|على مدار|بعد|قبل|ضمن)\\s+عرضين${noDualAfter}`, "g"), "$1 اثنين من العروض")
+    .replace(new RegExp(`(?<![${AR}])([وفبل])?نزالين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}اثنين من النزالات`)
+    .replace(/(?<![\u0621-\u064A])([وفبل])?بطولتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}بطولة ${a} وبطولة ${b}`)
+    .replace(/(["«“])كلاهما(?=[.!]?["»”])/g, "$1كلهم")
+    .replace(new RegExp(`((?:^|[.،؛\\n])\\s*(?:حيث\\s+)?[وف]?|(?<![${AR}])[وف])كلاهما(?![${AR}])`, "g"), "$1كل منهم");
 }
 
 /**
@@ -3571,6 +3579,8 @@ export function mainWrestlerMissing(story: string, source: string, glossary: Rec
     const arParts = String(ar).split(/\s+/).filter(w => /^[ء-ي]{3,}$/.test(w));
     if (!arParts.length || seen.has(ar)) continue;
     seen.add(ar);
+    // A show or place keeps its English name by the rules: «عروض Road to Tokyo Dome» is not a missing name (INCIDENTS #1705).
+    if (new RegExp(`\\b${en}\\b`).test(text)) continue;
     // Any part of the name in the story clears it («ألياه ميستيريو» for the glossary's «ألياه غوتييرز»).
     if (!arParts.some(w => new RegExp(`(?<![ء-ي])(?:[وبلفك]|ال)?${w}(?![ء-ي])`).test(text))) missing.push(en);
   }
@@ -3650,6 +3660,9 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
     if (named.has(ar)) continue;
     const words = en.split(/\s+/).filter(w => /^[A-Za-z]{4,}$/.test(w));
     if (words.length < 2 || ar.length < 8 || !/^[؀-ۿ ]+$/.test(ar)) continue;
+    // A belt with a generic Arabic name: «بطولة الوزن الخفيف» for the source's «Global Cruiserweight Series» was read as the
+    // AAA Cruiserweight Championship (Lince Dorado story, INCIDENTS #1705). Its own word in the source clears it.
+    if (/\bChampionships?$/.test(en) && words.some(w => !/^(?:Championships?|World|Women|Team|Heavyweight)$/.test(w) && src.includes(w.toLowerCase()))) continue;
     let hits = 0;
     for (let i = text.indexOf(ar); i !== -1 && hits < 2; i = text.indexOf(ar, i + ar.length)) {
       // «وكاتسويوري شيباتا»: a one-letter prefix (و/ب/ل/ف/ك) is part of the written word — the invented name in the

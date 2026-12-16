@@ -2230,9 +2230,9 @@ test('Dusty Classic semifinal names have one spelling (INCIDENTS #506)', async (
   assert.equal(names['Cruz Montana'], 'كروز مونتانا');
 });
 
-test('dual of «نزال» is «نزالين», never «نزاتين» (INCIDENTS #509)', async () => {
+test('dual of «نزال» is never «نزاتين»: it becomes «اثنين من النزالات» (INCIDENTS #509, #1705)', async () => {
   const { applyCorrections } = await import('../scripts/news-qa');
-  assert.equal(applyCorrections('خاضت نزاتين في عام واحد'), 'خاضت نزالين في عام واحد');
+  assert.equal(applyCorrections('خاضت نزاتين في عام واحد'), 'خاضت اثنين من النزالات في عام واحد');
 });
 
 test('Armstrong is «أرمسترونغ», never «أمرسترونغ»; «ليواصلا مغامرتهما» never takes the dual (INCIDENTS #512)', async () => {
