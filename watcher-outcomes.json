@@ -1,84 +1,91 @@
 {
- "https://www.ringsidenews.com/izzy-moreno-deletes-twitter-account-days-quitting-professional-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T00:58:15.056Z"
- },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:55.519Z"
+  "at": "2026-12-16T01:00:53.291Z"
+ },
+ "https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak": {
+  "reason": "المراجعة رفضته: لقب «غالوز» اتكتب بعد كده «غاليوس» — اكتبه «غالوز» زي المصدر في الخبر كله، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Masha Slamovich، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Josef Samael، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: بطولة MLW Southern Crown، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فرق، الحدث الرئيسي: بطولة MLW — اكتب الفائز زي المصدر وبالماضي، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": true,
+  "at": "2026-12-16T01:00:53.018Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T01:00:53.018Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:54.764Z"
+  "at": "2026-12-16T01:00:08.245Z"
  },
  "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:54.342Z",
+  "at": "2026-12-16T01:00:07.828Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:54.023Z"
+  "at": "2026-12-16T01:00:07.506Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:53.904Z"
+  "at": "2026-12-16T01:00:07.386Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:53.754Z"
+  "at": "2026-12-16T01:00:07.238Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:53.569Z"
+  "at": "2026-12-16T01:00:07.054Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:53.385Z"
+  "at": "2026-12-16T01:00:06.869Z"
  },
  "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:53.234Z",
+  "at": "2026-12-16T01:00:06.718Z",
   "tries": 6,
   "lastTry": "2026-12-15T22:15:51.016Z"
  },
  "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:52.990Z"
+  "at": "2026-12-16T01:00:06.475Z"
  },
  "https://www.fightful.com/wrestling/hiroshi-tanahashi-comments-on-meeting-john-cena": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:52.470Z"
+  "at": "2026-12-16T01:00:05.961Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-our-thoughts-prayers-should-be-with-bronson-reeds-family-he-was-a-kind-man-he-was-very-giving": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:52.318Z",
+  "at": "2026-12-16T01:00:05.811Z",
   "tries": 2,
   "lastTry": "2026-12-15T16:47:10.746Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-is-not-retired-will-pick-up-the-microphone-when-he-returns": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:52.166Z"
+  "at": "2026-12-16T01:00:05.659Z"
  },
  "https://www.fightful.com/wrestling/drew-mcintyre-attends-avengers-doomsday-world-premiere": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-16T00:56:51.839Z"
+  "at": "2026-12-16T01:00:05.335Z"
+ },
+ "https://www.ringsidenews.com/izzy-moreno-deletes-twitter-account-days-quitting-professional-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T00:58:15.056Z"
  },
  "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
   "reason": "المراجعة رفضته: مدة زمنية في المتن غير مطابقة للمصدر: منذ عام",
@@ -119,13 +126,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-16T00:51:19.651Z"
- },
- "https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Masha Slamovich، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": true,
-  "at": "2026-12-16T00:47:11.398Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T00:47:11.398Z"
  },
  "https://www.fightful.com/wrestling/masato-tanaka-vs-bear-bronson-set-for-nhb-114-john-cena-classic-highlights-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
