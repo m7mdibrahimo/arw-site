@@ -1,16 +1,16 @@
 {
+ "https://www.ringsidenews.com/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T15:49:38.903Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T15:49:38.903Z",
+  "checks": "ae3d467089"
+ },
  "https://www.wrestlinginc.com/2347656/wwe-raw-ratings-viewership-report-december-7-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-07)",
   "retry": false,
   "at": "2026-12-16T15:45:20.458Z"
- },
- "https://www.ringsidenews.com/mjf-explains-why-he-doesnt-want-aew-running-against-wrestlemania-every-year": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-16T15:44:10.998Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T15:44:10.998Z",
-  "checks": "ae3d467089"
  },
  "https://www.fightful.com/wrestling/roman-reigns-announces-the-launch-of-bk-nutrition": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
