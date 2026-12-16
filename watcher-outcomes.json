@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/stephanie-mcmahon-says-vince-mcmahon-threatened-sand-off-any-tattoo-she-got": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T22:54:34.748Z"
+ },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2179,10 +2184,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T19:45:10.528Z"
- },
- "https://www.fightful.com/wrestling/johnny-gargano-the-miz-reflect-on-their-memories-with-jermaine-haley-bronson-reed": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T19:22:53.795Z"
  }
 }
