@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -5091,7 +5091,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   {
     const src = `${rawTitle}\n${plainText}`;
     const people = Object.entries(WRESTLER_NAMES_MAP).filter(([en]) => en.includes(" ") && src.includes(en)).map(([, ar]) => ar);
-    const fix = (t: string) => ccoNotOperations(fixBlendedSurnames(t, people), src);
+    const fix = (t: string) => closedWrittenAsOpened(ccoNotOperations(fixBlendedSurnames(t, people), src), src); // closed ≠ opened: #1694
     draft = { title: fix(draft.title), body: fix(draft.body), tags: canonicalTags(draft.tags.map(fix)) };
   }
   // «Alexis» written «أليكس»: a full first name in the source keeps its full spelling (INCIDENTS #1235).
@@ -5217,6 +5217,14 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     const closing = earlierStatementAsClosing(draft.body, plainText);
     if (closing) {
       blocking.push({ code: "earlier_statement_as_closing", severity: "error", field: "body", message: `المصدر بيقول had previously (كلام قديم) والخبر كتبه ختام للمقابلة — اكتب «وكان فلان قد قال في وقت سابق»: ${closing}`, excerpt: closing });
+      lastPostRetryable = true;
+    }
+  }
+  // «شروط صارمة» with no word of what the condition is (INCIDENTS #1694).
+  {
+    const vague = conditionLeftVague(draft.body, plainText);
+    if (vague) {
+      blocking.push({ code: "condition_left_vague", severity: "error", field: "body", message: `المصدر بيقول الشرط بالظبط (لو حد اتدخل يحصل إيه) والخبر كتبه مبهم — اكتب «إذا تدخل فلان، فسيحصل كذا»: ${vague}`, excerpt: vague });
       lastPostRetryable = true;
     }
   }

@@ -520,6 +520,25 @@ export function earlierStatementAsClosing(body: string, source: string): string 
   return /(?<![ء-ي])[وف]?(?:ختم|ختمت|اختتم|اختتمت)\s+(?:حديث|كلام|تصريحات)[ء-ي]*[^\n.]{0,60}/.exec(String(body || ""))?.[0] || "";
 }
 
+/** "Grey closed out Tuesday's episode with a promo" written «افتتحت عرض الثلاثاء» (Kendal Grey, INCIDENTS #1694). Changed only
+ *  when the source says someone closed the show and never says anyone opened it ("opened the floor" is not the show). */
+export function closedWrittenAsOpened(text: string, source: string): string {
+  const src = String(source || "");
+  const show = "(?:[\\w'’\"“”.]+ ){0,4}(?:show|episode|broadcast|night|Raw|SmackDown|NXT|Dynamite|Collision|iMPACT)\\b";
+  if (!new RegExp(`\\bclosed (?:out )?${show}`, "i").test(src)) return text;
+  if (/\b(?:kick(?:s|ed|ing)? (?:things )?off|opening (?:segment|match|promo|bout)|opener|started (?:the|off)|began the)\b/i.test(src) || new RegExp(`\\bopen(?:s|ed|ing)? (?:up )?${show}`, "i").test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وف]?)افتتح(ت?)(?= (?:ال)?(?:عرض|حلقة|عروض|ليلة|أمسية)(?![ء-ي]))/g, "$1اختتم$2");
+}
+
+/** "should Baylor get involved, they will forfeit their rematch" written «مع فرض شروط صارمة تحذر من التدخل» (INCIDENTS #1694):
+ *  the reader never learns the condition. Quiet once the story states any condition (إذا، في حال، لو). */
+export function conditionLeftVague(body: string, source: string): string {
+  const text = String(body || "");
+  if (!/\b(?:if|should)\b[^.\n]{0,120}\b(?:interferes?|gets? involved)\b/i.test(String(source || ""))) return "";
+  if (/(?<![ء-ي])[وف]?(?:إذا|لو|(?:في|ب)\s?حال(?:ة)?|بشرط)(?![ء-ي])/.test(text)) return "";
+  return /(?<![ء-ي])(?:[وفب]|مع )?(?:فرض )?شروط(?:ا)? (?:صارمة|خاصة|محددة|مشددة|إضافية)[^\n.]{0,60}/.exec(text)?.[0] || "";
+}
+
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
   let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))));
