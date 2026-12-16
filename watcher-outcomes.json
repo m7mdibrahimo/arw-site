@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-16T01:30:24.677Z"
+ },
  "https://www.fightful.com/wrestling/shelton-benjamin-announced-for-gcw-bloodsport-reborn": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -105,11 +110,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-16T01:15:25.399Z"
- },
- "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-16T01:10:06.551Z"
  },
  "https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Devious Cass، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
