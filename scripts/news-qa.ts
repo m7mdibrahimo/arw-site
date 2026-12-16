@@ -3873,6 +3873,13 @@ export function fixMultiTimeAsFormer(text: string, source: string): string {
   return String(text || "").replace(/(^|[^ء-ي])(و?)(بطلة?)\s+(?:عالمية?|للعالم|العالم)\s+(?:ال)?سابقة?(?![ء-ي])/g, "$1$2$3 العالم أكثر من مرة");
 }
 
+// «just over a week before the show» (Dec 16 → Dec 26) came out «قبل أسبوع واحد فقط من موعد العرض» (Rey Mysterio at MSG,
+// INCIDENTS #1719). Only when the source says «just over a week» and never «a/one week before/away».
+export function fixJustOverAWeek(text: string, source: string): string {
+  if (!/\b(?:just|a little) over (?:a|one) week\b/i.test(source) || /\b(?:just|only) (?:a|one) week\b/i.test(source)) return text;
+  return String(text || "").replace(/(^|[^ء-ي])(و?قبل)\s+أسبوع(?:\s+واحد)?(?:\s+فقط)?\s+من(?![ء-ي])/g, "$1$2 أكثر من أسبوع بقليل من");
+}
+
 // «Elijah» (Elias's musical persona in TNA) came out «إيليا» again and again (INCIDENTS #1268, #1274) — the glossary
 // and the site say «إلياس». When the source names Elijah (not Elijah Holyfield/Dragon) and no Ilja, a lone «إيليا»
 // is him. «إيليا دراغونوف»/«إيليا هوليفيلد»/«إيليا سميث» are other people and stay.
