@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802269620,
     802273319,
     802273355,
     802273279,
@@ -999,9 +998,10 @@
     802283746,
     802283756,
     802283771,
-    802283745
+    802283745,
+    802283442
   ],
-  "lastChecked": "2026-12-16T12:35:56.698Z",
+  "lastChecked": "2026-12-16T13:05:36.978Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1016,16 +1016,6 @@
         "Flammer",
         "La Hiedra",
         "Stephanie Vaquer"
-      ]
-    },
-    {
-      "title": "Lince Dorado Exposes Brutal Rejection Email From Former WWE Executive",
-      "link": "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive/",
-      "guid": "https://www.ringsidenews.com/?p=2283442",
-      "pubDate": "Tue, 15 Dec 2026 13:52:48 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/lince-dorado-exposes-brutal-rejection-email-from-former-wwe-executive-27.jpg?x24493",
-      "categories": [
-        "WWE News"
       ]
     }
   ]
