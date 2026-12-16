@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    2813533729,
-    2151690405,
     3727691808,
     4868771230,
     3213196555,
@@ -999,16 +997,10 @@
     4816731206,
     3665938685,
     991284038,
-    4556993201
+    4556993201,
+    2796837248,
+    2619479178
   ],
-  "lastChecked": "2026-12-16T17:04:28.269Z",
-  "waiting": [
-    {
-      "title": "Stephanie McMahon Says Her Daughter Started WWE Training But 'Lost The Bug'",
-      "link": "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug/",
-      "guid": "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug/",
-      "pubDate": "Wed, 16 Dec 2026 14:30:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/stephanie-mcmahon-says-her-daughter-started-wwe-training-but-lost-the-bug/l-intro-1797407079.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-16T17:17:39.663Z",
+  "waiting": []
 }
