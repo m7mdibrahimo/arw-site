@@ -7,6 +7,14 @@
   "lastTry": "2026-12-16T15:36:37.726Z",
   "checks": "ae3d467089"
  },
+ "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chief Content Officer",
+  "retry": true,
+  "at": "2026-12-16T15:36:27.747Z",
+  "tries": 3,
+  "lastTry": "2026-12-16T15:36:27.747Z",
+  "checks": "ae3d467089"
+ },
  "https://www.ringsidenews.com/aew-dynamite-preview-december-16-2026-confirmed-matches-start-time-how-watch": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Mark Davis (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Skye Blue (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -29,14 +37,6 @@
   "at": "2026-12-16T15:14:54.927Z",
   "tries": 1,
   "lastTry": "2026-12-16T15:14:54.927Z",
-  "checks": "e82b9891f3"
- },
- "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Charlotte Flair",
-  "retry": true,
-  "at": "2026-12-16T15:09:52.382Z",
-  "tries": 2,
-  "lastTry": "2026-12-16T15:09:52.382Z",
   "checks": "e82b9891f3"
  },
  "https://www.ringsidenews.com/shayna-baszler-addresses-ronda-rousey-potentially-returning-wrestling": {
