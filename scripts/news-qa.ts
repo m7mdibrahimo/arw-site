@@ -174,12 +174,17 @@ export function fixSubjunctiveDuals(text: string): string {
 const PEOPLE_DUAL_VERBS = "فوز|هزم|تغلب|حتفظ|تأهل|واجه|تواجه|خوض|شارك|دافع|حتفل|نتظر|ستعد|تعاون|تنافس|تحالف|تزوج|علن|دخل|خسر|نتصر|صارع|شاهد";
 // «يذكر أن النجوم اعتزلا المصارعة» (Cena/Tanahashi, INCIDENTS #1704): the noun was made plural and its verb stayed dual.
 const PEOPLE_PAST_DUALS = "اعتزل|اجتمع|التق|فاز|خسر|شارك|ظهر|واجه|تواجه|دخل|خرج|غادر|أعلن|أكد|حقق|قدم|وصل|حصل|انضم|تنافس|تصافح|تحدث|احتفل";
+// Verbs only people do, «مات وجيف هاردي سيبقيان مع TNA» / «سيستمران»: refused one story again and again (INCIDENTS #1713).
+const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف";
+const PEOPLE_DUAL_VERBS_WEAK = "بق|سع|لتق|كتف";
 export function fixPeopleDuals(text: string): string {
   if (!text) return text;
   return text
     .replace(new RegExp(`(?<![${AR}])([وف]?)اعتزلا(?![${AR}])`, "g"), "$1اعتزلوا")
     .replace(new RegExp(`(?<![${AR}])((?:[وف]?ال|[وف])?(?:نجوم|مصارعون|مصارعين|أبطال|أساطير)\\s+(?:قد\\s+)?)(${PEOPLE_PAST_DUALS})(?:ي)?ا(?![${AR}])`, "g"), "$1$2وا")
     .replace(new RegExp(`(?<![${AR}])([وف]?س?)ي(${PEOPLE_DUAL_VERBS})ان(?![${AR}])`, "g"), "$1ي$2ون")
+    .replace(new RegExp(`(?<![${AR}])([وف]?س?)ي(${PEOPLE_DUAL_VERBS_MORE})ان(?![${AR}])`, "g"), "$1ي$2ون")
+    .replace(new RegExp(`(?<![${AR}])([وف]?س?)ي(${PEOPLE_DUAL_VERBS_WEAK})يان(?![${AR}])`, "g"), "$1ي$2ون")
     .replace(new RegExp(`(?<![${AR}])([وفب]|وب)?يديهما(?![${AR}])`, "g"), (_m, pre = "") => `${pre}أيديهم`)
     .replace(new RegExp(`(?<![${AR}])([وفبل])?بطل[اي]\\s+(العالم\\s+للفرق|الفرق)(?![${AR}])`, "g"), (_m, pre = "", of: string) => `${pre}أبطال ${of}`);
 }
@@ -3613,6 +3618,27 @@ export const FAMOUS_TEAMS_AR: [string, string][] = [
   ["(?:ذا\\s+)?وايت\\s+سيكس", "wyatt sicks"],
 ];
 
+/**
+ * Wording that says a person is dead. «توفي» needs its own end: «توفير» (to provide) and «توفيق» read as a death, so a
+ * John Cena story was refused as «الخبر يصف شخصا بالمتوفى» (INCIDENTS #1713).
+ */
+export function mentionsDeath(text: string): boolean {
+  return /(?:^|[^ء-ي])(?:[وبل]?ال)?(?:راحل|راحلة|الراحلين)(?![ء-ي])(?!\s+عن)|وفاته|وفاتها|توفيت?(?![ء-ي])|رحل عن عالمنا|رحيله عن الحياة/.test(String(text || ""));
+}
+
+/**
+ * The source calls a known wrestler by the first name alone («she wrestled with Nattie, Charlotte got in there with
+ * her») and the story writes the full «شارلوت فلير»: right, not an invented name (INCIDENTS #1713). Only a first name that
+ * one glossary person has, standing alone in the source (no surname after it, and not a place: «in Charlotte»).
+ */
+function firstNameAloneInSource(en: string, source: string, glossary: Record<string, string>): boolean {
+  const first = en.split(/\s+/)[0];
+  if (!/^[A-Z][a-z]{4,}$/.test(first)) return false;
+  const people = new Set(Object.entries(glossary).filter(([k]) => k.startsWith(first + " ")).map(([, ar]) => ar));
+  if (people.size !== 1) return false;
+  return new RegExp("(?<!\\b(?:[Ii]n|[Aa]t|[Ff]rom|[Tt]o|[Nn]ear)\\s)(?<![A-Z][a-z]+\\s)\\b" + first + "\\b(?!\\s+[A-Z])(?!,\\s+(?:NC|North))").test(source);
+}
+
 export function wrestlerNotInSource(body: string, source: string, glossary: Record<string, string>): string[] {
   const text = String(body || "").replace(/https?:\/\/\S+/g, " ");
   // "American" is no wrestler: the stem «america» of «El Grande Americano» matched "AAA Latin American Champion La Parka",
@@ -3692,6 +3718,7 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
     const surname = words[words.length - 1];
     const surnameInSource = src.includes(surname.toLowerCase().slice(0, Math.max(4, surname.length - 2)));
     if (hits < 2 && !(hits === 1 && !surnameInSource)) continue;
+    if (!surnameInSource && firstNameAloneInSource(en, String(source || ""), glossary)) continue;
     found.push(en);
   }
   return found;

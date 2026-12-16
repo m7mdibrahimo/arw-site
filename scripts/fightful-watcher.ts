@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { dropUnsourcedNoComment, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { mentionsDeath, dropUnsourcedNoComment, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -63,6 +63,8 @@ interface WatcherState {
   lastChecked: string;
   apiCallsToday?: number;
   apiCallDate?: string;
+  /** Runs in a row that got no stories list from Fightful (INCIDENTS #1713). */
+  feedFailures?: number;
 }
 
 /**
@@ -158,6 +160,7 @@ function loadState(): WatcherState {
         lastChecked: data.lastChecked || new Date().toISOString(),
         apiCallsToday: isNewDay ? 0 : (Number(data.apiCallsToday) || 0),
         apiCallDate: today,
+        feedFailures: Number(data.feedFailures) || 0,
       };
     } catch (e) {
       console.error("[Watcher] Error reading state file, starting fresh:", e);
@@ -178,6 +181,7 @@ function saveState(state: WatcherState) {
       lastChecked: state.lastChecked,
       apiCallsToday: state.apiCallsToday || 0,
       apiCallDate: state.apiCallDate || new Date().toISOString().slice(0, 10),
+      feedFailures: state.feedFailures || 0, // always written: merge-watcher-state.ts keeps the remote value of a missing key
     }, null, 2), "utf-8");
   } catch (e) {
     console.error("[Watcher] Error saving state file:", e);
@@ -4024,24 +4028,56 @@ export async function healMissingCovers(maxPerRun: number = 3): Promise<number> 
   return fixed;
 }
 
+/**
+ * The newest `count` posts, 20 at a time. One request for 60 full posts was over 4 MB: Fightful's server answered it
+ * with «200» and an empty body, so the bot read nothing for an hour and a half while every run looked fine
+ * (INCIDENTS #1713). Each page gets three tries; a later page that still fails leaves the newer posts usable.
+ */
+export const FIGHTFUL_PAGE_SIZE = 20;
+export async function fetchFightfulPages(count: number, get: typeof fetch = fetch, waitMs = 4000): Promise<any[]> {
+  const posts: any[] = [];
+  const seen = new Set<number>();
+  for (let page = 1; posts.length < count; page++) {
+    const url = `https://www.fightful.com/wp-json/wp/v2/posts?_embed=1&per_page=${FIGHTFUL_PAGE_SIZE}&page=${page}&_cb=${Date.now()}`;
+    let batch: any[] | null = null;
+    let last: any;
+    for (let attempt = 0; attempt < 3 && !batch; attempt++) {
+      if (attempt) await new Promise((r) => setTimeout(r, attempt * waitMs));
+      try {
+        const res = await get(url, {
+          signal: AbortSignal.timeout(45000),
+          headers: {
+            "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+            "Accept": "application/json",
+          },
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const text = await res.text();
+        if (!text.trim()) throw new Error("empty answer");
+        const data = JSON.parse(text);
+        if (!Array.isArray(data)) throw new Error("not a list of posts");
+        batch = data;
+      } catch (e: any) {
+        last = e;
+        console.warn(`[Watcher] Fightful page ${page}, try ${attempt + 1}/3 failed: ${e?.message || e}`);
+      }
+    }
+    if (!batch) {
+      if (page === 1) throw new Error(`Failed to fetch from Fightful API: ${last?.message || last}`);
+      break;
+    }
+    // a post published between two requests pushes one onto the next page: never twice
+    for (const p of batch) if (!seen.has(p.id)) { seen.add(p.id); posts.push(p); }
+    if (batch.length < FIGHTFUL_PAGE_SIZE) break;
+  }
+  return posts;
+}
+
 // Fetch posts from Fightful WordPress REST API
 async function fetchLatestFightfulPosts(limit: number = 10): Promise<any[]> {
   const fetchCount = Math.max(limit, 30);
-  const url = `https://www.fightful.com/wp-json/wp/v2/posts?_embed=1&per_page=${fetchCount}&_cb=${Date.now()}`;
-  console.log(`[Watcher] Fetching latest posts from: ${url}`);
-  
-  const res = await fetch(url, {
-    headers: {
-      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-      "Accept": "application/json",
-    },
-  });
-
-  if (!res.ok) {
-    throw new Error(`Failed to fetch from Fightful API: HTTP ${res.status}`);
-  }
-
-  const posts = await res.json();
+  console.log(`[Watcher] Fetching the latest ${fetchCount} posts from Fightful`);
+  const posts = await fetchFightfulPages(fetchCount);
 
   // Automatically update watcher-feed.json with latest 30 posts for admin/watcher.html
   try {
@@ -5406,14 +5442,13 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
   // Calling a living person dead is the worst possible error (seen: «رئيس الاتحاد
   // الراحل فينس مكمان»). Any death wording must be backed by the source.
-  const deathWords = /(?:^|[^\u0621-\u064A])(?:[وبل]?ال)?(?:راحل|راحلة|الراحلين)(?![\u0621-\u064A])(?!\s+عن)|وفاته|وفاتها|توفي|توفيت|رحل عن عالمنا|رحيله عن الحياة/;
   const sourceMentionsDeath = /\b(?:late|passed away|passing|died|dies|death|dead|RIP|R\.I\.P|memorial|funeral|tribute|in memory|obituary)\b/i.test(plainText);
   // Known deceased legends («الأسطورة الراحل إيدي غيريرو») are fine without a death word in the source.
   let deceased: string[] = [];
   try { deceased = JSON.parse(fs.readFileSync(path.join(process.cwd(), "editorial", "deceased.json"), "utf-8")).names || []; } catch {}
   const withoutKnownDeceased = deceased.reduce((text, name) =>
     text.split(`الراحل ${name}`).join(name).split(`${name} الراحل`).join(name).split(`الراحلة ${name}`).join(name), `${draft.title}\n${draft.body}`);
-  if (!sourceMentionsDeath && deathWords.test(withoutKnownDeceased)) {
+  if (!sourceMentionsDeath && mentionsDeath(withoutKnownDeceased)) {
     blocking.push({ code: "invented_death", severity: "error", field: "body", message: "الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة", excerpt: "" });
   }
   // Severity must come from the source: a plain "procedure" became «عملية جراحية
@@ -5643,8 +5678,21 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
   const batchLimit = options.maxCount || 60;
   console.log(`[Watcher] Checking for new posts at ${new Date().toLocaleTimeString()} (Batch: ${batchLimit}, Max Age: ${MAX_AUTO_PUBLISH_AGE_HOURS}h)...`);
 
+  let posts: any[];
   try {
-    const posts = await fetchLatestFightfulPosts(batchLimit);
+    posts = await fetchLatestFightfulPosts(batchLimit);
+    state.feedFailures = 0;
+  } catch (e: any) {
+    // One run without the list is the source's hiccup. Ten in a row (about half an hour) is a real problem: the run
+    // fails, so the watchdog says so, instead of looking fine while nothing is read (INCIDENTS #1713).
+    state.feedFailures = (state.feedFailures || 0) + 1;
+    saveState(state); // «lastChecked» stays: nothing was checked
+    console.error(`[Watcher] ⏭️ No stories list from Fightful (${state.feedFailures} run(s) in a row): ${e?.message || e}`);
+    if (state.feedFailures >= 10) process.exitCode = 1;
+    return;
+  }
+
+  try {
     if (!Array.isArray(posts) || posts.length === 0) {
       console.log("[Watcher] No posts found.");
       return;
