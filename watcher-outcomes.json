@@ -1,4 +1,18 @@
 {
+ "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T05:43:59.154Z",
+  "tries": 7,
+  "lastTry": "2026-12-16T05:43:59.154Z"
+ },
+ "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T05:43:31.870Z",
+  "tries": 10,
+  "lastTry": "2026-12-16T05:43:31.870Z"
+ },
  "https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-15-2026-volador-jr-vs-brillante-jr-more": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Pequeño Volador Jr.، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
   "retry": true,
@@ -76,20 +90,6 @@
   "at": "2026-12-16T05:31:33.156Z",
   "tries": 2,
   "lastTry": "2026-12-15T16:47:10.746Z"
- },
- "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-16T05:27:30.926Z",
-  "tries": 6,
-  "lastTry": "2026-12-16T05:27:30.926Z"
- },
- "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-16T05:25:05.094Z",
-  "tries": 9,
-  "lastTry": "2026-12-16T05:25:05.094Z"
  },
  "https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Devious Cass، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
