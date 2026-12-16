@@ -1,5 +1,25 @@
 [
   {
+    "id": 1753218998,
+    "link": "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results/",
+    "date": "Wed, 16 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-16T22:00:00.000Z",
+    "title": {
+      "rendered": "AEW Dynamite & Collision 12/16/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-121626-w-live-updates/l-intro-1797392982.jpg"
+  },
+  {
+    "id": 2604495014,
+    "link": "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results/",
+    "date": "Wed, 16 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-16T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE Worlds Collide Doomsday 12/16/26 Results W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-worlds-collide-doomsday-121626-results-w-live-updates/l-intro-1797457138.jpg"
+  },
+  {
     "id": 3488399089,
     "link": "https://www.wrestlinginc.com/2348608/espn-wwe-disney-worlds-collide-doomsday-collaborations-many-more/",
     "date": "Wed, 16 Dec 2026 21:04:37 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Stephanie Vaquer Shares Fan Support In Wake Of Controversial WWE Cameo"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/stephanie-vaquer-shares-fan-support-in-wake-of-controversial-wwe-cameo/l-intro-1797375162.jpg"
-  },
-  {
-    "id": 3553843557,
-    "link": "https://www.wrestlinginc.com/2346209/wwe-nxt-december-15-2026-results/",
-    "date": "Tue, 15 Dec 2026 22:00:00 +0000",
-    "date_gmt": "2026-12-15T22:00:00.000Z",
-    "title": {
-      "rendered": "WWE NXT Results 12/15/26 W/ Live Updates: Trios Titles Defended, Title Matches Made, More"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-121526-w-live-updates/l-intro-1797391767.jpg"
-  },
-  {
-    "id": 1490708508,
-    "link": "https://www.wrestlinginc.com/2347368/tna-ryan-nemeth-cedric-alexander-alisha-edwards-more-stars-announce-re-signed-company/",
-    "date": "Tue, 15 Dec 2026 21:56:34 +0000",
-    "date_gmt": "2026-12-15T21:56:34.000Z",
-    "title": {
-      "rendered": "More TNA Stars Announce They Have Re-Signed With The Company"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/more-tna-stars-announce-they-have-re-signed-with-the-company/l-intro-1797371676.jpg"
   }
 ]
