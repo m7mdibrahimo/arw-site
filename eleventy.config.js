@@ -2484,7 +2484,9 @@ module.exports = function(eleventyConfig) {
         }
 
         pages.push({
-          tagObj: { name: tagObj.name, slug: tagObj.slug, count: tagItems.length, newsOnly: tagItems.every((i) => String(i.url || "").startsWith("/news/")) },
+          tagObj: { name: tagObj.name, slug: tagObj.slug, count: tagItems.length, newsOnly: tagItems.every((i) => String(i.url || "").startsWith("/news/")),
+            // no story in it: the head and the heading promise shows only, never «آخر الأخبار» (INCIDENTS #1712)
+            showsOnly: !tagItems.some((i) => i.kind === "news"), oldOnly: tagItems.every((i) => /content\/nostalgia\//.test(String(i.inputPath || ""))) },
           pageNumber: p,
           totalPages: totalPages,
           items: pageItems,

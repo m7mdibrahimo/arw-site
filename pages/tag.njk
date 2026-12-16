@@ -6,6 +6,11 @@ pagination:
 permalink: "{{ tagPage.permalink }}"
 ---
 {% set tagObj = tagPage.tagObj %}
+{#- A tag with no story left in it (WWE 2012, WWF Tough Enough, داينامايت) told Google «آخر الأخبار والعروض والنتائج» — it says what
+    it holds: an archive of shows. «Smackdown» is spelled the official way (INCIDENTS #1712) -#}
+{% set tagName = tagObj.name | replace("Smackdown", "SmackDown") %}
+{% set tagHead = "أرشيف العروض القديمة" if tagObj.oldOnly else ("أرشيف العروض" if tagObj.showsOnly else "آخر الأخبار والعروض والنتائج") %}
+{% set tagDesc = (("أرشيف " if (tagName | truncate(3, true, "")) == "عرض" or (tagName | truncate(4, true, "")) == "عروض" else "أرشيف عروض ") + tagName + (" القديمة" if tagObj.oldOnly else "") + " على عرب راسلنج: كل عرض مترجم في صفحته مع تاريخه.") if tagObj.showsOnly else "" %}
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -22,11 +27,11 @@ permalink: "{{ tagPage.permalink }}"
 <link rel="icon" type="image/png" href="/favicon.png?v=3">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 {# A wrestler's name is what people search («درو ماكنتاير», 391 impressions at #11 — INCIDENTS #284): it leads the title, with a real description #}
-<title>{{ tagObj.name }}: آخر الأخبار والعروض والنتائج{% if tagPage.pageNumber > 1 %} - صفحة {{ tagPage.pageNumber }}{% endif %} | عرب راسلنج</title>
+<title>{{ tagName }}: {{ tagHead }}{% if tagPage.pageNumber > 1 %} - صفحة {{ tagPage.pageNumber }}{% endif %} | عرب راسلنج</title>
 {# A person's tag also names them in English and carries CollectionPage + Person structured data — head only
    (tag pages had none; «كروز مونتانا» ranked 7.7 on a news story instead of this page, INCIDENTS #1355) #}
 {% set tagWho = tagPerson(tagObj.name) %}
-<meta name="description" content="آخر أخبار {{ tagObj.name }}{% if tagWho %} ({{ tagWho.en }}){% endif %} بالعربي أول بأول، مع العروض المترجمة والنتائج المتعلقة بـ{{ tagObj.name }} على عرب راسلنج.">
+<meta name="description" content="{% if tagDesc %}{{ tagDesc }}{% else %}آخر أخبار {{ tagName }}{% if tagWho %} ({{ tagWho.en }}){% endif %} بالعربي أول بأول، مع العروض المترجمة والنتائج المتعلقة بـ{{ tagName }} على عرب راسلنج.{% endif %}">
 
 <link rel="canonical" href="https://arab-wrestling.com{{ tagPage.url }}">
 {% if tagObj.count >= 3 and tagPage.pageNumber <= 1 %}
@@ -39,8 +44,8 @@ permalink: "{{ tagPage.permalink }}"
       "@type": "CollectionPage",
       "@id": tagUrl + "#page",
       "url": tagUrl,
-      "name": tagObj.name + ": آخر الأخبار والعروض والنتائج",
-      "description": "آخر أخبار " + tagObj.name + (" (" + tagWho.en + ")" if tagWho else "") + " بالعربي أول بأول، مع العروض المترجمة والنتائج المتعلقة بـ" + tagObj.name + ".",
+      "name": tagName + ": " + tagHead,
+      "description": tagDesc or ("آخر أخبار " + tagName + (" (" + tagWho.en + ")" if tagWho else "") + " بالعربي أول بأول، مع العروض المترجمة والنتائج المتعلقة بـ" + tagName + "."),
       "inLanguage": "ar",
       "about": tagAbout,
       "isPartOf": { "@type": "WebSite", "name": "عرب راسلنج", "url": "https://arab-wrestling.com/" },
@@ -60,7 +65,7 @@ permalink: "{{ tagPage.permalink }}"
 <!-- Open Graph / Facebook -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arab-wrestling.com{{ tagPage.url }}">
-<meta property="og:title" content="{{ tagObj.name }}: آخر الأخبار والعروض والنتائج | عرب راسلنج">
+<meta property="og:title" content="{{ tagName }}: {{ tagHead }} | عرب راسلنج">
 <meta property="og:description" content="جميع العروض والأخبار المتعلقة بالوسم #{{ tagObj.name }} على موقع عرب راسلنج.">
 <meta property="og:image" content="https://arab-wrestling.com/assets/logo.png">
 <meta property="og:image:secure_url" content="https://arab-wrestling.com/assets/logo.png">
@@ -319,8 +324,8 @@ permalink: "{{ tagPage.permalink }}"
 </header>
 
 <div class="page-head">
-  <h1>{{ tagObj.name }}: آخر الأخبار والعروض</h1>
-  <p>عروض وأخبار المصارعة المتعلقة بـ #{{ tagObj.name }} ({{ tagObj.count }} نتائج)</p>
+  <h1>{{ tagName }}: {{ tagHead if tagObj.showsOnly else "آخر الأخبار والعروض" }}</h1>
+  <p>{{ "عروض المصارعة" if tagObj.showsOnly else "عروض وأخبار المصارعة" }} المتعلقة بـ #{{ tagObj.name }} ({{ tagObj.count }} نتائج)</p>
 </div>
 
 <section class="content"><div class="wrap"><div class="grid-12" id="tagGrid">

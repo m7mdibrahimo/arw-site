@@ -3455,8 +3455,8 @@ test('source-folder addresses of shows, recaps and news redirect to their pages 
   // the searched words lead the home and tag pages
   assert.match(fs.readFileSync('index.njk', 'utf-8'), /<title>عرب راسلنج \| مصارعة حرة/);
   const tag = fs.readFileSync('pages/tag.njk', 'utf-8');
-  assert.match(tag, /<title>\{\{ tagObj\.name \}\}: آخر الأخبار/);
-  assert.match(tag, /<meta name="description" content="آخر أخبار \{\{ tagObj\.name \}\}/);
+  assert.match(tag, /<title>\{\{ tagName \}\}: \{\{ tagHead \}\}/);
+  assert.match(tag, /<meta name="description" content="[^\n]*آخر أخبار \{\{ tagName \}\}/);
 });
 
 test('program pages are in the sitemap and show pages get search-worded titles (INCIDENTS #275)', () => {
