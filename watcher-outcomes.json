@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-worlds-collide-doomsday-spoiler-results-december-16-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-16T01:15:25.399Z"
+ },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2109,10 +2114,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T04:29:14.644Z"
- },
- "https://www.fightful.com/wrestling/jay-lethal-looks-back-on-training-with-ric-flair-for-final-match-initially-didnt-know-hed-be-in-match": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T02:48:41.001Z"
  }
 }
