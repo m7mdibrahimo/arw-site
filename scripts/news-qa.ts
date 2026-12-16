@@ -3898,6 +3898,15 @@ export function fixJustOverAWeek(text: string, source: string): string {
   return String(text || "").replace(/(^|[^ء-ي])(و?قبل)\s+أسبوع(?:\s+واحد)?(?:\s+فقط)?\s+من(?![ء-ي])/g, "$1$2 أكثر من أسبوع بقليل من");
 }
 
+// «down from the 0.28 rating last Friday», in a report on the December 11 show posted on December 16, came out «الذي سجله
+// العرض يوم الجمعة الماضي»: to the reader last Friday IS December 11 (INCIDENTS #1728). The earlier show is «الأسبوع السابق».
+export function fixPreviousRatingDay(text: string): string {
+  return String(text || "").replace(
+    /((?:تقييم|معدل)\s+[0-9]+\.[0-9]+\s+الذي\s+(?:سجله|حققه)(?:\s+العرض)?)\s+(?:(?:في\s+)?(?:يوم\s+)?(?:السبت|الأحد|الاثنين|الإثنين|الثلاثاء|الأربعاء|الخميس|الجمعة)\s+الماضية?|(?:في\s+)?الأسبوع\s+الماضي)(?![ء-ي])/g,
+    "$1 في الأسبوع السابق",
+  );
+}
+
 // «a big weekend event» came out «حدث أسبوعي ضخم» (a weekly event) (MJF on AEW Revolution, INCIDENTS #1721).
 export function fixWeekendAsWeekly(text: string, source: string): string {
   if (!/\bweekend\b[^.]{0,20}\bevents?\b/i.test(source) || /\b(?:weekly|every week|each week)\b/i.test(source)) return text;
