@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-smackdown-viewership-sees-slight-drop-december-11-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T22:35:50.632Z"
+ },
  "https://www.wrestlinginc.com/2348711/tna-zero-bill-collier-contract-resign": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2179,10 +2184,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T19:18:30.972Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-admits-aew-njpw-relationship-wasnt-50-50-thinks-things-have-changed": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T19:18:30.061Z"
  }
 }
