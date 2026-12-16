@@ -201,6 +201,9 @@ export function fixPlainDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])(في|خلال|على مدار|بعد|قبل|ضمن)\\s+عرضين${noDualAfter}`, "g"), "$1 اثنين من العروض")
     .replace(new RegExp(`(?<![${AR}])([وفبل])?نزالين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}اثنين من النزالات`)
     .replace(/(?<![\u0621-\u064A])([وفبل])?بطولتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}بطولة ${a} وبطولة ${b}`)
+    // «إلى المصارعتين لاهيدرا وفلامر» → «إلى لاهيدرا وفلامر»، and things that «تعكسان» take the singular «تعكس» (INCIDENTS #1708)
+    .replace(new RegExp(`(?<![${AR}])([وفبك]?ال|[وف]?لل)(?:مصارعتين|مصارعتان|نجمتين|نجمتان)\\s+(?=(?!ال)[${AR}]+(?:\\s+(?!و)[${AR}]+){0,2}\\s+و(?!ال)[${AR}]{2})`, "g"), (_m, pre: string) => pre.endsWith("لل") ? pre.slice(0, -1) : pre.slice(0, -2))
+    .replace(new RegExp(`(?<![${AR}])([وف]?س?ت)(عكس|تضمن|شمل|مثل|تناول)ان(?![${AR}])`, "g"), "$1$2")
     .replace(/(["«“])كلاهما(?=[.!]?["»”])/g, "$1كلهم")
     .replace(new RegExp(`((?:^|[.،؛\\n])\\s*(?:حيث\\s+)?[وف]?|(?<![${AR}])[وف])كلاهما(?![${AR}])`, "g"), "$1كل منهم");
 }
