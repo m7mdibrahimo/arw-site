@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Charlotte Flair",
+  "retry": true,
+  "at": "2026-12-16T14:46:47.201Z",
+  "tries": 1,
+  "lastTry": "2026-12-16T14:46:47.201Z",
+  "checks": "e82b9891f3"
+ },
  "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
   "reason": "المراجعة رفضته: فعل مثنى («سيستمران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -2137,10 +2145,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T09:03:52.879Z"
- },
- "https://www.ringsidenews.com/wwe-smackdown-preview-december-11-2026-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T08:36:14.270Z"
  }
 }
