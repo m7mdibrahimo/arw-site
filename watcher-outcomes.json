@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
+  "reason": "المراجعة رفضته: فعل مثنى («سيبقيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T15:06:50.952Z",
+  "tries": 3,
+  "lastTry": "2026-12-16T15:06:50.952Z",
+  "checks": "e82b9891f3"
+ },
  "https://www.ringsidenews.com/shayna-baszler-addresses-ronda-rousey-potentially-returning-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -18,14 +26,6 @@
   "at": "2026-12-16T14:46:46.653Z",
   "tries": 4,
   "lastTry": "2026-12-16T14:46:46.653Z",
-  "checks": "e82b9891f3"
- },
- "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
-  "reason": "المراجعة رفضته: فعل مثنى («سيستمران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T14:32:07.723Z",
-  "tries": 2,
-  "lastTry": "2026-12-16T14:32:07.723Z",
   "checks": "e82b9891f3"
  },
  "https://www.wrestlinginc.com/2345896/wwe-spike-dudley-turn-down-hall-of-fame-induction-saudi-arabia": {
