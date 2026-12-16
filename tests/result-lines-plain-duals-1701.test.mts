@@ -45,3 +45,10 @@ test("«منذ عام 2004» is a date, not «a year ago»", () => {
   assert.deepEqual(agoSpanNotInSource("لم تزرها منذ عام 2004.", "She was there 22 years ago, two years after."), []);
   assert.deepEqual(agoSpanNotInSource("حدث ذلك منذ عام.", "two years ago"), ["منذ عام"]);
 });
+
+test("one team is «هزم فريق X فريق Y», with a singular verb (CMLL 15 Dec)", () => {
+  assert.equal(applyCorrections("هزمن فريق تيسا بلانشارد وتاباتا كلا من كانديلا وفريق إنفرناليس (دارك سيلويتا وفالكيريا)."), "هزم فريق تيسا بلانشارد وتاباتا كلا من كانديلا وفريق إنفرناليس (دارك سيلويتا وفالكيريا).");
+  assert.equal(applyCorrections("هزم فريق هيخوس ديل أوليمبو (أسترال وبيندولو) كلا من فريق أولا نيغرا (إسبانتو جونيور ورايدر)."), "هزم فريق هيخوس ديل أوليمبو (أسترال وبيندولو) فريق أولا نيغرا (إسبانتو جونيور ورايدر).");
+  const two = "هزم فريق أ (س وص) كلا من فريق ب (ع) وفريق ج (ل).";
+  assert.equal(applyCorrections(two), two);
+});
