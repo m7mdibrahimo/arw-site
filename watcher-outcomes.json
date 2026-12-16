@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jonathan-coachman-claims-wwe-rigged-john-cena-classic-fan-voting": {
+  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-16T17:50:47.581Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T17:50:47.581Z",
+  "checks": "21084412b7"
+ },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -42,14 +50,6 @@
   "at": "2026-12-16T17:35:04.489Z",
   "tries": 2,
   "lastTry": "2026-12-16T17:12:56.924Z",
-  "checks": "07ad29a4e9"
- },
- "https://www.ringsidenews.com/jonathan-coachman-claims-wwe-rigged-john-cena-classic-fan-voting": {
-  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
-  "retry": true,
-  "at": "2026-12-16T17:30:32.627Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T17:30:32.627Z",
   "checks": "07ad29a4e9"
  },
  "https://www.fightful.com/wrestling/harley-cameron-and-kris-statlander-deny-attacking-toni-storm-were-the-good-guys": {
