@@ -1,11 +1,11 @@
 {
  "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
-  "reason": "المراجعة رفضته: فعل مثنى («سيبقيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "reason": "المراجعة رفضته: فعل مثنى («سيستمران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-16T14:18:28.044Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T14:18:28.044Z",
-  "checks": "c8ba396634"
+  "at": "2026-12-16T14:32:07.723Z",
+  "tries": 2,
+  "lastTry": "2026-12-16T14:32:07.723Z",
+  "checks": "e82b9891f3"
  },
  "https://www.wrestlinginc.com/2345896/wwe-spike-dudley-turn-down-hall-of-fame-induction-saudi-arabia": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
