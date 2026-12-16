@@ -3902,7 +3902,10 @@ export function fixNearGlossaryNames(text: string, names: string[]): string {
       if (run.some((t, k) => k > 0 && out.slice(run[k - 1].index! + run[k - 1][0].length, t.index) !== " ")) continue;
       // «وكارلي برايفر» for «كارلي برافو» (ROH TV 12 Nov, INCIDENTS #1272): a one-letter prefix (و/ب/ل/ف/ك) joined to
       // the first word is not part of the name — it is kept and the rest is compared.
-      const pre = run[0][0] !== words[0] && run[0][0].length > words[0].length && /^[وبلفك]/.test(run[0][0]) && run[0][0].slice(1) === words[0] ? run[0][0][0] : "";
+      const pre = run[0][0] !== words[0] && run[0][0].length > words[0].length && /^[وبلفك]/.test(run[0][0]) && run[0][0].slice(1) === words[0] ? run[0][0][0]
+        // «وديويوس كاس» for «ديفيوس كاس» (GCW results, INCIDENTS #1703): the joined «و» counted as a second wrong letter.
+        // Only when the rest of the name is written exactly and the first word keeps its first letter.
+        : run[0][0][0] === "و" && words[0][0] !== "و" && run[0][0][1] === words[0][0] && run.slice(1).every((t, k) => t[0] === words[k + 1]) ? "و" : "";
       const word0 = (t: RegExpMatchArray, k: number) => k === 0 && pre ? t[0].slice(1) : t[0];
       const got = normalizeArabic(run.map((t, k) => word0(t, k)).join(""));
       const d = editDistance(got, flat);
