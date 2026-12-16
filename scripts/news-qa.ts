@@ -832,6 +832,8 @@ const RULES: Rule[] = [
   // «نسب بينتا الفضل في وجود رياضة لـ lucha libre في المكسيك» — a lowercase English phrase between Arabic words is an untranslated
   // piece of the source; write it in Arabic («اللوتشا ليبري») or as a capitalised name (INCIDENTS #1604).
   { code: "lowercase_latin_phrase", severity: "error", re: new RegExp(`[${AR}]\\s+(?!vs\\b|ft\\b)[a-z]{2,}(?:\\s+[a-z]{2,})*\\s+[${AR}]`, "g"), message: "كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)", fields: ["body"] },
+  // «وبعد نحو 40 minutos، حضرت الشرطة»: a foreign word after a number, before a comma (INCIDENTS #1726)
+  { code: "lowercase_latin_phrase", severity: "error", re: new RegExp(`[${AR}]\\s+[0-9]+\\s+(?!vs\\b|ft\\b|lbs\\b)[a-z]{3,}(?=\\s*[،؛.]|\\s+[${AR}])`, "g"), message: "كلمة أجنبية بعد رقم وسط جملة عربية («40 minutos») — اكتبها بالعربي («40 دقيقة»)", fields: ["title", "body"] },
   { code: "lowercase_latin_fragment", severity: "error", re: new RegExp(`[${AR}]\\s+(?!vs\\b|ft\\b)[a-z]{2,}\\s+(?:the\\s+)?[A-Z][a-z]`, "g"), message: "جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)", fields: ["body"] },
   // «أكد توني خان حينها إقفال «الباب المحرم» محذرا من العودة» for «Tony Khan made it clear that the door was open» (Marina Shafir
   // story, INCIDENTS #1265): Gemini turned a plain «door» into the event name and flipped its meaning. The event keeps its English
