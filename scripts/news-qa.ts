@@ -204,6 +204,9 @@ export function fixPlainDuals(text: string): string {
     // «إلى المصارعتين لاهيدرا وفلامر» → «إلى لاهيدرا وفلامر»، and things that «تعكسان» take the singular «تعكس» (INCIDENTS #1708)
     .replace(new RegExp(`(?<![${AR}])([وفبك]?ال|[وف]?لل)(?:مصارعتين|مصارعتان|نجمتين|نجمتان)\\s+(?=(?!ال)[${AR}]+(?:\\s+(?!و)[${AR}]+){0,2}\\s+و(?!ال)[${AR}]{2})`, "g"), (_m, pre: string) => pre.endsWith("لل") ? pre.slice(0, -1) : pre.slice(0, -2))
     .replace(new RegExp(`(?<![${AR}])([وف]?س?ت)(عكس|تضمن|شمل|مثل|تناول)ان(?![${AR}])`, "g"), "$1$2")
+    // «"كلتاهما"»: the copy editor broke it into «كتاهما» and it went live as «"كتاهم"» (INCIDENTS #1710)
+    .replace(new RegExp(`(?<![${AR}])([وف]?)(?:كتاهما?|كلتاهم)(?![${AR}])`, "g"), "$1كلتاهما")
+    .replace(/(["«“])كلتاهما(?=[.!]?["»”])/g, "$1كل منهن")
     .replace(/(["«“])كلاهما(?=[.!]?["»”])/g, "$1كلهم")
     .replace(new RegExp(`((?:^|[.،؛\\n])\\s*(?:حيث\\s+)?[وف]?|(?<![${AR}])[وف])كلاهما(?![${AR}])`, "g"), "$1كل منهم");
 }
