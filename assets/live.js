@@ -263,7 +263,8 @@
     if (!box) return;
     if (!s) { if (data) { box.innerHTML = key ? endedHtml({ t: root.getAttribute('data-title') || '' }) : emptyProgHtml(); mode = 'none'; } paintMore(null); return; }
     var st = status(s);
-    if (s.t && document.title.indexOf(nm(s)) < 0 && key) document.title = 'بث مباشر ' + nm(s) + (s.en ? ' | ' + s.en + ' Live' : '') + ' | عرب راسلنج';
+    // only a page that isn't written yet: a written one has its full title, and Google reads the page after the script (#1699)
+    if (s.t && key && !root.getAttribute('data-start') && document.title.indexOf(nm(s)) < 0) document.title = 'بث مباشر ' + nm(s) + (s.en ? ' | ' + s.en + ' Live' : '') + ' | عرب راسلنج';
     var svSig = JSON.stringify([s.sv, s.note, s.t, s.img, ZONE, s.pending ? 1 : 0]);
     if (st === 'soon') {
       if (mode !== 'soon' || built !== s.k + s.start) { box.innerHTML = stageHtml(s) + '<div id="lvDeckBox">' + deckHtml(s, st) + '</div>'; mode = 'soon'; built = s.k + s.start; sig = svSig; prev = {}; }

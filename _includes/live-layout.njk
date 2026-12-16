@@ -285,24 +285,34 @@
 {%- if live_key -%}
   {#- «عرض داينامايت» (the owner, 2026-11-25), also for a page written before the word was added -#}
   {%- set lvName = title | replace("بث مباشر ", "") | replace("عرض ", "") -%}
-  {%- set lvName = "عرض " + lvName -%}
+  {%- set lvName = ("عرض " + lvName) | liveHeadAr(program_en | liveHeadName) -%}
+  {%- set lvFull = collections.shows | liveFullShow(program_en, event_date) -%}
   {%- set lvDay = event_date | arDay -%}
   {#- a monthly show's name already says its year («سيرفايفر سيريس 2026»): the date beside it says only day and month -#}
   {%- set lvYear = lvDay.slice(-4) -%}
   {%- set lvTitleDay = lvDay.slice(0, -5) if lvName.endsWith(" " + lvYear) else lvDay -%}
   {#- the program's own English name, never the stream source's «WWE Raw Adfree» (INCIDENTS #1593) — head only -#}
   {%- set lvEn = program_en | liveHeadName -%}
-  {%- set lvTitle = "بث مباشر " + lvName + " — " + lvTitleDay + " | " + lvEn + " Live" -%}
+  {%- set lvTitle = "بث مباشر " + lvName + " — " + lvTitleDay + " | " + (lvEn | liveHeadEn) + " Live" -%}
   {#- a fight (UFC, PFL, boxing…): «النزالات», and no promise of a translated replay the site may not post (owner 2026-12-12) -#}
   {%- set lvFight = federation in ["UFC", "PFL", "BOXING", "MMA", "ONE", "BKFC"] -%}
-  {%- if lvFight -%}
+  {%- if lvFull -%}
+  {#- over, and the full show is on the site: no countdown and no «فور نشره» any more (INCIDENTS #1699) -#}
+  {%- set lvDesc = "انتهى البث المباشر ل" + lvName + " (" + lvEn + ") بتاريخ " + lvDay + "، والعرض منشور الآن كاملًا على عرب راسلنج بجودة عالية وسيرفرات متعددة: " + lvFull.title + "." -%}
+  {%- elif lvFight -%}
   {%- set lvDesc = "بث مباشر " + lvName + " (" + lvEn + " Live) بتاريخ " + lvDay + ": شاهد كل النزالات مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى لحظة البداية بتوقيت بلدك." -%}
   {%- else -%}
   {%- set lvDesc = "بث مباشر " + lvName + " (" + lvEn + " Live) بتاريخ " + lvDay + ": شاهد العرض مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى لحظة البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
   {%- endif -%}
+{%- elif liveProg and liveProg.yearly -%}
+  {#- «بث مباشر عرض راسلمانيا اليوم» in December, and «كل حلقة» of a show that airs once a year (INCIDENTS #1699) -#}
+  {%- set lvYearly = ("عرض " + liveProg.ar + " " + (liveProg.month | liveEventYear)) | trim -%}
+  {%- set lvTitle = "بث مباشر " + lvYearly + " | " + liveProg.en + " Live" -%}
+  {%- set lvDesc = "بث مباشر " + lvYearly + " (" + liveProg.en + " Live): شاهد العرض مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
 {%- elif liveProg -%}
-  {%- set lvTitle = "بث مباشر عرض " + liveProg.ar + " اليوم | " + liveProg.en + " Live" -%}
-  {%- set lvDesc = "بث مباشر عرض " + liveProg.ar + " (" + liveProg.en + " Live)" + ((" " + liveProg.when) if liveProg.when else "") + ": شاهد كل حلقة مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
+  {%- set lvProgAr = liveProg.ar | liveHeadAr(liveProg.en) -%}
+  {%- set lvTitle = "بث مباشر عرض " + lvProgAr + " اليوم | " + liveProg.en + " Live" -%}
+  {%- set lvDesc = "بث مباشر عرض " + lvProgAr + " (" + liveProg.en + " Live)" + ((" " + liveProg.when) if liveProg.when else "") + ": شاهد كل حلقة مباشرة على عرب راسلنج بسيرفرات تعمل داخل الصفحة، مع عدّاد دقيق حتى البداية بتوقيت بلدك، ثم العرض كاملًا مترجمًا فور نشره." -%}
 {%- else -%}
   {#- «بث مباشر مصارعه» 5.2، «بث مصارعه» 7.3، «بث مباشر مصارعة» 9.2، «بث مصارعة مباشر» 6.8 land on /live/ (seo/search-console.md 2026-12-10): the head now says them the way they're typed. Head only. -#}
   {#- …and the fights the section carries too (owner 2026-12-12: «عندي ماتشات mma والبوكس … عايز امسك جوجل في كل ال بقدمه»): «يو إف سي» and «الملاكمة» in the title's tail and the description. The title still opens with the wrestling words it ranks for. Head only. -#}
@@ -380,7 +390,7 @@
   <section class="lv-more" id="lvMore"></section>
 {%- elif live_key %}
   {#- the full show once it's here, in the page itself: the script draws the same box over it (assets/live.js vodHtml, INCIDENTS #1695) -#}
-  {%- set lvFull = collections.shows | liveFullShow(program_en, event_date) %}
+
   <div id="lvShow">{% if lvFull %}<a class="lv-vod" href="{{ lvFull.url | cleanUrl }}" data-k="{{ live_key }}" data-t="{{ lvFull.title }}" data-img="{{ lvFull.image }}"><span class="tx"><small>متاح الآن على الموقع</small><b>نُشر العرض كاملًا: {{ lvFull.title }}</b></span><span class="go">شاهد الآن</span></a>{% endif %}<noscript><div class="lv-ended"><b>{{ title }}</b><p>تحتاج هذه الصفحة إلى تفعيل جافاسكربت لعرض العدّاد وروابط البث.</p></div></noscript></div>
   <section class="lv-more" id="lvMore"></section>
 {%- else %}
@@ -389,7 +399,7 @@
   <nav class="lv-progs" aria-label="صفحات البث المباشر للعروض"><h2>صفحات البث المباشر الدائمة</h2><div>{% for p in livePrograms %}<a href="/live/{{ p.key }}/" title="بث مباشر عرض {{ p.ar }} — {{ p.en }} Live"><small>{{ p.fed }}</small>{{ p.ar }}</a>{% endfor %}</div></nav>
 {%- endif %}
 </main>
-<script src="/assets/live.js?v=1695b" defer></script>
+<script src="/assets/live.js?v=1699" defer></script>
 
 <footer>
   <div class="social-row">
