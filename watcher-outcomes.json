@@ -1,4 +1,9 @@
 {
+ "https://www.fightful.com/wrestling/roman-reigns-announces-the-launch-of-bk-nutrition": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-16T15:39:58.701Z"
+ },
  "https://www.ringsidenews.com/kam-hendrix-undergoes-successful-surgery-suffering-torn-pec": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
   "retry": true,
@@ -22,6 +27,60 @@
   "tries": 5,
   "lastTry": "2026-12-16T15:35:07.839Z",
   "checks": "ae3d467089"
+ },
+ "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:30:01.737Z"
+ },
+ "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:30:01.449Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:30:01.026Z"
+ },
+ "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:30:00.775Z",
+  "tries": 1,
+  "lastTry": "2026-12-15T21:15:51.660Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:30:00.447Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:30:00.331Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:30:00.179Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:29:59.991Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:29:59.802Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-16T15:29:59.640Z",
+  "tries": 6,
+  "lastTry": "2026-12-15T22:15:51.016Z"
  },
  "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -72,60 +131,6 @@
   "tries": 1,
   "lastTry": "2026-12-16T12:41:54.277Z",
   "checks": "d3db86ccae"
- },
- "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:36.115Z"
- },
- "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:35.917Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-addresses-aew-interest-in-sheamus-the-hardys-and-matt-riddle": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:35.627Z"
- },
- "https://www.fightful.com/wrestling/kevin-owens-wasnt-aware-he-was-wrestling-at-wwe-worlds-collide-doomsday-found-out-when-he-saw-a-graphic-while-in-australia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:35.448Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T21:15:51.660Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:35.229Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:35.149Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-halftime-match-was-never-intended-to-be-part-of-holiday-bowl-tv-broadcast": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:35.045Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-david-ellison-is-excited-and-cognizant-that-aew-ratings-have-gone-up": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:34.919Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-he-hasnt-decided-on-a-start-time-for-aew-revolution": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:34.793Z"
- },
- "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:34.690Z",
-  "tries": 6,
-  "lastTry": "2026-12-15T22:15:51.016Z"
  },
  "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2146,10 +2151,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T10:31:19.039Z"
- },
- "https://www.fightful.com/wrestling/mjf-opens-up-about-wanting-to-be-a-father-children-are-the-biggest-miracle-you-can-have-in-life": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T10:27:36.484Z"
  }
 }
