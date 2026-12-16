@@ -2,6 +2,7 @@ README.md
 GEMINI.md
 CLAUDE.md
 INCIDENTS.md
+MIGRATE-TO-WORKERS-ASSETS.md
 worker/
 scripts/
 tests/

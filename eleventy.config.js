@@ -1518,6 +1518,14 @@ module.exports = function(eleventyConfig) {
           "stardom": "عرض ستار دوم",
           "reality-of-wrestling": "عرض رياليتي اوف ريسلينج",
           "revpro-anniversary-shows": "عرض ريف برو انفيرسري شو",
+          // sections that took one show's own name: «عروض تايسون فيوري ضد أنتوني جوشوا» for Boxing, «عروض سماك داون» for the
+          // members' requests, «اول ان لندن», «انيفيرساريو 93», «تاناهاشي جام 2» (INCIDENTS #1702)
+          "boxing": "عرض الملاكمة",
+          "revpro": "عرض ريف برو",
+          "aew-all-in": "عرض اول ان",
+          "cmll-aniversario": "عرض سي ام ال ال انيفيرساريو",
+          "njpw-tanahashi-jam": "عرض ان جيه بي دبليو تاناهاشي جام",
+          "طلبات-الاعضاء-المميزين": "طلبات الأعضاء المميزين",
         };
         const names = shows.map(function(x) { return cleanHead(x.headline); }).filter(function(n) { return /[\u0600-\u06FF]/.test(n); });
         const freq = {}; names.forEach(function(n) { freq[n] = (freq[n] || 0) + 1; });
@@ -1546,7 +1554,9 @@ module.exports = function(eleventyConfig) {
         // A catch-all section for one-off events is not named after its only show in the head: the title of
         // /library/njpw-special-events/ read «عروض ان جيه بي دبليو تايتشي سكول برو ريسلنج 2 2026» and Google left it
         // «discovered, not indexed» for 157 hours (INCIDENTS #883). Head and structured data only; the page's H1 keeps arLibTitle.
-        const HEAD_LIB_TITLES = { "njpw-special-events": "عروض ان جيه بي دبليو الخاصة مترجمة" };
+        const HEAD_LIB_TITLES = { "njpw-special-events": "عروض ان جيه بي دبليو الخاصة مترجمة", "cmll-ppv": "عروض سي ام ال ال الكبرى مترجمة",
+          // both were «عروض ام ال بي المترجمة»
+          "mlp-mayhem": "عروض ام ال بي مايهم مترجمة", "mlp-special": "عروض ام ال بي الخاصة مترجمة" };
         // …and a section named with a «~» subtitle («عروض ان جيه بي دبليو باور ستراجيل ~ سوبر جونيور تاج ليج مترجمة») is named
         // in the head by its program alone, without the tilde (INCIDENTS #1163)
         // a program with Arabic commentary is searched «… بالتعليق العربي»: its head title says that (the H1 keeps «بتعليق عربي», INCIDENTS #1393)
@@ -1617,7 +1627,7 @@ module.exports = function(eleventyConfig) {
             /(^|\s)اكس(?=\s|$)/.test(programSaid) ? [fedSaid + " " + programSaid.replace(/(^|\s)ان(?=\s)/g, "$1إن").replace(/(^|\s)اكس(?=\s|$)/g, "$1إكس")] : []) : [];
         // How visitors really ask for a show: «تحميل/مشاهدة/اخر عرض <البرنامج>» — Google showed these for SmackDown at 3.4-6.7
         // while the aliases only had «مترجم»/«الاخير» forms. Added for every program (head/structured data only).
-        const askName = /[\u0600-\u06FF]/.test(searchArName) ? (/^عرض\s/.test(searchArName) ? searchArName : "عرض " + searchArName) : "";
+        const askName = /[\u0600-\u06FF]/.test(searchArName) && !require("./lib/newest-show.cjs").isRequestsSection(p.name) ? (/^عرض\s/.test(searchArName) ? searchArName : "عرض " + searchArName) : "";
         const asked = askName ? ["تحميل " + askName, "مشاهدة " + askName, "اخر " + askName, "تحميل " + askName + " مترجم", askName + " مترجم", askName + " الاخير", askName + " الاخير مترجم", "مشاهدة " + askName + " مترجم"] : [];
         // «G» written «غ» in the program's Arabic name is searched with «ج» too, the Egyptian way: «مارتيس دي جلامور»,
         // «بلود آند جتس» (CMLL Martes De Glamour 10.11, round 2026-11-14, INCIDENTS #1303). Two names, structured data only.
@@ -1678,7 +1688,7 @@ module.exports = function(eleventyConfig) {
       for (let i = 0; i < total; i++) {
         pages.push({
           // the page's head says «الأخير» of the newest show by air date; its picture stays the last added one's (INCIDENTS #1680)
-          prog: { ...prog, latest: prog.newest, lastAdded: prog.latest },
+          prog: { ...prog, latest: prog.newest, lastAdded: prog.latest, stopped: require("./lib/newest-show.cjs").isStopped(allProgs, prog) },
           siblings: siblings,
           pageNumber: i + 1,
           totalPages: total,

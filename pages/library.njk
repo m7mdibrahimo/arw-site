@@ -5,8 +5,8 @@ pagination:
   alias: view
 permalink: "{{ view.href }}index.html"
 eleventyComputed:
-  pageTitle: "{% if view.guide %}دليل اتحاد {{ view.promo.mark }} للمشاهد الجديد: نظامه وعروضه وألقابه{% elif view.promo %}عروض {{ view.promo.mark }} مترجمة — مكتبة العروض{% else %}مكتبة العروض{% endif %}"
-  pageDesc: "{% if view.guide %}{{ view.guide.tagline }} دليل مبسط بالعربية لنظام {{ view.promo.mark }} ومواعيد عروضه وأكبر أحداثه وألقابه وتاريخه.{% elif view.promo %}كل أقسام عروض {{ view.promo.mark }} ({{ view.promo.name }}) المترجمة بالعربية في مكان واحد: {% for p in view.promo.programs %}{{ p.name }}{% if not loop.last %}، {% endif %}{% endfor %}.{% else %}مكتبة عروض المصارعة المترجمة مقسمة حسب الاتحاد: WWE وAEW وNJPW وTNA وROH وCMLL وAAA وUFC وغيرها — كل اتحاد بأقسامه وعروضه في مكان واحد.{% endif %}"
+  pageTitle: "{% if view.guide %}{% if view.promo.key == 'ufc' %}دليل رياضات القتال MMA والملاكمة للمشاهد الجديد: نظامها وعروضها وألقابها{% else %}دليل اتحاد {{ view.promo.mark }} للمشاهد الجديد: نظامه وعروضه وألقابه{% endif %}{% elif view.promo %}{% if view.promo.key == 'ufc' %}عروض UFC والملاكمة مترجمة{% elif view.promo.key == 'documentaries' %}وثائقيات المصارعة والقتال مترجمة{% else %}عروض {{ view.promo.mark }} مترجمة{% endif %} — مكتبة العروض{% else %}مكتبة العروض{% endif %}"
+  pageDesc: "{% if view.guide %}{{ view.guide.tagline }} دليل مبسط بالعربية لنظام {{ view.promo.mark }} ومواعيد عروضه وأكبر أحداثه وألقابه وتاريخه.{% elif view.promo %}{% if view.promo.key == 'documentaries' %}كل أقسام وثائقيات المصارعة والقتال{% else %}كل أقسام عروض {{ view.promo.mark }} ({{ view.promo.name }}){% endif %} المترجمة بالعربية في مكان واحد: {% for p in view.promo.programs %}{{ p.name }}{% if not loop.last %}، {% endif %}{% endfor %}.{% else %}مكتبة عروض المصارعة المترجمة مقسمة حسب الاتحاد: WWE وAEW وNJPW وTNA وROH وCMLL وAAA وUFC وغيرها — كل اتحاد بأقسامه وعروضه في مكان واحد.{% endif %}"
 ---
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">

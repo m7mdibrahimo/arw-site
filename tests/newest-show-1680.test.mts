@@ -28,7 +28,7 @@ test("a requested show from 2021 is never «الأخير», and its head names t
 });
 
 test("the library page's head names the newest show by air date; its picture stays the last added one's", () => {
-  assert.match(fs.readFileSync("eleventy.config.js", "utf8"), /prog: \{ \.\.\.prog, latest: prog\.newest, lastAdded: prog\.latest \}/);
+  assert.match(fs.readFileSync("eleventy.config.js", "utf8"), /prog: \{ \.\.\.prog, latest: prog\.newest, lastAdded: prog\.latest, stopped: /);
   const src = fs.readFileSync("pages/library-program.njk", "utf8");
   assert.doesNotMatch(src.slice(src.indexOf("</head>")), /lp\.prog\.latest\./);
 });
