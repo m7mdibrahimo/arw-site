@@ -1,8 +1,8 @@
 ---
 federation: INDIE
 title: NWA Powerrr 22.08.2026
-headline: عرض ان دبليو ايه باورر 23.08.2026 مترجم
-description: عرض ان دبليو ايه باورر مترجم بالكامل مع جميع النزالات والأحداث.
+headline: عرض ان دبليو ايه باور 22.08.2026 مترجم
+description: عرض ان دبليو ايه باور مترجم بالكامل مع جميع النزالات والأحداث.
 event_date: 2026-08-22
 date: 2026-08-25T04:36:00.000+03:00
 duration: 00:43:45
@@ -10,7 +10,7 @@ tags:
   - NWA
   - NWA Powerrr
   - ان دبليو ايه
-  - ان دبليو ايه باورر
+  - ان دبليو ايه باور
 image: /content/images/c2dtxslfpcentnw2.jpg
 servers:
   - label: "#1"

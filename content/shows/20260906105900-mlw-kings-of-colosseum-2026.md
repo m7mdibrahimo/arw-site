@@ -6,7 +6,7 @@ program_name: MLW Kings of Colosseum
 card_title: name
 is_annual: true
 description: عرض ام ال دبليو كينجز اوف كولوسيوم مترجم بالكامل مع جميع النزالات والأحداث.
-event_date: 2026-09-06
+event_date: 2026-09-05
 date: 2026-09-06T13:59:00.000+03:00
 duration: 00:51:11
 tags:

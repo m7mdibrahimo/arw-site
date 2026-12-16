@@ -2,7 +2,7 @@
 show_type: عرض
 federation: INDIE
 title: PROGRESS The Odyssey Tour Birmingham
-headline: عرض بروجرس ذا اوديسي تور برمنجهام 15.09.2026 مترجم
+headline: عرض بروجرس ذا اوديسي تور برمنجهام 13.09.2026 مترجم
 program_name: PROGRESS Wrestling
 card_title: name
 is_annual: true

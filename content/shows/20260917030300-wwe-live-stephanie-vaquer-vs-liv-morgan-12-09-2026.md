@@ -6,7 +6,7 @@ headline: مباراة ستيفاني فاكير ضد ليف مورغان 12.09.
 program_name: WWE Live
 card_title: name
 is_annual: true
-description: مباراة ستيفاني فاكير ضد ليف مورغان كاملة مع جميع والأحداث.
+description: مباراة ستيفاني فاكير ضد ليف مورغان كاملة مع جميع الأحداث.
 event_date: 2026-09-12
 date: 2026-09-17T06:03:00.000+03:00
 duration: 00:28:44

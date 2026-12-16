@@ -2,10 +2,10 @@
 show_type: عرض
 federation: INDIE
 title: HOG Windy City Warfare (2026)
-headline: عرض اتش او جي فول اوت 25.09.2026 مترجم
+headline: عرض اتش او جي ويندي سيتي وورفير 25.09.2026 مترجم
 program_name: HOG
 is_annual: true
-description: عرض اتش او جي فول اوت مترجم بالكامل مع جميع النزالات والأحداث.
+description: عرض اتش او جي ويندي سيتي وورفير مترجم بالكامل مع جميع النزالات والأحداث.
 event_date: 2026-09-25
 date: 2026-09-27T08:30:00.000+03:00
 duration: 03:16:05
