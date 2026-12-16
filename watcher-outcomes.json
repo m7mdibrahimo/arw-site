@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T11:40:45.970Z",
+  "tries": 9,
+  "lastTry": "2026-12-16T11:40:45.970Z",
+  "checks": "cb09084ffb"
+ },
+ "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
+  "reason": "المراجعة رفضته: فعل مثنى («تعكسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-16T11:38:57.364Z",
+  "tries": 12,
+  "lastTry": "2026-12-16T11:38:57.364Z",
+  "checks": "cb09084ffb"
+ },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -85,13 +101,6 @@
   "tries": 1,
   "lastTry": "2026-12-16T10:01:44.486Z"
  },
- "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T08:22:41.545Z",
-  "tries": 8,
-  "lastTry": "2026-12-16T08:22:41.545Z"
- },
  "https://www.fightful.com/wrestling/action-wrestling-produce-teaming-up-for-to-live-and-dean-in-la-during-aew-revolution-week": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -119,13 +128,6 @@
   "at": "2026-12-16T08:10:05.983Z",
   "tries": 7,
   "lastTry": "2026-12-16T08:10:05.983Z"
- },
- "https://www.ringsidenews.com/lince-dorado-exposes-brutal-rejection-email-former-wwe-executive": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Cruiserweight Championship",
-  "retry": true,
-  "at": "2026-12-16T08:03:01.005Z",
-  "tries": 11,
-  "lastTry": "2026-12-16T08:03:01.005Z"
  },
  "https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Devious Cass، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
