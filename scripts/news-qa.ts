@@ -3858,6 +3858,21 @@ export function dropUnsourcedNoComment(body: string, source: string): string {
     .replace(/\n{3,}/g, "\n\n").trimEnd();
 }
 
+// «وفي الحدث الرئيسي، سيقام نزال رباعي للفرق» for the last line of a plain line-up (Worlds Collide: Doomsday preview,
+// INCIDENTS #1716): the source never said which match is the main event. An upcoming match keeps its place in the list only.
+export function dropUnsourcedMainEvent(body: string, source: string): string {
+  if (/\bmain[- ]event|\bheadlin(?:e|es|ed|er|ing)\b|\bclos(?:e|es|ing) (?:out )?the show\b/i.test(source)) return String(body || "");
+  return String(body || "").replace(/(^|[.!؟\n]\s*)و?في\s+الحدث\s+الرئيسي(?:\s+(?:للعرض|من\s+العرض))?،?\s+س?(يقام|تقام)(?![ء-ي])/g, "$1كما $2");
+}
+
+// «multi time world champion» came out «بطلة عالمية سابقة» while Liv Morgan holds the title (INCIDENTS #1716). When the
+// source counts the reigns and never says former, the Arabic counts them too.
+export function fixMultiTimeAsFormer(text: string, source: string): string {
+  if (!/\b(?:multi(?:ple)?|two|three|four|five|six|\d+)[-\s]?times?\s+(?:[\w'’]+\s+){0,3}world\s+(?:[\w'’]+\s+){0,2}champion/i.test(source)) return text;
+  if (/\bformer\b|\bex-|\bpast\b|\bprevious(?:ly)?\b/i.test(source)) return text;
+  return String(text || "").replace(/(^|[^ء-ي])(و?)(بطلة?)\s+(?:عالمية?|للعالم|العالم)\s+(?:ال)?سابقة?(?![ء-ي])/g, "$1$2$3 العالم أكثر من مرة");
+}
+
 // «Elijah» (Elias's musical persona in TNA) came out «إيليا» again and again (INCIDENTS #1268, #1274) — the glossary
 // and the site say «إلياس». When the source names Elijah (not Elijah Holyfield/Dragon) and no Ilja, a lone «إيليا»
 // is him. «إيليا دراغونوف»/«إيليا هوليفيلد»/«إيليا سميث» are other people and stay.
