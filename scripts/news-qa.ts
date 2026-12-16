@@ -3880,6 +3880,19 @@ export function fixJustOverAWeek(text: string, source: string): string {
   return String(text || "").replace(/(^|[^ء-ي])(و?قبل)\s+أسبوع(?:\s+واحد)?(?:\s+فقط)?\s+من(?![ء-ي])/g, "$1$2 أكثر من أسبوع بقليل من");
 }
 
+// «a big weekend event» came out «حدث أسبوعي ضخم» (a weekly event) (MJF on AEW Revolution, INCIDENTS #1721).
+export function fixWeekendAsWeekly(text: string, source: string): string {
+  if (!/\bweekend\b[^.]{0,20}\bevents?\b/i.test(source) || /\b(?:weekly|every week|each week)\b/i.test(source)) return text;
+  return String(text || "").replace(/(^|[^ء-ي])([وفبل]?(?:ال)?حدثا?)\s+(?:ال)?أسبوعيا?((?:\s+(?:ال)?(?:ضخم|كبير)ا?)?)(?![ء-ي])/g, "$1$2$3 على مدار عطلة نهاية الأسبوع");
+}
+
+// «my niece» with no brother or sister named came out «ابنة أخيها» (Stephanie McMahon, whose only brother has sons,
+// INCIDENTS #1721). Arabic has to pick a side English never gave, so the neutral word is used.
+export function fixGuessedNiece(text: string, source: string): string {
+  if (!/\bnieces?\b/i.test(source) || /\b(?:brothers?|sisters?|siblings?|uncles?|aunts?|daughter of)\b/i.test(source)) return text;
+  return String(text || "").replace(/(^|[^ء-ي])([وبل]?)ابنة\s+(?:أخي|أخت|شقيق|شقيقت)(ها|ه)(?![ء-ي])/g, "$1$2إحدى قريبات$3");
+}
+
 // «Elijah» (Elias's musical persona in TNA) came out «إيليا» again and again (INCIDENTS #1268, #1274) — the glossary
 // and the site say «إلياس». When the source names Elijah (not Elijah Holyfield/Dragon) and no Ilja, a lone «إيليا»
 // is him. «إيليا دراغونوف»/«إيليا هوليفيلد»/«إيليا سميث» are other people and stay.
