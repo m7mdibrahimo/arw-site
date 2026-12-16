@@ -539,6 +539,43 @@ export function conditionLeftVague(body: string, source: string): string {
   return /(?<![ء-ي])(?:[وفب]|مع )?(?:فرض )?شروط(?:ا)? (?:صارمة|خاصة|محددة|مشددة|إضافية)[^\n.]{0,60}/.exec(text)?.[0] || "";
 }
 
+/** "a Christmas Chaos match" written «نزال أسلحة وعشوائية (Christmas Chaos)» (INCIDENTS #1696): an invented description of a named
+ *  match is dropped and the name stays. Only when the source names that match and says nothing of weapons or lawlessness. */
+export function inventedMatchGloss(text: string, source: string): string {
+  const src = String(source || "");
+  if (/\b(?:weapons?|street fight|extreme|hardcore|no[- ](?:dq|disqualification|holds[- ]barred|rules)|anything goes|unsanctioned|random)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])((?:ال|لل|ل|ب|و)?نزال) ((?:[ء-ي]+ ){1,4})\(([A-Z][A-Za-z' ]+)\)/g, (all, match, gloss, name) =>
+    /(?:أسلحة|عشوائي|فوضوي|فوضى|بلا قواعد|دون قواعد|دموي)/.test(gloss) && src.toLowerCase().includes(name.trim().toLowerCase()) ? `${match} ${name.trim()}` : all);
+}
+
+/** "figure out who he is without that attachment" written «هويته كمصارع مستقل» (Zilla Fatu, INCIDENTS #1696): an independent
+ *  wrestler has no company. The word goes when the source never speaks of the independents. */
+export function independentNotInSource(text: string, source: string): string {
+  if (/\b(?:independents?|independently|indies?|indy|freelanc\w*|free[- ]agents?|free agency|unsigned)\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])(كمصارع|كمصارعة) مستقلة?(?![ء-ي])/g, "$1");
+}
+
+/** "Shiloh and Lizzy challenge Izzi and Niko" written «وتحدت إيزي ونيكو» (INCIDENTS #1696): the challenged side stands right after
+ *  the verb and the challenger is not named in the sentence, so the reader takes it the other way round. Returns the sentence. */
+export function challengerSwapped(body: string, source: string, glossary: Record<string, string>): string {
+  const firsts = new Map<string, string>();
+  for (const [en, ar] of Object.entries(glossary)) {
+    if (!en.includes(" ") || !String(source || "").includes(en)) continue;
+    const e = en.split(" ")[0], a = String(ar).split(" ")[0];
+    if (e.length > 2 && a.length > 2) { firsts.set(e, a); firsts.set(en.split(" ").pop()!, a); }
+  }
+  for (const m of String(source || "").matchAll(/([^.\n]{0,80}?)\b(?:challenges?|challenged) ([^.\n]{2,50}?) (?:to|for) (?:an?|the)\b/g)) {
+    const named = (s: string) => [...firsts].filter(([en]) => new RegExp(`\\b${en}\\b`).test(s)).map(([, ar]) => ar);
+    const by = named(m[1]), target = named(m[2]);
+    if (!by.length || !target.length || target.some((t) => by.includes(t))) continue;
+    for (const s of String(body || "").split(/[.\n]/)) {
+      const v = /(?<![ء-ي])[وف]?(?:تحدى|تحدت|تحدوا) ([ء-ي]+)/.exec(s);
+      if (v && target.includes(v[1]) && !by.some((b) => s.includes(b))) return s.trim().slice(0, 120);
+    }
+  }
+  return "";
+}
+
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
   let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))));
