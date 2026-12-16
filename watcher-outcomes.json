@@ -1,4 +1,11 @@
 {
+ "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-16T01:36:52.957Z",
+  "tries": 5,
+  "lastTry": "2026-12-16T01:36:52.957Z"
+ },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -155,13 +162,6 @@
   "at": "2026-12-16T00:41:44.256Z",
   "tries": 5,
   "lastTry": "2026-12-16T00:41:44.256Z"
- },
- "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-flammer-supporting-el-cuatrero": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-16T00:04:38.414Z",
-  "tries": 4,
-  "lastTry": "2026-12-16T00:04:38.414Z"
  },
  "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-and-flammer-for-supporting-el-cuatrero": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
