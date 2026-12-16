@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802273454,
     802273461,
     802273443,
     802273476,
@@ -999,11 +998,25 @@
     802283885,
     802283862,
     802283897,
-    802283905
+    802283905,
+    802283915
   ],
-  "lastChecked": "2026-12-16T18:38:31.170Z",
+  "lastChecked": "2026-12-16T18:57:04.074Z",
   "feedFailures": 0,
   "waiting": [
+    {
+      "title": "Footage Shows WWE Fan Being Arrested at John Cena Classic",
+      "link": "https://www.ringsidenews.com/footage-shows-wwe-fan-arrested-john-cena-classic/",
+      "guid": "https://www.ringsidenews.com/?p=2283917",
+      "pubDate": "Wed, 16 Dec 2026 18:50:36 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/footage-shows-wwe-fan-being-arrested-at-john-cena-classic-48.jpg?x17468",
+      "categories": [
+        "WWE News",
+        "WWE Videos",
+        "John Cena",
+        "WWE Featured"
+      ]
+    },
     {
       "title": "Jonathan Coachman Claims WWE Rigged John Cena Classic Fan Voting",
       "link": "https://www.ringsidenews.com/jonathan-coachman-claims-wwe-rigged-john-cena-classic-fan-voting/",
