@@ -1,4 +1,12 @@
 {
+ "https://www.fightful.com/wrestling/alex-shelley-explains-why-every-young-bucks-vs-motor-city-machine-guns-match-is-special": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، العنوان فيه «موتور سيتي ماشين جانز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-17T18:07:33.805Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T18:07:33.805Z",
+  "checks": "f149566c3f"
+ },
  "https://www.ringsidenews.com/wwe-considering-making-john-cena-classic-annual-event-walt-disney-world": {
   "reason": "المراجعة رفضته: فعل مثنى («تمنحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -7,23 +15,15 @@
   "lastTry": "2026-12-17T18:05:32.524Z",
   "checks": "f149566c3f"
  },
- "https://www.ringsidenews.com/wwe-considering-expanding-both-2027-royal-rumble-matches-40-superstars": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T18:01:17.109Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T18:01:17.109Z",
-  "checks": "f149566c3f"
- },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:57:39.811Z"
+  "at": "2026-12-17T18:01:24.834Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:57:39.459Z",
+  "at": "2026-12-17T18:01:24.616Z",
   "tries": 5,
   "lastTry": "2026-12-17T16:07:45.851Z",
   "checks": "cb70406ab4"
@@ -31,17 +31,17 @@
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:57:39.286Z"
+  "at": "2026-12-17T18:01:24.495Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:57:39.013Z"
+  "at": "2026-12-17T18:01:24.243Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:57:38.958Z",
+  "at": "2026-12-17T18:01:24.190Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -49,12 +49,20 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:57:38.901Z"
+  "at": "2026-12-17T18:01:24.138Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:57:38.659Z"
+  "at": "2026-12-17T18:01:23.913Z"
+ },
+ "https://www.ringsidenews.com/wwe-considering-expanding-both-2027-royal-rumble-matches-40-superstars": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T18:01:17.109Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T18:01:17.109Z",
+  "checks": "f149566c3f"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-collaborating-with-busta-rhymes-on-limited-edition-t-shirt": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
@@ -2245,10 +2253,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T13:55:57.914Z"
- },
- "https://www.ringsidenews.com/jey-uso-cussed-out-two-people-during-airport-encounter": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-12T13:25:19.189Z"
  }
 }
