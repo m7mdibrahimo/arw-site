@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series/": {
-    "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
-    "reason": "الخبر الجديد يغطي نتائج نزال WarGames للسيدات الذي تم ذكره بالفعل في التغطية المباشرة للعرض، وتفاصيل الإصابة تعتبر جزءاً من أحداث النزال نفسه ولا تشكل تطوراً منفصلاً يستدعي خبراً مستقلاً.",
-    "at": "2026-11-29T00:08:16.767Z"
-  },
   "https://www.wrestlinginc.com/2330136/wwe-survivor-series-wargames-stephanie-vaquer-pick-up-shorthanded-victory/": {
     "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
     "reason": "الخبر الجديد يغطي نتيجة نزال WarGames للسيدات الذي تم ذكره بالفعل في تقرير نتائج عرض Survivor Series المنشور مسبقاً، ولا يقدم تطوراً جديداً أو تفاصيل تتجاوز سياق التغطية المباشرة للحدث.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261217162851-افتتاح-البيع-المسبق-لتذاكر-عرض-aew-revolution-2027-بوجود-18500-شخص-في-قائمة-الانتظار-لملعب-sofi-stadium.md",
     "reason": "الخبر الجديد يعيد تكرار تفاصيل مبيعات تذاكر البيع المسبق لعرض AEW Revolution 2027 وإيراداتها بملايين الدولارات وتصريحات توني خان عنها مع ديف ميلتزر، وهي نفس التفاصيل والحدث المغطى في الخبر رقم 1.",
     "at": "2026-12-17T19:46:14.385Z"
+  },
+  "https://www.ringsidenews.com/why-tony-khan-wanted-mjfs-sister-aew-television/": {
+    "matchedFile": "20261217225059-توني-خان-يوجه-دعوة-لشقيقة-ام-جيه-اف-للظهور-في-عرض-aew-dynamite-ويؤكد-الترحيب-الدائم-بها.md",
+    "reason": "الخبر الجديد يعيد تداول نفس التصريحات التي أدلى بها توني خان في المؤتمر الصحفي لعرض Worlds End بخصوص ظهور شقيقة MJF على شاشة AEW وردوده على الانتقادات حول أخذها لوقت عرض من المصارعين الآخرين، وهي نفس التفاصيل المذكورة في الخبر المنشور مسبقاً.",
+    "at": "2026-12-17T20:00:50.432Z"
   }
 }
