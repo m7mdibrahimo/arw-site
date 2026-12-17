@@ -40,6 +40,14 @@
   "retry": false,
   "at": "2026-12-17T13:40:36.891Z"
  },
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
+  "retry": true,
+  "at": "2026-12-17T13:38:10.056Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T13:38:10.056Z",
+  "checks": "70a07337ed"
+ },
  "https://www.fightful.com/wrestling/aew-files-to-trademark-halftime-havoc": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -49,14 +57,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T13:12:42.243Z"
- },
- "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
-  "reason": "المراجعة رفضته: في التقرير 2 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
-  "retry": true,
-  "at": "2026-12-17T13:07:48.979Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T13:07:48.979Z",
-  "checks": "70a07337ed"
  },
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-17": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",

@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802273918,
     802273931,
     802273980,
     802273993,
@@ -999,9 +998,10 @@
     802284286,
     802284290,
     802284125,
-    802284326
+    802284326,
+    802284338
   ],
-  "lastChecked": "2026-12-17T13:15:14.382Z",
+  "lastChecked": "2026-12-17T13:41:57.986Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1009,7 +1009,7 @@
       "link": "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026/",
       "guid": "https://www.ringsidenews.com/?p=2284327",
       "pubDate": "Thu, 17 Dec 2026 12:59:00 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2024/12/wwe-nxt-spoiler-results-coverage-reactions-and-highlights-for-december-24-2024-37.jpg?x17468",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2024/12/wwe-nxt-spoiler-results-coverage-reactions-and-highlights-for-december-24-2024-37.jpg?x62082",
       "categories": [
         "WWE News",
         "WWE NXT Results",
