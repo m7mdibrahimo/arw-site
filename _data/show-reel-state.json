@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797545214144,
+    "lastAttempt": 1797546050768,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7284,7 +7284,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض دبليو دبليو ايه وورلدز كولايد دومزداي 16.12.2026 مترجم",
-    "lastAttempt": 1797545232110,
+    "lastAttempt": 1797546054769,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -7301,9 +7301,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ايفولف 16.12.2026 مترجم",
-    "lastAttempt": 1797542651478,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1797546055824,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
