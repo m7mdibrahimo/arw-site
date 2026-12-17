@@ -1,31 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-17T00:49:36.637Z"
+ },
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:46:23.867Z"
+  "at": "2026-12-17T00:49:36.574Z"
  },
  "https://www.fightful.com/wrestling/wwe-womens-tag-team-title-bout-added-to-12-18-wwe-smackdown": {
   "reason": "المراجعة رفضته: فعل مثنى («ستدافعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-17T00:46:23.688Z",
-  "tries": 3,
-  "lastTry": "2026-12-17T00:46:23.688Z",
+  "at": "2026-12-17T00:49:36.362Z",
+  "tries": 4,
+  "lastTry": "2026-12-17T00:49:36.362Z",
   "checks": "45e6bf6cd7"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:45:22.884Z"
+  "at": "2026-12-17T00:49:25.195Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:45:22.647Z"
+  "at": "2026-12-17T00:49:24.909Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:45:21.811Z"
+  "at": "2026-12-17T00:49:23.966Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2194,10 +2199,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-11T22:50:21.492Z"
- },
- "https://www.fightful.com/wrestling/five-championship-matches-set-for-12-17-tna-impact": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-11T22:39:40.848Z"
  }
 }
