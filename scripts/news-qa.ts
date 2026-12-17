@@ -150,7 +150,7 @@ export function fixCountDuals(text: string): string {
  * feminine one («لتحصلا») has no single right form and is blocked by dual_form. «يضمنا» is left out: it is
  * also «يضم» + «نا» («آمن بنا بما يكفي ليضمنا إلى صفوفه»). Idempotent.
  */
-const SUBJ_DUAL_VERBS = "تواجه|تواجد|حسم|حقق|فوز|توج|حافظ|حتفظ|صبح|تأهل|واجه|عود|نتزع|ستعيد|نال|كمل|خطف|ثبت|حصل|خوض|نجح|تغلب|هزم|دافع|نضم|ظهر|شارك|قتنص|نتصر|خرج|حجز|عزل|تمكن|ستطيع|نفصل|فترق|تحالف|تعاون|عتذر|تصالح|شتبك|تشاجر";
+const SUBJ_DUAL_VERBS = "تواجه|تواجد|حسم|حقق|فوز|توج|حافظ|حتفظ|صبح|تأهل|واجه|عود|نتزع|ستعيد|نال|كمل|خطف|ثبت|حصل|خوض|نجح|تغلب|هزم|دافع|نضم|ظهر|شارك|قتنص|نتصر|خرج|حجز|عزل|تمكن|ستطيع|نفصل|فترق|تحالف|تعاون|عتذر|تصالح|شتبك|تشاجر|ناقش|وضح";
 // «قبل أن ينفصلا في WrestleMania 37» (Alexa Bliss/Bray Wyatt story) — «نفصل|فترق|تحالف|تعاون» added in INCIDENTS #1558.
 // «دون أن يتواجها» (Mr. Kennedy story, Gemini wrote it broken as «يتواها») — «تواجه» added in INCIDENTS #1359.
 // «لن يتمكنا من اللحاق» (Destination X travel story) — «تمكن|ستطيع» added in INCIDENTS #1335; the feminine «لن تتمكنا» is blocked by dual_form.
@@ -189,9 +189,22 @@ function fixDualPeopleNouns(text: string): string {
     (_m, pre: string, noun: string, gap = "", name = "") =>
       name && ALL_AR_NAMES.includes(name) ? (pre.endsWith("لل") ? pre.slice(0, -1) : pre.slice(0, -2)) : `${pre}${DUAL_PEOPLE_NOUNS[noun]}${gap}`);
 }
+// «حيث تبادلتا السيطرة… قبل أن تتعرضا لهجوم» (Aminata/Thunder Rosa story) and «قد انتزعتا/استعادتا اللقب، ليضعتا حدا»:
+// women's duals the dual_form check doesn't know went live (INCIDENTS #1743). Only verbs people do. Idempotent.
+const WOMEN_PAST_DUALS = "تبادل|انتزع|احتفظ|دافع|تحدث|تنافس|هزم|تصافح|تواجه|واجه|شارك|غادر|ترك|تعرض|تجاوز|تغلب|حقق|خسر|دخل|وصل|حصل";
+const WOMEN_SUBJ_DUALS = "تعرض|تجاوز|تمكن|تواجه|واجه|دافع|حتفظ|هزم|تأهل|تغلب|حقق|خسر|تنافس";
+export function fixWomenDuals(text: string): string {
+  if (!text) return text;
+  return text
+    .replace(new RegExp(`(?<![${AR}])([وف]?)(${WOMEN_PAST_DUALS})تا(?![${AR}])`, "g"), "$1$2ن")
+    .replace(new RegExp(`(?<![${AR}])([وف]?)استعادتا(?![${AR}])`, "g"), "$1استعدن")
+    .replace(new RegExp(`(?<![${AR}])([وف]?ل)(?:يضعتا|تضعا)(?![${AR}])`, "g"), "$1يضعن")
+    .replace(new RegExp(`(?<=(?<![${AR}])(?:أن|لن|لم|كي|لكي|حتى)\\s)ت(${WOMEN_SUBJ_DUALS})ا(?![${AR}])`, "g"), "ي$1ن");
+}
+
 export function fixPeopleDuals(text: string): string {
   if (!text) return text;
-  return fixDualPeopleNouns(text)
+  return fixDualPeopleNouns(fixWomenDuals(text))
     // «رين يوشينوووتومي تشان»: two names glued over the «و» between them (INCIDENTS #1730)
     .replace(new RegExp(`(?<![${AR}])((?!و)[${AR}][${AR}]+و)وو(?=(?!و)[${AR}]{2})`, "g"), "$1 و")
     // «فريق ذا هارديز يتصدران عرض…»: one team, one verb (INCIDENTS #1730)
