@@ -270,6 +270,20 @@ function withLamAlefForms(corrections: Correction[]): Correction[] {
   return out;
 }
 
+/**
+ * «نزال فرق سداسي» over «فريق … (برايان كيج وإل كلون وجيك دويل ومارك ديفيس)»: a side of four is «ثماني». The winners were
+ * written as a team name, so the winner-line count missed it (Dynamite/Collision 16 Dec, INCIDENTS #1740). Idempotent.
+ */
+export function fixTrioLabelOfFour(text: string): string {
+  if (!text || !/فرق سداسي/.test(text)) return text;
+  return text.split(/(?<=\n)(?=\*\*(?:المواجهة|الحدث|النزال))/).map(block => {
+    const head = block.match(/^\*\*(?:المواجهة|الحدث|النزال)[^\n]*فرق سداسي[^\n]*\*\*/);
+    if (!head) return block;
+    const four = [...block.slice(head[0].length).matchAll(/\(([^()\n]+)\)/g)].some(m => glossaryNamesIn(m[1]) === 4);
+    return four ? block.replace(/فرق سداسي/g, "فرق ثماني") : block;
+  }).join("");
+}
+
 /** Applies every wrong→right rule from editorial/corrections.json. Idempotent. */
 /**
  * «Hangman Page» written «هانغمان بيدج» and then «بايج» further down: the Swerve trios story said «استهدف بايج وبروديدو»
@@ -682,7 +696,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     // a rule that deletes a phrase leaves a double space behind
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
-  return fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(out))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(out)))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {

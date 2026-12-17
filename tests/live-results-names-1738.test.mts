@@ -54,3 +54,12 @@ test("«هانغمان بيدج» is \"Hangman\" Adam Page on the source's winne
   assert.deepEqual(unbackedOrEmptyMatches("Blue League Match: \"Hangman\" Adam Page def. Brody King via pinfall", body, names).unbacked, []);
   assert.equal(unbackedOrEmptyMatches("Blue League Match: Jay White def. Bandido via pinfall", body, names).unbacked.length, 1);
 });
+
+test("a side of four is «ثماني», and «W/ Live Updates» never reaches the headline (#1740)", async () => {
+  await import("../scripts/fightful-watcher.ts");
+  const body = "**المواجهة السادسة: نزال فرق سداسي**\nفاز فريق ذا دينجرس نيو ليفل على فريق ذا دون كاليس فاميلي (برايان كيج وإل كلون وجيك دويل ومارك ديفيس).\n";
+  assert.match(applyCorrections(body), /نزال فرق ثماني/);
+  const trio = body.replace(" ومارك ديفيس", "");
+  assert.equal(applyCorrections(trio), trio);
+  assert.equal(applyCorrections("نتائج عرض AEW Dynamite (16 ديسمبر 2026) مع تحديثات مباشرة"), "نتائج عرض AEW Dynamite (16 ديسمبر 2026)");
+});

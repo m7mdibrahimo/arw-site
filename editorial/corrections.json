@@ -14338,6 +14338,7 @@
  {"wrong":"(?<p>و|ب|ل)?منطقة (?:الميقاتي|حارس الوقت|حافظ الوقت)","right":"$<p>منطقة ضابط الوقت","regex":true,"note":"timekeeper's area (خبر واردلو، INCIDENTS #1735)"},
  {"wrong":"نزال (?:ال)?قواعد (?:ال)?متطرفة","right":"نزال Extreme Rules","regex":true,"note":"اسم النزال بيفضل إنجليزي (نتائج EVOLVE 16 ديسمبر، INCIDENTS #1735)"},
  {"wrong":"عروض الثورة هنا","right":"الثورة وصلت","note":"«THE REVOLUTION IS HERE» (خبر فعالية Revolution، INCIDENTS #1735)"},
- {"wrong":"ليديبرد","right":"Ladybird","note":"لقب سيرينا ثورن (INCIDENTS #1735)"}
+ {"wrong":"ليديبرد","right":"Ladybird","note":"لقب سيرينا ثورن (INCIDENTS #1735)"},
+ {"wrong":" مع (?:ال)?تحديثات (?:ال)?(?:مباشرة|حية)(?![ء-ي])","right":"","regex":true,"note":"«W/ Live Updates» كلام صفحة المصدر مش جزء من العنوان (نتائج Dynamite 16 ديسمبر، INCIDENTS #1740)"}
  ]
 }
