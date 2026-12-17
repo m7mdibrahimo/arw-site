@@ -15,6 +15,7 @@
 // Writes seo/new-shows.json (state) and seo/new-shows.md (what to fix), read by the monitoring rounds.
 import fs from "fs";
 import path from "path";
+import { execFileSync } from "child_process";
 import { accessToken, api } from "./search-console-report";
 
 const ORIGIN = "https://arab-wrestling.com";
@@ -235,7 +236,16 @@ async function notifyGoogle(token: string, urls: string[]): Promise<{ ok: number
 
 const path_ = (u: string) => { try { return decodeURI(u.replace(ORIGIN, "")); } catch { return u.replace(ORIGIN, ""); } };
 
+/** A run that waited (a push waits nine minutes, a queued run for the one before it) holds the state of the moment it was asked
+ *  for: it sent again what the other run had sent, and its own record was thrown away as a conflict (INCIDENTS #1737). */
+export function latestState(run: (args: string[]) => void = args => { execFileSync("git", args, { stdio: "inherit", timeout: 120000 }); }): boolean {
+  if (!process.env.GITHUB_ACTIONS) return false;
+  try { run(["pull", "--ff-only", "--autostash"]); return true; }
+  catch (e: any) { console.log(`[SEO] the state could not be brought up to date: ${String(e?.message || e).slice(0, 200)}`); return false; }
+}
+
 async function main() {
+  latestState();
   const now = Date.now();
   let state: State = { pages: {} };
   try { state = JSON.parse(fs.readFileSync(STATE, "utf-8")); } catch {}
