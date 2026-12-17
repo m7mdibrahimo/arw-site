@@ -2927,7 +2927,8 @@ export function extraWinners(sourceText: string, body: string): number {
  */
 export function countDistinctResults(plainText: string): number {
   let n = 0;
-  for (const line of String(plainText || "").split(/\n+/)) {
+  // sentence by sentence: the page's text often comes as one line, and a «retained» of one match ate another's win (#1748)
+  for (const line of String(plainText || "").split(/\n+|(?<=[.!?])(?<!\b(?:def|vs|jr|sr|mr|mrs|dr|st)\.)\s+(?=[A-Z])/)) {
     const all = countResultLines(line);
     if (!all) continue;
     const retains = (line.match(/\b(?:retains?|retained|successfully defend(?:s|ed))\b/gi) || []).length;
@@ -3164,6 +3165,13 @@ export function isNjpwStory(sourceTitle: string): boolean {
 /** A report of a taped show's results before it airs: «… Spoilers From 9/26 Taping», «تسريبات عرض…». */
 export function isTapingSpoiler(sourceTitle: string, arabicTitle: string = ""): boolean {
   return /\bspoilers?\b|\btap(?:ing|ings|ed)\b/i.test(sourceTitle || "") || /(?:^|[\s«])تسريبات?(?:\s|$)/.test(arabicTitle || "");
+}
+
+/** The results prompt of a taped show. The episodes air later, so the writer treated every match as still to come and left
+ *  out all the winners: the NXT tapings of 22 and 29 December were refused in every try (INCIDENTS #1748). */
+export function tapingResultsRule(sourceTitle: string): string {
+  if (!isTapingSpoiler(sourceTitle)) return "";
+  return `\n\nتنبيه حاسم (عرض مسجل): العرض ده اتسجل خلاص ونزالاته انتهت، حتى لو تاريخ إذاعته لسه ما جاش. اكتب كل النزالات بصيغة الماضي، وتحت كل نزال له «def.» أو «defeated» في المصدر سطر «🏆 **الفائز:**» باسم الفائز. ممنوع «سيواجه» أو «مواجهة مرتقبة» لنزال له نتيجة في المصدر. ولو المصدر فيه أكثر من حلقة، اكتب قبل نزالات كل حلقة جملة بتاريخ إذاعتها.`;
 }
 
 /** Weekly shows whose latest airing started within the last `hours` (and has started). */
@@ -3517,7 +3525,7 @@ async function rewriteWithGemini(
   const prompt = isResultsPost
     ? `أنت كبير محرري موقع "عرب راسلنج" (arab-wrestling.com)، متخصص في الصحافة الرياضية وتغطية المصارعة الحرة العالمية وفنون القتال.
 
-المهمة: تحويل تقرير العرض الإنجليزي إلى **تقرير نتائج عرض كامل ومفصل** باللغة العربية بأعلى درجات الاحترافية الصحفية.${isUpdate ? `\n\nتنبيه هام جداً (تحديث نتائج وتغطية العرض): هذا المقال يمثل تحديثاً شاملاً ومباشراً لنتائج العرض بعد اكتمال المزيد من النزالات أو انتهاء العرض كاملاً. تأكد من أن التقرير النهائي المحدث يشمل كافة النزالات والأحداث المذكورة من البداية وحتى نهاية النص بشكل مرتب ومفصل دون إغفال أي مباراة أو نتيجة!` : ""}
+المهمة: تحويل تقرير العرض الإنجليزي إلى **تقرير نتائج عرض كامل ومفصل** باللغة العربية بأعلى درجات الاحترافية الصحفية.${tapingResultsRule(originalTitle)}${isUpdate ? `\n\nتنبيه هام جداً (تحديث نتائج وتغطية العرض): هذا المقال يمثل تحديثاً شاملاً ومباشراً لنتائج العرض بعد اكتمال المزيد من النزالات أو انتهاء العرض كاملاً. تأكد من أن التقرير النهائي المحدث يشمل كافة النزالات والأحداث المذكورة من البداية وحتى نهاية النص بشكل مرتب ومفصل دون إغفال أي مباراة أو نتيجة!` : ""}
 
  القواعد التحريرية والتنسيقية الإلزامية:
 1. **قاعدة أسماء الاتحادات والعروض بالإنجليزية حصراً**:
