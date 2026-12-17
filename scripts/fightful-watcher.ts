@@ -2637,9 +2637,11 @@ export function tagInArabic(tag: string): string {
  *  that is still being filled in during the show. A short show with a couple of
  *  matches is complete once the page has stopped changing (2026-09-25: WWE Main
  *  Event, 2 matches / 370 chars, was held back forever by a length threshold). */
-/** How many match finishes a results page reports (Fightful «def.», Ringside «…for the win»). */
+/** How many match finishes a results page reports (Fightful «def.», Ringside «…for the win»). «picked up a victory over»
+ *  and «successfully defended their titles» are finishes too: without them the NXT taping report had «2 winners too many»
+ *  and was refused in every try (INCIDENTS #1748). */
 export function countResultLines(plainText: string): number {
-  return (plainText.match(/\bdef\.|\b(?:defeats?|defeated|beats?|retains?|retained|won|wins|no contest|draw|for the (?:win|victory)|the winners? (?:of|is|are)|winner:|picks? up the (?:win|victory)|gets? the (?:win|pin)|pinfall victory)\b/gi) || []).length;
+  return (plainText.match(/\bdef\.|\b(?:defeats?|defeated|beats?|retains?|retained|won|wins|no contest|draw|for the (?:win|victory)|the winners? (?:of|is|are)|winner:|pick(?:s|ed)? up (?:the|an?|another|his|her|their)(?: \w+)? ?(?:win|victory)|gets? the (?:win|pin)|pinfall victory|successfully defend(?:s|ed))\b/gi) || []).length;
 }
 
 export function isEmptyResultsStub(plainText: string, modifiedGmt?: string): boolean {
@@ -2928,7 +2930,7 @@ export function countDistinctResults(plainText: string): number {
   for (const line of String(plainText || "").split(/\n+/)) {
     const all = countResultLines(line);
     if (!all) continue;
-    const retains = (line.match(/\b(?:retains?|retained)\b/gi) || []).length;
+    const retains = (line.match(/\b(?:retains?|retained|successfully defend(?:s|ed))\b/gi) || []).length;
     n += all - retains > 0 ? all - retains : 1;
   }
   return n;
@@ -4311,6 +4313,11 @@ export function clearlyDifferentStories(a: string, b: string): boolean {
   // card and the start time — both previews of 15 Nov were skipped as copies of it (INCIDENTS #1325).
   const guide = (x: string) => /\b(?:start time|how to watch|where to watch)\b/.test(x.toLowerCase().replace(/[-_]/g, " "));
   if (guide(a) !== guide(b) && (guide(a) ? kb : ka) === "other") return true;
+  // The results of a show are not a copy of the story that announced its card: «NXT Spoilers For 12/22 And 12/29» was dropped
+  // for good as a duplicate of «Three championship matches… made official for 12/22 NXT» (INCIDENTS #1748).
+  const full = (x: string) => /\b(?:results|spoilers)\b/.test(x.toLowerCase().replace(/[-_]/g, " "));
+  const announced = (x: string) => /\b(?:made official|official for|set for|added to|announced for|confirmed for|booked for|to face|to defend)\b/.test(x.toLowerCase().replace(/[-_]/g, " "));
+  if (full(a) && !full(b) && announced(b)) return true;
   const pa = peopleIn(a), pb = peopleIn(b);
   if (pa.size && pb.size && ![...pa].some(n => pb.has(n))) return true;
   const norm = (x: string) => x.replace(/[-_]/g, " ").replace(/[’‘]/g, "'");

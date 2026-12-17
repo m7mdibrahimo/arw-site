@@ -240,6 +240,10 @@ export function fixPlainDuals(text: string): string {
   if (!text) return text;
   const noDualAfter = `(?![${AR}])(?!\\s+[${AR}]+(?:ين|ان)(?![${AR}]))`;
   return text
+    // «في آخر عرضين لعام 2026», «بتسجيل عرضين في ليلة واحدة» refused the Raw start-time story in every try (INCIDENTS #1748)
+    .replace(new RegExp(`(?<![${AR}])([وفبل]?آخر)\\s+(?:(عرضين)|حلقتين)\\s+(?:(?:من|في|ل)\\s*)?(?=(?:عام|سنة)\\s)`, "g"), (_m, pre: string, show?: string) => `${pre} ${show ? "عروض" : "حلقات"} `)
+    .replace(new RegExp(`(?<![${AR}])([وفبل]?)(?:ال)(عرض|حلقت)ين\\s+(الأخير|القادم|المقبل)ت?ين(?![${AR}])`, "g"), (_m, pre: string, n: string, adj: string) => `${pre === "ل" ? "لل" : pre + "ال"}${n === "عرض" ? "عروض" : "حلقات"} ${adj}ة`)
+    .replace(new RegExp(`(?<=(?<![${AR}])(?:تسجيل|بتسجيل|لتسجيل|وتسجيل|سجل|يسجل|سيسجل|تصوير|بتصوير)\\s+)(?:(عرضين)|حلقتين)(?=\\s+في\\s+(?:ليلة|يوم|أمسية)\\s+واحدة?(?![${AR}]))`, "g"), (_m, show?: string) => show ? "أكثر من عرض" : "أكثر من حلقة")
     // «شهد عرضا AEW Dynamite وAEW Collision اللذان أقيما»، «بين الصديقين السابقين كيفن نايت و…»، «بين النجمتين، قدمت كل منهم»
     // refused the joint Dynamite/Collision results and the Aminata story in every try (INCIDENTS #1738)
     .replace(/(?<![\u0621-\u064A])([وفبل]?)عرض[اي]\s+(?=(?:WWE|AEW|TNA|ROH|NXT|NJPW|MLW|GCW)(?![A-Za-z])[^.،\n]{0,40}?\sو\s*[A-Z])/g, "$1عرض ")
@@ -1322,6 +1326,9 @@ export function showOnWrongWeekday(text: string, year?: number, now = new Date()
     // «عرض AEW Dynamite وAEW Collision … يوم 16 ديسمبر»: one joint night, dated by the first show's day (INCIDENTS #1738)
     const joint = text.slice(0, m.index).match(/(WWE RAW|WWE NXT|AEW Dynamite|TNA iMPACT|WWE SmackDown|AEW Collision)\s+(?:و|&|and)\s*(?:عرض\s+)?$/i);
     if (joint && SHOW_WEEKDAY.find(([r]) => r.test(joint[1]))?.[1] === actual) continue;
+    // «سجل اتحاد WWE عرض WWE NXT يوم 16 ديسمبر»: a taping runs on any day (NXT spoilers of 22 and 29 December, INCIDENTS #1748)
+    const sentence = text.slice(0, m.index! + m[0].length).split(/[.\n]/).pop() || "";
+    if (/(?<![ء-ي])(?:[وفبل]?(?:ال)?تسجيل(?:ات)?|[وف]?(?:سجل|سجلت|يسجل|تسجل|سيسجل|صور)|[وف]?(?:ال)?مسجلة?)(?![ء-ي])/.test(sentence)) continue;
     if (actual !== want) return m[0];
   }
   return null;
