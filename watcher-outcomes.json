@@ -1,23 +1,26 @@
 {
- "https://www.fightful.com/wrestling/elayna-black-re-signs-with-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T12:14:51.048Z"
+ "https://www.fightful.com/wrestling/the-righteous-re-sign-with-tna-wrestling": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-17T12:19:12.501Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T12:19:12.501Z",
+  "checks": "70a07337ed"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T12:08:27.643Z"
+  "at": "2026-12-17T12:18:05.583Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T12:08:27.295Z"
+  "at": "2026-12-17T12:18:05.327Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T12:08:27.225Z",
+  "at": "2026-12-17T12:18:05.273Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -25,17 +28,22 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T12:08:27.154Z"
+  "at": "2026-12-17T12:18:05.216Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T12:08:26.849Z"
+  "at": "2026-12-17T12:18:04.991Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T12:08:26.529Z"
+  "at": "2026-12-17T12:18:04.762Z"
+ },
+ "https://www.fightful.com/wrestling/elayna-black-re-signs-with-tna-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T12:14:51.048Z"
  },
  "https://www.wrestlinginc.com/2348920/aew-dynamite-collision-december-16-2026-3-things-hated-loved-opinion-review": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2215,10 +2223,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T06:49:49.259Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-12-8-viewership-increases-back-over-600000-viewers": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T04:03:31.556Z"
  }
 }
