@@ -1,18 +1,41 @@
 {
- "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-17T00:49:45.255Z"
- },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-17T00:49:36.637Z"
+  "at": "2026-12-17T00:53:49.046Z"
  },
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:49:36.574Z"
+  "at": "2026-12-17T00:53:48.970Z"
+ },
+ "https://www.fightful.com/wrestling/the-hardys-to-headline-house-of-glorys-culture-clash-on-april-9th": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل أو اسم مثنى (يتحديان/كمالكين/كشريكين…) ممنوع — اكتب «ضد» أو «يواجه» أو اذكر الاسمين بفعل جمع، فعل مثنى («يتصدران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T00:53:48.842Z",
+  "tries": 3,
+  "lastTry": "2026-12-17T00:53:48.842Z",
+  "checks": "45e6bf6cd7"
+ },
+ "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T00:52:46.120Z"
+ },
+ "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T00:52:45.785Z"
+ },
+ "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T00:52:44.690Z"
+ },
+ "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-17T00:49:45.255Z"
  },
  "https://www.fightful.com/wrestling/wwe-womens-tag-team-title-bout-added-to-12-18-wwe-smackdown": {
   "reason": "المراجعة رفضته: فعل مثنى («ستدافعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
@@ -21,21 +44,6 @@
   "tries": 4,
   "lastTry": "2026-12-17T00:49:36.362Z",
   "checks": "45e6bf6cd7"
- },
- "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T00:49:25.195Z"
- },
- "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T00:49:24.909Z"
- },
- "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T00:49:23.966Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -53,14 +61,6 @@
   "at": "2026-12-17T00:35:18.908Z",
   "tries": 4,
   "lastTry": "2026-12-17T00:35:18.908Z",
-  "checks": "45e6bf6cd7"
- },
- "https://www.fightful.com/wrestling/the-hardys-to-headline-house-of-glorys-culture-clash-on-april-9th": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T00:31:35.692Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T00:31:35.692Z",
   "checks": "45e6bf6cd7"
  },
  "https://www.fightful.com/wrestling/mystery-wrestling-announces-second-show-in-los-angeles-during-aew-revolution-week": {
