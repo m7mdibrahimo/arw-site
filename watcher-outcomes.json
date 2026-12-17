@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T14:51:11.079Z",
+  "tries": 3,
+  "lastTry": "2026-12-17T14:51:11.079Z",
+  "checks": "22294e2c90"
+ },
  "https://www.fightful.com/wrestling/tony-khan-credits-renee-paquette-and-mike-mansury-for-pitching-him-on-ringside-reporting": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -73,14 +81,6 @@
   "tries": 4,
   "lastTry": "2026-12-17T14:30:50.195Z",
   "checks": "22294e2c90"
- },
- "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T14:21:19.354Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T14:21:19.354Z",
-  "checks": "70a07337ed"
  },
  "https://www.wrestlinginc.com/2348899/tna-talent-expiring-deals-leon-slater-xia-brookside-righteous-ricky-sosa": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
