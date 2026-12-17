@@ -1,43 +1,43 @@
 {
- "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-16-2026": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-17T02:10:57.802Z"
- },
  "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-17T02:10:00.436Z"
+  "at": "2026-12-17T02:13:14.370Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-17T02:09:59.622Z"
+  "at": "2026-12-17T02:13:13.319Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-17T02:09:59.573Z"
+  "at": "2026-12-17T02:13:13.252Z"
  },
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T02:09:59.522Z"
+  "at": "2026-12-17T02:13:13.184Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T02:09:59.305Z"
+  "at": "2026-12-17T02:13:12.883Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T02:09:59.087Z"
+  "at": "2026-12-17T02:13:12.579Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T02:09:58.374Z"
+  "at": "2026-12-17T02:13:11.585Z"
+ },
+ "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-16-2026": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2026-12-17T02:10:57.802Z"
  },
  "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
