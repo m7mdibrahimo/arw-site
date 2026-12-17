@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T22:02:59.920Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T22:02:59.920Z",
+  "checks": "6159651d1f"
+ },
  "https://www.ringsidenews.com/aew-trillertv-reach-agreement-52-million-judgment-unpaid-revenue-lawsuit": {
   "reason": "المراجعة رفضته: فعل مثنى («يتوصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -83,14 +91,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T21:44:34.338Z"
- },
- "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T21:43:05.809Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T21:43:05.809Z",
-  "checks": "6159651d1f"
  },
  "https://www.fightful.com/wrestling/aew-and-trillertv-agree-to-5-2m-judgment": {
   "reason": "المراجعة رفضته: فعل مثنى («يتفقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
