@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    4940581406,
     3276297628,
     1341422559,
     2876819823,
@@ -999,16 +998,9 @@
     3488399089,
     1753218998,
     2580531511,
-    2252675363
+    2252675363,
+    2604495014
   ],
-  "lastChecked": "2026-12-17T02:04:02.822Z",
-  "waiting": [
-    {
-      "title": "WWE Worlds Collide Doomsday 12/16/26 Results W/ Live Updates",
-      "link": "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results/",
-      "guid": "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results/",
-      "pubDate": "Wed, 16 Dec 2026 22:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-worlds-collide-doomsday-121626-results-w-live-updates/l-intro-1797457138.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-17T02:22:28.804Z",
+  "waiting": []
 }

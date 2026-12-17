@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/spoiler-closing-match-wwe-survivor-series-2026-revealed/": {
-    "matchedFile": "20261128212611-الكشف-عن-النزال-الافتتاحي-لعرض-wwe-survivor-series-2026.md",
-    "reason": "الخبر الجديد يتحدث عن ترتيب نزالات عرض Survivor Series 2026، وهو نفس العرض الذي غطاه الخبر المنشور مسبقاً، وتحديد نزال الختام يعتبر تفصيلة إضافية ضمن بطاقة النزالات التي تم ذكرها بالفعل في الخبر السابق.",
-    "at": "2026-11-28T18:42:15.368Z"
-  },
   "https://www.ringsidenews.com/wwe-survivor-series-spoiler-lineup-november-28-2026-full-match-card-backstage-notes-revealed/": {
     "matchedFile": "20261128212611-الكشف-عن-النزال-الافتتاحي-لعرض-wwe-survivor-series-2026.md",
     "reason": "الخبر الجديد يكرر استعراض نفس بطاقة النزالات وتفاصيل عرض Survivor Series 2026 المعلنة مسبقاً (نزال WarGames للسيدات، نزال الإقصاء 5 ضد 5، وفقرة جون سينا) دون تقديم تطور جديد حقيقي.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261217010000-تغطية-حية-وتفاصيل-عرض-aew-dynamite-وaew-collision-الليلة.md",
     "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
     "at": "2026-12-17T02:10:57.806Z"
+  },
+  "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results/": {
+    "matchedFile": "20261216065755-نتائج-عرض-wwe-worlds-collide-15-ديسمبر-2026-فوز-كودي-رودز-في-الحدث-الرئيسي.md",
+    "reason": "الخبر الجديد ينشر نتائج عرض WWE Worlds Collide Doomsday، وهو نفس الحدث والنتائج التي نُشرت بالفعل في الخبر رقم [0] (نتائج تسجيلات عرض WWE Worlds Collide).",
+    "at": "2026-12-17T02:22:28.801Z"
   }
 }
