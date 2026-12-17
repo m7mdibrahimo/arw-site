@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797543478265,
+    "lastAttempt": 1797544318389,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7284,9 +7284,9 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض دبليو دبليو ايه وورلدز كولايد دومزداي 16.12.2026 مترجم",
-    "lastAttempt": 1797543527952,
+    "lastAttempt": 1797544322508,
     "errors": {
-      "instagram_reel": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا.",
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
@@ -7330,6 +7330,19 @@
     "instagram_story": false,
     "title": "عرض سي ام ال ال لونيس كلاسيكو 14.12.2026 مترجم",
     "lastAttempt": 1797543603908,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261217231915-cmll-martes-populares-15-12-2026": {
+    "publishedAt": 1797544348109,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال مارتيس بوبيولاريس 15.12.2026 مترجم",
+    "lastAttempt": 1797544359916,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
