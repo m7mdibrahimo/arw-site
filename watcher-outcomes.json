@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T04:48:47.372Z"
+ },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:46:03.226Z"
+  "at": "2026-12-17T04:48:47.116Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:46:03.116Z",
+  "at": "2026-12-17T04:48:47.065Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -15,17 +20,17 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:46:03.048Z"
+  "at": "2026-12-17T04:48:47.010Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:46:02.762Z"
+  "at": "2026-12-17T04:48:46.786Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:46:02.466Z"
+  "at": "2026-12-17T04:48:46.558Z"
  },
  "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results": {
   "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الخامسة: نزال فردي ضمن منافسات Blue League لبطولة 2026 Continental Classic",
@@ -2209,10 +2214,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T03:16:59.218Z"
- },
- "https://www.fightful.com/wrestling/bear-bronson-re-signs-with-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T03:08:39.471Z"
  }
 }
