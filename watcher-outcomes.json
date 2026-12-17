@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/leon-slater-could-done-tna-wrestling-amid-strong-wwe-interest": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T14:31:22.064Z"
+ },
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
+  "reason": "المراجعة رفضته: في التقرير 2 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
+  "retry": true,
+  "at": "2026-12-17T14:30:50.195Z",
+  "tries": 4,
+  "lastTry": "2026-12-17T14:30:50.195Z",
+  "checks": "22294e2c90"
+ },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -60,14 +73,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T14:16:51.854Z"
- },
- "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، في التقرير 2 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
-  "retry": true,
-  "at": "2026-12-17T14:07:10.406Z",
-  "tries": 3,
-  "lastTry": "2026-12-17T14:07:10.406Z",
-  "checks": "70a07337ed"
  },
  "https://www.ringsidenews.com/tna-star-jada-stone-accuses-promoter-threatening-sue-her-saying-she-felt-unsafe": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2230,10 +2235,5 @@
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
   "at": "2026-12-12T10:33:04.314Z"
- },
- "https://www.ringsidenews.com/d-von-dudley-addresses-potentially-joining-onlyfans": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T10:27:14.052Z"
  }
 }
