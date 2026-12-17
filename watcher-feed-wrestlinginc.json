@@ -1,5 +1,15 @@
 [
   {
+    "id": 2498078150,
+    "link": "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results/",
+    "date": "Thu, 17 Dec 2026 23:00:00 +0000",
+    "date_gmt": "2026-12-17T23:00:00.000Z",
+    "title": {
+      "rendered": "TNA Thursday Night Impact Results 12/17/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-thursday-night-impact-results-121726-w-live-updates/l-intro-1797482245.jpg"
+  },
+  {
     "id": 2330003511,
     "link": "https://www.wrestlinginc.com/2350013/wwe-reportedly-floating-idea-40-man-royal-rumble/",
     "date": "Thu, 17 Dec 2026 22:12:45 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE's Triple H Reveals What He Learned, Biggest Differences From Vince McMahon"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-triple-h-reveals-what-he-learned-biggest-differences-from-vince-mcmahon/l-intro-1797292867.jpg"
-  },
-  {
-    "id": 2580531511,
-    "link": "https://www.wrestlinginc.com/2348711/tna-zero-bill-collier-contract-resign/",
-    "date": "Wed, 16 Dec 2026 22:24:22 +0000",
-    "date_gmt": "2026-12-16T22:24:22.000Z",
-    "title": {
-      "rendered": "Backstage Update On TNA Contract Status Of Zer0 (Aka Bill Collier) & Harley Hudson"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-tna-contract-status-of-zer0-aka-bill-collier-harley-hudson/l-intro-1797459551.jpg"
   }
 ]
