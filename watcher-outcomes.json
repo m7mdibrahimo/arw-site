@@ -34,15 +34,15 @@
   "retry": false,
   "at": "2026-12-17T02:03:32.817Z"
  },
+ "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-17T02:03:26.802Z"
+ },
  "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-16-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-17T01:49:49.624Z"
- },
- "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-17T01:48:12.954Z"
  },
  "https://www.fightful.com/wrestling/the-hardys-to-headline-house-of-glorys-culture-clash-on-april-9th": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
