@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/shaquille-oneal-teases-ring-appearance-aew-revolution-2027": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T21:50:52.362Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T21:50:52.362Z",
+  "checks": "6159651d1f"
+ },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2269,10 +2277,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T17:47:26.417Z"
- },
- "https://www.fightful.com/wrestling/chad-gable-says-studying-rey-mysterios-catalogue-reignited-his-love-for-wrestling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T17:39:45.627Z"
  }
 }
