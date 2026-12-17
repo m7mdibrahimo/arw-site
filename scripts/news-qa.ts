@@ -3907,6 +3907,19 @@ export function fixPreviousRatingDay(text: string): string {
   );
 }
 
+// «already more than two months removed from his last match» came out «اقتراب انقضاء ثمانية أسابيع على غيابه» under a headline
+// saying more than eight weeks (Dante Martin, INCIDENTS #1729). Only when the source says «more than N months/weeks» and the
+// story itself already gives the same span as passed.
+export function fixSpanAlreadyPassed(text: string, title: string, source: string): string {
+  if (!/\b(?:more than|over)\s+(?:\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten)\s+(?:months?|weeks?|years?)\b/i.test(source)) return text;
+  const body = String(text || "");
+  const whole = `${title || ""}\n${body}`;
+  return body.replace(
+    /(?<![ء-ي])([وفبل]?)(?:اقتراب|قرب)\s+(?:انقضاء|مرور|اكتمال)\s+((?:[ء-ي]+|\d+)\s+(?:أسابيع|أشهر|سنوات|أعوام))(?=\s+على\s+(?:غياب|ابتعاد|إصابت|آخر))/g,
+    (m, pre, span) => (new RegExp(`أكثر\\s+من\\s+${span.replace(/\s+/g, "\\s+")}(?![ء-ي])`).test(whole) ? `${pre}مرور أكثر من ${span}` : m),
+  );
+}
+
 // «a big weekend event» came out «حدث أسبوعي ضخم» (a weekly event) (MJF on AEW Revolution, INCIDENTS #1721).
 export function fixWeekendAsWeekly(text: string, source: string): string {
   if (!/\bweekend\b[^.]{0,20}\bevents?\b/i.test(source) || /\b(?:weekly|every week|each week)\b/i.test(source)) return text;
