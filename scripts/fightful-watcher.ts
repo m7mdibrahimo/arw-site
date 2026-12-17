@@ -508,7 +508,8 @@ export function applyNamesGlossary(text: string): string {
         if (/^['’]s\s+[A-Z]/.test(whole.slice(offset + m.length, offset + m.length + 6))) return m;
         // A name followed by a lower-case English connector and another English word opens an English event or match
         // name: «نزال Anarchy in the Arena» became «نزال أناركي in the Arena» (Marina Shafir story, INCIDENTS #1265).
-        if (/^\s+(?:in|of|at|on|for|from|to|the)\s+(?:the\s+)?[A-Z]/.test(whole.slice(offset + m.length, offset + m.length + 24))) return m;
+        // «House Of Glory» with a capital «Of» became «هاوس Of Glory» (INCIDENTS #1730)
+        if (/^\s+(?:[Ii]n|[Oo]f|[Aa]t|[Oo]n|[Ff]or|[Ff]rom|[Tt]o|[Tt]he)\s+(?:[Tt]he\s+)?[A-Z]/.test(whole.slice(offset + m.length, offset + m.length + 24))) return m;
         // «Ringleader: Vince McMahon and the Dark World of Wrestling» became «Ringleader: فينس مكمان and the Dark World…»: English
         // before the colon and after the name is one English title (INCIDENTS #1674)
         if (/[A-Za-z]:\s$/.test(whole.slice(Math.max(0, offset - 3), offset)) && /^\s+[A-Za-z]/.test(after)) return m;

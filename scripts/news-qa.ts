@@ -175,13 +175,27 @@ const PEOPLE_DUAL_VERBS = "فوز|هزم|تغلب|حتفظ|تأهل|واجه|ت�
 // «يذكر أن النجوم اعتزلا المصارعة» (Cena/Tanahashi, INCIDENTS #1704): the noun was made plural and its verb stayed dual.
 const PEOPLE_PAST_DUALS = "اعتزل|اجتمع|التق|فاز|خسر|شارك|ظهر|واجه|تواجه|دخل|خرج|غادر|أعلن|أكد|حقق|قدم|وصل|حصل|انضم|تنافس|تصافح|تحدث|احتفل";
 // Verbs only people do, «مات وجيف هاردي سيبقيان مع TNA» / «سيستمران»: refused one story again and again (INCIDENTS #1713).
-const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف";
+const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف|تصدر|ترأس";
 const PEOPLE_DUAL_VERBS_WEAK = "بق|سع|لتق|كتف";
 // Feminine duals of verbs only people do; «تكشفان/تؤكدان» can have things as their subject and stay with the check.
-const WOMEN_DUAL_VERBS = "تعامل|سافر|نسق|تحدث|تقاسم|تدرب|تصارع|تنافس|تعاون|ضحك|مزح|صارع";
+// «شارلوت فلير وتايتوم باكسلي ستدافعان عن اللقب» refused the SmackDown title-bout story in every try (INCIDENTS #1730).
+const WOMEN_DUAL_VERBS = "تعامل|سافر|نسق|تحدث|تقاسم|تدرب|تصارع|تنافس|تعاون|ضحك|مزح|صارع|دافع|حتفظ|هزم|تأهل|حتفل|ستعد|تواجه";
+// «الأسطورتين مات هاردي وجيف هاردي»: the two names say it already; with no name after it the noun takes its plural (INCIDENTS #1730).
+const DUAL_PEOPLE_NOUNS: Record<string, string> = { "أسطورت": "أساطير", "بطلت": "بطلات", "بطل": "أبطال" };
+function fixDualPeopleNouns(text: string): string {
+  if (!/(?:أسطورت|بطلت?)(?:ين|ان)/.test(text)) return text;
+  noWawRe();
+  return text.replace(new RegExp(`(?<![${AR}])([وفبك]?ال|[وف]?لل)(أسطورت|بطلت|بطل)(?:ين|ان)(?![${AR}])(?!\\s+[${AR}]+(?:ين|ان)(?![${AR}]))(\\s+(?=((?:[${AR}]+\\s+){0,2}[${AR}]+)\\s+و[${AR}]))?`, "g"),
+    (_m, pre: string, noun: string, gap = "", name = "") =>
+      name && ALL_AR_NAMES.includes(name) ? (pre.endsWith("لل") ? pre.slice(0, -1) : pre.slice(0, -2)) : `${pre}${DUAL_PEOPLE_NOUNS[noun]}${gap}`);
+}
 export function fixPeopleDuals(text: string): string {
   if (!text) return text;
-  return text
+  return fixDualPeopleNouns(text)
+    // «رين يوشينوووتومي تشان»: two names glued over the «و» between them (INCIDENTS #1730)
+    .replace(new RegExp(`(?<![${AR}])((?!و)[${AR}][${AR}]+و)وو(?=(?!و)[${AR}]{2})`, "g"), "$1 و")
+    // «فريق ذا هارديز يتصدران عرض…»: one team, one verb (INCIDENTS #1730)
+    .replace(new RegExp(`((?:^|\\n)(?:فريق|ثنائي)\\s+(?:[${AR}]+\\s+){1,3}?س?ي)(${PEOPLE_DUAL_VERBS}|${PEOPLE_DUAL_VERBS_MORE})ان(?![${AR}])`, "g"), "$1$2")
     // «وبينما غادر النجمان حاملين اللقب», «تحدثت النجمتان عن… حيث تسافران معا» (INCIDENTS #1724). A dual word right after it is left to the check.
     .replace(new RegExp(`(?<![${AR}])([وفبك]?ال)نجم(تان|ان)(?![${AR}])(?!\\s+[${AR}]+ان(?![${AR}]))`, "g"), (_m, pre: string, end: string) => `${pre}${end === "ان" ? "نجوم" : "نجمات"}`)
     .replace(new RegExp(`(?<![${AR}])([وف]?س?)ت(${WOMEN_DUAL_VERBS})[اآ]ن(?![${AR}])`, "g"), "$1ي$2ن")
