@@ -65,6 +65,8 @@ interface WatcherState {
   apiCallDate?: string;
   /** Runs in a row that got no stories list from Fightful (INCIDENTS #1713). */
   feedFailures?: number;
+  /** Source corrections of published stories already followed, by post id (INCIDENTS #1741). */
+  sourceFixes?: Record<string, { headline: string; tries: number; at: number }>;
 }
 
 /**
@@ -161,6 +163,7 @@ function loadState(): WatcherState {
         apiCallsToday: isNewDay ? 0 : (Number(data.apiCallsToday) || 0),
         apiCallDate: today,
         feedFailures: Number(data.feedFailures) || 0,
+        sourceFixes: data.sourceFixes || {},
       };
     } catch (e) {
       console.error("[Watcher] Error reading state file, starting fresh:", e);
@@ -182,6 +185,7 @@ function saveState(state: WatcherState) {
       apiCallsToday: state.apiCallsToday || 0,
       apiCallDate: state.apiCallDate || new Date().toISOString().slice(0, 10),
       feedFailures: state.feedFailures || 0, // always written: merge-watcher-state.ts keeps the remote value of a missing key
+      sourceFixes: Object.fromEntries(Object.entries(state.sourceFixes || {}).slice(-50)),
     }, null, 2), "utf-8");
   } catch (e) {
     console.error("[Watcher] Error saving state file:", e);
@@ -5576,7 +5580,7 @@ date: ${iso}
 published_at: ${publishedAt}
 source_id: ${postId}
 source_url: ${JSON.stringify(postUrl)}
-single_match_result: ${isSingleMatch}${socialYaml}${isShowResultsArticle(rawTitle, plainText) ? `\nsource_title: ${JSON.stringify(decodeHtmlEntities(rawTitle))}\nsource_results: ${countResultLines(plainText)}` : ""}
+single_match_result: ${isSingleMatch}${socialYaml}${isShowResultsArticle(rawTitle, plainText) ? `\nsource_title: ${JSON.stringify(decodeHtmlEntities(rawTitle))}\nsource_results: ${countResultLines(plainText)}` : `\nsource_headline: ${JSON.stringify(decodeHtmlEntities(rawTitle))}`}
 tags:
 ${tagsYaml}
 image: ${localImagePath}${gallery.length ? `\ngallery:\n${gallery.map(g => `  - ${g}`).join("\n")}` : ""}
@@ -5822,9 +5826,8 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
     state.lastChecked = new Date().toISOString();
     saveState(state);
 
-    // ✅ NEW: Check if Fightful updated any article title in the last 2 hours
-    // (e.g. Tailgate Brawl: fetched at 01:02 with one title, Fightful updated at 02:15)
-    await checkAndUpdateRecentlyModifiedPosts(posts);
+    // The source corrected who a published story is about (INCIDENTS #1741)
+    await checkAndUpdateRecentlyModifiedPosts(posts, state);
 
     // Post-execution deduplication guarantee
     deduplicateNewsFiles();
@@ -5839,69 +5842,54 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
   }
 }
 
+/** The people a headline names, by their glossary spelling («Orange Cassidy», «Jay White»). */
+function headlineNames(headline: string, names: Record<string, string>): string[] {
+  let rest = ` ${decodeHtmlEntities(headline).replace(/[^A-Za-z0-9\u00C0-\u024F'.-]+/g, " ")} `;
+  const out: string[] = [];
+  for (const name of Object.keys(names).sort((a, b) => b.length - a.length)) {
+    if (name.length < 4 || !/[\u0621-\u064A]/.test(names[name]) || !rest.includes(` ${name} `)) continue;
+    out.push(name);
+    rest = rest.split(` ${name} `).join(" | ");
+  }
+  return out;
+}
+
 /**
- * Checks recently fetched Fightful posts to see if their title was updated
- * significantly after we first processed them. If yes, rewrites the Arabic title.
- * This prevents the "Tailgate Brawl" scenario where Fightful edits articles post-publish.
+ * Did the source put another person in its headline? «Jon Moxley To Face Orange Cassidy In … Semifinals» became «Jon
+ * Moxley To Face Jay White …» nine minutes after the site had published the first one (INCIDENTS #1741). A name must
+ * have gone AND another come: an added name, or «Adam Page» → «Hangman Page», is only a reworded headline.
  */
-async function checkAndUpdateRecentlyModifiedPosts(posts: any[]): Promise<void> {
-  const fs = await import("fs");
+export function sourceSwappedName(was: string, now: string, names: Record<string, string> = WRESTLER_NAMES_MAP): boolean {
+  const words = (t: string) => new Set(decodeHtmlEntities(t).toLowerCase().split(/[^a-z0-9\u00e0-\u024f]+/));
+  const [before, after] = [words(was), words(now)];
+  const isNew = (name: string, other: Set<string>) => name.toLowerCase().split(/[^a-z0-9\u00e0-\u024f]+/).every(w => !w || !other.has(w));
+  return headlineNames(was, names).some(n => isNew(n, after)) && headlineNames(now, names).some(n => isNew(n, before));
+}
 
+/**
+ * The source corrected who the story is about after we published it: write it again from the corrected page, in place
+ * (same file, same address, no second social post). A refused rewrite waits 15 minutes, three tries per correction.
+ */
+async function checkAndUpdateRecentlyModifiedPosts(posts: any[], state: WatcherState): Promise<void> {
   for (const post of posts) {
-    const postId = post.id;
-    const rawTitle = post.title?.rendered
-      ?.replace(/&#8217;/g, "'").replace(/&#8216;/g, "'").replace(/&amp;/g, "&")?.trim() || "";
-
-    // Only check posts modified significantly after publish (>20 minutes gap)
-    const publishedAt = post.date_gmt ? new Date(post.date_gmt + (post.date_gmt.endsWith("Z") ? "" : "Z")).getTime() : 0;
-    const modifiedAt = post.modified_gmt ? new Date(post.modified_gmt + (post.modified_gmt.endsWith("Z") ? "" : "Z")).getTime() : 0;
-    const ageHours = (Date.now() - publishedAt) / (1000 * 60 * 60);
-
-    // Only re-check articles published in last 3 hours that were modified >20min after publish
-    if (ageHours > 3 || !publishedAt || !modifiedAt || (modifiedAt - publishedAt) < 20 * 60 * 1000) continue;
-
-    // Find the local file for this post
-    const existing = findExistingNewsFile(postId, post.link);
+    const published = Date.parse(String(post.date_gmt || "").replace(/Z?$/, "Z"));
+    if (!(Date.now() - published < 12 * 3600_000)) continue;
+    const existing = findExistingNewsFile(post.id, post.link);
     if (!existing) continue;
-
     try {
-      const filePath = existing.filePath;
-      const content = fs.readFileSync(filePath, "utf8");
-
-      // Extract current Arabic title from frontmatter
-      const titleMatch = content.match(/^title:\s*"(.+?)"\s*$/m);
-      if (!titleMatch) continue;
-      const currentArabicTitle = titleMatch[1];
-
-      // Extract original English title stored in source_url line (indirect check via title similarity)
-      // If Fightful's current title doesn't match what we stored, it was updated
-      // We compare by checking if key wrestlers/match types from the new title are missing from current Arabic title
-      const newTitleKeywords = rawTitle
-        .replace(/[^a-zA-Z\s]/g, " ")
-        .split(/\s+/)
-        .filter(w => w.length > 3 && /^[A-Z]/.test(w)); // Proper nouns (capitalized)
-
-      // Check if our Arabic title is missing wrestler names that appear in the updated Fightful title
-      const missingKeyNames = newTitleKeywords.filter(name => {
-        // Convert name to rough Arabic equivalent check using the sanitizer's known names
-        const arabicEquiv = sanitizeWrestlingTerms(name);
-        return arabicEquiv !== name && !currentArabicTitle.includes(arabicEquiv.split(" ")[0]);
-      });
-
-      if (missingKeyNames.length >= 2) {
-        // Deliberately log-only. This used to delete the file and clear the
-        // post from processedIds so the next run would recreate it — but the
-        // recreated article gets a brand-new URL slug (derived from the
-        // corrected title), and publish-state is keyed by URL, so the
-        // "same" article looked entirely new to the Worker and got a full
-        // second round of Telegram/Facebook/Instagram/X posts. A source
-        // tweaking its own title after the fact isn't worth spamming
-        // followers with a duplicate — this is now just a signal for manual
-        // review of the article's title if it matters.
-        console.log(`[Watcher] ℹ️ Fightful appears to have updated the title for post #${postId} (current Arabic title may be missing: ${missingKeyNames.join(", ")}). Leaving the published article as-is to avoid a duplicate social post — review "${filePath}" manually if the title needs correcting.`);
-      }
-    } catch (e) {
-      // Non-critical: if we can't check, just skip
+      const data = matter(fs.readFileSync(existing.filePath, "utf-8")).data;
+      const now = decodeHtmlEntities(post.title?.rendered || "");
+      if (!data.source_headline || !now || !sourceSwappedName(String(data.source_headline), now)) continue;
+      const fixes = (state.sourceFixes ||= {});
+      const last = fixes[post.id]?.headline === now ? fixes[post.id] : { headline: now, tries: 0, at: 0 };
+      if (last.tries >= 3 || Date.now() - last.at < 15 * 60_000 || geminiQuotaExhausted()) continue;
+      fixes[post.id] = { headline: now, tries: last.tries + 1, at: Date.now() };
+      saveState(state);
+      console.log(`[Watcher] ✏️ The source corrected #${post.id}: «${data.source_headline}» → «${now}» — rewriting ${existing.fileName} in place.`);
+      const ok = await processPost(post, new Date(data.date || data.published_at).toISOString(), false, { manual: true, keepUrl: true });
+      console.log(ok ? `[Watcher] ✅ #${post.id} now follows the corrected source.` : `[Watcher] ⚠️ The rewrite of #${post.id} was refused — try ${last.tries + 1}/3.`);
+    } catch (e: any) {
+      console.warn(`[Watcher] Could not follow the source's correction of #${post.id}:`, e?.message || e);
     }
   }
 }

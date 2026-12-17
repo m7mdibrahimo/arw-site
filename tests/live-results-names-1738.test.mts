@@ -57,7 +57,7 @@ test("«هانغمان بيدج» is \"Hangman\" Adam Page on the source's winne
 
 test("a side of four is «ثماني», and «W/ Live Updates» never reaches the headline (#1740)", async () => {
   await import("../scripts/fightful-watcher.ts");
-  const body = "**المواجهة السادسة: نزال فرق سداسي**\nفاز فريق ذا دينجرس نيو ليفل على فريق ذا دون كاليس فاميلي (برايان كيج وإل كلون وجيك دويل ومارك ديفيس).\n";
+  const body = "**المواجهة السادسة: نزال فرق سداسي**\nفاز فريق ذا دينجرس نيو ليفل على فريق دون كاليس فاميلي (برايان كيج وإل كلون وجيك دويل ومارك ديفيس).\n";
   assert.match(applyCorrections(body), /نزال فرق ثماني/);
   const trio = body.replace(" ومارك ديفيس", "");
   assert.equal(applyCorrections(trio), trio);

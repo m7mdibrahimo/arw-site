@@ -14339,6 +14339,11 @@
  {"wrong":"نزال (?:ال)?قواعد (?:ال)?متطرفة","right":"نزال Extreme Rules","regex":true,"note":"اسم النزال بيفضل إنجليزي (نتائج EVOLVE 16 ديسمبر، INCIDENTS #1735)"},
  {"wrong":"عروض الثورة هنا","right":"الثورة وصلت","note":"«THE REVOLUTION IS HERE» (خبر فعالية Revolution، INCIDENTS #1735)"},
  {"wrong":"ليديبرد","right":"Ladybird","note":"لقب سيرينا ثورن (INCIDENTS #1735)"},
- {"wrong":" مع (?:ال)?تحديثات (?:ال)?(?:مباشرة|حية)(?![ء-ي])","right":"","regex":true,"note":"«W/ Live Updates» كلام صفحة المصدر مش جزء من العنوان (نتائج Dynamite 16 ديسمبر، INCIDENTS #1740)"}
+ {"wrong":" مع (?:ال)?تحديثات (?:ال)?(?:مباشرة|حية)(?![ء-ي])","right":"","regex":true,"note":"«W/ Live Updates» كلام صفحة المصدر مش جزء من العنوان (نتائج Dynamite 16 ديسمبر، INCIDENTS #1740)"},
+ {"wrong":"الملكة أميناتا","right":"كوين أميناتا","note":"Queen Aminata اسمها كامل زي المعجم (نتائج Dynamite 16 ديسمبر، INCIDENTS #1741)"},
+ {"wrong":"دوري Continental Classic","right":"بطولة Continental Classic","note":"Continental Classic بطولة مش دوري (INCIDENTS #1741)"},
+ {"wrong":"ذا دون كاليس فاميلي","right":"دون كاليس فاميلي","note":"زي المعجم (INCIDENTS #1741)"},
+ {"wrong":"كلا من (?<t>فريق(?: (?!و)[^\\s.،؛:()]+){1,5})(?=\\.)","right":"$<t>","regex":true,"note":"«هزم كلا من فريق دون كاليس فاميلي.» — فريق واحد مالوش «كلا من» (INCIDENTS #1741)"},
+ {"wrong":":\\s*تغطية (?:مباشرة|حية)(?: و(?:محدثة|مستمرة))?(?![ء-ي])","right":"","regex":true,"note":"عنوان النتائج بيفضل بعد ما العرض يخلص (نتائج Dynamite 16 ديسمبر، INCIDENTS #1741)"}
  ]
 }
