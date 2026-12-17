@@ -2,22 +2,30 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:42:38.404Z"
+  "at": "2026-12-17T00:46:23.867Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-womens-tag-team-title-bout-added-to-12-18-wwe-smackdown": {
+  "reason": "المراجعة رفضته: فعل مثنى («ستدافعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T00:46:23.688Z",
+  "tries": 3,
+  "lastTry": "2026-12-17T00:46:23.688Z",
+  "checks": "45e6bf6cd7"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:42:38.045Z"
+  "at": "2026-12-17T00:45:22.884Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:42:37.845Z"
+  "at": "2026-12-17T00:45:22.647Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:42:37.191Z"
+  "at": "2026-12-17T00:45:21.811Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -65,14 +73,6 @@
   "tries": 2,
   "lastTry": "2026-12-17T00:28:30.343Z",
   "checks": "45e6bf6cd7"
- },
- "https://www.fightful.com/wrestling/wwe-womens-tag-team-title-bout-added-to-12-18-wwe-smackdown": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T00:22:43.941Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T00:22:43.941Z",
-  "checks": "1f7fce2b8d"
  },
  "https://www.ringsidenews.com/stephanie-mcmahon-reacts-triple-h-growing-his-hair-back-years-shaving-it": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
