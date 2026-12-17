@@ -1,18 +1,23 @@
 {
+ "https://www.fightful.com/wrestling/elayna-black-re-signs-with-tna-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T12:14:51.048Z"
+ },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T11:58:58.069Z"
+  "at": "2026-12-17T12:08:27.643Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T11:58:57.739Z"
+  "at": "2026-12-17T12:08:27.295Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T11:58:57.674Z",
+  "at": "2026-12-17T12:08:27.225Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -20,17 +25,17 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T11:58:57.606Z"
+  "at": "2026-12-17T12:08:27.154Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T11:58:57.318Z"
+  "at": "2026-12-17T12:08:26.849Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T11:58:57.029Z"
+  "at": "2026-12-17T12:08:26.529Z"
  },
  "https://www.wrestlinginc.com/2348920/aew-dynamite-collision-december-16-2026-3-things-hated-loved-opinion-review": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2215,10 +2220,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T04:03:31.556Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-nobody-knows-the-name-yota-tsuji-he-doesnt-put-in-the-work-on-the-world-stage": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T03:32:28.858Z"
  }
 }
