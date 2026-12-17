@@ -3423,6 +3423,8 @@ export function autoFix(text: string): string {
     // A connective written twice («رغبتها في أن أن يكون» — Lola Vice, INCIDENTS #107): keep one.
     // «لا لا» is left alone (it can be a quoted «no, no»).
     .replace(/(?<![\u0600-\u06FF])(في|من|على|أن|إلى|عن|مع|قد|ما|التي|الذي|بعد|قبل|حيث|كما|هذا|هذه|بين|لم|لن|إن|أو|ثم)\s+\1(?![\u0600-\u06FF])/g, "$1")
+    // A dash left stuck to the end of a quote: «…رقم 18."-» (Cena story, INCIDENTS #1747)
+    .replace(/(["”»])[-–—]+[ \t]*(?=\n|$)/g, "$1")
     .replace(/[،,؛]\s*([.!؟?])/g, "$1")
     .replace(/([،؛])\s*[،,؛]/g, "$1")
     .replace(/[ \t]+([.،؛!؟])(?=\s|$)/g, "$1")
