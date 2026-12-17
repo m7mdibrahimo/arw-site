@@ -1,13 +1,13 @@
 {
- "https://www.ringsidenews.com/na-wrestling-re-signs-multiple-stars-contract-renewals-continue": {
+ "https://www.fightful.com/wrestling/aew-files-to-trademark-halftime-havoc": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-17T13:12:42.243Z"
+  "at": "2026-12-17T13:18:20.965Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:11:57.810Z",
+  "at": "2026-12-17T13:14:47.985Z",
   "tries": 2,
   "lastTry": "2026-12-17T12:38:21.906Z",
   "checks": "70a07337ed"
@@ -15,17 +15,17 @@
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:11:57.637Z"
+  "at": "2026-12-17T13:14:47.865Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:11:57.282Z"
+  "at": "2026-12-17T13:14:47.622Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:11:57.204Z",
+  "at": "2026-12-17T13:14:47.573Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -33,17 +33,22 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:11:57.129Z"
+  "at": "2026-12-17T13:14:47.522Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:11:56.807Z"
+  "at": "2026-12-17T13:14:47.311Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:11:56.485Z"
+  "at": "2026-12-17T13:14:47.089Z"
+ },
+ "https://www.ringsidenews.com/na-wrestling-re-signs-multiple-stars-contract-renewals-continue": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T13:12:42.243Z"
  },
  "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
   "reason": "المراجعة رفضته: في التقرير 2 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
@@ -2224,10 +2229,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-12T08:47:19.087Z"
- },
- "https://www.wrestlinginc.com/2344261/wwe-smackdown-december-11-2026-3-things-we-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، فعل مثنى («يقدمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-12T08:25:00.187Z"
  }
 }
