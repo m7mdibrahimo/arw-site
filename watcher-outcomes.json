@@ -1,18 +1,23 @@
 {
+ "https://www.ringsidenews.com/wwe-planning-major-merchandise-push-la-parka-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T18:10:42.232Z"
+ },
+ "https://www.ringsidenews.com/wwe-considering-making-john-cena-classic-annual-event-walt-disney-world": {
+  "reason": "المراجعة رفضته: فعل مثنى («تمنحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T18:09:34.376Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T18:09:34.376Z",
+  "checks": "f149566c3f"
+ },
  "https://www.fightful.com/wrestling/alex-shelley-explains-why-every-young-bucks-vs-motor-city-machine-guns-match-is-special": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، العنوان فيه «موتور سيتي ماشين جانز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
   "retry": true,
   "at": "2026-12-17T18:07:33.805Z",
   "tries": 1,
   "lastTry": "2026-12-17T18:07:33.805Z",
-  "checks": "f149566c3f"
- },
- "https://www.ringsidenews.com/wwe-considering-making-john-cena-classic-annual-event-walt-disney-world": {
-  "reason": "المراجعة رفضته: فعل مثنى («تمنحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T18:05:32.524Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T18:05:32.524Z",
   "checks": "f149566c3f"
  },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
@@ -2248,10 +2253,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T13:57:41.754Z"
- },
- "https://www.fightful.com/wrestling/deonna-purrazzo-announced-for-bloodsport-reborn": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T13:55:57.914Z"
  }
 }
