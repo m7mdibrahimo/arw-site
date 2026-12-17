@@ -1,13 +1,8 @@
 {
- "https://www.ringsidenews.com/tna-star-jada-stone-accuses-promoter-threatening-sue-her-saying-she-felt-unsafe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T13:49:26.471Z"
- },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:43:57.148Z",
+  "at": "2026-12-17T13:49:55.642Z",
   "tries": 2,
   "lastTry": "2026-12-17T12:38:21.906Z",
   "checks": "70a07337ed"
@@ -15,17 +10,17 @@
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:43:56.971Z"
+  "at": "2026-12-17T13:49:55.485Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:43:56.598Z"
+  "at": "2026-12-17T13:49:55.132Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:43:56.524Z",
+  "at": "2026-12-17T13:49:55.060Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -33,17 +28,22 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:43:56.442Z"
+  "at": "2026-12-17T13:49:54.991Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:43:56.115Z"
+  "at": "2026-12-17T13:49:54.700Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T13:43:55.780Z"
+  "at": "2026-12-17T13:49:54.407Z"
+ },
+ "https://www.ringsidenews.com/tna-star-jada-stone-accuses-promoter-threatening-sue-her-saying-she-felt-unsafe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T13:49:26.471Z"
  },
  "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
