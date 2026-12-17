@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur": {
+  "reason": "المراجعة رفضته: فعل مثنى («يتعرضان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T22:27:20.879Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T22:27:20.879Z",
+  "checks": "6159651d1f"
+ },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -72,14 +80,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-17T22:06:17.930Z"
- },
- "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur": {
-  "reason": "المراجعة رفضته: فعل مثنى («يتعرضان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T22:06:07.066Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T22:06:07.066Z",
-  "checks": "6159651d1f"
  },
  "https://www.ringsidenews.com/aew-trillertv-reach-agreement-52-million-judgment-unpaid-revenue-lawsuit": {
   "reason": "المراجعة رفضته: فعل مثنى («يتوصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
