@@ -3665,7 +3665,9 @@ export function confusableSwappedFromEnglish(arBody: string, enBody: string, glo
 // A play-by-play results page repeats every interviewer, rival talked about and «Blue League» four times: Renee Paquette, Okada,
 // Ospreay and Skye Blue refused the Dynamite/Collision results 14 times running. With `resultLines` (the page line by line) only
 // a name on a result line («Winner: …», «X def. Y») must be in the report (INCIDENTS #1738).
-export function mainWrestlerMissing(story: string, source: string, glossary: Record<string, string>, resultLines?: string): string[] {
+// A «3 Things We Hated & 3 We Loved» review has six subjects: names repeated inside one item (Cassidy, Page and Moxley in the
+// Continental Classic item) refused it three times. With `headings` only a name in an item's heading must be there (INCIDENTS #1744).
+export function mainWrestlerMissing(story: string, source: string, glossary: Record<string, string>, resultLines?: string, headings?: string[]): string[] {
   const text = String(story || "").replace(/https?:\/\/\S+/g, " ");
   const src = String(source || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   if (src.length < 200) return [];
@@ -3678,6 +3680,7 @@ export function mainWrestlerMissing(story: string, source: string, glossary: Rec
     if (parts.length !== 2 || !parts.every(p => /^[A-Z][A-Za-z']{2,}$/.test(p)) || /^(?:The|El|La|Los|Las|Team|Mr|Big|Bad|Iron)$/.test(parts[0])) continue;
     if (!new RegExp(`\\b${en}\\b`).test(src)) continue;
     if (finishes !== null && !new RegExp(`\\b${en}\\b`).test(finishes)) continue;
+    if (headings?.length && !headings.some(h => new RegExp(`\\b${parts[1]}\\b`).test(h))) continue;
     // «Usman Nurmagomedov» four times does not make «Umar Nurmagomedov» the subject: other first names don't count.
     const count = (src.match(new RegExp(`\\b${parts[1]}\\b`, "g")) || []).length
       - (src.match(new RegExp(`\\b(?!${parts[0]}\\b)[A-Z][a-z]+ ${parts[1]}\\b`, "g")) || []).length

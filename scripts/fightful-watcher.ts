@@ -5265,7 +5265,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
   // The wrestler the source is about, swapped for another one it names (Jacy Jayne written «جايد كارغيل», INCIDENTS #1366).
   for (const en of mainWrestlerMissing(`${draft.title}\n${draft.body}`, `${rawTitle}\n${plainText}`, WRESTLER_NAMES_MAP,
-    isShowResultsArticle(rawTitle, plainText) ? sourceLines : undefined)) {
+    isShowResultsArticle(rawTitle, plainText) ? sourceLines : undefined,
+    isListOrReviewArticle(rawTitle) ? reviewHeadings(plainText) : undefined)) {
     blocking.push({ code: "main_wrestler_missing", severity: "error", field: "body", message: `المصدر بيتكلم عن ${en} (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر`, excerpt: en });
     lastPostRetryable = true;
   }
