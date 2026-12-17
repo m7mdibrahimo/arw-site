@@ -60,3 +60,19 @@ test("a taping's headline carries the days it airs, not the day we published (#1
   const body = "سجل اتحاد WWE حلقات عرض WWE NXT المقررة في 22 و29 ديسمبر.";
   assert.ok(!checkArticle("نتائج تسجيلات عرض WWE NXT (22 و29 ديسمبر 2026)", body).some(i => i.code === "title_date_not_in_body"));
 });
+
+test("the other wordings of two shows, and two phrases of 17 December (#1749)", () => {
+  for (const [bad, good] of [
+    ["سيتم تسجيل عرضين من WWE SmackDown بعد نهايته.", "سيتم تسجيل أكثر من عرض من WWE SmackDown بعد نهايته."],
+    ["آخر عرضين له هذا العام.", "آخر عروض له هذا العام."],
+    ["تصوير حلقتين من عرض WWE SmackDown.", "تصوير أكثر من حلقة من عرض WWE SmackDown."],
+    ["يبدأ البث مبكرا في كلا العرضين.", "يبدأ البث مبكرا في كل عرض."],
+    ["أكد أن مصارعي المحترفين لا يعتزلون.", "أكد أن المصارعين المحترفين لا يعتزلون."],
+    ["ستواجه كيندال غراي في نزال من نوع Two-out-of-Three Falls يوم 5 يناير.", "ستواجه كيندال غراي في نزال بنظام 2 من 3 سقطات يوم 5 يناير."],
+  ]) {
+    const out = applyCorrections(bad);
+    assert.equal(out, good);
+    assert.equal(applyCorrections(out), out);
+    assert.deepEqual(checkArticle("عنوان", out).filter(i => i.code.startsWith("dual_")), []);
+  }
+});

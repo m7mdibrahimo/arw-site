@@ -243,7 +243,10 @@ export function fixPlainDuals(text: string): string {
     // «في آخر عرضين لعام 2026», «بتسجيل عرضين في ليلة واحدة» refused the Raw start-time story in every try (INCIDENTS #1748)
     .replace(new RegExp(`(?<![${AR}])([وفبل]?آخر)\\s+(?:(عرضين)|حلقتين)\\s+(?:(?:من|في|ل)\\s*)?(?=(?:عام|سنة)\\s)`, "g"), (_m, pre: string, show?: string) => `${pre} ${show ? "عروض" : "حلقات"} `)
     .replace(new RegExp(`(?<![${AR}])([وفبل]?)(?:ال)(عرض|حلقت)ين\\s+(الأخير|القادم|المقبل)ت?ين(?![${AR}])`, "g"), (_m, pre: string, n: string, adj: string) => `${pre === "ل" ? "لل" : pre + "ال"}${n === "عرض" ? "عروض" : "حلقات"} ${adj}ة`)
-    .replace(new RegExp(`(?<=(?<![${AR}])(?:تسجيل|بتسجيل|لتسجيل|وتسجيل|سجل|يسجل|سيسجل|تصوير|بتصوير)\\s+)(?:(عرضين)|حلقتين)(?=\\s+في\\s+(?:ليلة|يوم|أمسية)\\s+واحدة?(?![${AR}]))`, "g"), (_m, show?: string) => show ? "أكثر من عرض" : "أكثر من حلقة")
+    .replace(new RegExp(`(?<![${AR}])([وفبل]?آخر)\\s+(?:(عرضين)|حلقتين)${noDualAfter}`, "g"), (_m, pre: string, show?: string) => `${pre} ${show ? "عروض" : "حلقات"}`)
+    .replace(new RegExp(`(?<![${AR}])([وفبل]?)كلا\\s+العرضين${noDualAfter}`, "g"), "$1كل عرض")
+    .replace(new RegExp(`(?<![${AR}])([وفبل]?)كلتا\\s+(?:الليلتين|(الحلقتين))${noDualAfter}`, "g"), (_m, pre: string, ep?: string) => `${pre}كل ${ep ? "حلقة" : "ليلة"}`)
+    .replace(new RegExp(`(?<![${AR}])(?<!(?<![${AR}])(?:في|خلال|على مدار|بعد|قبل|ضمن)\\s)([وفبل]?)(?:(عرضين)|حلقتين)${noDualAfter}`, "g"), (_m, pre: string, show?: string) => `${pre}أكثر من ${show ? "عرض" : "حلقة"}`)
     // «شهد عرضا AEW Dynamite وAEW Collision اللذان أقيما»، «بين الصديقين السابقين كيفن نايت و…»، «بين النجمتين، قدمت كل منهم»
     // refused the joint Dynamite/Collision results and the Aminata story in every try (INCIDENTS #1738)
     .replace(/(?<![\u0621-\u064A])([وفبل]?)عرض[اي]\s+(?=(?:WWE|AEW|TNA|ROH|NXT|NJPW|MLW|GCW)(?![A-Za-z])[^.،\n]{0,40}?\sو\s*[A-Z])/g, "$1عرض ")
