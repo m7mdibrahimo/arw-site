@@ -1,26 +1,18 @@
 {
- "https://www.wrestlinginc.com/2348920/aew-dynamite-collision-december-16-2026-3-things-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T09:40:07.193Z",
-  "tries": 4,
-  "lastTry": "2026-12-17T09:40:07.193Z",
-  "checks": "5926810674"
- },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T09:39:21.725Z"
+  "at": "2026-12-17T09:51:18.033Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T09:39:21.468Z"
+  "at": "2026-12-17T09:51:17.696Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T09:39:21.416Z",
+  "at": "2026-12-17T09:51:17.629Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -28,17 +20,25 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T09:39:21.363Z"
+  "at": "2026-12-17T09:51:17.555Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T09:39:21.141Z"
+  "at": "2026-12-17T09:51:17.264Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T09:39:20.910Z"
+  "at": "2026-12-17T09:51:16.968Z"
+ },
+ "https://www.wrestlinginc.com/2348920/aew-dynamite-collision-december-16-2026-3-things-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T09:40:07.193Z",
+  "tries": 4,
+  "lastTry": "2026-12-17T09:40:07.193Z",
+  "checks": "5926810674"
  },
  "https://www.wrestlinginc.com/2348850/queen-aminata-comes-dynamite-collision-aew-tbs-title": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
