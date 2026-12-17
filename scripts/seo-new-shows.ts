@@ -36,7 +36,7 @@ export const COVERAGE_EVERY_MS = 7 * 24 * H;
 const CLEANED_AT = Date.parse("2026-12-16T04:00:00Z");
 
 export interface QueryStat { q: string; clicks: number; impressions: number; position: number }
-interface Page { firstSeen: string; lastmod: string; pinged?: string; inspected?: string; verdict?: string; coverage?: string; indexedAt?: string; queries?: QueryStat[]; queriesAt?: string; googleCanonical?: string; crawledAt?: string; directAt?: string; lostAt?: string; twinAt?: string }
+interface Page { firstSeen: string; lastmod: string; pinged?: string; inspected?: string; verdict?: string; coverage?: string; indexedAt?: string; queries?: QueryStat[]; queriesAt?: string; googleCanonical?: string; crawledAt?: string; directAt?: string; lostAt?: string; twinAt?: string; recrawlAt?: string }
 interface State { pages: Record<string, Page>; sitemapPinged?: string; indexingApi?: { at: string; sent: number; error?: string } }
 
 /** Watch pages: one show, recap or nostalgia episode, a program's library page, and a live page («بث مباشر», INCIDENTS #1537). */
@@ -223,6 +223,21 @@ export function stuckShowPages(pages: Record<string, Page>, now: number, max = 1
     .slice(0, max).map(([u]) => u);
 }
 
+/** Google had read again 25 of 551 show pages two days after the 16 December head cleaning (lib/plain-head.cjs), and it ranks a
+ *  page by the head it read last. Every show page last read before the cleaning gets one notice, the newest show first, at
+ *  most RECRAWL_PER_DAY a day so Google's 200-a-day allowance keeps room for new shows (INCIDENTS #1759). */
+export const RECRAWL_PER_DAY = 130, RECRAWL_PER_RUN = 10;
+export function recrawlPages(pages: Record<string, Page>, now: number, listed: (u: string) => boolean = () => true, perRun = RECRAWL_PER_RUN, perDay = RECRAWL_PER_DAY): string[] {
+  const today = Object.values(pages).filter(p => now - (Date.parse(p.recrawlAt || "") || 0) < 24 * H).length;
+  const room = Math.max(0, Math.min(perRun, perDay - today));
+  if (!room) return [];
+  const after = (t?: string) => (Date.parse(t || "") || 0) >= CLEANED_AT;
+  return Object.entries(pages)
+    .filter(([u, p]) => /^https:\/\/arab-wrestling\.com\/shows\/[^/]+\/$/.test(u) && listed(u) && !p.recrawlAt && !after(p.crawledAt) && !after(p.directAt))
+    .sort((a, b) => (Date.parse(b[1].firstSeen) || 0) - (Date.parse(a[1].firstSeen) || 0))
+    .slice(0, room).map(([u]) => u);
+}
+
 /** Google keeps «/shows/tna-lockdown-2026» and calls the real page, with its last slash, a copy. The notices went to the real
  *  page; the address whose permanent move Google has to read is the old one, so that is the one it is told about, weekly (INCIDENTS #1752). */
 export function slashTwins(pages: Record<string, Page>, now: number, listed: (u: string) => boolean = () => true): string[] {
@@ -303,7 +318,7 @@ async function main() {
 
   const raw = process.env.GSC_SERVICE_ACCOUNT;
   let site = "", readToken = "", writeToken = "";
-  let directSent: string[] = [];
+  let directSent: string[] = [], recrawlSent: string[] = [];
   if (raw) {
     const sa = JSON.parse(raw);
     readToken = await accessToken(sa, READ_SCOPE);
@@ -318,11 +333,14 @@ async function main() {
     // New pages, and pages from the last 3 days Google still doesn't have that never got the direct notice
     const waiting = Object.entries(state.pages).filter(([u, p]) => !p.indexedAt && !p.directAt && lastmodOf.has(u)
       && now - Date.parse(p.firstSeen) < 72 * H).map(([u]) => u);
-    const direct = [...new Set([...indexingCandidates([...new Set([...ready, ...waiting])]), ...newLibraryPages([...new Set([...ready.filter(u => !state.pages[u]), ...waiting])]), ...stuckLibraryPages(state.pages, now, 5, u => lastmodOf.has(u)), ...stuckShowPages(state.pages, now, 10, u => lastmodOf.has(u)), ...staleCrawlPages(state.pages, now, 5, u => lastmodOf.has(u)), ...slashTwins(state.pages, now, u => lastmodOf.has(u))])];
+    const recrawl = recrawlPages(state.pages, now, u => lastmodOf.has(u));
+    const direct = [...new Set([...indexingCandidates([...new Set([...ready, ...waiting])]), ...newLibraryPages([...new Set([...ready.filter(u => !state.pages[u]), ...waiting])]), ...stuckLibraryPages(state.pages, now, 5, u => lastmodOf.has(u)), ...stuckShowPages(state.pages, now, 10, u => lastmodOf.has(u)), ...staleCrawlPages(state.pages, now, 5, u => lastmodOf.has(u)), ...slashTwins(state.pages, now, u => lastmodOf.has(u)), ...recrawl])];
     if (site && direct.length) {
       const res = await accessToken(sa, INDEXING_SCOPE).then(t => notifyGoogle(t, direct)).catch((e: any) => ({ ok: 0, error: String(e?.message || e).slice(0, 300) }));
       state.indexingApi = { at: new Date(now).toISOString(), sent: res.ok, ...(res.error ? { error: res.error } : {}) };
       directSent = direct.slice(0, res.ok);
+      recrawlSent = directSent.filter(u => recrawl.includes(u));
+      if (recrawl.length) console.log(`[SEO] show pages Google last read before the 16 Dec cleaning, asked to read again: ${recrawlSent.length}/${recrawl.length}`);
       console.log(`[SEO] Google Indexing API: ${res.ok}/${direct.length} sent${res.error ? ` — ${res.error}` : ""}`);
     }
   } else console.log("[SEO] GSC_SERVICE_ACCOUNT is not set — Google steps skipped");
@@ -331,6 +349,7 @@ async function main() {
     const p = state.pages[u];
     state.pages[u] = { ...(p || { firstSeen: new Date(now).toISOString() }), lastmod: lastmodOf.get(u) || "", pinged: new Date(now).toISOString() };
   }
+  for (const u of recrawlSent) if (state.pages[u]) state.pages[u].recrawlAt = new Date(now).toISOString();
   for (const u of directSent) {
     if (state.pages[u]) state.pages[u].directAt = new Date(now).toISOString();
     else if (state.pages[u + "/"]) state.pages[u + "/"].twinAt = new Date(now).toISOString();
