@@ -14,7 +14,7 @@ test('a description never names one side of a «between» (DMX/Anarchy story, IN
 });
 
 test('the bot\'s hype words, misspelled names and heavy idioms are corrected (INCIDENTS #1319)', () => {
-  assert.equal(applyCorrections('شهد العرض إقامة نزال Anarchy in the Arena المثير بين الفريقين'), 'شهد العرض إقامة نزال Anarchy in the Arena بين الفريقين');
+  assert.equal(applyCorrections('شهد العرض إقامة نزال Anarchy in the Arena المثير بين الفريقين'), 'شهد العرض إقامة نزال Anarchy in the Arena بين الفرق'); // the dual goes too (#1744)
   assert.equal(applyCorrections('وانتهى النزال المثير بفوز موني'), 'وانتهى النزال بفوز موني');
   assert.equal(applyCorrections('وكايل أورايلي وروودريك سترونغ'), 'وكايل أورايلي وروديريك سترونج');
   assert.equal(applyCorrections('وأردت قطع دابر هذه الشائعات'), 'وأردت إنهاء هذه الشائعات');

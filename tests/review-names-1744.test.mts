@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { applyCorrections, mainWrestlerMissing } from "../scripts/news-qa.ts";
+import { applyCorrections, checkArticle, mainWrestlerMissing } from "../scripts/news-qa.ts";
 import { isListOrReviewArticle, reviewHeadings } from "../scripts/fightful-watcher.ts";
 
 const names = { "Jon Moxley": "جون موكسلي", "Orange Cassidy": "أورانج كاسيدي", "Kyle Fletcher": "كايل فليتشر" };
@@ -25,4 +25,16 @@ test("a review is not refused for names repeated inside one item (#1744)", () =>
 
 test("«ستات lander» is written in Arabic (#1744)", () => {
   assert.equal(applyCorrections("تحلم بها كريس ستات lander وهارلي كاميرون"), "تحلم بها كريس ستاتلاندر وهارلي كاميرون");
+});
+
+test("«الفريقين» that refused the review's next try is reworded (#1744)", () => {
+  for (const [bad, good] of [
+    ["نجحت الجلسة في إبراز تاريخ الفريقين وإضافة بعد قصصي قوي.", "نجحت الجلسة في إبراز تاريخ كل فريق وإضافة بعد قصصي قوي."],
+    ["قدم كلا الفريقين أداء قويا.", "قدم كل فريق أداء قويا."],
+    ["الخلاف بين الفريقين مستمر.", "الخلاف بين الفرق مستمر."],
+  ]) {
+    const out = applyCorrections(bad);
+    assert.equal(out, good);
+    assert.deepEqual(checkArticle("عنوان", out).filter(i => i.code.startsWith("dual_")), []);
+  }
 });

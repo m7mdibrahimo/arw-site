@@ -6,5 +6,5 @@ import { applyCorrections } from "../scripts/news-qa.ts";
 test("«يقام بإيقاف» becomes «يقوم بإيقاف»; a match that «يقام» (is held) stays", () => {
   assert.equal(applyCorrections("قبل أن يقام بإيقاف النزال فورا"), "قبل أن يقوم بإيقاف النزال فورا");
   assert.equal(applyCorrections("النزال سيقام بمجرد حصولها على التصريح"), "النزال سيقام بمجرد حصولها على التصريح");
-  assert.equal(applyCorrections("النزال يقام بين الفريقين"), "النزال يقام بين الفريقين");
+  assert.equal(applyCorrections("النزال يقام بين الفريقين"), "النزال يقام بين الفرق"); // the dual goes too (#1744)
 });
