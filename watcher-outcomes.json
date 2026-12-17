@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2348850/queen-aminata-comes-dynamite-collision-aew-tbs-title": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T03:19:36.319Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T03:19:36.319Z",
+  "checks": "267ffd94dd"
+ },
  "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2203,10 +2211,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T02:56:31.899Z"
- },
- "https://www.fightful.com/wrestling/wrestlepalooza-kickoff-dec-11-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T02:43:55.176Z"
  }
 }
