@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/tna-star-jada-stone-accuses-promoter-threatening-sue-her-saying-she-felt-unsafe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T13:49:26.471Z"
+ },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2224,10 +2229,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T08:47:19.208Z"
- },
- "https://www.fightful.com/wrestling/jonathan-gresham-set-for-wxw-return-tna-impact-highlights-more-fight-size": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T08:47:19.087Z"
  }
 }
