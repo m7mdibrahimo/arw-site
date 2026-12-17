@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/wwe-honors-bronson-reed-at-survivor-series/": {
-    "matchedFile": "20261129003458-اتحاد-wwe-يكرم-برونسون-ريد-وتريبل-إتش-وآخرون-يتحدثون-عن-أثره-البارز.md",
-    "reason": "الخبر الجديد يغطي نفس واقعة تكريم برونسون ريد في عرض Survivor Series التي تم تناولها بالفعل في الخبر رقم 3، ولا يقدم أي تطور جديد أو معلومة إضافية جوهرية.",
-    "at": "2026-11-29T00:08:11.006Z"
-  },
   "https://www.fightful.com/wrestling/alexa-bliss-bayley-charlotte-flair-stephanie-vaquer-tatum-paxley-win-womens-wargames-match-at-wwe-survivor-series/": {
     "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
     "reason": "الخبر الجديد يغطي نتائج نزال WarGames للسيدات الذي تم ذكره بالفعل في التغطية المباشرة للعرض، وتفاصيل الإصابة تعتبر جزءاً من أحداث النزال نفسه ولا تشكل تطوراً منفصلاً يستدعي خبراً مستقلاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261217162851-افتتاح-البيع-المسبق-لتذاكر-عرض-aew-revolution-2027-بوجود-18500-شخص-في-قائمة-الانتظار-لملعب-sofi-stadium.md",
     "reason": "الخبر الجديد يعيد سرد نفس تفاصيل مبيعات تذاكر عرض AEW Revolution وقائمة الانتظار التي تم تناولها بالفعل في الخبر رقم 1، ولا يقدم تطوراً جديداً جوهرياً.",
     "at": "2026-12-17T19:33:03.812Z"
+  },
+  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history/": {
+    "matchedFile": "20261217162851-افتتاح-البيع-المسبق-لتذاكر-عرض-aew-revolution-2027-بوجود-18500-شخص-في-قائمة-الانتظار-لملعب-sofi-stadium.md",
+    "reason": "الخبر الجديد يعيد تكرار تفاصيل مبيعات تذاكر البيع المسبق لعرض AEW Revolution 2027 وإيراداتها بملايين الدولارات وتصريحات توني خان عنها مع ديف ميلتزر، وهي نفس التفاصيل والحدث المغطى في الخبر رقم 1.",
+    "at": "2026-12-17T19:46:14.385Z"
   }
 }
