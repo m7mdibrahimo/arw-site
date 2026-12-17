@@ -240,7 +240,13 @@ const path_ = (u: string) => { try { return decodeURI(u.replace(ORIGIN, "")); } 
  *  for: it sent again what the other run had sent, and its own record was thrown away as a conflict (INCIDENTS #1737). */
 export function latestState(run: (args: string[]) => void = args => { execFileSync("git", args, { stdio: "inherit", timeout: 120000 }); }): boolean {
   if (!process.env.GITHUB_ACTIONS) return false;
-  try { run(["pull", "--ff-only", "--autostash"]); return true; }
+  try {
+    // main only: a plain pull also took the «site» branch, the whole built site — over two minutes here and five more in the
+    // workflow's own pull after the commit, which reads the same setting
+    run(["config", "remote.origin.fetch", "+refs/heads/main:refs/remotes/origin/main"]);
+    run(["pull", "--ff-only", "--autostash"]);
+    return true;
+  }
   catch (e: any) { console.log(`[SEO] the state could not be brought up to date: ${String(e?.message || e).slice(0, 200)}`); return false; }
 }
 

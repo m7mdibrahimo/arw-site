@@ -14,12 +14,14 @@ test('#1737: a run that waited takes the other run\'s state before reading it', 
   git(dir, 'init', '-q', '--bare', '-b', 'main', 'origin');
   git(dir, 'clone', '-q', 'origin', 'a'); const a = path.join(dir, 'a'); save(a, 'one'); git(a, 'push', '-q', 'origin', 'HEAD:main');
   git(dir, 'clone', '-q', '--depth', '1', `file://${path.join(dir, 'origin')}`, 'b'); const b = path.join(dir, 'b');
-  save(a, 'two'); git(a, 'push', '-q', 'origin', 'HEAD:main');
+  save(a, 'two'); git(a, 'push', '-q', 'origin', 'HEAD:main', 'HEAD:site');
+  git(b, 'config', 'remote.origin.fetch', '+refs/heads/*:refs/remotes/origin/*'); // as the checkout step leaves it
   const was = process.env.GITHUB_ACTIONS;
   try {
     process.env.GITHUB_ACTIONS = 'true';
     assert.equal(latestState((args) => { git(b, ...args); }), true);
     assert.equal(fs.readFileSync(path.join(b, 'state.json'), 'utf8'), 'two');
+    assert.ok(!git(b, 'branch', '-r').toString().includes('origin/site'), 'the built site is not downloaded');
     assert.equal(latestState(() => { throw new Error('offline'); }), false); // the notices still go out
     delete process.env.GITHUB_ACTIONS;
     assert.equal(latestState(() => { throw new Error('never on a desk'); }), false);
