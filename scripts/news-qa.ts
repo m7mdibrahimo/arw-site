@@ -225,6 +225,14 @@ export function fixPlainDuals(text: string): string {
   if (!text) return text;
   const noDualAfter = `(?![${AR}])(?!\\s+[${AR}]+(?:ين|ان)(?![${AR}]))`;
   return text
+    // «شهد عرضا AEW Dynamite وAEW Collision اللذان أقيما»، «بين الصديقين السابقين كيفن نايت و…»، «بين النجمتين، قدمت كل منهم»
+    // refused the joint Dynamite/Collision results and the Aminata story in every try (INCIDENTS #1738)
+    .replace(/(?<![\u0621-\u064A])([وفبل]?)عرض[اي]\s+(?=(?:WWE|AEW|TNA|ROH|NXT|NJPW|MLW|GCW)(?![A-Za-z])[^.،\n]{0,40}?\sو\s*[A-Z])/g, "$1عرض ")
+    .replace(/(?<=[A-Za-z]\s)(?:اللذان|اللذين)\s+أقيما(?![\u0621-\u064A])/g, "الذي أقيم")
+    .replace(new RegExp(`(?<![${AR}])([وف]?بين\\s+)(?:الصديقين|الصديقتين|الزميلين|الزميلتين|الغريمين|الخصمين|الشريكين)(?:\\s+(?:السابقين|السابقتين|القديمين|القديمتين|اللدودين))?\\s+(?=(?!ال)[${AR}]+(?:\\s+(?!و)[${AR}]+){0,2}\\s+و)`, "g"), "$1")
+    .replace(new RegExp(`(?<![${AR}])(بين\\s+)النجمتين(?=[.،؛]|\\s+في\\s)`, "g"), "$1النجمات")
+    .replace(new RegExp(`(?<![${AR}])(بين\\s+)النجمين(?=[.،؛]|\\s+في\\s)`, "g"), "$1النجوم")
+    .replace(new RegExp(`(النجمات،?\\s+(?:حيث\\s+)?[${AR}]+ت\\s+كل\\s+)منهم(?![${AR}])`, "g"), "$1منهن")
     .replace(/(?:(?<=(?:نزال|نزالا|نزالات|مواجهة|مباراة)\s)(?:من\s+|على\s+|بنظام\s+)?|بنظام\s+)(?:جولتين|سقطتين)\s+من\s+(?:أصل\s+)?(?:ثلاثة?|3)(?:\s+(?:جولات|سقطات))?(?![\u0621-\u064A])/g, "بنظام 2 من 3 سقطات")
     .replace(/(?<![\u0621-\u064A])([وفبل])?منصتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}منصة ${a} ومنصة ${b}`)
     .replace(new RegExp(`(?<![${AR}])(و)?(?:في|خلال|عبر|طوال|طيلة|لمدة|على مدار|على مدى|على امتداد)\\s+ليلتين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}على مدار أكثر من ليلة`)
@@ -1264,7 +1272,11 @@ export function showOnWrongWeekday(text: string, year?: number, now = new Date()
     const want = SHOW_WEEKDAY.find(([r]) => r.test(m[1]))?.[1];
     if (!day || day > 31 || month < 0 || want === undefined) continue;
     if (/Live|المحلي|الحي|جولة|house/i.test(m[0])) continue; // house shows run any night
-    if (new Date(Date.UTC(yr, month, day)).getUTCDay() !== want) return m[0];
+    const actual = new Date(Date.UTC(yr, month, day)).getUTCDay();
+    // «عرض AEW Dynamite وAEW Collision … يوم 16 ديسمبر»: one joint night, dated by the first show's day (INCIDENTS #1738)
+    const joint = text.slice(0, m.index).match(/(WWE RAW|WWE NXT|AEW Dynamite|TNA iMPACT|WWE SmackDown|AEW Collision)\s+(?:و|&|and)\s*(?:عرض\s+)?$/i);
+    if (joint && SHOW_WEEKDAY.find(([r]) => r.test(joint[1]))?.[1] === actual) continue;
+    if (actual !== want) return m[0];
   }
   return null;
 }
@@ -3619,19 +3631,26 @@ export function confusableSwappedFromEnglish(arBody: string, enBody: string, glo
 
 // A wrestler the source is about (full name + surname 4+ times) missing from the story is a swapped name:
 // «Women's United States Champion Jacy Jayne» written «جايد كارغيل», another wrestler in the same source (INCIDENTS #1366).
-export function mainWrestlerMissing(story: string, source: string, glossary: Record<string, string>): string[] {
+// A play-by-play results page repeats every interviewer, rival talked about and «Blue League» four times: Renee Paquette, Okada,
+// Ospreay and Skye Blue refused the Dynamite/Collision results 14 times running. With `resultLines` (the page line by line) only
+// a name on a result line («Winner: …», «X def. Y») must be in the report (INCIDENTS #1738).
+export function mainWrestlerMissing(story: string, source: string, glossary: Record<string, string>, resultLines?: string): string[] {
   const text = String(story || "").replace(/https?:\/\/\S+/g, " ");
   const src = String(source || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   if (src.length < 200) return [];
   const missing: string[] = [];
   const seen = new Set<string>();
+  const finishes = resultLines === undefined ? null : String(resultLines).normalize("NFD").replace(/[\u0300-\u036f]/g, "").split("\n")
+    .filter(l => /^\s*(?:winners?|results?)\b[^:]{0,20}:|\bdef\.|\b(?:defeats?|defeated)\b/i.test(l) && l.length < 300).join("\n");
   for (const [en, ar] of Object.entries(glossary)) {
     const parts = en.split(/\s+/);
     if (parts.length !== 2 || !parts.every(p => /^[A-Z][A-Za-z']{2,}$/.test(p)) || /^(?:The|El|La|Los|Las|Team|Mr|Big|Bad|Iron)$/.test(parts[0])) continue;
     if (!new RegExp(`\\b${en}\\b`).test(src)) continue;
+    if (finishes !== null && !new RegExp(`\\b${en}\\b`).test(finishes)) continue;
     // «Usman Nurmagomedov» four times does not make «Umar Nurmagomedov» the subject: other first names don't count.
     const count = (src.match(new RegExp(`\\b${parts[1]}\\b`, "g")) || []).length
-      - (src.match(new RegExp(`\\b(?!${parts[0]}\\b)[A-Z][a-z]+ ${parts[1]}\\b`, "g")) || []).length;
+      - (src.match(new RegExp(`\\b(?!${parts[0]}\\b)[A-Z][a-z]+ ${parts[1]}\\b`, "g")) || []).length
+      - (src.match(new RegExp(`(?<!${parts[0]} )\\b${parts[1]} (?:League|Block|Brand)\\b`, "g")) || []).length; // «Blue League» is not Skye Blue
     if (count < 4) continue;
     const arParts = String(ar).split(/\s+/).filter(w => /^[ء-ي]{3,}$/.test(w));
     if (!arParts.length || seen.has(ar)) continue;

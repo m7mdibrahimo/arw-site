@@ -21,6 +21,7 @@ const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (
 export const LIVE_WINDOW_HOURS = 8;     // follow a results article this long after it went live
 const SETTLE_MS = 20 * 60_000;          // source unchanged this long = the show is over
 const MIN_GAP_MS = 15 * 60_000;         // never rewrite the same article more often
+const REFUSED_GAP_MS = 9 * 60_000;      // a refused rewrite waits: one every 3 minutes used up the day's Gemini requests (INCIDENTS #1738)
 const NEW_RESULTS_STEP = 2;             // mid-show: rewrite once 2+ new finishes arrived
 const MAX_REWRITES = 8;
 const MAX_PER_RUN = 2;
@@ -33,6 +34,7 @@ export interface LiveEntry {
   generatedLength: number;
   lastRegenAt: number;
   rewrites: number;
+  lastRefusedAt?: number;
 }
 
 export interface SourceSnapshot { hash: string; results: number; length: number }
@@ -45,6 +47,7 @@ export function decideLiveUpdate(entry: LiveEntry, snap: SourceSnapshot, now: nu
   if (snap.results === 0 || snap.results < e.generatedResults) return { entry: e, rewrite: false, reason: "source has fewer results (bad fetch?)" };
   if (e.rewrites >= MAX_REWRITES) return { entry: e, rewrite: false, reason: "rewrite cap reached" };
   if (now - e.lastRegenAt < MIN_GAP_MS) return { entry: e, rewrite: false, reason: "rewritten recently" };
+  if (e.lastRefusedAt && now - e.lastRefusedAt < REFUSED_GAP_MS) return { entry: e, rewrite: false, reason: "refused recently" };
   if (snap.results >= e.generatedResults + NEW_RESULTS_STEP) return { entry: e, rewrite: true, reason: `${snap.results - e.generatedResults} new results` };
   // The show is over: the page stopped changing and holds more than the article was written from.
   const grew = snap.results > e.generatedResults || snap.length > e.generatedLength * 1.1;
@@ -128,13 +131,13 @@ export async function runLiveResultsUpdater(options: { dryRun?: boolean } = {}):
       date,
     };
     const ok = await processPost(post, date, false, { manual: true, keepUrl: true }).catch(e => { console.error("[Live Results]", e.message); return false; });
-    if (!ok) { console.warn(`[Live Results] ⚠️ Rewrite refused for ${file}; keeping the published version.`); continue; }
+    if (!ok) { console.warn(`[Live Results] ⚠️ Rewrite refused for ${file}; keeping the published version.`); next[file] = { ...decision.entry, lastRefusedAt: now }; continue; }
     rewritten++;
     // Every update shows as fresh on the site: `date` = the time of this update (owner,
     // 2026-09-27). published_at is untouched, so the social window never reopens.
     const stamped = fs.readFileSync(filePath, "utf-8").replace(/^date:\s*.+$/m, `date: ${new Date().toISOString()}`);
     fs.writeFileSync(filePath, stamped);
-    next[file] = { ...decision.entry, generatedHash: snap.hash, generatedResults: snap.results, generatedLength: snap.length, lastRegenAt: now, rewrites: decision.entry.rewrites + 1 };
+    next[file] = { ...decision.entry, generatedHash: snap.hash, generatedResults: snap.results, generatedLength: snap.length, lastRegenAt: now, rewrites: decision.entry.rewrites + 1, lastRefusedAt: 0 };
     console.log(`[Live Results] ✅ Rewrote ${file} from the updated source (${decision.reason}).`);
     // The rewrite stores a fresh copy of the cover image; drop the old one if nothing else uses it.
     const newImage = String(matter(fs.readFileSync(filePath, "utf-8")).data.image || "");
