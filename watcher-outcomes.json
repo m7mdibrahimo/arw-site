@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T16:13:53.425Z",
+  "tries": 5,
+  "lastTry": "2026-12-17T16:13:53.425Z",
+  "checks": "cb70406ab4"
+ },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -62,14 +70,6 @@
   "tries": 6,
   "lastTry": "2026-12-17T15:40:30.464Z",
   "checks": "cb70406ab4"
- },
- "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T15:15:27.332Z",
-  "tries": 4,
-  "lastTry": "2026-12-17T15:15:27.332Z",
-  "checks": "22294e2c90"
  },
  "https://www.fightful.com/wrestling/tony-khan-credits-renee-paquette-and-mike-mansury-for-pitching-him-on-ringside-reporting": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
