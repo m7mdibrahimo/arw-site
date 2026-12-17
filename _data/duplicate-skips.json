@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/wwe-survivor-series-spoiler-lineup-november-28-2026-full-match-card-backstage-notes-revealed/": {
-    "matchedFile": "20261128212611-الكشف-عن-النزال-الافتتاحي-لعرض-wwe-survivor-series-2026.md",
-    "reason": "الخبر الجديد يكرر استعراض نفس بطاقة النزالات وتفاصيل عرض Survivor Series 2026 المعلنة مسبقاً (نزال WarGames للسيدات، نزال الإقصاء 5 ضد 5، وفقرة جون سينا) دون تقديم تطور جديد حقيقي.",
-    "at": "2026-11-28T18:53:24.979Z"
-  },
   "https://www.fightful.com/wrestling/mjf-to-those-attacking-oba-hes-a-human-being-grow-up/": {
     "matchedFile": "20261128222814-ام-جيه-اف-يطالب-الجماهير-التي-تلوم-أوبا-فيمي-على-وفاة-برونسون-ريد-بأن-ينمووا-عقولهم.md",
     "reason": "الخبر الجديد يعيد صياغة نفس تصريحات ام جيه اف التي تم تغطيتها بالفعل في الخبر رقم 0، حيث يتناول نفس الرسالة الموجهة للجماهير بخصوص أوبا فيمي ووفاة برونسون ريد.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261216065755-نتائج-عرض-wwe-worlds-collide-15-ديسمبر-2026-فوز-كودي-رودز-في-الحدث-الرئيسي.md",
     "reason": "الخبر الجديد ينشر نتائج عرض WWE Worlds Collide Doomsday، وهو نفس الحدث والنتائج التي نُشرت بالفعل في الخبر رقم [0] (نتائج تسجيلات عرض WWE Worlds Collide).",
     "at": "2026-12-17T02:22:28.801Z"
+  },
+  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete/": {
+    "matchedFile": "20261216065755-نتائج-عرض-wwe-worlds-collide-15-ديسمبر-2026-فوز-كودي-رودز-في-الحدث-الرئيسي.md",
+    "reason": "الخبر الجديد يعرض نتائج عرض WWE Worlds Collide: Doomsday، وهي نفس النتائج والتفاصيل التي تم نشرها بالفعل في تقرير تسجيلات العرض (الخبر رقم 0) من نفس المصادر.",
+    "at": "2026-12-17T02:26:38.589Z"
   }
 }
