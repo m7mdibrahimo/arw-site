@@ -2,22 +2,30 @@
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T16:00:30.754Z"
+  "at": "2026-12-17T16:03:48.465Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-17T16:03:48.177Z",
+  "tries": 4,
+  "lastTry": "2026-12-17T16:03:48.177Z",
+  "checks": "cb70406ab4"
  },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T16:00:30.279Z"
+  "at": "2026-12-17T16:03:04.014Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T16:00:29.958Z"
+  "at": "2026-12-17T16:03:03.687Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T16:00:29.893Z",
+  "at": "2026-12-17T16:03:03.622Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -25,17 +33,17 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T16:00:29.825Z"
+  "at": "2026-12-17T16:03:03.554Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T16:00:29.544Z"
+  "at": "2026-12-17T16:03:03.269Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T16:00:29.259Z"
+  "at": "2026-12-17T16:03:02.978Z"
  },
  "https://www.ringsidenews.com/jim-cornette-admits-he-lied-police-attacking-wrestling-fan-tennis-racket": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -46,14 +54,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T15:46:31.075Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: بطولة أمريكا الشمالية، المواجهة الثانية: نزال Christmas Chaos، المواجهة الثالثة: بطولة NXT، المواجهة الرابعة: نزال فردي، المواجهة الخامسة: نزال فردي، المواجهة السادسة: نزال فرق، المواجهة السابعة: بطولة NXT للفرق، الحدث الرئيسي (Last Match Standing): — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-17T15:41:30.106Z",
-  "tries": 3,
-  "lastTry": "2026-12-17T15:41:30.106Z",
-  "checks": "cb70406ab4"
  },
  "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
   "reason": "المراجعة رفضته: في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
