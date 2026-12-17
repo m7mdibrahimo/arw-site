@@ -1,5 +1,35 @@
 [
   {
+    "id": 2287212475,
+    "link": "https://www.wrestlinginc.com/2348924/wwe-survivor-series-rock-dwayne-johnson-retirement/",
+    "date": "Thu, 17 Dec 2026 16:00:00 +0000",
+    "date_gmt": "2026-12-17T16:00:00.000Z",
+    "title": {
+      "rendered": "The Rock Responds To 'Retirement' Talk After WWE Survivor Series 2026 Appearance"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/the-rock-responds-to-retirement-talk-after-wwe-survivor-series-2026-appearance/l-intro-1797492984.jpg"
+  },
+  {
+    "id": 5153087040,
+    "link": "https://www.wrestlinginc.com/2348908/aew-tony-khan-tribute-wwe-bronson-reed/",
+    "date": "Thu, 17 Dec 2026 15:30:00 +0000",
+    "date_gmt": "2026-12-17T15:30:00.000Z",
+    "title": {
+      "rendered": "Tony Khan Discusses AEW Tribute For Late WWE Star Bronson Reed"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tony-khan-discusses-aew-tribute-for-late-wwe-star-bronson-reed/l-intro-1797489512.jpg"
+  },
+  {
+    "id": 5185461202,
+    "link": "https://www.wrestlinginc.com/2348904/bully-ray-wwe-john-cena-classic-mvp-shiloh-hill-zilla-fatu-vote-win/",
+    "date": "Thu, 17 Dec 2026 15:00:00 +0000",
+    "date_gmt": "2026-12-17T15:00:00.000Z",
+    "title": {
+      "rendered": "Bully Ray Says This WWE Star Was John Cena Classic MVP Despite Zilla Fatu Vote Win"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/bully-ray-says-this-wwe-star-was-john-cena-classic-mvp-despite-zilla-fatu-vote-win/l-intro-1797488039.jpg"
+  },
+  {
     "id": 1612361712,
     "link": "https://www.wrestlinginc.com/2348902/wwe-roman-reigns-supplements-burak-king-bk-nutrition/",
     "date": "Thu, 17 Dec 2026 14:30:00 +0000",
@@ -168,35 +198,5 @@
       "rendered": "WWE's Stephanie Vaquer Says She Received Death Threats Over Case Against Ex-AAA Star"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-stephanie-vaquer-says-she-received-death-threats-over-case-against-ex-aaa-star/l-intro-1797440606.jpg"
-  },
-  {
-    "id": 4556993201,
-    "link": "https://www.wrestlinginc.com/2347656/wwe-raw-ratings-viewership-report-december-7-2026/",
-    "date": "Wed, 16 Dec 2026 15:30:00 +0000",
-    "date_gmt": "2026-12-16T15:30:00.000Z",
-    "title": {
-      "rendered": "WWE Raw Ratings & Viewership Report: 12/7/2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-ratings-viewership-report-1272026/l-intro-1797419502.jpg"
-  },
-  {
-    "id": 991284038,
-    "link": "https://www.wrestlinginc.com/2347569/wwe-john-cena-classic-clarifies-elements-his-idea/",
-    "date": "Wed, 16 Dec 2026 15:00:00 +0000",
-    "date_gmt": "2026-12-16T15:00:00.000Z",
-    "title": {
-      "rendered": "John Cena Clarifies Which Elements Of WWE's John Cena Classic Were His Idea"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/john-cena-clarifies-which-elements-of-wwes-john-cena-classic-were-his-idea/l-intro-1797404887.jpg"
-  },
-  {
-    "id": 2796837248,
-    "link": "https://www.wrestlinginc.com/2347579/wwe-stephanie-mcmahon-daughter-started-training-lost-bug/",
-    "date": "Wed, 16 Dec 2026 14:30:00 +0000",
-    "date_gmt": "2026-12-16T14:30:00.000Z",
-    "title": {
-      "rendered": "Stephanie McMahon Says Her Daughter Started WWE Training But 'Lost The Bug'"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/stephanie-mcmahon-says-her-daughter-started-wwe-training-but-lost-the-bug/l-intro-1797407079.jpg"
   }
 ]
