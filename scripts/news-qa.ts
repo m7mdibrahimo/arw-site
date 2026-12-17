@@ -334,6 +334,15 @@ export function fixExAsOpponent(text: string, source: string): string {
   return text.replace(/(?<![ء-ي])([وفبل]?)خصمها السابق(?![ء-ي])/g, "$1صديقها السابق");
 }
 /**
+ * The trainer offered to help The Rock stretch («Hey, can I help you stretch?»), and the story had her asking for his help:
+ * «تطلب مساعدته» (INCIDENTS #1754). Only when the source offers help and nobody in it asks for any.
+ */
+export function fixOfferedHelp(text: string, source: string): string {
+  if (!text || !/\boffer(?:ed|s|ing)? (?:to (?:help|lend)|(?:him|her|them) (?:help|a hand))|\bcan I help you\b/i.test(source || "")) return text;
+  if (/\bask(?:ed|s|ing)? (?:(?:him|her|them) )?(?:for|to) (?:(?:his|her|their|some) )?help\b/i.test(source)) return text;
+  return text.replace(/(?<![ء-ي])([وفل]?)(ت|ي)طلب (?:منه |منها )?(?:مساعدته|مساعدتها|المساعدة)(?![ء-ي])/g, (whole, pre: string, who: string) => `${pre}${who}عرض ${/ها|منها/.test(whole) ? "عليها" : "عليه"} المساعدة`);
+}
+/**
  * «both … Royal Rumble matches from 30 participants to 40» written «نزالي عرض Royal Rumble … ليصل عدد المشاركين إلى 40 مصارعا
  * ومصارعة»: 40 for the two matches together, when it is 40 in each (INCIDENTS #1753).
  */
@@ -2493,12 +2502,16 @@ export function tonightInTitle(title: string, now = Date.now()): string {
   const months = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
   const us = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "numeric", day: "numeric" }).formatToParts(new Date(now));
   const m = Number(us.find(p => p.type === "month")?.value) - 1, d = Number(us.find(p => p.type === "day")?.value);
-  const re = new RegExp(`\\s*(?:يوم|ليلة|بتاريخ)?\\s*(?:(?:الأحد|الاثنين|الإثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت)\\s+)?\\(?(\\d{1,2})\\s+(${months.join("|")})(?:\\s+\\d{4})?\\)?`, "g");
+  const re = new RegExp(`\\s*(?:(?<=\\s)في\\s+)?(?:يوم|ليلة|بتاريخ)?\\s*(?:(?:الأحد|الاثنين|الإثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت)\\s+)?\\(?(\\d{1,2})\\s+(${months.join("|")})(?:\\s+\\d{4})?\\)?`, "g");
   // «WWE RAW ال 12 أكتوبر» (the date came after a stray «ال») must not become «ال الليلة» (INCIDENTS #466),
   // nor «WWE RAW ل 16 نوفمبر» «ل الليلة» (INCIDENTS #1370)
   // A title that already says «الليلة» just loses the date: «عرض WWE NXT الليلة: … والموقع (15 ديسمبر)» went live with
   // «الليلة» twice, after the repeated-word check had passed (INCIDENTS #1677)
-  let said = /(?<![ء-ي])الليلة(?![ء-ي])/.test(title);
+  // «المكالمة الإعلامية لعرض AEW Worlds End في 17 ديسمبر» is the date of the call, days before the show: it went live as
+  // «… Worlds End في الليلة» (INCIDENTS #1754)
+  const pressCall = /(?:المكالمة|المكالمات) الإعلامية|المؤتمر (?:الصحفي|الإعلامي)/.test(title);
+  if (pressCall) title = title.replace(/(لعرض\s+[A-Za-z][\w!&'’.\- ]*?)\s+(?:في\s+)?الليلة(?![ء-ي])/g, "$1");
+  let said = pressCall || /(?<![ء-ي])الليلة(?![ء-ي])/.test(title);
   const tonight = () => (said ? "" : ((said = true), " الليلة"));
   return title.replace(re, (all, day, month, offset: number, whole: string) => (+day === d && months.indexOf(month) === m && !/(الأسبوع|الشهر|اليوم)\s*$/.test(whole.slice(0, offset)) ? tonight() : all)).replace(/(^|\s)(?:ال|لـ?)\s+الليلة/g, "$1الليلة").replace(/\s{2,}/g, " ").trim();
 }
