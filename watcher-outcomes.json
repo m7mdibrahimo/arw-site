@@ -1,8 +1,57 @@
 {
+ "https://www.fightful.com/wrestling/tony-khan-credits-renee-paquette-and-mike-mansury-for-pitching-him-on-ringside-reporting": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T14:18:29.748Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T14:18:29.748Z",
+  "checks": "70a07337ed"
+ },
  "https://www.wrestlinginc.com/2348899/tna-talent-expiring-deals-leon-slater-xia-brookside-righteous-ricky-sosa": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T14:16:51.854Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T14:15:47.725Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T12:38:21.906Z",
+  "checks": "70a07337ed"
+ },
+ "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T14:15:47.545Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T14:15:47.171Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T14:15:47.096Z",
+  "tries": 4,
+  "lastTry": "2026-12-17T03:48:25.803Z",
+  "checks": "89e668d19c"
+ },
+ "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T14:15:47.019Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T14:15:46.688Z"
+ },
+ "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-17T14:15:46.358Z"
  },
  "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -19,47 +68,6 @@
   "tries": 3,
   "lastTry": "2026-12-17T14:07:10.406Z",
   "checks": "70a07337ed"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T14:00:24.078Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T12:38:21.906Z",
-  "checks": "70a07337ed"
- },
- "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T14:00:23.954Z"
- },
- "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T14:00:23.692Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T14:00:23.639Z",
-  "tries": 4,
-  "lastTry": "2026-12-17T03:48:25.803Z",
-  "checks": "89e668d19c"
- },
- "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T14:00:23.585Z"
- },
- "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T14:00:23.362Z"
- },
- "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T14:00:23.133Z"
  },
  "https://www.ringsidenews.com/tna-star-jada-stone-accuses-promoter-threatening-sue-her-saying-she-felt-unsafe": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2227,10 +2235,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-12T10:27:14.052Z"
- },
- "https://www.ringsidenews.com/oba-femi-privately-apologized-bronson-reeds-wife-family-his-death": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T10:25:20.371Z"
  }
 }
