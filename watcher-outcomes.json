@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2348899/tna-talent-expiring-deals-leon-slater-xia-brookside-righteous-ricky-sosa": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T14:16:51.854Z"
+ },
  "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -2227,10 +2232,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T10:25:20.371Z"
- },
- "https://www.fightful.com/wrestling/john-cena-cm-punk-is-one-of-the-best-i-got-to-sit-there-and-get-pipe-bombed-and-that-was-a-cool-feeling": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T09:01:09.050Z"
  }
 }

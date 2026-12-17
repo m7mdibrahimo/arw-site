@@ -1,5 +1,25 @@
 [
   {
+    "id": 3129454286,
+    "link": "https://www.wrestlinginc.com/2348899/tna-talent-expiring-deals-leon-slater-xia-brookside-righteous-ricky-sosa/",
+    "date": "Thu, 17 Dec 2026 14:00:00 +0000",
+    "date_gmt": "2026-12-17T14:00:00.000Z",
+    "title": {
+      "rendered": "Backstage Update On Numerous TNA Talent With Expiring Deals, Including Leon Slater"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-numerous-tna-talent-with-expiring-deals-including-leon-slater/l-intro-1797485665.jpg"
+  },
+  {
+    "id": 3542603300,
+    "link": "https://www.wrestlinginc.com/2346258/wwe-john-cena-ric-flair-hesitant-surpass-world-title-record/",
+    "date": "Thu, 17 Dec 2026 13:30:00 +0000",
+    "date_gmt": "2026-12-17T13:30:00.000Z",
+    "title": {
+      "rendered": "WWE's John Cena Says He Was Hesitant To Surpass Ric Flair's World Title Record"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-john-cena-says-he-was-hesitant-to-surpass-ric-flairs-world-title-record/l-intro-1797326295.jpg"
+  },
+  {
     "id": 5127686723,
     "link": "https://www.wrestlinginc.com/2348920/aew-dynamite-collision-december-16-2026-3-things-hated-loved-opinion-review/",
     "date": "Thu, 17 Dec 2026 07:28:23 +0000",
@@ -178,25 +198,5 @@
       "rendered": "WWE Legend John Cena Discusses 'Honor' Of Meeting NJPW's Hiroshi Tanahashi"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-legend-john-cena-discusses-honor-of-meeting-njpws-hiroshi-tanahashi/l-intro-1797400869.jpg"
-  },
-  {
-    "id": 4816731206,
-    "link": "https://www.wrestlinginc.com/2345896/wwe-spike-dudley-turn-down-hall-of-fame-induction-saudi-arabia/",
-    "date": "Wed, 16 Dec 2026 13:30:00 +0000",
-    "date_gmt": "2026-12-16T13:30:00.000Z",
-    "title": {
-      "rendered": "Former WWE Star Says He'd Turn Down Hall Of Fame Induction If It Was In Saudi Arabia"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-star-says-hed-turn-down-hall-of-fame-induction-if-it-was-in-saudi-arabia/l-intro-1797281368.jpg"
-  },
-  {
-    "id": 4243194781,
-    "link": "https://www.wrestlinginc.com/2347641/wwe-nxt-december-15-2026-3-things-hated-loved-opinion-review/",
-    "date": "Wed, 16 Dec 2026 09:48:54 +0000",
-    "date_gmt": "2026-12-16T09:48:54.000Z",
-    "title": {
-      "rendered": "WWE NXT - 12/15/2026: 3 Things We Hated & 3 Things We Loved"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-12152026-3-things-we-hated-3-things-we-loved/l-intro-1797414289.jpg"
   }
 ]
