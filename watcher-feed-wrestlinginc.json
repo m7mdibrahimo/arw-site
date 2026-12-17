@@ -1,5 +1,15 @@
 [
   {
+    "id": 2330003511,
+    "link": "https://www.wrestlinginc.com/2350013/wwe-reportedly-floating-idea-40-man-royal-rumble/",
+    "date": "Thu, 17 Dec 2026 22:12:45 +0000",
+    "date_gmt": "2026-12-17T22:12:45.000Z",
+    "title": {
+      "rendered": "WWE Reportedly Floating Idea Of 40-Man Royal Rumble"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-reportedly-floating-idea-of-40-man-royal-rumble/l-intro-1797545478.jpg"
+  },
+  {
     "id": 1875552373,
     "link": "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la/",
     "date": "Thu, 17 Dec 2026 21:29:06 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Backstage Update On TNA Contract Status Of Zer0 (Aka Bill Collier) & Harley Hudson"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-tna-contract-status-of-zer0-aka-bill-collier-harley-hudson/l-intro-1797459551.jpg"
-  },
-  {
-    "id": 1753218998,
-    "link": "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results/",
-    "date": "Wed, 16 Dec 2026 22:00:00 +0000",
-    "date_gmt": "2026-12-16T22:00:00.000Z",
-    "title": {
-      "rendered": "AEW Dynamite & Collision Results 12/16/26 W/ Live Updates: Final C2 Block Matches"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-121626-w-live-updates/l-intro-1797484927.jpg"
   }
 ]

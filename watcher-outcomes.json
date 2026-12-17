@@ -71,6 +71,14 @@
   "lastTry": "2026-12-17T22:31:39.061Z",
   "checks": "6159651d1f"
  },
+ "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T22:29:53.151Z",
+  "tries": 3,
+  "lastTry": "2026-12-17T22:29:53.151Z",
+  "checks": "6159651d1f"
+ },
  "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur": {
   "reason": "المراجعة رفضته: فعل مثنى («يتعرضان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -95,14 +103,6 @@
   "at": "2026-12-17T22:05:04.007Z",
   "tries": 2,
   "lastTry": "2026-12-17T22:05:04.007Z",
-  "checks": "6159651d1f"
- },
- "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T22:02:59.920Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T22:02:59.920Z",
   "checks": "6159651d1f"
  },
  "https://www.ringsidenews.com/shaquille-oneal-teases-ring-appearance-aew-revolution-2027": {
