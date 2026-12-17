@@ -32,7 +32,7 @@
 import { deliverOnce, authorizeAdmin } from "./delivery";
 import { PROMO_FILE, PROMO_PLATFORMS, type PromoPlatform, promoCaption, promoFacebook, facebookPostOf, pinFacebook, promoTelegram, pinTelegram } from "./promo";
 import { handleStudio, studioAuthorized, studioUser, readRepoFile, commitFiles, audit as studioAudit, auditLog } from "./studio";
-import { handleFastLane, fastLaneCleanup } from "./fast-lane";
+import { handleFastLane, fastLaneCleanup, showsToNotice } from "./fast-lane";
 import { releaseEarly } from "./early";
 import { syncOk } from "./okru";
 import { publishFacebookVideo, publishInstagramVideo, publishTikTokVideo, mustRetainVideo, facebookReelState } from "./video-publishing";
@@ -3489,7 +3489,16 @@ export default {
 
     try {
       // «النشر السريع» (worker/src/fast-lane.ts, INCIDENTS #1296): the fast copies of just-saved pages for arw-site-static
-      const fast = await handleFastLane(request, env as any, path, url);
+      // …and Google hears of a new show the moment it opens, not after the full build: this workflow holds the key and has no
+      // nine-minute wait (scripts/seo-new-shows.ts noticeFreshShows, INCIDENTS #1752)
+      const fast = await handleFastLane(request, env as any, path, url, async (urls) => {
+        if (!env.PUSH_KV) return;
+        const fresh = await showsToNotice(env.PUSH_KV, urls);
+        if (!fresh.urls.length) return;
+        const r = await githubTriggerWorkflowByFile(env, "search-console.yml");
+        if (r.ok) await fresh.done();
+        console.log(`[fast-lane] ${fresh.urls.length} new show(s), notice run ${r.ok ? "started" : `refused ${r.status}`}`);
+      });
       if (fast) return fast;
       // The owner's panel (/admin/): its own login and sessions, checked inside handleStudio.
       if (path === "/api/studio/overview" && request.method === "POST") {

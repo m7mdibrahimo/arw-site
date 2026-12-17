@@ -294,7 +294,7 @@ test('the bot\'s endpoints: the index for the site and the panel (open to any or
   assert.equal(one!.headers.get('X-Fast-Commit'), A);
   assert.match(await one!.text(), /<title>A<\/title>/);
   assert.equal((await call('/fast-lane/page?url=/admin/'))!.status, 404);
-  assert.match(fs.readFileSync('worker/src/index.ts', 'utf8'), /const fast = await handleFastLane\(request, env as any, path, url\);\n      if \(fast\) return fast;/);
+  assert.match(fs.readFileSync('worker/src/index.ts', 'utf8'), /const fast = await handleFastLane\(request, env as any, path, url, async \(urls\) => \{[\s\S]{0,700}?\n      \}\);\n      if \(fast\) return fast;/);
   assert.match(fs.readFileSync('worker/src/index.ts', 'utf8'), /fastLaneCleanup\(env as any\)/);
   void fetcher; void sign;
 });

@@ -8,7 +8,7 @@ import fs from "fs";
 import path from "path";
 import crypto from "crypto";
 import matter from "gray-matter";
-import { isOffTopicQuery } from "./seo-new-shows";
+import { isOffTopicQuery, latestState, noticeFreshShows } from "./seo-new-shows";
 
 const OUT_DIR = path.join(process.cwd(), "seo");
 const SCOPE = "https://www.googleapis.com/auth/webmasters.readonly";
@@ -64,6 +64,12 @@ function newestUrls(limit: number): { url: string; published: number }[] {
   });
 }
 
+/** A run the worker started for a new show (INCIDENTS #1752) has no report to write when the last one is of the same half-day;
+ *  the daily one, started by hand or by the clock, finds an older report and goes on. */
+export function noticeOnly(event: string | undefined, lastReport: string | undefined, now = Date.now()): boolean {
+  return event === "workflow_dispatch" && now - (Date.parse(lastReport || "") || 0) < 12 * 3600_000;
+}
+
 /** Turn the raw data into a short list of problems worth acting on. */
 export function findProblems(r: any): string[] {
   const out: string[] = [];
@@ -102,6 +108,11 @@ async function main() {
   const raw = process.env.GSC_SERVICE_ACCOUNT;
   if (!raw) { console.log("[GSC] GSC_SERVICE_ACCOUNT is not set — nothing to do."); return; }
   const sa: ServiceAccount = JSON.parse(raw);
+  latestState();
+  await noticeFreshShows(sa).catch((e: any) => console.log("[SEO] first notice failed:", String(e?.message || e).slice(0, 200)));
+  let last: string | undefined;
+  try { last = JSON.parse(fs.readFileSync(path.join(OUT_DIR, "search-console.json"), "utf-8")).generatedAt; } catch {}
+  if (noticeOnly(process.env.GITHUB_EVENT_NAME, last)) { console.log(`[GSC] the report of ${last} is recent: the new shows' notice only`); return; }
   const token = await accessToken(sa);
 
   const sites: any[] = (await api(token, "https://www.googleapis.com/webmasters/v3/sites")).siteEntry || [];

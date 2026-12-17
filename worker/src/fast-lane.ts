@@ -82,6 +82,18 @@ export async function storePages(db: D1Database, sha: string, commitTime: number
   return ok.length;
 }
 
+/** The show addresses of a delivery that Google has not been told of from here yet; each one is remembered for 30 days, so
+ *  the next edits of the same show start nothing (INCIDENTS #1752) */
+export async function showsToNotice(kv: { get(k: string): Promise<string | null>; put(k: string, v: string, o?: any): Promise<void> }, urls: string[], now = Date.now()) {
+  const fresh: { url: string; key: string }[] = [];
+  for (const url of [...new Set(urls)].filter((u) => /^\/shows\/[^/]+\/$/.test(u) && allowedUrl(u))) {
+    const hash = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(url)))].slice(0, 16).map((b) => b.toString(16).padStart(2, "0")).join("");
+    const key = `seo_first_notice:${hash}`;
+    if (!(await kv.get(key))) fresh.push({ url, key });
+  }
+  return { urls: fresh.map((f) => f.url), done: () => Promise.all(fresh.map((f) => kv.put(f.key, String(now), { expirationTtl: 30 * 86400 }))) };
+}
+
 /** The fast copies there are (no pages): what arw-site-static checks before asking for one */
 export async function listPages(db: D1Database) {
   await ensure(db);
@@ -101,7 +113,7 @@ export async function prunePages(db: D1Database, liveCommitTime: number, liveRec
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" } });
 
 /** /fast-lane/* — null for any other address */
-export async function handleFastLane(request: Request, env: FastEnv, path: string, url: URL): Promise<Response | null> {
+export async function handleFastLane(request: Request, env: FastEnv, path: string, url: URL, onStored?: (urls: string[]) => Promise<unknown>): Promise<Response | null> {
   if (!path.startsWith("/fast-lane/")) return null;
   const db = env.ANALYTICS;
   if (!db) return json({ ok: false }, 503);
@@ -127,6 +139,7 @@ export async function handleFastLane(request: Request, env: FastEnv, path: strin
     // the token's run started after its commit, and a commit time far in the future would outrank the next real build
     if (!body || !Array.isArray(body.pages) || !Number.isFinite(commitTime) || commitTime <= 0 || commitTime > Math.floor(Date.now() / 1000) + 120 || (claims.iat && commitTime > claims.iat + 120)) return json({ ok: false, error: "bad body" }, 400);
     const stored = await storePages(db, claims.sha, Math.floor(commitTime), body.pages);
+    if (stored && onStored) await onStored(body.pages.map((p: any) => String(p?.url || ""))).catch((e: any) => console.log("[fast-lane] notice:", e?.message || e));
     return json({ ok: true, stored, commit: claims.sha });
   }
   return new Response("not found", { status: 404 });

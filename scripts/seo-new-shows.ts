@@ -36,7 +36,7 @@ export const COVERAGE_EVERY_MS = 7 * 24 * H;
 const CLEANED_AT = Date.parse("2026-12-16T04:00:00Z");
 
 export interface QueryStat { q: string; clicks: number; impressions: number; position: number }
-interface Page { firstSeen: string; lastmod: string; pinged?: string; inspected?: string; verdict?: string; coverage?: string; indexedAt?: string; queries?: QueryStat[]; queriesAt?: string; googleCanonical?: string; crawledAt?: string; directAt?: string; lostAt?: string }
+interface Page { firstSeen: string; lastmod: string; pinged?: string; inspected?: string; verdict?: string; coverage?: string; indexedAt?: string; queries?: QueryStat[]; queriesAt?: string; googleCanonical?: string; crawledAt?: string; directAt?: string; lostAt?: string; twinAt?: string }
 interface State { pages: Record<string, Page>; sitemapPinged?: string; indexingApi?: { at: string; sent: number; error?: string } }
 
 /** Watch pages: one show, recap or nostalgia episode, a program's library page, and a live page («بث مباشر», INCIDENTS #1537). */
@@ -223,6 +223,38 @@ export function stuckShowPages(pages: Record<string, Page>, now: number, max = 1
     .slice(0, max).map(([u]) => u);
 }
 
+/** Google keeps «/shows/tna-lockdown-2026» and calls the real page, with its last slash, a copy. The notices went to the real
+ *  page; the address whose permanent move Google has to read is the old one, so that is the one it is told about, weekly (INCIDENTS #1752). */
+export function slashTwins(pages: Record<string, Page>, now: number, listed: (u: string) => boolean = () => true): string[] {
+  return Object.entries(pages)
+    .filter(([u, p]) => listed(u) && !p.indexedAt && !!p.googleCanonical && p.googleCanonical + "/" === u && now - (Date.parse(p.twinAt || "") || 0) > DIRECT_RETRY_MS)
+    .map(([u]) => u.slice(0, -1)).slice(0, 10);
+}
+
+/** «/fast-lane/index»: the saved shows that are on the live site now, before the full build (worker/src/fast-lane.ts).
+ *  The ones Google has never been told of: their notice waited nine minutes for the build, and Google came a minute or two
+ *  after it — so it goes out as soon as the page opens (INCIDENTS #1752). */
+export function freshShows(index: { url: string }[], known: string[]): string[] {
+  const plain = (u: string) => { try { return decodeURI(u); } catch { return u; } };
+  const had = new Set(known.map(plain));
+  return [...new Set(index.map(p => ORIGIN + plain(String(p?.url || ""))))].filter(u => /^https:\/\/arab-wrestling\.com\/shows\/[^/]+\/$/.test(u) && !had.has(u)).slice(0, 20);
+}
+
+export async function noticeFreshShows(sa: any): Promise<number> {
+  const index: any = await fetch("https://arw-site-bot.m7mdibrahimpc.workers.dev/fast-lane/index", { signal: AbortSignal.timeout(20000) }).then(r => r.json()).catch(() => null);
+  let known: string[] = [];
+  try { known = Object.keys(JSON.parse(fs.readFileSync(STATE, "utf-8")).pages || {}); } catch {}
+  const open: string[] = [];
+  for (const u of freshShows(index?.pages || [], known)) {
+    const html = await fetch(u, { redirect: "manual", signal: AbortSignal.timeout(30000) }).then(r => (r.status === 200 ? r.text() : "")).catch(() => "");
+    if (html && !/<meta name="(?:robots|googlebot)" content="[^"]*noindex/i.test(html)) open.push(u);
+  }
+  if (!open.length) { console.log("[SEO] no new show on the site since the last notice"); return 0; }
+  const res = await accessToken(sa, INDEXING_SCOPE).then(t => notifyGoogle(t, open)).catch((e: any) => ({ ok: 0, error: String(e?.message || e).slice(0, 300) }));
+  console.log(`[SEO] first notice, ${new Date().toISOString()}: Google ${res.ok}/${open.length}${res.error ? ` — ${res.error}` : ""}, IndexNow ${await indexNow(open)}: ${open.map(path_).join(" ")}`);
+  return res.ok;
+}
+
 /** Google's Indexing API: «this URL is new or changed, crawl it». Failure (API not enabled for the service account's
  *  project, or the account isn't an owner of the property) is logged in the report and the sitemap still goes. */
 async function notifyGoogle(token: string, urls: string[]): Promise<{ ok: number; error?: string }> {
@@ -286,7 +318,7 @@ async function main() {
     // New pages, and pages from the last 3 days Google still doesn't have that never got the direct notice
     const waiting = Object.entries(state.pages).filter(([u, p]) => !p.indexedAt && !p.directAt && lastmodOf.has(u)
       && now - Date.parse(p.firstSeen) < 72 * H).map(([u]) => u);
-    const direct = [...new Set([...indexingCandidates([...new Set([...ready, ...waiting])]), ...newLibraryPages([...new Set([...ready.filter(u => !state.pages[u]), ...waiting])]), ...stuckLibraryPages(state.pages, now, 5, u => lastmodOf.has(u)), ...stuckShowPages(state.pages, now, 10, u => lastmodOf.has(u)), ...staleCrawlPages(state.pages, now, 5, u => lastmodOf.has(u))])];
+    const direct = [...new Set([...indexingCandidates([...new Set([...ready, ...waiting])]), ...newLibraryPages([...new Set([...ready.filter(u => !state.pages[u]), ...waiting])]), ...stuckLibraryPages(state.pages, now, 5, u => lastmodOf.has(u)), ...stuckShowPages(state.pages, now, 10, u => lastmodOf.has(u)), ...staleCrawlPages(state.pages, now, 5, u => lastmodOf.has(u)), ...slashTwins(state.pages, now, u => lastmodOf.has(u))])];
     if (site && direct.length) {
       const res = await accessToken(sa, INDEXING_SCOPE).then(t => notifyGoogle(t, direct)).catch((e: any) => ({ ok: 0, error: String(e?.message || e).slice(0, 300) }));
       state.indexingApi = { at: new Date(now).toISOString(), sent: res.ok, ...(res.error ? { error: res.error } : {}) };
@@ -299,7 +331,10 @@ async function main() {
     const p = state.pages[u];
     state.pages[u] = { ...(p || { firstSeen: new Date(now).toISOString() }), lastmod: lastmodOf.get(u) || "", pinged: new Date(now).toISOString() };
   }
-  for (const u of directSent) if (state.pages[u]) state.pages[u].directAt = new Date(now).toISOString();
+  for (const u of directSent) {
+    if (state.pages[u]) state.pages[u].directAt = new Date(now).toISOString();
+    else if (state.pages[u + "/"]) state.pages[u + "/"].twinAt = new Date(now).toISOString();
+  }
 
   // 2. ask Google about pages it may not have yet
   if (site && readToken) {
