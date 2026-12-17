@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/aew-trillertv-reach-agreement-52-million-judgment-unpaid-revenue-lawsuit": {
+  "reason": "المراجعة رفضته: فعل مثنى («يتوصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T21:58:48.411Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T21:58:48.411Z",
+  "checks": "6159651d1f"
+ },
+ "https://www.ringsidenews.com/shaquille-oneal-teases-ring-appearance-aew-revolution-2027": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T21:57:46.899Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T21:57:46.899Z",
+  "checks": "6159651d1f"
+ },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -62,14 +78,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-17T21:57:40.047Z"
- },
- "https://www.ringsidenews.com/shaquille-oneal-teases-ring-appearance-aew-revolution-2027": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T21:50:52.362Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T21:50:52.362Z",
-  "checks": "6159651d1f"
  },
  "https://www.fightful.com/wrestling/nyla-rose-thanks-hangman-page-for-tribute-move-in-oklahoma": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2272,10 +2280,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-12T17:59:16.165Z"
- },
- "https://www.ringsidenews.com/jordynne-grace-earns-ifbb-pro-card-npc-national-bodybuilding-championships": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T17:47:26.417Z"
  }
 }
