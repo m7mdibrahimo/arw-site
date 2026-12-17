@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-drops-exclusive-john-cena-varsity-jacket-behind-club-wwe-membership": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T15:46:31.075Z"
+ },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -45,20 +50,20 @@
   "lastTry": "2026-12-17T15:41:30.106Z",
   "checks": "cb70406ab4"
  },
+ "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
+  "reason": "المراجعة رفضته: في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
+  "retry": true,
+  "at": "2026-12-17T15:40:30.464Z",
+  "tries": 6,
+  "lastTry": "2026-12-17T15:40:30.464Z",
+  "checks": "cb70406ab4"
+ },
  "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-17T15:15:27.332Z",
   "tries": 4,
   "lastTry": "2026-12-17T15:15:27.332Z",
-  "checks": "22294e2c90"
- },
- "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
-  "reason": "المراجعة رفضته: في التقرير 2 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
-  "retry": true,
-  "at": "2026-12-17T15:09:24.292Z",
-  "tries": 5,
-  "lastTry": "2026-12-17T15:09:24.292Z",
   "checks": "22294e2c90"
  },
  "https://www.fightful.com/wrestling/tony-khan-credits-renee-paquette-and-mike-mansury-for-pitching-him-on-ringside-reporting": {
@@ -2233,10 +2238,5 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T11:27:40.001Z"
- },
- "https://www.ringsidenews.com/wwe-wrestlepalooza-2026-ticket-sales-fall-short-last-years-crown-jewel-perth": {
-  "reason": "المراجعة رفضته: المصدر بيقول إن اللقب اتنقل (recaptured / captured / new champions) والخبر كتبه «يدافع سامي زين عن بطولة WWE بلا منازع أمام كيفن أوينز، بينما يلتقي فين بالور مع غونتر، ويتحالف سي ام ب» كأن الأبطال احتفظوا بيه — اكتب مين انتزع اللقب من مين",
-  "retry": true,
-  "at": "2026-12-12T11:09:09.634Z"
  }
 }
