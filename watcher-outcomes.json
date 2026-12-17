@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/elayna-black-blocks-fan-he-complains-about-copyright-takedowns-tna-content": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T12:44:34.969Z"
+ },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2221,10 +2226,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T07:58:26.278Z"
- },
- "https://www.fightful.com/wrestling/mason-rook-people-say-that-im-not-supposed-to-be-in-wwe-im-here-get-used-to-it": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T07:52:36.988Z"
  }
 }
