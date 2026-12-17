@@ -1,4 +1,12 @@
 {
+ "https://www.fightful.com/wrestling/wwe-looking-to-spotlight-aaas-la-parka-in-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T18:52:39.694Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T18:39:32.299Z",
+  "checks": "f149566c3f"
+ },
  "https://www.ringsidenews.com/rock-reveals-how-ari-emanuel-helped-build-his-hollywood-empire": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
@@ -10,17 +18,17 @@
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T18:45:45.643Z"
+  "at": "2026-12-17T18:51:28.499Z"
  },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T18:45:45.268Z"
+  "at": "2026-12-17T18:51:28.061Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T18:45:44.977Z",
+  "at": "2026-12-17T18:51:27.722Z",
   "tries": 5,
   "lastTry": "2026-12-17T16:07:45.851Z",
   "checks": "cb70406ab4"
@@ -28,17 +36,17 @@
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T18:45:44.820Z"
+  "at": "2026-12-17T18:51:27.535Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T18:45:44.487Z"
+  "at": "2026-12-17T18:51:27.150Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T18:45:44.420Z",
+  "at": "2026-12-17T18:51:27.072Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -46,20 +54,12 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T18:45:44.351Z"
+  "at": "2026-12-17T18:51:26.990Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T18:45:44.059Z"
- },
- "https://www.fightful.com/wrestling/wwe-looking-to-spotlight-aaas-la-parka-in-2027": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي",
-  "retry": false,
-  "at": "2026-12-17T18:39:32.299Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T18:39:32.299Z",
-  "checks": "f149566c3f"
+  "at": "2026-12-17T18:51:26.643Z"
  },
  "https://www.fightful.com/wrestling/alex-shelley-explains-why-every-young-bucks-vs-motor-city-machine-guns-match-is-special": {
   "reason": "المراجعة رفضته: فعل أو اسم مثنى (يتحديان/كمالكين/كشريكين…) ممنوع — اكتب «ضد» أو «يواجه» أو اذكر الاسمين بفعل جمع، فعل مثنى («يتحديان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، العنوان فيه «موتور سيتي ماشين جانز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
