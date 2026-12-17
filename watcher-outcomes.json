@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur": {
+  "reason": "المراجعة رفضته: فعل مثنى («يتعرضان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T22:06:07.066Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T22:06:07.066Z",
+  "checks": "6159651d1f"
+ },
+ "https://www.ringsidenews.com/aew-trillertv-reach-agreement-52-million-judgment-unpaid-revenue-lawsuit": {
+  "reason": "المراجعة رفضته: فعل مثنى («يتوصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T22:05:04.007Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T22:05:04.007Z",
+  "checks": "6159651d1f"
+ },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -75,14 +91,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-17T22:01:44.289Z"
- },
- "https://www.ringsidenews.com/aew-trillertv-reach-agreement-52-million-judgment-unpaid-revenue-lawsuit": {
-  "reason": "المراجعة رفضته: فعل مثنى («يتوصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T21:58:48.411Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T21:58:48.411Z",
-  "checks": "6159651d1f"
  },
  "https://www.ringsidenews.com/shaquille-oneal-teases-ring-appearance-aew-revolution-2027": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2275,10 +2283,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-12T18:21:23.011Z"
- },
- "https://www.ringsidenews.com/shane-mcmahon-resurfaces-surprise-airport-sighting-young-fan": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T18:18:18.184Z"
  }
 }
