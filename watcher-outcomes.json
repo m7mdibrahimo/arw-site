@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2348920/aew-dynamite-collision-december-16-2026-3-things-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Orange Cassidy (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Hangman Page (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Jon Moxley (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-17T07:40:13.789Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T07:40:13.789Z",
+  "checks": "ce6f97e4b4"
+ },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2212,10 +2220,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T03:32:28.858Z"
- },
- "https://www.wrestlinginc.com/2343896/wwe-smackdown-december-11-2026-results": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-12T03:32:13.293Z"
  }
 }
