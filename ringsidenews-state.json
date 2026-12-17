@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802273823,
-    802273836,
     802273860,
     802273861,
     802273880,
@@ -999,34 +997,11 @@
     802284013,
     802284025,
     802284032,
-    802284050
+    802284050,
+    802284019,
+    802283820
   ],
-  "lastChecked": "2026-12-17T01:50:42.973Z",
+  "lastChecked": "2026-12-17T02:10:57.808Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "AEW Dynamite/Collision Results, Highlights and Key Moments for December 16, 2026",
-      "link": "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-16-2026/",
-      "guid": "https://www.ringsidenews.com/?p=2283820",
-      "pubDate": "Thu, 17 Dec 2026 00:31:00 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aew-dynamite-preview-for-december-16-2026-confirmed-matches-start-time-and-how-to-watch-46.jpg?x17468",
-      "categories": [
-        "AEW Collision Results",
-        "AEW Dynamite Results",
-        "AEW News",
-        "AEW Results",
-        "AEW Featured"
-      ]
-    },
-    {
-      "title": "Title Match Added to December 18 SmackDown",
-      "link": "https://www.ringsidenews.com/title-match-added-december-18-smackdown/",
-      "guid": "https://www.ringsidenews.com/?p=2284019",
-      "pubDate": "Thu, 17 Dec 2026 00:20:27 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/06/match-revealed-for-june-12-wwe-smackdown-in-providence-46.jpg?x17468",
-      "categories": [
-        "WWE News"
-      ]
-    }
-  ]
+  "waiting": []
 }
