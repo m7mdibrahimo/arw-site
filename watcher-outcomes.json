@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/paige-explains-what-led-downfall-total-divas": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T12:57:34.101Z"
+ },
  "https://www.fightful.com/wrestling/the-righteous-re-sign-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2221,10 +2226,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T07:58:27.070Z"
- },
- "https://www.fightful.com/wrestling/liv-morgan-says-john-cena-personally-inviting-her-to-be-part-of-john-cena-classic-is-a-very-full-circle-moment-for-her": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T07:58:26.278Z"
  }
 }
