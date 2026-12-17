@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/former-wwe-star-eugene-breathing-mostly-his-own-weeks-hospital": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T02:57:53.564Z"
+ },
  "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2203,10 +2208,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T02:43:55.176Z"
- },
- "https://www.wrestlinginc.com/2344224/seth-rollins-help-rival-wwe-wrestlepalooza-tag-match-cm-punk-946": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T02:33:43.043Z"
  }
 }
