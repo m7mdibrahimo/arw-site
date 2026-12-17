@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { applyCorrections, checkArticle, showOnWrongWeekday } from "../scripts/news-qa.ts";
-import { clearlyDifferentStories, extraWinners, countDistinctResults, tapingResultsRule } from "../scripts/fightful-watcher.ts";
+import { clearlyDifferentStories, extraWinners, countDistinctResults, tapingResultsRule, tapingTitleDates } from "../scripts/fightful-watcher.ts";
 
 test("duals that refused the Raw start-time story are reworded (#1748)", () => {
   for (const [bad, good] of [
@@ -49,4 +49,14 @@ test("the writer is told a taped show's matches are over (#1748)", () => {
   assert.match(tapingResultsRule("WWE NXT Spoilers For 12/22 And 12/29 (Taped On 12/16)"), /🏆/);
   assert.match(tapingResultsRule("WWE NXT Spoiler Results for December 29, 2026"), /مسجل/);
   assert.equal(tapingResultsRule("WWE NXT Results (12/15)"), "");
+});
+
+test("a taping's headline carries the days it airs, not the day we published (#1748)", () => {
+  const src = "WWE NXT Spoilers For 12/22 And 12/29 (Taped On 12/16)";
+  assert.equal(tapingTitleDates("نتائج تسجيلات عرض WWE NXT (17 ديسمبر 2026): تفاصيل عروض 22 و29 ديسمبر", src), "نتائج تسجيلات عرض WWE NXT (22 و29 ديسمبر 2026)");
+  assert.equal(tapingTitleDates("نتائج تسجيلات عرض WWE NXT (17 ديسمبر 2026): غرايسون والر ضد ميسون روك", src), "نتائج تسجيلات عرض WWE NXT (22 و29 ديسمبر 2026): غرايسون والر ضد ميسون روك");
+  assert.equal(tapingTitleDates("نتائج عرض WWE NXT (22 ديسمبر 2026)", src), "نتائج عرض WWE NXT (22 ديسمبر 2026)");
+  assert.equal(tapingTitleDates("نتائج عرض WWE NXT (15 ديسمبر 2026)", "WWE NXT Results (12/15)"), "نتائج عرض WWE NXT (15 ديسمبر 2026)");
+  const body = "سجل اتحاد WWE حلقات عرض WWE NXT المقررة في 22 و29 ديسمبر.";
+  assert.ok(!checkArticle("نتائج تسجيلات عرض WWE NXT (22 و29 ديسمبر 2026)", body).some(i => i.code === "title_date_not_in_body"));
 });

@@ -3174,6 +3174,22 @@ export function tapingResultsRule(sourceTitle: string): string {
   return `\n\nتنبيه حاسم (عرض مسجل): العرض ده اتسجل خلاص ونزالاته انتهت، حتى لو تاريخ إذاعته لسه ما جاش. اكتب كل النزالات بصيغة الماضي، وتحت كل نزال له «def.» أو «defeated» في المصدر سطر «🏆 **الفائز:**» باسم الفائز. ممنوع «سيواجه» أو «مواجهة مرتقبة» لنزال له نتيجة في المصدر. ولو المصدر فيه أكثر من حلقة، اكتب قبل نزالات كل حلقة جملة بتاريخ إذاعتها.`;
 }
 
+/** «نتائج تسجيلات عرض WWE NXT (17 ديسمبر 2026): تفاصيل عروض 22 و29 ديسمبر»: the headline took the day we published, a date the
+ *  story never mentions, and was refused (INCIDENTS #1748). A taping's headline carries the days the source says it airs. */
+export function tapingTitleDates(title: string, sourceTitle: string): string {
+  if (!isTapingSpoiler(sourceTitle)) return title;
+  const m = String(title || "").match(/^(نتائج\s[^(:]*?)\s*\((\d{1,2})\s+([\u0600-\u06FF]+)\s+(20\d\d)\)(.*)$/);
+  if (!m) return title;
+  const aired = String(sourceTitle || "").replace(/\(?\btaped\b.*$/i, "");
+  const dates = [...aired.matchAll(/(?<![\d\/])(\d{1,2})\/(\d{1,2})(?!\d)/g)].map((d) => ({ m: +d[1], d: +d[2] })).filter((d) => d.m >= 1 && d.m <= 12 && d.d >= 1 && d.d <= 31);
+  if (!dates.length || dates.some((d) => d.d === +m[2] && AR_MONTH_NAMES[d.m - 1] === m[3])) return title;
+  const oneMonth = dates.every((d) => d.m === dates[0].m);
+  const when = oneMonth ? `${dates.map((d) => d.d).join(" و")} ${AR_MONTH_NAMES[dates[0].m - 1]} ${m[4]}` : dates.map((d) => `${d.d} ${AR_MONTH_NAMES[d.m - 1]}`).join(" و");
+  // a second half that only repeats the same days goes
+  const tail = dates.every((d) => new RegExp(`(?<!\\d)${d.d}(?!\\d)`).test(m[5])) ? "" : m[5];
+  return `${m[1]} (${when})${tail}`;
+}
+
 /** Weekly shows whose latest airing started within the last `hours` (and has started). */
 export function weeklyShowsAiredWithin(hours = 27, now = Date.now()): string[] {
   const out: string[] = [];
@@ -5106,7 +5122,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // Editorial pass (see scripts/editorial.ts): deterministic fixes + editorial/corrections.json,
   // a Gemini same-story check against recent articles, then a Gemini copy editor.
   let draft: ArticleDraft = {
-    title: applyCorrections(autoFix(applyCorrections(rewritten.title))),
+    title: tapingTitleDates(applyCorrections(autoFix(applyCorrections(rewritten.title))), decodeHtmlEntities(rawTitle)),
     body: endProseParagraphs(applyCorrections(autoFix(applyCorrections(finalBody)))),
     tags: splitGluedTags(rewritten.tags).map(t => applyCorrections(autoFix(applyCorrections(t)))).filter(t => !isJunkTag(t)),
   };
