@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/aew-dynamite-and-collision-16-12-2026/",
+    "title": "عرض داينامايت 16.12.2026 مترجم",
+    "subtitle": "AEW Dynamite and Collision 16.12.2026",
+    "image": "/content/images/qdb7o1rp90xkqsji.jpg?w=800",
+    "federation": "AEW",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-nxt-15-12-2026/",
     "title": "عرض ان اكس تي 15.12.2026 مترجم",
     "subtitle": "WWE NXT 15.12.2026",
@@ -77,17 +88,6 @@
     "description": "عرض ريسلبالوزا (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
   },
   {
-    "url": "/shows/aew-collision-12-12-2026/",
-    "title": "عرض كوليجن 12.12.2026 مترجم",
-    "subtitle": "AEW Collision 12.12.2026",
-    "image": "/content/images/bc0r18ovfg8mbj0j.jpg?w=800",
-    "federation": "AEW",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض كوليجن مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
     "url": "/shows/wwe-nxt-tlc-tables-ladders-chairs-2026/",
     "title": "عرض ان اكس تي تي ال سي 12.12.2026 مترجم",
     "subtitle": "WWE NXT TLC: Tables, Ladders & Chairs (2026)",
@@ -152,16 +152,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض ار او اتش اون اونر كلوب مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/aew-dynamite-winter-is-coming-09-12-2026/",
-    "title": "عرض داينامايت 09.12.2026 مترجم",
-    "subtitle": "AEW Dynamite Winter Is Coming 09.12.2026",
-    "image": "/content/images/vzype8giqxyfxisn.jpg?w=800",
-    "federation": "AEW",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
