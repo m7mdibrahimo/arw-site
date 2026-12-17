@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802274093,
-    802274119,
     802274125,
     802274108,
     802274137,
@@ -999,22 +997,13 @@
     802284440,
     802284456,
     802284467,
-    802284468
+    802284468,
+    802284455,
+    802284478
   ],
-  "lastChecked": "2026-12-17T18:28:51.504Z",
+  "lastChecked": "2026-12-17T18:41:00.793Z",
   "feedFailures": 0,
   "waiting": [
-    {
-      "title": "WWE Considering Making John Cena Classic an Annual Event at Walt Disney World",
-      "link": "https://www.ringsidenews.com/wwe-considering-making-john-cena-classic-annual-event-walt-disney-world/",
-      "guid": "https://www.ringsidenews.com/?p=2284455",
-      "pubDate": "Thu, 17 Dec 2026 18:01:09 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-adds-pre-show-and-championship-ceremony-post-show-to-john-cena-classic-57.jpg?x62082",
-      "categories": [
-        "WWE News",
-        "John Cena"
-      ]
-    },
     {
       "title": "WWE RAW Expected to Move to Earlier Start Time for Final Two Episodes of 2026",
       "link": "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026/",
