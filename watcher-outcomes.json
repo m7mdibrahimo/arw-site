@@ -2,30 +2,30 @@
  "https://www.fightful.com/wrestling/mystery-wrestling-announces-second-show-in-los-angeles-during-aew-revolution-week": {
   "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
   "retry": false,
-  "at": "2026-12-17T00:04:30.079Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T00:04:30.079Z",
+  "at": "2026-12-17T00:07:28.832Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T00:07:28.832Z",
   "checks": "1f7fce2b8d"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:03:21.196Z"
+  "at": "2026-12-17T00:07:18.940Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:03:20.958Z"
+  "at": "2026-12-17T00:07:18.715Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:03:20.181Z"
+  "at": "2026-12-17T00:07:17.977Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:03:19.972Z"
+  "at": "2026-12-17T00:07:17.775Z"
  },
  "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
