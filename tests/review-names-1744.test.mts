@@ -38,3 +38,9 @@ test("«الفريقين» that refused the review's next try is reworded (#1744
     assert.deepEqual(checkArticle("عنوان", out).filter(i => i.code.startsWith("dual_")), []);
   }
 });
+
+test("literal wording of the published review is corrected (#1744)", () => {
+  assert.equal(applyCorrections("لا يزال واردلو بلا خطة سينمائية واضحة"), "لا يزال واردلو بلا خطة واضحة");
+  assert.equal(applyCorrections("سوء حجز بطولة العالم للفرق"), "سوء التخطيط لبطولة العالم للفرق");
+  assert.equal(applyCorrections("الجولات الختامية لمجموعتي الذهب والزرقاء"), "الجولات الختامية للمجموعة الذهبية والمجموعة الزرقاء");
+});
