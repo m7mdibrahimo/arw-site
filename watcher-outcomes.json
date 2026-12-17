@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/rock-reveals-how-ari-emanuel-helped-build-his-hollywood-empire": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T18:54:28.031Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T18:52:19.541Z",
+  "checks": "b092cd0d3e"
+ },
  "https://www.fightful.com/wrestling/wwe-looking-to-spotlight-aaas-la-parka-in-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -6,14 +14,6 @@
   "tries": 1,
   "lastTry": "2026-12-17T18:39:32.299Z",
   "checks": "f149566c3f"
- },
- "https://www.ringsidenews.com/rock-reveals-how-ari-emanuel-helped-build-his-hollywood-empire": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-17T18:52:19.541Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T18:52:19.541Z",
-  "checks": "b092cd0d3e"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",

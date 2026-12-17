@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802274103,
-    802274147,
     802274113,
     802274153,
     802274155,
@@ -999,21 +997,11 @@
     802284478,
     802284483,
     802284482,
-    802284356
+    802284356,
+    802284481,
+    802284488
   ],
-  "lastChecked": "2026-12-17T18:52:19.543Z",
+  "lastChecked": "2026-12-17T18:55:42.427Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "The Rock Reveals How Ari Emanuel Helped Build His Hollywood Empire",
-      "link": "https://www.ringsidenews.com/rock-reveals-how-ari-emanuel-helped-build-his-hollywood-empire/",
-      "guid": "https://www.ringsidenews.com/?p=2284481",
-      "pubDate": "Thu, 17 Dec 2026 18:48:27 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/the-rock-reveals-how-ari-emanuel-helped-build-his-hollywood-empire-37.jpg?x62082",
-      "categories": [
-        "WWE News",
-        "The Rock"
-      ]
-    }
-  ]
+  "waiting": []
 }
