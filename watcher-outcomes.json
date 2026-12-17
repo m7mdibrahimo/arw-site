@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T21:43:05.809Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T21:43:05.809Z",
+  "checks": "6159651d1f"
+ },
  "https://www.fightful.com/wrestling/aew-and-trillertv-agree-to-5-2m-judgment": {
   "reason": "المراجعة رفضته: فعل مثنى («يتفقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -2266,10 +2274,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T16:30:53.243Z"
- },
- "https://www.ringsidenews.com/swerve-strickland-reacts-fan-asking-him-kiss-hangman-page-cm-punk-seth-rollins-wrestlepalooza-moment": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T16:16:13.981Z"
  }
 }
