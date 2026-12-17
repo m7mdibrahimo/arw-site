@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-17T01:28:20.115Z"
+ },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -41,11 +46,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-17T01:20:45.664Z"
- },
- "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-17T01:09:19.681Z"
  },
  "https://www.ringsidenews.com/title-match-added-december-18-smackdown": {
   "reason": "المراجعة رفضته: فعل مثنى («ستدافعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
