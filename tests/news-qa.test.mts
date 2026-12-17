@@ -783,3 +783,12 @@ test("«ارتفع عدد مشاهدي وتقييمات العرض» while the r
   assert.ok(!checkArticle("ارتفاع عدد مشاهدي NXT", good).some((i) => i.code === "viewership_direction_mixed"));
   assert.ok(!checkArticle("عنوان", "ارتفع عدد مشاهدي وتقييمات العرض، مرتفعا عن الأسبوع الماضي.").some((i) => i.code === "viewership_direction_mixed"));
 });
+
+test("«🏆 الفائز: لم يحدد (بسبب الإصابة)» written by the copy editor is a result line (INCIDENTS #1734)", async () => {
+  const { noWinnerLines } = await import("../scripts/news-qa.ts");
+  const bad = "نزال.\n\n🏆 **الفائز:** لم يحدد (بسبب الإصابة)\n";
+  assert.ok(checkArticle("نتائج عرض WWE EVOLVE", bad + "x".repeat(300)).some((i) => i.code === "draw_as_winner"));
+  assert.match(noWinnerLines(bad), /🤝 \*\*النتيجة:\*\* لم تحدد النتيجة \(بسبب الإصابة\)/);
+  const { readFileSync } = await import("node:fs");
+  assert.match(readFileSync("scripts/fightful-watcher.ts", "utf-8"), /body: noWinnerLines\(draft\.body\) \};\n  const blocking = checkArticle/);
+});

@@ -5224,6 +5224,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   draft.title = alignTitleDateToSource(draft.title, `${postUrl} ${rawTitle}`, draft.body);
   if (!options.manual) draft.title = datedColumnTitle(draft.title, decodeHtmlEntities(rawTitle), postUrl);
   const sourceDay = sourceShowMonthDay(`${postUrl} ${rawTitle}`);
+  // again after the copy editor: it wrote «🏆 الفائز: لم يحدد (بسبب الإصابة)» once the first pass was over (INCIDENTS #1734)
+  draft = { ...draft, body: noWinnerLines(draft.body) };
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })
     .filter(i => BLOCKING_QA_CODES.includes(i.code))
     // a date the source itself gives is not a made-up one, even when the body doesn't repeat it
