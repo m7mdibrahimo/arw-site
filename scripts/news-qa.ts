@@ -313,9 +313,14 @@ export function fixMidCardMainEvent(text: string): string {
  * «7 PM ET» written «السابعة مساء بالتوقيت المحلي» (John Cena Classic countdown, 2026-12-14, and two AEW watch guides, INCIDENTS #1658):
  * the source gives US Eastern time and never the venue's local time. When the source says ET/EST/EDT/Eastern and not
  * «local time», «بالتوقيت المحلي» becomes «بتوقيت شرق أمريكا» (PT/Pacific → «بتوقيت غرب أمريكا»).
+ * An hour given «بتوقيت أمريكا» / «بتوقيت الولايات المتحدة» names no zone («6:30 PM ET», INCIDENTS #1736): same zones.
  */
 export function fixEasternTimeAsLocal(text: string, sourceText: string): string {
   const src = String(sourceText || "");
+  const isEast = /\b(?:ET|EST|EDT)\b|Eastern/.test(src), isWest = /\b(?:PT|PST|PDT)\b|Pacific\s+time/i.test(src);
+  if (text && isEast !== isWest)
+    text = text.replace(/(الساعة\s+[^\s.،]+(?:\s+والنصف)?\s+(?:مساء|صباحا|ظهرا|عصرا)\s+)بتوقيت\s+(?:أمريكا|الولايات\s+المتحدة)(?![ء-ي])/g,
+      (_m, hour) => hour + (isEast ? "بتوقيت شرق أمريكا" : "بتوقيت غرب أمريكا"));
   if (!text || !/(?:ب|حسب\s+)?التوقيت\s+المحلي/.test(text) || /local\s+time/i.test(src)) return text;
   const east = /\b(?:ET|EST|EDT)\b|Eastern/.test(src), west = /\b(?:PT|PST|PDT)\b|Pacific\s+time/i.test(src);
   if (east === west) return text;
