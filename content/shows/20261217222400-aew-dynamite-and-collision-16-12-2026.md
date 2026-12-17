@@ -55,6 +55,7 @@ downloads_medium: |-
   https://vidtube.one/khf0tlqjjocr.html
   https://pixeldrain.com/u/cocutZmo
   https://vidmoly.me/v/xdbo3h7sffnr
+  https://koramaup.com/newH
   https://1cloudfile.com/4eNzx
 downloads_high: |-
   https://1fichier.com/?d6c0sb7s46vv24ruot9t
@@ -66,7 +67,9 @@ downloads_high: |-
   https://vidtube.one/fu4d4wh040su.html
   https://pixeldrain.com/u/2wuR3eu7
   https://vidmoly.me/v/trwm1emachkf
+  https://koramaup.com/j2nD
   https://1cloudfile.com/3yQ74
 layout: post-layout.njk
 created_at: 2026-12-17T20:24:02.594Z
+edited_at: 2026-12-17T20:28:24.351Z
 ---
