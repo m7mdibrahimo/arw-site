@@ -22,12 +22,24 @@ interface ServiceAccount { client_email: string; private_key: string }
 
 const b64url = (b: Buffer | string) => Buffer.from(b).toString("base64").replace(/=+$/, "").replace(/\+/g, "-").replace(/\//g, "_");
 
+/** fetch that outlives a dropped connection: one «fetch failed» ended the whole notice run (INCIDENTS #1756). Only a request
+ *  that got no answer is tried again; any answer, an error too, is returned as it is. Each try has its own time limit. */
+export async function steadyFetch(url: string, init: RequestInit = {}, ms = 60000, waits = [3000, 10000, 30000]): Promise<Response> {
+  for (let i = 0; ; i++) {
+    try { return await fetch(url, { ...init, signal: AbortSignal.timeout(ms) }); }
+    catch (e: any) {
+      if (i >= waits.length) throw new Error(`${e?.message || e} (${url.split("?")[0]})`);
+      await new Promise(r => setTimeout(r, waits[i]));
+    }
+  }
+}
+
 export async function accessToken(sa: ServiceAccount, scope = SCOPE): Promise<string> {
   const now = Math.floor(Date.now() / 1000);
   const header = b64url(JSON.stringify({ alg: "RS256", typ: "JWT" }));
   const claims = b64url(JSON.stringify({ iss: sa.client_email, scope, aud: "https://oauth2.googleapis.com/token", iat: now, exp: now + 3600 }));
   const sig = b64url(crypto.createSign("RSA-SHA256").update(`${header}.${claims}`).sign(sa.private_key));
-  const res = await fetch("https://oauth2.googleapis.com/token", {
+  const res = await steadyFetch("https://oauth2.googleapis.com/token", {
     method: "POST",
     headers: { "Content-Type": "application/x-www-form-urlencoded" },
     body: new URLSearchParams({ grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer", assertion: `${header}.${claims}.${sig}` }),
@@ -38,11 +50,10 @@ export async function accessToken(sa: ServiceAccount, scope = SCOPE): Promise<st
 }
 
 export async function api(token: string, url: string, body?: unknown, method?: string): Promise<any> {
-  const res = await fetch(url, {
+  const res = await steadyFetch(url, {
     method: method || (body ? "POST" : "GET"),
     headers: { Authorization: `Bearer ${token}`, ...(body ? { "Content-Type": "application/json" } : {}) },
     body: body ? JSON.stringify(body) : undefined,
-    signal: AbortSignal.timeout(60000),
   });
   const data: any = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(`${res.status} ${url.split("?")[0]}: ${JSON.stringify(data.error?.message || data).slice(0, 300)}`);

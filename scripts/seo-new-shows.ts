@@ -16,7 +16,7 @@
 import fs from "fs";
 import path from "path";
 import { execFileSync } from "child_process";
-import { accessToken, api } from "./search-console-report";
+import { accessToken, api, steadyFetch } from "./search-console-report";
 
 const ORIGIN = "https://arab-wrestling.com";
 const HOST = "arab-wrestling.com";
@@ -289,7 +289,7 @@ async function main() {
   try { state = JSON.parse(fs.readFileSync(STATE, "utf-8")); } catch {}
   state.pages = state.pages || {};
 
-  const xml = await (await fetch(`${ORIGIN}/sitemap.xml`, { signal: AbortSignal.timeout(60000) })).text();
+  const xml = await (await steadyFetch(`${ORIGIN}/sitemap.xml`)).text();
   const entries = parseSitemap(xml);
   if (!entries.length) throw new Error("the live sitemap has no URLs");
   const lastmodOf = new Map(entries.map(e => [e.loc, e.lastmod]));
