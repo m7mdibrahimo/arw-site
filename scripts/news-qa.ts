@@ -274,7 +274,11 @@ export function fixPlainDuals(text: string): string {
     .replace(/(?<![\u0621-\u064A])([وفبل])?بطولتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}بطولة ${a} وبطولة ${b}`)
     // «إلى المصارعتين لاهيدرا وفلامر» → «إلى لاهيدرا وفلامر»، and things that «تعكسان» take the singular «تعكس» (INCIDENTS #1708)
     .replace(new RegExp(`(?<![${AR}])([وفبك]?ال|[وف]?لل)(?:مصارعتين|مصارعتان|نجمتين|نجمتان)\\s+(?=(?!ال)[${AR}]+(?:\\s+(?!و)[${AR}]+){0,2}\\s+و(?!ال)[${AR}]{2})`, "g"), (_m, pre: string) => pre.endsWith("لل") ? pre.slice(0, -1) : pre.slice(0, -2))
-    .replace(new RegExp(`(?<![${AR}])([وف]?س?ت)(عكس|تضمن|شمل|مثل|تناول)ان(?![${AR}])`, "g"), "$1$2")
+    .replace(new RegExp(`(?<![${AR}])([وف]?س?ت)(عكس|تضمن|شمل|مثل|تناول|منح|وفر|شكل|تيح)ان(?![${AR}])`, "g"), "$1$2")
+    // «كان الطرفان دائما يتبادلان الاحترام», «بتسجيل حلقتين مزدوجتين في تلك الليلتين»: refused the Shelley and Raw stories (INCIDENTS #1753)
+    .replace(new RegExp(`(?<![${AR}])([وف]?)كان\\s+(?:الطرفان|الفريقان)(\\s+دائما)?\\s+يتبادل(?:ان|ون)\\s+الاحترام(?![${AR}])`, "g"), (_m, pre: string, always = "") => `${pre}كان الاحترام متبادلا${always} بين الفرق`)
+    .replace(new RegExp(`(?<![${AR}])([وفبل]?)تسجيل\\s+(?:حلقتين|عرضين)\\s+مزدوجتين(?![${AR}])|(?<![${AR}])([وفبل]?)تسجيل\\s+عرضين\\s+مزدوجين(?![${AR}])`, "g"), (_m, a = "", b = "") => `${a || b}تسجيل عروض مزدوجة`)
+    .replace(new RegExp(`(?<![${AR}])([وف]?في)\\s+(?:تلك|هاتين)\\s+الليلتين${noDualAfter}`, "g"), "$1 كل ليلة")
     // «"كلتاهما"»: the copy editor broke it into «كتاهما» and it went live as «"كتاهم"» (INCIDENTS #1710)
     .replace(new RegExp(`(?<![${AR}])([وف]?)(?:كتاهما?|كلتاهم)(?![${AR}])`, "g"), "$1كلتاهما")
     .replace(/(["«“])كلتاهما(?=[.!]?["»”])/g, "$1كل منهن")
@@ -310,6 +314,32 @@ export function fixTrioLabelOfFour(text: string): string {
     const four = [...block.slice(head[0].length).matchAll(/\(([^()\n]+)\)/g)].some(m => glossaryNamesIn(m[1]) === 4);
     return four ? block.replace(/فرق سداسي/g, "فرق ثماني") : block;
   }).join("");
+}
+
+/**
+ * «Ringleader: فينس مكمان and the Dark World of Wrestling»: a name inside an English work's title came out in Arabic, and the
+ * documentary's story was refused (INCIDENTS #1753). The source has the whole title, so the piece between its two halves comes back.
+ */
+export function restoreEnglishTitle(text: string, source: string): string {
+  if (!text || !source) return text;
+  const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return text.replace(/([A-Z][\w’']*(?: [\w’']+){0,4}: )([ء-ي]+(?: [ء-ي]+){0,3})( (?:and|of|in|the|to|vs)(?: [\w’']+){1,8})/g, (whole, left: string, _ar: string, right: string) => {
+    const m = new RegExp(`${esc(left)}([A-Z][^.:\\n]{1,40}?)${esc(right)}`).exec(source);
+    return m ? `${left}${m[1]}${right}` : whole;
+  });
+}
+/** Vaquer's «ex» written «خصمها السابق», her opponent (INCIDENTS #1753): the source says ex/former boyfriend and never a rival. */
+export function fixExAsOpponent(text: string, source: string): string {
+  if (!text || !/\bher ex\b|\bex-?boyfriend\b|\bformer boyfriend\b/i.test(source || "") || /\b(?:opponents?|rivals?)\b/i.test(source)) return text;
+  return text.replace(/(?<![ء-ي])([وفبل]?)خصمها السابق(?![ء-ي])/g, "$1صديقها السابق");
+}
+/**
+ * «both … Royal Rumble matches from 30 participants to 40» written «نزالي عرض Royal Rumble … ليصل عدد المشاركين إلى 40 مصارعا
+ * ومصارعة»: 40 for the two matches together, when it is 40 in each (INCIDENTS #1753).
+ */
+export function fixCountInEachMatch(text: string, source: string): string {
+  if (!text || !/\bboth\b[^.\n]{0,60}\bmatches\b/i.test(source || "")) return text;
+  return text.replace(/(?<![\d.])(\d+) مصارعا ومصارعة(?![ء-ي])/g, (whole, n: string) => new RegExp(`\\bmatches\\b[^.\\n]{0,80}\\bto ${n}\\b`, "i").test(source) ? `${n} في كل نزال` : whole);
 }
 
 /** Applies every wrong→right rule from editorial/corrections.json. Idempotent. */
@@ -1674,6 +1704,7 @@ export function wrongTeamMembers(text: string): string | null {
 // English spellings that map to each (a story may keep «The Undertaker» in English inside the text).
 let TITLE_NAMES: Map<string, string[]> | null = null;
 const AR_WORD = /[\u0621-\u064A]+/g;
+const TEAM_AS_MEMBERS: Record<string, string[]> = { "موتور سيتي ماشين جانز": ["شيلي", "سابين"] };
 const SHORT_NAME_PARTS = new Set(["ذا", "دي", "فان", "دا", "لا", "إل", "ال"]);
 /** Glossary names written in the headline that the text never mentions (no part of the name, no English spelling). */
 export function titleNamesMissingFromBody(title: string, body: string): string[] {
@@ -1710,7 +1741,9 @@ export function titleNamesMissingFromBody(title: string, body: string): string[]
       // a team written as a plural («ذا هارديز», «ذا أوسوز») is in the text as its members («جيف هاردي», «جي أوسو»)
       const inBody = parts.length ? parts.some((p) => bodyWords.has(p) || (p.length >= 5 && p.endsWith("ز") && bodyWords.has(p.slice(0, -1)))) : plain.includes(name);
       const english = (TITLE_NAMES!.get(name) || []).some((en) => en.length >= 3 && lower.includes(en.toLowerCase()));
-      if (!inBody && !english && !missing.includes(name)) missing.push(name);
+      // …and a team the text gives as its two members (Alex Shelley and Chris Sabin, INCIDENTS #1753)
+      const asMembers = TEAM_AS_MEMBERS[name]?.every((p) => bodyWords.has(p));
+      if (!inBody && !english && !asMembers && !missing.includes(name)) missing.push(name);
       break;
     }
   }
@@ -3821,6 +3854,9 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
     // A belt with a generic Arabic name: «بطولة الوزن الخفيف» for the source's «Global Cruiserweight Series» was read as the
     // AAA Cruiserweight Championship (Lince Dorado story, INCIDENTS #1705). Its own word in the source clears it.
     if (/\bChampionships?$/.test(en) && words.some(w => !/^(?:Championships?|World|Women|Team|Heavyweight)$/.test(w) && src.includes(w.toLowerCase()))) continue;
+    // «بطولة العالم» / «بطولة العالم للفرق» alone name no belt in particular: the glossary gives them to ACTION's title and to
+    // the WWE tag title, and the Swerve/Busta Rhymes story (AEW Trios Titles) was refused for both (INCIDENTS #1753).
+    if (/\bChampionships?$/.test(en) && /^بطولة العالم(?: للفرق| للسيدات| للوزن الثقيل)*$/.test(ar) && /\b(?:titles?|championships?|belts?|champions?)\b/.test(src)) continue;
     let hits = 0;
     for (let i = text.indexOf(ar); i !== -1 && hits < 2; i = text.indexOf(ar, i + ar.length)) {
       // «وكاتسويوري شيباتا»: a one-letter prefix (و/ب/ل/ف/ك) is part of the written word — the invented name in the

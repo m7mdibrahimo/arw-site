@@ -277,6 +277,10 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     // The owner's rule: Paige is «بايج» and Saraya is «سارايا», each exactly as the source says.
     if ((/بايج/.test(find) && !/بايج/.test(replace) && /سارايا/.test(replace)) || (/سارايا/.test(find) && !/سارايا/.test(replace) && /بايج/.test(replace))) continue;
     if (!editIsAnImprovement(find, replace)) continue;
+    // «آخر حلقة من العرض في عام 2026» → «آخر حلقة من عرض في عام 2026», «حلقة 29 ديسمبر من عرض WWE NXT» → «عرض 29 ديسمبر من
+    // عرض WWE NXT»: the word rule broke two right sentences of a live story (INCIDENTS #1753).
+    const brokenShow = /(?<![ء-ي])عرض\s+(?:\d{1,2}\s+)?[ء-ي]+\s+من\s+(?:ال)?عرض(?![ء-ي])|(?<![ء-ي])من\s+عرض\s+(?:في|خلال|يوم|عام)(?![ء-ي])/;
+    if ((brokenShow.test(replace) && !brokenShow.test(find)) || (/من العرض$/.test(find) && /من عرض$/.test(replace))) continue;
     // "يُذكر أن" (it is worth noting) is not "يتذكر" (remembers) — seen in testing.
     if (/(^|[^\u0621-\u064A])[وف]?يذكر/.test(find) && /يتذكر/.test(replace)) continue;
     if (e.field === "tags") {
