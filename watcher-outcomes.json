@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jim-cornette-admits-he-lied-police-attacking-wrestling-fan-tennis-racket": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T15:56:36.239Z"
+ },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2233,10 +2238,5 @@
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Bryan Alvarez (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
   "at": "2026-12-12T11:32:16.627Z"
- },
- "https://www.fightful.com/mma/ufc-335-oliveira-vs-lopes-weigh-in-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T11:27:40.001Z"
  }
 }
