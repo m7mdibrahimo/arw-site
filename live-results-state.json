@@ -16,15 +16,5 @@
     "generatedResults": 12,
     "generatedHash": "ddd30e9cefe33c18c68eb1f1342218243665f7a8",
     "generatedLength": 1152
-  },
-  "20261217010000-تغطية-حية-وتفاصيل-عرض-aew-dynamite-وaew-collision-الليلة.md": {
-    "lastSeenHash": "95c128d62253576aea79309d5b28db0c6b16d8be",
-    "lastChangeAt": 1797485060843,
-    "lastRegenAt": 1797483367554,
-    "rewrites": 2,
-    "generatedResults": 19,
-    "generatedHash": "095b2f8a894e8d1da78f500ea8f2dbb2ed644964",
-    "generatedLength": 29427,
-    "lastRefusedAt": 0
   }
 }
