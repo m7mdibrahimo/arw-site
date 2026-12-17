@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-not-thrilled-about-new-vince-mcmahon-documentary-bracing-backlash": {
+  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)",
+  "retry": false,
+  "at": "2026-12-17T18:20:03.794Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T18:20:03.794Z",
+  "checks": "f149566c3f"
+ },
  "https://www.fightful.com/wrestling/swerve-strickland-collaborating-with-busta-rhymes-on-limited-edition-t-shirt": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
   "retry": true,
@@ -2248,10 +2256,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T14:10:13.253Z"
- },
- "https://www.fightful.com/wrestling/buff-bagwell-says-hes-in-no-big-hurry-about-returning-to-the-ring-again": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-12T13:57:41.754Z"
  }
 }
