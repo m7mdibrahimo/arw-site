@@ -481,7 +481,8 @@
     "live-start:worlds-collide-16-12-2026": 1797469230165,
     "live-start:dynamite-16-12-2026": 1797469289868,
     "httpsarab-wrestlingcomnewsزيلا-فاتو-يحتاج-إلى-عدة-غرز-طبية-بعد-نزاله-ضد-كودي-رودز": 1797469598826,
-    "httpsarab-wrestlingcomnewsنتائج-عرض-dusk-pro-x-pandemonium-pro-see-you-in-vancouver-5-ديسمبر-2026-فوز-أميرا-في-الحدث-الرئيسي": 1797470738830
+    "httpsarab-wrestlingcomnewsنتائج-عرض-dusk-pro-x-pandemonium-pro-see-you-in-vancouver-5-ديسمبر-2026-فوز-أميرا-في-الحدث-الرئيسي": 1797470738830,
+    "httpsarab-wrestlingcomnewsستينج-وميك-فولي-وجامعة-أوكلاهوما-يكرمون-جيم-روس-في-عرض-aew-dynamite": 1797471028639
   },
   "facebook": {
     "live-start:dynamite-09-12-2026": 1796864443671,
@@ -964,7 +965,8 @@
     "live-start:worlds-collide-16-12-2026": 1797469240503,
     "live-start:dynamite-16-12-2026": 1797469299561,
     "httpsarab-wrestlingcomnewsزيلا-فاتو-يحتاج-إلى-عدة-غرز-طبية-بعد-نزاله-ضد-كودي-رودز": 1797469612150,
-    "httpsarab-wrestlingcomnewsنتائج-عرض-dusk-pro-x-pandemonium-pro-see-you-in-vancouver-5-ديسمبر-2026-فوز-أميرا-في-الحدث-الرئيسي": 1797470753468
+    "httpsarab-wrestlingcomnewsنتائج-عرض-dusk-pro-x-pandemonium-pro-see-you-in-vancouver-5-ديسمبر-2026-فوز-أميرا-في-الحدث-الرئيسي": 1797470753468,
+    "httpsarab-wrestlingcomnewsستينج-وميك-فولي-وجامعة-أوكلاهوما-يكرمون-جيم-روس-في-عرض-aew-dynamite": 1797471028639
   },
   "instagram": {
     "live-start:dynamite-09-12-2026": 1796864462467,
@@ -1326,7 +1328,8 @@
     "live-start:worlds-collide-16-12-2026": 1797469263683,
     "live-start:dynamite-16-12-2026": 1797469318905,
     "httpsarab-wrestlingcomnewsزيلا-فاتو-يحتاج-إلى-عدة-غرز-طبية-بعد-نزاله-ضد-كودي-رودز": 1797469964781,
-    "httpsarab-wrestlingcomnewsنتائج-عرض-dusk-pro-x-pandemonium-pro-see-you-in-vancouver-5-ديسمبر-2026-فوز-أميرا-في-الحدث-الرئيسي": 1797470803391
+    "httpsarab-wrestlingcomnewsنتائج-عرض-dusk-pro-x-pandemonium-pro-see-you-in-vancouver-5-ديسمبر-2026-فوز-أميرا-في-الحدث-الرئيسي": 1797470803391,
+    "httpsarab-wrestlingcomnewsستينج-وميك-فولي-وجامعة-أوكلاهوما-يكرمون-جيم-روس-في-عرض-aew-dynamite": 1797471028639
   },
   "x": {
     "live-start:dynamite-09-12-2026": 1796864482398,
@@ -1434,7 +1437,8 @@
     "https___arab-wrestling_com_news______-aew-_____-___-_____-________-____-2026-__-____-sports-illustrated_": 1797447137524,
     "httpsarab-wrestlingcomshowstna-xplosion-11-12-2026": 1797448905839,
     "live-start:worlds-collide-16-12-2026": 1797469283480,
-    "live-start:dynamite-16-12-2026": 1797469338190
+    "live-start:dynamite-16-12-2026": 1797469338190,
+    "httpsarab-wrestlingcomnewsستينج-وميك-فولي-وجامعة-أوكلاهوما-يكرمون-جيم-روس-في-عرض-aew-dynamite": 1797471028639
   },
   "cooldowns": {
     "facebook": 1789639159562,
@@ -2881,6 +2885,15 @@
       "note": "النص يكشف فوز زيلا فاتو باللقب في بطولة جون سينا الكلاسيكية، وهو حدث وقع منذ أقل من 6 ساعات.",
       "releasedAt": 1797469586833,
       "by": "تلقائي بعد ٦ ساعات من نهاية العرض"
+    },
+    "httpsarab-wrestlingcomnewsستينج-وميك-فولي-وجامعة-أوكلاهوما-يكرمون-جيم-روس-في-عرض-aew-dynamite": {
+      "at": 1797471028639,
+      "title": "ستينج وميك فولي وجامعة أوكلاهوما يكرمون جيم روس في عرض AEW Dynamite",
+      "url": "/news/ستينج-وميك-فولي-وجامعة-أوكلاهوما-يكرمون-جيم-روس-في-عرض-aew-dynamite/",
+      "image": "/content/images/8f2k4zo2u7gnwqqz.jpg",
+      "reason": "show",
+      "why": "ai",
+      "note": "الخبر يكشف تفاصيل فقرة تكريمية حدثت في عرض AEW Dynamite الذي أذيع في آخر 6 ساعات، مما يعتبر حرقاً لأحداث العرض."
     }
   },
   "byFile": {
