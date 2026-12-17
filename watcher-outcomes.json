@@ -7,33 +7,41 @@
   "lastTry": "2026-12-17T00:25:15.190Z",
   "checks": "45e6bf6cd7"
  },
+ "https://www.fightful.com/wrestling/the-hardys-to-headline-house-of-glorys-culture-clash-on-april-9th": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T00:23:24.419Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T00:23:24.419Z",
+  "checks": "1f7fce2b8d"
+ },
  "https://www.fightful.com/wrestling/wwe-womens-tag-team-title-bout-added-to-12-18-wwe-smackdown": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-17T00:19:09.041Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T00:19:09.041Z",
+  "at": "2026-12-17T00:22:43.941Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T00:22:43.941Z",
   "checks": "1f7fce2b8d"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:18:01.244Z"
+  "at": "2026-12-17T00:22:30.473Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:18:00.963Z"
+  "at": "2026-12-17T00:22:30.160Z"
  },
  "https://www.fightful.com/wrestling/iyo-sky-expected-to-be-out-of-action": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:18:00.042Z"
+  "at": "2026-12-17T00:22:29.128Z"
  },
  "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T00:17:59.789Z"
+  "at": "2026-12-17T00:22:28.848Z"
  },
  "https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5": {
   "reason": "المراجعة رفضته: العنوان مش جملة عربية (أقل من 3 كلمات عربية)، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال بقواعد اللوتشا ليبري، المواجهة السادسة: نزال على بطولة Dusk Pro للوزن الثقيل — اكتب الفائز زي المصدر وبالماضي",
@@ -2191,10 +2199,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-11T22:32:00.254Z"
- },
- "https://www.ringsidenews.com/wwe-wrestlepalooza-2026-preview-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-11T22:26:41.065Z"
  }
 }
