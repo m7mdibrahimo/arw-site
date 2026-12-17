@@ -1003,7 +1003,8 @@
     344436
   ],
   "lastChecked": "2026-12-17T05:28:32.772Z",
-  "apiCallsToday": 124,
+  "apiCallsToday": 125,
   "apiCallDate": "2026-12-17",
-  "feedFailures": 0
+  "feedFailures": 0,
+  "sourceFixes": {}
 }
