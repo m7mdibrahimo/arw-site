@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتعرضان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T22:50:48.536Z",
+  "tries": 3,
+  "lastTry": "2026-12-17T22:50:48.536Z",
+  "checks": "6159651d1f"
+ },
  "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -88,14 +96,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T22:40:48.521Z"
- },
- "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur": {
-  "reason": "المراجعة رفضته: فعل مثنى («يتعرضان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T22:27:20.879Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T22:27:20.879Z",
-  "checks": "6159651d1f"
  },
  "https://www.fightful.com/wrestling/tna-wrestling-reaches-multi-year-programming-agreement-with-startimes-in-africa": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
