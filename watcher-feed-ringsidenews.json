@@ -1,5 +1,15 @@
 [
   {
+    "id": 802284019,
+    "link": "https://www.ringsidenews.com/title-match-added-december-18-smackdown/",
+    "date": "Thu, 17 Dec 2026 00:20:27 +0000",
+    "date_gmt": "2026-12-17T00:20:27.000Z",
+    "title": {
+      "rendered": "Title Match Added to December 18 SmackDown"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/06/match-revealed-for-june-12-wwe-smackdown-in-providence-46.jpg?x17468"
+  },
+  {
     "id": 802284013,
     "link": "https://www.ringsidenews.com/dante-martins-aew-absence-explained-more-than-two-months-away/",
     "date": "Wed, 16 Dec 2026 23:39:45 +0000",
@@ -138,15 +148,5 @@
       "rendered": "D-Von Dudley Blames Cancel Culture for Changing How Wrestlers Are Trained"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/d-von-dudley-blames-cancel-culture-for-changing-how-wrestlers-are-trained-36.jpg?x17468"
-  },
-  {
-    "id": 802283932,
-    "link": "https://www.ringsidenews.com/gretta-addresses-possibility-signing-wwe/",
-    "date": "Wed, 16 Dec 2026 19:30:10 +0000",
-    "date_gmt": "2026-12-16T19:30:10.000Z",
-    "title": {
-      "rendered": "Gretta Addresses Possibility of Signing With WWE"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/gretta-addresses-possibility-of-signing-with-wwe-30.jpg?x17468"
   }
 ]

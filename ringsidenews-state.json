@@ -1001,7 +1001,18 @@
     802284009,
     802284013
   ],
-  "lastChecked": "2026-12-17T00:03:13.250Z",
+  "lastChecked": "2026-12-17T00:25:15.196Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "Title Match Added to December 18 SmackDown",
+      "link": "https://www.ringsidenews.com/title-match-added-december-18-smackdown/",
+      "guid": "https://www.ringsidenews.com/?p=2284019",
+      "pubDate": "Thu, 17 Dec 2026 00:20:27 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/06/match-revealed-for-june-12-wwe-smackdown-in-providence-46.jpg?x17468",
+      "categories": [
+        "WWE News"
+      ]
+    }
+  ]
 }
