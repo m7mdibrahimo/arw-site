@@ -45,6 +45,11 @@
   "retry": false,
   "at": "2026-12-17T17:47:57.669Z"
  },
+ "https://www.ringsidenews.com/roman-reigns-launches-new-supplement-company-his-personal-bodybuilding-coach": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T17:47:41.296Z"
+ },
  "https://www.fightful.com/wrestling/swerve-strickland-collaborating-with-busta-rhymes-on-limited-edition-t-shirt": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
   "retry": true,
@@ -2239,10 +2244,5 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T12:39:37.692Z"
- },
- "https://www.fightful.com/wrestling/buff-bagwell-gives-mobility-update-following-leg-amputation": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-12T12:39:20.987Z"
  }
 }
