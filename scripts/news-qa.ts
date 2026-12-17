@@ -279,6 +279,10 @@ export function fixPlainDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])([وف]?)كان\\s+(?:الطرفان|الفريقان)(\\s+دائما)?\\s+يتبادل(?:ان|ون)\\s+الاحترام(?![${AR}])`, "g"), (_m, pre: string, always = "") => `${pre}كان الاحترام متبادلا${always} بين الفرق`)
     .replace(new RegExp(`(?<![${AR}])([وفبل]?)تسجيل\\s+(?:حلقتين|عرضين)\\s+مزدوجتين(?![${AR}])|(?<![${AR}])([وفبل]?)تسجيل\\s+عرضين\\s+مزدوجين(?![${AR}])`, "g"), (_m, a = "", b = "") => `${a || b}تسجيل عروض مزدوجة`)
     .replace(new RegExp(`(?<![${AR}])([وف]?في)\\s+(?:تلك|هاتين)\\s+الليلتين${noDualAfter}`, "g"), "$1 كل ليلة")
+    // The copy editor's own repairs of a dual: «اللذين قدما فرصا» → «حيث وفرا فرصا» (a dual again), and «سينافسان» → the two names
+    // written a second time in one sentence (INCIDENTS #1755)
+    .replace(new RegExp(`(?<![${AR}])حيث\\s+(?:وفرا|قدما)\\s+(?=فرص)`, "g"), "مما وفر ")
+    .replace(new RegExp(`((?<![${AR}])[وف]?يستعد\\s+)([${AR}]+(?:\\s+[${AR}]+){0,2}\\s+و[${AR}]+(?:\\s+[${AR}]+){0,2})(\\s+ل[^.\\n]{3,120}?،\\s+حيث\\s+س?)ي(نافس|واجه)\\s+\\2(?![${AR}])`, "g"), "$1$2$3ي$4ون")
     // «"كلتاهما"»: the copy editor broke it into «كتاهما» and it went live as «"كتاهم"» (INCIDENTS #1710)
     .replace(new RegExp(`(?<![${AR}])([وف]?)(?:كتاهما?|كلتاهم)(?![${AR}])`, "g"), "$1كلتاهما")
     .replace(/(["«“])كلتاهما(?=[.!]?["»”])/g, "$1كل منهن")
@@ -1206,7 +1210,7 @@ const RULES: Rule[] = [
   // Reaction verbs with two people as the subject, and «أمام عيني X وY» (the Hardys story, INCIDENTS #1219).
   // the feminine dual subjunctive «لتحصلا على الأحزمة»، «لتنضما إلى البطاقة» (INCIDENTS #1251); the masculine one is rewritten by fixSubjunctiveDuals
   { code: "dual_form", severity: "error", re: new RegExp(`(?<![ء-ي])(?:[لفوك]|ول)?(?:ت|ي)(?:${SUBJ_DUAL_VERBS}|لتقي|حظي|بقي|نهي|مضي|سعي|رتقي|نتهي|كتفي)ا(?![ء-ي])`, "g"), message: "فعل مثنى منصوب (لتحصلا/ليحسما/أن يلتقيا) ممنوع — اجمع الفعل («ليحسموا») أو استخدم المفرد لغير العاقل («لتنضم إلى البطاقة»)", fields: ["title", "body"] },
-  { code: "dual_form", severity: "error", re: /(?<![ء-ي])(?:[وف]?(?:صفقا|هتفا|احتفلا|تعانقا|تبادلا(?!\s+(?:[ء-ي]+ا\s+)?ل)|حرصا(?=\s+(?:بشدة|كثيرا|دائما|جميعا)))|أمام\s+عيني\s+[ء-ي]+\s+و[ء-ي]+)(?![ء-ي])/g, message: "صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY»." },
+  { code: "dual_form", severity: "error", re: /(?<![ء-ي])(?:[وف]?(?:صفقا|هتفا|احتفلا|وفرا(?=\s+(?:ال)?فرص)|تعانقا|تبادلا(?!\s+(?:[ء-ي]+ا\s+)?ل)|حرصا(?=\s+(?:بشدة|كثيرا|دائما|جميعا)))|أمام\s+عيني\s+[ء-ي]+\s+و[ء-ي]+)(?![ء-ي])/g, message: "صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY»." },
   // Dual verbs and the dual verb with a pronoun glued on, which the lists above miss: «يقدمانها»، «يخوضانه»، «انتقدا»، «يخططان»، «واتفقا»، «أنهيا» (INCIDENTS #812)
   { code: "dual_form", severity: "error", re: /(?<![ء-ي])(?:(?:ي|ت)(?:قدم|خوض|خطط|نتقد|طلب|واجه|شارك|عمل|لعب|حقق)ان(?:ه|ها|هم|ته|تها)?|[وف]?(?:قدماه|قدماها|قدمتاه|قدمتاها|انتقدا|أعجبا|ابتكرا|اتفقا|اختلفا|أنهيا|أكملا|وافقا|بدأا))(?![ء-ي])/g, message: "صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة", fields: ["title", "body"] },
   // «لأننا مجنونان بما يكفي» (Young Bucks quote) and «الوقت الذي قضياه معا» (Eddie Guerrero's daughter; also two older stories with «قضياها»)
