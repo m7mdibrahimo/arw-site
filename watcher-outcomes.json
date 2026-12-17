@@ -1,21 +1,13 @@
 {
- "https://www.fightful.com/wrestling/swerve-strickland-collaborating-with-busta-rhymes-on-limited-edition-t-shirt": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
-  "retry": true,
-  "at": "2026-12-17T17:55:23.569Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T17:55:23.569Z",
-  "checks": "f149566c3f"
- },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:53:52.882Z"
+  "at": "2026-12-17T17:57:39.811Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:53:52.657Z",
+  "at": "2026-12-17T17:57:39.459Z",
   "tries": 5,
   "lastTry": "2026-12-17T16:07:45.851Z",
   "checks": "cb70406ab4"
@@ -23,17 +15,17 @@
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:53:52.531Z"
+  "at": "2026-12-17T17:57:39.286Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:53:52.268Z"
+  "at": "2026-12-17T17:57:39.013Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:53:52.215Z",
+  "at": "2026-12-17T17:57:38.958Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -41,12 +33,20 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:53:52.160Z"
+  "at": "2026-12-17T17:57:38.901Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T17:53:51.933Z"
+  "at": "2026-12-17T17:57:38.659Z"
+ },
+ "https://www.fightful.com/wrestling/swerve-strickland-collaborating-with-busta-rhymes-on-limited-edition-t-shirt": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: World Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: ACTION World Championship",
+  "retry": true,
+  "at": "2026-12-17T17:55:23.569Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T17:55:23.569Z",
+  "checks": "f149566c3f"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
