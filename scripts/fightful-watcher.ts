@@ -2847,7 +2847,10 @@ function matchSections(body: string): { head: string; text: string }[] {
   }
   return out;
 }
-const inLines = (lines: string[], ens: string[]) => lines.some((l) => ens.some((en) => new RegExp(`(?<![A-Za-z])${en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z])`, "i").test(l)));
+// «هانغمان بيدج» is «"Hangman" Adam Page» on the source's result line; read as another man, his win was «made up» (INCIDENTS #1739)
+const HANGMAN = ["Hangman Page", "Adam Page", "Hangman Adam Page"];
+const withAliases = (ens: string[]) => (ens.some((en) => HANGMAN.includes(en)) ? [...ens, ...HANGMAN] : ens);
+const inLines = (lines: string[], ens: string[]) => lines.some((l) => withAliases(ens).some((en) => new RegExp(`(?<![A-Za-z])${en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z])`, "i").test(l)));
 
 /** The prose of a results report before its first match heading: the opening and the backstage/promo scenes. */
 function resultsOpening(body: string): string {

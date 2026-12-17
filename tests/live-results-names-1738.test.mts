@@ -46,3 +46,11 @@ test("a refused live rewrite waits before it asks Gemini again (#1738)", () => {
   assert.equal(decideLiveUpdate({ ...e, lastRefusedAt: now - 3 * 60_000 }, snap, now).rewrite, false);
   assert.equal(decideLiveUpdate({ ...e, lastRefusedAt: now - 10 * 60_000 }, snap, now).rewrite, true);
 });
+
+test("«هانغمان بيدج» is \"Hangman\" Adam Page on the source's winner line (#1739)", async () => {
+  const { unbackedOrEmptyMatches } = await import("../scripts/fightful-watcher.ts");
+  const names = { "Hangman Page": "هانغمان بيدج", "Adam Page": "آدم بيدج", "Brody King": "برودي كينج" };
+  const body = "**المواجهة الخامسة: نزال فردي**\nواجه هانغمان بيدج خصمه برودي كينج.\n\n🏆 **الفائز:** هانغمان بيدج\n";
+  assert.deepEqual(unbackedOrEmptyMatches("Blue League Match: \"Hangman\" Adam Page def. Brody King via pinfall", body, names).unbacked, []);
+  assert.equal(unbackedOrEmptyMatches("Blue League Match: Jay White def. Bandido via pinfall", body, names).unbacked.length, 1);
+});
