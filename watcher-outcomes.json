@@ -1,26 +1,18 @@
 {
- "https://www.wrestlinginc.com/2348880/darby-allin-makes-aew-tnt-title-match-worlds-end": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى منصوب (لتحصلا/ليحسما/أن يلتقيا) ممنوع — اجمع الفعل («ليحسموا») أو استخدم المفرد لغير العاقل («لتنضم إلى البطاقة»)",
-  "retry": true,
-  "at": "2026-12-17T04:50:38.127Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T04:50:38.127Z",
-  "checks": "c18c3061ed"
- },
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:48:47.372Z"
+  "at": "2026-12-17T04:52:32.213Z"
  },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:48:47.116Z"
+  "at": "2026-12-17T04:52:31.791Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-results-12-16-2026-aew-honors-jim-ross-two-title-matches-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:48:47.065Z",
+  "at": "2026-12-17T04:52:31.708Z",
   "tries": 4,
   "lastTry": "2026-12-17T03:48:25.803Z",
   "checks": "89e668d19c"
@@ -28,17 +20,25 @@
  "https://www.fightful.com/wrestling/injury-update-on-dante-martin": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:48:47.010Z"
+  "at": "2026-12-17T04:52:31.622Z"
  },
  "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:48:46.786Z"
+  "at": "2026-12-17T04:52:31.253Z"
  },
  "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-17T04:48:46.558Z"
+  "at": "2026-12-17T04:52:30.875Z"
+ },
+ "https://www.wrestlinginc.com/2348880/darby-allin-makes-aew-tnt-title-match-worlds-end": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى منصوب (لتحصلا/ليحسما/أن يلتقيا) ممنوع — اجمع الفعل («ليحسموا») أو استخدم المفرد لغير العاقل («لتنضم إلى البطاقة»)",
+  "retry": true,
+  "at": "2026-12-17T04:50:38.127Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T04:50:38.127Z",
+  "checks": "c18c3061ed"
  },
  "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results": {
   "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الخامسة: نزال فردي ضمن منافسات Blue League لبطولة 2026 Continental Classic",
