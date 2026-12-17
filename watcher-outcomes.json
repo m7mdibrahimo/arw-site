@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/jim-ross-receives-special-tribute-sting-mick-foley-aew-dynamite": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-17T01:21:55.029Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T01:21:55.029Z",
+  "checks": "45e6bf6cd7"
+ },
+ "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-16-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-17T01:20:45.664Z"
+ },
  "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -33,11 +46,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-17T01:09:19.681Z"
- },
- "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-16-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-17T01:06:48.955Z"
  },
  "https://www.ringsidenews.com/title-match-added-december-18-smackdown": {
   "reason": "المراجعة رفضته: فعل مثنى («ستدافعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
@@ -2194,10 +2202,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T01:45:06.509Z"
- },
- "https://www.fightful.com/wrestling/seth-rollins-reveals-wwe-wrestlepalooza-partner-on-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-12T00:21:44.290Z"
  }
 }
