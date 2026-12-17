@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/gretta-reveals-nwa-contract-blocks-her-working-wwe-aew-tna": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-17T16:43:01.279Z"
+ },
  "https://www.fightful.com/wrestling/la-knight-says-hes-currently-shopping-for-land-to-open-a-dog-rescue-might-specialize-in-senior-dogs": {
   "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: WWE ال ايه نايت — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
   "retry": true,
@@ -2236,10 +2241,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T12:39:00.855Z"
- },
- "https://www.ringsidenews.com/bayley-superfan-izzy-moreno-quits-pro-wrestling-told-wwe-wasnt-interested-signing-her": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T11:49:37.528Z"
  }
 }
