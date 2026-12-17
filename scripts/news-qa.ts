@@ -371,6 +371,17 @@ export function fixEasternTimeAsLocal(text: string, sourceText: string): string 
   return text.replace(/(?:حسب\s+|ب)التوقيت\s+المحلي/g, zone);
 }
 /**
+ * The group stage ended, the tournament did not: «the conclusion to the Blue and Gold Leagues… now we have our final
+ * four» was written «اختتمت منافسات بطولة Continental Classic» with the semi-finals still to come (INCIDENTS #1745).
+ */
+export function fixGroupStageAsTournamentEnd(text: string, sourceText: string): string {
+  const src = String(sourceText || "");
+  const groupsOver = /\bconclu(?:sion|ded?|des|ding)\b[^.\n]{0,60}\b(?:leagues?|blocks?|group stage|round[- ]robin)\b/i.test(src);
+  const stillOn = /\bfinal four\b|\bsemi-?finals?\b/i.test(src);
+  if (!text || !groupsOver || !stillOn) return text;
+  return text.replace(/(?<![ء-ي])(?:اختتمت|انتهت)\s+(?:منافسات\s+)?بطولة(?![ء-ي])/g, "انتهت مرحلة المجموعات في بطولة");
+}
+/**
  * A results report written while the show is still on: the source lists the finishes so far with no «Main Event»
  * label, and the writer called the last finish it had «الحدث الرئيسي». UFC 334: Gane vs. Hokit labelled McKinney vs.
  * Miller (a prelim) the main event an hour before Gane vs. Hokit happened (INCIDENTS #1317). When the source title
