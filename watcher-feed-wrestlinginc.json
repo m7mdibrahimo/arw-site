@@ -1,5 +1,25 @@
 [
   {
+    "id": 1940679398,
+    "link": "https://www.wrestlinginc.com/2348880/darby-allin-makes-aew-tnt-title-match-worlds-end/",
+    "date": "Thu, 17 Dec 2026 04:36:16 +0000",
+    "date_gmt": "2026-12-17T04:36:16.000Z",
+    "title": {
+      "rendered": "Darby Allin Makes AEW TNT Title Match For Worlds End"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/darby-allin-makes-aew-tnt-title-match-for-worlds-end/l-intro-1797482074.jpg"
+  },
+  {
+    "id": 1584635011,
+    "link": "https://www.wrestlinginc.com/2348879/semifinals-set-2026-aew-continental-classic/",
+    "date": "Thu, 17 Dec 2026 04:33:22 +0000",
+    "date_gmt": "2026-12-17T04:33:22.000Z",
+    "title": {
+      "rendered": "Semifinals Set For 2026 AEW Continental Classic"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/semifinals-set-for-2026-aew-continental-classic/l-intro-1797481892.jpg"
+  },
+  {
     "id": 2227725675,
     "link": "https://www.wrestlinginc.com/2348863/aew-casino-battle-royal-returning/",
     "date": "Thu, 17 Dec 2026 03:46:20 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Health Update On WWE Women's IC Champion IYO SKY"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/health-update-on-wwe-womens-ic-champion-iyo-sky/l-intro-1797391220.jpg"
-  },
-  {
-    "id": 2254223136,
-    "link": "https://www.wrestlinginc.com/2347490/thea-hail-wwe-nxt-womens-title-match/",
-    "date": "Wed, 16 Dec 2026 02:52:29 +0000",
-    "date_gmt": "2026-12-16T02:52:29.000Z",
-    "title": {
-      "rendered": "Thea Hail Gets WWE NXT Women's Title Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/thea-hail-gets-wwe-nxt-womens-title-match/l-intro-1797389462.jpg"
-  },
-  {
-    "id": 4517162911,
-    "link": "https://www.wrestlinginc.com/2347482/jackson-drake-defend-wwe-nxt-na-title-mens-john-cena-classic-winner/",
-    "date": "Wed, 16 Dec 2026 02:23:17 +0000",
-    "date_gmt": "2026-12-16T02:23:17.000Z",
-    "title": {
-      "rendered": "Jackson Drake To Defend WWE NXT NA Title Against Men's John Cena Classic Winner"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/jackson-drake-to-defend-wwe-nxt-na-title-against-mens-john-cena-classic-winner/l-intro-1797387499.jpg"
   }
 ]
