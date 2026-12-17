@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/tony-khan-addresses-possibility-aew-launching-new-youtube-show": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-17T19:44:26.927Z",
+  "tries": 1,
+  "lastTry": "2026-12-17T19:44:26.927Z",
+  "checks": "b092cd0d3e"
+ },
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2260,10 +2268,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-12T15:16:53.827Z"
- },
- "https://www.fightful.com/wrestling/buff-bagwell-recalls-being-contacted-by-vince-mcmahon-while-he-was-still-contracted-to-wcw": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-12T15:15:07.645Z"
  }
 }

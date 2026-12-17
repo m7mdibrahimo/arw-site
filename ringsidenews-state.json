@@ -1001,7 +1001,19 @@
     802284510,
     802284511
   ],
-  "lastChecked": "2026-12-17T19:36:00.072Z",
+  "lastChecked": "2026-12-17T19:44:26.933Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "Tony Khan Addresses Possibility of AEW Launching New YouTube Show",
+      "link": "https://www.ringsidenews.com/tony-khan-addresses-possibility-aew-launching-new-youtube-show/",
+      "guid": "https://www.ringsidenews.com/?p=2284526",
+      "pubDate": "Thu, 17 Dec 2026 19:40:47 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/tony-khan-addresses-possibility-of-aew-launching-new-youtube-show-02.jpg?x62082",
+      "categories": [
+        "AEW News",
+        "Tony Khan"
+      ]
+    }
+  ]
 }
