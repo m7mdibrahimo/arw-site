@@ -2082,7 +2082,7 @@ module.exports = function(eleventyConfig) {
   // a slider badge («حصري ومترجم») on a pinned Arabic-commentary show says «حصري بتعليق عربي»
   eleventyConfig.addFilter("commentaryWords", (text, ...about) => { const c = require("./lib/arabic-commentary.cjs"); return c.isArabicCommentary(...about) ? (String(text || "").trim() === "حصري ومترجم" ? "حصري بتعليق عربي" : c.noSubtitleClaim(text)) : text; });
   eleventyConfig.addNunjucksGlobal("isArabicCommentaryShow", (data) => require("./lib/arabic-commentary.cjs").isArabicCommentaryShow(data || {}));
-  eleventyConfig.addNunjucksGlobal("showAboutFor", function(headline, title, programName, eventDate, duration, servers, dlGroups, federation, description, news, commentary) {
+  eleventyConfig.addNunjucksGlobal("showAboutFor", function(headline, title, programName, eventDate, duration, servers, dlGroups, federation, description, news, commentary, inputPath) {
     const { showNameParts } = require("./lib/show-seo.cjs");
     const { showAbout, findResults } = require("./lib/show-about.cjs");
     const { arName, dot } = showNameParts(headline, title, eventDate);
@@ -2099,7 +2099,7 @@ module.exports = function(eleventyConfig) {
     const results = findResults(resultsIndex.get(day) || [], programName, day);
     const g = dlGroups || {};
     const qualities = [["light", "360p"], ["low", "480p"], ["medium", "720p"], ["high", "1080p"]].filter(([k]) => g[k] && g[k].length).map(([, v]) => v);
-    return showAbout({ name: arName, dot, programName, federation, eventDate, day, duration, servers: Array.isArray(servers) ? servers.length : 0, qualities, description, results, commentary: !!commentary });
+    return showAbout({ name: arName, dot, programName, federation, eventDate, day, duration, servers: Array.isArray(servers) ? servers.length : 0, qualities, description, results, commentary: !!commentary, card: require("./lib/show-cards.cjs").cardFor(String(inputPath || "").split("/").pop().replace(/\.md$/, "")) });
   });
 
   // ===== نوستالجيا: بيجمع أي عرض/ملخص مكتوب فيه "nostalgia_series" في مجموعة (سلسلة) واحدة =====

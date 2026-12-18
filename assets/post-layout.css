@@ -1206,6 +1206,15 @@ html.arw-pfs-on, html.arw-pfs-on body{ overflow:hidden !important; }
 .show-about h2{ font-size:17px; line-height:1.5; margin:0 0 10px; }
 .show-about p{ font-size:15px; line-height:1.9; color:var(--ink-2, var(--ink)); margin:0 0 14px; }
 @media (max-width:640px){ .show-about{ padding:16px; border-radius:16px; margin-top:22px; } }
+.show-about .show-bouts-h{ font-size:16px; font-weight:800; margin:20px 0 4px; }
+.show-about .show-bouts-n{ font-size:12.5px; line-height:1.6; color:var(--muted, #6c7383); margin:0 0 12px; }
+.show-bouts{ display:grid; gap:10px; margin-bottom:16px; }
+.show-bouts > div{ border:1px solid var(--line); border-radius:14px; padding:12px 10px; display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:8px; text-align:center; }
+.show-bouts > .many{ display:flex; flex-wrap:wrap; justify-content:center; }
+.show-bouts small{ grid-column:1/-1; flex-basis:100%; font-size:12px; font-weight:800; color:#a86a08; }
+.arw-dark .show-bouts small{ color:var(--gold, #f0a83a); }
+.show-bouts b{ font-size:14.5px; font-weight:800; line-height:1.5; overflow-wrap:anywhere; }
+.show-bouts i{ font-style:normal; font-size:12px; font-weight:700; color:var(--muted, #6c7383); background:var(--bg); border-radius:99px; padding:4px 9px; }
 .show-facts{ display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:10px; margin:0; }
 @media (max-width:560px){ .show-facts{ grid-template-columns:repeat(2, minmax(0, 1fr)); } }
 .show-facts > div{ background:var(--teal-soft); border-radius:12px; padding:10px 12px; min-width:0; }
