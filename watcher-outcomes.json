@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/paige-collett-improvises-nsfw-lyrics-during-type-o-negative-singalong": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T21:44:11.938Z"
+ },
+ "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
+  "reason": "المراجعة رفضته: فعل مثنى («يقضيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T21:43:25.330Z",
+  "tries": 4,
+  "lastTry": "2026-12-18T21:43:25.330Z",
+  "checks": "ac99215cd0"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -49,14 +62,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T21:40:13.575Z"
- },
- "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
-  "reason": "المراجعة رفضته: فعل مثنى («يقضيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T21:39:04.657Z",
-  "tries": 3,
-  "lastTry": "2026-12-18T21:39:04.657Z",
-  "checks": "649b28f08f"
  },
  "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
@@ -2359,10 +2364,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-13T17:08:22.621Z"
- },
- "https://www.fightful.com/wrestling/chad-gable-segment-la-knight-bout-added-to-12-14-wwe-raw": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T17:07:03.571Z"
  }
 }
