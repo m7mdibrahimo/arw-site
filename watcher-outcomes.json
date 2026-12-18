@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/drew-mcintyre-threatens-boot-doctor-doom-avengers-doomsday-premiere": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T22:22:15.690Z"
+ },
  "https://www.ringsidenews.com/mercedes-mone-calls-toni-storm-cold-btch-savage-snowwoman-roast-before-aew-worlds-end": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -2362,10 +2367,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T19:03:24.872Z"
- },
- "https://www.fightful.com/wrestling/dash-chisako-welcomes-baby-boy-into-the-world": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T18:57:38.691Z"
  }
 }
