@@ -571,6 +571,24 @@ export function shortSourceAllowsShortBody(body: string, sourceText: string): bo
 }
 
 /**
+ * The tweet a two-sentence announcement is made of, left in English under a story that already tells it in Arabic, only repeats
+ * the story: the quote is dropped instead of refusing the story (Aerostar & Dinamico, INCIDENTS #1769). Only when the source is
+ * that short, the rest is still a real text, and no line introduces the quote.
+ */
+export function dropRepeatedEnglishQuote(body: string, sourceText: string): string {
+  const paragraphs = String(body || "").split(/\n{2,}/);
+  const kept = paragraphs.filter((p, i) => {
+    if (!/^\s*>/.test(p) || /[:：]\s*$/.test(paragraphs[i - 1] || "")) return true;
+    const latin = (p.match(/[A-Za-z]{2,}/g) || []).length;
+    const arabic = (p.match(/[\u0621-\u064A]{2,}/g) || []).length;
+    return latin < 7 || latin < arabic * 3;
+  });
+  if (kept.length === paragraphs.length) return body;
+  const rest = kept.join("\n\n");
+  return shortSourceAllowsShortBody(rest.replace(/^\s*>.*$/gm, ""), sourceText) ? rest : body;
+}
+
+/**
  * «نزال أسلحة مفتوحة» is the Weapons Wild Match. A Falls Count Anywhere rematch went live as «نزال أسلحة مفتوحة»
  * (AEW Worlds End 2026 preview, WrathLander vs Brawling Birds, INCIDENTS #1761). When the source names no weapons /
  * hardcore / no-DQ stipulation (a Street Fight is «نزال شوارع», INCIDENTS #938), a sentence calling a match «أسلحة مفتوحة» is an invented match type. Returns it, or null.

@@ -111,7 +111,11 @@ const numbers = (t: string) => t.match(/\d+/g) || [];
 export function editIsGrounded(find: string, replace: string, sourceText: string): boolean {
   const src = sourceText.toLowerCase();
   const had = new Set([...latinWords(find), ...numbers(find)]);
-  return [...latinWords(replace), ...numbers(replace)].every(tok => had.has(tok) || new RegExp(`(^|[^a-z0-9])${tok.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z0-9]|$)`).test(src));
+  // «#TNAiMPACT» in a tweet is «TNA iMPACT»: the glued hashtag made a right translation of the quote look invented, so the
+  // English quote stayed and the story was refused again and again (INCIDENTS #1769).
+  const hashtags = [...src.matchAll(/#([a-z][a-z0-9]+)/g)].map(m => m[1]);
+  const inHashtag = (tok: string) => /^[a-z]{3,}$/.test(tok) && hashtags.some(h => h.startsWith(tok) || h.endsWith(tok));
+  return [...latinWords(replace), ...numbers(replace)].every(tok => had.has(tok) || inHashtag(tok) || new RegExp(`(^|[^a-z0-9])${tok.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}([^a-z0-9]|$)`).test(src));
 }
 
 const DIACRITICS = /[\u064B-\u0652\u0670]/g;
