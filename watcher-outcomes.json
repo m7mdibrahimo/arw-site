@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-18T21:16:26.476Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T21:16:26.476Z",
+  "checks": "649b28f08f"
+ },
  "https://www.fightful.com/wrestling/mystery-wrestling-sells-out-second-show-during-aew-revolution-week": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -23,14 +31,6 @@
   "at": "2026-12-18T21:13:50.606Z",
   "tries": 9,
   "lastTry": "2026-12-18T21:13:50.606Z",
-  "checks": "649b28f08f"
- },
- "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-18T21:12:56.018Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T21:12:56.018Z",
   "checks": "649b28f08f"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
