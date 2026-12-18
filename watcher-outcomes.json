@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2350165/backstage-report-wwe-views-aaa-star-la-parka": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T14:40:19.498Z"
+ },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2308,10 +2313,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:08.278Z"
- },
- "https://www.fightful.com/wrestling/cheerleader-melissa-returning-to-the-ring-at-marvelous-los-angeles": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T04:28:25.140Z"
  }
 }
