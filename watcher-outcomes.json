@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
+  "retry": true,
+  "at": "2026-12-18T15:39:23.046Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T15:39:23.046Z",
+  "checks": "09fa1b2533"
+ },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2311,10 +2319,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:09.732Z"
- },
- "https://www.fightful.com/wrestling/nxts-kam-hendrix-sidelined-with-torn-pec": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:09.245Z"
  }
 }
