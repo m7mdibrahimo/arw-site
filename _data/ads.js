@@ -62,6 +62,15 @@ module.exports = {
     // and Adsterra keeps every third pop plus all its banners, the social bar and the waiting page. Look again at both
     // dashboards in a few days: if Monetag's CPM falls under Adsterra's, turn back to one each.
     urls: ["https://uplcm.com/4/12458084", "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", "https://uplcm.com/4/12458084"],
+    // …and where one network clearly earns more a turn, that country's pops all go to it (owner 2026-12-18: «نفّذ التوزيع»;
+    // INCIDENTS #1772). Money per turn, both dashboards, 12-13..12-17 (Monetag had two turns of three, so its total is
+    // halved): Adsterra in Egypt ($2.58 against $1.80), Morocco (.54/.24), Iraq (.19/.04), Jordan (.16/.08), Algeria
+    // (.15/.09); Monetag in the Emirates (.80/.04), Oman (.20/.11), Bahrain (.08/.04). Anywhere else, or when the country
+    // isn't known yet, they take turns as above. Per turn, not CPM: Monetag counts about half of the pops it's given.
+    by: [
+      { url: "https://budgetezy.org/4/dc317de864e6bf817f255e5166299150", cc: "EG MA IQ JO DZ" },
+      { url: "https://uplcm.com/4/12458084", cc: "AE OM BH" },
+    ],
     every: 1, seconds: 3, // every click, never two within 3 s, and never from a close button (assets/sx.js closeLike).
     // Google first (owner 2026-12-12: «لو في اي حاجة ممكن جوجل بسببها يخلي موقعي يضيع من خانات البحث … شيلها … وفي
     // نفس الوقت عايز اكسب»): tabs one after another on quick taps, and a close button that opens an ad, are what

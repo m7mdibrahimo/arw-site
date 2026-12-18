@@ -228,12 +228,28 @@
     st.c++;
     var due = (server || fresh || st.c >= every) && (force || now - st.t >= gap);
     if (due) { st.t = now; st.c = 0; try { sessionStorage.setItem('arw-pop-v', '1'); } catch (x) {} }
-    var url = U[(st.r || 0) % U.length]; // the networks take turns, one pop each
-    if (due) st.r = (st.r || 0) + 1;
+    // the network that earns more in this visitor's country (C.pop.by, the country from where()); elsewhere, or while the
+    // country isn't known, the networks take turns, one pop each
+    var cc = '', best = '';
+    try { cc = (JSON.parse(localStorage.getItem('arw-cc') || 'null') || {}).c || ''; } catch (x) {}
+    if (/^[A-Z]{2}$/.test(cc)) (P.by || []).forEach(function (b) { if (!best && b && /^https:\/\//.test(b.url || '') && (' ' + b.cc + ' ').indexOf(' ' + cc + ' ') > -1) best = b.url; });
+    var url = best || U[(st.r || 0) % U.length];
+    if (due && !best) st.r = (st.r || 0) + 1;
     mem = st;
     try { localStorage.setItem('arw-pop-st', JSON.stringify(st)); } catch (x) {}
     if (due) { window.open(url, '_blank', 'noopener'); nudge(countAd()); }
     return due;
+  }
+
+  // the visitor's country, two letters, for the pop's network: from Cloudflare's own page on this address, which costs
+  // nothing and runs no Worker. Kept on this device for a day, sent nowhere.
+  function where() {
+    if (!C.pop || !(C.pop.by || []).length || !window.fetch) return;
+    try { var o = JSON.parse(localStorage.getItem('arw-cc') || 'null'); if (o && o.c && Date.now() - o.t < 864e5) return; } catch (x) {}
+    fetch('/cdn-cgi/trace', { credentials: 'omit' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (s) {
+      var m = /^loc=([A-Z]{2})$/m.exec(s);
+      if (m) localStorage.setItem('arw-cc', JSON.stringify({ c: m[1], t: Date.now() }));
+    }).catch(function () {});
   }
 
   // how many pops opened for this visitor this month, on this device only: a true number, never a made-up one
@@ -527,6 +543,6 @@
     setTimeout(lay, 600);
   }
 
-  function go() { css(); place(); story(); watch(); grids(); fill(); anchor(); social(); rails(); pop(); players(); overlay(); pageGate(); }
+  function go() { css(); where(); place(); story(); watch(); grids(); fill(); anchor(); social(); rails(); pop(); players(); overlay(); pageGate(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
 })();

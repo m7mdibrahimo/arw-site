@@ -368,3 +368,35 @@ test('INCIDENTS #1690: the page a visitor lands on has three banners at most, no
   assert.match(sx, /if \(!A \|\| !A\.k \|\| !fromSite\(\)/);
   assert.match(sx, /function rails\(\) \{\n\s*if \(!fromSite\(\)\) return;/);
 });
+
+test('the pop goes to the network that earns more in the visitor\'s country; elsewhere they take turns (#1772)', async () => {
+  const ads = require('../_data/ads.js');
+  const sx = fs.readFileSync('assets/sx.js', 'utf8');
+  const P = ads.pop, src = sx.slice(sx.indexOf('  function popNow('), sx.indexOf("  // the visitor's country, two letters"));
+  assert.ok(src.length > 500);
+  const seen = new Set();
+  for (const b of P.by) { assert.ok(P.urls.includes(b.url), 'one of the pop\'s own links'); for (const c of b.cc.split(' ')) { assert.match(c, /^[A-Z]{2}$/); assert.ok(!seen.has(c), c + ' is in one list only'); seen.add(c); } }
+  const pops = (cc: string | null, n = 6) => {
+    const store: any = cc == null ? {} : { 'arw-cc': cc }, sess: any = {}, out: string[] = []; let now = 1e12;
+    const mk = (o: any) => ({ getItem: (k: string) => o[k] ?? null, setItem: (k: string, v: string) => { o[k] = v; } });
+    const f = new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', 'var mem = null; function fromSite() { return true; } function nudge() {} function countAd() {}' + src + 'return popNow;')(
+      { pop: P }, { open: (u: string) => out.push(u), arwShowAds: () => true }, mk(store), mk(sess), { now: () => now });
+    for (let i = 0; i < n; i++) { now += 5e3; f(false); }
+    return out;
+  };
+  const is = (c: string) => JSON.stringify({ c, t: 1e12 });
+  const [A, M] = [P.by[0].url, P.by[1].url];
+  assert.deepEqual(pops(is('EG')), Array(6).fill(A)); assert.deepEqual(pops(is('AE')), Array(6).fill(M));
+  for (const c of [is('SA'), null, 'broken{', is('E'), is('')]) assert.deepEqual(pops(c), [...P.urls, ...P.urls], String(c));
+  // where(): the country's two letters kept, a fresh one not asked again, a failure leaves nothing
+  const wsrc = sx.slice(sx.indexOf('  function where() {'), sx.indexOf('  // how many pops opened for this visitor'));
+  const ask = async (body: string | null, store: any = {}) => {
+    let n = 0; const fetch = () => { n++; return body == null ? Promise.reject(new Error('x')) : Promise.resolve({ ok: true, text: () => Promise.resolve(body) }); };
+    new Function('C', 'window', 'fetch', 'localStorage', wsrc + 'where();')({ pop: P }, { fetch }, fetch, { getItem: (k: string) => store[k] ?? null, setItem: (k: string, v: string) => { store[k] = v; } });
+    await new Promise((r) => setTimeout(r, 5)); return [n, store['arw-cc'] ? JSON.parse(store['arw-cc']).c : ''];
+  };
+  assert.deepEqual(await ask('h=x\nloc=EG\ntls=1\n'), [1, 'EG']);
+  assert.deepEqual(await ask('loc=T1\n'), [1, '']); assert.deepEqual(await ask(null), [1, '']);
+  assert.deepEqual(await ask('loc=EG\n', { 'arw-cc': JSON.stringify({ c: 'AE', t: Date.now() }) }), [0, 'AE']);
+  assert.deepEqual(await ask('loc=EG\n', { 'arw-cc': JSON.stringify({ c: 'AE', t: Date.now() - 9e7 }) }), [1, 'EG']);
+});
