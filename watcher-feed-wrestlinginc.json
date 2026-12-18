@@ -1,5 +1,15 @@
 [
   {
+    "id": 2600009860,
+    "link": "https://www.wrestlinginc.com/2350490/aew-tony-khan-mick-foley-match-health/",
+    "date": "Fri, 18 Dec 2026 15:48:06 +0000",
+    "date_gmt": "2026-12-18T15:48:06.000Z",
+    "title": {
+      "rendered": "Tony Khan Addresses Possibility Of Mick Foley Having A Match In AEW"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tony-khan-addresses-possibility-of-mick-foley-having-a-match-in-aew/l-intro-1797608685.jpg"
+  },
+  {
     "id": 4004999266,
     "link": "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status/",
     "date": "Fri, 18 Dec 2026 15:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW President Tony Khan Addresses Hardy Boys Rumors"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-president-tony-khan-addresses-hardy-boys-rumors/l-intro-1797498503.jpg"
-  },
-  {
-    "id": 1317951249,
-    "link": "https://www.wrestlinginc.com/2349357/dave-meltzer-update-aew-revolution-ticket-sales/",
-    "date": "Thu, 17 Dec 2026 16:42:38 +0000",
-    "date_gmt": "2026-12-17T16:42:38.000Z",
-    "title": {
-      "rendered": "Dave Meltzer Provides Update On AEW Revolution Ticket Sales"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-provides-update-on-aew-revolution-ticket-sales/l-intro-1797525625.jpg"
   }
 ]
