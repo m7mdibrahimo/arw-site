@@ -27118,5 +27118,65 @@
     "slug": "20261211134355-wwe-nxt-01-12-2026-تعليق-عربي",
     "image": "/content/images/4ew6pcd1wfyd5v8f.jpg",
     "renderedAt": 1797548286578
+  },
+  {
+    "videoUrl": "/videos/reel-20261024154929-aew-dynamite-21-10-2026.mp4",
+    "filename": "reel-20261024154929-aew-dynamite-21-10-2026.mp4",
+    "title": "عرض داينامايت 21.10.2026 مترجم",
+    "secondaryTitle": "AEW Dynamite 21.10.2026",
+    "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261024154929-aew-dynamite-21-10-2026",
+    "kind": "show",
+    "slug": "20261024154929-aew-dynamite-21-10-2026",
+    "image": "/content/images/zhpj9w8wx1hmw8qf.jpg",
+    "renderedAt": 1797559288731
+  },
+  {
+    "videoUrl": "/videos/reel-20261105093824-aew-dynamite-blood-guts-04-11-.mp4",
+    "filename": "reel-20261105093824-aew-dynamite-blood-guts-04-11-.mp4",
+    "title": "عرض داينامايت 04.11.2026 مترجم",
+    "secondaryTitle": "AEW Dynamite Blood & Guts 04.11.2026",
+    "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261105093824-aew-dynamite-blood-guts-04-11-",
+    "kind": "show",
+    "slug": "20261105093824-aew-dynamite-blood-guts-04-11-",
+    "image": "/content/images/3zd997irv7ovan7z.jpg",
+    "renderedAt": 1797559369659
+  },
+  {
+    "videoUrl": "/videos/reel-20261214210735-wwe-raw-14-12-2026.mp4",
+    "filename": "reel-20261214210735-wwe-raw-14-12-2026.mp4",
+    "title": "عرض الرو 14.12.2026 مترجم",
+    "secondaryTitle": "WWE RAW 14.12.2026",
+    "description": "عرض الرو مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261214210735-wwe-raw-14-12-2026",
+    "kind": "show",
+    "slug": "20261214210735-wwe-raw-14-12-2026",
+    "image": "/content/images/ozwul29yhkxr4w4k.jpg",
+    "renderedAt": 1797559447957
+  },
+  {
+    "videoUrl": "/videos/reel-20261215020128-wwe-nxt-tlc-tables-ladders-cha.mp4",
+    "filename": "reel-20261215020128-wwe-nxt-tlc-tables-ladders-cha.mp4",
+    "title": "عرض ان اكس تي تي ال سي 12.12.2026 (تعليق عربي)",
+    "secondaryTitle": "WWE NXT TLC: Tables, Ladders & Chairs (2026) تعليق عربي",
+    "description": "عرض ان اكس تي تي ال سي (تعليق عربي) بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261215020128-wwe-nxt-tlc-tables-ladders-cha",
+    "kind": "show",
+    "slug": "20261215020128-wwe-nxt-tlc-tables-ladders-cha",
+    "image": "/content/images/08sf6fby14rgir6k.jpg",
+    "renderedAt": 1797559528700
+  },
+  {
+    "videoUrl": "/videos/reel-20261215020533-wwe-raw-30-11-2026-تعليق-عربي.mp4",
+    "filename": "reel-20261215020533-wwe-raw-30-11-2026-تعليق-عربي.mp4",
+    "title": "عرض الرو 30.11.2026 (تعليق عربي)",
+    "secondaryTitle": "WWE RAW 30.11.2026 (تعليق عربي)",
+    "description": "عرض الرو (تعليق عربي) بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261215020533-wwe-raw-30-11-2026-تعليق-عربي",
+    "kind": "show",
+    "slug": "20261215020533-wwe-raw-30-11-2026-تعليق-عربي",
+    "image": "/content/images/928nvi7jj2p2z5rb.jpg",
+    "renderedAt": 1797559608644
   }
 ]
