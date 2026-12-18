@@ -38,4 +38,7 @@ downloads_medium: |-
   https://1cloudfile.com/3yQzT
 layout: post-layout.njk
 created_at: 2026-12-18T23:09:19.858Z
+season_number: 1
+episode_number: "1"
+edited_at: 2026-12-18T23:12:02.224Z
 ---
