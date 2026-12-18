@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («تناديانني») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T19:58:05.462Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T19:58:05.462Z",
+  "checks": "0f64d6fa40"
+ },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
@@ -42,18 +50,18 @@
   "retry": false,
   "at": "2026-12-18T19:56:31.847Z"
  },
+ "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T19:56:08.170Z",
+  "tries": 4,
+  "lastTry": "2026-12-18T19:56:08.170Z",
+  "checks": "0f64d6fa40"
+ },
  "https://www.ringsidenews.com/jonathan-coachman-explains-why-mjf-best-talker-business-today": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T19:50:45.026Z"
- },
- "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T19:48:05.012Z",
-  "tries": 3,
-  "lastTry": "2026-12-18T19:48:05.012Z",
-  "checks": "0f64d6fa40"
  },
  "https://www.ringsidenews.com/elayna-black-recreates-cm-punks-refrigerator-photo-tna-title-win": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -61,14 +69,6 @@
   "at": "2026-12-18T19:47:37.642Z",
   "tries": 3,
   "lastTry": "2026-12-18T18:55:40.659Z",
-  "checks": "7b06f4b66e"
- },
- "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يناديانها») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T19:28:28.067Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T19:28:28.067Z",
   "checks": "7b06f4b66e"
  },
  "https://www.fightful.com/wrestling/chris-sabin-basic-fundamentals-really-need-to-make-a-comeback-in-wrestling": {
