@@ -1,5 +1,25 @@
 [
   {
+    "id": 802284804,
+    "link": "https://www.ringsidenews.com/jim-ross-no-idea-what-aew-planned-one-his-dynamite-returns/",
+    "date": "Fri, 18 Dec 2026 20:24:28 +0000",
+    "date_gmt": "2026-12-18T20:24:28.000Z",
+    "title": {
+      "rendered": "Jim Ross Had No Idea What AEW Had Planned for One of His Dynamite Returns"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/jim-ross-had-no-idea-what-aew-had-planned-for-one-of-his-dynamite-returns-27.jpg?x62082"
+  },
+  {
+    "id": 802284805,
+    "link": "https://www.ringsidenews.com/cody-rhodes-addresses-potential-wwe-burnout-amid-grueling-schedule-and-hollywood-commitments/",
+    "date": "Fri, 18 Dec 2026 20:21:53 +0000",
+    "date_gmt": "2026-12-18T20:21:53.000Z",
+    "title": {
+      "rendered": "Cody Rhodes Addresses Potential WWE Burnout Amid Grueling Schedule and Hollywood Commitments"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/11/cody-rhodes-addresses-claims-that-everything-he-does-is-fake-and-performative-39.jpg?x62082"
+  },
+  {
     "id": 802284800,
     "link": "https://www.ringsidenews.com/mjf-fires-back-kyle-fletcher-mocked-workout-video-before-aew-worlds-end/",
     "date": "Fri, 18 Dec 2026 20:09:07 +0000",
@@ -128,25 +148,5 @@
       "rendered": "Rey Mysterio’s New Opponents for Final WWE Match at Madison Square Garden"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/rey-mysterios-new-opponents-for-final-wwe-match-at-madison-square-garden-24.jpg?x62082"
-  },
-  {
-    "id": 802284729,
-    "link": "https://www.ringsidenews.com/wwe-nxt-viewership-sees-increase-december-15-2026/",
-    "date": "Fri, 18 Dec 2026 17:04:39 +0000",
-    "date_gmt": "2026-12-18T17:04:39.000Z",
-    "title": {
-      "rendered": "WWE NXT Viewership Sees Increase on December 15, 2026"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/02/NXT-Massive-Increase.jpg?x62082"
-  },
-  {
-    "id": 802284726,
-    "link": "https://www.ringsidenews.com/tna-impact-viewership-sees-drop-december-10-2026/",
-    "date": "Fri, 18 Dec 2026 17:01:26 +0000",
-    "date_gmt": "2026-12-18T17:01:26.000Z",
-    "title": {
-      "rendered": "TNA iMPACT Viewership Sees Drop on December 10, 2026"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/02/TNA-iMPACT-Massive-Decrease.jpg?x62082"
   }
 ]

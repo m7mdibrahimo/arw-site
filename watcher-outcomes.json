@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jim-ross-no-idea-what-aew-planned-one-his-dynamite-returns": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T20:26:25.810Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
@@ -2341,10 +2346,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-13T15:56:52.724Z"
- },
- "https://www.ringsidenews.com/indie-star-kaci-lennoxs-wallet-stolen-unfortunate-incident": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T15:39:55.695Z"
  }
 }
