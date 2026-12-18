@@ -685,6 +685,15 @@ export function returnDateNotAnnounced(title: string, sourceTitle: string | unde
   return title.replace(/^([^:،"«]{3,40}?)\s+[يت](?:حدد|كشف|علن|ؤكد)\s+(?:عن\s+)?موعد\s+عودت?(?:ه|ها|ة)(?:\s+(?:ال)?(?:مرتقبة|منتظرة|متوقعة|قريبة))?(?![ء-ي])/, "الموعد المتوقع لعودة $1");
 }
 
+/** «ام جيه اف يتعاون مع معلم تمثيل أسبوعيا للتحول إلى التمثيل» for "MJF Is Working With An Acting Teacher Every Week"
+ *  (INCIDENTS #1775): the title says he is leaving wrestling, the source says he does both. A career change the source
+ *  never mentions goes from the title. */
+export function careerChangeNotInSource(title: string, source: string): string {
+  if (/\b(?:transition\w*|leav(?:e|es|ing)|left|quit\w*|retir\w*|switch\w*|full[- ]time (?:actor|acting|movie|film|hollywood)|mov(?:e|es|ing|ed) (?:in)?to|pivot\w*|career change|step(?:s|ping|ped)? away|walk(?:s|ing|ed)? away)\b/i.test(source)) return title;
+  const out = title.replace(/\s+(?:تمهيدا\s+)?لل(?:تحول|انتقال)\s+(?:الكامل\s+)?(?:إلى|نحو)\s+(?:عالم\s+|مجال\s+)?(?:التمثيل|السينما|هوليوود|الغناء|الموسيقى|الملاكمة|السياسة)(?![ء-ي])/g, "").trim();
+  return out.split(/\s+/).length >= 4 ? out : title;
+}
+
 /** «يختار مرسيدس موني كأفضل مصارعة في AEW» for "AEW's MVP of 2026" (INCIDENTS #1684): the MVP is picked from the whole
  *  roster (Jon Moxley was the runner-up), and «أفضل مصارعة» says best among the women only. Not the wrestler named MVP. */
 export function mvpIsWholeRoster(text: string, source: string): string {
