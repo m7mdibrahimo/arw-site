@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    4362106569,
     5078939238,
     2564622528,
     4577863433,
@@ -999,16 +998,9 @@
     2663358578,
     2498078150,
     1805323902,
-    4386258616
+    4386258616,
+    1875552373
   ],
-  "lastChecked": "2026-12-18T07:17:57.460Z",
-  "waiting": [
-    {
-      "title": "Kris Statlander & Harley Cameron Comment On AEW Revolution 2027 Coming To Sofi Stadium",
-      "link": "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la/",
-      "guid": "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la/",
-      "pubDate": "Thu, 17 Dec 2026 21:29:06 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/kris-statlander-harley-cameron-comment-on-aew-revolution-2027-coming-to-sofi-stadium/l-intro-1797542433.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-18T07:35:34.618Z",
+  "waiting": []
 }
