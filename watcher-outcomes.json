@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2346720/big-boom-aj-travel-aew-full-gear-2026-faa-ground-stop": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T13:39:48.478Z"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2305,10 +2310,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T04:20:36.372Z"
- },
- "https://www.fightful.com/wrestling/bayley-hosting-annual-holiday-drive-for-foster-youth-on-december-20": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T04:18:43.519Z"
  }
 }
