@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/elayna-black-quotes-her-mother-aj-lee-while-celebrating-tna-championship-victory": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T21:40:13.575Z"
+ },
+ "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
+  "reason": "المراجعة رفضته: فعل مثنى («يقضيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T21:39:04.657Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T21:39:04.657Z",
+  "checks": "649b28f08f"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -72,14 +85,6 @@
   "at": "2026-12-18T21:20:57.126Z",
   "tries": 10,
   "lastTry": "2026-12-18T21:20:57.126Z",
-  "checks": "649b28f08f"
- },
- "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-18T21:16:26.476Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T21:16:26.476Z",
   "checks": "649b28f08f"
  },
  "https://www.fightful.com/wrestling/mystery-wrestling-sells-out-second-show-during-aew-revolution-week": {
@@ -2359,10 +2364,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T17:07:03.571Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-on-working-with-nikki-bella-in-2015-i-was-like-man-she-is-such-a-star-thats-what-star-power-looks-like": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T17:06:39.117Z"
  }
 }
