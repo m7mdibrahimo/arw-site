@@ -674,3 +674,23 @@ test('a save waiting to show on the site settles when the bell opens or the pane
   assert.equal(inBuild({ commit: 'old', commitTime: at / 1000 - 30, recent: ['old'], builtAt: '2026-10-18T10:49:40Z' }, { commit: 'db946ab', at }), false);
   assert.match(fs.readFileSync('_headers', 'utf8'), /\/build\.json\n  Cache-Control: no-store\n  Access-Control-Allow-Origin: \*/);
 });
+
+test('«حلقة جديدة بنفس البيانات» on a program copies both names to the next episode, like a show (owner 2026-12-19)', async () => {
+  const { nextProgramEpisode, descriptionFromHeadline, syncEpisodeCode } = await import('../studio/js/schema.js');
+  const ep1 = { collection: 'shows', show_type: 'برنامج', program_name: 'The Toni Storm Tapes', title: 'The Toni Storm Tapes Episode 1: Mundanities', headline: 'برنامج أشرطة توني ستورم - الحلقة 1 (الروتين اليومي) مترجمة', season_number: 1, episode_number: '1' };
+  const n = nextProgramEpisode(ep1, [ep1]);
+  assert.equal(n.number, 2);
+  assert.equal(n.title, 'The Toni Storm Tapes Episode 2: Mundanities');
+  assert.equal(n.headline, 'برنامج أشرطة توني ستورم - الحلقة 2 (الروتين اليومي) مترجمة');
+  assert.deepEqual(n.names, ['الروتين اليومي', 'Mundanities']);
+  // episode 1 copied after 2 is there: 3, never a second 2 — another season's numbers don't count
+  assert.equal(nextProgramEpisode(ep1, [ep1, { ...ep1, episode_number: '2' }, { ...ep1, season_number: 2, episode_number: '9' }]).number, 3);
+  const lfg = nextProgramEpisode({ collection: 'shows', program_name: 'WWE LFG', title: 'WWE LFG S03E24 06.09.2026', headline: 'برنامج دبليو دبليو اي ال اف جي الموسم 3 الحلقة 24 مترجمة' }, []);
+  assert.equal(lfg.title, 'WWE LFG S03E25 06.09.2026');
+  // a weekly show still follows its date only
+  assert.equal(nextProgramEpisode({ show_type: 'عرض', title: 'WWE RAW 14.12.2026', headline: 'عرض الرو 14.12.2026 مترجم' }, []), null);
+  assert.equal(descriptionFromHeadline(n.headline), 'برنامج أشرطة توني ستورم - الحلقة 2 (الروتين اليومي) مترجمة بالكامل مع جميع الأحداث والتفاصيل.');
+  assert.equal(syncEpisodeCode(n.title, 1, '4'), 'The Toni Storm Tapes Episode 4: Mundanities');
+  const njk = fs.readFileSync('pages/studio-data.njk', 'utf8');
+  for (const k of ['season_number', 'episode_number', 'card_title', 'library_federation']) assert.ok(njk.includes(`"${k}":`), k);
+});

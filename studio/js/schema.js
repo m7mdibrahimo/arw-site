@@ -133,6 +133,7 @@ export function syncEpisodeCode(text, season, episode) {
   return t
     .replace(/\bS(\d{1,2})E\d{1,3}\b/i, (_m, s) => `S${pad(se ?? Number(s))}E${pad(ep)}`)
     .replace(/(الحلقة\s+)\d{1,3}/, `$1${ep}`)
+    .replace(/\b(Episode)\s+\d{1,3}\b/i, `$1 ${ep}`)
     .replace(/(الموسم\s+)\d{1,2}/, (m, a) => (se === null ? m : `${a}${se}`));
 }
 /**
@@ -170,6 +171,28 @@ export function nextEpisodeTitle(text, n) {
     .replace(/(^|\s)#\d{1,3}\b/, `$1#${n}`);
   return out !== t ? out : '';
 }
+/** The episode number a program's show carries: its own field, else «الحلقة 1», «S03E24», «Episode 1» in its names. */
+export function episodeNumberOf(d) {
+  if (/^\d{1,3}$/.test(String(d?.episode_number ?? '').trim())) return Number(d.episode_number);
+  const m = String(d?.headline || '').match(/الحلقة\s+(\d{1,3})/) || String(d?.title || '').match(/\bS\d{1,2}E(\d{1,3})\b|\bEpisode\s+(\d{1,3})\b/i);
+  return m ? Number(m[1] || m[2]) : 0;
+}
+/**
+ * «حلقة جديدة بنفس البيانات» on a program (owner 2026-12-19: «ينسخ كل حاجة زي العروض»). A weekly show's names follow the
+ * new date; a program's carry an episode number instead («برنامج أشرطة توني ستورم - الحلقة 1 (الروتين اليومي) مترجمة»), so
+ * both came out empty. They move to the next free episode of the same season here. `names` are the copied episode's own
+ * («الروتين اليومي», «Mundanities»): kept for the owner to type over, and pointed at until they are. null = not a program.
+ */
+export function nextProgramEpisode(src, items = []) {
+  const own = episodeNumberOf(src);
+  if (!src || (src.show_type !== 'برنامج' && !own)) return null;
+  const season = (d) => String(d.season_number || (String(d.title || '').match(/\bS(\d{1,2})E\d/i) || [])[1] || 1).replace(/^0+/, '');
+  const same = (items || []).filter(d => d && d.collection === 'shows' && src.program_name && d.program_name === src.program_name && season(d) === season(src));
+  const number = own ? Math.max(own, ...same.map(episodeNumberOf)) + 1 : 0;
+  const move = (t) => (number && nextEpisodeTitle(t, number)) || String(t || '');
+  const names = [(String(src.headline || '').match(/الحلقة\s+\d{1,3}\s*\(([^)\d]{2,})\)/) || [])[1], (String(src.title || '').match(/\bEpisode\s+\d{1,3}\s*:\s*(\D{2,})$/i) || [])[1]].filter(Boolean).map(x => x.trim());
+  return { number, title: move(src.title), headline: move(src.headline), names };
+}
 /** The next free place in a nostalgia series: one after the highest episode already in it. */
 export function nextNostalgiaOrder(items, series) {
   const orders = (items || []).filter(d => d && d.collection === 'nostalgia' && d.nostalgia_series === series).map(d => Number(d.nostalgia_order) || 0);
@@ -180,7 +203,9 @@ export function descriptionFromHeadline(headline) {
   if (!h) return '';
   // «… مترجم» (عرض) and «… مترجمة» (حلقة) both: the word stays as written, once (Tough Enough episodes)
   const m = h.match(/\s*(مترجمة?)$/);
-  return m ? `${h.slice(0, m.index)} ${m[1]} بالكامل مع جميع النزالات والأحداث.` : `${h} بالكامل مع جميع النزالات والأحداث.`;
+  // a program has no matches: the owner's own words for one
+  const all = /^(?:برنامج|مسلسل)\s/.test(h) ? 'الأحداث والتفاصيل' : 'النزالات والأحداث';
+  return m ? `${h.slice(0, m.index)} ${m[1]} بالكامل مع جميع ${all}.` : `${h} بالكامل مع جميع ${all}.`;
 }
 export function hostName(url) { try { return new URL(url).hostname.replace(/^www\./, ''); } catch { return url; } }
 

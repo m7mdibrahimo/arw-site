@@ -4,7 +4,7 @@ import { api, content, siteData, addPending, trackLive, IS_LOCAL, getUser } from
 import { notify } from '../notify.js';
 import {
   COLLECTIONS, FEDERATIONS, parseFile, serializeFile, newFileSlug, isoLocal, dateOnly, toDate,
-  extractUrls, textToLines, nextHeadline, descriptionFromHeadline, hostName, checklist, syncEpisodeCode, dropStaleTemplateTags, nextEpisodeTitle, nextNostalgiaOrder,
+  extractUrls, textToLines, nextHeadline, descriptionFromHeadline, hostName, checklist, syncEpisodeCode, dropStaleTemplateTags, nextEpisodeTitle, nextNostalgiaOrder, nextProgramEpisode,
 } from '../schema.js';
 import { prepareImage, prepareImageFromUrl, kb } from '../image.js';
 import { html, raw, mount, $, $$, icon, toast, dialog, timeAgo, fmtDate, esc, can, sectionOf } from '../ui.js';
@@ -311,6 +311,7 @@ export async function renderEditor(page, collection, slug, { from = null } = {})
     // newest-added series first, so a new one sits at the top of the list (owner 2026-10-09)
     series: studioData.filter(d => d.collection === 'nostalgia_series').sort((a, b) => (Date.parse(b.added_at) || 0) - (Date.parse(a.added_at) || 0)),
     nostalgiaItems: studioData.filter(d => d.collection === 'nostalgia'),
+    showItems: studioData.filter(d => d.collection === 'shows'),
     tagSuggestions: [...new Set(studioData.flatMap(d => d.tags || []).concat(index.slice(0, 400).flatMap(i => i.tags || [])))].slice(0, 400),
     url: null,
     lib: lib && Array.isArray(lib.federations) ? newestLibFeds(lib, studioData.filter(d => d.collection === 'shows' && d.program_name)) : { federations: [], programs: {} },
@@ -439,14 +440,29 @@ function applyTemplate(src, { keepTitle = true } = {}) {
   S.template = { headline: src.headline, title: src.title, program: src.program_name, tags: [...(S.data.tags || [])] };
   if (src.collection === 'nostalgia') { S.auto.headline = !S.data.headline; S.auto.title = !S.data.title; S.auto.description = true; if (S.data.headline) S.data.description = descriptionFromHeadline(S.data.headline); return; }
   S.auto.headline = true; S.auto.title = !keepTitle || !S.data.title;
+  // A program: everything comes along, moved to the next episode (schema.js nextProgramEpisode)
+  const ep = S.collection === 'shows' ? nextProgramEpisode(src, S.showItems) : null;
+  if (ep) {
+    if (ep.number) S.data.episode_number = String(ep.number);
+    if (src.card_title) S.data.card_title = src.card_title;
+    if (src.library_federation) S.data.library_federation = libFedOfProgram(src.program_name) || src.library_federation;
+    Object.assign(S.template, { headline: ep.headline, title: ep.title, episode: true, names: ep.names });
+    // a name with a date in it waits for the new date, as a show's does; without one it is ready now
+    const dated = (t) => /\d{1,2}[./-]\d{1,2}[./-]\d{4}/.test(t);
+    if (!dated(ep.headline)) S.data.headline = ep.headline;
+    if (S.auto.title && !dated(ep.title)) S.data.title = ep.title;
+    if (S.data.headline) S.data.description = descriptionFromHeadline(S.data.headline);
+  }
   updateFromDate();
 }
 /** The event date drives the headline and title while they still follow the template. */
 function updateFromDate() {
   const ev = S.data.event_date;
   if (!S.template || !ev) return;
-  if (S.auto.headline) { const h = nextHeadline(S.template.headline, ev); if (h) S.data.headline = h; }
-  if (S.auto.title) { const t = nextHeadline(S.template.title, ev); if (t) S.data.title = t; }
+  // two episodes can air on one day (WWE LFG): the copied name with that same date is already the new episode's
+  const next = (t) => nextHeadline(t, ev) || (S.template.episode ? t : '');
+  if (S.auto.headline) { const h = next(S.template.headline); if (h) S.data.headline = h; }
+  if (S.auto.title) { const t = next(S.template.title); if (t) S.data.title = t; }
   if (S.auto.description && S.data.headline) S.data.description = descriptionFromHeadline(S.data.headline);
 }
 
@@ -493,6 +509,7 @@ function bindAll() {
     if (k === 'event_date') { updateFromDate(); setVal('#f-headline', S.data.headline); setVal('#f-title', S.data.title); setVal('#f-desc', S.data.description); }
     // The episode code in both titles follows the season/episode fields (INCIDENTS #166)
     if (k === 'episode_number' || k === 'season_number') {
+      if (S.template && S.template.episode) for (const x of ['title', 'headline']) S.template[x] = syncEpisodeCode(S.template[x], S.data.season_number, S.data.episode_number);
       S.data.title = syncEpisodeCode(S.data.title, S.data.season_number, S.data.episode_number);
       S.data.headline = syncEpisodeCode(S.data.headline, S.data.season_number, S.data.episode_number);
       if (S.auto.description && S.data.headline) S.data.description = descriptionFromHeadline(S.data.headline);
@@ -557,7 +574,8 @@ function bindHelpers() {
     if (!last) return toast(prog ? 'مفيش حلقات سابقة للبرنامج ده.' : 'اكتب اسم البرنامج الأول.', 'error');
     applyTemplate(last, { keepTitle: false });
     rerenderSection('basics'); rerenderSection('cover');
-    toast(`اتملت البيانات من «${last.headline || last.title}». اختار تاريخ العرض والعنوان هيتظبط لوحده.`, 'ok', 5000);
+    if (S.template.episode && S.data.headline) toast(`اتنسخت بيانات «${last.headline || last.title}» للحلقة رقم ${S.data.episode_number || ''}. راجع اسم الحلقة وتاريخها.`, 'ok', 5000);
+    else toast(`اتملت البيانات من «${last.headline || last.title}». اختار تاريخ العرض والعنوان هيتظبط لوحده.`, 'ok', 5000);
     markDirty();
   };
   const sh = $('#suggest-headline');
@@ -565,9 +583,10 @@ function bindHelpers() {
     if (!S.template) {
       const all = await siteData('studio-data.json');
       const last = all.filter(d => d.collection === S.collection && (!S.data.program_name || d.program_name === S.data.program_name) && d.headline).sort((a, b) => Date.parse(b.date) - Date.parse(a.date))[0];
-      if (last) S.template = { headline: last.headline, title: last.title };
+      const ep = last && S.collection === 'shows' ? nextProgramEpisode(last, S.showItems) : null;
+      if (last) S.template = { headline: last.headline, title: last.title, ...(ep ? { headline: ep.headline, title: ep.title, episode: true, names: ep.names } : {}) };
     }
-    const h = S.template && nextHeadline(S.template.headline, S.data.event_date || dateOnly());
+    const h = S.template && (nextHeadline(S.template.headline, S.data.event_date || dateOnly()) || (S.template.episode ? S.template.headline : ''));
     if (!h) return toast('اختار البرنامج وتاريخ العرض الأول عشان أقدر أقترح.', 'error');
     S.data.headline = h; S.auto.headline = true; setVal('#f-headline', h); markDirty();
   };
@@ -858,6 +877,9 @@ function refreshSide() {
   const ch = $('#checks');
   if (ch) {
     const list = checklist(S.collection, { ...S.data, body: S.body });
+    // a copied episode's own name still on the new one («الروتين اليومي» on episode 2)
+    const left = (S.template && !S.slug && S.template.names || []).filter(n => `${S.data.headline || ''}\n${S.data.title || ''}`.includes(n));
+    if (left.length) list.push({ ok: false, required: false, label: `اسم الحلقة لسه بتاع الحلقة اللي قبلها: ${left.join(' / ')}` });
     mount(ch, html`<ul class="checks">${list.map(c => html`<li class="${c.ok ? 'ok' : c.required ? 'bad' : 'warn'}">${icon(c.ok ? 'check' : c.required ? 'x' : 'alert')}<span>${c.label}</span>${!c.ok && c.required ? html`<em>مطلوب</em>` : ''}</li>`)}</ul>`);
   }
 }
