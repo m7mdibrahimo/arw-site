@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/sylvester-stallone-explains-how-steve-austin-broke-his-neck-botched-expendables-stunt": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T20:44:37.404Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
@@ -2344,10 +2349,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T16:16:46.263Z"
- },
- "https://www.wrestlinginc.com/2343012/wwe-jade-cargill-explains-fight-double-standard-women-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T16:12:00.940Z"
  }
 }
