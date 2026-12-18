@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2350149/tna-impact-december-17-2026-hated-loved-opinion-review": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T05:00:18.423Z"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2299,10 +2304,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T02:14:06.753Z"
- },
- "https://www.fightful.com/wrestling/the-demon-finn-balor-slays-gunther-at-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-13T01:35:04.047Z"
  }
 }
