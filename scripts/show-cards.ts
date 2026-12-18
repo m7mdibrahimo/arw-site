@@ -58,6 +58,10 @@ export async function runShowCards(ask: typeof queryGemini = queryGemini, now = 
   const key = (s: any) => `${programOf(s.program_name)}|${dayOf(s.event_date)}|${/تعليق/.test(`${s.title} ${s.program_name}`)}`;
   for (const s of shows) { const k = key(s), had = first.get(k); if (!had || s.file.replace(/^\d+-/, "").length < had.replace(/^\d+-/, "").length) first.set(k, s.file); }
 
+  // The Arabic-commentary copy of an evening has the same story: one reading serves both
+  const read = new Map<string, any>();
+  for (const f of fs.readdirSync(OUT)) { try { const c = JSON.parse(fs.readFileSync(path.join(OUT, f), "utf8")); if (c.matches && !c.error) read.set(c.hash, c); } catch { /* rewritten below */ } }
+
   let made = 0, asked = 0;
   for (const show of shows) {
     if (asked >= PER_RUN || geminiQuotaExhausted()) break;
@@ -76,13 +80,14 @@ export async function runShowCards(ask: typeof queryGemini = queryGemini, now = 
     }
     const hash = hashOf(story.body);
     if (old?.hash === hash && (old.matches || old.tries >= MAX_TRIES)) continue;
+    if (read.has(hash)) { fs.writeFileSync(file, JSON.stringify(read.get(hash), null, 1) + "\n"); made++; continue; }
     asked++;
     const answer = await ask(promptFor(story.title, story.body), true, 0.1, 4000);
     if (!answer) continue;
     let raw: any = null;
     try { raw = JSON.parse(answer.replace(/^```(?:json)?\s*|\s*```$/g, "")); } catch { /* counted as a failed try */ }
     const { card, error } = checkCard(raw, story.body);
-    if (card) { fs.writeFileSync(file, JSON.stringify({ hash, ...card }, null, 1) + "\n"); made++; console.log(`[Show Cards] ✅ ${slug}: ${card.matches.length} matches`); continue; }
+    if (card) { read.set(hash, { hash, ...card }); fs.writeFileSync(file, JSON.stringify({ hash, ...card }, null, 1) + "\n"); made++; console.log(`[Show Cards] ✅ ${slug}: ${card.matches.length} matches`); continue; }
     console.warn(`[Show Cards] ⚠️ ${slug}: ${error}`);
     // A card from the story's earlier text stays until the new one passes
     fs.writeFileSync(file, JSON.stringify({ ...(old?.matches ? old : {}), hash, tries: (old?.hash === hash ? old.tries || 0 : 0) + 1, error }, null, 1) + "\n");

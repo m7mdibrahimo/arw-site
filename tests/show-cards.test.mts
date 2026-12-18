@@ -48,6 +48,12 @@ test("a card with a name, a match or a result the story doesn't have is refused 
   assert.ok(checkCard(null, body).error);
 });
 
+test("a comma beside a name, a ringside name and a team spelled «المكون من» (#1784)", () => {
+  const b = "فازت بايج على بليك مونرو، وشهد النزال تدخلا.\n\n🏆 **الفائزة:** بايج\n\nهزم توجي ماكابي فريق ذا 946 المكون من هايز ومونتانا بمرافقة جايدا.\n\n🏆 **الفائز:** توجي ماكابي";
+  const { card } = checkCard({ matches: [{ sides: ["بايج", "بليك مونرو"] }, { sides: ["توجي ماكابي", "فريق ذا 946 المكون من هايز ومونتانا بمرافقة جايدا"] }] }, b);
+  assert.deepEqual(card.matches.map((m: any) => m.sides), [["بايج", "بليك مونرو"], ["توجي ماكابي", "فريق ذا 946 (هايز ومونتانا)"]]);
+});
+
 test("a show gets its own evening's story (#1784)", () => {
   const show = { program_name: "WWE NXT (تعليق عربي)", event_date: "2026-11-20" };
   const s = (title: string) => ({ title, body });
