@@ -264,6 +264,18 @@ async function main() {
   };
   const showLoss = { queries: diff(lostNow, lostBefore), pages: diff(lostPagesNow, lostPagesBefore).map((p: any) => ({ ...p, key: p.key.replace(ORIGIN, "") })), appearance: looks.map((x: any) => ({ date: x.keys[0], kind: x.keys[1], clicks: x.clicks, impressions: x.impressions, position: Number(x.position.toFixed(1)) })) };
 
+  // A search for one show by its date («عرض تي ان ايه امباكت 17.12.2026 مترجم»): which of our pages Google picks for it,
+  // the home page or the show's own (owner 2026-12-18: «جايلي الموقع الرئيسية مش الموضوع بتاع العرض نفسه», INCIDENTS
+  // #1773). The four weeks before the show pages fell (2026-12-09) beside the days since, then the newest searches.
+  const DATED_Q = "[0-9]{1,2} *[./-] *[0-9]{1,2}|[0-9]{1,2} *(يناير|فبراير|مارس|[اأإ]بريل|مايو|يونيو|يوليو|[اأ]غسطس|سبتمبر|[اأ]كتوبر|نوفمبر|ديسمبر)";
+  const kindOf = (u: string) => { const p = u.replace(ORIGIN, ""); return p === "/" ? "الرئيسية" : /^\/shows\/[^/]+\/$/.test(p) ? "صفحة العرض" : /^\/live\//.test(p) ? "البث" : /^\/library\//.test(p) ? "المكتبة" : "صفحات تانية"; };
+  const [datedBefore, datedSince] = await Promise.all([{ startDate: "2026-11-10", endDate: "2026-12-08" }, { startDate: "2026-12-09", endDate: day(0) }]
+    .map(w => ask({ ...w, dimensions: ["query", "page"], rowLimit: 5000, ...qf("query", "includingRegex", DATED_Q) })));
+  const byKind = (rows: any[]) => Object.entries(rows.reduce((m: any, x: any) => { const o = (m[kindOf(x.keys[1])] ||= { impressions: 0, clicks: 0, pos: 0, queries: 0 }); o.impressions += x.impressions; o.clicks += x.clicks; o.pos += x.position * x.impressions; o.queries++; return m; }, {}))
+    .map(([kind, o]: any) => ({ kind, impressions: o.impressions, clicks: o.clicks, queries: o.queries, position: Number((o.pos / Math.max(1, o.impressions)).toFixed(1)) })).sort((a, b) => b.impressions - a.impressions);
+  const dated = { before: byKind(datedBefore), since: byKind(datedSince), queries: [...datedSince].sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 60)
+    .map((x: any) => ({ query: x.keys[0], page: x.keys[1].replace(ORIGIN, ""), clicks: x.clicks, impressions: x.impressions, position: Number(x.position.toFixed(1)) })) };
+
   // Daily history, to see whether a change moved a search up or down.
   const histFile = path.join(OUT_DIR, "search-history.json");
   let history: any[] = [];
@@ -276,7 +288,7 @@ async function main() {
   fs.writeFileSync(histFile, JSON.stringify(history, null, 1) + "\n");
   const prevDay = history.length > 1 ? history[history.length - 2] : null;
 
-  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, daily: dayRows, recentShowQ, showLoss, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
+  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, daily: dayRows, recentShowQ, showLoss, dated, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
   const problems = findProblems(report);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.rmSync(path.join(OUT_DIR, "search-console-error.txt"), { force: true });
@@ -298,6 +310,11 @@ async function main() {
     "",
     "## بحث العروض في آخر ١٠ أيام",
     ...recentShowQ.map((x: any) => `- «${x.query}» ← ${decodeURI(x.page)} — ترتيب ${x.position}، ${x.impressions} ظهور، ${x.clicks} نقرة`),
+    "",
+    "## البحث باسم العرض وتاريخه: جوجل بيختار أنهي صفحة؟",
+    ...[["قبل ٩ ديسمبر (١٠ نوفمبر ← ٨ ديسمبر)", dated.before], ["من ٩ ديسمبر", dated.since]].flatMap(([h, rows]: any) => [`${h}:`, ...rows.map((x: any) => `- ${x.kind}: ${x.impressions} ظهور، ${x.clicks} نقرة، ${x.queries} بحث، ترتيب ${x.position}`)]),
+    "",
+    ...dated.queries.map((x: any) => `- «${x.query}» ← ${decodeURI(x.page)} — ترتيب ${x.position}، ${x.impressions} ظهور، ${x.clicks} نقرة`),
     "",
     "## صفحات العروض: آخر ٦ أيام قصاد الـ٦ اللي قبلهم",
     "الأكتر خسارة فوق — ظهور قبل ← ظهور دلوقتي (ترتيب قبل ← ترتيب دلوقتي)",
