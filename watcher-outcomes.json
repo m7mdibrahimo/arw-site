@@ -1,38 +1,33 @@
 {
- "https://www.ringsidenews.com/scrapped-plans-chris-jerichos-dexter-resurrection-role-revealed": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T15:09:46.008Z"
- },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:08:04.739Z"
+  "at": "2026-12-18T15:10:40.877Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:08:04.658Z"
+  "at": "2026-12-18T15:10:40.782Z"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:08:04.259Z"
+  "at": "2026-12-18T15:10:40.314Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:08:04.041Z"
+  "at": "2026-12-18T15:10:40.046Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:08:03.913Z"
+  "at": "2026-12-18T15:10:39.895Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:08:03.741Z",
+  "at": "2026-12-18T15:10:39.706Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -40,12 +35,17 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:08:03.657Z"
+  "at": "2026-12-18T15:10:39.615Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:08:03.467Z"
+  "at": "2026-12-18T15:10:39.407Z"
+ },
+ "https://www.ringsidenews.com/scrapped-plans-chris-jerichos-dexter-resurrection-role-revealed": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T15:09:46.008Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-17": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: بطولة AAA للوزن الخفيف، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فرق سداسي، المواجهة الرابعة: نزال فردي، المواجهة الخامسة: بطولة الولايات المتحدة، المواجهة السادسة: نزال فرق، الحدث الرئيسي (Main Event): نزال شوارع — اكتب الفائز زي المصدر وبالماضي",
