@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-18T21:30:30.041Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T21:30:30.041Z",
+  "checks": "649b28f08f"
+ },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
@@ -72,14 +80,6 @@
   "at": "2026-12-18T21:14:23.913Z",
   "tries": 4,
   "lastTry": "2026-12-18T21:14:23.913Z",
-  "checks": "649b28f08f"
- },
- "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-18T21:11:06.730Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T21:11:06.730Z",
   "checks": "649b28f08f"
  },
  "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
