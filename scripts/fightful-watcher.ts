@@ -76,11 +76,17 @@ interface WatcherState {
  */
 /** `tries`/`lastTry`: how many times Gemini was used on it without a story going out, and when last; `checks`: which checks judged that try. */
 export interface OutcomeNote { reason: string; retry: boolean; at: string; tries?: number; lastTry?: string; checks?: string }
+export const CHECK_FILES = ["scripts/news-qa.ts", "scripts/wrestler-names.json", "editorial/corrections.json"];
 let checksHash: string | undefined;
 /** Changes whenever a check or an automatic repair in news-qa.ts does. */
 export function checksVersion(): string {
   if (checksHash === undefined) {
-    try { checksHash = crypto.createHash("sha1").update(fs.readFileSync(path.join(process.cwd(), "scripts", "news-qa.ts"))).digest("hex").slice(0, 10); } catch { checksHash = ""; }
+    try {
+      // the glossary and the fixed corrections repair refusals too: Aerostar's story still waited six hours after its names went in (INCIDENTS #1766)
+      const hash = crypto.createHash("sha1");
+      for (const file of CHECK_FILES) hash.update(fs.readFileSync(path.join(process.cwd(), file)));
+      checksHash = hash.digest("hex").slice(0, 10);
+    } catch { checksHash = ""; }
   }
   return checksHash;
 }
