@@ -1,0 +1,22 @@
+{
+ "hash": "f9088dc74f6f",
+ "place": "مركز تدريب وتطوير المصارعين (WWE Performance Center) بمدينة أورلاندو في ولاية فلوريدا",
+ "matches": [
+  {
+   "label": "نزال (سيدات)",
+   "main": false,
+   "sides": [
+    "آنيا رون",
+    "جيانا كابري"
+   ]
+  },
+  {
+   "label": "نزال غونتلت للفرق (WWE ID Showcase Tag Team Gauntlet)",
+   "main": true,
+   "sides": [
+    "عصابة The MOG Squad",
+    "فريق WWE ID 1.0"
+   ]
+  }
+ ]
+}
