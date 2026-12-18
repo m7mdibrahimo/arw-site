@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/when-kelani-jordan-found-out-she-won-john-cena-classic": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يحصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T16:02:41.420Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T16:02:41.420Z",
+  "checks": "09fa1b2533"
+ },
  "https://www.fightful.com/wrestling/kris-statlander-talks-lodestone-participation-its-a-beautiful-thing-to-see-people-care-about-each-other": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -46,14 +54,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T15:59:23.354Z"
- },
- "https://www.ringsidenews.com/when-kelani-jordan-found-out-she-won-john-cena-classic": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فعل مثنى («يحصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T15:59:11.749Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T15:59:11.749Z",
-  "checks": "09fa1b2533"
  },
  "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
