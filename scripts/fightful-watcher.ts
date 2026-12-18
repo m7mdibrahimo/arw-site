@@ -5586,6 +5586,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   rewritten.title = dropTimezoneFromTitle(rewritten.title);
   // A results report's title date is the show's (US) date from the source, never today's UTC date
   rewritten.title = alignTitleDateToSource(rewritten.title, `${postUrl} ${rawTitle}`, draft.body);
+  // These date steps run after the blocking checks: a title they cut goes back to the checked one (INCIDENTS #1773)
+  if (/\s(?:ال|لل)$/.test(rewritten.title)) rewritten.title = draft.title;
   finalBody = draft.body;
   rewritten.tags = draft.tags;
 

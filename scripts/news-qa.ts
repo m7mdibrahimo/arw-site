@@ -1199,6 +1199,7 @@ const RULES: Rule[] = [
   // «ونزال أناركي في الأ، مرورا» for «Anarchy in the Arena»: the word was cut right after «ال» + one letter — «الأ/الح» alone is
   // never a word (Full Gear 2026 hated/loved, INCIDENTS #1322). «الف» (ألف) and «الـ» stay out.
   { code: "truncated_word", severity: "error", re: /(?<![\u0621-\u064A])ال[\u0621-\u0626\u0628-\u063A\u0642-\u0648](?![\u0621-\u064A])/g, message: "كلمة مقطوعة بعد «ال» + حرف واحد («أناركي في الأ» بدل «أناركي إن ذا أرينا») — اكتب الكلمة كاملة", fields: ["title", "body"] },
+  { code: "truncated_word", severity: "error", re: /(?<=\s)(?:ال|لل)\s*$/g, message: "العنوان مقطوع بعد «ال» — اكتب الكلمة الأخيرة كاملة", fields: ["title"] },
   { code: "truncated_word", severity: "error", re: /(?<=^|\s)[ءآأؤإئاتثجحخدذرزسشصضطظعغقمنهةى](?=\s)/g, message: "حرف منفرد — كلمة مبتورة (حصل: «ق ليحكم»، «تضرب الح للمرة»)", fields: ["title", "body"] },
   // A win by disqualification HAS a winner: «🤝 **النتيجة:** بلا نتيجة بسبب الاستبعاد» under «Fieras del Ring def. Depredadores
   // via Disqualification» (CMLL Viernes Espectacular 6/11, INCIDENTS #1132) told the reader nobody won.
@@ -2604,7 +2605,9 @@ export function tonightInTitle(title: string, now = Date.now()): string {
   const months = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
   const us = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "numeric", day: "numeric" }).formatToParts(new Date(now));
   const m = Number(us.find(p => p.type === "month")?.value) - 1, d = Number(us.find(p => p.type === "day")?.value);
-  const re = new RegExp(`\\s*(?:(?<=\\s)في\\s+)?(?:يوم|ليلة|بتاريخ)?\\s*(?:(?:الأحد|الاثنين|الإثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت)\\s+)?\\(?(\\d{1,2})\\s+(${months.join("|")})(?:\\s+\\d{4})?\\)?`, "g");
+  const re = new RegExp(`\\s*(?:(?<=\\s)في\\s+)?(?:(?<![ء-ي])(?:يوم|ليلة|بتاريخ))?\\s*(?:(?:الأحد|الاثنين|الإثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت)\\s+)?\\(?(\\d{1,2})\\s+(${months.join("|")})(?:\\s+\\d{4})?\\)?`, "g");
+  // «ليلة» only as a word of its own: «SmackDown الليلة (18 ديسمبر)» lost the end of «الليلة» with the date and went
+  // live as «… SmackDown ال» (INCIDENTS #1773)
   // «WWE RAW ال 12 أكتوبر» (the date came after a stray «ال») must not become «ال الليلة» (INCIDENTS #466),
   // nor «WWE RAW ل 16 نوفمبر» «ل الليلة» (INCIDENTS #1370)
   // A title that already says «الليلة» just loses the date: «عرض WWE NXT الليلة: … والموقع (15 ديسمبر)» went live with
