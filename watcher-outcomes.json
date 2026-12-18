@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T22:35:50.196Z",
+  "tries": 4,
+  "lastTry": "2026-12-18T21:43:25.330Z",
+  "checks": "ac99215cd0"
+ },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -128,14 +136,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T21:44:11.938Z"
- },
- "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
-  "reason": "المراجعة رفضته: فعل مثنى («يقضيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T21:43:25.330Z",
-  "tries": 4,
-  "lastTry": "2026-12-18T21:43:25.330Z",
-  "checks": "ac99215cd0"
  },
  "https://www.ringsidenews.com/elayna-black-quotes-her-mother-aj-lee-while-celebrating-tna-championship-victory": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
