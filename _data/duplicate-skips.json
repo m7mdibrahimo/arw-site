@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/penta-wins-wwe-survivor-series-elimination-match-dedicating-it-bronson-reed/": {
-    "matchedFile": "20261128175501-بينتا-يعلن-أن-فريق-المكسيك-سيهدي-نزال-survivor-series-إلى-برونسون-ريد.md",
-    "reason": "الخبر الجديد يتناول نفس الحدث وهو إهداء بينتا وفريق المكسيك نزال Survivor Series لروح برونسون ريد، والخبر المنشور بالفعل يغطي نفس التصريح والحدث.",
-    "at": "2026-11-29T01:26:17.332Z"
-  },
   "https://www.wrestlinginc.com/2330157/wwe-survivor-series-wargames-2026-penta-earns-win-team-mexico-return-traditional-match/": {
     "matchedFile": "20261129042953-بينتا-يفوز-لصالح-فريق-المكسيك-ويبقى-الناجي-الوحيد-في-عرض-wwe-survivor-series.md",
     "reason": "الخبر الجديد يعطي تفاصيل نفس نزال فريق المكسيك ضد فريق الولايات المتحدة في Survivor Series والنتيجة التي تم نشرها بالفعل في الخبر السابق.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261218003317-اتحاد-aew-ومنصة-trillertv-يتفق-على-حكم-قضائي-بقيمة-5-2-مليون-دولار.md",
     "reason": "الخبر الجديد يغطي نفس الحدث القضائي (الاتفاق على حكم الـ 5.2 مليون دولار وتأجيل التنفيذ) الذي تم تغطيته بالفعل في الخبر المنشور، ولا يقدم تطوراً جديداً جوهرياً.",
     "at": "2026-12-17T22:27:10.210Z"
+  },
+  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance/": {
+    "matchedFile": "20261218004648-شاكيل-أونيل-يلمح-إلى-ظهور-داخل-الحلبة-في-عرض-aew-revolution-2027.md",
+    "reason": "الخبر الجديد يتناول نفس التصريح الذي أدلى به شاكيل أونيل حول احتمالية ظهوره في عرض AEW Revolution 2027، ولا يقدم أي تطور جديد أو معلومة إضافية جوهرية تختلف عما تم نشره مسبقاً.",
+    "at": "2026-12-18T02:13:53.952Z"
   }
 }
