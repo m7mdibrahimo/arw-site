@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T00:08:15.415Z"
+ },
  "https://www.ringsidenews.com/matt-riddle-blocks-rko-attempt-edris-enofe-during-misfits-boxing-weigh": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -80,11 +85,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T23:56:38.282Z"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-17T23:48:46.657Z"
  },
  "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («ستدخلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
