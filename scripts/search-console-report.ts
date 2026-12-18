@@ -266,7 +266,7 @@ async function main() {
 
   // A search for one show by its date («عرض تي ان ايه امباكت 17.12.2026 مترجم»): which of our pages Google picks for it,
   // the home page or the show's own (owner 2026-12-18: «جايلي الموقع الرئيسية مش الموضوع بتاع العرض نفسه», INCIDENTS
-  // #1773). The four weeks before the show pages fell (2026-12-09) beside the days since, then the newest searches.
+  // #1782). The four weeks before the show pages fell (2026-12-09) beside the days since, then the newest searches.
   const DATED_Q = "[0-9]{1,2} *[./-] *[0-9]{1,2}|[0-9]{1,2} *(يناير|فبراير|مارس|[اأإ]بريل|مايو|يونيو|يوليو|[اأ]غسطس|سبتمبر|[اأ]كتوبر|نوفمبر|ديسمبر)";
   const kindOf = (u: string) => { const p = u.replace(ORIGIN, ""); return p === "/" ? "الرئيسية" : /^\/shows\/[^/]+\/$/.test(p) ? "صفحة العرض" : /^\/live\//.test(p) ? "البث" : /^\/library\//.test(p) ? "المكتبة" : "صفحات تانية"; };
   const [datedBefore, datedSince] = await Promise.all([{ startDate: "2026-11-10", endDate: "2026-12-08" }, { startDate: "2026-12-09", endDate: day(0) }]
