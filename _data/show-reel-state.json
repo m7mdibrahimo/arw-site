@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797603051639,
+    "lastAttempt": 1797603945709,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7347,15 +7347,11 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض ان اكس تي 15.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797603055282,
-    "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
-    },
-    "processing": [
-      "instagram_story"
-    ],
+    "lastAttempt": 1797603983002,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -7366,7 +7362,7 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض مين ايفنت 17.12.2026 مترجم",
-    "lastAttempt": 1797603056463,
+    "lastAttempt": 1797603984418,
     "errors": {
       "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -7384,6 +7380,19 @@
     "instagram_story": false,
     "title": "عرض ار او اتش اون اونر كلوب 17.12.2026 مترجم",
     "lastAttempt": 1797603100286,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261218160409-tna-impact-17-12-2026": {
+    "publishedAt": 1797604011961,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض تي ان ايه امباكت 17.12.2026 مترجم",
+    "lastAttempt": 1797604021338,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
