@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T02:49:04.007Z"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -57,11 +62,6 @@
   "tries": 2,
   "lastTry": "2026-12-18T02:46:29.210Z",
   "checks": "8be4efe532"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T02:46:17.118Z"
  },
  "https://www.fightful.com/wrestling/elayna-black-becomes-second-tna-knockouts-television-champion": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
