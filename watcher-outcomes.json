@@ -1,28 +1,23 @@
 {
- "https://www.fightful.com/wrestling/yota-tsuji-kaito-kiyomiya-more-announced-for-all-together-event": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T12:31:44.265Z"
- },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:30:25.580Z"
+  "at": "2026-12-18T12:34:38.183Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:30:25.338Z"
+  "at": "2026-12-18T12:34:37.961Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:30:25.199Z"
+  "at": "2026-12-18T12:34:37.830Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:30:24.968Z",
+  "at": "2026-12-18T12:34:37.653Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -30,17 +25,22 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:30:24.638Z"
+  "at": "2026-12-18T12:34:37.570Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:30:24.429Z"
+  "at": "2026-12-18T12:34:37.375Z"
  },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:30:24.236Z"
+  "at": "2026-12-18T12:34:37.193Z"
+ },
+ "https://www.fightful.com/wrestling/yota-tsuji-kaito-kiyomiya-more-announced-for-all-together-event": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T12:31:44.265Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-12-12-scores-300000-viewers-against-wwe-nxt-tlc": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
