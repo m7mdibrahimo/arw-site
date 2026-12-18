@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/current-date-wwe-smackdowns-return-three-hours": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T17:00:58.557Z",
+  "tries": 4,
+  "lastTry": "2026-12-18T17:00:58.557Z",
+  "checks": "391bcdc356"
+ },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -41,14 +49,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T16:56:19.527Z"
- },
- "https://www.ringsidenews.com/current-date-wwe-smackdowns-return-three-hours": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T16:56:10.708Z",
-  "tries": 3,
-  "lastTry": "2026-12-18T16:56:10.708Z",
-  "checks": "391bcdc356"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
