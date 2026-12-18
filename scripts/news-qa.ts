@@ -315,9 +315,24 @@ export function fixTrioLabelOfFour(text: string): string {
   return text.split(/(?<=\n)(?=\*\*(?:المواجهة|الحدث|النزال))/).map(block => {
     const head = block.match(/^\*\*(?:المواجهة|الحدث|النزال)[^\n]*فرق سداسي[^\n]*\*\*/);
     if (!head) return block;
-    const four = [...block.slice(head[0].length).matchAll(/\(([^()\n]+)\)/g)].some(m => glossaryNamesIn(m[1]) === 4);
+    const body = block.slice(head[0].length);
+    const four = [...body.matchAll(/\(([^()\n]+)\)/g)].some(m => glossaryNamesIn(m[1]) === 4)
+      // «فريق شين تايلور بروموشنز المكون من شين تايلور ولي موريارتي والكابتن شون دين وكارلي برافو كلا من …» — a side of
+      // four written as a plain list, no brackets (ROH TV 17 Dec, INCIDENTS #1762).
+      || [...body.matchAll(/(?:المكون|المكونة|المؤلف|المؤلفة|كلا|كلًا) من ([^.\n()،:]+?)(?= كلا من| كلًا من| (?:على|في|ضد|أمام|مع|بعد|بعدما|ليفوز|لينتزع|وفريق|وثنائي) |[.\n،]|$)/g)].some(m => sideOfFour(m[1]));
     return four ? block.replace(/فرق سداسي/g, "فرق ثماني") : block;
   }).join("");
+}
+
+/** A «و» list of exactly four names of two words or more («أ ب وج د وهـ و وز ح»), or four glossary names. */
+function sideOfFour(list: string): boolean {
+  if (glossaryNamesIn(list) === 4) return true;
+  const items: string[] = [];
+  for (const part of list.trim().split(/\s+و(?=[\u0621-\u064A])/)) {
+    if (items.length && part.trim().split(/\s+/).length < 2) items[items.length - 1] += " و" + part; // «مانس وارنر»
+    else items.push(part.trim());
+  }
+  return items.length === 4 && items.every(i => i.split(/\s+/).length >= 2);
 }
 
 /**
