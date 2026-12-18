@@ -1,31 +1,28 @@
 {
- "https://www.fightful.com/wrestling/new-level-the-young-bucks-know-we-are-the-greatest-tag-team-of-all-time": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T13:52:34.354Z",
-  "tries": 3,
-  "lastTry": "2026-12-18T13:52:34.354Z",
-  "checks": "15c30617c1"
+ "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T13:55:56.432Z"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:51:09.919Z"
+  "at": "2026-12-18T13:55:31.621Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:51:09.584Z"
+  "at": "2026-12-18T13:55:31.334Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:51:09.395Z"
+  "at": "2026-12-18T13:55:31.167Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:51:09.130Z",
+  "at": "2026-12-18T13:55:30.935Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -33,17 +30,25 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:51:09.008Z"
+  "at": "2026-12-18T13:55:30.825Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:51:08.723Z"
+  "at": "2026-12-18T13:55:30.576Z"
  },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:51:08.459Z"
+  "at": "2026-12-18T13:55:30.341Z"
+ },
+ "https://www.fightful.com/wrestling/new-level-the-young-bucks-know-we-are-the-greatest-tag-team-of-all-time": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T13:52:34.354Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T13:52:34.354Z",
+  "checks": "15c30617c1"
  },
  "https://www.wrestlinginc.com/2346720/big-boom-aj-travel-aew-full-gear-2026-faa-ground-stop": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2308,10 +2313,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T04:28:24.801Z"
- },
- "https://www.fightful.com/wrestling/revpro-live-in-london-114-results-12-6": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T04:24:19.226Z"
  }
 }
