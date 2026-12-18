@@ -1,28 +1,28 @@
 {
- "https://www.fightful.com/wrestling/wwe-nxt-tlc-draws-over-400000-viewers": {
+ "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-12-12-scores-300000-viewers-against-wwe-nxt-tlc": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-18T12:13:07.988Z"
+  "at": "2026-12-18T12:23:04.568Z"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:12:31.400Z"
+  "at": "2026-12-18T12:21:40.768Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:12:31.068Z"
+  "at": "2026-12-18T12:21:40.418Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:12:30.879Z"
+  "at": "2026-12-18T12:21:40.225Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:12:30.613Z",
+  "at": "2026-12-18T12:21:39.961Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -30,25 +30,30 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:12:30.487Z"
+  "at": "2026-12-18T12:21:39.838Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:12:30.201Z"
+  "at": "2026-12-18T12:21:39.545Z"
  },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:12:29.931Z"
+  "at": "2026-12-18T12:21:39.272Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T12:12:29.586Z",
+  "at": "2026-12-18T12:21:38.926Z",
   "tries": 5,
   "lastTry": "2026-12-17T16:07:45.851Z",
   "checks": "cb70406ab4"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-tlc-draws-over-400000-viewers": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T12:13:07.988Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-faces-marina-shafir-with-wheeler-yuta-as-guest-ref-at-f1rst-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2299,10 +2304,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-13T03:05:53.203Z"
- },
- "https://www.fightful.com/wrestling/lucha-libre-aaa-preview-start-time-how-to-watch-location-12-12": {
-  "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T03:05:53.136Z"
  }
 }

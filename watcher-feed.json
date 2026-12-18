@@ -1,5 +1,15 @@
 [
   {
+    "id": 344571,
+    "link": "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-12-12-scores-300000-viewers-against-wwe-nxt-tlc/",
+    "date": "2026-12-18T07:19:00",
+    "date_gmt": "2026-12-18T12:19:00",
+    "title": {
+      "rendered": "AEW Collision Winter Is Coming (12/12) Scores 300,000 Viewers Against WWE NXT TLC"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04215146/01-aew-collision-new-logo-2024-696x421-1.jpg"
+  },
+  {
     "id": 344568,
     "link": "https://www.fightful.com/wrestling/wwe-nxt-tlc-draws-over-400000-viewers/",
     "date": "2026-12-18T07:09:24",
@@ -288,15 +298,5 @@
       "rendered": "WWE Looking To Spotlight AAA&#8217;s La Parka In 2027"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/30140622/HQ_SPb2aYAA6y_B-scaled-e1788113197123.jpg"
-  },
-  {
-    "id": 344484,
-    "link": "https://www.fightful.com/wrestling/wwe-john-cena-classic-likely-to-return-in-2027/",
-    "date": "2026-12-17T13:27:18",
-    "date_gmt": "2026-12-17T18:27:18",
-    "title": {
-      "rendered": "WWE John Cena Classic Likely To Return In 2027"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/12134547/images-27.jpg"
   }
 ]
