@@ -1,4 +1,25 @@
 {
+ "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T23:12:46.595Z"
+ },
+ "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («تنفيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T23:12:46.517Z",
+  "tries": 5,
+  "lastTry": "2026-12-18T23:12:46.517Z",
+  "checks": "f0b2edaf5e"
+ },
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: فعل مثنى (حلا محل/يوقعا عقودا…) ممنوع — اجمع الفعل أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
+  "retry": true,
+  "at": "2026-12-18T23:12:29.114Z",
+  "tries": 9,
+  "lastTry": "2026-12-18T23:12:29.114Z",
+  "checks": "f0b2edaf5e"
+ },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -69,11 +90,6 @@
   "lastTry": "2026-12-18T22:06:02.265Z",
   "checks": "ac99215cd0"
  },
- "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T22:50:16.302Z"
- },
  "https://www.fightful.com/wrestling/charles-mason-to-defend-hog-world-title-against-samuel-shaw-at-hog-repentance": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -106,22 +122,6 @@
   "at": "2026-12-18T22:14:25.824Z",
   "tries": 11,
   "lastTry": "2026-12-18T22:11:17.678Z",
-  "checks": "ac99215cd0"
- },
- "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T22:12:29.839Z",
-  "tries": 4,
-  "lastTry": "2026-12-18T22:12:29.839Z",
-  "checks": "ac99215cd0"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys",
-  "retry": true,
-  "at": "2026-12-18T22:09:16.602Z",
-  "tries": 8,
-  "lastTry": "2026-12-18T22:09:16.602Z",
   "checks": "ac99215cd0"
  },
  "https://www.fightful.com/wrestling/f1rst-wrestling-super-secret-show-or-something-whatever-results-12-17": {
