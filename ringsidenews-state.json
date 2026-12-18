@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802274372,
-    802274381,
     802274386,
     802274394,
     802274408,
@@ -999,9 +997,11 @@
     802284709,
     802284757,
     802284758,
-    802284769
+    802284769,
+    802284750,
+    802284780
   ],
-  "lastChecked": "2026-12-18T19:28:28.069Z",
+  "lastChecked": "2026-12-18T19:50:45.028Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1025,19 +1025,6 @@
         "WWE News",
         "Bryan Danielson",
         "Nikki Bella"
-      ]
-    },
-    {
-      "title": "Elayna Black Recreates CM Punk’s Refrigerator Photo After TNA Title Win",
-      "link": "https://www.ringsidenews.com/elayna-black-recreates-cm-punks-refrigerator-photo-tna-title-win/",
-      "guid": "https://www.ringsidenews.com/?p=2284750",
-      "pubDate": "Fri, 18 Dec 2026 18:09:53 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/elayna-black-recreates-cm-punks-refrigerator-photo-after-tna-title-win-46.jpg?x62082",
-      "categories": [
-        "TNA Wrestling News",
-        "WWE News",
-        "CM Punk",
-        "Elayna Black"
       ]
     }
   ]

@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jonathan-coachman-explains-why-mjf-best-talker-business-today": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T19:50:45.026Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
@@ -42,6 +47,22 @@
   "retry": false,
   "at": "2026-12-18T19:48:36.681Z"
  },
+ "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T19:48:05.012Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T19:48:05.012Z",
+  "checks": "0f64d6fa40"
+ },
+ "https://www.ringsidenews.com/elayna-black-recreates-cm-punks-refrigerator-photo-tna-title-win": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T19:47:37.642Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T18:55:40.659Z",
+  "checks": "7b06f4b66e"
+ },
  "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يناديانها») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -74,14 +95,6 @@
   "lastTry": "2026-12-18T19:10:39.227Z",
   "checks": "7b06f4b66e"
  },
- "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T19:08:27.047Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T19:08:27.047Z",
-  "checks": "7b06f4b66e"
- },
  "https://www.fightful.com/wrestling/jordan-oliver-set-for-2027-jersey-j-cup-tna-impact-highlights-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -91,14 +104,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T19:02:35.766Z"
- },
- "https://www.ringsidenews.com/elayna-black-recreates-cm-punks-refrigerator-photo-tna-title-win": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
-  "retry": true,
-  "at": "2026-12-18T18:55:40.659Z",
-  "tries": 3,
-  "lastTry": "2026-12-18T18:55:40.659Z",
-  "checks": "7b06f4b66e"
  },
  "https://www.ringsidenews.com/nikki-bella-claims-she-hates-center-attention-outside-wwe": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2341,10 +2346,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-13T14:57:30.864Z"
- },
- "https://www.fightful.com/wrestling/mercedes-mone-defending-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-13T14:53:09.288Z"
  }
 }
