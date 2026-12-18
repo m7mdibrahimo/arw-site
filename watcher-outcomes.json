@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350249/wwe-smackdown-viewership-ratings-december-11-2026": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chelsea Green",
+  "retry": true,
+  "at": "2026-12-18T17:40:04.397Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T17:40:04.397Z",
+  "checks": "7b06f4b66e"
+ },
  "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2329,10 +2337,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-13T11:51:47.776Z"
- },
- "https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-12-2026-mascara-dorada-vs-barbaro-cavernario-united-empire-more": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T10:44:59.891Z"
  }
 }

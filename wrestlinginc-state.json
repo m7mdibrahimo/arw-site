@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    4853662436,
     4331415455,
     2146830820,
     2573661962,
@@ -999,10 +998,18 @@
     2320150018,
     1892369433,
     4720855941,
-    4227988976
+    4227988976,
+    2275397690
   ],
-  "lastChecked": "2026-12-18T17:30:52.403Z",
+  "lastChecked": "2026-12-18T17:40:04.400Z",
   "waiting": [
+    {
+      "title": "WWE Smackdown Viewership & Ratings Report: 12/11/2026",
+      "link": "https://www.wrestlinginc.com/2350249/wwe-smackdown-viewership-ratings-december-11-2026/",
+      "guid": "https://www.wrestlinginc.com/2350249/wwe-smackdown-viewership-ratings-december-11-2026/",
+      "pubDate": "Fri, 18 Dec 2026 17:30:00 +0000",
+      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-viewership-ratings-report-12112026/l-intro-1797594792.jpg"
+    },
     {
       "title": "Update On TNA Status Of The Righteous & Elayna Black",
       "link": "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status/",
