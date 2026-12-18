@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/tna-wrestlings-2027-touring-schedule-through-june-revealed": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T18:33:20.844Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
@@ -50,9 +55,9 @@
  "https://www.ringsidenews.com/elayna-black-recreates-cm-punks-refrigerator-photo-tna-title-win": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
   "retry": true,
-  "at": "2026-12-18T18:13:21.170Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T18:13:21.170Z",
+  "at": "2026-12-18T18:32:14.918Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T18:32:14.918Z",
   "checks": "7b06f4b66e"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
@@ -2335,10 +2340,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T13:34:26.520Z"
- },
- "https://www.ringsidenews.com/jim-cornette-says-wwe-should-give-bronson-reeds-family-millions-instead-relying-gofundme-t-shirt-sales": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T13:30:12.825Z"
  }
 }
