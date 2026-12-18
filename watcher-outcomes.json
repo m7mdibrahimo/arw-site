@@ -4,6 +4,11 @@
   "retry": false,
   "at": "2026-12-18T04:13:37.578Z"
  },
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2026-12-18T04:13:37.514Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -49,11 +54,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T04:13:35.505Z"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T03:58:44.462Z"
  },
  "https://www.wrestlinginc.com/2350134/tna-impact-aj-francis-jason-hotch-international-champion-becomes-new-win": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",

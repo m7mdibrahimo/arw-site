@@ -1,14 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2330159/wwe-elimination-chamber-2027-announces-date-venue-february-27-newark-new-jersey/": {
-    "matchedFile": "20261129043814-عرض-wwe-elimination-chamber-2027-يقام-يوم-27-فبراير-في-نيوارك-بولاية-نيو-جيرسي.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث (الإعلان الرسمي عن موعد ومكان Elimination Chamber 2027) الذي تم تغطيته بالفعل في الخبر رقم 1.",
-    "at": "2026-11-29T02:00:09.123Z"
-  },
-  "https://www.wrestlinginc.com/2330162/wwe-survivor-series-wargames-2026-liv-morgan-judgment-day-retains/": {
-    "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
-    "reason": "الخبر الجديد يغطي نتيجة نزال على بطولة العالم للسيدات بين ليف مورغان وبيكي لينش في عرض WWE Survivor Series: WarGames 2026، وهو نفس العرض الذي تمت تغطية نتائجه وأحداثه بشكل مسبق في الخبر المنشور رقم 0.",
-    "at": "2026-11-29T02:59:10.694Z"
-  },
   "https://www.fightful.com/wrestling/watch-survivor-series-wargames-post-show-nov-28-2026/": {
     "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
     "reason": "الخبر الجديد عبارة عن فيديو لما بعد العرض (Post-Show) يتضمن ردود أفعال النجوم على أحداث العرض الذي تم تغطيته بالفعل في الخبر رقم 0، ولا يعتبر تطوراً جديداً أو نتيجة إضافية بل هو جزء من التغطية الشاملة للحدث نفسه.",
@@ -2498,5 +2488,15 @@
     "matchedFile": "20261218055945-نتائج-عرض-tna-impact-17-ديسمبر-2026-فوز-ليون-سلاتر-في-الحدث-الرئيسي.md",
     "reason": "الخبر الجديد يتحدث عن نتائج عرض TNA iMPACT بتاريخ 17 ديسمبر 2026، وهو نفس العرض الذي تم نشر تقرير نتائجه بالفعل في الخبر رقم [1]، حيث أن تفاصيل النزالات والنتائج المذكورة في الخبر الجديد تتعارض مع النتائج الموثقة في التقرير الشامل للعرض.",
     "at": "2026-12-18T03:58:56.627Z"
+  },
+  "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results/": {
+    "matchedFile": "20261218055945-نتائج-عرض-tna-impact-17-ديسمبر-2026-فوز-ليون-سلاتر-في-الحدث-الرئيسي.md",
+    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
+    "at": "2026-12-18T04:13:37.518Z"
+  },
+  "https://www.wrestlinginc.com/2350140/tna-impact-leon-slater-rich-swann-world-champion-remains-defeating/": {
+    "matchedFile": "20261218055945-نتائج-عرض-tna-impact-17-ديسمبر-2026-فوز-ليون-سلاتر-في-الحدث-الرئيسي.md",
+    "reason": "الخبر الجديد يغطي نتائج نزال الحدث الرئيسي في عرض TNA iMPACT بتاريخ 17 ديسمبر، وهو نفس العرض الذي تم نشر تقرير نتائج كامل له في الخبر رقم 0.",
+    "at": "2026-12-18T04:13:50.358Z"
   }
 }
