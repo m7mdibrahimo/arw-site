@@ -1,10 +1,31 @@
 {
+ "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T22:06:02.347Z"
+ },
+ "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Paul Levesque",
+  "retry": true,
+  "at": "2026-12-18T22:06:02.265Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T22:06:02.265Z",
+  "checks": "ac99215cd0"
+ },
  "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
   "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
   "at": "2026-12-18T22:05:03.502Z",
   "tries": 7,
   "lastTry": "2026-12-18T22:05:03.502Z",
+  "checks": "ac99215cd0"
+ },
+ "https://www.fightful.com/wrestling/mystery-wrestling-sells-out-second-show-during-aew-revolution-week": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-18T22:02:42.878Z",
+  "tries": 5,
+  "lastTry": "2026-12-18T22:02:42.878Z",
   "checks": "ac99215cd0"
  },
  "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
@@ -15,25 +36,20 @@
   "lastTry": "2026-12-18T22:02:39.429Z",
   "checks": "ac99215cd0"
  },
- "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T21:58:19.918Z"
- },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
-  "at": "2026-12-18T21:58:19.572Z"
+  "at": "2026-12-18T22:01:38.784Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T21:58:19.523Z"
+  "at": "2026-12-18T22:01:38.708Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T21:58:19.368Z",
+  "at": "2026-12-18T22:01:38.478Z",
   "tries": 6,
   "lastTry": "2026-12-18T17:59:24.734Z",
   "checks": "7b06f4b66e"
@@ -41,17 +57,17 @@
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T21:58:19.195Z"
+  "at": "2026-12-18T22:01:38.216Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T21:58:19.112Z"
+  "at": "2026-12-18T22:01:38.091Z"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T21:58:18.704Z"
+  "at": "2026-12-18T22:01:37.473Z"
  },
  "https://www.fightful.com/wrestling/f1rst-wrestling-super-secret-show-or-something-whatever-results-12-17": {
   "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز",
@@ -79,14 +95,6 @@
   "lastTry": "2026-12-18T21:43:25.330Z",
   "checks": "ac99215cd0"
  },
- "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T21:40:53.399Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T21:40:53.399Z",
-  "checks": "649b28f08f"
- },
  "https://www.ringsidenews.com/elayna-black-quotes-her-mother-aj-lee-while-celebrating-tna-championship-victory": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -111,14 +119,6 @@
   "at": "2026-12-18T21:20:57.126Z",
   "tries": 10,
   "lastTry": "2026-12-18T21:20:57.126Z",
-  "checks": "649b28f08f"
- },
- "https://www.fightful.com/wrestling/mystery-wrestling-sells-out-second-show-during-aew-revolution-week": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T21:14:23.913Z",
-  "tries": 4,
-  "lastTry": "2026-12-18T21:14:23.913Z",
   "checks": "649b28f08f"
  },
  "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
