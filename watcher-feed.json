@@ -1,13 +1,23 @@
 [
   {
+    "id": 344578,
+    "link": "https://www.fightful.com/wrestling/new-level-the-young-bucks-know-we-are-the-greatest-tag-team-of-all-time/",
+    "date": "2026-12-18T08:09:13",
+    "date_gmt": "2026-12-18T13:09:13",
+    "title": {
+      "rendered": "New Level: The Young Bucks Know We Are The Greatest Tag Team Of All Time"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/21213545/DSC03699-e1792632973645.png"
+  },
+  {
     "id": 344530,
-    "link": "https://www.fightful.com/?p=344530",
+    "link": "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-18/",
     "date": "2026-12-18T08:00:00",
     "date_gmt": "2026-12-18T13:00:00",
     "title": {
       "rendered": "WWE SmackDown Preview, Start Time, How To Watch, Location (12/18)"
     },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/17184623/20261216_SD_Match_TrickDP_16x9_fri.jpg?v=20261217234651"
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/17184623/20261216_SD_Match_TrickDP_16x9_fri.jpg"
   },
   {
     "id": 344576,
@@ -288,15 +298,5 @@
       "rendered": "Logan Paul No Longer Scheduled To Make In-Ring Return At WWE&#8217;s Post-Christmas House Show At MSG"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/15220739/HK5m0gxWsAAs0ko.jpg"
-  },
-  {
-    "id": 344108,
-    "link": "https://www.fightful.com/wrestling/dann-read-says-pro-wrestling-eve-has-been-working-on-the-wrestle-queendom-10-venue-looking-at-going-international-in-2027/",
-    "date": "2026-12-17T14:00:00",
-    "date_gmt": "2026-12-17T19:00:00",
-    "title": {
-      "rendered": "Dann Read Says Pro Wrestling EVE Has Been Working On The Wrestle Queendom 10 Venue, Looking At Going International In 2027"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15112637/maxresdefault-85.jpg"
   }
 ]
