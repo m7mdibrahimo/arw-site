@@ -20,10 +20,11 @@
       '.arw-anchor{position:fixed;left:0;right:0;bottom:0;z-index:905;background:rgba(255,255,255,.96);box-shadow:0 -1px 6px rgba(0,0,0,.12);padding:3px 0}' +
       'html.arw-dark .arw-anchor{background:rgba(20,20,24,.96)}' +
       '.arw-anchor-x{position:absolute;top:50%;left:1px;transform:translateY(-50%);width:24px;height:28px;border:0;background:transparent;color:#777;font-size:20px;line-height:28px;padding:0;cursor:pointer}' +
-      '.arw-nudge{position:fixed;left:8px;right:8px;bottom:0;z-index:906;display:flex;align-items:center;gap:8px;margin:0 auto 6px;max-width:560px;padding:8px 10px;border-radius:10px;background:#1f2937;color:#fff;font-size:13px;line-height:1.5;box-shadow:0 2px 10px rgba(0,0,0,.25)}' +
-      '.arw-nudge-t{flex:1}.arw-nudge-go{flex:none;background:#f5b301;color:#111;font-weight:800;border-radius:8px;padding:5px 10px;text-decoration:none;white-space:nowrap}' +
-      '.arw-nudge-x{flex:none;border:0;background:transparent;color:#cbd5e1;font-size:18px;line-height:1;padding:2px 4px;cursor:pointer}' +
-      'html.arw-is-prem .arw-sb,html.arw-is-prem .arw-rail,html.arw-is-prem .arw-anchor,html.arw-is-prem .arw-nudge{display:none!important}';
+      '.arw-adn{position:fixed;left:8px;right:8px;bottom:0;z-index:906;display:flex;align-items:center;gap:12px;margin:0 auto 6px;max-width:560px;padding:10px 12px;border-radius:12px;background:#1e2530;color:#fff;font-family:Cairo,Tajawal,sans-serif;font-size:12.5px;line-height:1.6;direction:rtl}' +
+      '.arw-adn-n{flex:none;min-width:44px;text-align:center;font-size:26px;font-weight:900;line-height:1.2;color:#f4b352}.arw-adn-t{flex:1;min-width:0}.arw-adn-t b{display:block;font-size:13.5px}' +
+      '.arw-adn-go{flex:none;background:#f2a53c;color:#1e2530;font-size:13px;font-weight:800;border-radius:8px;padding:6px 12px;text-decoration:none;white-space:nowrap}' +
+      '.arw-adn-x{flex:none;border:0;background:transparent;color:#cbd5e1;font-size:20px;line-height:1;padding:6px 4px;cursor:pointer}' +
+      'html.arw-is-prem .arw-sb,html.arw-is-prem .arw-rail,html.arw-is-prem .arw-anchor,html.arw-is-prem .arw-adn{display:none!important}';
     document.head.appendChild(s);
   }
 
@@ -231,27 +232,38 @@
     if (due) st.r = (st.r || 0) + 1;
     mem = st;
     try { localStorage.setItem('arw-pop-st', JSON.stringify(st)); } catch (x) {}
-    if (due) { window.open(url, '_blank', 'noopener'); nudge(st.r); }
+    if (due) { window.open(url, '_blank', 'noopener'); nudge(countAd()); }
     return due;
   }
 
-  // after every C.nudge.every-th pop, a small note at the bottom: tired of ads? the membership has none (owner 2026-12-12:
-  // «اقرفهم بالاعلانات لدرجة انهم يشتركو … بطريقة غير مباشرة … وعايز الموقع امن»). A small bar under the page's
-  // content, never over it, with its own close button that opens nothing — the kind Google leaves alone. At most once
-  // in C.nudge.minutes.
+  // how many pops opened for this visitor this month, on this device only: a true number, never a made-up one
+  // (owner 2026-12-18, from a picture: «نفذ»)
+  var adsM = null;
+  function countAd() {
+    var d = new Date(), m = d.getFullYear() + '-' + (d.getMonth() + 1), s = adsM;
+    try { s = JSON.parse(localStorage.getItem('arw-ads-m') || 'null') || s; } catch (x) {}
+    adsM = { m: m, n: (s && s.m === m ? Number(s.n) || 0 : 0) + 1 };
+    try { localStorage.setItem('arw-ads-m', JSON.stringify(adsM)); } catch (x) {}
+    return adsM.n;
+  }
+  // after every C.nudge.every-th pop, a small bar at the bottom: the ads that opened for this visitor this month, and that
+  // a member gets none. At most once in C.nudge.minutes, with a close button that opens nothing — the kind Google leaves
+  // alone. Its class is its own: as «arw-nudge» it took assets/features.css's opacity 0 and nobody ever saw it (#1768).
   var nb = null;
-  function nudge(r) {
+  function nudge(n) {
     var N = C.nudge;
-    if (!N || !r || r % Math.max(1, Number(N.every) || 5) || nb) return;
+    if (!N || !n || n % Math.max(1, Number(N.every) || 5) || nb) return;
     var last = 0; try { last = Number(localStorage.getItem('arw-nudge-t')) || 0; } catch (x) {}
     if (Date.now() - last < (Number(N.minutes) || 30) * 6e4) return;
     if (/^\/(premium|account)(\/|$)/.test(location.pathname)) return;
     try { localStorage.setItem('arw-nudge-t', String(Date.now())); } catch (x) {}
+    var inv = document.querySelector('.arw-inv-bar'); // one membership bar at a time (assets/invite.js)
+    if (inv && inv.parentNode) { inv.parentNode.removeChild(inv); document.documentElement.classList.remove('arw-inv-bar-on'); }
     nb = document.createElement('div');
-    nb.className = 'arw-nudge'; nb.setAttribute('role', 'status');
-    nb.innerHTML = '<span class="arw-nudge-t">سئمت الإعلانات؟ تصفّح الموقع بلا أي إعلان مع العضوية المميزة</span>' +
-      '<a class="arw-nudge-go" href="/premium/">اشترك الآن</a><button type="button" class="arw-nudge-x" aria-label="إغلاق">×</button>';
-    nb.querySelector('.arw-nudge-x').addEventListener('click', function () { if (nb && nb.parentNode) nb.parentNode.removeChild(nb); nb = null; lift(); });
+    nb.className = 'arw-adn'; nb.setAttribute('role', 'status');
+    nb.innerHTML = '<span class="arw-adn-n">' + n + '</span><span class="arw-adn-t"><b>إعلانات فُتحت لك هذا الشهر</b>والمشترك لا يُفتح له أي إعلان</span>' +
+      '<a class="arw-adn-go" href="/premium/">اشترك</a><button type="button" class="arw-adn-x" aria-label="إغلاق">×</button>';
+    nb.querySelector('.arw-adn-x').addEventListener('click', function () { if (nb && nb.parentNode) nb.parentNode.removeChild(nb); nb = null; lift(); });
     document.body.appendChild(nb);
     lift();
   }
@@ -272,7 +284,7 @@
       // علي اي حاجة في الاطارات او الاعلانات سواء علامة اكس او كلوز او اي حاجة تفتح صفحة منبثقة علطول»). Left out only
       // what opens its own pop already: the box before a show or page, the waiting page's button, a download card, and
       // the players (below). On the window, before anything in the page can stop the click.
-      if (t && t.closest && t.closest('.arw-pr,.arw-go,.arw-nudge,.dl-site-card,' + PLAYER)) return;
+      if (t && t.closest && t.closest('.arw-pr,.arw-go,.arw-adn,.dl-site-card,' + PLAYER)) return;
       // never a close button, ours or a network's (owner 2026-12-12, later: «لو في اي حاجة ممكن جوجل بسببها يخلي موقعي
       // يضيع من خانات البحث … شيلها»): an ad opening from «×» or «Close» is the «misleading» element Chrome's review
       // names, and a site found doing it loses its pops and may be marked in Google — the close buttons of 12-10 are out

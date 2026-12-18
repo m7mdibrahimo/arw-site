@@ -34,8 +34,8 @@
   function daysLeft(ms) { return Math.max(0, Math.ceil((ms - Date.now()) / 864e5)); }
 
   // the price, in this visitor's own currency (GET /premium/where). The way it's shown (owner 2026-12-09: «الاسعار …
-  // يكون فيها لفت نظر عشان المشترك ميحسش انه غالي»): each plan's price a month, with the month plan's price struck beside
-  // it; the saving in money or in free months; the year first and chosen; the price a day under the total. Every number
+  // يكون فيها لفت نظر عشان المشترك ميحسش انه غالي»): each plan's price a day (owner 2026-12-18, from a picture:
+  // «نفذ»), with its whole price under it; the saving in money or in free months; the year first and chosen; the price a month under the total. Every number
   // is worked out from the worker's prices, never written here, and never a made-up discount or countdown.
   function perMonth(id) {
     var v = OFFERS[id].price / MONTHS_OF[id];
@@ -52,7 +52,7 @@
     var step = cents ? 0.01 : 0.5, c = Math.ceil(x / step - 1e-9) * step, under = c - x > step / 100;
     var n = cents ? Math.round(c * 100) : Math.round(c * 10) / 10;
     var u = cents ? (n <= 10 ? 'سنتات' : 'سنتًا') : UNIT;
-    return (under ? 'أقل من ' : '') + n + ' ' + u + ' في اليوم';
+    return (under ? 'أقل من ' : '') + (!cents && n === 2 ? 'جنيهين' : n + ' ' + u) + ' في اليوم';
   }
   function drawPlan() {
     if (!OFFERS) return;
@@ -60,9 +60,8 @@
     $$('.pm-plan-opt').forEach(function (b) {
       var id = b.getAttribute('data-plan'), on = id === plan, m = MONTHS_OF[id];
       b.classList.toggle('is-on', on); b.setAttribute('aria-checked', String(on));
-      $('.pm-po-price i', b).textContent = perMonth(id);
-      $('.pm-po-price small', b).textContent = UNIT;
-      $('.pm-po-was', b).textContent = m > 1 ? OFFERS.m1.price : '';
+      $('.pm-po-price', b).textContent = perDay(id);
+      $('.pm-po-per', b).textContent = OFFERS[id].price + ' ' + UNIT + ' عن ' + (m === 12 ? 'سنة كاملة' : m === 3 ? '3 شهور' : 'شهر');
       if (m > 1) {
         var saved = OFFERS.m1.price * m - OFFERS[id].price;
         $('em', b).textContent = m >= 12 && freeMonths(id) ? freeMonths(id) : (saved === 1 && UNIT === 'دولار' ? 'وفر دولارًا' : saved > 0 ? 'وفر ' + saved + ' ' + UNIT : '');
@@ -73,7 +72,7 @@
     $('.pm-amount-n').textContent = o.price;
     $('.pm-amount-c').textContent = UNIT;
     $('.pm-amount-for').textContent = '/ ' + (EN ? (months === 1 ? 'month' : months === 3 ? '3 months' : 'full year') : FOR[plan]);
-    $('.pm-per-month').textContent = EN ? '' : (months > 1 ? 'تدفع مرة واحدة، يعني ' : 'يعني ') + perDay(plan);
+    $('.pm-per-month').textContent = EN ? '' : (months > 1 ? 'تدفع مرة واحدة، يعني ' + perMonth(plan) + ' ' + UNIT + ' في الشهر' : '');
     var line = $('.pm-price-line');
     if (line) { $('.pm-pl-n', line).textContent = perMonth('m12') + ' ' + UNIT; line.hidden = false; }
     root.classList.add('pm-priced');

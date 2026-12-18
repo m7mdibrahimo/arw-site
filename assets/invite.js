@@ -91,7 +91,7 @@
     if (Number(get('arw-inv-bar')) > Date.now() - 2 * DAY) return;
     var shown = false;
     function show() {
-      if (shown || D.querySelector('.arw-inv-bg') || D.documentElement.classList.contains('arw-blk')) return;
+      if (shown || D.querySelector('.arw-inv-bg,.arw-adn') || D.documentElement.classList.contains('arw-blk')) return;
       shown = true; W.removeEventListener('scroll', onScroll);
       var nav = D.querySelector('.arw-bottom-nav');
       var nb = nav && getComputedStyle(nav).display !== 'none' ? nav.offsetHeight : 0;

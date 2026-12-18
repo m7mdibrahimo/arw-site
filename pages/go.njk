@@ -305,9 +305,11 @@ eleventyExcludeFromCollections: true
 button.go-btn{border:0;cursor:pointer}
 .go-prep-on .go-wait,.go-ready .go-wait{display:none}.go-prep-on .go-step,.go-s2 .go-step{display:block}.go-prep-on .go-prep{display:flex}.go-ready .go-btn#goBtn{display:flex}
 .go-note{font-size:13px;color:var(--muted);margin:14px 0 0}
-.go-prem{display:flex;align-items:center;gap:12px;margin:16px 0;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);text-decoration:none;color:var(--ink)}
-.go-prem b{display:block;font-family:'Cairo',sans-serif;font-size:15px}.go-prem small{color:var(--muted);font-size:13px}
-.go-prem .go2{margin-inline-start:auto;flex:none;font-weight:800;font-size:14px;color:var(--teal)}
+.go-vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:420px;margin:18px auto 0;padding-top:18px;border-top:1px solid var(--line);text-align:right}
+.go-vs div{padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg);font-size:13.5px;line-height:1.7}
+.go-vs .is-pm{border-color:var(--gold);background:var(--gold-soft)}
+.go-vs b{display:block;font-family:'Cairo',sans-serif;font-size:14px}
+.go-vs .go-prem{grid-column:1 / -1;display:block;padding:11px 14px;border-radius:12px;background:var(--gold);color:#1e2530;font-family:'Cairo',sans-serif;font-size:15px;font-weight:800;text-align:center;text-decoration:none}
 .go-bad{display:none}.go-is-bad .go-card>*{display:none}.go-is-bad .go-card>.go-bad{display:block}
 </style>
 </head>
@@ -358,13 +360,14 @@ button.go-btn{border:0;cursor:pointer}
       انتقل إلى رابط التحميل
     </a>
     <p class="go-note">ينقلك الزر إلى موقع التحميل نفسه، ولا يحمّل أي شيء على جهازك من هذه الصفحة.</p>
+    <div class="go-vs">
+      <div><b>بدون عضوية</b>ثلاث خطوات وانتظار، وإعلان مع كل خطوة</div>
+      <div class="is-pm"><b>مع العضوية المميزة</b>ضغطة واحدة، بلا هذه الصفحة ولا إعلاناتها</div>
+      <a class="go-prem" href="/premium/">اشترك وحمّل مباشرة</a>
+    </div>
     <div class="go-bad"><h1>هذا الرابط غير صالح</h1><p class="go-host">هذه صفحة الانتظار قبل التحميل، وتفتح من زر التحميل في صفحة العرض. ارجع إلى صفحة العرض واختر رابط التحميل مرة أخرى.</p><a class="go-btn" style="display:flex" href="/shows/">تصفح العروض</a></div>
   </section>
   <div class="arw-ad" data-arw-ad="inline"></div>
-  <a class="go-prem" href="/premium/">
-    <span><b>حمّل بدون انتظار وبدون إعلانات</b><small>مع العضوية المميزة: تحميل مباشر وسريع، وكل العروض قبل الجميع.</small></span>
-    <span class="go2">اشترك</span>
-  </a>
   <div class="arw-ad" data-arw-ad="native"></div>
 </main>
 <script id="arw-go-js">

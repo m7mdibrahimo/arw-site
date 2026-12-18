@@ -750,7 +750,7 @@ test('the plans page shows each price a month, the saving and the price a day, f
   assert.deepEqual([us.perMonth('m1'), us.perMonth('m3'), us.perMonth('m12')], [3, 2.67, 2.33]);
   assert.equal(eg.freeMonths('m12'), 'أكثر من شهرين مجانًا');
   assert.equal(us.freeMonths('m12'), 'أكثر من شهرين مجانًا');
-  assert.equal(eg.perDay('m12'), 'أقل من 2 جنيه في اليوم');
+  assert.equal(eg.perDay('m12'), 'أقل من جنيهين في اليوم');
   assert.equal(eg.perDay('m1'), '2.5 جنيه في اليوم');
   assert.equal(us.perDay('m12'), 'أقل من 8 سنتات في اليوم');
   assert.equal(us.perDay('m1'), '10 سنتات في اليوم');

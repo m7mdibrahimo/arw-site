@@ -127,7 +127,7 @@ test('the pop: the first click of a visit, then every third click and every serv
   const opened: number[] = [];
   const mk = (S: Record<string, string>) => ({ getItem: (k: string) => S[k] ?? null, setItem: (k: string, v: string) => { S[k] = v; } });
   const load = () => new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', 'var fromSite = function () { return true; };' + src + 'return popNow;')(
-    { pop: { url: 'https://ad.example/x', every: 3, seconds: 30 } }, { open: () => opened.push(now), arwShowAds: () => true }, mk(store), mk(sess), { now: () => now });
+    { pop: { url: 'https://ad.example/x', every: 3, seconds: 30 } }, { open: () => opened.push(now), arwShowAds: () => true }, mk(store), mk(sess), Object.assign(function () { return new Date(now); }, { now: () => now }));
   let popNow = load();
   const click = (server = false) => { now += 15e3; return popNow(server); };
   assert.equal(click(), true, 'the very first click');
@@ -146,7 +146,7 @@ test('the pop: the first click of a visit, then every third click and every serv
   // two networks take turns, one pop each
   { const urls: string[] = []; const S2: Record<string, string> = {}, T2: Record<string, string> = {}; let t2 = Date.parse('2026-12-12T18:00:00');
     const pn = new Function('C', 'window', 'localStorage', 'sessionStorage', 'Date', 'var fromSite = function () { return true; };' + src + 'return popNow;')(
-      { pop: { urls: ['https://a.example/1', 'https://b.example/2'], every: 1, seconds: 5 } }, { open: (u: string) => urls.push(u), arwShowAds: () => true }, mk(S2), mk(T2), { now: () => t2 });
+      { pop: { urls: ['https://a.example/1', 'https://b.example/2'], every: 1, seconds: 5 } }, { open: (u: string) => urls.push(u), arwShowAds: () => true }, mk(S2), mk(T2), Object.assign(function () { return new Date(t2); }, { now: () => t2 }));
     for (let i = 0; i < 4; i++) { t2 += 6000; pn(false); }
     assert.deepEqual(urls, ['https://a.example/1', 'https://b.example/2', 'https://a.example/1', 'https://b.example/2']); }
   assert.ok(sx.includes('.arw-pr,'), 'never from the box before the show (its own button opens one)'); // close buttons do since 2026-12-10 (owner)
@@ -327,9 +327,16 @@ test('the safe extras: a pinned phone strip and a «tired of ads?» note every 5
   const ti = fs.readFileSync(path.join(__dirname, '../_includes/theme-init.njk'), 'utf8');
   assert.match(ti, /"nudge": ads\.nudge/);
   assert.match(sx, /anchor\(\); social\(\);/);
-  assert.match(sx, /\.arw-pr,\.arw-go,\.arw-nudge,/, 'the note\'s own link opens no pop');
-  assert.match(sx, /html\.arw-is-prem \.arw-anchor,html\.arw-is-prem \.arw-nudge\{display:none!important\}/);
+  assert.match(sx, /\.arw-pr,\.arw-go,\.arw-adn,/, 'the note\'s own link opens no pop');
+  assert.match(sx, /html\.arw-is-prem \.arw-anchor,html\.arw-is-prem \.arw-adn\{display:none!important\}/);
   assert.match(sx, /if \(nb\) \{ nb\.style\.bottom/);
+  assert.doesNotMatch(sx, /className = 'arw-nudge'/, 'that class belongs to assets/features.css, which draws it at opacity 0 (#1768)');
+  // the counter: this month's pops on this device, starting again with a new month (owner 2026-12-18)
+  const src = sx.slice(sx.indexOf('  var adsM = null;'), sx.indexOf('  // after every C.nudge.every-th pop'));
+  const box: any = { v: null };
+  const at = (iso: string) => new Function('localStorage', 'Date', src + 'return countAd;')({ getItem: () => box.v, setItem: (_: string, v: string) => { box.v = v; } }, class { getFullYear() { return Number(iso.slice(0, 4)); } getMonth() { return Number(iso.slice(5, 7)) - 1; } });
+  assert.deepEqual([at('2026-12')(), at('2026-12')(), at('2026-12')()], [1, 2, 3]);
+  assert.equal(at('2027-01')(), 1);
 });
 
 test('INCIDENTS #1686: the second network\'s over-the-page ads never load on the page a visitor lands on', () => {
