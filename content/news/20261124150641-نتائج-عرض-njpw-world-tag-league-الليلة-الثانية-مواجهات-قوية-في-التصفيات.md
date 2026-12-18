@@ -1,6 +1,7 @@
 ---
 federation: NJPW
-title: "نتائج عرض NJPW World Tag League (الليلة الثانية): مواجهات قوية في التصفيات"
+title: "نتائج عرض NJPW World Tag League (الليلة الثانية): فوز وور دراغونز على يونايتد إمباير"
+permalink: "/news/نتائج-عرض-njpw-world-tag-league-الليلة-الثانية-مواجهات-قوية-في-التصفيات/index.html"
 date: 2026-11-24T15:06:41.000+03:00
 published_at: 2026-11-24T18:55:12.320Z
 source_id: 340624

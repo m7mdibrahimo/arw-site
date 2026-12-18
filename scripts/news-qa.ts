@@ -532,6 +532,19 @@ export function dqWinAsTitleChange(text: string, sourceText: string): string | n
 }
 
 /**
+ * «نزال أسلحة مفتوحة» is the Weapons Wild Match. A Falls Count Anywhere rematch went live as «نزال أسلحة مفتوحة»
+ * (AEW Worlds End 2026 preview, WrathLander vs Brawling Birds, INCIDENTS #1761). When the source names no weapons /
+ * hardcore / no-DQ stipulation (a Street Fight is «نزال شوارع», INCIDENTS #938), a sentence calling a match «أسلحة مفتوحة» is an invented match type. Returns it, or null.
+ */
+export function weaponsMatchNotInSource(text: string, sourceText: string): string | null {
+  if (/weapons?|hardcore|no[- ]?holds|no[- ]?disqualification|no[- ]?DQ|extreme rules|tables?,? ladders|TLC|kendo/i.test(String(sourceText || ""))) return null;
+  for (const sentence of String(text || "").split(/[.\n؛]+/)) {
+    if (/أسلحة\s+مفتوحة/.test(sentence)) return sentence.trim();
+  }
+  return null;
+}
+
+/**
  * A results report whose tag and multi-person matches came out as a bare «🏆 الفائزون: X وY (بفوزهم على …)» line
  * with no match heading, hanging under the match before it: WWE NXT Live 20 Nov had headings 1, 2, 4, 6, 7 and four
  * winners (3, 5, 8 and the main event) inside other matches' blocks (INCIDENTS #1465). Each extra result line in one
@@ -2042,6 +2055,10 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   // year after «هذا الأسبوع» — a relative period needs no year and the year tells the reader nothing.
   const periodYear = /(?:هذا|لهذا|خلال|في)\s+(?:الأسبوع|الشهر|اليوم|الليلة)(?:\s+(?:الجاري|الحالي|الماضي))?\s*\(?\s*20\d\d\)?\s*$/.exec((title || "").trim());
   if (periodYear) issues.push({ code: "title_vague_topic", severity: "error", field: "title", message: "سنة بعد «هذا الأسبوع/الشهر» في آخر العنوان ملهاش معنى — احذف السنة واكتب الخبر نفسه (أسماء أبرز الرابحين/الخاسرين)", excerpt: periodYear[0] });
+  // «نتائج عرض NWA Powerrr (12 ديسمبر 2026): مواجهات قوية وتصفيات مثيرة» (INCIDENTS #1761): a results headline whose
+  // whole subtitle is praise for «the matches» names nobody and tells the reader nothing. Name the main result.
+  const hypeResults = /^نتائج\s[^:]*:\s*(?:ال)?(?:مواجهات|نزالات|أحداث|لحظات|معارك)\s+(?:ال)?(?:قوية|مثيرة|نارية|حماسية|مشتعلة|حاسمة|مميزة|كبيرة|قوية)(?=\s|$)[^:]*$/.exec((title || "").trim());
+  if (hypeResults) issues.push({ code: "title_vague_topic", severity: "error", field: "title", message: "عنوان النتائج كلام عام («مواجهات قوية وتصفيات مثيرة») من غير أي نتيجة — اكتب أهم نتيجة: «نتائج عرض X (التاريخ): فوز فلان على فلان»", excerpt: hypeResults[0] });
   const missingPrep = titleMissingPreposition(title || "");
   const champsOnly = titleChampionsWithoutName(title || "");
   if (champsOnly) issues.push({ code: "title_champions_no_name", severity: "error", field: "title", message: "العنوان بيذكر صاحب الكلام بلقبه بس («أبطال AEW العالمي للفرق:») — اكتب اسمه («ذا يانغ باكس:»)", excerpt: champsOnly });
