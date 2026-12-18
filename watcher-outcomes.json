@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-viewership-sees-increase-december-15-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T17:08:01.306Z"
+ },
  "https://www.fightful.com/wrestling/chris-sabin-basic-fundamentals-really-need-to-make-a-comeback-in-wrestling": {
   "reason": "المراجعة رفضته: فعل مثنى («يتمنيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -14,6 +19,11 @@
   "tries": 3,
   "lastTry": "2026-12-18T17:05:34.841Z",
   "checks": "391bcdc356"
+ },
+ "https://www.ringsidenews.com/tna-impact-viewership-sees-drop-december-10-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
+  "retry": false,
+  "at": "2026-12-18T17:05:31.241Z"
  },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2324,15 +2334,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T08:38:59.652Z"
- },
- "https://www.wrestlinginc.com/2344447/wwe-nxt-tlc-3-things-hated-loved-opinion-review": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T08:33:56.676Z"
- },
- "https://www.fightful.com/wrestling/mjf-offers-to-pay-for-a-fan-to-attend-aew-dynamite-for-a-very-specific-reason": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": true,
-  "at": "2026-12-13T08:21:41.450Z"
  }
 }
