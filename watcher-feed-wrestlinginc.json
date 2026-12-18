@@ -1,5 +1,15 @@
 [
   {
+    "id": 1504714879,
+    "link": "https://www.wrestlinginc.com/2350172/wwe-john-cena-classic-confirms-title-not-defended/",
+    "date": "Fri, 18 Dec 2026 15:00:00 +0000",
+    "date_gmt": "2026-12-18T15:00:00.000Z",
+    "title": {
+      "rendered": "WWE's John Cena Confirms John Cena Classic Titles Will Not Be Defended"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-john-cena-confirms-john-cena-classic-titles-will-not-be-defended/l-intro-1797581232.jpg"
+  },
+  {
     "id": 3625488834,
     "link": "https://www.wrestlinginc.com/2350165/backstage-report-wwe-views-aaa-star-la-parka/",
     "date": "Fri, 18 Dec 2026 14:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "The Rock Responds To 'Retirement' Talk After WWE Survivor Series 2026 Appearance"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/the-rock-responds-to-retirement-talk-after-wwe-survivor-series-2026-appearance/l-intro-1797492984.jpg"
-  },
-  {
-    "id": 5153087040,
-    "link": "https://www.wrestlinginc.com/2348908/aew-tony-khan-tribute-wwe-bronson-reed/",
-    "date": "Thu, 17 Dec 2026 15:30:00 +0000",
-    "date_gmt": "2026-12-17T15:30:00.000Z",
-    "title": {
-      "rendered": "Tony Khan Discusses AEW Tribute For Late WWE Star Bronson Reed"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/tony-khan-discusses-aew-tribute-for-late-wwe-star-bronson-reed/l-intro-1797489512.jpg"
   }
 ]
