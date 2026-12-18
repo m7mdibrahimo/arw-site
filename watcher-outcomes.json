@@ -37,6 +37,22 @@
   "retry": false,
   "at": "2026-12-18T22:55:25.052Z"
  },
+ "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يناديانها») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T22:55:12.676Z",
+  "tries": 8,
+  "lastTry": "2026-12-18T22:55:12.676Z",
+  "checks": "f0b2edaf5e"
+ },
+ "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يواعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T22:55:00.614Z",
+  "tries": 9,
+  "lastTry": "2026-12-18T22:55:00.614Z",
+  "checks": "f0b2edaf5e"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -106,22 +122,6 @@
   "at": "2026-12-18T22:09:16.602Z",
   "tries": 8,
   "lastTry": "2026-12-18T22:09:16.602Z",
-  "checks": "ac99215cd0"
- },
- "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T22:07:08.319Z",
-  "tries": 8,
-  "lastTry": "2026-12-18T22:07:08.319Z",
-  "checks": "ac99215cd0"
- },
- "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
-  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-18T22:05:03.502Z",
-  "tries": 7,
-  "lastTry": "2026-12-18T22:05:03.502Z",
   "checks": "ac99215cd0"
  },
  "https://www.fightful.com/wrestling/f1rst-wrestling-super-secret-show-or-something-whatever-results-12-17": {
