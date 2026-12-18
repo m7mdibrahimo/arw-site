@@ -8,7 +8,9 @@
   'use strict';
   var API = 'https://arw-site-bot.m7mdibrahimpc.workers.dev', DAY = 864e5;
   var slots = [].slice.call(document.querySelectorAll('[data-club]'));
-  if (!slots.length) return;
+  // a link to the board, shown once there is a board to see: names on it, or a member who may add theirs
+  var link = document.querySelector('[data-club-link]');
+  if (!slots.length && !link) return;
   var session = null;
   try { session = JSON.parse(localStorage.getItem('arw-member') || 'null'); } catch (e) {}
   if (!session || !session.token) session = null;
@@ -146,6 +148,7 @@
       else send('/premium/honor', { on: b.getAttribute('data-honor') === '1' }, slot);
     });
   }
+  if (link) load().then(function () { if ((state.honor || []).length || (premium && !(mem && mem.official))) link.hidden = false; });
   var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { io.unobserve(x.target); open(x.target); } }); }, { rootMargin: '700px 0px' }) : null;
   slots.forEach(function (s) { if (!io || location.hash === '#' + s.id) open(s); else io.observe(s); });
 })();

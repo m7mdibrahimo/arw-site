@@ -89,6 +89,7 @@ test('the pages: the slots and the script, never the class that features.css hid
   const prem = fs.readFileSync('pages/premium.njk', 'utf8'), home = fs.readFileSync('index.njk', 'utf8'), js = fs.readFileSync('assets/club.js', 'utf8');
   for (const k of ['missed', 'poll', 'honor']) assert.ok(prem.includes(`data-club="${k}"`), k);
   assert.ok(home.indexOf('data-club="one"') > home.indexOf('id="full-shows"'), 'under the shows, never over them');
+  assert.match(fs.readFileSync('pages/community.njk', 'utf8'), /href="\/premium\/#honor" data-club-link hidden>/, 'no link to an empty board');
   assert.match(js, /x\.pub <= now && x\.pub > now - 7 \* DAY/, 'only a show that has opened to everyone, this week');
   assert.doesNotMatch(js, /تخفيض|خصم/, 'no discounts, ever (owner 2026-12-18)');
   const ahead = new Function(js.slice(js.indexOf('  function count('), js.indexOf('  function since(')) + 'return ahead;')();
