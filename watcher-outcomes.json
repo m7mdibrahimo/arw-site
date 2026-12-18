@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T00:28:31.649Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -70,11 +75,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T00:20:11.969Z"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T00:08:15.415Z"
  },
  "https://www.ringsidenews.com/matt-riddle-blocks-rko-attempt-edris-enofe-during-misfits-boxing-weigh": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
