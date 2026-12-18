@@ -14433,6 +14433,8 @@
  {"wrong":"عنوان للرسل","right":"عنوان للمرسل","note":"return address = عنوان المرسل (أشرطة توني ستورم، INCIDENTS #1779)"},
  {"wrong":"(?<=أنا (?:[ء-ي]+ )?)(?<w>و?)فضولي(?:ة)? لمعرفة","right":"$<w>أريد معرفة","regex":true,"note":"I'm curious اتترجمت حرفي «فضولي لمعرفة» (بيشوف وغونتر، INCIDENTS #1779)"},
  {"wrong":"(?:عامين|سنتين|أربعة وعشرين شهرا) وصفه(?:ما|م|ا) ب(?:ال)?(?<a>استثنائي|رائع|مذهل|ناجح|مميز)(?:ين|ة)","right":"فترة وصفها بال$<a>ة","regex":true,"note":"two phenomenal years طلعت «أربعة وعشرين شهرا وصفهم بالاستثنائيين» (توني خان، INCIDENTS #1779)"},
- {"wrong":"يعبر عن امتنانه للضغط في الحدث","right":"يرحب بضغط الحدث","note":"grateful for the pressure ترجمة حرفية (كايل فليتشر، INCIDENTS #1779)"}
+ {"wrong":"يعبر عن امتنانه للضغط في الحدث","right":"يرحب بضغط الحدث","note":"grateful for the pressure ترجمة حرفية (كايل فليتشر، INCIDENTS #1779)"},
+ {"wrong":"World Collide","right":"Worlds Collide","note":"اسم الحدث Worlds Collide، والمصدر نفسه كتبه غلط (كودي رودز، INCIDENTS #1780)"},
+ {"wrong":"(?<![ء-ي])سأكون مشوش(?:ا|ة) عاطفيا","right":"سأستغرب كثيرا","regex":true,"note":"I would be very confused emotionally ترجمة حرفية (كودي رودز، INCIDENTS #1780)"}
  ]
 }
