@@ -27204,6 +27204,18 @@
     "renderedAt": 1797580304141
   },
   {
+    "videoUrl": "/videos/reel-20261218153709-wwe-main-event-17-12-2026.mp4",
+    "filename": "reel-20261218153709-wwe-main-event-17-12-2026.mp4",
+    "title": "عرض مين ايفنت 17.12.2026 مترجم",
+    "secondaryTitle": "WWE Main Event 17.12.2026",
+    "description": "عرض مين ايفنت مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261218153709-wwe-main-event-17-12-2026",
+    "kind": "show",
+    "slug": "20261218153709-wwe-main-event-17-12-2026",
+    "image": "/content/images/p6su780rw7pjb1z0.jpg",
+    "renderedAt": 1797601518118
+  },
+  {
     "videoUrl": "/videos/reel-20261218153456-wwe-nxt-15-12-2026-تعليق-عربي.mp4",
     "filename": "reel-20261218153456-wwe-nxt-15-12-2026-تعليق-عربي.mp4",
     "title": "عرض ان اكس تي 15.12.2026 (تعليق عربي)",
@@ -27213,6 +27225,6 @@
     "kind": "show",
     "slug": "20261218153456-wwe-nxt-15-12-2026-تعليق-عربي",
     "image": "/content/images/3azldsnhq5gtyr5l.jpg",
-    "renderedAt": 1797601182118
+    "renderedAt": 1797601619698
   }
 ]
