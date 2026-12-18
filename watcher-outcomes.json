@@ -1,41 +1,38 @@
 {
- "https://www.ringsidenews.com/when-kelani-jordan-found-out-she-won-john-cena-classic": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فعل مثنى («يحصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T15:59:11.749Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T15:59:11.749Z",
-  "checks": "09fa1b2533"
+ "https://www.fightful.com/wrestling/kris-statlander-talks-lodestone-participation-its-a-beautiful-thing-to-see-people-care-about-each-other": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T16:02:32.583Z"
  },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:53:02.848Z"
+  "at": "2026-12-18T15:59:24.730Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:53:02.743Z"
+  "at": "2026-12-18T15:59:24.638Z"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:53:02.222Z"
+  "at": "2026-12-18T15:59:24.199Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:53:01.939Z"
+  "at": "2026-12-18T15:59:23.957Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:53:01.775Z"
+  "at": "2026-12-18T15:59:23.818Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:53:01.549Z",
+  "at": "2026-12-18T15:59:23.637Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -43,12 +40,20 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:53:01.443Z"
+  "at": "2026-12-18T15:59:23.554Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T15:53:01.197Z"
+  "at": "2026-12-18T15:59:23.354Z"
+ },
+ "https://www.ringsidenews.com/when-kelani-jordan-found-out-she-won-john-cena-classic": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فعل مثنى («يحصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T15:59:11.749Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T15:59:11.749Z",
+  "checks": "09fa1b2533"
  },
  "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
@@ -2317,10 +2322,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:10.309Z"
- },
- "https://www.fightful.com/wrestling/eight-man-tag-team-match-mjf-kyle-fletcher-face-to-face-more-added-to-12-16-aew-dynamite-collision": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:10.173Z"
  }
 }
