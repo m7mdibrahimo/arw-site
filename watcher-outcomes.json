@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
+  "retry": true,
+  "at": "2026-12-18T19:10:39.227Z",
+  "tries": 5,
+  "lastTry": "2026-12-18T19:10:39.227Z",
+  "checks": "7b06f4b66e"
+ },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
@@ -119,14 +127,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T17:35:52.848Z"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
-  "retry": true,
-  "at": "2026-12-18T17:30:52.400Z",
-  "tries": 4,
-  "lastTry": "2026-12-18T17:30:52.400Z",
-  "checks": "7b06f4b66e"
  },
  "https://www.fightful.com/wrestling/jerry-lawler-street-sign-stolen-in-memphis": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
