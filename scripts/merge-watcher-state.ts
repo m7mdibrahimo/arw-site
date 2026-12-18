@@ -7,6 +7,7 @@
 // reset their social state, re-posting them to Telegram/Facebook (2026-09-24).
 //   npx tsx scripts/merge-watcher-state.ts <saved-local-copy> <state-file>
 import fs from "fs";
+import path from "path";
 import { execFileSync } from "child_process";
 
 export function mergeStates(local: any, remote: any): any {
@@ -38,8 +39,22 @@ export function mergeOutcomes(local: Record<string, any>, remote: Record<string,
   return Object.fromEntries(Object.entries(out).sort((a, b) => String(b[1].at).localeCompare(String(a[1].at))).slice(0, 400));
 }
 
+/** The workflow's own pull gives up when a file this run edited was deleted on main: this run's commit then still sits
+ *  on the old main and every push is refused. Finish the job here, the remote copy winning (INCIDENTS #1789). */
+export function finishPull(cwd = process.cwd()): boolean {
+  try {
+    execFileSync("git", ["merge-base", "--is-ancestor", "origin/main", "HEAD"], { cwd, stdio: "ignore" });
+    return false;
+  } catch { /* still behind main */ }
+  execFileSync("bash", [path.join(__dirname, "pull-keep-remote.sh"), "main"], { cwd, stdio: "inherit" });
+  return true;
+}
+
 if (require.main === module) {
   const [savedLocal, target] = process.argv.slice(2);
+  if (process.env.GITHUB_ACTIONS && target === "watcher-state.json") {
+    try { finishPull(); } catch (e) { console.error("pull not finished:", e); }
+  }
   if (!fs.existsSync(savedLocal) || !fs.existsSync(target)) process.exit(0);
   try {
     const merged = mergeStates(JSON.parse(fs.readFileSync(savedLocal, "utf-8")), JSON.parse(fs.readFileSync(target, "utf-8")));
