@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/scrapped-plans-chris-jerichos-dexter-resurrection-role-revealed": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T15:09:46.008Z"
+ },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2311,10 +2316,5 @@
   "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:08.953Z"
- },
- "https://www.fightful.com/wrestling/jackson-drake-receives-assist-from-vanity-project-to-retain-north-american-title-at-nxt-tlc": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:08.582Z"
  }
 }
