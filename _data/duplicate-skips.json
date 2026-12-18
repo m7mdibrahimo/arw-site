@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2330157/wwe-survivor-series-wargames-2026-penta-earns-win-team-mexico-return-traditional-match/": {
-    "matchedFile": "20261129042953-بينتا-يفوز-لصالح-فريق-المكسيك-ويبقى-الناجي-الوحيد-في-عرض-wwe-survivor-series.md",
-    "reason": "الخبر الجديد يعطي تفاصيل نفس نزال فريق المكسيك ضد فريق الولايات المتحدة في Survivor Series والنتيجة التي تم نشرها بالفعل في الخبر السابق.",
-    "at": "2026-11-29T01:59:17.656Z"
-  },
   "https://www.wrestlinginc.com/2330159/wwe-elimination-chamber-2027-announces-date-venue-february-27-newark-new-jersey/": {
     "matchedFile": "20261129043814-عرض-wwe-elimination-chamber-2027-يقام-يوم-27-فبراير-في-نيوارك-بولاية-نيو-جيرسي.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (الإعلان الرسمي عن موعد ومكان Elimination Chamber 2027) الذي تم تغطيته بالفعل في الخبر رقم 1.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261218004648-شاكيل-أونيل-يلمح-إلى-ظهور-داخل-الحلبة-في-عرض-aew-revolution-2027.md",
     "reason": "الخبر الجديد يتناول نفس التصريح الذي أدلى به شاكيل أونيل حول احتمالية ظهوره في عرض AEW Revolution 2027، ولا يقدم أي تطور جديد أو معلومة إضافية جوهرية تختلف عما تم نشره مسبقاً.",
     "at": "2026-12-18T02:13:53.952Z"
+  },
+  "https://www.wrestlinginc.com/2350137/tna-impact-indi-hartwell-shayna-baszler-knockouts-title-retains-battle-ends-draw/": {
+    "matchedFile": "20261218055945-نتائج-عرض-tna-impact-17-ديسمبر-2026-فوز-ليون-سلاتر-في-الحدث-الرئيسي.md",
+    "reason": "الخبر الجديد يتحدث عن نتائج عرض TNA iMPACT بتاريخ 17 ديسمبر 2026، وهو نفس العرض الذي تم نشر تقرير نتائجه بالفعل في الخبر رقم [1]، حيث أن تفاصيل النزالات والنتائج المذكورة في الخبر الجديد تتعارض مع النتائج الموثقة في التقرير الشامل للعرض.",
+    "at": "2026-12-18T03:58:56.627Z"
   }
 }
