@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
+  "retry": true,
+  "at": "2026-12-18T17:30:52.400Z",
+  "tries": 4,
+  "lastTry": "2026-12-18T17:30:52.400Z",
+  "checks": "7b06f4b66e"
+ },
  "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -97,14 +105,6 @@
   "at": "2026-12-18T16:28:39.551Z",
   "tries": 2,
   "lastTry": "2026-12-18T16:28:39.551Z",
-  "checks": "391bcdc356"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz",
-  "retry": true,
-  "at": "2026-12-18T16:27:10.763Z",
-  "tries": 3,
-  "lastTry": "2026-12-18T16:27:10.763Z",
   "checks": "391bcdc356"
  },
  "https://www.ringsidenews.com/when-kelani-jordan-found-out-she-won-john-cena-classic": {
