@@ -686,7 +686,7 @@ export function returnDateNotAnnounced(title: string, sourceTitle: string | unde
 }
 
 /** «في مقابلة صحفية» for "During an interview on The Ariel Helwani Show" (INCIDENTS #1778): the source names the programme, so the
- *  story does too. Only when the source names exactly one, the story names none, and it isn't another news site's show. */
+ *  story does too («مقابلة إذاعية» for Busted Open Radio, INCIDENTS #1779). Only when the source names exactly one, the story names none, and it isn't another news site's show. */
 export function nameTheProgramme(body: string, sourceText: string | undefined | null): string {
   const src = String(sourceText || "").replace(/\s+/g, " ");
   const found = new Set([...src.matchAll(/\b(?:interview|[Ss]peaking|spoke|appear(?:ed|ance|ing)|guest|talk(?:ed|ing))\b(?:(?![.!?]\s)[^"“”]){0,60}?\b(?:on|with)\s+((?:[Tt]he )?(?:[A-Z][\w'’&]* ){1,4}(?:Show|Podcast|Radio))\b/g)]
@@ -694,7 +694,7 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (found.size !== 1) return body;
   const name = [...found][0];
   if (/Fightful|Ringside|Wrestling Inc|WrestleTalk|WWE|AEW|TNA|NXT|ROH|Sapp/i.test(name) || /(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body) || body.includes(name.replace(/^The /, ""))) return body;
-  return body.replace(/(?<![ء-ي])في (?:مقابلة|تصريحات) صحفية(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, `في برنامج ${name}`);
+  return body.replace(/(?<![ء-ي])في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, `في برنامج ${name}`);
 }
 
 /** «جون سينا نجم WWE يؤكد أن…» for "WWE's John Cena Confirms…" (INCIDENTS #1776): the possessive is the site's way to open a
@@ -3348,8 +3348,14 @@ export function findAdjacentRepeatedPhrase(line: string): string | null {
  * TripleMania 34 الشهر الماضي حيث…» (INCIDENTS #258). Seven or more words repeated
  * word-for-word are never intended: drop the second copy and its lead-in back to the
  * comma that ends the first one.
+ * Not when one copy is what he said and the other tells it: «أشار خان إلى أن AEW كان أول من أعلن عن موعد 10 أبريل. وقال:
+ * "كنا أول من أعلن عن موعد 10 أبريل، وأعتقد…"» was cut to «"كنا وأعتقد…"», twice (INCIDENTS #1779).
  */
 export function dropRepeatedClause(line: string, minWords = 7): string {
+  const quoted = (pos: number) => {
+    const before = line.slice(0, pos);
+    return (before.match(/"/g) || []).length % 2 === 1 || before.lastIndexOf("«") > before.lastIndexOf("»") || before.lastIndexOf("“") > before.lastIndexOf("”");
+  };
   for (let guard = 0; guard < 5; guard++) {
     const words = [...line.matchAll(/\S+/g)].map(m => ({ w: m[0].replace(/[،,.:؛!?؟«»"()]/g, ""), start: m.index!, end: m.index! + m[0].length }));
     let hit: { i: number; j: number; n: number } | null = null;
@@ -3357,7 +3363,7 @@ export function dropRepeatedClause(line: string, minWords = 7): string {
       for (let j = i + minWords; j + minWords <= words.length && !hit; j++) {
         let n = 0;
         while (j + n < words.length && i + n < j && words[i + n].w && words[i + n].w === words[j + n].w) n++;
-        if (n >= minWords) hit = { i, j, n };
+        if (n >= minWords && quoted(words[i].end) === quoted(words[j].end)) hit = { i, j, n };
       }
     }
     if (!hit) return line;
