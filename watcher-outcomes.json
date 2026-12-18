@@ -1,4 +1,55 @@
 {
+ "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:57.528Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:57.227Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:57.089Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:56.904Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T19:23:09.785Z",
+  "checks": "b092cd0d3e"
+ },
+ "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:56.818Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:56.612Z"
+ },
+ "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:56.413Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:56.173Z",
+  "tries": 5,
+  "lastTry": "2026-12-17T16:07:45.851Z",
+  "checks": "cb70406ab4"
+ },
+ "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T03:30:56.043Z"
+ },
  "https://www.wrestlinginc.com/2350134/tna-impact-aj-francis-jason-hotch-international-champion-becomes-new-win": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -8,57 +59,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-18T03:29:08.292Z"
- },
- "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:39.113Z"
- },
- "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:38.704Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:38.515Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:38.257Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T19:23:09.785Z",
-  "checks": "b092cd0d3e"
- },
- "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:38.134Z"
- },
- "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:37.849Z"
- },
- "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:37.583Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:37.254Z",
-  "tries": 5,
-  "lastTry": "2026-12-17T16:07:45.851Z",
-  "checks": "cb70406ab4"
- },
- "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T03:28:37.072Z"
  },
  "https://www.fightful.com/wrestling/aaas-aerostar-dinamico-set-for-tna-tapings": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، اسم مصارع في العنوان أو المتن غير موجود في المصدر: El Hijo del Vikingo، اسم مصارع في العنوان أو المتن غير موجود في المصدر: El Grande Americano",
