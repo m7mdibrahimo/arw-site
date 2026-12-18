@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يقضيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T18:56:59.732Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T18:56:59.732Z",
+  "checks": "7b06f4b66e"
+ },
+ "https://www.ringsidenews.com/elayna-black-recreates-cm-punks-refrigerator-photo-tna-title-win": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
+  "retry": true,
+  "at": "2026-12-18T18:55:40.659Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T18:55:40.659Z",
+  "checks": "7b06f4b66e"
+ },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
@@ -56,14 +72,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T18:33:20.844Z"
- },
- "https://www.ringsidenews.com/elayna-black-recreates-cm-punks-refrigerator-photo-tna-title-win": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
-  "retry": true,
-  "at": "2026-12-18T18:32:14.918Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T18:32:14.918Z",
-  "checks": "7b06f4b66e"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2335,10 +2343,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T13:51:35.386Z"
- },
- "https://www.fightful.com/wrestling/devin-poole-ethan-case-accused-of-pocketing-4000-that-was-meant-for-other-wrestlers": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T13:42:31.391Z"
  }
 }
