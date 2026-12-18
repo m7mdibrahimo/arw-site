@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-18T02:33:29.064Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T02:33:29.064Z",
+  "checks": "8be4efe532"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -58,6 +66,11 @@
   "retry": false,
   "at": "2026-12-18T02:29:50.485Z"
  },
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T02:28:15.598Z"
+ },
  "https://www.fightful.com/wrestling/elayna-black-becomes-second-tna-knockouts-television-champion": {
   "reason": "المراجعة رفضته: اسم في الخبر العربي مختلف عن الإنجليزي: Heather By Elegance — انقل الاسم أو اللقب كما في المصدر (آش/إم/هيذر باي إليغانس مصارعات مختلفات، و«بيور» لقب غير بطولة السيدات العالمية)",
   "retry": true,
@@ -73,11 +86,6 @@
   "tries": 2,
   "lastTry": "2026-12-18T02:19:36.358Z",
   "checks": "8be4efe532"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T02:13:33.621Z"
  },
  "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur": {
   "reason": "المراجعة رفضته: فعل مثنى («يتسببان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
@@ -2290,10 +2298,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-12T23:22:44.725Z"
- },
- "https://www.fightful.com/wrestling/elf-cosmetics-returns-as-sole-beauty-sponsor-of-wonder-women-of-wrestling": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-12T22:50:23.083Z"
  }
 }
