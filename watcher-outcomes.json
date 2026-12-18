@@ -1,31 +1,31 @@
 {
- "https://www.ringsidenews.com/mjf-calls-cm-punk-hypocrite-btch-wwe-return": {
-  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
+ "https://www.fightful.com/wrestling/elayna-black-becomes-second-tna-knockouts-television-champion": {
+  "reason": "المراجعة رفضته: اسم في الخبر العربي مختلف عن الإنجليزي: Heather By Elegance — انقل الاسم أو اللقب كما في المصدر (آش/إم/هيذر باي إليغانس مصارعات مختلفات، و«بيور» لقب غير بطولة السيدات العالمية)",
   "retry": true,
-  "at": "2026-12-18T02:19:36.358Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T02:19:36.358Z",
+  "at": "2026-12-18T02:23:11.175Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T02:23:11.175Z",
   "checks": "8be4efe532"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:13.656Z"
+  "at": "2026-12-18T02:22:47.060Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:13.373Z"
+  "at": "2026-12-18T02:22:46.648Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:13.246Z"
+  "at": "2026-12-18T02:22:46.458Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:13.065Z",
+  "at": "2026-12-18T02:22:46.198Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -33,22 +33,22 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:12.981Z"
+  "at": "2026-12-18T02:22:46.074Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:12.788Z"
+  "at": "2026-12-18T02:22:45.786Z"
  },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:12.608Z"
+  "at": "2026-12-18T02:22:45.520Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:12.384Z",
+  "at": "2026-12-18T02:22:45.185Z",
   "tries": 5,
   "lastTry": "2026-12-17T16:07:45.851Z",
   "checks": "cb70406ab4"
@@ -56,7 +56,15 @@
  "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T02:17:12.260Z"
+  "at": "2026-12-18T02:22:44.998Z"
+ },
+ "https://www.ringsidenews.com/mjf-calls-cm-punk-hypocrite-btch-wwe-return": {
+  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
+  "retry": true,
+  "at": "2026-12-18T02:19:36.358Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T02:19:36.358Z",
+  "checks": "8be4efe532"
  },
  "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -2287,10 +2295,5 @@
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
   "at": "2026-12-12T22:50:23.083Z"
- },
- "https://www.wrestlinginc.com/2343065/wwe-jbl-roman-reigns-the-rock-time-passed-hall-fame": {
-  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
-  "retry": true,
-  "at": "2026-12-12T22:46:53.570Z"
  }
 }
