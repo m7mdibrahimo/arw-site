@@ -559,6 +559,18 @@ export function dqWinAsTitleChange(text: string, sourceText: string): string | n
 }
 
 /**
+ * A two-sentence announcement can't give 250 letters without padding: «AAA's Aerostar & Dinamico Set For TNA Tapings» is one
+ * announcement and its tweet, and its faithful story was refused as «نص الخبر قصير» (INCIDENTS #1767). True when the source itself
+ * is that short (repeated tweet, links and the site's own promo not counted) and the story still has a real text.
+ */
+export function shortSourceAllowsShortBody(body: string, sourceText: string): boolean {
+  const src = String(sourceText || "").replace(/https?:\/\/\S+/g, " ").replace(/To directly support us[\s\S]*$/i, " ");
+  const words = new Set(src.toLowerCase().match(/[a-z][a-z'’-]+/g) || []);
+  if (words.size < 12 || words.size > 70) return false;
+  return stripNonProse(body || "").replace(/\s/g, "").length >= 130;
+}
+
+/**
  * «نزال أسلحة مفتوحة» is the Weapons Wild Match. A Falls Count Anywhere rematch went live as «نزال أسلحة مفتوحة»
  * (AEW Worlds End 2026 preview, WrathLander vs Brawling Birds, INCIDENTS #1761). When the source names no weapons /
  * hardcore / no-DQ stipulation (a Street Fight is «نزال شوارع», INCIDENTS #938), a sentence calling a match «أسلحة مفتوحة» is an invented match type. Returns it, or null.
