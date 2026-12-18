@@ -685,6 +685,18 @@ export function returnDateNotAnnounced(title: string, sourceTitle: string | unde
   return title.replace(/^([^:،"«]{3,40}?)\s+[يت](?:حدد|كشف|علن|ؤكد)\s+(?:عن\s+)?موعد\s+عودت?(?:ه|ها|ة)(?:\s+(?:ال)?(?:مرتقبة|منتظرة|متوقعة|قريبة))?(?![ء-ي])/, "الموعد المتوقع لعودة $1");
 }
 
+/** «في مقابلة صحفية» for "During an interview on The Ariel Helwani Show" (INCIDENTS #1778): the source names the programme, so the
+ *  story does too. Only when the source names exactly one, the story names none, and it isn't another news site's show. */
+export function nameTheProgramme(body: string, sourceText: string | undefined | null): string {
+  const src = String(sourceText || "").replace(/\s+/g, " ");
+  const found = new Set([...src.matchAll(/\b(?:interview|[Ss]peaking|spoke|appear(?:ed|ance|ing)|guest|talk(?:ed|ing))\b(?:(?![.!?]\s)[^"“”]){0,60}?\b(?:on|with)\s+((?:[Tt]he )?(?:[A-Z][\w'’&]* ){1,4}(?:Show|Podcast|Radio))\b/g)]
+    .map((m) => m[1].replace(/^the /, "The ")));
+  if (found.size !== 1) return body;
+  const name = [...found][0];
+  if (/Fightful|Ringside|Wrestling Inc|WrestleTalk|WWE|AEW|TNA|NXT|ROH|Sapp/i.test(name) || /(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body) || body.includes(name.replace(/^The /, ""))) return body;
+  return body.replace(/(?<![ء-ي])في (?:مقابلة|تصريحات) صحفية(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, `في برنامج ${name}`);
+}
+
 /** «جون سينا نجم WWE يؤكد أن…» for "WWE's John Cena Confirms…" (INCIDENTS #1776): the possessive is the site's way to open a
  *  headline; after a name everyone knows it only makes the Arabic title clumsy. */
 export function dropPromotionAfterName(title: string, sourceTitle: string | undefined | null): string {

@@ -343,6 +343,19 @@ export function olderContractStories(draft: ArticleDraft, news: NewsFile[], now 
     && n.tags.some(tag => names.has(tag) && n.title.includes(tag))).slice(0, 2);
 }
 
+// «توني خان يكشف ما يمنع ميك فولي من خوض نزال أخير» (15 December) came back from Wrestling Inc 68 hours later with the same
+// quotes of the same interview (INCIDENTS #1778): past the two-day window nothing compared them. An older statement story is
+// compared when both headlines report someone's words and share two of the people; Gemini still decides.
+const STATEMENT_NEWS = /(?:^|\s)و?[يت](?:تحدث|كشف|ؤكد|وضح|علق|رد|قول|صف|شرح|عترف|نفي|تمنى|جيب|ستبعد)(?=\s|$)|^[^:"«]{3,40}:/;
+export function olderStatementStories(draft: ArticleDraft, news: NewsFile[], now = Date.now(), days = 7): NewsFile[] {
+  if (!STATEMENT_NEWS.test(draft.title)) return [];
+  const names = [...new Set(draft.tags)].filter(tag => /[\u0600-\u06FF]/.test(tag) && tag.trim().includes(" ")
+    && !/مصارعة|عروض|أخبار|بطولة|كلاسيك/.test(tag) && draft.title.includes(tag));
+  if (names.length < 2) return [];
+  return news.filter(n => now - n.date > 48 * 3600_000 && now - n.date <= days * 86400_000 && STATEMENT_NEWS.test(n.title)
+    && names.filter(name => n.title.includes(name)).length >= 2).sort((a, b) => b.date - a.date).slice(0, 2);
+}
+
 export function findDuplicateCandidates(draft: ArticleDraft, news: NewsFile[], now = Date.now(), hours = 48): NewsFile[] {
   const t = tokens(draft.title);
   const b = tokens(draft.body.slice(0, 1500));
@@ -365,7 +378,7 @@ export function findDuplicateCandidates(draft: ArticleDraft, news: NewsFile[], n
     .sort((x, y) => y.score - x.score)
     .slice(0, 5)
     .map(x => x.n)
-    .concat(olderContractStories(draft, news, now));
+    .concat([...new Set([...olderContractStories(draft, news, now), ...olderStatementStories(draft, news, now)])]);
 }
 
 export function duplicatePrompt(draft: ArticleDraft, candidates: NewsFile[]): string {

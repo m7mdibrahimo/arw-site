@@ -61,7 +61,9 @@ export type Usage = Partial<Record<Metric, number>> & { last24?: Partial<Record<
 export interface MetricState { key: Metric; used: number; included: number; pct: number; projectedPct: number }
 export interface BudgetStatus { at: number; start: number; end: number; metrics: MetricState[]; brakeCpu: boolean; warn: Metric[] }
 
-/** The verdict from the raw usage: a metric warns at 60% used, or when it is on course to pass 90% by the period's end
+/** The verdict from the raw usage: a metric warns when it is on course to pass 90% by the period's end, or at 75% used. 60%
+ *  used warns by itself only where the course is unknown (no last-24-hours reading, or the first day) and for storage: four
+ *  days before the end «60% used, 64.8% by the end» is a quiet month, not «near the limit» (INCIDENTS #1777). Of these the course is
  *  (judged only after a day, so the first hours' noise can't alarm); the CPU brake holds at 75% used or 95% projected.
  *  Where the last 24 hours are known, the course is what's used plus that day's pace for the days left — not the average
  *  since the 22nd, which kept a heavy first morning (before the fixes of INCIDENTS #1476/#1480) in the forecast for days
@@ -79,7 +81,8 @@ export function judge(used: Usage, now: number, period = periodOf(now)): BudgetS
     return { key, used: u, included: inc, pct: Math.round(pct * 10) / 10, projectedPct: Math.round(projectedPct * 10) / 10 };
   });
   const settled = elapsed >= 86_400_000;
-  const warn = metrics.filter((m) => m.pct >= 60 || (settled && m.projectedPct >= 90)).map((m) => m.key);
+  const paced = (k: Metric) => settled && k !== "r2StorageBytes" && used.last24?.[k] != null;
+  const warn = metrics.filter((m) => m.pct >= (paced(m.key) ? 75 : 60) || (settled && m.projectedPct >= 90)).map((m) => m.key);
   const cpu = metrics.find((m) => m.key === "cpuMs")!;
   const brakeCpu = cpu.pct >= 75 || (settled && cpu.projectedPct >= 95);
   return { at: now, start: period.start, end: period.end, metrics, brakeCpu, warn };
