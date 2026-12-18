@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2350418/tna-impact-leon-slater-jeff-hardy-world-title-defend-future-episode": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T15:30:40.059Z"
+ },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2311,10 +2316,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:09.245Z"
- },
- "https://www.fightful.com/wrestling/chad-gable-comments-after-regaining-wwe-intercontinental-championship-at-wwe-wrestlepalooza": {
-  "reason": "عنوانه شبه خبر منشور، وفحص التكرار مردّش؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:08.953Z"
  }
 }
