@@ -1,4 +1,20 @@
 {
+ "https://www.wrestlinginc.com/2350224/tony-khan-comments-wwe-running-wrestlemania-aew-revolution-weekend": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T16:28:39.551Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T16:28:39.551Z",
+  "checks": "391bcdc356"
+ },
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz",
+  "retry": true,
+  "at": "2026-12-18T16:27:10.763Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T16:27:10.763Z",
+  "checks": "391bcdc356"
+ },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -50,14 +66,6 @@
   "lastTry": "2026-12-18T16:11:38.818Z",
   "checks": "09fa1b2533"
  },
- "https://www.wrestlinginc.com/2350224/tony-khan-comments-wwe-running-wrestlemania-aew-revolution-weekend": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T16:08:42.486Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T16:08:42.486Z",
-  "checks": "09fa1b2533"
- },
  "https://www.ringsidenews.com/when-kelani-jordan-found-out-she-won-john-cena-classic": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يحصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -70,14 +78,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T16:02:32.583Z"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
-  "retry": true,
-  "at": "2026-12-18T15:51:36.328Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T15:51:36.328Z",
-  "checks": "09fa1b2533"
  },
  "https://www.wrestlinginc.com/2350418/tna-impact-leon-slater-jeff-hardy-world-title-defend-future-episode": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
