@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T04:54:15.634Z",
+  "tries": 10,
+  "lastTry": "2026-12-18T04:54:15.634Z",
+  "checks": "b493bbda43"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -69,14 +77,6 @@
   "at": "2026-12-18T04:36:25.644Z",
   "tries": 5,
   "lastTry": "2026-12-18T04:36:25.644Z",
-  "checks": "b493bbda43"
- },
- "https://www.wrestlinginc.com/2349959/kris-statlander-harley-cameron-aew-revolution-2027-sofi-stadium-la": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T04:33:31.004Z",
-  "tries": 9,
-  "lastTry": "2026-12-18T04:33:31.004Z",
   "checks": "b493bbda43"
  },
  "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
