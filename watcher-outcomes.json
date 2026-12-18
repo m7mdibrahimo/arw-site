@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2350134/tna-impact-aj-francis-jason-hotch-international-champion-becomes-new-win": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T03:29:56.368Z"
+ },
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T03:29:08.292Z"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -75,11 +85,6 @@
   "tries": 3,
   "lastTry": "2026-12-18T03:14:05.344Z",
   "checks": "8be4efe532"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T03:13:50.285Z"
  },
  "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2299,10 +2304,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T01:22:08.223Z"
- },
- "https://www.fightful.com/wrestling/chad-gable-regains-wwe-intercontinental-title-at-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-13T01:10:13.381Z"
  }
 }
