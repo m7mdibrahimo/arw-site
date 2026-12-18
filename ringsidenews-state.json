@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802274236,
     802274231,
     802274247,
     802274238,
@@ -999,22 +998,10 @@
     802284445,
     802284598,
     802284603,
-    802284607
+    802284607,
+    802284578
   ],
-  "lastChecked": "2026-12-18T04:16:16.982Z",
+  "lastChecked": "2026-12-18T04:36:48.935Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "D-Von Dudley and Samoa Joe Nearly Got Arrested Over a Misheard Racial Slur",
-      "link": "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur/",
-      "guid": "https://www.ringsidenews.com/?p=2284578",
-      "pubDate": "Thu, 17 Dec 2026 22:01:41 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/d-von-dudley-and-samoa-joe-nearly-got-arrested-over-a-misheard-racial-slur-50.jpg?x62082",
-      "categories": [
-        "WWE News",
-        "Devon Dudley",
-        "Samoa Joe"
-      ]
-    }
-  ]
+  "waiting": []
 }
