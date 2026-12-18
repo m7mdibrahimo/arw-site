@@ -1,10 +1,28 @@
 {
+ "https://www.ringsidenews.com/matt-riddle-says-he-wont-beg-aew-opportunity-tony-khan-questions-his-availability": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T13:24:46.648Z"
+ },
  "https://www.fightful.com/wrestling/new-level-the-young-bucks-know-we-are-the-greatest-tag-team-of-all-time": {
   "reason": "المراجعة رفضته: كلمة مقطوعة بعد «ال» + حرف واحد («أناركي في الأ» بدل «أناركي إن ذا أرينا») — اكتب الكلمة كاملة، حرف منفرد — كلمة مبتورة (حصل: «ق ليحكم»، «تضرب الح للمرة»)",
   "retry": true,
   "at": "2026-12-18T13:23:58.508Z",
   "tries": 1,
   "lastTry": "2026-12-18T13:23:58.508Z",
+  "checks": "b37af8e6ef"
+ },
+ "https://www.ringsidenews.com/jerry-lawlers-street-sign-memphis-goes-missing": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T13:20:36.315Z"
+ },
+ "https://www.ringsidenews.com/anna-jay-makes-her-feelings-clear-starting-onlyfans": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW آنا جاي — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-18T13:19:06.239Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T13:19:06.239Z",
   "checks": "b37af8e6ef"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
@@ -44,6 +62,11 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T13:17:41.111Z"
+ },
+ "https://www.ringsidenews.com/nikki-bella-claims-she-doesnt-center-attention-outside-wwe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T13:16:42.843Z"
  },
  "https://www.fightful.com/wrestling/yota-tsuji-kaito-kiyomiya-more-announced-for-all-together-event": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2287,25 +2310,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T04:18:43.519Z"
- },
- "https://www.fightful.com/wrestling/njpw-announces-full-lineup-for-world-tag-league-2026-finals": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T04:07:03.544Z"
- },
- "https://www.fightful.com/wrestling/izzy-moreno-explains-departure-from-wrestling-details-phone-call-with-wwe-scout-that-destroyed-a-lot-of-things-for-her": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T04:04:22.700Z"
- },
- "https://www.fightful.com/wrestling/cm-punk-kisses-seth-rollins-after-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-13T03:31:38.045Z"
- },
- "https://www.fightful.com/wrestling/sami-zayn-addresses-his-wwe-championship-match-victory-at-wwe-wrestlepalooza-this-championship-run-is-not-over-not-tonight-not-tomorrow-night-its-not-over": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-13T03:19:48.002Z"
  }
 }

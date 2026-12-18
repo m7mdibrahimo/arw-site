@@ -1,9 +1,5 @@
 {
   "processedIds": [
-    802274231,
-    802274247,
-    802274238,
-    802274256,
     802274263,
     802274279,
     802274278,
@@ -999,9 +995,35 @@
     802284598,
     802284603,
     802284607,
-    802284578
+    802284578,
+    802284639,
+    802284629,
+    802284622,
+    802284611
   ],
-  "lastChecked": "2026-12-18T13:01:11.130Z",
+  "lastChecked": "2026-12-18T13:24:46.650Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "WWE SmackDown Preview for December 18, 2026: Confirmed Matches, Start Time and How to Watch",
+      "link": "https://www.ringsidenews.com/wwe-smackdown-preview-december-18-2026-confirmed-matches-start-time-how-watch/",
+      "guid": "https://www.ringsidenews.com/?p=2284648",
+      "pubDate": "Fri, 18 Dec 2026 13:11:23 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-smackdown-preview-for-december-18-2026-confirmed-matches-start-time-and-how-to-watch-39.jpg?x62082",
+      "categories": [
+        "WWE News"
+      ]
+    },
+    {
+      "title": "Anna Jay Makes Her Feelings Clear on Starting an OnlyFans",
+      "link": "https://www.ringsidenews.com/anna-jay-makes-her-feelings-clear-starting-onlyfans/",
+      "guid": "https://www.ringsidenews.com/?p=2284634",
+      "pubDate": "Fri, 18 Dec 2026 13:11:06 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/anna-jay-makes-her-feelings-clear-on-starting-an-onlyfans-42.jpg?x62082",
+      "categories": [
+        "AEW News",
+        "Anna Jay"
+      ]
+    }
+  ]
 }
