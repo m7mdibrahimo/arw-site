@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350224/tony-khan-comments-wwe-running-wrestlemania-aew-revolution-weekend": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T16:08:42.486Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T16:08:42.486Z",
+  "checks": "09fa1b2533"
+ },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2317,10 +2325,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T07:55:10.987Z"
- },
- "https://www.fightful.com/wrestling/six-man-tag-team-match-ek-prosper-vs-tristan-angels-set-for-12-15-wwe-nxt": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T07:55:10.309Z"
  }
 }
