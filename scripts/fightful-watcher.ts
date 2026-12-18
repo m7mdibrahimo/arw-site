@@ -621,9 +621,12 @@ export function buildNamesGlossaryHint(sourceText: string): string {
   const names = matches.filter(name =>
     !matches.some(other => other !== name && other.length > name.length &&
       new RegExp(`(?<!\\p{L})${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?!\\p{L})`, "iu").test(other)));
-  if (!names.length) return "";
+  // «Aerostar and Dinamico» were in no list, so the model wrote two AAA names it knew, El Hijo del Vikingo and
+  // El Grande Americano, and the story was refused seven times (INCIDENTS #1766).
+  const unlisted = "\nأي اسم مصارع في المصدر غير موجود في قائمة الأسماء المعتمدة: اكتبه بالحروف العربية كما ينطق. ممنوع منعا باتا استبداله باسم مصارع آخر تعرفه من نفس الاتحاد أو ذكر أي مصارع لم يذكره المصدر.\n";
+  if (!names.length) return unlisted;
   const pairs = names.map(n => `${n} = ${WRESTLER_NAMES_MAP[n]}`);
-  return `\nأسماء معتمدة يجب كتابتها بالضبط بهذا الشكل حيثما وردت (ممنوع أي تعريب صوتي بديل مهما بدا معقولاً):\n${pairs.join("\n")}\n`;
+  return `\nأسماء معتمدة يجب كتابتها بالضبط بهذا الشكل حيثما وردت (ممنوع أي تعريب صوتي بديل مهما بدا معقولاً):\n${pairs.join("\n")}\n${unlisted}`;
 }
 
 // Convert any occurrence of 'حلقة' to 'عرض', enforce English promotion/show names, scrub third-party branding, and strip all tashkeel
