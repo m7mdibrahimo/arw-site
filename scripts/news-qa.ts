@@ -685,6 +685,14 @@ export function returnDateNotAnnounced(title: string, sourceTitle: string | unde
   return title.replace(/^([^:،"«]{3,40}?)\s+[يت](?:حدد|كشف|علن|ؤكد)\s+(?:عن\s+)?موعد\s+عودت?(?:ه|ها|ة)(?:\s+(?:ال)?(?:مرتقبة|منتظرة|متوقعة|قريبة))?(?![ء-ي])/, "الموعد المتوقع لعودة $1");
 }
 
+/** «جون سينا نجم WWE يؤكد أن…» for "WWE's John Cena Confirms…" (INCIDENTS #1776): the possessive is the site's way to open a
+ *  headline; after a name everyone knows it only makes the Arabic title clumsy. */
+export function dropPromotionAfterName(title: string, sourceTitle: string | undefined | null): string {
+  const promo = /^\s*(WWE|AEW|TNA|ROH|NXT)['’]s\s/.exec(sourceTitle || "")?.[1];
+  if (!promo) return title;
+  return title.replace(new RegExp(`^((?:[ء-ي]+ ){1,4})نجمة? (?:اتحاد )?${promo} (?=[يت][ء-ي]+)`), "$1");
+}
+
 /** «ام جيه اف يتعاون مع معلم تمثيل أسبوعيا للتحول إلى التمثيل» for "MJF Is Working With An Acting Teacher Every Week"
  *  (INCIDENTS #1775): the title says he is leaving wrestling, the source says he does both. A career change the source
  *  never mentions goes from the title. */
