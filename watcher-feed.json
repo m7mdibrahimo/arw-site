@@ -1,5 +1,15 @@
 [
   {
+    "id": 344598,
+    "link": "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1/",
+    "date": "2026-12-18T11:25:40",
+    "date_gmt": "2026-12-18T16:25:40",
+    "title": {
+      "rendered": "WWE SmackDown Listed To Return To Three Hours On January 1"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08195538/WWE-SmackDown-logo-new-2024-e1726613767434.jpg"
+  },
+  {
     "id": 344599,
     "link": "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-4-cinema/",
     "date": "2026-12-18T11:19:03",
@@ -288,15 +298,5 @@
       "rendered": "Nyla Rose Thanks Hangman Page For Tribute Move In Oklahoma"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/02/14184506/Screenshot-2026-02-14-at-6.43.48-PM.png"
-  },
-  {
-    "id": 344514,
-    "link": "https://www.fightful.com/wrestling/aew-and-trillertv-agree-to-5-2m-judgment/",
-    "date": "2026-12-17T16:33:17",
-    "date_gmt": "2026-12-17T21:33:17",
-    "title": {
-      "rendered": "AEW And TrillerTV Agree To $5.2M Judgment"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27150236/AEW_Plus2.jpg"
   }
 ]
