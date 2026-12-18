@@ -1,4 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T22:12:30.037Z"
+ },
+ "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T22:12:29.839Z",
+  "tries": 4,
+  "lastTry": "2026-12-18T22:12:29.839Z",
+  "checks": "ac99215cd0"
+ },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -28,19 +41,6 @@
   "at": "2026-12-18T22:11:17.678Z",
   "tries": 11,
   "lastTry": "2026-12-18T22:11:17.678Z",
-  "checks": "ac99215cd0"
- },
- "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T22:10:16.642Z"
- },
- "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T22:10:16.502Z",
-  "tries": 3,
-  "lastTry": "2026-12-18T22:10:16.502Z",
   "checks": "ac99215cd0"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
