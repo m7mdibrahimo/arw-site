@@ -1,4 +1,50 @@
 {
+ "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T21:40:53.399Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T21:40:53.399Z",
+  "checks": "649b28f08f"
+ },
+ "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
+  "retry": false,
+  "at": "2026-12-18T21:40:44.222Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T21:40:44.161Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T21:40:43.974Z",
+  "tries": 6,
+  "lastTry": "2026-12-18T17:59:24.734Z",
+  "checks": "7b06f4b66e"
+ },
+ "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T21:40:43.769Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T21:40:43.669Z"
+ },
+ "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T21:40:43.196Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T21:40:42.936Z"
+ },
  "https://www.ringsidenews.com/elayna-black-quotes-her-mother-aj-lee-while-celebrating-tna-championship-victory": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -11,52 +57,6 @@
   "tries": 3,
   "lastTry": "2026-12-18T21:39:04.657Z",
   "checks": "649b28f08f"
- },
- "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T21:37:58.385Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T21:37:58.385Z",
-  "checks": "649b28f08f"
- },
- "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
-  "retry": false,
-  "at": "2026-12-18T21:36:53.764Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T21:36:53.715Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T21:36:53.553Z",
-  "tries": 6,
-  "lastTry": "2026-12-18T17:59:24.734Z",
-  "checks": "7b06f4b66e"
- },
- "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T21:36:53.366Z"
- },
- "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T21:36:53.276Z"
- },
- "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T21:36:52.836Z"
- },
- "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T21:36:52.604Z"
  },
  "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
