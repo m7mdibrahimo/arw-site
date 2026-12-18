@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2350131/tna-impact-ryan-nic-nemeth-tjp-trey-miguel-tag-title-hang-onto-beating": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T03:14:11.180Z"
+ },
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T03:13:50.285Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-results-12-17-five-title-matches": {
   "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي، مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز",
   "retry": true,
@@ -65,11 +75,6 @@
   "tries": 2,
   "lastTry": "2026-12-18T02:46:29.210Z",
   "checks": "8be4efe532"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T03:09:24.356Z"
  },
  "https://www.fightful.com/wrestling/roh-tv-results-12-17-adam-priest-vs-mance-warner-steve-maclin-competes": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
@@ -2299,10 +2304,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-13T00:53:38.569Z"
- },
- "https://www.fightful.com/wrestling/wwe-honors-jermaine-haley-bronson-reed-to-open-wwe-wrestlepalooza": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-13T00:40:04.443Z"
  }
 }

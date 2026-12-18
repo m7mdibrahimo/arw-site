@@ -1,5 +1,15 @@
 [
   {
+    "id": 3403908342,
+    "link": "https://www.wrestlinginc.com/2350131/tna-impact-ryan-nic-nemeth-tjp-trey-miguel-tag-title-hang-onto-beating/",
+    "date": "Fri, 18 Dec 2026 03:00:45 +0000",
+    "date_gmt": "2026-12-18T03:00:45.000Z",
+    "title": {
+      "rendered": "Ryan & Nic Nemeth Hang Onto TNA Tag Title After Beating TJP & Trey Miguel On Impact"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/ryan-nic-nemeth-hang-onto-tna-tag-title-after-beating-tjp-trey-miguel-on-impact/l-intro-1797562765.jpg"
+  },
+  {
     "id": 2954283259,
     "link": "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures/",
     "date": "Fri, 18 Dec 2026 02:23:11 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Semifinals Set For 2026 AEW Continental Classic"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/semifinals-set-for-2026-aew-continental-classic/l-intro-1797481892.jpg"
-  },
-  {
-    "id": 2227725675,
-    "link": "https://www.wrestlinginc.com/2348863/aew-casino-battle-royal-returning/",
-    "date": "Thu, 17 Dec 2026 03:46:20 +0000",
-    "date_gmt": "2026-12-17T03:46:20.000Z",
-    "title": {
-      "rendered": "AEW Casino Battle Royal Returning"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-casino-battle-royal-returning/l-intro-1797479118.jpg"
   }
 ]
