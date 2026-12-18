@@ -148,6 +148,26 @@ export function wirePayHistory(root, onDone) {
   });
 }
 
+/** «تصويت المشتركين» (worker/src/club.ts): the members choose the next old show to translate; everyone sees the result */
+function pollSection(d) {
+  const polls = d.polls || [], now = polls.find(p => !p.closed), old = polls.filter(p => p.closed);
+  const asked = (d.requests || []).filter(r => r.status === 'new' && String(r.text).length <= 80).slice(0, 30);
+  const sum = (p) => p.votes.reduce((a, b) => a + b, 0);
+  const rows = (p) => html`<ul class="pl-rows">${p.options.map((t, i) => html`<li><b>${t}</b><span class="muted small">${num(p.votes[i])} صوت</span></li>`)}</ul>`;
+  return html`<section class="panel cy-sec pl-sec"><h2>${raw(CROWN)} تصويت المشتركين</h2>
+    <p class="muted small">الكل بيشوف النتيجة في الرئيسية وصفحة العضوية، والمشترك بس هو اللي بيصوّت. العرض الكسبان بتترجمه إنت.</p>
+    ${now ? html`<div class="pl-now"><div class="cm-meta"><b>${now.q}</b><span class="muted small">${num(sum(now))} صوت · بيخلص ${date(now.ends)}</span></div>${rows(now)}
+      <div class="pl-acts"><button class="btn btn-sm" data-poll-close="${now.id}">اقفل التصويت دلوقتي</button><button class="btn btn-sm btn-danger-soft" data-poll-del="${now.id}">${icon('trash')}امسحه</button></div></div>`
+    : html`<form class="pl-form" id="pl-form">
+      <input class="input" name="q" value="أي عرض نترجمه لكم بعد ذلك؟" maxlength="120" dir="auto" aria-label="السؤال">
+      ${[1, 2, 3, 4, 5].map(n => html`<input class="input" name="o" list="pl-asked" maxlength="80" dir="auto" placeholder="العرض ${n}${n > 2 ? ' (اختياري)' : ''}" aria-label="العرض ${n}">`)}
+      <datalist id="pl-asked">${asked.map(r => html`<option value="${r.text}"></option>`)}</datalist>
+      <div class="pl-acts"><select class="input" name="days" aria-label="مدة التصويت"><option value="3">3 أيام</option><option value="7" selected>أسبوع</option><option value="14">أسبوعين</option></select>
+        <button class="btn btn-primary">ابدأ التصويت</button></div></form>`}
+    ${old.length ? html`<details class="pl-old"><summary>التصويتات اللي فاتت (${num(old.length)})</summary>${old.map(p => html`<div class="pl-now"><div class="cm-meta"><b>${p.q}</b><span class="muted small">${num(sum(p))} صوت · خلص ${date(p.ends)}</span></div>${rows(p)}<div class="pl-acts"><button class="btn btn-sm btn-danger-soft" data-poll-del="${p.id}">${icon('trash')}امسحه</button></div></div>`)}</details>` : ''}
+  </section>`;
+}
+
 export async function renderPremium(page) {
   mount(page, html`<div class="loading-page"><div class="spinner"></div></div>`);
   let d;
@@ -172,6 +192,8 @@ export async function renderPremium(page) {
         <div><small>دخل آخر 30 يوم (دولار)</small><b>${money(month.USD ? month.USD.total : 0, 'USD')}</b></div>
         <div class="${open.length ? 'is-alert' : ''}"><small>طلبات مستنية</small><b>${num(open.length)}</b></div>
       </div>
+
+      ${pollSection(d)}
 
       <section class="panel cy-sec"><h2>${icon('film')} طلبات الترجمة (${num((d.requests || []).length)})</h2>
         ${(d.requests || []).length ? html`<div class="cy-list">${d.requests.map(r => html`<article class="cy-item pr-req is-${r.status}" data-req="${r.id}">
@@ -224,7 +246,25 @@ export async function renderPremium(page) {
     } catch (err) { mount(box, html`<p class="pg-bad">${err.message}</p>`); }
     btn.disabled = false;
   };
+  const pf = $('#pl-form', page);
+  if (pf) pf.onsubmit = async (e) => {
+    e.preventDefault();
+    const btn = $('button', pf);
+    btn.disabled = true;
+    try { await api.premiumPoll({ action: 'create', q: pf.elements.q.value, options: $$('[name="o"]', pf).map(x => x.value), days: Number(pf.elements.days.value) }); toast('التصويت بدأ ✓'); renderPremium(page); }
+    catch (err) { toast(err.message, 'error'); btn.disabled = false; }
+  };
   page.onclick = async (e) => {
+    const pc = e.target.closest('[data-poll-close], [data-poll-del]');
+    if (pc) {
+      const close = !!pc.dataset.pollClose, id = Number(pc.dataset.pollClose || pc.dataset.pollDel);
+      const ok = await dialog(close ? { title: 'قفل التصويت', body: html`<p class="muted small">محدش هيقدر يصوّت تاني، والنتيجة هتفضل ظاهرة في الموقع أسبوع.</p>`, confirm: 'اقفله' }
+        : { title: 'مسح التصويت', body: html`<p class="muted small">التصويت وكل أصواته هيتمسحوا خالص.</p>`, confirm: 'امسحه', danger: true });
+      if (!ok) return;
+      try { await api.premiumPoll({ action: close ? 'close' : 'delete', id }); toast(close ? 'اتقفل ✓' : 'اتمسح ✓'); renderPremium(page); }
+      catch (err) { toast(err.message, 'error'); }
+      return;
+    }
     const del = e.target.closest('[data-del]');
     if (del) {
       const ok = await dialog({ title: 'مسح الطلب', body: html`<p class="muted small">الطلب هيتمسح خالص، ومش هيظهر للمشترك تاني.</p>`, confirm: 'امسحه', danger: true });

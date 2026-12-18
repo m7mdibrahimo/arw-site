@@ -178,6 +178,7 @@ export const api = {
   premiumGrant: (id, days, pay = null) => call('/api/studio/premium/grant', { method: 'POST', body: { id: Number(id), days: Number(days), pay } }),
   premiumDays: (payId, days) => call('/api/studio/premium/days', { method: 'POST', body: { payId: Number(payId), days: Number(days) } }),
   premiumKind: (payId, pay) => call('/api/studio/premium/kind', { method: 'POST', body: { payId: Number(payId), pay } }),
+  premiumPoll: (body) => call('/api/studio/premium/poll', { method: 'POST', body }),
   premiumRequest: (body) => call('/api/studio/premium/request', { method: 'POST', body }),
   chat: () => call('/api/studio/chat'),
   chatRooms: () => call('/api/studio/chat/rooms'),

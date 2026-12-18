@@ -1,0 +1,15 @@
+---
+permalink: "/premium/missed.json"
+eleventyExcludeFromCollections: true
+---
+{#- «فاتك هذا الأسبوع» (assets/club.js, owner 2026-12-18): the newest shows that had a «العرض قبل الجميع» window, when
+    members got each («at») and when everyone did («pub»). The page shows the ones that opened in the last seven days. -#}
+{%- set sep = joiner(",") -%}
+[
+{%- for item in collections.shows | firstN(60) -%}
+{%- if item.data.early_until and not (item.date | isFuture) -%}
+{{ sep() }}
+{ "t": {{ (item.data.headline or item.data.title or "") | jsonify | safe }}, "u": {{ (item.url | cleanUrl) | jsonify | safe }}, "img": {{ (item.data.image | miniOf) | jsonify | safe }}, "at": {{ item.date.getTime() }}, "pub": {{ item.data.early_until | msOf }} }
+{%- endif -%}
+{%- endfor %}
+]

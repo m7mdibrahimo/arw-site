@@ -335,6 +335,10 @@ permalink: "/premium/index.html"
     <ul class="pm-early-list"></ul>
   </section>
 
+  <!-- what members have (assets/club.js): empty when there is nothing to show -->
+  <div class="pm-club" data-club="missed"></div>
+  <div class="pm-club" id="vote" data-club="poll"></div>
+
   <section class="pm-perks-wrap" aria-labelledby="pm-perks-t">
     <h2 id="pm-perks-t" class="pm-h2">ماذا تحصل عليه؟</h2>
     <ul class="pm-perks">
@@ -410,6 +414,8 @@ permalink: "/premium/index.html"
     <details><summary>كيف أطلب عرضا نترجمه لي؟</summary><p>بعد الاشتراك يظهر لك قسم «اطلب عرض» في هذه الصفحة. اكتب اسم العرض وتاريخه، وتابع حالة طلبك من هنا.</p></details>
   </section>
 
+  <div class="pm-club" id="honor" data-club="honor"></div>
+
   <section class="pm-req" id="requests" hidden aria-labelledby="pm-req-t">
     <h2 id="pm-req-t" class="pm-h2">اطلب عرض نترجمه لك</h2>
     <p class="pm-sub">اكتب اسم العرض أو السلسلة، وتاريخه إن كنت تعرفه. يمكنك إرسال 3 طلبات في نفس الوقت.</p>
@@ -428,6 +434,7 @@ permalink: "/premium/index.html"
 
 </main>
 <script src="{{ asset('/assets/premium.js') }}" defer></script>
+<script src="{{ asset('/assets/club.js') }}" defer></script>
 <footer>
   <div class="social-row">
     <a aria-label="فيسبوك" href="https://www.facebook.com/ArabWrestlingEG/" target="_blank"><svg fill="currentColor" height="18" viewBox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.17 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.91h-2.34V22c4.78-.77 8.44-4.94 8.44-9.94Z"/></svg></a>

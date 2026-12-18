@@ -18,6 +18,7 @@ import { memberOf, ensureMembers } from "./members";
 import { readRepoFile } from "./studio";
 import { earlyLinks, earlyOpen, earlyUntil, linksOf, allDownloads } from "./early";
 import { okHidden, okVideoId } from "./okru";
+import { handleClub, studioPolls } from "./club";
 
 export interface PremiumEnv { ANALYTICS?: D1Database; PUSH_KV: KVNamespace; PREMIUM_AUTO?: string; FAWATERK_API_KEY?: string; FAWATERK_VENDOR_KEY?: string; FAWATERK_CLIENT_ID?: string; FAWATERK_CLIENT_SECRET?: string; RESEND_API_KEY?: string;
   GITHUB_OWNER?: string; GITHUB_REPO?: string; GITHUB_BRANCH?: string; GITHUB_TOKEN?: string }
@@ -285,6 +286,10 @@ export async function handlePremium(request: Request, env: PremiumEnv, url: URL,
 
   const me: any = await memberOf(request, env as any, now);
 
+  // «تصويت المشتركين» and «لوحة الشرف» (worker/src/club.ts)
+  const club = await handleClub(path, request, db, me, !!premiumOf(me, now), body, reply, now);
+  if (club) return club;
+
   // a show page asks: how many premium links it has (anyone), and the links themselves (a premium member)
   if (path === "/premium/media" && request.method === "GET") {
     const k = contentKey(url.searchParams.get("k"));
@@ -424,7 +429,7 @@ export async function studioPremium(env: PremiumEnv, now = Date.now()) {
     db.prepare(`SELECT r.*, m.username, m.display, m.pic, m.premium_until, m.official FROM premium_requests r LEFT JOIN members m ON m.id = r.member ORDER BY CASE r.status WHEN 'new' THEN 0 WHEN 'working' THEN 1 ELSE 2 END, r.id DESC LIMIT 300`),
     db.prepare("SELECT currency, SUM(amount) AS total, COUNT(*) AS n FROM premium_payments WHERE status = 'paid' AND paid_at > ?1 AND (granted_by = '' OR granted_by LIKE 'paid:%') GROUP BY currency").bind(month),
   ]) as any[];
-  return { success: true, members: members.results || [], payments: payments.results || [], requests: requests.results || [], month: sums.results || [], live: fawaterkLive(env) };
+  return { success: true, members: members.results || [], payments: payments.results || [], requests: requests.results || [], month: sums.results || [], polls: await studioPolls(db, now), live: fawaterkLive(env) };
 }
 /** The panel's bell: a new subscriber (paid, or given by hand) and a new translation request */
 export async function premiumNotifications(env: PremiumEnv, sinceMs: number): Promise<any[]> {

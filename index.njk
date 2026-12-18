@@ -1694,6 +1694,10 @@ html.arw-dark .fresh-tag{ background:rgba(74,222,128,.14); color:#86efac; box-sh
 </div>
 </section>
 
+{#- one of the members' cards, another each visit (assets/club.js): empty when there is nothing true to show -#}
+<div data-club="one"></div>
+<script src="{{ asset('/assets/club.js') }}" defer></script>
+
 {% if collections.nostalgiaSeries and collections.nostalgiaSeries.length %}
 <section class="content" id="nostalgia-home">
 <div class="wrap">

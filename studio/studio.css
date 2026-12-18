@@ -1307,3 +1307,14 @@ button.pager-num, button.pager-step { border: 0; font: inherit; font-weight: 800
 #lv-order .pin-row { grid-template-columns: 34px 58px 1fr; }
 #lv-order .row-main small .tag { font-size: 11px; }
 @media (max-width: 640px) { #lv-order .pin-row { grid-template-columns: 30px 50px 1fr; } }
+
+/* «تصويت المشتركين» on the premium page (studio/js/views/premium.js pollSection) */
+.pl-form{ display:grid; gap:10px; max-width:560px; margin-top:12px; }
+.pl-now{ max-width:560px; margin-top:12px; }
+.pl-rows{ list-style:none; margin:10px 0 0; padding:0; display:grid; gap:6px; }
+.pl-rows li{ display:flex; justify-content:space-between; gap:12px; padding:9px 12px; border:1px solid var(--line); border-radius:10px; }
+.pl-rows b{ min-width:0; overflow-wrap:anywhere; }
+.pl-acts{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; align-items:center; }
+.pl-acts select{ width:auto; }
+.pl-old{ margin-top:16px; }
+.pl-old summary{ cursor:pointer; font-weight:700; }
