@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/wwe-announces-40279-attendance-for-wwe-survivor-series/": {
-    "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
-    "reason": "الخبر الجديد يغطي نتائج عرض Survivor Series الذي تمت تغطيته بالفعل في الخبر رقم 2، وتفصيلة عدد الحضور تعتبر معلومة إضافية ضمن نفس الحدث وليست تطوراً منفصلاً.",
-    "at": "2026-11-29T03:31:01.151Z"
-  },
   "https://www.fightful.com/wrestling/the-bloodline-wins-wargames-at-wwe-survivor-series-gets-beaten-down-by-946-post-match/": {
     "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
     "reason": "الخبر الجديد يتناول نتائج نزال WarGames في عرض Survivor Series، وهو نفس الحدث الذي تمت تغطيته بالفعل في الخبر المنشور رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261217204334-ام-جيه-اف-يزعم-أن-98-من-مصارعي-wwe-وaew-وtna-لا-يجيدون-تقديم-الحوارات.md",
     "reason": "الخبر الجديد يتناول نفس التصريحات التي أدلى بها MJF في مقابلة Hot 97 والتي تم تغطيتها بالفعل في الخبر المنشور رقم 0.",
     "at": "2026-12-18T13:52:35.130Z"
+  },
+  "https://www.wrestlinginc.com/2350162/backstage-update-logan-paul-wwe-return/": {
+    "matchedFile": "20261217212516-موقف-عودة-لوغان-بول-إلى-حلبات-wwe-في-ظل-وفاة-برونسون-ريد.md",
+    "reason": "الخبر الجديد يعيد سرد نفس تفاصيل غياب لوغان بول وفريق ذا فيجن عن عرض ماديسون سكوير جاردن المذكورة في الخبر [0]، ولا يقدم تطوراً جديداً جوهرياً يتجاوز ما تم نشره بالفعل.",
+    "at": "2026-12-18T14:18:25.541Z"
   }
 }

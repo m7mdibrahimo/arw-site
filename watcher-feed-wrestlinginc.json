@@ -1,5 +1,15 @@
 [
   {
+    "id": 4266543908,
+    "link": "https://www.wrestlinginc.com/2350162/backstage-update-logan-paul-wwe-return/",
+    "date": "Fri, 18 Dec 2026 14:00:00 +0000",
+    "date_gmt": "2026-12-18T14:00:00.000Z",
+    "title": {
+      "rendered": "Backstage Update On Logan Paul's WWE Return"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-logan-pauls-wwe-return/l-intro-1797578183.jpg"
+  },
+  {
     "id": 2276443020,
     "link": "https://www.wrestlinginc.com/2346720/big-boom-aj-travel-aew-full-gear-2026-faa-ground-stop/",
     "date": "Fri, 18 Dec 2026 13:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Bully Ray Says This WWE Star Was John Cena Classic MVP Despite Zilla Fatu Vote Win"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/bully-ray-says-this-wwe-star-was-john-cena-classic-mvp-despite-zilla-fatu-vote-win/l-intro-1797488039.jpg"
-  },
-  {
-    "id": 1612361712,
-    "link": "https://www.wrestlinginc.com/2348902/wwe-roman-reigns-supplements-burak-king-bk-nutrition/",
-    "date": "Thu, 17 Dec 2026 14:30:00 +0000",
-    "date_gmt": "2026-12-17T14:30:00.000Z",
-    "title": {
-      "rendered": "WWE's Roman Reigns Launches Supplement Brand With Bodybuilder Burak King"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-roman-reigns-launches-supplement-brand-with-bodybuilder-burak-king/l-intro-1797486758.jpg"
   }
 ]
