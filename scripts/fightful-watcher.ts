@@ -4336,6 +4336,18 @@ function peopleIn(text: string): Set<string> {
   const t = " " + bare((text || "").toLowerCase()).replace(/[-_]/g, " ").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ") + " ";
   return new Set(personNames().filter(n => t.includes(" " + bare(n) + " ")).map(bare));
 }
+/** A team and its members are the same people: «The New Level Give Morning Weather Report» and «Kofi Kingston and Xavier Woods
+ *  Deliver Live Weather Report» went up as two stories because the two headlines shared no name (INCIDENTS #1783). */
+let teamRostersCache: Record<string, string[]> | null = null;
+function sameTeam(pa: Set<string>, pb: Set<string>): boolean {
+  if (!teamRostersCache) {
+    try { teamRostersCache = JSON.parse(fs.readFileSync(path.join(process.cwd(), "editorial", "team-members.json"), "utf-8")).teams || {}; } catch { teamRostersCache = {}; }
+  }
+  const arabic = new Map(Object.entries(WRESTLER_NAMES_MAP).map(([en, ar]) => [en.toLowerCase().replace(/['’‘]/g, ""), String(ar)]));
+  const a = new Set([...pa].map(n => arabic.get(n) || "")), b = new Set([...pb].map(n => arabic.get(n) || ""));
+  return Object.entries(teamRostersCache!).some(([team, members]) =>
+    (a.has(team) && (b.has(team) || members.some(m => b.has(m)))) || (b.has(team) && members.some(m => a.has(m))));
+}
 /** Different kinds of article, or clearly different people («CM Punk qualifies…» vs
  *  «Lash Legend qualifies…»), or men's vs women's: never the same story. */
 export function clearlyDifferentStories(a: string, b: string): boolean {
@@ -4352,7 +4364,7 @@ export function clearlyDifferentStories(a: string, b: string): boolean {
   const announced = (x: string) => /\b(?:made official|official for|set for|added to|announced for|confirmed for|booked for|to face|to defend)\b/.test(x.toLowerCase().replace(/[-_]/g, " "));
   if (full(a) && !full(b) && announced(b)) return true;
   const pa = peopleIn(a), pb = peopleIn(b);
-  if (pa.size && pb.size && ![...pa].some(n => pb.has(n))) return true;
+  if (pa.size && pb.size && ![...pa].some(n => pb.has(n)) && !sameTeam(pa, pb)) return true;
   const norm = (x: string) => x.replace(/[-_]/g, " ").replace(/[’‘]/g, "'");
   const women = (x: string) => /\bwomen'?s\b/i.test(norm(x)), men = (x: string) => /\bmen'?s\b/i.test(norm(x));
   if ((women(a) && men(b)) || (men(a) && women(b))) return true;

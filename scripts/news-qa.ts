@@ -689,6 +689,10 @@ export function returnDateNotAnnounced(title: string, sourceTitle: string | unde
  *  story does too («مقابلة إذاعية» for Busted Open Radio, INCIDENTS #1779). Only when the source names exactly one, the story names none, and it isn't another news site's show. */
 export function nameTheProgramme(body: string, sourceText: string | undefined | null): string {
   const src = String(sourceText || "").replace(/\s+/g, " ");
+  // «وفي مقابلة صحفية» for "Speaking to Inside the Ropes" (INCIDENTS #1783): an outlet whose name has no «Show/Podcast/Radio»
+  if (/\b(?:[Ss]peaking|spoke|interview(?:ed)?)\s+(?:to|with|by)\s+Inside [Tt]he Ropes\b/.test(src) && !/Inside The Ropes/i.test(body)) {
+    return body.replace(/(?<![ء-ي])(و?)في مقابلة (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, "$1في مقابلة مع Inside the Ropes");
+  }
   const found = new Set([...src.matchAll(/\b(?:interview|[Ss]peaking|spoke|appear(?:ed|ance|ing)|guest|talk(?:ed|ing))\b(?:(?![.!?]\s)[^"“”]){0,60}?\b(?:on|with)\s+((?:[Tt]he )?(?:[A-Z][\w'’&]* ){1,4}(?:Show|Podcast|Radio))\b/g)]
     .map((m) => m[1].replace(/^the /, "The ")));
   if (found.size !== 1) return body;
@@ -1735,6 +1739,49 @@ export function clippedSurnames(text: string): Array<[string, string]> {
  * two or more published stories (so it is no common Arabic word or real name).
  */
 let GLOSSARY_WORDS: Set<string> | null = null;
+/**
+ * A speaker called by another wrestler's surname: «كيفن ناش» then «سئل نيس»، «وأوضح نيس» (Tony Nese — INCIDENTS #1783). Returns
+ * [surname, stranger] pairs: after a speech verb stands a bare word that is no name of this story, and a person who is in it
+ * has a surname with the same first letter and length, one or two letters away. The first line of the text is the headline.
+ */
+let GLOSSARY_SINGLE: Set<string> | null = null;
+/** True when at least `min` published stories use this word: a real word («وقال إلى»، «ردا»), not a one-off slip. */
+function storiesUse(word: string, min: number): boolean {
+  const re = new RegExp(`(?<![\\u0621-\\u064A])${word}(?![\\u0621-\\u064A])`);
+  let n = 0;
+  try {
+    const dir = path.join(process.cwd(), "content", "news");
+    for (const f of fs.readdirSync(dir)) if (f.endsWith(".md") && re.test(fs.readFileSync(path.join(dir, f), "utf-8")) && ++n >= min) return true;
+  } catch { /* no published stories here */ }
+  return false;
+}
+export function strangerSurnames(text: string): Array<[string, string]> {
+  clippedSurnames("");
+  if (!GLOSSARY_SINGLE) {
+    GLOSSARY_SINGLE = new Set();
+    try {
+      const names = JSON.parse(fs.readFileSync(path.join(process.cwd(), "scripts", "wrestler-names.json"), "utf-8")) as Record<string, string>;
+      for (const v of Object.values(names)) if (!/\s/.test(String(v).trim())) GLOSSARY_SINGLE.add(String(v).trim());
+    } catch { /* the glossary is optional here */ }
+  }
+  const plain = String(text || "").replace(/https?:\/\/\S+/g, " ");
+  const headline = plain.split("\n")[0];
+  const said = new Set([...plain.matchAll(/(?<![\u0621-\u064A])[وف]?(?:سئل|سئلت|قال|قالت|أوضح|أوضحت|أضاف|أضافت|أكد|أكدت|تابع|تابعت|ذكر|ذكرت|أشار|أشارت|كشف|كشفت|صرح|صرحت|علق|علقت|اعترف|اعترفت|تحدث|تحدثت|يرى|ترى)\s+([\u0621-\u064A]{3,})(?![\u0621-\u064A])/g)].map((m) => m[1]));
+  if (!said.size) return [];
+  const present = GLOSSARY_FULL!.filter((n) => plain.includes(n) && new RegExp(`(?<![\\u0621-\\u064A])[وفبل]?${n}(?![\\u0621-\\u064A])`).test(plain));
+  const known = new Set(present.flatMap((n) => n.split(" ")));
+  const out: Array<[string, string]> = [];
+  for (const w of said) {
+    // «سي جيه بيري» then «قالت بيري»: a name written in full, or in the headline, is its own person
+    if (known.has(w) || GLOSSARY_SINGLE.has(w) || headline.includes(w)) continue;
+    garbledSurnames("");
+    if ([...plain.matchAll(new RegExp(`([\\u0621-\\u064A]+) ${w}(?![\\u0621-\\u064A])`, "g"))].some((m) => GLOSSARY_WORDS!.has(m[1]))) continue;
+    const s = present.map((n) => n.split(" ").pop()!).find((x) => x !== w && x[0] === w[0] && x.length === w.length && editDistance(x, w) <= 2);
+    if (s && !storiesUse(w, 3)) out.push([s, w]);
+  }
+  return out;
+}
+
 // Words found in 2+ published stories are real Arabic words or real names («سلالم», «سيكون», «براندين»), never a one-off garble.
 let NEWS_COMMON_WORDS: Set<string> | null = null;
 // Like newsCommonWords but from 4 letters («عاما»), for the stuttered-ending check only.
@@ -2071,6 +2118,9 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   }
   for (const [s, g] of garbledSurnames(`${title || ""}\n${body || ""}`)) {
     issues.push({ code: "garbled_surname", severity: "error", field: "body", message: `لقب «${s}» اتكتب بعد كده «${g}» — اكتبه «${s}» زي المصدر في الخبر كله`, excerpt: g });
+  }
+  for (const [s, g] of strangerSurnames(`${title || ""}\n${body || ""}`)) {
+    issues.push({ code: "stranger_surname", severity: "error", field: "body", message: `«${g}» لقب مصارع تاني مش في الخبر — المتكلم لقبه «${s}»، اكتبه كده في الخبر كله (INCIDENTS #1783)`, excerpt: g });
   }
   for (const [s, c] of clippedSurnames(`${title || ""}\n${body || ""}`)) {
     issues.push({ code: "clipped_surname", severity: "error", field: "body", message: `لقب «${s}» اتكتب «${c}» من غير آخر حرف — اكتبه «${s}» في الخبر كله (INCIDENTS #1493)`, excerpt: c });
