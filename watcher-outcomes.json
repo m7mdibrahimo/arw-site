@@ -1,4 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-18T02:46:29.210Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T02:46:29.210Z",
+  "checks": "8be4efe532"
+ },
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T02:46:17.118Z"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -58,14 +71,6 @@
   "lastTry": "2026-12-18T02:30:12.974Z",
   "checks": "8be4efe532"
  },
- "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-18T02:33:29.064Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T02:33:29.064Z",
-  "checks": "8be4efe532"
- },
  "https://www.fightful.com/wrestling/aaas-aerostar-dinamico-set-for-tna-tapings": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، نص الخبر قصير جدًا أو فاضي، اسم مصارع في العنوان أو المتن غير موجود في المصدر: El Hijo del Vikingo",
   "retry": true,
@@ -73,11 +78,6 @@
   "tries": 3,
   "lastTry": "2026-12-18T02:30:12.974Z",
   "checks": "8be4efe532"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T02:28:15.598Z"
  },
  "https://www.ringsidenews.com/mjf-calls-cm-punk-hypocrite-btch-wwe-return": {
   "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
