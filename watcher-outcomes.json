@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/mjf-calls-cm-punk-hypocrite-btch-wwe-return": {
+  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
+  "retry": true,
+  "at": "2026-12-18T02:19:36.358Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T02:19:36.358Z",
+  "checks": "8be4efe532"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -61,14 +69,6 @@
   "at": "2026-12-18T02:08:33.820Z",
   "tries": 2,
   "lastTry": "2026-12-18T02:08:33.820Z",
-  "checks": "8be4efe532"
- },
- "https://www.ringsidenews.com/mjf-calls-cm-punk-hypocrite-btch-wwe-return": {
-  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
-  "retry": true,
-  "at": "2026-12-18T01:59:31.407Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T01:59:31.407Z",
   "checks": "8be4efe532"
  },
  "https://www.ringsidenews.com/d-von-dudley-samoa-joe-nearly-got-arrested-misheard-racial-slur": {
