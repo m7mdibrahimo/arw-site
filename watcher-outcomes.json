@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/elayna-black-recreates-cm-punks-refrigerator-photo-tna-title-win": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
+  "retry": true,
+  "at": "2026-12-18T18:13:21.170Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T18:13:21.170Z",
+  "checks": "7b06f4b66e"
+ },
  "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2332,10 +2340,5 @@
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
   "at": "2026-12-13T12:00:32.670Z"
- },
- "https://www.fightful.com/wrestling/noam-dar-romeo-moreno-capture-nxt-tag-team-titles-at-tlc-ple": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-13T11:51:47.776Z"
  }
 }
