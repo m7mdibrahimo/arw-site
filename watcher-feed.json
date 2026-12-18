@@ -1,5 +1,15 @@
 [
   {
+    "id": 344552,
+    "link": "https://www.fightful.com/wrestling/roh-tv-results-12-17-adam-priest-vs-mance-warner-steve-maclin-competes/",
+    "date": "2026-12-17T22:05:10",
+    "date_gmt": "2026-12-18T03:05:10",
+    "title": {
+      "rendered": "ROH TV Results (12/17): Adam Priest vs. Mance Warner, Steve Maclin Competes"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/17220434/AdamPriestvsManceWarnerROH121726.jpeg"
+  },
+  {
     "id": 344548,
     "link": "https://www.fightful.com/wrestling/tna-impact-results-12-17-five-title-matches/",
     "date": "2026-12-17T21:59:45",
@@ -288,15 +298,5 @@
       "rendered": "Swerve Strickland Collaborating With Busta Rhymes On Limited Edition T-Shirt"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/17124051/maxresdefault-98.jpg"
-  },
-  {
-    "id": 344470,
-    "link": "https://www.fightful.com/wrestling/aj-styles-its-fun-to-produce-grayson-waller-matches/",
-    "date": "2026-12-17T11:52:17",
-    "date_gmt": "2026-12-17T16:52:17",
-    "title": {
-      "rendered": "AJ Styles: It’s Fun To Produce Grayson Waller Matches"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/07/12224931/aj-styles-retirement-wwe-raw-smackdown-nxt-pro-wrestling-news-today-sept-25-2025.webp"
   }
 ]
