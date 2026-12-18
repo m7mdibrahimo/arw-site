@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2330186/wwe-survivor-series-wargames-bloodline-946-overcomes-endures-post-match-beatdown/": {
-    "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
-    "reason": "الخبر الجديد يغطي نفس نتائج نزال WarGames للرجال في عرض WWE Survivor Series 2026 والذي تم تغطيته بالفعل في تقرير النتائج المباشرة المنشور سابقاً.",
-    "at": "2026-11-29T08:13:09.628Z"
-  },
   "https://www.wrestlinginc.com/2330190/wwe-survivor-series-wargames-2026-hated-loved-opinion-review/": {
     "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
     "reason": "الخبر الجديد يعتمد على نفس حدث عرض Survivor Series WarGames 2026 ويقدم تقييماً وآراء حول نفس النزالات التي تم تغطيتها بالفعل في تقرير النتائج المباشر.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261218000840-السبب-وراء-غياب-جايد-كارغيل-عن-wwe-بعد-عرض-survivor-series.md",
     "reason": "الخبر الجديد يغطي نفس الحدث والتصريح الصادر عن جايد كارغيل عبر إنستغرام بخصوص غيابها وفترة التعافي، وهو نفس محتوى الخبر المنشور بالفعل دون أي تطور جديد حقيقي.",
     "at": "2026-12-18T17:39:27.601Z"
+  },
+  "https://www.wrestlinginc.com/2350249/wwe-smackdown-viewership-ratings-december-11-2026/": {
+    "matchedFile": "20261217012654-تراجع-عدد-المشاهدين-والتقييم-في-عرض-wwe-smackdown-يوم-11-ديسمبر.md",
+    "reason": "الخبر الجديد يغطي نفس تقرير نسب المشاهدة والتقييمات لعرض WWE SmackDown بتاريخ 11 ديسمبر 2026 الذي تم نشره بالفعل في الخبر رقم 1.",
+    "at": "2026-12-18T17:58:51.970Z"
   }
 }
