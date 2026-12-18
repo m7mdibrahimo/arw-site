@@ -641,6 +641,49 @@ export function fixHeadlessResults(text: string): string {
     (m, stars) => { const n = i++; return /^\*+المواجهة/.test(m) && n < MATCH_ORDINALS.length ? `${stars}المواجهة ${MATCH_ORDINALS[n]}` : m; });
 }
 
+/**
+ * A match's result sentence written above its own heading, right after the «---» (the copy editor then wrote it again
+ * under the heading: F1RST 17 Dec, INCIDENTS #1785). A copy is dropped; with no sentence under the heading it moves there.
+ * The report's opening (before the first match) is never touched.
+ */
+export function fixResultAboveHeading(text: string): string {
+  if (!text || !text.includes("المواجهة")) return text;
+  const first = text.search(/^\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)/m);
+  if (first < 0) return text;
+  return text.slice(0, first) + text.slice(first).replace(
+    /(^---[ \t]*\n)\s*((?:فاز|فازت|هزم|هزمت|تغلب|تغلبت|احتفظ|احتفظت)(?![\u0621-\u064A])[^\n]*)\n\s*(\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*\*\*)[ \t]*\n\s*([^\n]*)/gm,
+    (_m, rule, sentence, head, next) => /^(?:🏆|🤝|---|\*\*|$)/.test(next) ? `${rule}${head}\n\n${sentence}\n\n${next}` : `${rule}${head}\n\n${next}`);
+}
+
+/** «نزال أفضل 7 من 13 تثبيت» (Best Seven Out Of Thirteen Falls) → «نزال بنظام الأفضل من 13 جولة» (INCIDENTS #1785). */
+export function fixBestOfFalls(text: string): string {
+  return String(text || "").replace(/(?<![\u0621-\u064A])(?:بنظام )?(?:ال)?أفضل \d+ من (?:أصل )?(\d+) تثبيت(?:ات|ة)?(?![\u0621-\u064A])/g,
+    (_m, n) => `بنظام الأفضل من ${n} ${Number(n) <= 10 ? "جولات" : "جولة"}`);
+}
+
+/**
+ * «Allie Katch» written «آلي» all through a results report (INCIDENTS #1785): the source only ever gives the full name, so
+ * the lone first name takes the glossary's full one. Skipped when another name of the source starts the same way.
+ */
+export function fixDroppedSurnames(text: string, source: string, glossary: Record<string, string>): string {
+  if (!text || !text.includes("🏆")) return text;
+  const bare = (s: string) => s.replace(/[أإآ]/g, "ا");
+  const inSource = Object.entries(glossary).filter(([en, ar]) => ar && en.includes(" ") && source.includes(en));
+  let out = text;
+  for (const [en, ar] of inSource) {
+    const words = ar.split(" "), firstEn = en.split(" ")[0];
+    if (words.length !== 2 || words[0].length < 3 || bare(out).includes(bare(ar))) continue;
+    if (inSource.some(([e, a]) => e !== en && a !== ar && a.split(" ").some((w) => bare(w) === bare(words[0])))) continue;
+    const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    // the source uses the first name alone, or with another surname: it isn't ours to complete
+    if (new RegExp(`\\b${esc(firstEn)}\\b(?!${esc(en.slice(firstEn.length))})`).test(source)) continue;
+    const first = esc(words[0]).replace(/[اأإآ]/g, "[اأإآ]");
+    // only as a whole name in a list or a result: followed by punctuation, «على», «و…» or the end of the line
+    out = out.replace(new RegExp(`(?<![\\u0621-\\u064A])(و?)${first}(?=\\s*(?:[،.()]|$)| على | و[\\u0621-\\u064A])`, "gm"), (_m, w) => w + ar);
+  }
+  return out;
+}
+
 /** An Arabic nickname or phrase between straight/curly single quotes («تشانينج 'ستاكس' لورينزو»,
  *  «شعر ب 'غضب بسيط'») — the source's ‘Stacks’ copied as is. Arabic uses «»; a lone ب/ل/ك before it
  *  goes inside the marks («بغضب بسيط»). INCIDENTS #1584. Idempotent. */
@@ -881,7 +924,7 @@ export function challengerSwapped(body: string, source: string, glossary: Record
 
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
-  let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))));
+  let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixResultAboveHeading(fixBestOfFalls(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))))));
   for (const c of withLamAlefForms(corrections)) {
     out = out.replace(correctionRegex(c), (m, prefix = "", ...rest) => {
       // a regex rule may carry named parts over: «نكوص (?<who>…) ب(?<what>وعده)» → «تراجع $<who> عن $<what>» (INCIDENTS #1261)
