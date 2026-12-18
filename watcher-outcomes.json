@@ -1,4 +1,63 @@
 {
+ "https://www.fightful.com/wrestling/elayna-black-becomes-second-tna-knockouts-television-champion": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T02:36:20.615Z",
+  "tries": 3,
+  "lastTry": "2026-12-18T02:30:12.974Z",
+  "checks": "8be4efe532"
+ },
+ "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:33.824Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:33.422Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:33.238Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:32.981Z",
+  "tries": 2,
+  "lastTry": "2026-12-17T19:23:09.785Z",
+  "checks": "b092cd0d3e"
+ },
+ "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:32.861Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:32.582Z"
+ },
+ "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:32.314Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:31.988Z",
+  "tries": 5,
+  "lastTry": "2026-12-17T16:07:45.851Z",
+  "checks": "cb70406ab4"
+ },
+ "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-18T02:33:31.810Z"
+ },
  "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
   "retry": true,
@@ -6,11 +65,6 @@
   "tries": 1,
   "lastTry": "2026-12-18T02:33:29.064Z",
   "checks": "8be4efe532"
- },
- "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:30:13.087Z"
  },
  "https://www.fightful.com/wrestling/aaas-aerostar-dinamico-set-for-tna-tapings": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، نص الخبر قصير جدًا أو فاضي، اسم مصارع في العنوان أو المتن غير موجود في المصدر: El Hijo del Vikingo",
@@ -20,64 +74,10 @@
   "lastTry": "2026-12-18T02:30:12.974Z",
   "checks": "8be4efe532"
  },
- "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:29:51.986Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:29:51.814Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:29:51.578Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T19:23:09.785Z",
-  "checks": "b092cd0d3e"
- },
- "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:29:51.464Z"
- },
- "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:29:51.199Z"
- },
- "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:29:50.956Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:29:50.649Z",
-  "tries": 5,
-  "lastTry": "2026-12-17T16:07:45.851Z",
-  "checks": "cb70406ab4"
- },
- "https://www.fightful.com/wrestling/aew-continental-classic-2026-night-eight-recap": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T02:29:50.485Z"
- },
  "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-18T02:28:15.598Z"
- },
- "https://www.fightful.com/wrestling/elayna-black-becomes-second-tna-knockouts-television-champion": {
-  "reason": "المراجعة رفضته: اسم في الخبر العربي مختلف عن الإنجليزي: Heather By Elegance — انقل الاسم أو اللقب كما في المصدر (آش/إم/هيذر باي إليغانس مصارعات مختلفات، و«بيور» لقب غير بطولة السيدات العالمية)",
-  "retry": true,
-  "at": "2026-12-18T02:23:11.175Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T02:23:11.175Z",
-  "checks": "8be4efe532"
  },
  "https://www.ringsidenews.com/mjf-calls-cm-punk-hypocrite-btch-wwe-return": {
   "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
