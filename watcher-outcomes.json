@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/mercedes-mone-calls-toni-storm-cold-btch-savage-snowwoman-roast-before-aew-worlds-end": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T22:17:26.192Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T22:17:26.192Z",
+  "checks": "ac99215cd0"
+ },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -72,14 +80,6 @@
   "at": "2026-12-18T22:09:16.602Z",
   "tries": 8,
   "lastTry": "2026-12-18T22:09:16.602Z",
-  "checks": "ac99215cd0"
- },
- "https://www.ringsidenews.com/mercedes-mone-calls-toni-storm-cold-btch-savage-snowwoman-roast-before-aew-worlds-end": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T22:07:58.233Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T22:07:58.233Z",
   "checks": "ac99215cd0"
  },
  "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
