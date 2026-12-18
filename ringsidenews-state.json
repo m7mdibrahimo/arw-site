@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802274307,
     802274327,
     802274255,
     802274335,
@@ -999,9 +998,10 @@
     802284676,
     802284683,
     802284689,
-    802284694
+    802284694,
+    802284701
   ],
-  "lastChecked": "2026-12-18T16:11:38.821Z",
+  "lastChecked": "2026-12-18T16:32:16.640Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1013,18 +1013,6 @@
       "categories": [
         "WWE News",
         "WWE Featured"
-      ]
-    },
-    {
-      "title": "When Kelani Jordan Found Out She Won the John Cena Classic",
-      "link": "https://www.ringsidenews.com/when-kelani-jordan-found-out-she-won-john-cena-classic/",
-      "guid": "https://www.ringsidenews.com/?p=2284701",
-      "pubDate": "Fri, 18 Dec 2026 15:55:25 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/when-kelani-jordan-found-out-she-won-the-john-cena-classic-49.jpg?x62082",
-      "categories": [
-        "WWE News",
-        "John Cena",
-        "Kelani Jordan"
       ]
     }
   ]

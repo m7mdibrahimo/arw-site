@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/current-date-wwe-smackdowns-return-three-hours": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T16:32:16.637Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T16:32:16.637Z",
+  "checks": "391bcdc356"
+ },
  "https://www.wrestlinginc.com/2350224/tony-khan-comments-wwe-running-wrestlemania-aew-revolution-weekend": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -57,14 +65,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T16:24:48.393Z"
- },
- "https://www.ringsidenews.com/current-date-wwe-smackdowns-return-three-hours": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T16:11:38.818Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T16:11:38.818Z",
-  "checks": "09fa1b2533"
  },
  "https://www.ringsidenews.com/when-kelani-jordan-found-out-she-won-john-cena-classic": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («يحصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
