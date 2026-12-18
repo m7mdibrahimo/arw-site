@@ -1,64 +1,59 @@
 {
+ "https://www.fightful.com/wrestling/jerry-lawler-street-sign-stolen-in-memphis": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T17:13:33.492Z"
+ },
  "https://www.wrestlinginc.com/2350235/natalya-wwe-john-cena-classic-success-backstage-questioning": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T17:12:05.937Z"
  },
- "https://www.ringsidenews.com/wwe-nxt-viewership-sees-increase-december-15-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T17:08:01.306Z"
- },
  "https://www.fightful.com/wrestling/chris-sabin-basic-fundamentals-really-need-to-make-a-comeback-in-wrestling": {
   "reason": "المراجعة رفضته: فعل مثنى («يتمنيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-18T17:06:59.879Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T17:06:59.879Z",
+  "at": "2026-12-18T17:11:56.629Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T17:11:56.629Z",
   "checks": "391bcdc356"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-18T17:05:34.841Z",
-  "tries": 3,
-  "lastTry": "2026-12-18T17:05:34.841Z",
+  "at": "2026-12-18T17:10:57.224Z",
+  "tries": 4,
+  "lastTry": "2026-12-18T17:10:57.224Z",
   "checks": "391bcdc356"
- },
- "https://www.ringsidenews.com/tna-impact-viewership-sees-drop-december-10-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
-  "retry": false,
-  "at": "2026-12-18T17:05:31.241Z"
  },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T17:04:19.246Z"
+  "at": "2026-12-18T17:10:25.150Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T17:04:19.166Z"
+  "at": "2026-12-18T17:10:25.032Z"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T17:04:18.762Z"
+  "at": "2026-12-18T17:10:24.445Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T17:04:18.543Z"
+  "at": "2026-12-18T17:10:24.129Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T17:04:18.414Z"
+  "at": "2026-12-18T17:10:23.940Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T17:04:18.240Z",
+  "at": "2026-12-18T17:10:23.687Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -66,12 +61,22 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T17:04:18.160Z"
+  "at": "2026-12-18T17:10:23.567Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T17:04:17.968Z"
+  "at": "2026-12-18T17:10:23.294Z"
+ },
+ "https://www.ringsidenews.com/wwe-nxt-viewership-sees-increase-december-15-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T17:08:01.306Z"
+ },
+ "https://www.ringsidenews.com/tna-impact-viewership-sees-drop-december-10-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
+  "retry": false,
+  "at": "2026-12-18T17:05:31.241Z"
  },
  "https://www.ringsidenews.com/current-date-wwe-smackdowns-return-three-hours": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2329,10 +2334,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-13T09:15:44.392Z"
- },
- "https://www.ringsidenews.com/vince-russo-says-getting-wrestling-his-biggest-regret-life": {
-  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": false,
-  "at": "2026-12-13T08:49:34.183Z"
  }
 }
