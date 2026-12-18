@@ -1,41 +1,33 @@
 {
- "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T16:38:51.865Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T16:38:51.865Z",
-  "checks": "391bcdc356"
- },
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T16:38:32.558Z"
+  "at": "2026-12-18T16:41:40.973Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T16:38:32.432Z"
+  "at": "2026-12-18T16:41:40.892Z"
  },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T16:38:31.800Z"
+  "at": "2026-12-18T16:41:40.497Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T16:38:31.448Z"
+  "at": "2026-12-18T16:41:40.283Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T16:38:31.244Z"
+  "at": "2026-12-18T16:41:40.155Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T16:38:30.975Z",
+  "at": "2026-12-18T16:41:39.985Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -43,12 +35,20 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T16:38:30.850Z"
+  "at": "2026-12-18T16:41:39.905Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T16:38:30.560Z"
+  "at": "2026-12-18T16:41:39.718Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-18T16:38:51.865Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T16:38:51.865Z",
+  "checks": "391bcdc356"
  },
  "https://www.ringsidenews.com/current-date-wwe-smackdowns-return-three-hours": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
