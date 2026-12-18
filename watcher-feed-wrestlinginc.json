@@ -1,5 +1,15 @@
 [
   {
+    "id": 999611487,
+    "link": "https://www.wrestlinginc.com/2350712/aew-revolution-2027-shaquille-oneal-teases-possible-return/",
+    "date": "Fri, 18 Dec 2026 18:03:54 +0000",
+    "date_gmt": "2026-12-18T18:03:54.000Z",
+    "title": {
+      "rendered": "Shaquille O'Neal Teases Possible AEW Return At Revolution"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/shaquille-oneal-teases-possible-aew-return-at-revolution/l-intro-1797616925.jpg"
+  },
+  {
     "id": 3112648044,
     "link": "https://www.wrestlinginc.com/2350249/wwe-smackdown-viewership-ratings-december-11-2026/",
     "date": "Fri, 18 Dec 2026 17:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Elayna Black Captures TNA Knockouts TV Title From M By Elegance On Impact"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/elayna-black-captures-tna-knockouts-tv-title-from-m-by-elegance-on-impact/l-intro-1797560473.jpg"
-  },
-  {
-    "id": 3644732960,
-    "link": "https://www.wrestlinginc.com/2346272/wwe-nxt-kendal-grey-shawn-michaels-working-relationship/",
-    "date": "Fri, 18 Dec 2026 02:00:00 +0000",
-    "date_gmt": "2026-12-18T02:00:00.000Z",
-    "title": {
-      "rendered": "Kendal Grey Talks Working Relationship With Shawn Michaels In WWE NXT"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/kendal-grey-talks-working-relationship-with-shawn-michaels-in-wwe-nxt/l-intro-1797328506.jpg"
   }
 ]

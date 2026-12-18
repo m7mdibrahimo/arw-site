@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2330190/wwe-survivor-series-wargames-2026-hated-loved-opinion-review/": {
-    "matchedFile": "20261128230000-تفاصيل-وتغطية-مباشرة-لعرض-wwe-survivor-series-wargames-الليلة.md",
-    "reason": "الخبر الجديد يعتمد على نفس حدث عرض Survivor Series WarGames 2026 ويقدم تقييماً وآراء حول نفس النزالات التي تم تغطيتها بالفعل في تقرير النتائج المباشر.",
-    "at": "2026-11-29T08:13:59.635Z"
-  },
   "https://www.fightful.com/wrestling/rey-mysterio-announces-retirement-match-for-june-12-2027-at-banorte-stadium-in-mexico-city/": {
     "matchedFile": "20261129064428-ري-ميستيريو-يعلن-موعد-ومكان-نزاله-الأخير-في-المكسيك.md",
     "reason": "الخبر الجديد يكرر نفس إعلان اعتزال ري ميستيريو ومكان ونزال الوداع في استاد بانورتي بالمكسيك بتاريخ 12 يونيو 2027 والذي تم نشره بالفعل في الخبر السابق.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261217012654-تراجع-عدد-المشاهدين-والتقييم-في-عرض-wwe-smackdown-يوم-11-ديسمبر.md",
     "reason": "الخبر الجديد يغطي نفس تقرير نسب المشاهدة والتقييمات لعرض WWE SmackDown بتاريخ 11 ديسمبر 2026 الذي تم نشره بالفعل في الخبر رقم 1.",
     "at": "2026-12-18T17:58:51.970Z"
+  },
+  "https://www.wrestlinginc.com/2350712/aew-revolution-2027-shaquille-oneal-teases-possible-return/": {
+    "matchedFile": "20261218004648-شاكيل-أونيل-يلمح-إلى-ظهور-داخل-الحلبة-في-عرض-aew-revolution-2027.md",
+    "reason": "الخبر الجديد يتناول نفس التصريح الذي أدلى به شاكيل أونيل حول احتمالية مشاركته في عرض AEW Revolution 2027، وهو نفس الحدث والمصدر المذكور في الخبر المنشور مسبقاً.",
+    "at": "2026-12-18T18:10:01.186Z"
   }
 }
