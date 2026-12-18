@@ -1505,7 +1505,7 @@ module.exports = function(eleventyConfig) {
         // program's page, whose title only said «WWE RAW مترجم» (INCIDENTS #274).
         const latestHeadline = shows[0] ? String(shows[0].headline || "") : "";
         // A series' headline carries its episode («… الموسم 2 الحلقة 5 مترجم»): the program's name is without it
-        const cleanHead = function(h) { return String(h || "").replace(/\(.*?\)/g, " ").replace(/\d{1,2}[.\/-]\d{1,2}[.\/-]\d{2,4}/g, " ").replace(/\s*مترجم[ةه]?\s*$/, "").replace(/\s*(?:الموسم|موسم)\s*\d+/g, " ").replace(/\s*(?:الحلقة|حلقة)\s*\d+/g, " ").replace(/\s+/g, " ").trim(); };
+        const cleanHead = function(h) { return String(h || "").replace(/\(.*?\)/g, " ").replace(/\d{1,2}[.\/-]\d{1,2}[.\/-]\d{2,4}/g, " ").replace(/\s*مترجم[ةه]?\s*$/, "").replace(/\s*(?:الموسم|موسم)\s*\d+/g, " ").replace(/\s*(?:الحلقة|حلقة)\s*\d+/g, " ").replace(/\s+/g, " ").replace(/\s*[-–—:]+\s*$/, "").trim(); };
         // The program's own name, not one show's («عرض بروجريس شابتر 198 وين سبتمبر اندز»): a fixed name where the
         // headlines don't agree, else the latest show's name when it repeats, else the most common one, else the words
         // every headline starts with (minus a trailing number word), else the latest show's
