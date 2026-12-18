@@ -671,6 +671,20 @@ export function forumIsAVenue(text: string, source: string): string {
   return text.replace(/(?<![\u0621-\u064A])((?:في|داخل|من) )الصالة(?= و|[،.؛]|$)/m, "$1صالة The Forum");
 }
 
+/** «من صالة One Civic Center Plaza في مدينة هارتفورد»: the source's «Venue:» line held the street address, not the name
+ *  of a building (SmackDown guide, INCIDENTS #1774). The address goes and the city stays. */
+export function addressIsNotVenue(text: string): string {
+  return text.replace(/(?<![\u0621-\u064A])(من|في|داخل)\s+(?:صالة|ساحة|قاعة|ملعب)\s+(?:One|\d+)\s+(?:[A-Z][\w.'’]*\s+){0,4}(?:Plaza|Street|St\.?|Avenue|Ave\.?|Boulevard|Blvd\.?|Road|Rd\.?|Drive|Way|Parkway|Pkwy\.?)(?![A-Za-z])\s*[،,]?\s*(?:في|ب)\s*(?=مدينة)/g, "$1 ");
+}
+
+/** «أوبا فيمي يحدد موعد عودة مرتقبة» for "Oba Femi's Current WWE Return Timeline" (INCIDENTS #1774): the date came from a
+ *  report, he only said «soon». A source title about a return timeline/date with no announcing verb is an expected date. */
+export function returnDateNotAnnounced(title: string, sourceTitle: string | undefined | null): string {
+  if (!sourceTitle || !/\breturn\s+(?:timeline|date|timetable|window)\b|\bexpected\s+(?:to\s+)?return\b/i.test(sourceTitle)) return title;
+  if (/\b(?:reveals?|announces?|confirms?|sets?|gives?|shares?|says?|teases?|provides?|discloses?|declares?|names?)\b/i.test(sourceTitle)) return title;
+  return title.replace(/^([^:،"«]{3,40}?)\s+[يت](?:حدد|كشف|علن|ؤكد)\s+(?:عن\s+)?موعد\s+عودت?(?:ه|ها|ة)(?:\s+(?:ال)?(?:مرتقبة|منتظرة|متوقعة|قريبة))?(?![ء-ي])/, "الموعد المتوقع لعودة $1");
+}
+
 /** «يختار مرسيدس موني كأفضل مصارعة في AEW» for "AEW's MVP of 2026" (INCIDENTS #1684): the MVP is picked from the whole
  *  roster (Jon Moxley was the runner-up), and «أفضل مصارعة» says best among the women only. Not the wrestler named MVP. */
 export function mvpIsWholeRoster(text: string, source: string): string {
