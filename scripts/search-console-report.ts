@@ -276,6 +276,30 @@ async function main() {
   const dated = { before: byKind(datedBefore), since: byKind(datedSince), queries: [...datedSince].sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 60)
     .map((x: any) => ({ query: x.keys[0], page: x.keys[1].replace(ORIGIN, ""), clicks: x.clicks, impressions: x.impressions, position: Number(x.position.toFixed(1)) })) };
 
+  // Week by week since the site opened: which kind of page Google shows, for which searches, and where the show pages stood.
+  // Kept in its own file for finding when a fall began (owner 2026-12-19: «زي ما كانت ظاهرة قبل كدا واختفت»).
+  try {
+    const iso = (t: number) => new Date(t).toISOString().slice(0, 10);
+    const sum = (rows: any[], key: (x: any) => string) => Object.fromEntries(Object.entries(rows.reduce((m: any, x: any) => { const o = (m[key(x)] ||= [0, 0, 0, 0]); o[0] += x.impressions; o[1] += x.clicks; o[2] += x.position * x.impressions; o[3]++; return m; }, {}))
+      .map(([k, o]: any) => [k, { imp: o[0], clicks: o[1], pos: Number((o[2] / Math.max(1, o[0])).toFixed(1)), rows: o[3] }]).sort((x: any, y: any) => y[1].imp - x[1].imp));
+    const weeks: any[] = [];
+    for (let t = Date.UTC(2026, 7, 11); t <= Date.now(); t += 7 * 864e5) {
+      const w = { startDate: iso(t), endDate: iso(t + 6 * 864e5) };
+      const [pages, pairs, dev, ctry, video, image] = await Promise.all([
+        ask({ ...w, dimensions: ["page"], rowLimit: 5000 }), ask({ ...w, dimensions: ["query", "page"], rowLimit: 10000 }),
+        ask({ ...w, dimensions: ["device"], rowLimit: 5, ...showPage }), ask({ ...w, dimensions: ["country"], rowLimit: 12, ...showPage }),
+        ask({ ...w, dimensions: ["page"], rowLimit: 1000, type: "video" }), ask({ ...w, dimensions: ["page"], rowLimit: 1000, type: "image" })]);
+      const shows = pairs.filter((x: any) => kindOf(x.keys[1]) === "صفحة العرض");
+      weeks.push({ from: w.startDate, kinds: sum(pages, (x) => kindOf(x.keys[0])), video: sum(video, (x) => kindOf(x.keys[0])), image: sum(image, (x) => kindOf(x.keys[0])),
+        showDevices: sum(dev, (x) => x.keys[0]), showCountries: sum(ctry, (x) => x.keys[0]),
+        showBands: sum(shows, (x) => x.position <= 3.5 ? "1-3" : x.position <= 10.5 ? "4-10" : x.position <= 20.5 ? "11-20" : "21+"),
+        showQueries: Object.entries(sum(shows, (x) => x.keys[0])).slice(0, 40), showPages: Object.entries(sum(pages.filter((x: any) => kindOf(x.keys[0]) === "صفحة العرض"), (x) => x.keys[0].replace(ORIGIN, ""))).slice(0, 25),
+        showWords: sum(pairs.filter((x: any) => new RegExp(SHOW_Q).test(x.keys[0])), (x) => kindOf(x.keys[1])) });
+    }
+    const daysByPage = await ask({ startDate: "2026-12-01", endDate: day(0), dimensions: ["date", "page"], rowLimit: 10000, ...showPage });
+    fs.writeFileSync(path.join(OUT_DIR, "weeks.json"), JSON.stringify({ generatedAt: new Date().toISOString(), weeks, daysByPage: daysByPage.map((x: any) => [x.keys[0], x.keys[1].replace(ORIGIN, ""), x.impressions, x.clicks, Number(x.position.toFixed(1))]) }) + "\n");
+  } catch (e: any) { console.warn("[Search Console] weeks:", e.message); }
+
   // Daily history, to see whether a change moved a search up or down.
   const histFile = path.join(OUT_DIR, "search-history.json");
   let history: any[] = [];
