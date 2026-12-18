@@ -1,5 +1,15 @@
 [
   {
+    "id": 344548,
+    "link": "https://www.fightful.com/wrestling/tna-impact-results-12-17-five-title-matches/",
+    "date": "2026-12-17T21:59:45",
+    "date_gmt": "2026-12-18T02:59:45",
+    "title": {
+      "rendered": "TNA iMPACT! Results (12/17): Five Title Matches"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16192452/567c09c1b187e63baac0f9676774bf95-2.jpg"
+  },
+  {
     "id": 344545,
     "link": "https://www.fightful.com/wrestling/masha-slamovich-wins-mlw-womens-championship/",
     "date": "2026-12-17T21:51:04",
@@ -288,15 +298,5 @@
       "rendered": "AJ Styles: It’s Fun To Produce Grayson Waller Matches"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/07/12224931/aj-styles-retirement-wwe-raw-smackdown-nxt-pro-wrestling-news-today-sept-25-2025.webp"
-  },
-  {
-    "id": 344468,
-    "link": "https://www.fightful.com/wrestling/la-knight-says-hes-currently-shopping-for-land-to-open-a-dog-rescue-might-specialize-in-senior-dogs/",
-    "date": "2026-12-17T11:26:09",
-    "date_gmt": "2026-12-17T16:26:09",
-    "title": {
-      "rendered": "LA Knight Says He’s Currently Shopping For Land To Open A Dog Rescue, Might Specialize In Senior Dogs"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/01/04185004/la_knightt_1.jpg"
   }
 ]
