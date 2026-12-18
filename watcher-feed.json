@@ -1,5 +1,15 @@
 [
   {
+    "id": 344667,
+    "link": "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt/",
+    "date": "2026-12-18T16:50:02",
+    "date_gmt": "2026-12-18T21:50:02",
+    "title": {
+      "rendered": "Spoilers: Tag Team Match Set For 1/5 WWE NXT"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1.jpg"
+  },
+  {
     "id": 344654,
     "link": "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center/",
     "date": "2026-12-18T16:33:48",
@@ -288,15 +298,5 @@
       "rendered": "AJ Francis Def. Jason Hotch To Capture TNA International Championship"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/17221157/HZyjIOqWsAAWoij.jpg"
-  },
-  {
-    "id": 344552,
-    "link": "https://www.fightful.com/wrestling/roh-tv-results-12-17-adam-priest-vs-mance-warner-steve-maclin-competes/",
-    "date": "2026-12-17T22:05:10",
-    "date_gmt": "2026-12-18T03:05:10",
-    "title": {
-      "rendered": "ROH TV Results (12/17): Adam Priest vs. Mance Warner, Steve Maclin Competes"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/17220434/AdamPriestvsManceWarnerROH121726.jpeg"
   }
 ]
