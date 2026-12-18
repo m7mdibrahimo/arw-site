@@ -1,4 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T03:09:46.644Z",
+  "tries": 2,
+  "lastTry": "2026-12-18T02:46:29.210Z",
+  "checks": "8be4efe532"
+ },
+ "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-18T03:09:24.356Z"
+ },
  "https://www.fightful.com/wrestling/roh-tv-results-12-17-adam-priest-vs-mance-warner-steve-maclin-competes": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -70,19 +83,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T02:53:44.679Z"
- },
- "https://www.wrestlinginc.com/2348882/tna-thursday-night-impact-december-17-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-18T02:49:04.007Z"
- },
- "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-18T02:46:29.210Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T02:46:29.210Z",
-  "checks": "8be4efe532"
  },
  "https://www.fightful.com/wrestling/elayna-black-becomes-second-tna-knockouts-television-champion": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
