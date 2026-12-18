@@ -54,6 +54,12 @@ test("a comma beside a name, a ringside name and a team spelled «المكون �
   assert.deepEqual(card.matches.map((m: any) => m.sides), [["بايج", "بليك مونرو"], ["توجي ماكابي", "فريق ذا 946 (هايز ومونتانا)"]]);
 });
 
+test("a qualifier that sets two names against eight is left out: it tells who went through (#1784)", () => {
+  const b = body + "\n\nتأهل موس ورينو من نزال ضم أحمد وبدر وجابر ودانيال وهاني.\n\n🏆 **الفائزون:** موس ورينو";
+  const { card } = checkCard({ ...good, matches: [...good.matches, { label: "", sides: ["موس ورينو", "أحمد وبدر وجابر ودانيال وهاني"] }] }, b);
+  assert.equal(card.matches.length, 2);
+});
+
 test("a show gets its own evening's story (#1784)", () => {
   const show = { program_name: "WWE NXT (تعليق عربي)", event_date: "2026-11-20" };
   const s = (title: string) => ({ title, body });
