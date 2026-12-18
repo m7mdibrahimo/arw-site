@@ -4,33 +4,25 @@
   "retry": false,
   "at": "2026-12-18T13:39:48.478Z"
  },
- "https://www.ringsidenews.com/wwe-smackdown-preview-december-18-2026-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة رفضته: نفس العنوان منشور قبل كده — الخبر مكرر",
-  "retry": false,
-  "at": "2026-12-18T13:38:54.637Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T13:38:54.637Z",
-  "checks": "15c30617c1"
- },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:36:54.887Z"
+  "at": "2026-12-18T13:39:06.493Z"
  },
  "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:36:54.555Z"
+  "at": "2026-12-18T13:39:06.263Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-will-ospreay-was-evaluated-at-12-16-aew-dynamite-collision-unsure-of-his-status-for-njpw-wrestle-kingdom-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:36:54.360Z"
+  "at": "2026-12-18T13:39:06.128Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:36:54.095Z",
+  "at": "2026-12-18T13:39:05.941Z",
   "tries": 2,
   "lastTry": "2026-12-17T19:23:09.785Z",
   "checks": "b092cd0d3e"
@@ -38,17 +30,25 @@
  "https://www.fightful.com/wrestling/logan-paul-no-longer-scheduled-to-make-in-ring-return-at-wwes-post-christmas-house-show-at-msg": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:36:53.971Z"
+  "at": "2026-12-18T13:39:05.857Z"
  },
  "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:36:53.678Z"
+  "at": "2026-12-18T13:39:05.660Z"
  },
  "https://www.fightful.com/wrestling/coastal-championship-wrestling-student-naomi-santiago-passes-away-at-age-20": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-18T13:36:53.404Z"
+  "at": "2026-12-18T13:39:05.475Z"
+ },
+ "https://www.ringsidenews.com/wwe-smackdown-preview-december-18-2026-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: نفس العنوان منشور قبل كده — الخبر مكرر",
+  "retry": false,
+  "at": "2026-12-18T13:38:54.637Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T13:38:54.637Z",
+  "checks": "15c30617c1"
  },
  "https://www.fightful.com/wrestling/new-level-the-young-bucks-know-we-are-the-greatest-tag-team-of-all-time": {
   "reason": "المراجعة رفضته: كلمة مقطوعة بعد «ال» + حرف واحد («أناركي في الأ» بدل «أناركي إن ذا أرينا») — اكتب الكلمة كاملة، حرف منفرد — كلمة مبتورة (حصل: «ق ليحكم»، «تضرب الح للمرة»)",
