@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T21:14:58.627Z",
+ "generatedAt": "2026-12-18T22:44:17.197Z",
  "site": "https://arab-wrestling.com/",
  "range": {
   "startDate": "2026-11-18",
@@ -1255,23 +1255,23 @@
   },
   {
    "date": "2026-12-18",
-   "clicks": 201,
-   "impressions": 514,
-   "position": 4.9,
+   "clicks": 237,
+   "impressions": 604,
+   "position": 5,
    "showSearch": {
-    "clicks": 20,
-    "impressions": 67,
+    "clicks": 25,
+    "impressions": 84,
     "position": 4.2
    },
    "showPages": {
     "clicks": 1,
-    "impressions": 30,
+    "impressions": 39,
     "position": 2.9
    },
    "home": {
-    "clicks": 191,
-    "impressions": 508,
-    "position": 4.8
+    "clicks": 224,
+    "impressions": 598,
+    "position": 4.9
    }
   }
  ],
@@ -1279,8 +1279,8 @@
   {
    "query": "عروض المصارعة الحرة",
    "page": "/",
-   "clicks": 309,
-   "impressions": 923,
+   "clicks": 310,
+   "impressions": 926,
    "position": 2.1
   },
   {
@@ -1293,8 +1293,8 @@
   {
    "query": "عرض الرو الاخير",
    "page": "/",
-   "clicks": 192,
-   "impressions": 696,
+   "clicks": 193,
+   "impressions": 698,
    "position": 4.1
   },
   {
@@ -1328,8 +1328,8 @@
   {
    "query": "تحميل عرض الرو الاخير",
    "page": "/",
-   "clicks": 41,
-   "impressions": 125,
+   "clicks": 42,
+   "impressions": 128,
    "position": 2.8
   },
   {
@@ -1340,18 +1340,18 @@
    "position": 1.9
   },
   {
+   "query": "عرض رو الاخير",
+   "page": "/",
+   "clicks": 20,
+   "impressions": 109,
+   "position": 4.7
+  },
+  {
    "query": "عروض المصارعة الحرة مترجم",
    "page": "/",
    "clicks": 31,
    "impressions": 106,
    "position": 2.2
-  },
-  {
-   "query": "عرض رو الاخير",
-   "page": "/",
-   "clicks": 20,
-   "impressions": 105,
-   "position": 4.7
   },
   {
    "query": "عروض المصارعة",
@@ -1420,7 +1420,7 @@
    "query": "عرض سماك داون الاخير مترجم",
    "page": "/",
    "clicks": 18,
-   "impressions": 61,
+   "impressions": 62,
    "position": 2.3
   },
   {
@@ -1452,18 +1452,18 @@
    "position": 1.4
   },
   {
+   "query": "مشاهدة عرض الرو الاخير",
+   "page": "/",
+   "clicks": 15,
+   "impressions": 53,
+   "position": 5.3
+  },
+  {
    "query": "wwe raw مترجم",
    "page": "/",
    "clicks": 16,
    "impressions": 52,
    "position": 2.4
-  },
-  {
-   "query": "مشاهدة عرض الرو الاخير",
-   "page": "/",
-   "clicks": 14,
-   "impressions": 52,
-   "position": 5.4
   },
   {
    "query": "عرض الرو الاخير مترجم",
@@ -1564,7 +1564,7 @@
     "before": 195,
     "beforeClicks": 0,
     "beforePos": 1,
-    "now": 129,
+    "now": 133,
     "nowClicks": 2,
     "nowPos": 1
    },
@@ -2017,7 +2017,7 @@
     "date": "الـ٦ أيام دي",
     "kind": "VIDEO",
     "clicks": 26,
-    "impressions": 290,
+    "impressions": 293,
     "position": 4.5
    },
    {
@@ -16031,18 +16031,18 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-17T22:05:25.327Z",
+   "lastDownloaded": "2026-12-18T21:42:13.724Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "109",
+     "submitted": "106",
      "indexed": "0"
     },
     {
      "type": "news",
-     "submitted": "109",
+     "submitted": "106",
      "indexed": "0"
     }
    ]
@@ -16053,13 +16053,13 @@
    "url": "https://arab-wrestling.com/",
    "published": 0,
    "result": {
-    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=tSHRufvx5vMIP9dIs7TW-w&utm_medium=link&utm_source=api",
+    "inspectionResultLink": "https://search.google.com/search-console/inspect?resource_id=https://arab-wrestling.com/&id=dn1mfmsRfRta62z07cxyIA&utm_medium=link&utm_source=api",
     "indexStatusResult": {
      "verdict": "PASS",
      "coverageState": "تم إرسال الصفحة وتمت فهرستها",
      "robotsTxtState": "ALLOWED",
      "indexingState": "INDEXING_ALLOWED",
-     "lastCrawlTime": "2026-12-18T18:57:18Z",
+     "lastCrawlTime": "2026-12-18T21:59:59Z",
      "pageFetchState": "SUCCESSFUL",
      "googleCanonical": "https://arab-wrestling.com/",
      "userCanonical": "https://arab-wrestling.com/",
