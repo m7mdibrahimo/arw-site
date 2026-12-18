@@ -4,6 +4,14 @@
   "retry": false,
   "at": "2026-12-18T13:39:48.478Z"
  },
+ "https://www.ringsidenews.com/wwe-smackdown-preview-december-18-2026-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: نفس العنوان منشور قبل كده — الخبر مكرر",
+  "retry": false,
+  "at": "2026-12-18T13:38:54.637Z",
+  "tries": 1,
+  "lastTry": "2026-12-18T13:38:54.637Z",
+  "checks": "15c30617c1"
+ },
  "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2305,10 +2313,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T04:24:19.226Z"
- },
- "https://www.fightful.com/wrestling/adam-priest-knocks-wrestlers-that-complain-about-aew-roh-catering-get-fucked": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T04:20:36.372Z"
  }
 }
