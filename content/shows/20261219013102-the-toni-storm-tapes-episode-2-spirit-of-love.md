@@ -6,7 +6,7 @@ headline: برنامج أشرطة توني ستورم - الحلقة 2 (روح �
 program_name: The Toni Storm Tapes
 season_number: 1
 episode_number: "2"
-description: برنامج أشرطة توني ستورم - الحلقة 1 (الروتين اليومي) مترجمة بالكامل مع جميع الأحداث والتفاصيل.
+description: برنامج أشرطة توني ستورم - الحلقة 2 (روح الحب) مترجمة بالكامل مع جميع الأحداث والتفاصيل.
 event_date: 2026-12-04
 date: 2026-12-19T01:25:35.000+02:00
 duration: 00:10:51
@@ -38,4 +38,5 @@ downloads_medium: |-
   https://1cloudfile.com/4eO2g
 layout: post-layout.njk
 created_at: 2026-12-18T23:31:03.312Z
+edited_at: 2026-12-18T23:33:19.713Z
 ---
