@@ -167,17 +167,17 @@ test('the home page tells of the section; the live page links the full show once
   assert.match(home, /\.lvs\.is-paused \.lvs-dots button\.on \.tr i\{ animation-play-state:paused; \}/);
   assert.match(stripJs, /box\.classList\.add\('is-paused'\)/); assert.doesNotMatch(stripJs, /box\.className =/);
   assert.match(stripJs, /tEl\.textContent = 'شاهد ' \+ nm\(show\) \+ ' كاملًا مترجمًا'/); assert.match(stripJs, /DONE_KEEP = 0;/); // owner 2026-12-10: an ended show leaves the strip at once
-  assert.match(stripJs, /RECENT = '\/live\/recent\.json'/);
+  assert.match(stripJs, /RECENT = '\/live\/recent\/shows\.json'/);
   // phones: «بث مباشر» is a tab of the bottom bar, after «العروض» (owner 2026-11-25)
   const feat = fs.readFileSync('assets/features.js', 'utf8');
   assert.match(feat, /\['shows', '\/shows\/', 'العروض'\], \['live', '\/live\/', 'بث مباشر'\]/);
   assert.match(feat, /\/\^\\\/live\\\/\/\.test\(path\) \? 'live'/);
   assert.match(home, /<script src="\/assets\/live-strip\.js\?v=\d+" defer><\/script>/);
   const js = fs.readFileSync('assets/live.js', 'utf8');
-  assert.match(js, /var RECENT = '\/live\/recent\.json';/);
+  assert.match(js, /var RECENT = '\/live\/recent\/shows\.json';/);
   assert.match(js, /نُشر العرض كاملًا/);
   assert.ok(!js.includes('غدًا'), 'never «غدًا»: «الليلة» or the day by name');
-  assert.match(fs.readFileSync('pages/live-recent.njk', 'utf8'), /permalink: "\/live\/recent\.json"/);
+  assert.match(fs.readFileSync('pages/live-recent.njk', 'utf8'), /permalink: "\/live\/recent\/shows\.json"/);
 });
 
 test('a page from before the last build never opens without its styles: an old content name gets the current file', async () => {

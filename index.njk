@@ -583,6 +583,15 @@ html.arw-dark .spotlight-ambient-glow { opacity: 0.48; filter: blur(85px); }
   cursor: pointer;
   pointer-events: auto;
 }
+/* the link's own words, the same as the title drawn over it: an empty link names nothing (INCIDENTS #1770) */
+.spotlight-card-link span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
 
 /* Background Image positioned strictly to the LEFT */
 .spotlight-bg-wrap {
@@ -1546,7 +1555,7 @@ html.arw-dark .fresh-tag{ background:rgba(74,222,128,.14); color:#86efac; box-sh
     {% endif %}
 
     <!-- Entire Card Clickable Link -->
-    <a href="{{ item.url | cleanUrl }}" class="spotlight-card-link" aria-label="{{ item.title | latestCardName(item.url, collections.library) }}"></a>
+    <a href="{{ item.url | cleanUrl }}" class="spotlight-card-link" aria-label="{{ item.title | latestCardName(item.url, collections.library) }}"><span>{{ item.title }}</span></a>
 
     <!-- Hero Text & Content (Right in RTL) -->
     <div class="spotlight-content">

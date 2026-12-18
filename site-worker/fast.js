@@ -154,6 +154,17 @@ export function goneTarget(path) {
 /** «بث مباشر»: the programs with a standing live page (_data/livePrograms.js) */
 const LIVE_PROGRAMS = ["raw", "smackdown", "nxt", "dynamite", "collision", "tna", "roh", "royal-rumble", "wrestlemania", "summerslam", "survivor-series", "elimination-chamber", "money-in-the-bank", "crown-jewel", "full-gear", "all-in", "double-or-nothing", "worlds-end", "forbidden-door"];
 
+/** The full show of a finished broadcast (INCIDENTS #1770): /live/raw-14-12-2026/ → /shows/wwe-raw-14-12-2026/. Same US day,
+ *  the live page's name as whole words in the show's own; never the Arabic-commentary copy; the shortest name wins, so
+ *  «Raw» is not «Raw John Cena Classic». `list`: /live/recent/full.json */
+export function liveShowOf(list, name, day) {
+  const words = (x) => " " + String(x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim() + " ";
+  const key = words(name);
+  if (key.trim().length < 3) return null;
+  const fit = (Array.isArray(list) ? list : []).filter((s) => s && s.d === day && /^\/shows\/[^/]+\/$/.test(s.u || "") && !/تعليق/.test(s.u + s.n) && words(s.n).includes(key));
+  return fit.length ? fit.sort((a, b) => words(a.n).length - words(b.n).length)[0].u : null;
+}
+
 /** The whole script: arw-site-static's fetch */
 export async function handle(request, env, ctx) {
   const r = await serve(request, env, ctx);
@@ -174,11 +185,16 @@ export async function handle(request, env, ctx) {
       return out;
     }
   }
-  // a show's live page removed days after the show (INCIDENTS #1537): its program's standing page, for the search engines
-  // and old shares alike — /live/raw-24-11-2026/ → /live/raw/
+  // a show's live page removed days after the show (INCIDENTS #1537): the show itself once it is on the site
+  // (#1770), else its program's standing page, for the search engines and old shares alike
   const old = lp.match(/^\/live\/([a-z0-9-]+)-(\d{2})-(\d{2})-(\d{4})\/?$/);
   if (old && Date.UTC(+old[4], +old[3] - 1, +old[2]) < Date.now() - 3 * 86400000) {
-    const to = LIVE_PROGRAMS.includes(old[1]) ? `/live/${old[1]}/` : "/live/";
+    let full = null;
+    try {
+      const l = await env.ASSETS.fetch(new Request(new URL("/live/recent/full.json", request.url).toString(), { method: "GET" }));
+      if (l.status === 200) full = liveShowOf(await l.json(), old[1], `${old[4]}-${old[3]}-${old[2]}`);
+    } catch {}
+    const to = full ? encodeURI(full) : LIVE_PROGRAMS.includes(old[1]) ? `/live/${old[1]}/` : "/live/";
     return new Response(null, { status: 301, headers: { Location: to, "Cache-Control": "public, max-age=3600" } });
   }
   if (/^\/live\/[a-z0-9-]{3,80}\/?$/.test(lp) && (request.method === "GET" || request.method === "HEAD")) {

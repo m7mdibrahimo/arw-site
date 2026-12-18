@@ -6,7 +6,7 @@
 (function () {
   var box = document.getElementById('lvBox'), a = document.getElementById('lvStrip');
   if (!box || !a) return;
-  var API = 'https://arw-site-bot.m7mdibrahimpc.workers.dev/live/data', RECENT = '/live/recent.json',
+  var API = 'https://arw-site-bot.m7mdibrahimpc.workers.dev/live/data', RECENT = '/live/recent/shows.json',
     // a show that ended leaves the strip at once, even when its full show is out (owner 2026-12-10: «لما العرض ينضاف مش
     // عايز الحاجات ال شبه كدا في البث المباشر فوق» — the «انتهى البث · شاهد العرض كاملًا مترجمًا» card); it was a day
     DONE_KEEP = 0;

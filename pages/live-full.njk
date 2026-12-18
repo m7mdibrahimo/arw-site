@@ -1,0 +1,11 @@
+---
+permalink: "/live/recent/full.json"
+eleventyExcludeFromCollections: true
+---
+{#- A finished broadcast's own page moves to its full show's page (site-worker/fast.js liveShowOf, INCIDENTS #1770):
+    the site's shows with their US date -#}
+[
+{%- for item in collections.shows | firstN(400) %}
+{ "u": {{ (item.url | cleanUrl) | jsonify | safe }}, "n": {{ ((item.data.title or "") ~ " | " ~ (item.data.program_name or "")) | jsonify | safe }}, "d": {{ (item.data.event_date | ymd) | jsonify | safe }} }{% if not loop.last %},{% endif %}
+{%- endfor %}
+]

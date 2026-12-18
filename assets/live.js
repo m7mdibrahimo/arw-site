@@ -3,7 +3,7 @@
    (worker/src/live.ts), with the visitor's country and time zone from their address and the exact time of the answer. */
 (function () {
   var API = 'https://arw-site-bot.m7mdibrahimpc.workers.dev/live/data';
-  var RECENT = '/live/recent.json';
+  var RECENT = '/live/recent/shows.json';
   var root = document.getElementById('lvRoot');
   if (!root) return;
   var key = root.getAttribute('data-key') || '';
