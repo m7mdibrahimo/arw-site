@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2350235/natalya-wwe-john-cena-classic-success-backstage-questioning": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-18T17:12:05.937Z"
+ },
  "https://www.ringsidenews.com/wwe-nxt-viewership-sees-increase-december-15-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2329,10 +2334,5 @@
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
   "at": "2026-12-13T08:49:34.183Z"
- },
- "https://www.ringsidenews.com/shawn-michaels-reacts-kendal-grey-winning-nxt-womens-championship-tlc": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-13T08:38:59.652Z"
  }
 }
