@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يناديانها») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T23:14:59.322Z",
+  "tries": 9,
+  "lastTry": "2026-12-18T23:14:59.322Z",
+  "checks": "f0b2edaf5e"
+ },
+ "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يواعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-18T23:14:53.424Z",
+  "tries": 10,
+  "lastTry": "2026-12-18T23:14:53.424Z",
+  "checks": "f0b2edaf5e"
+ },
  "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -64,22 +80,6 @@
   "at": "2026-12-18T23:07:43.622Z",
   "tries": 8,
   "lastTry": "2026-12-18T23:07:43.622Z",
-  "checks": "f0b2edaf5e"
- },
- "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يناديانها») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T22:55:12.676Z",
-  "tries": 8,
-  "lastTry": "2026-12-18T22:55:12.676Z",
-  "checks": "f0b2edaf5e"
- },
- "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يواعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T22:55:00.614Z",
-  "tries": 9,
-  "lastTry": "2026-12-18T22:55:00.614Z",
   "checks": "f0b2edaf5e"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
