@@ -246,6 +246,24 @@ export function editIsAnImprovement(find: string, replace: string): boolean {
   return [...codes(replace)].every(c => before.has(c));
 }
 
+/**
+ * «حلقة» (feminine) → «عرض» (masculine) is right only when nothing later in the sentence still speaks of the feminine word, and
+ * the new wording must not put two dates side by side: «وهذا آخر عرض في عام 2026، وشهدت التمهيد», «عرض WWE NXT ليوم 29 ديسمبر
+ * يوم 16 ديسمبر» went live from two edits that each looked right on their own (INCIDENTS #1763).
+ */
+export function editBreaksShowSentence(find: string, replace: string, text: string): boolean {
+  const episode = /(?<![ء-ي])[وفبلك]?(?:ال|لل)?حلقة(?![ء-ي])/;
+  if (!episode.test(find) || episode.test(replace)) return false;
+  const day = `يوم\\s+\\d{1,2}\\s+(?:${TITLE_MONTHS})`;
+  const twoDates = new RegExp(`(?<![ء-ي])[لب]?${day}\\s+(?:في\\s+)?${day}`);
+  for (let at = text.indexOf(find); at !== -1; at = text.indexOf(find, at + find.length)) {
+    const rest = text.slice(at + find.length).split(/[.\n]/)[0];
+    if (/(?<![ء-ي])(?:[وف]?(?:شهدت|كانت|ستكون|تضمنت|ضمت|انتهت|بدأت|أقيمت|تشهد|ستشهد)|[وف]?التي)(?![ء-ي])/.test(rest)) return true;
+    if (twoDates.test(replace + rest)) return true;
+  }
+  return false;
+}
+
 /** Applies only safe, verifiable edits: the text to replace must exist verbatim, and an edit may not balloon into a rewrite. */
 const TITLE_MONTHS = "يناير|فبراير|مارس|أبريل|ابريل|مايو|يونيو|يوليو|أغسطس|اغسطس|سبتمبر|أكتوبر|اكتوبر|نوفمبر|ديسمبر";
 /** The dates a title carries («12 نوفمبر», «2026», «12.11.2026»), for the rule that a title edit never drops one. */
@@ -281,6 +299,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     // عرض WWE NXT»: the word rule broke two right sentences of a live story (INCIDENTS #1753).
     const brokenShow = /(?<![ء-ي])عرض\s+(?:\d{1,2}\s+)?[ء-ي]+\s+من\s+(?:ال)?عرض(?![ء-ي])|(?<![ء-ي])من\s+عرض\s+(?:في|خلال|يوم|عام)(?![ء-ي])/;
     if ((brokenShow.test(replace) && !brokenShow.test(find)) || (/من العرض$/.test(find) && /من عرض$/.test(replace))) continue;
+    if (e.field !== "tags" && editBreaksShowSentence(find, replace, out[e.field])) continue;
     // "يُذكر أن" (it is worth noting) is not "يتذكر" (remembers) — seen in testing.
     if (/(^|[^\u0621-\u064A])[وف]?يذكر/.test(find) && /يتذكر/.test(replace)) continue;
     if (e.field === "tags") {
