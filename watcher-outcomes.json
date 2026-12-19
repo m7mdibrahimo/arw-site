@@ -1,4 +1,25 @@
 {
+ "https://www.ringsidenews.com/former-wwe-mlw-star-backstage-december-18-tna-impact-tapings": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T00:15:35.069Z"
+ },
+ "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
+  "reason": "المراجعة رفضته: حرف مكتوب مرتين بعد حرف الجر أو الواو («بصصحبة»، «لصصلحهم»، «وررودز») — غلطة كتابة، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يناديانها») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-19T00:13:36.541Z",
+  "tries": 10,
+  "lastTry": "2026-12-19T00:13:36.541Z",
+  "checks": "4760a72954"
+ },
+ "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T00:13:20.913Z",
+  "tries": 10,
+  "lastTry": "2026-12-18T23:14:53.424Z",
+  "checks": "f0b2edaf5e"
+ },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -64,22 +85,6 @@
   "at": "2026-12-18T23:29:33.422Z",
   "tries": 6,
   "lastTry": "2026-12-18T23:29:33.422Z",
-  "checks": "f0b2edaf5e"
- },
- "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يناديانها») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T23:14:59.322Z",
-  "tries": 9,
-  "lastTry": "2026-12-18T23:14:59.322Z",
-  "checks": "f0b2edaf5e"
- },
- "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يواعدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T23:14:53.424Z",
-  "tries": 10,
-  "lastTry": "2026-12-18T23:14:53.424Z",
   "checks": "f0b2edaf5e"
  },
  "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
@@ -2365,10 +2370,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T19:28:28.526Z"
- },
- "https://www.wrestlinginc.com/2342575/aew-swerve-strickland-new-level-day-wwe-kofi-austin-creed-xavier-woods": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: PROGRESS Tag Team Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Hangman Page، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
-  "retry": true,
-  "at": "2026-12-13T19:26:13.301Z"
  }
 }
