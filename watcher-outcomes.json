@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jim-cornette-says-cm-punk-seth-rollins-kiss-destroyed-magic-their-rivalry": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يكرهان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-19T15:16:39.056Z",
+  "tries": 5,
+  "lastTry": "2026-12-19T15:16:39.056Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -107,14 +115,6 @@
   "at": "2026-12-19T13:41:44.139Z",
   "tries": 1,
   "lastTry": "2026-12-19T13:41:44.139Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/jim-cornette-says-cm-punk-seth-rollins-kiss-destroyed-magic-their-rivalry": {
-  "reason": "المراجعة رفضته: صيغة مثنى (مجنونان/مستعدان/قضياه/أمضيا…) ممنوعة — اجمع («مجانين»، «قضوها») أو أعد صياغة الجملة («الوقت الذي قضته معه»)",
-  "retry": true,
-  "at": "2026-12-19T13:40:44.403Z",
-  "tries": 4,
-  "lastTry": "2026-12-19T13:40:44.403Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
