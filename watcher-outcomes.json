@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/final-aew-worlds-end-2026-betting-odds-reveal-favorites-championship-matches": {
+  "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
+  "retry": false,
+  "at": "2026-12-19T13:41:44.139Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T13:41:44.139Z",
+  "checks": "4279e32787"
+ },
+ "https://www.ringsidenews.com/jim-cornette-says-cm-punk-seth-rollins-kiss-destroyed-magic-their-rivalry": {
+  "reason": "المراجعة رفضته: صيغة مثنى (مجنونان/مستعدان/قضياه/أمضيا…) ممنوعة — اجمع («مجانين»، «قضوها») أو أعد صياغة الجملة («الوقت الذي قضته معه»)",
+  "retry": true,
+  "at": "2026-12-19T13:40:44.403Z",
+  "tries": 4,
+  "lastTry": "2026-12-19T13:40:44.403Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -51,14 +67,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-19T13:40:34.347Z"
- },
- "https://www.ringsidenews.com/jim-cornette-says-cm-punk-seth-rollins-kiss-destroyed-magic-their-rivalry": {
-  "reason": "المراجعة رفضته: صيغة مثنى (مجنونان/مستعدان/قضياه/أمضيا…) ممنوعة — اجمع («مجانين»، «قضوها») أو أعد صياغة الجملة («الوقت الذي قضته معه»)",
-  "retry": true,
-  "at": "2026-12-19T13:36:50.562Z",
-  "tries": 3,
-  "lastTry": "2026-12-19T13:36:50.562Z",
-  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/aaa-guerra-de-titanes-2026-preview-confirmed-matches-start-time-how-watch": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2386,10 +2394,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T07:50:47.221Z"
- },
- "https://www.fightful.com/wrestling/wrestling-open-results-12-10": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T07:50:45.208Z"
  }
 }
