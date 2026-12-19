@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/matt-riddle-breaks-down-devastating-knockout-win-edris-enofe-misfits-boxing-debut": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T13:45:43.990Z"
+ },
  "https://www.wrestlinginc.com/2346916/wwe-cedric-alexander-cruiserweight-classic-life-changing-opportunity": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2389,10 +2394,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T07:50:51.972Z"
- },
- "https://www.fightful.com/wrestling/cruz-montana-comments-after-defeating-cm-punk-and-seth-rollins-at-wwe-wrestlepalooza": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T07:50:49.881Z"
  }
 }
