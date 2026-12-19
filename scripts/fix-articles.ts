@@ -36,7 +36,7 @@ function saveProgress(done: Set<string>) {
   fs.writeFileSync(PROGRESS_FILE, JSON.stringify({ _comment: "Articles already reviewed by the AI copy editor (scripts/fix-articles.ts --backlog).", reviewed: [...done].sort() }, null, 1) + "\n");
 }
 
-interface Parsed { header: string; body: string; title: string; tags: string[]; date: number }
+interface Parsed { header: string; body: string; title: string; tags: string[]; date: number; source: string }
 function parse(raw: string): Parsed | null {
   const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
   if (!m) return null;
@@ -47,7 +47,7 @@ function parse(raw: string): Parsed | null {
   const title = String(data.title ?? "");
   const tags = Array.isArray(data.tags) ? data.tags.map(String) : [];
   const date = new Date(data.date ?? 0).getTime();
-  return { header, body: m[2], title, tags, date };
+  return { header, body: m[2], title, tags, date, source: `${data.source_url || ""} ${data.source_headline || ""}` };
 }
 
 function render(p: Parsed, next: ArticleDraft): string {
@@ -112,14 +112,14 @@ async function main() {
 
     let draft = deterministic({ title: p.title, body: p.body, tags: p.tags });
     let applied: ProofEdit[] = [];
-    const hasErrors = checkArticle(draft.title, draft.body, draft.tags).some(i => i.severity === "error");
+    const hasErrors = checkArticle(draft.title, draft.body, draft.tags, { source: p.source }).some(i => i.severity === "error");
     if (replay) {
       // Re-apply a previous run's AI edits through today's guards (no Gemini call).
       const edits = replay.get(file) || [];
       if (edits.length) ({ article: draft, applied } = applyProofEdits(draft, edits));
       draft = deterministic(draft);
     } else if (useAi && (!onlyIssues || hasErrors)) {
-      const issues = checkArticle(draft.title, draft.body, draft.tags);
+      const issues = checkArticle(draft.title, draft.body, draft.tags, { source: p.source });
       const edits = parseProofEdits(await queryGemini(proofreadPrompt(draft, p.title,
         "(المصدر الإنجليزي غير متاح لهذا الخبر المنشور — أصلح الأخطاء اللغوية والإملائية وصيغ الأسماء العربية فقط. ممنوع تغيير أي معلومة أو رقم أو تاريخ أو كلمة إنجليزية، وممنوع استبدال كلمة صحيحة بمرادف.)",
         buildNamesGlossaryHint(`${draft.title}\n${draft.body}`), issues), true, 0.1));

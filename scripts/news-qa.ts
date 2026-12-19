@@ -2103,7 +2103,16 @@ export function repeatedFactSentence(body: string): string | null {
   return null;
 }
 
-export function checkArticle(title: string, body: string, tags: string[] = [], opts: { now?: Date } = {}): QaIssue[] {
+/** Does the source's address or headline give this day («…-december-18-2026-…», «12/18/2026»)? (INCIDENTS #1797) */
+export function sourceGivesDay(source: string, day: number, arMonth: string): boolean {
+  const m = AR_MONTHS.indexOf(arMonth);
+  if (m < 0 || !source) return false;
+  const en = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"][m];
+  return new RegExp(`\\b${en}[-\\s]+0?${day}(?:st|nd|rd|th)?(?!\\d)|(?<![\\d/])0?${m + 1}/0?${day}(?![\\d])`, "i").test(source);
+}
+
+/** `source`: the source's address and headline, for an article already published (its full text is gone). */
+export function checkArticle(title: string, body: string, tags: string[] = [], opts: { now?: Date; source?: string } = {}): QaIssue[] {
   const issues: QaIssue[] = [];
   // «تتويج ثلاثة أبطال جدد» while the results list four title changes (HOG Revelations, 2026-12-12): the model copied the
   // source headline's count («Three New Champions Crowned») instead of counting the results.
@@ -2612,7 +2621,7 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   // «تقرير نسب المشاهدة والتقييمات لعرض WWE NXT 2026» — says nothing about which night (INCIDENTS #299)
   // A date in the headline that the story never gives: «…WWE Royal Rumble (26 أكتوبر)» on a story about an old show — Gemini used the publish day (INCIDENTS #850)
   for (const dm of t.matchAll(/(?<!\d)(\d{1,2})\s+(يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)/g)) {
-    if (!new RegExp(`(?<!\\d)${dm[1]}\\s+(?:من\\s+)?(?:شهر\\s+)?${dm[2]}`).test(body || "")) issues.push({ code: "title_date_not_in_body", severity: "error", field: "title", message: "تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر", excerpt: dm[0] });
+    if (!new RegExp(`(?<!\\d)${dm[1]}\\s+(?:من\\s+)?(?:شهر\\s+)?${dm[2]}`).test(body || "") && !sourceGivesDay(opts.source || "", +dm[1], dm[2])) issues.push({ code: "title_date_not_in_body", severity: "error", field: "title", message: "تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر", excerpt: dm[0] });
   }
   if (/^تقرير (?:أرقام|نسب)/.test(t) && !/\d{1,2} (?:يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)|الليلة|الماضي|الأخير/.test(t)) issues.push({ code: "ratings_title_no_date", severity: "error", field: "title", message: "عنوان تقرير المشاهدة من غير تاريخ العرض — اكتب اليوم والشهر (مثل: بتاريخ 29 سبتمبر)", excerpt: t });
 
@@ -3849,12 +3858,12 @@ export function autoFix(text: string): string {
 }
 
 // ── Cross-article checks ──────────────────────────────────────────────────
-export interface NewsFile { file: string; title: string; body: string; tags: string[]; date: number; sourceUrl?: string; federation?: string }
+export interface NewsFile { file: string; title: string; body: string; tags: string[]; date: number; sourceUrl?: string; sourceHeadline?: string; federation?: string }
 export function loadNews(newsDir = path.join(process.cwd(), "content", "news")): NewsFile[] {
   return fs.readdirSync(newsDir).filter(f => f.endsWith(".md")).map(file => {
     const { data, content } = matter(fs.readFileSync(path.join(newsDir, file), "utf-8"));
     return { file, title: String(data.title || ""), body: content, tags: (data.tags || []).map(String),
-      date: data.date ? new Date(data.date).getTime() : 0, sourceUrl: data.source_url, federation: data.federation ? String(data.federation) : undefined };
+      date: data.date ? new Date(data.date).getTime() : 0, sourceUrl: data.source_url, sourceHeadline: data.source_headline ? String(data.source_headline) : undefined, federation: data.federation ? String(data.federation) : undefined };
   });
 }
 
@@ -3927,7 +3936,7 @@ async function cli() {
   const scope = all.filter(n => n.date >= since);
   const report = {
     scanned: scope.length,
-    articles: scope.map(n => ({ file: n.file, title: n.title, issues: checkArticle(n.title, n.body, n.tags) })).filter(r => r.issues.length),
+    articles: scope.map(n => ({ file: n.file, title: n.title, issues: checkArticle(n.title, n.body, n.tags, { source: `${n.sourceUrl || ""} ${n.sourceHeadline || ""}` }) })).filter(r => r.issues.length),
     duplicates: findDuplicates(all).filter(p => scope.some(n => n.file === p.a || n.file === p.b)),
     nameVariants: findNameVariants(all),
   };

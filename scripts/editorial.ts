@@ -268,6 +268,16 @@ export function editBreaksShowSentence(find: string, replace: string, text: stri
   return false;
 }
 
+/**
+ * «كما أنه فاز لأن الحكم لم ينتبه» → «كما أنه لأن الحكم…»: the copy editor dropped the verb of a live story as a «repeat», and
+ * the sentence lost its meaning (INCIDENTS #1797). Refused: an edit that leaves «أنه / لكنه» with no verb before «لأن / وليس / حيث…».
+ */
+export function editDropsTheVerb(find: string, replace: string, text: string): boolean {
+  const noVerb = /(?<![ء-ي])[وفبل]?(?:[أإ]ن|لكن)(?:ه|ها|هم|هن|هما|ني|نا)\s+(?:لأن[ء-ي]*|لكي|حيث|وليس|وليست|بسبب|الذي|التي)(?![ء-ي])/g;
+  const count = (t: string) => (t.match(noVerb) || []).length;
+  return count(text.split(find).join(replace)) > count(text);
+}
+
 /** Applies only safe, verifiable edits: the text to replace must exist verbatim, and an edit may not balloon into a rewrite. */
 const TITLE_MONTHS = "يناير|فبراير|مارس|أبريل|ابريل|مايو|يونيو|يوليو|أغسطس|اغسطس|سبتمبر|أكتوبر|اكتوبر|نوفمبر|ديسمبر";
 /** The dates a title carries («12 نوفمبر», «2026», «12.11.2026»), for the rule that a title edit never drops one. */
@@ -304,6 +314,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     const brokenShow = /(?<![ء-ي])عرض\s+(?:\d{1,2}\s+)?[ء-ي]+\s+من\s+(?:ال)?عرض(?![ء-ي])|(?<![ء-ي])من\s+عرض\s+(?:في|خلال|يوم|عام)(?![ء-ي])/;
     if ((brokenShow.test(replace) && !brokenShow.test(find)) || (/من العرض$/.test(find) && /من عرض$/.test(replace))) continue;
     if (e.field !== "tags" && editBreaksShowSentence(find, replace, out[e.field])) continue;
+    if (e.field !== "tags" && editDropsTheVerb(find, replace, out[e.field])) continue;
     // "يُذكر أن" (it is worth noting) is not "يتذكر" (remembers) — seen in testing.
     if (/(^|[^\u0621-\u064A])[وف]?يذكر/.test(find) && /يتذكر/.test(replace)) continue;
     if (e.field === "tags") {
