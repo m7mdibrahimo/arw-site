@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jim-cornette-says-cm-punk-seth-rollins-kiss-destroyed-magic-their-rivalry": {
+  "reason": "المراجعة رفضته: صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».",
+  "retry": true,
+  "at": "2026-12-19T12:59:43.613Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T12:59:43.613Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2380,10 +2388,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T04:07:31.504Z"
- },
- "https://www.fightful.com/wrestling/john-cena-reflects-on-one-year-anniversary-of-his-retirement-match-in-closing-a-door-a-greater-one-opened": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T03:17:50.239Z"
  }
 }
