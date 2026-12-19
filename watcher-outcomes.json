@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/krissy-vaine-claims-she-blackballed-wrestling-quitting-wwe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T15:32:00.105Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -53,9 +58,9 @@
  "https://www.ringsidenews.com/jim-cornette-says-cm-punk-seth-rollins-kiss-destroyed-magic-their-rivalry": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يكرهان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-19T15:16:39.056Z",
-  "tries": 5,
-  "lastTry": "2026-12-19T15:16:39.056Z",
+  "at": "2026-12-19T15:28:54.233Z",
+  "tries": 6,
+  "lastTry": "2026-12-19T15:28:54.233Z",
   "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/rock-reveals-he-pays-his-own-private-gym-equipment-movie-sets": {
@@ -2398,10 +2403,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T10:47:32.674Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-says-she-never-had-an-expectation-of-who-she-wanted-to-be-like-for-me-it-was-just-man-i-want-to-be-the-best": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T10:40:29.212Z"
  }
 }
