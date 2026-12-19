@@ -1,5 +1,25 @@
 [
   {
+    "id": 344763,
+    "link": "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery/",
+    "date": "2026-12-19T12:03:34",
+    "date_gmt": "2026-12-19T17:03:34",
+    "title": {
+      "rendered": "Chelsea Green To Undergo Ankle Surgery"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/12095534/Screenshot-2026-11-12-at-9.55.23-AM.png"
+  },
+  {
+    "id": 344752,
+    "link": "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me/",
+    "date": "2026-12-19T12:01:49",
+    "date_gmt": "2026-12-19T17:01:49",
+    "title": {
+      "rendered": "Kyle Fletcher: I Think That The Person You See In The Ring Is Deep Inside Me"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/24211345/Screenshot-92.png"
+  },
+  {
     "id": 344359,
     "link": "https://www.fightful.com/wrestling/alex-shelley-the-talent-pool-in-aew-is-so-goddamn-deep-that-you-will-drown-if-you-arent-keenly-aware-of-the-people-trying-to-take-your-spot/",
     "date": "2026-12-19T12:00:00",
@@ -278,25 +298,5 @@
       "rendered": "F1RST Wrestling Super Secret Show Or Something. Whatever. Results (12/17)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/18155933/HX_apTlWwAAQTnd.jpg.webp"
-  },
-  {
-    "id": 344632,
-    "link": "https://www.fightful.com/wrestling/mystery-wrestling-sells-out-second-show-during-aew-revolution-week/",
-    "date": "2026-12-18T15:40:41",
-    "date_gmt": "2026-12-18T20:40:41",
-    "title": {
-      "rendered": "Mystery Wrestling Sells Out Second Show During AEW Revolution Week"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/18153832/HZ1G1kwXcAAtqbw-1.jpg"
-  },
-  {
-    "id": 344621,
-    "link": "https://www.fightful.com/wrestling/the-new-level-give-morning-weather-report-in-los-angeles/",
-    "date": "2026-12-18T15:22:36",
-    "date_gmt": "2026-12-18T20:22:36",
-    "title": {
-      "rendered": "The New Level Give Morning Weather Report In Los Angeles"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/21213545/DSC03699-e1792632973645.png"
   }
 ]
