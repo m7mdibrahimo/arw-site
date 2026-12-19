@@ -1523,6 +1523,19 @@ export function weekdayNotOnDate(text: string, year?: number, now = new Date()):
   }
   return null;
 }
+const EN_WEEKDAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+/** «عيد الميلاد يوم الأربعاء» when the source says «Christmas is coming on Friday» and names no Wednesday (Nia Jax vs. Tatum
+ *  Paxley, INCIDENTS #1794). Only a bare weekday: one followed by its date is weekdayNotOnDate's. The excerpt, else null. */
+export function weekdayNotInSource(text: string, sourceText: string): string | null {
+  const src = String(sourceText || "");
+  const named = EN_WEEKDAYS.filter(d => new RegExp(`\\b${d}`, "i").test(src));
+  if (!named.length) return null;
+  const re = new RegExp(`(?<![ء-ي])(?:يوم|ليلة|مساء)\\s+(${AR_WEEKDAYS.join("|")})(?![ء-ي])(?!،?\\s+(?:الموافق\\s+)?(?:\\d|ال[ء-ي]+(?: [ء-ي]+)? (?:من )?(?:${AR_MONTHS.join("|")})))`, "g");
+  for (const m of String(text || "").matchAll(re)) {
+    if (!named.includes(EN_WEEKDAYS[AR_WEEKDAYS.indexOf(m[1])])) return m[0];
+  }
+  return null;
+}
 /** The excerpt when a weekly show is dated to a day it doesn't air on (this year), else null. */
 export function showOnWrongWeekday(text: string, year?: number, now = new Date()): string | null {
   const re = new RegExp(`(WWE RAW|WWE NXT|AEW Dynamite|TNA iMPACT|WWE SmackDown|AEW Collision)[^.،\\n]{0,40}?(?:يوم|مساء|ليلة|صباح) (\\d{1,2}|ال[\\u0600-\\u06FF]+(?: و?[\\u0600-\\u06FF]+)?) (?:من )?(${AR_MONTHS.join("|")})(?: (20\\d\\d))?`, "gi");
