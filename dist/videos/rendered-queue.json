@@ -27502,5 +27502,29 @@
     "slug": "20261219015035-the-toni-storm-tapes-episode-3",
     "image": "/content/images/0ddecbjgd63vb8gt.jpg",
     "renderedAt": 1797700234151
+  },
+  {
+    "videoUrl": "/videos/reel-20261213135849-ufc-335-oliveira-vs-lopes.mp4",
+    "filename": "reel-20261213135849-ufc-335-oliveira-vs-lopes.mp4",
+    "title": "عرض يو اف سي 335 مترجم",
+    "secondaryTitle": "UFC 335: Oliveira vs. Lopes",
+    "description": "عرض يو اف سي 335 مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261213135849-ufc-335-oliveira-vs-lopes",
+    "kind": "show",
+    "slug": "20261213135849-ufc-335-oliveira-vs-lopes",
+    "image": "/content/images/0yep253v48ffdnbt.jpg",
+    "renderedAt": 1797713886465
+  },
+  {
+    "videoUrl": "/videos/reel-20261213144839-wwe-nxt-tlc-tables-ladders-cha.mp4",
+    "filename": "reel-20261213144839-wwe-nxt-tlc-tables-ladders-cha.mp4",
+    "title": "عرض ان اكس تي تي ال سي 12.12.2026 مترجم",
+    "secondaryTitle": "WWE NXT TLC: Tables, Ladders & Chairs (2026)",
+    "description": "عرض ان اكس تي تي ال سي مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261213144839-wwe-nxt-tlc-tables-ladders-cha",
+    "kind": "show",
+    "slug": "20261213144839-wwe-nxt-tlc-tables-ladders-cha",
+    "image": "/content/images/1amuitz0ojsuvm9n.jpg",
+    "renderedAt": 1797713976682
   }
 ]
