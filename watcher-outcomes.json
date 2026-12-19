@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW جاك بيري — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-19T21:55:36.623Z",
+  "tries": 4,
+  "lastTry": "2026-12-19T21:55:36.623Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/mistico-cancels-9-19-apearance-in-mexico-to-honor-us-date-mexico-event-canceled": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
@@ -61,14 +69,6 @@
   "at": "2026-12-19T21:39:01.529Z",
   "tries": 4,
   "lastTry": "2026-12-19T21:39:01.529Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، المصدر مابيربطش المصارع بالاتحاد ده: AEW جاك بيري — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
-  "retry": true,
-  "at": "2026-12-19T20:59:18.125Z",
-  "tries": 3,
-  "lastTry": "2026-12-19T20:59:18.125Z",
   "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/chris-jericho-admits-he-never-expected-list-jericho-become-popular-wwe": {
