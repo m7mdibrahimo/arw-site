@@ -1,4 +1,55 @@
 {
+ "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T15:11:47.309Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T14:20:56.602Z",
+  "checks": "4279e32787"
+ },
+ "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T15:11:46.965Z"
+ },
+ "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T15:11:46.852Z"
+ },
+ "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T15:11:46.729Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T15:11:46.533Z"
+ },
+ "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T15:11:46.418Z"
+ },
+ "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
+  "retry": false,
+  "at": "2026-12-19T15:11:46.048Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T15:11:45.972Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T15:11:45.771Z",
+  "tries": 6,
+  "lastTry": "2026-12-18T17:59:24.734Z",
+  "checks": "7b06f4b66e"
+ },
  "https://www.ringsidenews.com/rock-reveals-he-pays-his-own-private-gym-equipment-movie-sets": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -11,57 +62,6 @@
   "tries": 2,
   "lastTry": "2026-12-19T15:08:18.052Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T15:07:25.028Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T14:20:56.602Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T15:07:24.792Z"
- },
- "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T15:07:24.711Z"
- },
- "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T15:07:24.626Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T15:07:24.490Z"
- },
- "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T15:07:24.411Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
-  "retry": false,
-  "at": "2026-12-19T15:07:24.138Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T15:07:24.074Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T15:07:23.933Z",
-  "tries": 6,
-  "lastTry": "2026-12-18T17:59:24.734Z",
-  "checks": "7b06f4b66e"
  },
  "https://www.ringsidenews.com/krissy-vaine-claims-wwe-didnt-hire-her-until-she-got-breast-implants": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
