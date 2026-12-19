@@ -14451,6 +14451,9 @@
  {"wrong":"(?<a>الذي|عرض) تلى","right":"$<a> تلا","regex":true,"note":"الفعل «تلا» بالألف (نتائج SmackDown، INCIDENTS #1792)"},
  {"wrong":"ذا إيريزيستابل فورسيز","right":"ذا إيريزيستيبل فورسز","note":"The Irresistible Forces (INCIDENTS #1792)"},
  {"wrong":"لنذهب يا","right":"هيا يا","note":"هتاف Let's Go Gunther = «هيا يا غونتر» (INCIDENTS #1792)"},
- {"wrong":"ضيع (?<n>[ء-ي]+(?: [ء-ي]+){0,2}) فرصة ذهبية","right":"خسر $<n> فرصة","regex":true,"note":"المصاب ماضيعش الفرصة، و«ذهبية» مش في المصدر (INCIDENTS #1792)"}
+ {"wrong":"ضيع (?<n>[ء-ي]+(?: [ء-ي]+){0,2}) فرصة ذهبية","right":"خسر $<n> فرصة","regex":true,"note":"المصاب ماضيعش الفرصة، و«ذهبية» مش في المصدر (INCIDENTS #1792)"},
+ {"wrong":"بيبلز بن(?:ك|يك ألديس)(?: أرينا)?(?![ء-ي])","right":"PeoplesBank Arena","regex":true,"note":"اسم الصالة اتخلط باسم نيك ألديس (نتائج SmackDown، INCIDENTS #1793)"},
+ {"wrong":"(?<a>مشاركة [ء-ي]+(?: [ء-ي]+)?) القاعة مع","right":"$<a> الحلبة مع","regex":true,"note":"shared the ring = الحلبة (شايلو هيل، INCIDENTS #1793)"},
+ {"wrong":"إصابة في تمزق (?<w>أربطة|عضلة|وتر)","right":"تمزق في $<w>","regex":true,"note":"INCIDENTS #1793"}
  ]
 }

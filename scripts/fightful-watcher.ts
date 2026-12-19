@@ -2840,8 +2840,45 @@ export function winnerlessMatchSections(body: string): boolean {
  * («def.», «defeats», «the winner(s) of», «for the win») and that has no «🏆»/«🤝»/«النتيجة» line is
  * returned by its heading. A match the source has not finished yet has no such line and is left alone.
  */
-function sourceWinnerLines(sourceText: string): string[] {
+/**
+ * The source as lines. The plain text of a page comes as ONE line, so «does this winner stand in a result line?» was
+ * asked of the whole page and every name on it passed: SmackDown 18 Dec gave Trick Williams a win in a match that had
+ * not started, and Damian Priest took the title (INCIDENTS #1793). A line that long is cut into its sentences.
+ */
+function sourceResultLines(sourceText: string): string[] {
   return String(sourceText || "").replace(/[‘’ʼ]/g, "'").split(/\n+/)
+    .flatMap((l) => l.length <= 600 ? [l] : l.split(/(?<=[.!?]["”')]*)(?<!\b(?:def|vs|jr|sr|mr|mrs|dr|st)\.)\s+(?=["“'(]*[A-Z])/i));
+}
+const RESULT_WORDS = /\b(?:pins?|pinned|pinfall|submits?|submitted|submission|taps? out|tapped out|pass(?:es|ed) out|victory|victorious|count-?out|disqualif\w+|DQ|winners?)\b/i;
+/** The result lines with the sentence on each side: «X hits the finisher. He gets the win.» */
+function resultContext(sourceText: string): string[] {
+  const lines = sourceResultLines(sourceText);
+  if (lines.length === String(sourceText || "").split(/\n+/).length) return lines.filter((l) => countResultLines(l) > 0 || RESULT_WORDS.test(l));
+  return lines.flatMap((l, i) => countResultLines(l) > 0 || RESULT_WORDS.test(l) ? [[lines[i - 1], l, lines[i + 1]].filter(Boolean).join(" ")] : []);
+}
+/** Play-by-play names a wrestler by surname: «Flair … for the win». */
+const withSurnames = (ens: string[]) => [...ens, ...ens.map((en) => en.trim().split(/\s+/).pop() || "").filter((w) => w.length >= 4)];
+
+/**
+ * A match the source ends by submission or by passing out, written as a pin: «فاز غونتر … بعد تنفيذ حركة باوربومب
+ * وتثبيته» for Frazer passing out in the sleeper hold (INCIDENTS #1793). Returns the headings.
+ */
+export function submissionWrittenAsPin(sourceText: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP): string[] {
+  const lines = sourceResultLines(sourceText);
+  const finishes = lines.flatMap((l, i) => /\b(?:pass(?:es|ed) out|taps? out|tapped out)\b/i.test(l) && /\bthe winners? (?:of|and)\b/i.test(lines[i + 1] || "") ? [lines[i + 1]] : []);
+  if (!finishes.length) return [];
+  const out: string[] = [];
+  for (const { head, text } of matchSections(body)) {
+    const win = text.match(/🏆[^\n]*/)?.[0] || "";
+    if (!/(?:و|ثم |بعد )(?:ثبت|تثبيت)/.test(text) || /إخضاع|استسل|خنق|وعي|سليبر/.test(text)) continue;
+    const ens = Object.entries(names || {}).filter(([en, ar]) => en && ar && /[ء-ي]/.test(ar) && ar.trim().length >= 4 && win.includes(ar.trim())).map(([en]) => en);
+    if (ens.length && inLines(finishes, ens)) out.push(head);
+  }
+  return out;
+}
+
+function sourceWinnerLines(sourceText: string): string[] {
+  return sourceResultLines(sourceText)
     .filter((l) => /\bdef\.|\b(?:defeats?|defeated|the winners? (?:of|and)|for the (?:win|victory)|pins? \S+(?: \S+)? for the win)\b/i.test(l));
 }
 function arabicToEnglishNames(names: Record<string, string>): Map<string, string[]> {
@@ -2865,7 +2902,9 @@ function matchSections(body: string): { head: string; text: string }[] {
 // «هانغمان بيدج» is «"Hangman" Adam Page» on the source's result line; read as another man, his win was «made up» (INCIDENTS #1739)
 const HANGMAN = ["Hangman Page", "Adam Page", "Hangman Adam Page"];
 const withAliases = (ens: string[]) => (ens.some((en) => HANGMAN.includes(en)) ? [...ens, ...HANGMAN] : ens);
-const inLines = (lines: string[], ens: string[]) => lines.some((l) => withAliases(ens).some((en) => new RegExp(`(?<![A-Za-z])${en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z])`, "i").test(l)));
+// «Black Ónix» on the result line is «Black Onix» in the glossary (#1793)
+const plainLatin = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+const inLines = (lines: string[], ens: string[]) => lines.map(plainLatin).some((l) => withAliases(ens).some((en) => new RegExp(`(?<![A-Za-z])${plainLatin(en).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z])`, "i").test(l)));
 
 /** The prose of a results report before its first match heading: the opening and the backstage/promo scenes. */
 function resultsOpening(body: string): string {
@@ -2899,24 +2938,28 @@ export function droppedMatchResults(sourceText: string, body: string, names: Rec
  * source winner line, and a match heading with no text, are returned by their heading.
  */
 export function unbackedOrEmptyMatches(sourceText: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP): { unbacked: string[]; empty: string[] } {
-  const src = sourceWinnerLines(sourceText);
+  const src = resultContext(sourceText);
   const byArabic = arabicToEnglishNames(names);
+  const announced = sourceResultLines(sourceText).filter((l) => /^["“'(]*the winners? (?:of|and)\b/i.test(l.trim()));
   const unbacked: string[] = [], empty: string[] = [];
   for (const { head, text } of matchSections(body)) {
     if (!text.replace(/\s+/g, "")) { empty.push(head); continue; }
     const win = text.match(/🏆[^\n]*/);
     if (!win) continue;
     const ens = [...byArabic.entries()].filter(([ar]) => win[0].includes(ar)).flatMap(([, en]) => en);
-    if (ens.length && !inLines(src, ens)) { unbacked.push(head); continue; }
+    if (ens.length && !inLines(src, withSurnames(ens))) { unbacked.push(head); continue; }
+    // «The winner and new WWE United States Champion, Damian Priest!» under a report that crowns Trick Williams (#1793)
+    const opening = text.trim().split(/[.\n]/)[0]; // who met whom; a run-in after the match names other winners
+    const announcedHere = [...byArabic.entries()].filter(([ar, en]) => opening.includes(ar) && !win[0].includes(ar) && inLines(announced, en));
+    if (ens.length && announcedHere.length && !inLines(announced, ens)) { unbacked.push(head); continue; }
     // A winner line with no glossary name («🏆 الفائزون: سكاي فريق»): judge it by the match's wrestlers. When the
     // source names them but none stands in a result line, the match had no result yet (ROH tag titles, Dynamite
     // 11 Nov, INCIDENTS #1253).
     if (!ens.length && !NO_WINNER_VALUE.test(win[0].replace(/^🏆[^:]*:\**\s*/, "").trim())) {
       const sides = [...byArabic.entries()].filter(([ar]) => text.includes(ar)).flatMap(([, en]) => en);
-      const lines = String(sourceText || "").replace(/[‘’ʼ]/g, "'").split(/\n+/);
+      const lines = sourceResultLines(sourceText);
       const named = sides.filter((en) => inLines(lines, [en]));
-      const resultLines = lines.filter((l) => countResultLines(l) > 0 || /\b(?:pins?|pinned|pinfall|submits?|submitted|submission|taps? out|tapped out|victory|victorious|count-?out|disqualification|DQ)\b/i.test(l));
-      if (named.length >= 2 && !inLines(resultLines, named)) unbacked.push(head);
+      if (named.length >= 2 && !inLines(src, withSurnames(named))) unbacked.push(head);
     }
   }
   return { unbacked, empty };
@@ -5522,6 +5565,11 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   const odd = isShowResultsArticle(rawTitle, plainText) ? unbackedOrEmptyMatches(plainText, draft.body) : { unbacked: [], empty: [] };
   if (odd.unbacked.length) {
     blocking.push({ code: "invented_winner", severity: "error", field: "body", message: `فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): ${odd.unbacked.join("، ")}`, excerpt: odd.unbacked.join(" | ") });
+    lastPostRetryable = true;
+  }
+  const asPin = isShowResultsArticle(rawTitle, plainText) ? submissionWrittenAsPin(plainText, draft.body) : [];
+  if (asPin.length) {
+    blocking.push({ code: "wrong_finish", severity: "error", field: "body", message: `النزال انتهى بالإخضاع في المصدر والتقرير كاتب تثبيت: ${asPin.join("، ")}`, excerpt: asPin.join(" | ") });
     lastPostRetryable = true;
   }
   // A live update that keeps every result but throws away the story around them — the backstage scenes,
