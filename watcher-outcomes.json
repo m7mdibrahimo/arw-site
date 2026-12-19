@@ -1,31 +1,23 @@
 {
- "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-19T17:51:17.746Z",
-  "tries": 3,
-  "lastTry": "2026-12-19T17:51:17.746Z",
-  "checks": "4279e32787"
- },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-19T17:51:04.679Z"
+  "at": "2026-12-19T17:53:52.269Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:51:04.583Z"
+  "at": "2026-12-19T17:53:52.182Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:51:04.476Z"
+  "at": "2026-12-19T17:53:52.085Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:51:04.010Z",
+  "at": "2026-12-19T17:53:51.663Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -33,32 +25,40 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:51:03.711Z"
+  "at": "2026-12-19T17:53:51.398Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:51:03.612Z"
+  "at": "2026-12-19T17:53:51.308Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:51:03.502Z"
+  "at": "2026-12-19T17:53:51.208Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:51:03.326Z"
+  "at": "2026-12-19T17:53:51.048Z"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:51:03.227Z"
+  "at": "2026-12-19T17:53:50.959Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
-  "at": "2026-12-19T17:51:02.907Z"
+  "at": "2026-12-19T17:53:50.678Z"
+ },
+ "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-19T17:51:17.746Z",
+  "tries": 3,
+  "lastTry": "2026-12-19T17:51:17.746Z",
+  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/aew-worlds-end-2026-ticket-numbers-down-big-last-year": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
