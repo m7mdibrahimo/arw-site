@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/rock-reveals-he-pays-his-own-private-gym-equipment-movie-sets": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T15:10:18.481Z"
+ },
+ "https://www.ringsidenews.com/rock-reveals-two-greatest-wwe-matches-his-career": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-19T15:08:18.052Z",
+  "tries": 2,
+  "lastTry": "2026-12-19T15:08:18.052Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -54,14 +67,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T15:04:58.695Z"
- },
- "https://www.ringsidenews.com/rock-reveals-two-greatest-wwe-matches-his-career": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
-  "retry": true,
-  "at": "2026-12-19T15:01:24.092Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T15:01:24.092Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-jeff-hardy-capturing-the-wwe-championship-at-armageddon-2008-made-him-fall-head-over-heels-in-love-with-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2398,10 +2403,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T10:40:29.212Z"
- },
- "https://www.fightful.com/wrestling/izzy-moreno-its-gotten-so-much-harder-for-independent-wrestlers-to-get-signed": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-14T08:57:55.033Z"
  }
 }
