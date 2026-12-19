@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/former-wwe-executive-will-staeger-lands-major-role-x-games-league": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T22:00:33.993Z"
+ },
  "https://www.fightful.com/wrestling/mistico-cancels-9-19-apearance-in-mexico-to-honor-us-date-mexico-event-canceled": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
@@ -2431,10 +2436,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-14T19:19:53.611Z"
- },
- "https://www.fightful.com/wrestling/la-knight-says-he-almost-snapped-his-ankle-on-12-7-wwe-raw-had-to-get-x-rays-the-next-day": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T19:19:40.528Z"
  }
 }
