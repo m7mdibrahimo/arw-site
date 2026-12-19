@@ -4080,6 +4080,15 @@ function firstNameAloneInSource(en: string, source: string, glossary: Record<str
   return new RegExp("(?<!\\b(?:[Ii]n|[Aa]t|[Ff]rom|[Tt]o|[Nn]ear)\\s)(?<![A-Z][a-z]+\\s)\\b" + first + "\\b(?!\\s+[A-Z])(?!,\\s+(?:NC|North))").test(source);
 }
 
+/**
+ * The same team under its other name: «The Hardy Boys» in the source and «ذا هارديز» in the story is right. The Elayna Black
+ * and The Righteous re-signing was refused 17 times for it (INCIDENTS #1798). A brother named alone is not the team.
+ */
+const TEAM_OTHER_NAMES: Record<string, RegExp> = {
+  "The Hardys": /\bhardy (?:boy[sz]|brothers)\b|\bmatt (?:hardy )?(?:and|&) jeff hardy\b|\bjeff (?:hardy )?(?:and|&) matt hardy\b/,
+  "The Usos": /\buso (?:brothers|twins)\b|\bjimmy (?:uso )?(?:and|&) jey uso\b|\bjey (?:uso )?(?:and|&) jimmy uso\b/,
+};
+
 export function wrestlerNotInSource(body: string, source: string, glossary: Record<string, string>): string[] {
   const text = String(body || "").replace(/https?:\/\/\S+/g, " ");
   // "American" is no wrestler: the stem «america» of «El Grande Americano» matched "AAA Latin American Champion La Parka",
@@ -4094,6 +4103,7 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
     const bare = name.replace(/^The\s+/, "");
     if (!ar || bare.includes(" ") || ar.replace(/^ذا\s+/, "").length < 5) continue;
     if (src.includes(bare.toLowerCase())) continue;
+    if (TEAM_OTHER_NAMES[name]?.test(src)) continue;
     if (new RegExp(`(?<![ء-ي])(?:[وبلفك])?${ar.replace(/^ذا\s+/, "")}(?![ء-ي])`).test(text)) found.push(name);
   }
   // A famous team the source never names, written for a small promotion's team: Fightful's «King Bees (Danni Bee &
