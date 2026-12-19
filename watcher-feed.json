@@ -1,5 +1,15 @@
 [
   {
+    "id": 344718,
+    "link": "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown/",
+    "date": "2026-12-18T22:17:48",
+    "date_gmt": "2026-12-19T03:17:48",
+    "title": {
+      "rendered": "Damian Priest Wins US Title On 12/18 WWE SmackDown"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/18221625/HZ3sU4LbAAAgc01.jpg"
+  },
+  {
     "id": 344709,
     "link": "https://www.fightful.com/wrestling/matt-riddle-kos-ena-at-misfits-boxing/",
     "date": "2026-12-18T22:02:32",
@@ -288,15 +298,5 @@
       "rendered": "New Level: The Young Bucks Know We Are The Greatest Tag Team Of All Time"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/21213545/DSC03699-e1792632973645.png"
-  },
-  {
-    "id": 344530,
-    "link": "https://www.fightful.com/wrestling/wwe-smackdown-preview-start-time-how-to-watch-location-12-18/",
-    "date": "2026-12-18T08:00:00",
-    "date_gmt": "2026-12-18T13:00:00",
-    "title": {
-      "rendered": "WWE SmackDown Preview, Start Time, How To Watch, Location (12/18)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/17184623/20261216_SD_Match_TrickDP_16x9_fri.jpg"
   }
 ]
