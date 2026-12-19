@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mark-sterling-calls-out-fans-constantly-picking-apart-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T01:44:50.118Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -42,6 +47,22 @@
   "retry": false,
   "at": "2026-12-19T01:44:04.823Z"
  },
+ "https://www.ringsidenews.com/wwe-smackdown-results-highlights-key-moments-december-18-2026": {
+  "reason": "المراجعة رفضته: العنوان فيه «شارلوت فلير» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، تقرير نتائج بلا أي نتيجة، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-19T01:42:36.692Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T01:42:36.692Z",
+  "checks": "8c3b2581bc"
+ },
+ "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
+  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-19T01:42:21.915Z",
+  "tries": 13,
+  "lastTry": "2026-12-19T01:42:21.915Z",
+  "checks": "8c3b2581bc"
+ },
  "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -53,19 +74,6 @@
   "at": "2026-12-19T01:35:18.754Z",
   "tries": 11,
   "lastTry": "2026-12-19T01:35:18.754Z",
-  "checks": "8c3b2581bc"
- },
- "https://www.ringsidenews.com/wwe-smackdown-results-highlights-key-moments-december-18-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-19T01:30:31.801Z"
- },
- "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
-  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-19T01:30:31.770Z",
-  "tries": 12,
-  "lastTry": "2026-12-19T01:30:31.770Z",
   "checks": "8c3b2581bc"
  },
  "https://www.fightful.com/wrestling/mystery-wrestling-sells-out-second-show-during-aew-revolution-week": {
@@ -2365,10 +2373,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-13T19:56:00.924Z"
- },
- "https://www.fightful.com/wrestling/shiloh-hill-names-what-he-thinks-is-more-important-in-wrestling-between-ring-psychology-or-a-good-move-set": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-13T19:54:52.790Z"
  }
 }
