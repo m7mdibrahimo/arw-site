@@ -1,28 +1,23 @@
 {
- "https://www.ringsidenews.com/aew-worlds-end-2026-ticket-numbers-down-big-last-year": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T17:50:08.951Z"
- },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-19T17:48:14.153Z"
+  "at": "2026-12-19T17:51:04.679Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:48:14.075Z"
+  "at": "2026-12-19T17:51:04.583Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:48:13.989Z"
+  "at": "2026-12-19T17:51:04.476Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:48:13.613Z",
+  "at": "2026-12-19T17:51:04.010Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -30,32 +25,37 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:48:13.374Z"
+  "at": "2026-12-19T17:51:03.711Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:48:13.293Z"
+  "at": "2026-12-19T17:51:03.612Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:48:13.204Z"
+  "at": "2026-12-19T17:51:03.502Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:48:13.062Z"
+  "at": "2026-12-19T17:51:03.326Z"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:48:12.981Z"
+  "at": "2026-12-19T17:51:03.227Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
-  "at": "2026-12-19T17:48:12.724Z"
+  "at": "2026-12-19T17:51:02.907Z"
+ },
+ "https://www.ringsidenews.com/aew-worlds-end-2026-ticket-numbers-down-big-last-year": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T17:50:08.951Z"
  },
  "https://www.fightful.com/wrestling/raj-dhesi-if-wwe-were-to-switch-the-classification-of-its-wrestlers-from-independent-contractors-to-employees-wrestlers-would-make-a-lot-less-money": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
