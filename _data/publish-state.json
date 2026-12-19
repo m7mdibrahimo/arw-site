@@ -494,7 +494,8 @@
     "httpsarab-wrestlingcomshowscmll-martes-de-glamour-15-12-2026": 1797638373899,
     "httpsarab-wrestlingcomnewsكريس-ستاتلاندر-وهارلي-كاميرون-ينفين-مهاجمة-توني-ستورم": 1797639571785,
     "httpsarab-wrestlingcomnewsواردلو-يوجه-رسالة-نابية-إلى-داربي-ألين-بعد-تعرضه-لإصابة-في-إصبعه-خلال-عرض-aew-dynamite": 1797640356531,
-    "live-start:smackdown-18-12-2026": 1797642033862
+    "live-start:smackdown-18-12-2026": 1797642033862,
+    "httpsarab-wrestlingcomnewsجوني-جارجانو-يعلن-عدم-حصوله-على-التصريح-الطبي-للمشاركة-بسبب-إصابة-في-اليد": 1797644128098
   },
   "facebook": {
     "httpsarab-wrestlingcomnewsآدم-بريست-يتذكر-إشادة-براين-دانيلسون-كل-ما-يتطلبه-الأمر-هو-دفعة-من-شخص-ما-ليتغير-كل-شيء": 1797041564140,
@@ -989,7 +990,8 @@
     "httpsarab-wrestlingcomshowscmll-martes-de-glamour-15-12-2026": 1797638383864,
     "httpsarab-wrestlingcomnewsكريس-ستاتلاندر-وهارلي-كاميرون-ينفين-مهاجمة-توني-ستورم": 1797639580683,
     "httpsarab-wrestlingcomnewsواردلو-يوجه-رسالة-نابية-إلى-داربي-ألين-بعد-تعرضه-لإصابة-في-إصبعه-خلال-عرض-aew-dynamite": 1797640371915,
-    "live-start:smackdown-18-12-2026": 1797642045634
+    "live-start:smackdown-18-12-2026": 1797642045634,
+    "httpsarab-wrestlingcomnewsجوني-جارجانو-يعلن-عدم-حصوله-على-التصريح-الطبي-للمشاركة-بسبب-إصابة-في-اليد": 1797644128098
   },
   "instagram": {
     "https___arab-wrestling_com_news_______-_____-____-______-_____-_____-______-__-____-_____": 1797063595691,
@@ -1364,7 +1366,8 @@
     "httpsarab-wrestlingcomshowscmll-martes-de-glamour-15-12-2026": 1797638747026,
     "httpsarab-wrestlingcomshowsthe-toni-storm-tapes-episode-4-cinema": 1797640422878,
     "live-start:smackdown-18-12-2026": 1797642069490,
-    "httpsarab-wrestlingcomshowsthe-toni-storm-tapes-episode-3-learning-the-ropes": 1797644027079
+    "httpsarab-wrestlingcomshowsthe-toni-storm-tapes-episode-3-learning-the-ropes": 1797644027079,
+    "httpsarab-wrestlingcomnewsجوني-جارجانو-يعلن-عدم-حصوله-على-التصريح-الطبي-للمشاركة-بسبب-إصابة-في-اليد": 1797644128098
   },
   "x": {
     "httpsarab-wrestlingcomshowsnjpw-world-tag-league-night-15-11-12-2026": 1797037363700,
@@ -1477,7 +1480,8 @@
     "httpsarab-wrestlingcomshowswwe-main-event-17-12-2026": 1797628180776,
     "httpsarab-wrestlingcomshowsthe-toni-storm-tapes-episode-1-mundanities": 1797635561526,
     "httpsarab-wrestlingcomshowscmll-martes-de-glamour-15-12-2026": 1797642161055,
-    "httpsarab-wrestlingcomshowsthe-toni-storm-tapes-episode-4-cinema": 1797642220168
+    "httpsarab-wrestlingcomshowsthe-toni-storm-tapes-episode-4-cinema": 1797642220168,
+    "httpsarab-wrestlingcomnewsجوني-جارجانو-يعلن-عدم-حصوله-على-التصريح-الطبي-للمشاركة-بسبب-إصابة-في-اليد": 1797644128098
   },
   "cooldowns": {
     "facebook": 1789639159562,
@@ -2979,6 +2983,15 @@
       "reason": "result",
       "why": "ai",
       "note": "النص يكشف نتيجة احتفاظ سامي زين بلقب WWE بلا منازع بعد فوزه على كيفن أوينز في عرض Wrestlepalooza."
+    },
+    "httpsarab-wrestlingcomnewsجوني-جارجانو-يعلن-عدم-حصوله-على-التصريح-الطبي-للمشاركة-بسبب-إصابة-في-اليد": {
+      "at": 1797644128098,
+      "title": "جوني جارجانو يعلن عدم حصوله على التصريح الطبي للمشاركة بسبب إصابة في اليد",
+      "url": "/news/جوني-جارجانو-يعلن-عدم-حصوله-على-التصريح-الطبي-للمشاركة-بسبب-إصابة-في-اليد/",
+      "image": "/content/images/4kg5pht9g33bzsuv.jpg",
+      "reason": "show",
+      "why": "ai",
+      "note": "الخبر يكشف عن إصابة جوني جارجانو التي حدثت خلال عرض سماكداون الذي أقيم في آخر ٦ ساعات، مما يعتبر حرقاً لأحداث العرض."
     }
   },
   "byFile": {
