@@ -1,43 +1,51 @@
 {
+ "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T14:36:24.536Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T14:20:56.602Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T14:33:00.217Z"
+  "at": "2026-12-19T14:36:24.193Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T14:33:00.116Z"
+  "at": "2026-12-19T14:36:24.078Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T14:33:00.006Z"
+  "at": "2026-12-19T14:36:23.952Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T14:32:59.830Z"
+  "at": "2026-12-19T14:36:23.756Z"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T14:32:59.726Z"
+  "at": "2026-12-19T14:36:23.641Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
-  "at": "2026-12-19T14:32:59.400Z"
+  "at": "2026-12-19T14:36:23.269Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T14:32:59.332Z"
+  "at": "2026-12-19T14:36:23.192Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T14:32:59.151Z",
+  "at": "2026-12-19T14:36:22.986Z",
   "tries": 6,
   "lastTry": "2026-12-18T17:59:24.734Z",
   "checks": "7b06f4b66e"
@@ -48,14 +56,6 @@
   "at": "2026-12-19T14:28:58.653Z",
   "tries": 2,
   "lastTry": "2026-12-19T14:28:58.653Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
-  "reason": "المراجعة رفضته: معلومة في الخبر غير موجودة في المصدر: لقب شاغر / vacant",
-  "retry": true,
-  "at": "2026-12-19T14:20:56.602Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-guerra-de-titanes-preview-start-time-how-to-watch-location-12-19": {
