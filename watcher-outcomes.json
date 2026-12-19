@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-walks-back-threat-expose-followers-who-support-donald-trump": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T18:25:08.312Z"
+ },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2413,10 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-14T16:35:50.239Z"
- },
- "https://www.wrestlinginc.com/2345016/wwe-raw-perth-december-14-2026-loved-opinion-review": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T16:15:39.975Z"
  }
 }
