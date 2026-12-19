@@ -1,4 +1,20 @@
 {
+ "https://www.wrestlinginc.com/2346786/tony-schiavone-aew-boss-kept-him-dynamite-broadcast-team": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-19T02:32:39.578Z",
+  "tries": 2,
+  "lastTry": "2026-12-19T02:32:39.578Z",
+  "checks": "e4fa8e2b9e"
+ },
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys",
+  "retry": true,
+  "at": "2026-12-19T02:32:31.807Z",
+  "tries": 12,
+  "lastTry": "2026-12-19T02:32:31.807Z",
+  "checks": "e4fa8e2b9e"
+ },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -55,14 +71,6 @@
   "retry": false,
   "at": "2026-12-19T02:14:50.881Z"
  },
- "https://www.wrestlinginc.com/2346786/tony-schiavone-aew-boss-kept-him-dynamite-broadcast-team": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-19T02:12:40.481Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T02:12:40.481Z",
-  "checks": "8c3b2581bc"
- },
  "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
@@ -95,14 +103,6 @@
   "at": "2026-12-19T01:42:21.915Z",
   "tries": 13,
   "lastTry": "2026-12-19T01:42:21.915Z",
-  "checks": "8c3b2581bc"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
-  "retry": true,
-  "at": "2026-12-19T01:35:18.754Z",
-  "tries": 11,
-  "lastTry": "2026-12-19T01:35:18.754Z",
   "checks": "8c3b2581bc"
  },
  "https://www.fightful.com/wrestling/hikaru-shida-earns-right-to-appear-in-yakuza-game": {
