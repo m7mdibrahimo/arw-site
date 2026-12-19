@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797641568330,
+    "lastAttempt": 1797642466594,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7414,9 +7414,9 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "برنامج أشرطة توني ستورم - الحلقة 2 (روح الحب) مترجمة",
-    "lastAttempt": 1797641615185,
+    "lastAttempt": 1797642471413,
     "errors": {
-      "instagram_reel": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا.",
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
