@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/elijah-reveals-scrapped-wwe-plans-undertaker-still-bother-him": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T16:47:16.172Z"
+ },
+ "https://www.ringsidenews.com/tna-impact-spoiler-results-el-paso-texas-december-18-2026": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-19T16:45:17.372Z",
+  "tries": 4,
+  "lastTry": "2026-12-19T16:45:17.372Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -59,14 +72,6 @@
   "tries": 6,
   "lastTry": "2026-12-18T17:59:24.734Z",
   "checks": "7b06f4b66e"
- },
- "https://www.ringsidenews.com/tna-impact-spoiler-results-el-paso-texas-december-18-2026": {
-  "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: الحدث الرئيسي (Main Event): نزال على بطولة TNA العالمية — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-19T16:17:04.623Z",
-  "tries": 3,
-  "lastTry": "2026-12-19T16:17:04.623Z",
-  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/eric-bischoff-says-vince-russo-needs-therapy-admitting-he-regrets-wrestling-career": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2407,10 +2412,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-14T12:28:08.156Z"
- },
- "https://www.ringsidenews.com/la-knight-calls-wrestling-most-abusive-relationship-his-life": {
-  "reason": "المراجعة رفضته: فعل مثنى («يدينان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-14T12:26:25.568Z"
  }
 }
