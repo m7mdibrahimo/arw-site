@@ -1,5 +1,15 @@
 [
   {
+    "id": 344698,
+    "link": "https://www.fightful.com/wrestling/report-ej-nduka-backstage-at-tna-impact-tapings/",
+    "date": "2026-12-18T21:10:49",
+    "date_gmt": "2026-12-19T02:10:49",
+    "title": {
+      "rendered": "Report: EJ Nduka Backstage At TNA iMPACT! Tapings"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/04/27223101/ej_nduka_fightful.jpg"
+  },
+  {
     "id": 344686,
     "link": "https://www.fightful.com/wrestling/hikaru-shida-earns-right-to-appear-in-yakuza-game/",
     "date": "2026-12-18T20:02:54",
@@ -288,15 +298,5 @@
       "rendered": "AEW Collision Winter Is Coming (12/12) Scores 300,000 Viewers Against WWE NXT TLC"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/03/04215146/01-aew-collision-new-logo-2024-696x421-1.jpg"
-  },
-  {
-    "id": 344568,
-    "link": "https://www.fightful.com/wrestling/wwe-nxt-tlc-draws-over-400000-viewers/",
-    "date": "2026-12-18T07:09:24",
-    "date_gmt": "2026-12-18T12:09:24",
-    "title": {
-      "rendered": "WWE NXT TLC Draws Over 400,000 Viewers"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/18070927/maxresdefault-100.jpg"
   }
 ]
