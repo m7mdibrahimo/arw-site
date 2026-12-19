@@ -1,5 +1,15 @@
 [
   {
+    "id": 344760,
+    "link": "https://www.fightful.com/wrestling/spoiler-title-change-at-tna-impact-tapings/",
+    "date": "2026-12-19T11:34:14",
+    "date_gmt": "2026-12-19T16:34:14",
+    "title": {
+      "rendered": "Spoiler: Title Change At TNA iMPACT! Tapings"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/07134154/0b70438aee684b20bef7ada08b7bc559-1-8.jpg"
+  },
+  {
     "id": 344749,
     "link": "https://www.fightful.com/wrestling/speedball-mike-bailey-believes-aew-revolution-2027-at-sofi-stadium-is-the-perfect-next-step-for-aew/",
     "date": "2026-12-19T11:05:12",
@@ -288,15 +298,5 @@
       "rendered": "Cody Rhodes: Because I Love Wrestling, I Don’t See Burnout In The Future"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/22200931/HS3CSVFWYAEFWaP.jpg"
-  },
-  {
-    "id": 344610,
-    "link": "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers/",
-    "date": "2026-12-18T13:23:57",
-    "date_gmt": "2026-12-18T18:23:57",
-    "title": {
-      "rendered": "TNA iMPACT! (12/10) Viewership Drops Below 175,000 Viewers"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/18132400/maxresdefault-104.jpg"
   }
 ]
