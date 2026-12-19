@@ -2,27 +2,27 @@
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-19T02:18:07.920Z"
+  "at": "2026-12-19T02:23:00.966Z"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:18:07.834Z"
+  "at": "2026-12-19T02:23:00.870Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
-  "at": "2026-12-19T02:18:07.485Z"
+  "at": "2026-12-19T02:23:00.484Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:18:07.424Z"
+  "at": "2026-12-19T02:23:00.420Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:18:07.272Z",
+  "at": "2026-12-19T02:23:00.250Z",
   "tries": 6,
   "lastTry": "2026-12-18T17:59:24.734Z",
   "checks": "7b06f4b66e"
@@ -30,12 +30,12 @@
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:18:07.061Z"
+  "at": "2026-12-19T02:23:00.018Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:18:06.961Z"
+  "at": "2026-12-19T02:22:59.907Z"
  },
  "https://www.fightful.com/wrestling/report-ej-nduka-backstage-at-tna-impact-tapings": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
