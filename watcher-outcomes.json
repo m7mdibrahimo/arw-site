@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/chris-jericho-admits-he-never-expected-list-jericho-become-popular-wwe": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Gabe Sapolsky",
+  "retry": true,
+  "at": "2026-12-19T20:27:06.528Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T20:27:06.528Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2422,10 +2430,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-14T19:12:17.677Z"
- },
- "https://www.wrestlinginc.com/2345474/wwe-janel-grant-vince-mcmahon-ringleader-involved-documentary-series": {
-  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)",
-  "retry": false,
-  "at": "2026-12-14T17:32:02.572Z"
  }
 }
