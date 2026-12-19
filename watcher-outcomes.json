@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys",
+  "retry": true,
+  "at": "2026-12-19T07:36:17.305Z",
+  "tries": 15,
+  "lastTry": "2026-12-19T07:36:17.305Z",
+  "checks": "73742fccf6"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -83,14 +91,6 @@
   "tries": 16,
   "lastTry": "2026-12-19T03:48:19.383Z",
   "checks": "affec1c6bc"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys",
-  "retry": true,
-  "at": "2026-12-19T04:40:47.564Z",
-  "tries": 14,
-  "lastTry": "2026-12-19T04:40:47.564Z",
-  "checks": "b6e88ab8db"
  },
  "https://www.ringsidenews.com/wwe-smackdown-results-highlights-key-moments-december-18-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي، المواجهة الثانية: نزال فردي، المواجهة الثالثة: بطولة WWE للفرق للسيدات، الحدث الرئيسي: بطولة الولايات المتحدة — اكتب الفائز زي المصدر وبالماضي",
