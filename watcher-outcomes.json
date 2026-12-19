@@ -1,18 +1,34 @@
 {
+ "https://www.ringsidenews.com/tna-impact-spoiler-results-el-paso-texas-december-18-2026": {
+  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: الحدث الرئيسي (Main Event): نزال فردي — اكتب الفائز زي المصدر وبالماضي، التحديث شال فقرات الكواليس وتفاصيل النزالات من التقرير المنشور — اكتب التقرير كامل وزوّد الجديد",
+  "retry": true,
+  "at": "2026-12-19T17:29:27.340Z",
+  "tries": 6,
+  "lastTry": "2026-12-19T17:29:27.340Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:23:04.537Z"
+  "at": "2026-12-19T17:28:14.609Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:23:04.440Z"
+  "at": "2026-12-19T17:28:14.491Z"
+ },
+ "https://www.fightful.com/wrestling/alex-shelley-the-talent-pool-in-aew-is-so-goddamn-deep-that-you-will-drown-if-you-arent-keenly-aware-of-the-people-trying-to-take-your-spot": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Matt Jackson",
+  "retry": true,
+  "at": "2026-12-19T17:28:14.367Z",
+  "tries": 3,
+  "lastTry": "2026-12-19T17:28:14.367Z",
+  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:23:04.012Z",
+  "at": "2026-12-19T17:26:27.567Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -20,40 +36,32 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:23:03.740Z"
+  "at": "2026-12-19T17:26:27.238Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:23:03.651Z"
+  "at": "2026-12-19T17:26:27.127Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:23:03.550Z"
+  "at": "2026-12-19T17:26:27.006Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:23:03.389Z"
+  "at": "2026-12-19T17:26:26.813Z"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T17:23:03.296Z"
+  "at": "2026-12-19T17:26:26.703Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
-  "at": "2026-12-19T17:23:03.007Z"
- },
- "https://www.ringsidenews.com/tna-impact-spoiler-results-el-paso-texas-december-18-2026": {
-  "reason": "المراجعة رفضته: جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
-  "retry": true,
-  "at": "2026-12-19T17:17:01.020Z",
-  "tries": 5,
-  "lastTry": "2026-12-19T17:17:01.020Z",
-  "checks": "4279e32787"
+  "at": "2026-12-19T17:26:26.359Z"
  },
  "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
@@ -67,14 +75,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-19T17:12:27.207Z"
- },
- "https://www.fightful.com/wrestling/alex-shelley-the-talent-pool-in-aew-is-so-goddamn-deep-that-you-will-drown-if-you-arent-keenly-aware-of-the-people-trying-to-take-your-spot": {
-  "reason": "المراجعة رفضته: صيغة مثنى (مجنونان/مستعدان/قضياه/أمضيا…) ممنوعة — اجمع («مجانين»، «قضوها») أو أعد صياغة الجملة («الوقت الذي قضته معه»)",
-  "retry": true,
-  "at": "2026-12-19T17:04:39.258Z",
-  "tries": 2,
-  "lastTry": "2026-12-19T17:04:39.258Z",
-  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/elijah-reveals-scrapped-wwe-plans-undertaker-still-bother-him": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
