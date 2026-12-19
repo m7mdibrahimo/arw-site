@@ -1,4 +1,50 @@
 {
+ "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T00:00:32.597Z"
+ },
+ "https://www.fightful.com/wrestling/mystery-wrestling-sells-out-second-show-during-aew-revolution-week": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-19T00:00:32.426Z",
+  "tries": 9,
+  "lastTry": "2026-12-19T00:00:32.426Z",
+  "checks": "4760a72954"
+ },
+ "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
+  "retry": false,
+  "at": "2026-12-19T00:00:12.097Z"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T00:00:12.031Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T00:00:11.860Z",
+  "tries": 6,
+  "lastTry": "2026-12-18T17:59:24.734Z",
+  "checks": "7b06f4b66e"
+ },
+ "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T00:00:11.604Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T00:00:11.487Z"
+ },
+ "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-19T00:00:10.933Z"
+ },
  "https://www.wrestlinginc.com/2351206/aew-worlds-end-2026-predictions-winners": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، المصدر بيتكلم عن Continental Championship (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Swerve Strickland (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Don Callis (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kyle Fletcher (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kevin Knight (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Will Ospreay (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Mike Bailey (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Mark Davis (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن New Level (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Mercedes Mone (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -11,44 +57,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-18T23:54:58.348Z"
- },
- "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T23:50:38.205Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
-  "retry": false,
-  "at": "2026-12-18T23:50:37.711Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T23:50:37.624Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T23:50:37.419Z",
-  "tries": 6,
-  "lastTry": "2026-12-18T17:59:24.734Z",
-  "checks": "7b06f4b66e"
- },
- "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T23:50:37.145Z"
- },
- "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T23:50:37.021Z"
- },
- "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T23:50:36.395Z"
  },
  "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
   "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فعل مثنى («تنفيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
@@ -80,14 +88,6 @@
   "at": "2026-12-18T23:12:29.114Z",
   "tries": 9,
   "lastTry": "2026-12-18T23:12:29.114Z",
-  "checks": "f0b2edaf5e"
- },
- "https://www.fightful.com/wrestling/mystery-wrestling-sells-out-second-show-during-aew-revolution-week": {
-  "reason": "المراجعة رفضته: اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي",
-  "retry": true,
-  "at": "2026-12-18T23:07:43.622Z",
-  "tries": 8,
-  "lastTry": "2026-12-18T23:07:43.622Z",
   "checks": "f0b2edaf5e"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-and-chad-gable-recall-michael-chandler-almost-completely-ripping-his-ear-off-at-wwe-performance-center": {
