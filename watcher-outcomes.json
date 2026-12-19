@@ -2,22 +2,22 @@
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-19T22:07:05.925Z"
+  "at": "2026-12-19T22:09:23.309Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T22:07:05.839Z"
+  "at": "2026-12-19T22:09:23.226Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T22:07:05.743Z"
+  "at": "2026-12-19T22:09:23.143Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T22:07:05.397Z",
+  "at": "2026-12-19T22:09:22.834Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -25,22 +25,22 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T22:07:05.133Z"
+  "at": "2026-12-19T22:09:22.602Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T22:07:05.043Z"
+  "at": "2026-12-19T22:09:22.523Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T22:07:04.942Z"
+  "at": "2026-12-19T22:09:22.438Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T22:07:04.781Z"
+  "at": "2026-12-19T22:09:22.301Z"
  },
  "https://www.fightful.com/wrestling/wrestling-open-results-12-17": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة السادسة: نزال فردي، المواجهة الثامنة: نزال فرق، الحدث الرئيسي (Main Event): نزال Anything Goes — اكتب الفائز زي المصدر وبالماضي",
