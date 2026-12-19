@@ -4371,6 +4371,21 @@ export function fixFormerTntChampion(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])([وفبلك]?)(بطلة?)\s+(?:اتحاد\s+)?AEW\s+(السابقة?)(?![ء-ي])/g, `$1$2 ${[...belts][0]} $3`);
 }
 
+// «Sami Zayn Claims He's Suffering…» (an excuse in the story of the show) titled «يؤكد معاناته», and «WWE Appears to Edit
+// Out…» titled «WWE تحذف» as a fact (INCIDENTS #1792). The source's own doubt stays in the title.
+export function keepHeadlineDoubt(title: string, rawTitle: string): string {
+  const raw = String(rawTitle || "").replace(/[‘’ʼ]/g, "'");
+  let out = String(title || "");
+  if (/\bClaims? (?:He|She|They|That|His|Her|Their)\b/.test(raw))
+    out = out.replace(/(?<![ء-ي])([يت])ؤكد(?= (?:أن|معانات|إصابت|تعرض))/, "$1دعي");
+  if (/^[^:"“]*\bAppears? to [A-Z]/i.test(raw) && !/يبدو|ربما|محتمل|احتمال|(?<![ء-ي])قد (?=[يت])|تقارير|[:؟]/.test(out)) {
+    noWawRe();
+    const m = out.match(/^(.+?) [يت][ء-ي]{2,}(?= )/);
+    if (m && (/^(?:WWE|AEW|TNA|ROH|NJPW|UFC|NXT)$/.test(m[1]) || ALL_AR_NAMES.includes(m[1]))) out = `يبدو أن ${out}`;
+  }
+  return out;
+}
+
 // «…ولسنا نحن». قالت هارلي كاميرون..» — the quote was already given to her, then a second «قالت فلانة» with nothing
 // after it closed the paragraph (Toni Storm story, INCIDENTS #1723). Cut after a finished quote, at the end of a line only.
 export function dropDanglingSpeaker(body: string): string {

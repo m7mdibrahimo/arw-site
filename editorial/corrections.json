@@ -14447,6 +14447,10 @@
  {"wrong":"لكن ليس هن(?![ء-ي])","right":"لكنه ليس منهن","regex":true,"note":"تركيب مكسور (ستاتلاندر وكاميرون، INCIDENTS #1791)"},
  {"wrong":"(?<s>(?<![ء-ي])حاملات لقب [^.\\n]{0,120}لأي) منهم(?![ء-ي])","right":"$<s> منهن","regex":true,"note":"ضمير المؤنث لبطلات الفرق (INCIDENTS #1791)"},
  {"wrong":"كوفين دروب","right":"Coffin Drop","note":"اسم حركة داربي ألين بالإنجليزي زي باقي الأخبار (INCIDENTS #1791)"},
- {"wrong":"تنفيذ حركتي [\"«]?(?<m>[A-Z][A-Za-z' -]*[A-Za-z])[\"»]?(?=\\.)","right":"تنفيذ حركة $<m> مرتين","regex":true,"note":"two Coffin Drops = الحركة مرتين، من غير مثنى (INCIDENTS #1791)"}
+ {"wrong":"تنفيذ حركتي [\"«]?(?<m>[A-Z][A-Za-z' -]*[A-Za-z])[\"»]?(?=\\.)","right":"تنفيذ حركة $<m> مرتين","regex":true,"note":"two Coffin Drops = الحركة مرتين، من غير مثنى (INCIDENTS #1791)"},
+ {"wrong":"(?<a>الذي|عرض) تلى","right":"$<a> تلا","regex":true,"note":"الفعل «تلا» بالألف (نتائج SmackDown، INCIDENTS #1792)"},
+ {"wrong":"ذا إيريزيستابل فورسيز","right":"ذا إيريزيستيبل فورسز","note":"The Irresistible Forces (INCIDENTS #1792)"},
+ {"wrong":"لنذهب يا","right":"هيا يا","note":"هتاف Let's Go Gunther = «هيا يا غونتر» (INCIDENTS #1792)"},
+ {"wrong":"ضيع (?<n>[ء-ي]+(?: [ء-ي]+){0,2}) فرصة ذهبية","right":"خسر $<n> فرصة","regex":true,"note":"المصاب ماضيعش الفرصة، و«ذهبية» مش في المصدر (INCIDENTS #1792)"}
  ]
 }
