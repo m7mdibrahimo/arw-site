@@ -1,5 +1,15 @@
 [
   {
+    "id": 1789569237,
+    "link": "https://www.wrestlinginc.com/2351324/aew-worlds-end-december-19-2026/",
+    "date": "Sat, 19 Dec 2026 20:30:00 +0000",
+    "date_gmt": "2026-12-19T20:30:00.000Z",
+    "title": {
+      "rendered": "AEW Worlds End Results 12/19/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-worlds-end-results-121926-w-live-updates/l-intro-1797656044.jpg"
+  },
+  {
     "id": 1094515860,
     "link": "https://www.wrestlinginc.com/2348051/wwe-kayla-braxton-broadcaster-struggles/",
     "date": "Sat, 19 Dec 2026 20:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Spoiler Report For WWE NXT: 12/22/2026 & 12/29/2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/spoiler-report-for-wwe-nxt-12222026-12292026/l-intro-1797626611.jpg"
-  },
-  {
-    "id": 2746673851,
-    "link": "https://www.wrestlinginc.com/2350848/wwe-nxt-cody-rhodes-zilla-fatu-report-wrestle-upcoming-episode/",
-    "date": "Fri, 18 Dec 2026 19:14:09 +0000",
-    "date_gmt": "2026-12-18T19:14:09.000Z",
-    "title": {
-      "rendered": "Report: Cody Rhodes Set To Wrestle On Upcoming Episode Of WWE NXT"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/report-cody-rhodes-set-to-wrestle-on-upcoming-episode-of-wwe-nxt/l-intro-1797621083.jpg"
   }
 ]
