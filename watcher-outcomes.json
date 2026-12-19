@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-19T17:51:17.746Z",
+  "tries": 3,
+  "lastTry": "2026-12-19T17:51:17.746Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -81,14 +89,6 @@
   "at": "2026-12-19T17:28:14.367Z",
   "tries": 3,
   "lastTry": "2026-12-19T17:28:14.367Z",
-  "checks": "4279e32787"
- },
- "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-19T17:16:06.028Z",
-  "tries": 2,
-  "lastTry": "2026-12-19T17:16:06.028Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
