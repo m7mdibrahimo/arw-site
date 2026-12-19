@@ -1,41 +1,44 @@
 {
- "https://www.ringsidenews.com/aew-worlds-end-results-highlights-key-moments-december-19-2026": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-19T23:53:55.302Z"
- },
  "https://www.wrestlinginc.com/2351324/aew-worlds-end-december-19-2026": {
-  "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)، كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
-  "retry": false,
-  "at": "2026-12-19T23:46:58.491Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T23:46:58.491Z",
+  "reason": "المراجعة رفضته: أول الخبر بيقول إن النزال الرئيسي كان بين ناس مش في آخر نزال في التقرير — اكتب النزال الرئيسي صح أو شيل الجملة، حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى («تحديان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-19T23:58:06.978Z",
+  "tries": 2,
+  "lastTry": "2026-12-19T23:58:06.978Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-buy-in-live-12-19-26-at-630pm-et-530pm-ct-330pm-pt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T23:45:47.279Z"
+  "at": "2026-12-19T23:56:53.263Z"
+ },
+ "https://www.fightful.com/wrestling/mistico-cancels-9-19-apearance-in-mexico-to-honor-us-date-mexico-event-canceled": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-19T23:56:53.127Z",
+  "tries": 5,
+  "lastTry": "2026-12-19T23:56:53.127Z",
+  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-19T23:45:46.703Z"
+  "at": "2026-12-19T23:55:50.983Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T23:45:46.588Z"
+  "at": "2026-12-19T23:55:50.872Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T23:45:46.461Z"
+  "at": "2026-12-19T23:55:50.750Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T23:45:46.010Z",
+  "at": "2026-12-19T23:55:50.295Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -43,22 +46,27 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T23:45:45.673Z"
+  "at": "2026-12-19T23:55:49.954Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T23:45:45.557Z"
+  "at": "2026-12-19T23:55:49.841Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T23:45:45.429Z"
+  "at": "2026-12-19T23:55:49.707Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T23:45:45.224Z"
+  "at": "2026-12-19T23:55:49.505Z"
+ },
+ "https://www.ringsidenews.com/aew-worlds-end-results-highlights-key-moments-december-19-2026": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2026-12-19T23:53:55.302Z"
  },
  "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive": {
   "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW جاك بيري — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
@@ -66,14 +74,6 @@
   "at": "2026-12-19T23:35:32.247Z",
   "tries": 5,
   "lastTry": "2026-12-19T23:35:32.247Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/mistico-cancels-9-19-apearance-in-mexico-to-honor-us-date-mexico-event-canceled": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
-  "retry": true,
-  "at": "2026-12-19T22:25:00.418Z",
-  "tries": 4,
-  "lastTry": "2026-12-19T22:25:00.418Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/wrestling-open-results-12-17": {
