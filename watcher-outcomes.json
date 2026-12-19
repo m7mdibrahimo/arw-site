@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2351330/wwe-smackdown-december-18-2026-hated-loved-opinion-review": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Finn Balor (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-19T05:57:59.727Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T05:57:59.727Z",
+  "checks": "b6e88ab8db"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2374,10 +2382,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-14T01:08:01.419Z"
- },
- "https://www.fightful.com/wrestling/njpw-world-tag-league-results-12-13-26-tournament-final-takes-place": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T00:58:39.230Z"
  }
 }
