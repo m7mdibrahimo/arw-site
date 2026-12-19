@@ -1,31 +1,23 @@
 {
- "https://www.fightful.com/wrestling/wrestling-open-results-12-17": {
-  "reason": "المراجعة رفضته: الخبر سمّى نزال «أسلحة مفتوحة» والمصدر مفيهوش نزال أسلحة (Weapons Wild): «**الحدث الرئيسي (Main Event): نزال أسلحة مفتوحة**» — اكتب نوع النزال زي المصدر: Falls Count Anywhere = «نزال التثبيت في أي مكان»، Ladder = «نزال السلالم»",
-  "retry": true,
-  "at": "2026-12-19T20:39:24.624Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T20:39:24.624Z",
-  "checks": "4279e32787"
- },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-19T20:38:22.282Z"
+  "at": "2026-12-19T20:43:07.232Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T20:38:22.185Z"
+  "at": "2026-12-19T20:43:07.128Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T20:38:22.077Z"
+  "at": "2026-12-19T20:43:07.011Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T20:38:21.691Z",
+  "at": "2026-12-19T20:43:06.581Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -33,27 +25,35 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T20:38:21.398Z"
+  "at": "2026-12-19T20:43:06.259Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T20:38:21.299Z"
+  "at": "2026-12-19T20:43:06.149Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T20:38:21.190Z"
+  "at": "2026-12-19T20:43:06.024Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T20:38:21.014Z"
+  "at": "2026-12-19T20:43:05.822Z"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T20:38:20.913Z"
+  "at": "2026-12-19T20:43:05.709Z"
+ },
+ "https://www.fightful.com/wrestling/wrestling-open-results-12-17": {
+  "reason": "المراجعة رفضته: الخبر سمّى نزال «أسلحة مفتوحة» والمصدر مفيهوش نزال أسلحة (Weapons Wild): «**الحدث الرئيسي (Main Event): نزال أسلحة مفتوحة**» — اكتب نوع النزال زي المصدر: Falls Count Anywhere = «نزال التثبيت في أي مكان»، Ladder = «نزال السلالم»",
+  "retry": true,
+  "at": "2026-12-19T20:39:24.624Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T20:39:24.624Z",
+  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive": {
   "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW جاك بيري — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
