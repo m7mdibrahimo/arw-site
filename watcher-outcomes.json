@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-19T17:13:13.631Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T17:13:13.631Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,10 +2418,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T14:08:31.968Z"
- },
- "https://www.wrestlinginc.com/2344045/aew-wwe-mjf-cody-rhodes-credits-success": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T13:36:10.636Z"
  }
 }
