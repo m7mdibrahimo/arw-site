@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/aew-worlds-end-results-highlights-key-moments-december-19-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-19T23:35:32.280Z"
+ },
+ "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW جاك بيري — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-19T23:35:32.247Z",
+  "tries": 5,
+  "lastTry": "2026-12-19T23:35:32.247Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -42,11 +55,6 @@
   "retry": false,
   "at": "2026-12-19T23:27:40.386Z"
  },
- "https://www.ringsidenews.com/aew-worlds-end-results-highlights-key-moments-december-19-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-19T23:15:39.147Z"
- },
  "https://www.fightful.com/wrestling/mistico-cancels-9-19-apearance-in-mexico-to-honor-us-date-mexico-event-canceled": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
@@ -67,14 +75,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T22:00:33.993Z"
- },
- "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive": {
-  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW جاك بيري — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
-  "retry": true,
-  "at": "2026-12-19T21:55:36.623Z",
-  "tries": 4,
-  "lastTry": "2026-12-19T21:55:36.623Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
