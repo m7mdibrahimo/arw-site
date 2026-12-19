@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    4992892404,
     1986675395,
     3066854435,
     1692315681,
@@ -999,16 +998,9 @@
     4472350153,
     4269799355,
     2647126297,
-    3560679909
+    3560679909,
+    4004999266
   ],
-  "lastChecked": "2026-12-19T12:09:13.944Z",
-  "waiting": [
-    {
-      "title": "Update On TNA Status Of The Righteous & Elayna Black",
-      "link": "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status/",
-      "guid": "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status/",
-      "pubDate": "Fri, 18 Dec 2026 15:30:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/update-on-tna-status-of-the-righteous-elayna-black/l-intro-1797583119.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-19T12:31:18.001Z",
+  "waiting": []
 }

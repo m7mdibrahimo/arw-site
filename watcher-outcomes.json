@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T12:31:17.999Z",
+  "tries": 17,
+  "lastTry": "2026-12-19T10:32:37.372Z",
+  "checks": "5bbf98c2a0"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -51,14 +59,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-19T12:22:28.365Z"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys",
-  "retry": true,
-  "at": "2026-12-19T10:32:37.372Z",
-  "tries": 17,
-  "lastTry": "2026-12-19T10:32:37.372Z",
-  "checks": "5bbf98c2a0"
  },
  "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
