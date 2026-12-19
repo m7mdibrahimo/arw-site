@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2346786/tony-schiavone-aew-boss-kept-him-dynamite-broadcast-team": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-19T02:56:05.165Z",
+  "tries": 3,
+  "lastTry": "2026-12-19T02:56:05.165Z",
+  "checks": "e4fa8e2b9e"
+ },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -61,14 +69,6 @@
   "at": "2026-12-19T02:36:14.395Z",
   "tries": 14,
   "lastTry": "2026-12-19T02:36:14.395Z",
-  "checks": "e4fa8e2b9e"
- },
- "https://www.wrestlinginc.com/2346786/tony-schiavone-aew-boss-kept-him-dynamite-broadcast-team": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-19T02:32:39.578Z",
-  "tries": 2,
-  "lastTry": "2026-12-19T02:32:39.578Z",
   "checks": "e4fa8e2b9e"
  },
  "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
