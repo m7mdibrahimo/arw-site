@@ -1,31 +1,23 @@
 {
- "https://www.ringsidenews.com/identity-medical-staff-involved-chelsea-greens-injury-angle-december-18-wwe-smackdown": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T19:44:39.008Z",
-  "tries": 2,
-  "lastTry": "2026-12-19T19:12:17.695Z",
-  "checks": "4279e32787"
- },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-19T19:40:42.885Z"
+  "at": "2026-12-19T19:44:44.097Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T19:40:42.771Z"
+  "at": "2026-12-19T19:44:43.982Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T19:40:42.648Z"
+  "at": "2026-12-19T19:44:43.857Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T19:40:42.194Z",
+  "at": "2026-12-19T19:44:43.395Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -33,27 +25,35 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T19:40:41.848Z"
+  "at": "2026-12-19T19:44:43.040Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T19:40:41.729Z"
+  "at": "2026-12-19T19:44:42.924Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T19:40:41.601Z"
+  "at": "2026-12-19T19:44:42.795Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T19:40:41.397Z"
+  "at": "2026-12-19T19:44:42.586Z"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T19:40:41.280Z"
+  "at": "2026-12-19T19:44:42.466Z"
+ },
+ "https://www.ringsidenews.com/identity-medical-staff-involved-chelsea-greens-injury-angle-december-18-wwe-smackdown": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T19:44:39.008Z",
+  "tries": 2,
+  "lastTry": "2026-12-19T19:12:17.695Z",
+  "checks": "4279e32787"
  },
  "https://www.wrestlinginc.com/2351418/tna-wrestling-world-championship-changes-hands-leon-slater-jeff-hardy": {
   "reason": "المراجعة رفضته: كلمة أجنبية بعد رقم وسط جملة عربية («40 minutos») — اكتبها بالعربي («40 دقيقة»)",
