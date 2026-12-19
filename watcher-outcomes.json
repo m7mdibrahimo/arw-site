@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/identity-medical-staff-involved-chelsea-greens-injury-angle-december-18-wwe-smackdown": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-19T19:12:17.695Z",
+  "tries": 2,
+  "lastTry": "2026-12-19T19:12:17.695Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -46,14 +54,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-19T19:08:46.074Z"
- },
- "https://www.ringsidenews.com/identity-medical-staff-involved-chelsea-greens-injury-angle-december-18-wwe-smackdown": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
-  "retry": true,
-  "at": "2026-12-19T18:54:22.602Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T18:54:22.602Z",
-  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/kayla-braxton-walks-back-threat-expose-followers-who-support-donald-trump": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
