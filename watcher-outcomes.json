@@ -1,4 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-19T01:35:18.901Z"
+ },
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
+  "retry": true,
+  "at": "2026-12-19T01:35:18.754Z",
+  "tries": 11,
+  "lastTry": "2026-12-19T01:35:18.754Z",
+  "checks": "8c3b2581bc"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -63,11 +76,6 @@
   "lastTry": "2026-12-19T01:27:35.871Z",
   "checks": "8c3b2581bc"
  },
- "https://www.wrestlinginc.com/2350146/wwe-smackdown-december-18-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-19T01:14:19.967Z"
- },
  "https://www.fightful.com/wrestling/hikaru-shida-earns-right-to-appear-in-yakuza-game": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -77,14 +85,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T00:15:35.069Z"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: فعل مثنى («يجددان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardy Boyz، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
-  "retry": true,
-  "at": "2026-12-19T00:15:29.442Z",
-  "tries": 10,
-  "lastTry": "2026-12-19T00:15:29.442Z",
-  "checks": "4760a72954"
  },
  "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
