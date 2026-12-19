@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/krissy-vaine-claims-wwe-didnt-hire-her-until-she-got-breast-implants": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T15:04:58.695Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -49,6 +54,14 @@
   "tries": 6,
   "lastTry": "2026-12-18T17:59:24.734Z",
   "checks": "7b06f4b66e"
+ },
+ "https://www.ringsidenews.com/rock-reveals-two-greatest-wwe-matches-his-career": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-19T15:01:24.092Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T15:01:24.092Z",
+  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-jeff-hardy-capturing-the-wwe-championship-at-armageddon-2008-made-him-fall-head-over-heels-in-love-with-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2390,15 +2403,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-14T08:57:55.033Z"
- },
- "https://www.fightful.com/wrestling/eve-158-a-night-on-the-naughty-list-results-12-11": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T08:38:08.408Z"
- },
- "https://www.wrestlinginc.com/2343970/tna-matt-jeff-hardy-favorite-wwe-memories-rock": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-14T08:20:18.525Z"
  }
 }
