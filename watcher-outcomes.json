@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/aew-worlds-end-2026-preview-confirmed-matches-start-time-how-watch": {
+  "reason": "المراجعة رفضته: العنوان بيوعد بـ«موعد الانطلاق» والخبر مفيهوش — اكتبه من المصدر (الساعة والمنصة) أو شيله من العنوان، المصدر بيتكلم عن Harley Cameron (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Ilja Dragunov (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Queen Aminata (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Alex Shelley (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Thunder Rosa (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Megan Bayne (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Chris Sabin (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Lena Kross (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-19T13:13:34.869Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T13:13:34.869Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -52,12 +60,17 @@
   "retry": false,
   "at": "2026-12-19T13:11:58.939Z"
  },
+ "https://www.ringsidenews.com/kayla-braxton-exposes-trump-supporter-who-called-her-unstable-accused-her-acting-dictator": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T13:11:13.303Z"
+ },
  "https://www.ringsidenews.com/jim-cornette-says-cm-punk-seth-rollins-kiss-destroyed-magic-their-rivalry": {
   "reason": "المراجعة رفضته: صيغة مثنى (صفقا/احتفلا/أمام عيني X وY…) ممنوعة: اكتب فعل جمع («مات وجيف صفقوا») أو «أمام X وY».",
   "retry": true,
-  "at": "2026-12-19T12:59:43.613Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T12:59:43.613Z",
+  "at": "2026-12-19T13:03:24.420Z",
+  "tries": 2,
+  "lastTry": "2026-12-19T13:03:24.420Z",
   "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/anna-jay-details-scary-encounter-fan-who-chased-her-airport": {
@@ -2378,15 +2391,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T07:50:43.323Z"
- },
- "https://www.fightful.com/wrestling/japanese-study-shows-evidence-of-more-brain-damage-in-older-veteran-wrestlers": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T05:37:26.685Z"
- },
- "https://www.fightful.com/wrestling/adam-priest-if-i-see-one-more-cartwheel-into-a-cutter-im-going-to-fucking-lose-my-shit": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T04:07:31.504Z"
  }
 }
