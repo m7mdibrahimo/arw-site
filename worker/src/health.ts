@@ -107,18 +107,33 @@ export function failedWorkflows(runs: any[]): { name: string; at: number; url: s
     .map(r => ({ name: String(r.name), at: Date.parse(r.updated_at || r.created_at) || 0, url: String(r.html_url || ""), id: Number(r.id) || 0, attempt: Number(r.run_attempt) || 1 }));
 }
 
+/** Every failed job stopped while fetching the repository, before any step of ours: on 2026-12-19 the daily «Search
+ *  Console Report» died in «Checkout repository» (three connection time-outs to github.com) and waited for a person
+ *  to start it again (INCIDENTS #1795). */
+export function diedBeforeOurSteps(jobs: any[] | undefined | null): boolean {
+  const bad = (x: any) => x?.conclusion === "failure" || x?.conclusion === "timed_out";
+  const failed = (jobs || []).filter(bad);
+  return failed.length > 0 && failed.every(j => /^(Set up job|Checkout( repository)?|Run actions\/checkout@.*)$/i.test(String((j.steps || []).find(bad)?.name || "")));
+}
+
 /**
  * A run GitHub never started (zero jobs, «workflow file issue») is GitHub's outage, not the site's: on 2026-11-09
  * an Actions incident failed «SEO New Shows», «Playback Check» and «Publishing regression checks» at startup and
  * each sat in the panel as an open problem. Such a run is re-run (up to the third attempt) and not reported.
+ * The same goes for a run whose machine could not reach GitHub to fetch the repository (diedBeforeOurSteps). From the
+ * third attempt on that one is reported, in case it isn't an outage after all.
  */
 export async function dropGithubOutages<T extends { id: number; attempt: number }>(failed: T[], api: (path: string, init?: RequestInit) => Promise<Response>): Promise<T[]> {
   const kept: T[] = [];
   for (const f of failed) {
-    const jobs: any = f.id ? await api(`/actions/runs/${f.id}/jobs?per_page=1`).then(r => (r.ok ? r.json() : null)).catch(() => null) : null;
+    const jobs: any = f.id ? await api(`/actions/runs/${f.id}/jobs?per_page=100`).then(r => (r.ok ? r.json() : null)).catch(() => null) : null;
     if (jobs && jobs.total_count === 0) {
       if (f.attempt < 3) await api(`/actions/runs/${f.id}/rerun`, { method: "POST" }).catch(() => null);
       continue;
+    }
+    if (f.attempt < 3 && diedBeforeOurSteps(jobs?.jobs)) {
+      const again = await api(`/actions/runs/${f.id}/rerun-failed-jobs`, { method: "POST" }).catch(() => null);
+      if (again?.ok) continue;
     }
     kept.push(f);
   }
