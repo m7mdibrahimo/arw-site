@@ -4477,8 +4477,12 @@ export function titleAlreadyPublished(title: string, newsDir: string = NEWS_DIR)
  * was refused for good as a duplicate (INCIDENTS #1706). When the source names its show's day, the headline takes it.
  */
 export function datedColumnTitle(title: string, rawTitle: string, postUrl: string, newsDir: string = NEWS_DIR): string {
-  if (storyKind(rawTitle) !== "review" || !titleAlreadyPublished(title, newsDir)) return title;
+  if (storyKind(rawTitle) !== "review") return title;
   const day = sourceShowMonthDay(`${postUrl} ${rawTitle}`, true);
+  // «WWE SmackDown 12/18/2026: 3 Things…» came out «عرض WWE SmackDown 2026: …», a year that names no episode (INCIDENTS #1796).
+  const yearOnly = title.match(/^(عرض (?:WWE (?:RAW|NXT|SmackDown)|AEW (?:Dynamite|Collision)|TNA iMPACT)) (20\d{2})(?=:)/i);
+  if (day && yearOnly) return title.replace(yearOnly[0], () => `${yearOnly[1]} (${day.d} ${AR_MONTHS[day.m]} ${yearOnly[2]})`);
+  if (!titleAlreadyPublished(title, newsDir)) return title;
   return day ? `${title} (${day.d} ${AR_MONTHS[day.m]})` : title;
 }
 

@@ -14456,6 +14456,10 @@
  {"wrong":"(?<a>مشاركة [ء-ي]+(?: [ء-ي]+)?) القاعة مع","right":"$<a> الحلبة مع","regex":true,"note":"shared the ring = الحلبة (شايلو هيل، INCIDENTS #1793)"},
  {"wrong":"إصابة في تمزق (?<w>أربطة|عضلة|وتر)","right":"تمزق في $<w>","regex":true,"note":"INCIDENTS #1793"},
  {"wrong":"(?<w>و?)(?:صب|يصب) جام غضبه على","right":"$<w>أفرغ غضبه في","regex":true,"note":"تعبير تقيل (تريك ويليامز، INCIDENTS #1794)"},
- {"wrong":"(?<w>و?)صبت جام غضبها على","right":"$<w>أفرغت غضبها في","regex":true,"note":"INCIDENTS #1794"}
+ {"wrong":"(?<w>و?)صبت جام غضبها على","right":"$<w>أفرغت غضبها في","regex":true,"note":"INCIDENTS #1794"},
+ {"wrong":"لا صومبرا","right":"لا سومبرا","note":"La Sombra، زي «الملك سومبرا» في القاموس (CMLL، INCIDENTS #1796)"},
+ {"wrong":"كانثيربير(?<e>وس|و)","right":"كانسيربير$<e>","regex":true,"note":"Cancerbero بنطق المكسيك: c = س (CMLL، INCIDENTS #1796)"},
+ {"wrong":"ورئيسية رجل","right":"ورجل","note":"كلمة زيادة مالهاش معنى (مراجعة SmackDown، INCIDENTS #1796)"},
+ {"wrong":"كلا من الإخوة كالافيرا","right":"فريق الإخوة كالافيرا","note":"اسم فريق واحد مش اتنين (CMLL، INCIDENTS #1796)"}
  ]
 }

@@ -27,6 +27,8 @@ test('Feroz is in the glossary and no published CMLL story spells him «فيرو
     .filter((t) => /\bVirus\b/.test(t)).map((t) => (t.match(/^source_id:\s*(\S+)/m) || [])[1])]);
   const bad = fs.readdirSync(dir).filter((f) => /cmll/i.test(f)).filter((f) => {
     const t = fs.readFileSync(path.join(dir, f), 'utf8');
+    // Virus teams with Cancerbero in Los Cancerberos del Infierno: named beside him, he is the real Virus (INCIDENTS #1796).
+    if (/كانسيربيرو وفيروس(?![ء-ي])/.test(t)) return false;
     return /(?<![ء-ي])و?فيروس(?![ء-ي])/.test(t) && !enVirus.has((t.match(/^source_id:\s*(\S+)/m) || [])[1]);
   });
   assert.deepEqual(bad, []);
