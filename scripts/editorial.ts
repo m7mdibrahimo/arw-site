@@ -346,7 +346,9 @@ export function olderContractStories(draft: ArticleDraft, news: NewsFile[], now 
 // «توني خان يكشف ما يمنع ميك فولي من خوض نزال أخير» (15 December) came back from Wrestling Inc 68 hours later with the same
 // quotes of the same interview (INCIDENTS #1778): past the two-day window nothing compared them. An older statement story is
 // compared when both headlines report someone's words and share two of the people; Gemini still decides.
-const STATEMENT_NEWS = /(?:^|\s)و?[يت](?:تحدث|كشف|ؤكد|وضح|علق|رد|قول|صف|شرح|عترف|نفي|تمنى|جيب|ستبعد)(?=\s|$)|^[^:"«]{3,40}:/;
+// Two people take a plural or dual verb («ينفين», «تنفيان», «يكشفون»): without those endings the TVInsider interview of Statlander
+// and Cameron went out a second time 53 hours later (INCIDENTS #1791).
+const STATEMENT_NEWS = /(?:^|\s)و?[يت](?:(?:تحدث|كشف|ؤكد|وضح|علق|رد|قول|صف|شرح|عترف|نفي|تمنى|جيب|ستبعد)(?:ان|ون|ن)?|نفون|تمنون|تمنين|قلن|جبن|رددن)(?=\s|$)|^[^:"«]{3,40}:/;
 export function olderStatementStories(draft: ArticleDraft, news: NewsFile[], now = Date.now(), days = 7): NewsFile[] {
   if (!STATEMENT_NEWS.test(draft.title)) return [];
   const names = [...new Set(draft.tags)].filter(tag => /[\u0600-\u06FF]/.test(tag) && tag.trim().includes(" ")

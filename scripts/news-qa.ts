@@ -736,6 +736,10 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (/\b(?:[Ss]peaking|spoke|interview(?:ed)?)\s+(?:to|with|by)\s+Inside [Tt]he Ropes\b/.test(src) && !/Inside The Ropes/i.test(body)) {
     return body.replace(/(?<![ء-ي])(و?)في مقابلة (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, "$1في مقابلة مع Inside the Ropes");
   }
+  // «In an interview with TVInsider» (INCIDENTS #1791)
+  if (/\b(?:[Ss]peaking|spoke|interview(?:ed)?)\s+(?:to|with|by)\s+TV ?Insider\b/.test(src) && !/TV ?Insider/i.test(body)) {
+    return body.replace(/(?<![ء-ي])(و?)في مقابلة (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, "$1في مقابلة مع موقع TVInsider");
+  }
   const found = new Set([...src.matchAll(/\b(?:interview|[Ss]peaking|spoke|appear(?:ed|ance|ing)|guest|talk(?:ed|ing))\b(?:(?![.!?]\s)[^"“”]){0,60}?\b(?:on|with)\s+((?:[Tt]he )?(?:[A-Z][\w'’&]* ){1,4}(?:Show|Podcast|Radio))\b/g)]
     .map((m) => m[1].replace(/^the /, "The ")));
   if (found.size !== 1) return body;
@@ -4208,6 +4212,11 @@ export function seriesTitleTranslated(text: string, source: string): string[] {
     if (name.split(/\s+/).length < 2) continue;
     if (!story.includes(name.toLowerCase().replace(/[‘’'"“”]/g, ""))) out.push(name);
   }
+  // The name first: «with "The Toni Storm Tapes," a five-part series of YouTube specials» came out «توني ستورم الترام» (INCIDENTS #1791)
+  for (const m of String(source || "").matchAll(/["“]([A-Z][A-Za-z0-9'’&: -]{2,60}?),?["”],?\s+(?:an?|the|its|their)\s+(?:[\w-]+\s+){0,4}?(?:series|docuseries|documentary|docu-series|miniseries)\b/g)) {
+    const name = m[1].trim();
+    if (name.split(/\s+/).length >= 2 && !story.includes(name.toLowerCase().replace(/[‘’'"“”]/g, ""))) out.push(name);
+  }
   return [...new Set(out)];
 }
 
@@ -4351,6 +4360,15 @@ export function fixWrongWorldChampion(text: string, source: string, names: Recor
     out = out.replace(new RegExp(`(بطل\\s+AEW\\s+)العالمي(\\s+${esc(ar)})(?![ء-ي])`, "g"), `$1${BELT_AR[m[2].toLowerCase()]}$2`);
   }
   return out;
+}
+
+// «The former TNT Champion followed up with…» came out «بطل AEW السابق» (Wardlow story, INCIDENTS #1791): a reader takes it for the
+// world title. Only when the source calls someone a former TNT/TBS champion and nobody a former AEW or world champion.
+export function fixFormerTntChampion(text: string, source: string): string {
+  const src = String(source || "");
+  const belts = new Set([...src.matchAll(/\b[Ff]ormer\s+(?:AEW\s+)?(TNT|TBS)\s+[Cc]hampion\b/g)].map((m) => m[1]));
+  if (belts.size !== 1 || /\b[Ff]ormer\s+(?:(?:\w+-time|AEW|Women['’]s|Tag|Team|Trios|International|Continental|National|World)\s+)+[Cc]hampions?\b/.test(src.replace(/\b[Ff]ormer\s+AEW\s+(?:TNT|TBS)\s+[Cc]hampion\b/g, ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفبلك]?)(بطلة?)\s+(?:اتحاد\s+)?AEW\s+(السابقة?)(?![ء-ي])/g, `$1$2 ${[...belts][0]} $3`);
 }
 
 // «…ولسنا نحن». قالت هارلي كاميرون..» — the quote was already given to her, then a second «قالت فلانة» with nothing
