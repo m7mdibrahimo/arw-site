@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    1513051751,
-    1089268507,
     1086260000,
     2065937840,
     4869277318,
@@ -999,16 +997,10 @@
     2650282442,
     3144039957,
     1405840379,
-    2108482141
+    2108482141,
+    5047857648,
+    4306950375
   ],
-  "lastChecked": "2026-12-19T19:29:57.113Z",
-  "waiting": [
-    {
-      "title": "Je'Von Evans Details Friendship With WWE Tag Team Partner Penta",
-      "link": "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner/",
-      "guid": "https://www.wrestlinginc.com/2347437/we-jevon-evans-penta-details-friendship-tag-team-partner/",
-      "pubDate": "Sat, 19 Dec 2026 17:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/jevon-evans-details-friendship-with-wwe-tag-team-partner-penta/l-intro-1797378759.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-19T19:46:55.270Z",
+  "waiting": []
 }
