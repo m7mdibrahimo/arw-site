@@ -1,46 +1,38 @@
 {
- "https://www.wrestlinginc.com/2346786/tony-schiavone-aew-boss-kept-him-dynamite-broadcast-team": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-19T02:56:05.165Z",
-  "tries": 3,
-  "lastTry": "2026-12-19T02:56:05.165Z",
-  "checks": "e4fa8e2b9e"
- },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:52:15.520Z"
+  "at": "2026-12-19T03:02:00.696Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:52:15.436Z"
+  "at": "2026-12-19T03:02:00.613Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-18-2026-two-title-matches-sami-zayn-blake-monroe-more": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-19T02:52:15.305Z"
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2026-12-19T03:02:00.475Z"
  },
  "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:52:15.230Z"
+  "at": "2026-12-19T03:02:00.368Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
-  "at": "2026-12-19T02:52:14.927Z"
+  "at": "2026-12-19T03:02:00.058Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:52:14.877Z"
+  "at": "2026-12-19T03:02:00.007Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-listed-to-return-to-three-hours-on-january-1": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:52:14.742Z",
+  "at": "2026-12-19T03:01:59.875Z",
   "tries": 6,
   "lastTry": "2026-12-18T17:59:24.734Z",
   "checks": "7b06f4b66e"
@@ -48,12 +40,20 @@
  "https://www.fightful.com/wrestling/mjf-theres-still-so-much-more-for-me-to-do-in-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:52:14.559Z"
+  "at": "2026-12-19T03:01:59.696Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-95-98-of-wrestlers-cant-cut-a-promo": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-19T02:52:14.470Z"
+  "at": "2026-12-19T03:01:59.607Z"
+ },
+ "https://www.wrestlinginc.com/2346786/tony-schiavone-aew-boss-kept-him-dynamite-broadcast-team": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-19T02:56:05.165Z",
+  "tries": 3,
+  "lastTry": "2026-12-19T02:56:05.165Z",
+  "checks": "e4fa8e2b9e"
  },
  "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
   "reason": "المراجعة رفضته: صيغة مثنى («كفاي/يداه/تبدآن») ممنوعة — اكتب «يدي» أو «بدأ العرق يتصبب من يدي»، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يناديانني») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
