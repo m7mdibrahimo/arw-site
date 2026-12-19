@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys",
+  "retry": true,
+  "at": "2026-12-19T08:18:31.125Z",
+  "tries": 16,
+  "lastTry": "2026-12-19T08:18:31.125Z",
+  "checks": "73742fccf6"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -59,14 +67,6 @@
   "tries": 19,
   "lastTry": "2026-12-19T04:58:11.171Z",
   "checks": "b6e88ab8db"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys",
-  "retry": true,
-  "at": "2026-12-19T07:36:17.305Z",
-  "tries": 15,
-  "lastTry": "2026-12-19T07:36:17.305Z",
-  "checks": "73742fccf6"
  },
  "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-18-2026-andrade-el-idolo-vs-mistico-vs-volador-jr-gran-alternativa-more": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثالثة: نزال من 3 جولات، المواجهة الرابعة: الجولة الأولى من بطولة Gran Alternativa، الحدث الرئيسي (Main Event): نزال ثلاثي — اكتب الفائز زي المصدر وبالماضي",
