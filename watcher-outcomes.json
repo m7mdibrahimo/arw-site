@@ -7,6 +7,14 @@
   "lastTry": "2026-12-19T03:36:14.611Z",
   "checks": "e4fa8e2b9e"
  },
+ "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys، معلومة في الخبر غير موجودة في المصدر: دفعات مالية / payments",
+  "retry": true,
+  "at": "2026-12-19T03:36:14.282Z",
+  "tries": 13,
+  "lastTry": "2026-12-19T03:36:14.282Z",
+  "checks": "affec1c6bc"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -92,14 +100,6 @@
   "at": "2026-12-19T02:36:14.395Z",
   "tries": 14,
   "lastTry": "2026-12-19T02:36:14.395Z",
-  "checks": "e4fa8e2b9e"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Hardys",
-  "retry": true,
-  "at": "2026-12-19T02:32:31.807Z",
-  "tries": 12,
-  "lastTry": "2026-12-19T02:32:31.807Z",
   "checks": "e4fa8e2b9e"
  },
  "https://www.fightful.com/wrestling/report-ej-nduka-backstage-at-tna-impact-tapings": {
