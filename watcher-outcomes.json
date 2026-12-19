@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aaa-guerra-de-titanes-2026-preview-confirmed-matches-start-time-how-watch": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T13:16:36.092Z"
+ },
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2386,10 +2391,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T07:50:45.208Z"
- },
- "https://www.fightful.com/wrestling/john-cena-and-hiroshi-tanahashi-meet": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T07:50:43.323Z"
  }
 }
