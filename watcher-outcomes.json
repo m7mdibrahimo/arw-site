@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/spoiler-another-championship-change-december-18-tna-impact-tapings": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T15:39:00.622Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2401,10 +2406,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T12:08:00.420Z"
- },
- "https://www.fightful.com/wrestling/shiloh-hill-explains-decision-to-leave-tesla-to-join-wwe": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T10:49:10.898Z"
  }
 }
