@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/eric-bischoff-says-vince-russo-needs-therapy-admitting-he-regrets-wrestling-career": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-19T15:57:19.847Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -50,6 +55,14 @@
   "lastTry": "2026-12-18T17:59:24.734Z",
   "checks": "7b06f4b66e"
  },
+ "https://www.ringsidenews.com/tna-impact-spoiler-results-el-paso-texas-december-18-2026": {
+  "reason": "المراجعة رفضته: الفائز مش مذكور في وصف نزاله (1) — اكتب النزال من المصدر بأسماء الطرفين، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: الحدث الرئيسي (Main Event): نزال على بطولة TNA العالمية — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-19T15:52:17.457Z",
+  "tries": 2,
+  "lastTry": "2026-12-19T15:52:17.457Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/speedball-mike-bailey-says-theres-no-better-way-to-get-ready-for-their-tnt-title-match-at-worlds-end-than-competing-in-the-continental-classic": {
   "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
   "retry": true,
@@ -70,14 +83,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T15:39:00.622Z"
- },
- "https://www.ringsidenews.com/tna-impact-spoiler-results-el-paso-texas-december-18-2026": {
-  "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: الحدث الرئيسي (Main Event): بطولة TNA العالمية — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-19T15:36:05.099Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T15:36:05.099Z",
-  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/krissy-vaine-claims-she-blackballed-wrestling-quitting-wwe": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2407,10 +2412,5 @@
   "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
   "retry": true,
   "at": "2026-12-14T12:19:56.771Z"
- },
- "https://www.ringsidenews.com/wwe-john-cena-classic-2026-preview-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T12:15:38.395Z"
  }
 }
