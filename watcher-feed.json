@@ -1,5 +1,15 @@
 [
   {
+    "id": 345000,
+    "link": "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19/",
+    "date": "2026-12-20T15:15:45",
+    "date_gmt": "2026-12-20T20:15:45",
+    "title": {
+      "rendered": "TNA iMPACT! Spoilers (Taped On 12/19)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/02122859/G7LBws8aUAA4Q2x.jpg"
+  },
+  {
     "id": 344995,
     "link": "https://www.fightful.com/wrestling/bayley-on-roxanne-perez-i-dont-think-she-gets-enough-credit-i-know-she-will-someday/",
     "date": "2026-12-20T14:52:04",
@@ -288,15 +298,5 @@
       "rendered": "Watch: AEW Worlds End Post Show Media Scrum | 12/19/26"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20004240/maxresdefault-119.jpg"
-  },
-  {
-    "id": 344928,
-    "link": "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026/",
-    "date": "2026-12-20T00:40:58",
-    "date_gmt": "2026-12-20T05:40:58",
-    "title": {
-      "rendered": "MJF Becomes Four-Time AEW World Champion At Worlds End 2026"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20004017/HZ9Y314XAAEPGR2.jpg"
   }
 ]
