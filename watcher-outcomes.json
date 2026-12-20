@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2348393/wcw-eric-bischoff-bill-watts-details-working": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T07:53:23.004Z",
+  "tries": 5,
+  "lastTry": "2026-12-20T07:35:01.505Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -108,14 +116,6 @@
   "at": "2026-12-20T07:43:47.812Z",
   "tries": 9,
   "lastTry": "2026-12-20T07:43:47.812Z",
-  "checks": "4279e32787"
- },
- "https://www.wrestlinginc.com/2348393/wcw-eric-bischoff-bill-watts-details-working": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-20T07:35:01.505Z",
-  "tries": 5,
-  "lastTry": "2026-12-20T07:35:01.505Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/tony-khan-addresses-report-about-aew-signing-physical-media-distribution-deal-with-mvd-entertainment-group": {

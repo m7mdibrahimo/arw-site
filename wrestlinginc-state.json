@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    2077793887,
     4276404106,
     4541251473,
     1017205014,
@@ -999,16 +998,9 @@
     1858916479,
     2991393502,
     2580529887,
-    2919102173
+    2919102173,
+    1407453933
   ],
-  "lastChecked": "2026-12-20T07:35:02.661Z",
-  "waiting": [
-    {
-      "title": "Eric Bischoff Details Working With Late Bill Watts In WCW",
-      "link": "https://www.wrestlinginc.com/2348393/wcw-eric-bischoff-bill-watts-details-working/",
-      "guid": "https://www.wrestlinginc.com/2348393/wcw-eric-bischoff-bill-watts-details-working/",
-      "pubDate": "Sun, 20 Dec 2026 04:59:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/eric-bischoff-details-working-with-late-bill-watts-in-wcw/l-intro-1797447656.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-20T07:53:23.006Z",
+  "waiting": []
 }
