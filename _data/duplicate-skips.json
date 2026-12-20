@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2331820/wwe-wrestlepalooza-2026-first-match-ethan-page-chad-gable-intercontinental/": {
-    "matchedFile": "20261201053751-إيثان-بايج-يواجه-تشاد-غيبل-للدفاع-عن-بطولة-القارات-في-عرض-wrestlepalooza.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث الإعلاني والإعلان الرسمي عن مواجهة إيثان بايج وتشاد غيبل على بطولة القارات في عرض Wrestlepalooza والمذكور بالفعل في الخبر رقم 0.",
-    "at": "2026-12-01T03:08:49.702Z"
-  },
   "https://www.fightful.com/wrestling/chad-gable-challenging-ethan-page-for-intercontinental-championship-at-wwe-wrestlepalooza/": {
     "matchedFile": "20261201053751-إيثان-بايج-يواجه-تشاد-غيبل-للدفاع-عن-بطولة-القارات-في-عرض-wrestlepalooza.md",
     "reason": "الخبر الجديد يتناول نفس الحدث (إعلان نزال تشاد غيبل وإيثان بايج في عرض Wrestlepalooza) ولا يقدم تطوراً جديداً أو تفاصيل جوهرية تختلف عن الخبر المنشور مسبقاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يغطي نتيجة نزال في عرض AEW Worlds End، وهو نفس العرض الذي تم تغطية نتائجه بالكامل في الخبر رقم 0.",
     "at": "2026-12-20T04:48:46.588Z"
+  },
+  "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يغطي نتيجة نهائي بطولة Continental Classic في عرض AEW Worlds End، وهو حدث تم تغطيته بالفعل في تقرير نتائج العرض المنشور مسبقاً.",
+    "at": "2026-12-20T04:56:31.956Z"
   }
 }

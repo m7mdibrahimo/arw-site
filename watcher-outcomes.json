@@ -1,96 +1,109 @@
 {
- "https://www.ringsidenews.com/backstage-news-rusevs-surprise-aaa-appearance": {
+ "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-one-results-12-19": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نهائي بطولة تحديد المنافس الأول على بطولة الكروزرويت العالمية، الحدث الرئيسي (Main Event): نزال حراجة على بطولة AAA ميغا — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-20T04:57:39.757Z",
+  "tries": 1,
+  "lastTry": "2026-12-20T04:57:39.757Z",
+  "checks": "4279e32787"
+ },
+ "https://www.fightful.com/wrestling/great-sakuya-captures-ghc-womens-championship": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-20T04:50:51.236Z"
+  "at": "2026-12-20T04:56:31.165Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:26.078Z"
+  "at": "2026-12-20T04:56:14.953Z"
  },
  "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:26.020Z"
+  "at": "2026-12-20T04:56:14.901Z"
  },
  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:25.853Z"
+  "at": "2026-12-20T04:56:14.744Z"
  },
  "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:25.669Z"
+  "at": "2026-12-20T04:56:14.564Z"
  },
  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:25.588Z"
+  "at": "2026-12-20T04:56:14.489Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-vs-hangman-adam-page-set-for-aew-continental-classic-final-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:25.532Z"
+  "at": "2026-12-20T04:56:14.438Z"
  },
  "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:25.205Z"
+  "at": "2026-12-20T04:56:14.132Z"
  },
  "https://www.fightful.com/wrestling/ilja-dragunov-retains-aew-national-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:25.079Z"
+  "at": "2026-12-20T04:56:14.025Z"
  },
  "https://www.fightful.com/wrestling/details-on-wwe-interest-in-dralistico": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:25.024Z"
+  "at": "2026-12-20T04:56:13.974Z"
  },
  "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:24.939Z"
+  "at": "2026-12-20T04:56:13.891Z"
  },
  "https://www.fightful.com/wrestling/queen-aminata-retains-aew-tbs-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:24.854Z"
+  "at": "2026-12-20T04:56:13.809Z"
  },
  "https://www.fightful.com/wrestling/megan-bayne-defeats-thunder-rosa-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:24.800Z"
+  "at": "2026-12-20T04:56:13.756Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-buy-in-live-12-19-26-at-630pm-et-530pm-ct-330pm-pt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:24.745Z"
+  "at": "2026-12-20T04:56:13.705Z"
  },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:24.340Z"
+  "at": "2026-12-20T04:56:13.324Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:24.260Z"
+  "at": "2026-12-20T04:56:13.247Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:24.176Z"
+  "at": "2026-12-20T04:56:13.163Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T04:48:23.857Z",
+  "at": "2026-12-20T04:56:12.863Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
+ },
+ "https://www.ringsidenews.com/backstage-news-rusevs-surprise-aaa-appearance": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T04:50:51.236Z"
  },
  "https://www.fightful.com/wrestling/new-level-young-bucks-confrontation-takes-place-at-aew-worlds-end-match-agreed-upon-for-2027": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
@@ -2430,17 +2443,5 @@
   "at": "2026-12-15T08:14:04.970Z",
   "tries": 4,
   "lastTry": "2026-12-15T06:42:39.229Z"
- },
- "https://www.fightful.com/wrestling/shotaro-ashino-leaving-ajpw": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T08:12:16.383Z",
-  "tries": 5,
-  "lastTry": "2026-12-15T06:54:01.299Z"
- },
- "https://www.ringsidenews.com/onion-ceo-reacts-cw-refuses-air-aews-holiday-bowl-match": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T08:07:48.207Z"
  }
 }
