@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/rock-addresses-claim-his-wwe-survivor-series-appearance-nothing-burger/": {
-    "matchedFile": "20261201064651-ذا-روك-يرد-على-الانتقادات-بوصف-فقرة-wwe-survivor-series-بأنها-بلا-قيمة.md",
-    "reason": "الخبر الجديد يعيد سرد نفس رد ذا روك على صانع المحتوى سانتي زاب ونفس التفاصيل المتعلقة بظهوره في عرض Survivor Series والتي تم نشرها بالفعل في الخبر رقم 0.",
-    "at": "2026-12-01T12:12:53.213Z"
-  },
   "https://www.ringsidenews.com/triple-h-blames-wwe-fans-making-it-difficult-create-babyfaces-heels/": {
     "matchedFile": "20261201150732-تريبل-إتش-يعتقد-أن-الجماهير-تفقد-صبرها-أحيانا-ولكنها-لا-تلام-على-ذلك.md",
     "reason": "الخبر الجديد مأخوذ من نفس المقابلة (Insight with Chris Van Vliet) ويتحدث عن تصريحات تريبل إتش حول تفاعل الجماهير مع الشخصيات الطيبة والشريرة، وهو امتداد لنفس السياق والمقابلة المذكورة في الخبر الأول.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (فوز MJF بلقب AEW العالمي في عرض Worlds End) الذي تم ذكره بالفعل في تقرير نتائج العرض المنشور.",
     "at": "2026-12-20T05:45:42.206Z"
+  },
+  "https://www.wrestlinginc.com/2351545/aew-worlds-end-2026-mjf-kyle-fletcher-ladder-match-world-title-fourth/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يغطي نتيجة الحدث الرئيسي لعرض AEW Worlds End، وهو نفس الحدث الذي تم تغطيته بالفعل في تقرير نتائج العرض المنشور مسبقاً.",
+    "at": "2026-12-20T06:04:57.753Z"
   }
 }
