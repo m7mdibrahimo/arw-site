@@ -1,4 +1,20 @@
 {
+ "https://www.wrestlinginc.com/2349253/wwe-cody-rhodes-paul-heyman-three-keys-wrestling-promos": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما، فعل مثنى («تتمثلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-20T18:27:51.312Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T18:27:51.312Z",
+  "checks": "4279e32787"
+ },
+ "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas": {
+  "reason": "المراجعة رفضته: كلمة مقطوعة بعد «ال» + حرف واحد («أناركي في الأ» بدل «أناركي إن ذا أرينا») — اكتب الكلمة كاملة",
+  "retry": true,
+  "at": "2026-12-20T18:27:40.171Z",
+  "tries": 5,
+  "lastTry": "2026-12-20T18:27:40.171Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -126,14 +142,6 @@
   "lastTry": "2026-12-20T16:31:54.882Z",
   "checks": "4279e32787"
  },
- "https://www.wrestlinginc.com/2349253/wwe-cody-rhodes-paul-heyman-three-keys-wrestling-promos": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما، فعل مثنى («تتمثلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T18:07:01.876Z",
-  "tries": 1,
-  "lastTry": "2026-12-20T18:07:01.876Z",
-  "checks": "4279e32787"
- },
  "https://www.ringsidenews.com/aew-collision-viewership-sees-massive-increase-december-16-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -148,14 +156,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T17:05:07.083Z"
- },
- "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T16:55:42.452Z",
-  "tries": 4,
-  "lastTry": "2026-12-20T16:55:42.452Z",
-  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/angelina-love-addresses-potential-tna-return-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
