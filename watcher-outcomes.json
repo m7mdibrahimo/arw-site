@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/paul-london-says-theres-special-vip-room-hell-triple-h-nick-khan-mark-shapiro": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T22:09:08.150Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T21:30:23.414Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -105,14 +113,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T21:31:29.769Z"
- },
- "https://www.ringsidenews.com/paul-london-says-theres-special-vip-room-hell-triple-h-nick-khan-mark-shapiro": {
-  "reason": "المراجعة رفضته: العنوان فيه «تريبل إتش» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، العنوان فيه «نيك خان» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، العنوان فيه «مارك شابيرو» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-20T21:30:23.414Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T21:30:23.414Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/update-on-jerry-lawler-street-sign-in-memphis": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
