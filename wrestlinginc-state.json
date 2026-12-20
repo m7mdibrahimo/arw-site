@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    1285200025,
     1117997086,
     4510875625,
     3492268500,
@@ -999,8 +998,17 @@
     4698490781,
     1059003424,
     3617807797,
-    1697465848
+    1697465848,
+    4360297478
   ],
-  "lastChecked": "2026-12-20T19:22:56.492Z",
-  "waiting": []
+  "lastChecked": "2026-12-20T19:39:01.960Z",
+  "waiting": [
+    {
+      "title": "AEW's Tony Schiavone Provides Update On Mike Tenay",
+      "link": "https://www.wrestlinginc.com/2349479/aew-tony-schiavone-provides-update-mike-tenay/",
+      "guid": "https://www.wrestlinginc.com/2349479/aew-tony-schiavone-provides-update-mike-tenay/",
+      "pubDate": "Sun, 20 Dec 2026 19:30:00 +0000",
+      "thumbnail": "https://www.wrestlinginc.com/img/gallery/aews-tony-schiavone-provides-update-on-mike-tenay/l-intro-1797528080.jpg"
+    }
+  ]
 }
