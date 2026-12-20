@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1797741288659,
+    "lastAttempt": 1797742129802,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7492,12 +7492,29 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "افضل لحظات عرض كوليجن لعام 2026 مترجم",
-    "lastAttempt": 1797741373833,
+    "lastAttempt": 1797742132489,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
       "instagram_story"
+    ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261220063514-aew-worlds-end-buy-in-2026": {
+    "publishedAt": 1797742156904,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض وورلدز اند العرض التمهيدي 19.12.2026 مترجم",
+    "lastAttempt": 1797742171801,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
     ],
     "reviewPlatforms": [],
     "needsReview": false
