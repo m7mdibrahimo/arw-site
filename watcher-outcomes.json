@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2349479/aew-tony-schiavone-provides-update-mike-tenay": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T19:58:42.641Z",
+  "tries": 1,
+  "lastTry": "2026-12-20T19:39:01.957Z",
+  "checks": "4279e32787"
+ },
  "https://www.ringsidenews.com/vince-mcmahon-promised-bail-dx-out-jail-during-wcw-invasion": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -125,14 +133,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T19:40:48.456Z"
- },
- "https://www.wrestlinginc.com/2349479/aew-tony-schiavone-provides-update-mike-tenay": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Khan",
-  "retry": true,
-  "at": "2026-12-20T19:39:01.957Z",
-  "tries": 1,
-  "lastTry": "2026-12-20T19:39:01.957Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/jevon-evans-jokes-he-probably-wont-retire-from-wrestling-until-hes-90": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
