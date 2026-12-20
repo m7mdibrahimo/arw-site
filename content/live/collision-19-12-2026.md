@@ -5,7 +5,7 @@ program_en: "AEW Collision Best of"
 en_date: "19/12/2026"
 federation: "AEW"
 event_date: 2026-12-19
-start: "2026-12-19T22:00:00.000Z"
-end: "2026-12-20T00:30:00.000Z"
+start: "2026-12-20T01:00:00.000Z"
+end: "2026-12-20T03:30:00.000Z"
 image: "/content/images/live-collision-19-12-2026.jpg"
 ---
