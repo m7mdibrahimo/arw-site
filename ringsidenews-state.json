@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802275635,
-    802275645,
     802275651,
     802275659,
     802275666,
@@ -999,9 +997,11 @@
     802286047,
     802286044,
     802286085,
-    802286084
+    802286084,
+    802286077,
+    802286099
   ],
-  "lastChecked": "2026-12-20T19:44:42.969Z",
+  "lastChecked": "2026-12-20T19:57:00.482Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1013,19 +1013,6 @@
       "categories": [
         "AEW News",
         "MJF"
-      ]
-    },
-    {
-      "title": "Damian Priest and Lola Vice Spotted Together at New York Giants Game",
-      "link": "https://www.ringsidenews.com/damian-priest-lola-vice-spotted-together-new-york-giants-game/",
-      "guid": "https://www.ringsidenews.com/?p=2286077",
-      "pubDate": "Sun, 20 Dec 2026 19:08:28 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/damian-priest-and-lola-vice-spotted-together-at-new-york-giants-game-46.jpg?x78111",
-      "categories": [
-        "WWE News",
-        "WWE Photos",
-        "Damian Priest",
-        "Lola Vice"
       ]
     },
     {
