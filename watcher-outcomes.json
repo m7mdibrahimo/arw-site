@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/two-talents-appear-done-tna-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T00:18:24.346Z"
+ },
  "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2434,10 +2439,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-14T21:32:30.426Z"
- },
- "https://www.ringsidenews.com/matt-riddle-reveals-why-he-backed-away-onlyfans": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-14T21:30:40.765Z"
  }
 }
