@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    2334651392,
     1285200025,
     1117997086,
     4510875625,
@@ -999,16 +998,9 @@
     4990815333,
     4698490781,
     1059003424,
-    3617807797
+    3617807797,
+    1697465848
   ],
-  "lastChecked": "2026-12-20T18:45:29.533Z",
-  "waiting": [
-    {
-      "title": "WWE's Cody Rhodes & Paul Heyman Explain Three Keys To Wrestling Promos",
-      "link": "https://www.wrestlinginc.com/2349253/wwe-cody-rhodes-paul-heyman-three-keys-wrestling-promos/",
-      "guid": "https://www.wrestlinginc.com/2349253/wwe-cody-rhodes-paul-heyman-three-keys-wrestling-promos/",
-      "pubDate": "Sun, 20 Dec 2026 18:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwes-cody-rhodes-paul-heyman-explain-three-keys-to-wrestling-promos/l-intro-1797522786.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-20T19:05:47.616Z",
+  "waiting": []
 }
