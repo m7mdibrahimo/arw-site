@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2331753/oba-femi-wwe-raw-baggage-claim-orlando/": {
-    "matchedFile": "20261130210533-الكشف-عن-وضع-أوبا-فيمي-في-عرض-wwe-raw-الليلة.md",
-    "reason": "الخبر الجديد يعيد تكرار نفس التفاصيل المنشورة في الخبر [0] بشأن غياب أوبا فيمي عن عرض RAW الليلة، ومشاهدته في مطار أورلاندو، وإلغاء جلسة لقاء الجماهير، وارتباط ذلك بحدث برونسون ريد دون وجود تطورات جديدة حقيقية.",
-    "at": "2026-11-30T23:39:05.541Z"
-  },
   "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed/": {
     "matchedFile": "20261201001049-برون-بريكر-يصف-برونسون-ريد-بأنه-كان-من-عائلته-في-وداع-مؤثر-بعد-وفاته.md",
     "reason": "الخبر الجديد يتناول نفس تصريح الرثاء الذي نشره برون بريكر والذي تم تغطيته بالفعل في الخبر المنشور رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يغطي نتيجة نزال على لقب AEW Women's World Tag Team Titles في عرض Worlds End، وهو نفس الحدث والعرض الذي تم تغطية نتائجه بشكل مسبق في الخبر المنشور رقم [0].",
     "at": "2026-12-20T02:47:32.625Z"
+  },
+  "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يتناول نتيجة نزال ضمن عرض AEW Worlds End، وهو حدث تم تغطيته بالفعل في الخبر رقم 0 الذي استعرض نتائج العرض بالكامل.",
+    "at": "2026-12-20T02:57:57.263Z"
   }
 }
