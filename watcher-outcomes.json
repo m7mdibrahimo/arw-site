@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/matt-jeff-hardy-re-sign-tna-wrestling-through-2027": {
+  "reason": "المراجعة رفضته: فعل مثنى («يجددان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-20T03:22:02.859Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T03:22:02.859Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/rey-mysterio-to-face-dorian-roldan-in-cage-match-for-control-of-aaa-on-1-16": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -101,14 +109,6 @@
   "at": "2026-12-20T03:05:02.545Z",
   "tries": 2,
   "lastTry": "2026-12-20T03:05:02.545Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/matt-jeff-hardy-re-sign-tna-wrestling-through-2027": {
-  "reason": "المراجعة رفضته: فعل مثنى («يجددان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T03:02:21.661Z",
-  "tries": 1,
-  "lastTry": "2026-12-20T03:02:21.661Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/jack-cartwheel-earns-aaa-cruiserweight-title-shot": {
