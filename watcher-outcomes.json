@@ -2,105 +2,113 @@
  "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:10:00.533Z"
+  "at": "2026-12-20T06:13:42.702Z"
+ },
+ "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-one-results-12-19": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نهائي بطولة تحديد المنافس الأول على بطولة الكروزرويت العالمية، المواجهة الثانية (الحدث الرئيسي): نزال على لقب AAA ميغا (نزال حطابين) — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-20T06:13:42.613Z",
+  "tries": 5,
+  "lastTry": "2026-12-20T06:13:42.613Z",
+  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:10:00.308Z"
+  "at": "2026-12-20T06:13:26.843Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:10:00.169Z"
+  "at": "2026-12-20T06:13:26.740Z"
  },
  "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:10:00.089Z"
+  "at": "2026-12-20T06:13:26.686Z"
  },
  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:59.872Z"
+  "at": "2026-12-20T06:13:26.524Z"
  },
  "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:59.701Z"
+  "at": "2026-12-20T06:13:26.399Z"
  },
  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:59.595Z"
+  "at": "2026-12-20T06:13:26.322Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-vs-hangman-adam-page-set-for-aew-continental-classic-final-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:59.523Z"
+  "at": "2026-12-20T06:13:26.269Z"
  },
  "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:59.100Z"
+  "at": "2026-12-20T06:13:25.954Z"
  },
  "https://www.fightful.com/wrestling/ilja-dragunov-retains-aew-national-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:58.952Z"
+  "at": "2026-12-20T06:13:25.843Z"
  },
  "https://www.fightful.com/wrestling/details-on-wwe-interest-in-dralistico": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:58.881Z"
+  "at": "2026-12-20T06:13:25.790Z"
  },
  "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:58.767Z"
+  "at": "2026-12-20T06:13:25.704Z"
  },
  "https://www.fightful.com/wrestling/queen-aminata-retains-aew-tbs-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:58.652Z"
+  "at": "2026-12-20T06:13:25.616Z"
  },
  "https://www.fightful.com/wrestling/megan-bayne-defeats-thunder-rosa-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:58.475Z"
+  "at": "2026-12-20T06:13:25.562Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-buy-in-live-12-19-26-at-630pm-et-530pm-ct-330pm-pt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:58.402Z"
+  "at": "2026-12-20T06:13:25.507Z"
  },
  "https://www.fightful.com/wrestling/mistico-cancels-9-19-apearance-in-mexico-to-honor-us-date-mexico-event-canceled": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
-  "at": "2026-12-20T06:09:58.282Z",
-  "tries": 7,
-  "lastTry": "2026-12-20T06:09:58.282Z",
+  "at": "2026-12-20T06:13:25.414Z",
+  "tries": 8,
+  "lastTry": "2026-12-20T06:13:25.414Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:36.398Z"
+  "at": "2026-12-20T06:13:16.496Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:36.294Z"
+  "at": "2026-12-20T06:13:16.417Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:36.178Z"
+  "at": "2026-12-20T06:13:16.331Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T06:09:35.775Z",
+  "at": "2026-12-20T06:13:16.018Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -119,14 +127,6 @@
   "at": "2026-12-20T05:57:07.772Z",
   "tries": 2,
   "lastTry": "2026-12-20T05:57:07.772Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-one-results-12-19": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال رباعي لتحديد المنافس الأول على بطولة AAA للكروزرويت العالمية، الحدث الرئيسي (Main Event): نزال حطابين على بطولة AAA ميغا — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-20T05:51:33.886Z",
-  "tries": 4,
-  "lastTry": "2026-12-20T05:51:33.886Z",
   "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/matt-jeff-hardy-re-sign-tna-wrestling-through-2027": {
