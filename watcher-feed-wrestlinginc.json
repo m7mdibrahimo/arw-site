@@ -1,5 +1,25 @@
 [
   {
+    "id": 3617807797,
+    "link": "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas/",
+    "date": "Sun, 20 Dec 2026 15:30:00 +0000",
+    "date_gmt": "2026-12-20T15:30:00.000Z",
+    "title": {
+      "rendered": "WWE HOFer JBL Explains Why He Loved Wrestling During Holidays"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-hofer-jbl-explains-why-he-loved-wrestling-during-holidays/l-intro-1797451373.jpg"
+  },
+  {
+    "id": 4061104819,
+    "link": "https://www.wrestlinginc.com/2351634/aew-swerve-strickland-injured-worlds-end-2026/",
+    "date": "Sun, 20 Dec 2026 15:21:00 +0000",
+    "date_gmt": "2026-12-20T15:21:00.000Z",
+    "title": {
+      "rendered": "AEW's Swerve Strickland Reportedly Injured At Worlds End 2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-swerve-strickland-reportedly-injured-at-worlds-end-2026/l-intro-1797780005.jpg"
+  },
+  {
     "id": 1943394232,
     "link": "https://www.wrestlinginc.com/2348763/zilla-fatu-wwe-cody-rhodes-john-cena-classic-raw/",
     "date": "Sun, 20 Dec 2026 14:00:00 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Former Broadcaster Kayla Braxton Details Struggles During WWE Tenure"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/former-broadcaster-kayla-braxton-details-struggles-during-wwe-tenure/l-intro-1797437922.jpg"
-  },
-  {
-    "id": 4306950375,
-    "link": "https://www.wrestlinginc.com/2347563/wwe-nxt-chelsea-green-getting-fired-changed-outlook/",
-    "date": "Sat, 19 Dec 2026 19:30:00 +0000",
-    "date_gmt": "2026-12-19T19:30:00.000Z",
-    "title": {
-      "rendered": "Chelsea Green Explains How Getting Fired From WWE NXT Changed Her Outlook"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/chelsea-green-explains-how-getting-fired-from-wwe-nxt-changed-her-outlook/l-intro-1797402973.jpg"
-  },
-  {
-    "id": 2108482141,
-    "link": "https://www.wrestlinginc.com/2351418/tna-wrestling-world-championship-changes-hands-leon-slater-jeff-hardy/",
-    "date": "Sat, 19 Dec 2026 19:18:14 +0000",
-    "date_gmt": "2026-12-19T19:18:14.000Z",
-    "title": {
-      "rendered": "Spoiler: Major TNA Wrestling Championship Changes Hands At El Paso Taping"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/spoiler-major-tna-wrestling-championship-changes-hands-at-el-paso-taping/l-intro-1797707665.jpg"
   }
 ]

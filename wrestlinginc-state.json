@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    1017205014,
     3427004957,
     2821279573,
     3127149414,
@@ -999,8 +998,17 @@
     2919102173,
     1407453933,
     5049801646,
-    1943394232
+    1943394232,
+    4061104819
   ],
-  "lastChecked": "2026-12-20T15:24:56.032Z",
-  "waiting": []
+  "lastChecked": "2026-12-20T15:35:58.014Z",
+  "waiting": [
+    {
+      "title": "WWE HOFer JBL Explains Why He Loved Wrestling During Holidays",
+      "link": "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas/",
+      "guid": "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas/",
+      "pubDate": "Sun, 20 Dec 2026 15:30:00 +0000",
+      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-hofer-jbl-explains-why-he-loved-wrestling-during-holidays/l-intro-1797451373.jpg"
+    }
+  ]
 }
