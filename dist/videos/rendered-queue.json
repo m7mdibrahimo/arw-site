@@ -27600,6 +27600,18 @@
     "renderedAt": 1797724501620
   },
   {
+    "videoUrl": "/videos/reel-20261220054542-aew-best-of-collision-2026.mp4",
+    "filename": "reel-20261220054542-aew-best-of-collision-2026.mp4",
+    "title": "افضل لحظات عرض كوليجن لعام 2026 مترجم",
+    "secondaryTitle": "AEW Best Of Collision (2026)",
+    "description": "افضل لحظات عرض كوليجن لعام 2026 مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261220054542-aew-best-of-collision-2026",
+    "kind": "show",
+    "slug": "20261220054542-aew-best-of-collision-2026",
+    "image": "/content/images/63scsvf4dabavfze.jpg",
+    "renderedAt": 1797739808421
+  },
+  {
     "videoUrl": "/videos/reel-20261210121545-cmll-domingo-familiar-06-12-20.mp4",
     "filename": "reel-20261210121545-cmll-domingo-familiar-06-12-20.mp4",
     "title": "عرض سي ام ال ال دومينغو فاميليار 06.12.2026 مترجم",
@@ -27609,7 +27621,7 @@
     "kind": "show",
     "slug": "20261210121545-cmll-domingo-familiar-06-12-20",
     "image": "/content/images/gtp501g1biypwp0r.jpg",
-    "renderedAt": 1797738632360
+    "renderedAt": 1797739903288
   },
   {
     "videoUrl": "/videos/reel-20261210121912-cmll-martes-populares-08-12-20.mp4",
@@ -27621,7 +27633,7 @@
     "kind": "show",
     "slug": "20261210121912-cmll-martes-populares-08-12-20",
     "image": "/content/images/8ucnogmsnknueg1b.jpg",
-    "renderedAt": 1797738753480
+    "renderedAt": 1797739997975
   },
   {
     "videoUrl": "/videos/reel-20261210122324-njpw-world-tag-league-night-13.mp4",
@@ -27633,7 +27645,7 @@
     "kind": "show",
     "slug": "20261210122324-njpw-world-tag-league-night-13",
     "image": "/content/images/1hkqhyohokxlcy3v.jpg",
-    "renderedAt": 1797738874039
+    "renderedAt": 1797740090861
   },
   {
     "videoUrl": "/videos/reel-20261210151418-aew-dynamite-winter-is-coming-.mp4",
@@ -27645,7 +27657,7 @@
     "kind": "show",
     "slug": "20261210151418-aew-dynamite-winter-is-coming-",
     "image": "/content/images/vzype8giqxyfxisn.jpg",
-    "renderedAt": 1797738997233
+    "renderedAt": 1797740184326
   },
   {
     "videoUrl": "/videos/reel-20261210174949-wwe-main-event-09-12-2026.mp4",
@@ -27657,7 +27669,7 @@
     "kind": "show",
     "slug": "20261210174949-wwe-main-event-09-12-2026",
     "image": "/content/images/bu3i6v64skt3oyqa.jpg",
-    "renderedAt": 1797739119838
+    "renderedAt": 1797740277057
   },
   {
     "videoUrl": "/videos/reel-20261213134421-mlw-fusion-12-12-2026.mp4",
@@ -27669,7 +27681,7 @@
     "kind": "show",
     "slug": "20261213134421-mlw-fusion-12-12-2026",
     "image": "/content/images/aoubckfkittif2nt.jpg",
-    "renderedAt": 1797739242713
+    "renderedAt": 1797740367181
   },
   {
     "videoUrl": "/videos/reel-20261213231043-nwa-powerrr-12-12-2026.mp4",
@@ -27681,7 +27693,7 @@
     "kind": "show",
     "slug": "20261213231043-nwa-powerrr-12-12-2026",
     "image": "/content/images/f3na4cjk8d0wdyfb.jpg",
-    "renderedAt": 1797739368738
+    "renderedAt": 1797740460909
   },
   {
     "videoUrl": "/videos/reel-20261213231311-wwe-smackdown-16-07-2021.mp4",
@@ -27693,6 +27705,6 @@
     "kind": "show",
     "slug": "20261213231311-wwe-smackdown-16-07-2021",
     "image": "/content/images/y4pnhhs94a92a4c0.jpg",
-    "renderedAt": 1797739490603
+    "renderedAt": 1797740551146
   }
 ]
