@@ -1,5 +1,15 @@
 [
   {
+    "id": 345002,
+    "link": "https://www.fightful.com/wrestling/aew-dynamite-collision-averages-603000-viewers-for-nearly-four-hour-broadcast/",
+    "date": "2026-12-20T15:34:03",
+    "date_gmt": "2026-12-20T20:34:03",
+    "title": {
+      "rendered": "AEW Dynamite/Collision Averages 603,000 Viewers For Nearly Four Hour Broadcast"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20153406/maxresdefault-120.jpg"
+  },
+  {
     "id": 345000,
     "link": "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19/",
     "date": "2026-12-20T15:15:45",
@@ -288,15 +298,5 @@
       "rendered": "TNA iMPACT! Spoilers (Taped On 12/18)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/02122859/G7LBws8aUAA4Q2x.jpg"
-  },
-  {
-    "id": 344931,
-    "link": "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26/",
-    "date": "2026-12-20T00:42:37",
-    "date_gmt": "2026-12-20T05:42:37",
-    "title": {
-      "rendered": "Watch: AEW Worlds End Post Show Media Scrum | 12/19/26"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20004240/maxresdefault-119.jpg"
   }
 ]
