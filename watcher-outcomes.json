@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mickie-james-threatened-pull-out-wwe-royal-rumble-tna-championship-dispute": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T23:04:58.480Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2445,12 +2450,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T20:10:49.111Z"
- },
- "https://www.ringsidenews.com/tony-khan-admits-wwe-nxt-playing-backstage-during-aews-wednesday-night-wars": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-15T20:10:48.621Z",
-  "tries": 3,
-  "lastTry": "2026-12-15T20:10:48.621Z"
  }
 }
