@@ -1,5 +1,15 @@
 [
   {
+    "id": 345005,
+    "link": "https://www.fightful.com/wrestling/update-on-jerry-lawler-street-sign-in-memphis/",
+    "date": "2026-12-20T16:15:19",
+    "date_gmt": "2026-12-20T21:15:19",
+    "title": {
+      "rendered": "Update On Jerry Lawler Street Sign In Memphis"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/06/08012137/jerry_lawler_1.jpg"
+  },
+  {
     "id": 345002,
     "link": "https://www.fightful.com/wrestling/aew-dynamite-collision-averages-603000-viewers-for-nearly-four-hour-broadcast/",
     "date": "2026-12-20T15:34:03",
@@ -288,15 +298,5 @@
       "rendered": "Mercedes Moné: I Would Love To Maybe Pop Up At TJPW &amp; Sendai Girls&#8217;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/30162905/HQ_zroeaUAENjz1.jpg"
-  },
-  {
-    "id": 344934,
-    "link": "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18/",
-    "date": "2026-12-20T01:26:33",
-    "date_gmt": "2026-12-20T06:26:33",
-    "title": {
-      "rendered": "TNA iMPACT! Spoilers (Taped On 12/18)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/02122859/G7LBws8aUAA4Q2x.jpg"
   }
 ]
