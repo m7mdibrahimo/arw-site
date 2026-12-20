@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/spoiler-three-matches-tna-genesis-2027-revealed": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-20T15:32:59.195Z",
+  "tries": 1,
+  "lastTry": "2026-12-20T15:32:59.195Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2430,10 +2438,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T11:38:24.605Z"
- },
- "https://www.fightful.com/mma/cain-velasquez-to-face-ciryl-gane-at-real-american-freestyle": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T11:32:08.481Z"
  }
 }
