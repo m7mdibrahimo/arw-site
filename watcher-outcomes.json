@@ -1,4 +1,87 @@
 {
+ "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:45.022Z"
+ },
+ "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:44.790Z"
+ },
+ "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:44.519Z"
+ },
+ "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:44.409Z"
+ },
+ "https://www.fightful.com/wrestling/jon-moxley-vs-hangman-adam-page-set-for-aew-continental-classic-final-at-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:44.333Z"
+ },
+ "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:43.879Z"
+ },
+ "https://www.fightful.com/wrestling/ilja-dragunov-retains-aew-national-title-at-aew-worlds-end-buy-in": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:43.722Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-wwe-interest-in-dralistico": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:43.645Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:43.523Z"
+ },
+ "https://www.fightful.com/wrestling/queen-aminata-retains-aew-tbs-title-at-aew-worlds-end-buy-in": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:43.402Z"
+ },
+ "https://www.fightful.com/wrestling/megan-bayne-defeats-thunder-rosa-at-aew-worlds-end-buy-in": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:43.326Z"
+ },
+ "https://www.fightful.com/wrestling/watch-aew-worlds-end-buy-in-live-12-19-26-at-630pm-et-530pm-ct-330pm-pt": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:43.250Z"
+ },
+ "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:42.694Z"
+ },
+ "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:42.582Z"
+ },
+ "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:42.458Z"
+ },
+ "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-20T04:07:42.021Z",
+  "tries": 1,
+  "lastTry": "2026-12-19T14:20:56.602Z",
+  "checks": "4279e32787"
+ },
  "https://www.ringsidenews.com/rusev-attacks-el-grande-americano-aaa-guerra-de-titanes": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -21,89 +104,6 @@
   "at": "2026-12-20T04:02:09.770Z",
   "tries": 10,
   "lastTry": "2026-12-20T04:02:09.770Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:41.235Z"
- },
- "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:41.066Z"
- },
- "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:40.864Z"
- },
- "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:40.767Z"
- },
- "https://www.fightful.com/wrestling/jon-moxley-vs-hangman-adam-page-set-for-aew-continental-classic-final-at-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:40.703Z"
- },
- "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:40.363Z"
- },
- "https://www.fightful.com/wrestling/ilja-dragunov-retains-aew-national-title-at-aew-worlds-end-buy-in": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:40.248Z"
- },
- "https://www.fightful.com/wrestling/details-on-wwe-interest-in-dralistico": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:40.189Z"
- },
- "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:40.100Z"
- },
- "https://www.fightful.com/wrestling/queen-aminata-retains-aew-tbs-title-at-aew-worlds-end-buy-in": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:40.011Z"
- },
- "https://www.fightful.com/wrestling/megan-bayne-defeats-thunder-rosa-at-aew-worlds-end-buy-in": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:39.954Z"
- },
- "https://www.fightful.com/wrestling/watch-aew-worlds-end-buy-in-live-12-19-26-at-630pm-et-530pm-ct-330pm-pt": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:39.897Z"
- },
- "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:39.489Z"
- },
- "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:39.404Z"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:39.314Z"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T04:01:38.993Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/demonio-infernal-and-texano-jr-to-challenge-for-lucha-libre-aaa-tag-titles-on-1-2": {
