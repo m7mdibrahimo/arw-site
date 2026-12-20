@@ -1,19 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2330963/wwe-survivor-series-wargames-2026-alexa-bliss-shares-update-injury/": {
-    "matchedFile": "20261130064415-أليكسا-بليس-تقدم-تحديثا-بشأن-حالتها-بعد-إصابتها-في-عرض-survivor-series-wargames.md",
-    "reason": "الخبر الجديد يغطي نفس الحدث والتحديث الطبي لأليكسا بليس بعد إصابتها في Survivor Series WarGames والذي سبق نشره في الخبر رقم 0.",
-    "at": "2026-11-30T16:36:25.286Z"
-  },
-  "https://www.wrestlinginc.com/2331118/wwe-survivor-series-wargames-2026-rock-dwayne-johnson-latest-update-presence-segment/": {
-    "matchedFile": "20261129154559-جماهير-المصارعة-يشككون-في-تلميحات-ذا-روك-باعتزاله-خلال-عرض-wwe-survivor-series.md",
-    "reason": "الخبر الجديد يعيد تدوير نفس تفاصيل وتصريحات ديف ميلتزر وبرايان ألفاريز حول حقيقة اعتزال ذا روك وتلميحاته في عرض Survivor Series وعلاقتها بعرض WrestleMania والتي تم تناولها بالفعل في الخبر رقم 3.",
-    "at": "2026-11-30T17:52:08.148Z"
-  },
-  "https://www.wrestlinginc.com/2331123/wwe-bronson-reed-becky-lynch-finn-balor-honor-late-star/": {
-    "matchedFile": "20261130002911-بيكي-لينش-تتذكر-برونسون-ريد.md",
-    "reason": "الخبر الجديد يعيد سرد نفس ردود الفعل ونعي بيكي لينش لبرونسون ريد الذي تم تغطيته بالفعل في الخبر المنشور.",
-    "at": "2026-11-30T17:52:09.384Z"
-  },
   "https://www.fightful.com/wrestling/judge-approves-wwes-147-million-deal-to-end-merger-lawsuit/": {
     "matchedFile": "20261130204430-قاض-يوافق-على-تسوية-بقيمة-147-5-مليون-دولار-في-دعوى-قضائية-بشأن-اندماج-wwe-وufc.md",
     "reason": "الخبر الجديد يغطي نفس الحدث القانوني (الموافقة القضائية على تسوية الـ 147.5 مليون دولار) الذي تم تغطيته بالفعل في الخبر المنشور، ولا يقدم أي تطور جديد أو معلومة إضافية جوهرية.",
@@ -2498,5 +2483,20 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
     "at": "2026-12-19T23:53:55.306Z"
+  },
+  "https://www.fightful.com/wrestling/megan-bayne-defeats-thunder-rosa-at-aew-worlds-end-buy-in/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يغطي نتيجة نزال بين ميغان باين وثندر روزا في عرض AEW Worlds End Buy In، وهو مذكور بالفعل ضمن نتائج عرض AEW Worlds End في الخبر المنشور.",
+    "at": "2026-12-20T00:07:23.493Z"
+  },
+  "https://www.fightful.com/wrestling/queen-aminata-retains-aew-tbs-title-at-aew-worlds-end-buy-in/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يغطي نتائج نزال أقيم في عرض AEW Worlds End Buy In، وهو مذكور ضمن تغطية نتائج نفس الععرض في الخبر المنشور.",
+    "at": "2026-12-20T00:07:24.412Z"
+  },
+  "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution/": {
+    "matchedFile": "20261220025454-ام-جيه-اف-يرفض-فرصة-سينمائية-ضخمة-للتركيز-على-عرض-aew-revolution.md",
+    "reason": "الخبر الجديد يكرر نفس تفاصيل الخبر المنشور تماماً حول رفض MJF لفرصة سينمائية من أجل التركيز على عرض AEW Revolution، وهو مأخوذ من تقرير Fightful Select الذي ترجم عنه الخبر القديم بالحرف.",
+    "at": "2026-12-20T00:07:25.339Z"
   }
 }
