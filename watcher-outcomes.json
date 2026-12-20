@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-collision-viewership-sees-massive-increase-december-16-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T17:51:56.180Z"
+ },
  "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2431,10 +2436,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T14:49:15.733Z"
- },
- "https://www.ringsidenews.com/wwes-946-faction-failing-boost-ratings-ticket-sales-despite-youtube-success": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T14:44:27.657Z"
  }
 }
