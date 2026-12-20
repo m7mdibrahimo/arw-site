@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2331773/roman-reigns-bloodline-tribute-bronson-reed-wwe-survivor-series/": {
-    "matchedFile": "20261201000344-رومان-رينز-يكرم-برونسون-ريد-بفيديو-خاص-من-عرض-wwe-survivor-series.md",
-    "reason": "الخبر الجديد ينقل نفس واقعة نشر رومان رينز لمقطع فيديو يكرم فيه برونسون ريد (جيرمين هالي) بعد عرض Survivor Series بنفس التصريحات والتفاصيل المذكورة في الخبر المنشور.",
-    "at": "2026-12-01T00:40:08.810Z"
-  },
   "https://www.wrestlinginc.com/2331789/wwe-bron-breakker-emotional-tribute-vision-stablemate-bronson-reed/": {
     "matchedFile": "20261201001049-برون-بريكر-يصف-برونسون-ريد-بأنه-كان-من-عائلته-في-وداع-مؤثر-بعد-وفاته.md",
     "reason": "الخبر الجديد يعيد سرد نفس تصريح ومنشور إنستغرام لبرون بريكر وداعا لبرونسون ريد والذي تم تغطيته بالفعل في الخبر المنشور رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يغطي نتيجة نزال على لقب الزوجي بين The Young Bucks وMotor City Machine Guns في عرض AEW Worlds End، وهذه النتيجة متضمنة بالفعل في تقرير النتائج الشامل للعرض المنشور برقم 0.",
     "at": "2026-12-20T03:17:16.006Z"
+  },
+  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يتناول نتيجة نزال ضمن عرض AEW Worlds End، وهو نفس العرض الذي تم تغطية نتائجه في الخبر المنشور رقم 0.",
+    "at": "2026-12-20T03:28:40.497Z"
   }
 }
