@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/jonathan-coachman-says-tony-khan-ignoring-casual-fans-six-hour-aew-shows": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T15:44:06.545Z"
+ },
+ "https://www.ringsidenews.com/spoiler-three-matches-tna-genesis-2027-revealed": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-20T15:41:42.280Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T15:41:42.280Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -111,14 +124,6 @@
   "at": "2026-12-20T15:35:58.008Z",
   "tries": 1,
   "lastTry": "2026-12-20T15:35:58.008Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/spoiler-three-matches-tna-genesis-2027-revealed": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-20T15:32:59.195Z",
-  "tries": 1,
-  "lastTry": "2026-12-20T15:32:59.195Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-recalls-late-nights-talking-with-mark-davis-about-their-potential-futures-in-pro-wrestling": {
@@ -2434,12 +2439,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T11:52:09.353Z"
- },
- "https://www.fightful.com/wrestling/new-docuseries-ringleader-vince-mcmahon-and-the-dark-world-of-wrestling-to-premiere-in-january-janel-grant-interviewed": {
-  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-15T11:48:29.773Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T11:48:29.773Z"
  }
 }
