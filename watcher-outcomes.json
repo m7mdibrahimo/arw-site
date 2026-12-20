@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2349253/wwe-cody-rhodes-paul-heyman-three-keys-wrestling-promos": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما، فعل مثنى («تتمثلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-20T18:07:01.876Z",
+  "tries": 1,
+  "lastTry": "2026-12-20T18:07:01.876Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2432,12 +2440,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T14:57:34.518Z"
- },
- "https://www.fightful.com/wrestling/gcw-announces-joey-janelas-spring-break-11-is-sold-out": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T14:51:12.381Z",
-  "tries": 6,
-  "lastTry": "2026-12-15T08:08:23.841Z"
  }
 }
