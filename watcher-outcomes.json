@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/dominik-mysterio-says-goodbye-aaa-guerra-de-titanes-loss": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T14:09:20.785Z"
+ },
  "https://www.fightful.com/wrestling/brian-cage-says-he-is-more-on-point-on-the-road-than-he-is-at-home-when-it-comes-to-maintaining-his-physique": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2427,12 +2432,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T11:30:51.180Z"
- },
- "https://www.ringsidenews.com/wwe-john-cena-classic-raw-results-highlights-key-moments-december-14-2026": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-15T09:56:17.217Z",
-  "tries": 9,
-  "lastTry": "2026-12-15T09:17:53.453Z"
  }
 }
