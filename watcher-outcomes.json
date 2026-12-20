@@ -1,4 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2351653/matt-hardy-jeff-re-signed-tna-wrestling-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T16:36:17.578Z"
+ },
+ "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-20T16:35:15.519Z",
+  "tries": 3,
+  "lastTry": "2026-12-20T16:35:15.519Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -101,14 +114,6 @@
   "at": "2026-12-20T16:31:54.882Z",
   "tries": 4,
   "lastTry": "2026-12-20T16:31:54.882Z",
-  "checks": "4279e32787"
- },
- "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T16:05:50.319Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T16:05:50.319Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/boxing/influencer-andoni-breaks-down-in-tears-after-knocking-opponent-out-in-boxing-match": {
@@ -2433,12 +2438,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T12:58:26.639Z"
- },
- "https://www.ringsidenews.com/tony-khan-not-worried-about-major-aew-contracts-expiring-2027": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-15T12:54:44.633Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T12:54:44.633Z"
  }
 }
