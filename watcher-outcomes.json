@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/wwe-cut-original-ending-dxs-infamous-nation-domination-parody": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T20:24:21.984Z"
+ },
+ "https://www.ringsidenews.com/mjf-reveals-plans-have-children-wife-alicia-atout": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T20:23:19.826Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T19:44:42.967Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -146,14 +159,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-20T19:45:58.950Z"
- },
- "https://www.ringsidenews.com/mjf-reveals-plans-have-children-wife-alicia-atout": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T19:44:42.967Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T19:44:42.967Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/jevon-evans-i-just-love-trolling-kevin-owens-he-doesnt-like-it-but-i-just-dont-care": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2439,10 +2444,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T17:00:49.102Z"
- },
- "https://www.fightful.com/wrestling/john-cena-praises-charlotte-flair-for-taking-control-of-her-life": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:48.815Z"
  }
 }
