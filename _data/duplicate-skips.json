@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2331716/wwe-dave-bautista-confirms-role-upcoming-star-wars-starfighter/": {
-    "matchedFile": "20261130211332-ديف-باوتيستا-يشارك-في-إعلان-فيلم-star-wars-starfighter.md",
-    "reason": "الخبر الجديد يعالج نفس الحدث المتعلق بمشاركة ديف باتيستا في فيلم Star Wars: Starfighter وتغييره لصورة حسابه على إنستغرام، وهو نفس محتوى الخبر المنشور مسبقاً من مصدر مختلف.",
-    "at": "2026-11-30T23:08:40.730Z"
-  },
   "https://www.wrestlinginc.com/2331736/dave-meltzer-bronson-reed-death-impact-wwe-wrestlemania-oba-femi/": {
     "matchedFile": "20261129153549-مخططات-wwe-لنزال-رومان-رينز-وأوبا-فيمي-في-عرض-wrestlemania-43-تصبح-محل-شك-بعد-وفاة-برونسون-ريد.md",
     "reason": "الخبر الجديد يكرر نفس تفاصيل تقرير ديف ميلتزر حول تأثير وفاة برونسون ريد على خطط WWE لنزال أوبا فيمي في WrestleMania 43 وردود فعل الجماهير، وهو نفس الحدث والمضمون الموجود في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يتحدث عن تفاصيل نزال بطولة الزوجي النسائية وفوز فريق Brawling Birds في عرض AEW Worlds End، وهذا النزال ونتيجته من ضمن نتائج نفس العرض المنشورة بالفعل في الخبر رقم 0.",
     "at": "2026-12-20T02:26:13.764Z"
+  },
+  "https://www.wrestlinginc.com/2351517/aew-worlds-end-2026-continental-classic-finals-jon-moxley-hangman-adam-page/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يتحدث عن تأهل جون موكسلي وهانغمان بيج لنهائيات بطولة Continental Classic في عرض AEW Worlds End، وهذا الحدث وتفاصيل النزالات مطابقة لما ورد في تقرير نتائج عرض AEW Worlds End المنشور بالفعل تحت الرقم [0].",
+    "at": "2026-12-20T02:30:53.445Z"
   }
 }
