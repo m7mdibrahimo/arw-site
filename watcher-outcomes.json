@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/rusev-attacks-el-grande-americano-aaa-guerra-de-titanes": {
+  "reason": "المراجعة رفضته: الخبر سمّى نزال «أسلحة مفتوحة» والمصدر مفيهوش نزال أسلحة (Weapons Wild): «أقيم العرض يوم 19 ديسمبر في صالة أرينا غوادالاخارا بالمكسيك، حيث نجح إل غراندي أمريكانو في الدفاع عن لقبه ضد دومينيك ميستيريو في نزال أسلحة مفتوحة، لكن احتفاله لم يدم طويلا» — اكتب نوع النزال زي المصدر: Falls Count Anywhere = «نزال التثبيت في أي مكان»، Ladder = «نزال السلالم»",
+  "retry": true,
+  "at": "2026-12-20T03:47:12.063Z",
+  "tries": 1,
+  "lastTry": "2026-12-20T03:47:12.063Z",
+  "checks": "4279e32787"
+ },
+ "https://www.ringsidenews.com/matt-jeff-hardy-re-sign-tna-wrestling-through-2027": {
+  "reason": "المراجعة رفضته: فعل مثنى (حلا محل/يوقعا عقودا…) ممنوع — اجمع الفعل أو كرر الاسم، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يوقعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-20T03:46:57.083Z",
+  "tries": 3,
+  "lastTry": "2026-12-20T03:46:57.083Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/demonio-infernal-and-texano-jr-to-challenge-for-lucha-libre-aaa-tag-titles-on-1-2": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مصارع في العنوان أو المتن غير موجود في المصدر: PROGRESS Tag Team Championships، اسم مصارع في العنوان أو المتن غير موجود في المصدر: WWE Tag Team Championship، اسم مصارع في العنوان أو المتن غير موجود في المصدر: AAA Tag Team Championship",
   "retry": true,
@@ -112,14 +128,6 @@
   "at": "2026-12-20T03:33:35.940Z",
   "tries": 4,
   "lastTry": "2026-12-20T03:33:35.940Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/matt-jeff-hardy-re-sign-tna-wrestling-through-2027": {
-  "reason": "المراجعة رفضته: فعل مثنى («يجددان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T03:22:02.859Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T03:22:02.859Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-to-face-dorian-roldan-in-cage-match-for-control-of-aaa-on-1-16": {
@@ -2435,12 +2443,5 @@
   "at": "2026-12-15T07:53:54.127Z",
   "tries": 3,
   "lastTry": "2026-12-15T07:03:01.169Z"
- },
- "https://www.fightful.com/wrestling/match-card-announced-for-shinjiro-otanis-35th-anniversary-show": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T06:35:37.052Z",
-  "tries": 3,
-  "lastTry": "2026-12-15T05:04:12.304Z"
  }
 }
