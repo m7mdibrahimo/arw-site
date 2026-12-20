@@ -6690,15 +6690,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض تي ان ايه اكسبلوجن 04.12.2026 مترجم",
-    "lastAttempt": 1797746065254,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1797768032272,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261210121403-cmll-sabados-de-coliseo-05-12-2026": {
     "publishedAt": 1796899516305,
