@@ -1,58 +1,71 @@
 {
+ "https://www.fightful.com/wrestling/aj-lee-reacts-to-elayna-blacks-tna-knockouts-tv-title-win-mama-is-so-proud": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T01:58:22.642Z"
+ },
+ "https://www.fightful.com/boxing/double-knockdown-brings-an-end-to-wild-fight": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T01:58:03.701Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T01:33:51.379Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:22.073Z"
+  "at": "2026-12-20T01:56:58.517Z"
  },
  "https://www.fightful.com/wrestling/ilja-dragunov-retains-aew-national-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:21.929Z"
+  "at": "2026-12-20T01:56:58.352Z"
  },
  "https://www.fightful.com/wrestling/details-on-wwe-interest-in-dralistico": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:21.857Z"
+  "at": "2026-12-20T01:56:58.271Z"
  },
  "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:21.746Z"
+  "at": "2026-12-20T01:56:58.145Z"
  },
  "https://www.fightful.com/wrestling/queen-aminata-retains-aew-tbs-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:21.634Z"
+  "at": "2026-12-20T01:56:58.019Z"
  },
  "https://www.fightful.com/wrestling/megan-bayne-defeats-thunder-rosa-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:21.564Z"
+  "at": "2026-12-20T01:56:57.939Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-buy-in-live-12-19-26-at-630pm-et-530pm-ct-330pm-pt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:21.494Z"
+  "at": "2026-12-20T01:56:57.858Z"
  },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:20.982Z"
+  "at": "2026-12-20T01:56:57.266Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:20.878Z"
+  "at": "2026-12-20T01:56:57.148Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:20.768Z"
+  "at": "2026-12-20T01:56:57.023Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:20.365Z",
+  "at": "2026-12-20T01:56:56.559Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -60,17 +73,17 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:20.062Z"
+  "at": "2026-12-20T01:56:56.208Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:19.959Z"
+  "at": "2026-12-20T01:56:56.090Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:53:19.842Z"
+  "at": "2026-12-20T01:56:55.959Z"
  },
  "https://www.ringsidenews.com/wwe-nxt-champion-makes-surprise-appearance-independent-wrestling-event": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -89,14 +102,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T01:38:52.434Z"
- },
- "https://www.fightful.com/boxing/double-knockdown-brings-an-end-to-wild-fight": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T01:33:51.379Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T01:33:51.379Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/noahs-takashi-sugiura-sidelined-due-to-knee-injury": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2443,10 +2448,5 @@
   "at": "2026-12-15T02:41:33.771Z",
   "tries": 1,
   "lastTry": "2026-12-15T02:41:33.771Z"
- },
- "https://www.ringsidenews.com/wwe-saturday-nights-main-event-date-location-revealed-march-2027": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-15T00:41:43.145Z"
  }
 }
