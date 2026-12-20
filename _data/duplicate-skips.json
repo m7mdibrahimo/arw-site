@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/royce-keys-the-946-lay-out-roman-reigns-to-end-wwe-raw/": {
-    "matchedFile": "20261201063953-فريق-ذا-946-يترك-رومان-رينز-غارقا-في-دمائه-بعد-هجوم-وحشي-في-عرض-wwe-raw.md",
-    "reason": "الخبر الجديد يعيد سرد وتفاصيل نفس الأحداث والاعتداء الذي تعرض له رومان رينز من فريق ذا 946 في نهاية عرض WWE RAW والتي تم تغطيتها بالفعل في الخبر رقم 0.",
-    "at": "2026-12-01T08:09:16.568Z"
-  },
   "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/": {
     "matchedFile": "20261201063953-فريق-ذا-946-يترك-رومان-رينز-غارقا-في-دمائه-بعد-هجوم-وحشي-في-عرض-wwe-raw.md",
     "reason": "الخبر الجديد يغطي نتائج عرض WWE RAW بتاريخ 30 نوفمبر 2026، وهو نفس الحدث الذي غطاه الخبر رقم 4 بالتفصيل، بما في ذلك نزال الفرق وظهور رومان رينز.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يغطي نتيجة نهائي بطولة Continental Classic في عرض AEW Worlds End، وهو حدث تم تغطيته بالفعل في تقرير نتائج العرض المنشور مسبقاً.",
     "at": "2026-12-20T05:17:30.081Z"
+  },
+  "https://www.ringsidenews.com/mjf-wins-fourth-aew-world-championship-worlds-end/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يتحدث عن فوز MJF بلقب AEW العالمي في عرض Worlds End، وهو نفس الحدث والنتيجة الرئيسية التي تم تغطيتها بالفعل في الخبر رقم 0.",
+    "at": "2026-12-20T05:40:00.133Z"
   }
 }
