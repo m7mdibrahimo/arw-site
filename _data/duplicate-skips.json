@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/maxxine-dupri-featured-on-forbes-30-under-30-list/": {
-    "matchedFile": "20261130211457-ماكسين-دوبري-تحتفل-بانضمامها-لقائمة-فوربس-30-تحت-30-برسالة-لمنتجديها.md",
-    "reason": "الخبر الجديد يتناول نفس الحدث وهو انضمام ماكسين دوبري لقائمة فوربس 30 تحت 30، ولا يقدم تطوراً جديداً أو تصريحاً مختلفاً يغير من جوهر الخبر المنشور مسبقاً.",
-    "at": "2026-11-30T22:41:53.152Z"
-  },
   "https://www.wrestlinginc.com/2331716/wwe-dave-bautista-confirms-role-upcoming-star-wars-starfighter/": {
     "matchedFile": "20261130211332-ديف-باوتيستا-يشارك-في-إعلان-فيلم-star-wars-starfighter.md",
     "reason": "الخبر الجديد يعالج نفس الحدث المتعلق بمشاركة ديف باتيستا في فيلم Star Wars: Starfighter وتغييره لصورة حسابه على إنستغرام، وهو نفس محتوى الخبر المنشور مسبقاً من مصدر مختلف.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يتحدث عن تفاصيل نهائي بطولة Continental Classic في عرض AEW Worlds End، وهو نفس الحدث والعرض الذي تم نشر تقرير نتائجه الكامل مسبقاً في الخبر رقم 0.",
     "at": "2026-12-20T02:01:14.442Z"
+  },
+  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يتحدث عن تفاصيل نزال بطولة الزوجي النسائية وفوز فريق Brawling Birds في عرض AEW Worlds End، وهذا النزال ونتيجته من ضمن نتائج نفس العرض المنشورة بالفعل في الخبر رقم 0.",
+    "at": "2026-12-20T02:26:13.764Z"
   }
 }
