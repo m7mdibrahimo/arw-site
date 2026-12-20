@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/billy-gunn-says-wwe-killed-bart-gunns-momentum-butterbean-match-wrestlemania-xv": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T20:04:09.588Z"
+ },
  "https://www.wrestlinginc.com/2349479/aew-tony-schiavone-provides-update-mike-tenay": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2439,10 +2444,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T17:00:48.681Z"
- },
- "https://www.fightful.com/wrestling/la-knight-explains-why-his-love-for-pro-wrestling-isnt-unconditional-this-is-the-most-abusive-relationship-ive-ever-been-in-in-my-life": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T17:00:48.540Z"
  }
 }
