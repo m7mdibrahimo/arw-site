@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/bron-breakker-pays-tribute-to-jermaine-haley-bronson-reed/": {
-    "matchedFile": "20261201001049-برون-بريكر-يصف-برونسون-ريد-بأنه-كان-من-عائلته-في-وداع-مؤثر-بعد-وفاته.md",
-    "reason": "الخبر الجديد يتناول نفس تصريح الرثاء الذي نشره برون بريكر والذي تم تغطيته بالفعل في الخبر المنشور رقم 0.",
-    "at": "2026-12-01T00:30:16.115Z"
-  },
   "https://www.wrestlinginc.com/2331773/roman-reigns-bloodline-tribute-bronson-reed-wwe-survivor-series/": {
     "matchedFile": "20261201000344-رومان-رينز-يكرم-برونسون-ريد-بفيديو-خاص-من-عرض-wwe-survivor-series.md",
     "reason": "الخبر الجديد ينقل نفس واقعة نشر رومان رينز لمقطع فيديو يكرم فيه برونسون ريد (جيرمين هالي) بعد عرض Survivor Series بنفس التصريحات والتفاصيل المذكورة في الخبر المنشور.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يتناول نتيجة نزال ضمن عرض AEW Worlds End، وهو حدث تم تغطيته بالفعل في الخبر رقم 0 الذي استعرض نتائج العرض بالكامل.",
     "at": "2026-12-20T02:57:57.263Z"
+  },
+  "https://www.wrestlinginc.com/2351527/aew-worlds-end-2026-young-bucks-motor-city-machine-guns-tag-titles/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يغطي نتيجة نزال على لقب الزوجي بين The Young Bucks وMotor City Machine Guns في عرض AEW Worlds End، وهذه النتيجة متضمنة بالفعل في تقرير النتائج الشامل للعرض المنشور برقم 0.",
+    "at": "2026-12-20T03:17:16.006Z"
   }
 }
