@@ -1,5 +1,15 @@
 [
   {
+    "id": 802285619,
+    "link": "https://www.ringsidenews.com/wwe-nxt-champion-makes-surprise-appearance-independent-wrestling-event/",
+    "date": "Sun, 20 Dec 2026 01:45:20 +0000",
+    "date_gmt": "2026-12-20T01:45:20.000Z",
+    "title": {
+      "rendered": "WWE NXT Champion Makes Surprise Appearance at Independent Wrestling Event"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2024/12/new-segment-revealed-for-1210-wwe-nxt-13.jpg?x83010"
+  },
+  {
     "id": 802285539,
     "link": "https://www.ringsidenews.com/konosuke-takeshita-earns-aew-world-title-shot-worlds-end/",
     "date": "Sun, 20 Dec 2026 01:15:58 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Chris Jericho Admits He Never Expected the List of Jericho to Become So Popular in WWE"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2023/05/Chris-Jericho-list-of-jericho.jpg?x83010"
-  },
-  {
-    "id": 802285369,
-    "link": "https://www.ringsidenews.com/jey-uso-claims-peoples-elbow-his-move-now-wwe-live-event/",
-    "date": "Sat, 19 Dec 2026 20:20:34 +0000",
-    "date_gmt": "2026-12-19T20:20:34.000Z",
-    "title": {
-      "rendered": "Jey Uso Claims The People’s Elbow Is His Move Now After WWE Live Event"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/jey-uso-claims-the-peoples-elbow-is-his-move-now-after-wwe-live-event-09.jpg?x83010"
   }
 ]

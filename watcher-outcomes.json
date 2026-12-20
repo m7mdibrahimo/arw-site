@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-champion-makes-surprise-appearance-independent-wrestling-event": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T01:49:43.561Z"
+ },
  "https://www.fightful.com/wrestling/watch-aaa-guerra-de-titanes-dec-19-2026": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
@@ -2443,10 +2448,5 @@
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-15T00:41:43.145Z"
- },
- "https://www.wrestlinginc.com/2346091/wwe-smackdown-dave-meltzer-kevin-owens-sami-zayn-johnny-gargano-penta-speculates-future-world-title-picture": {
-  "reason": "المراجعة اللغوية مكانتش متاحة، ومش بينزل من غير مراجعة؛ هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-14T23:32:49.417Z"
  }
 }
