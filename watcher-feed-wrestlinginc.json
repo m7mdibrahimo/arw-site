@@ -1,5 +1,25 @@
 [
   {
+    "id": 1608280535,
+    "link": "https://www.wrestlinginc.com/2349779/wwe-big-cass-working-chris-jericho-aew/",
+    "date": "Sun, 20 Dec 2026 21:00:00 +0000",
+    "date_gmt": "2026-12-20T21:00:00.000Z",
+    "title": {
+      "rendered": "WWE's Big Cass Reflects On Working With Chris Jericho In AEW"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-big-cass-reflects-on-working-with-chris-jericho-in-aew/l-intro-1797536906.jpg"
+  },
+  {
+    "id": 3348991208,
+    "link": "https://www.wrestlinginc.com/2351713/aew-tony-khan-numerous-injuries-2026-continental-classic-worlds-end/",
+    "date": "Sun, 20 Dec 2026 20:59:01 +0000",
+    "date_gmt": "2026-12-20T20:59:01.000Z",
+    "title": {
+      "rendered": "AEW's Tony Khan Comments On Numerous Injuries In 2026 Continental Classic"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-tony-khan-comments-on-numerous-injuries-in-2026-continental-classic/l-intro-1797800206.jpg"
+  },
+  {
     "id": 2400776630,
     "link": "https://www.wrestlinginc.com/2349925/charlotte-flair-izzi-dame-wwe-john-cena-classic-nxt/",
     "date": "Sun, 20 Dec 2026 20:00:00 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Dangerous New Level Defeat Don Callis Family, Retain AEW Trios Titles At Worlds End"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/dangerous-new-level-defeat-don-callis-family-retain-aew-trios-titles-at-worlds-end/l-intro-1797739140.jpg"
-  },
-  {
-    "id": 2030489495,
-    "link": "https://www.wrestlinginc.com/2351530/aew-worlds-end-2026-darby-allin-tnt-title-three-way-retains/",
-    "date": "Sun, 20 Dec 2026 03:33:59 +0000",
-    "date_gmt": "2026-12-20T03:33:59.000Z",
-    "title": {
-      "rendered": "Darby Allin Wins Three-Way Match At AEW Worlds End 2026, Retains TNT Title"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/darby-allin-wins-three-way-match-at-aew-worlds-end-2026-retains-tnt-title/l-intro-1797737482.jpg"
-  },
-  {
-    "id": 3384205964,
-    "link": "https://www.wrestlinginc.com/2351527/aew-worlds-end-2026-young-bucks-motor-city-machine-guns-tag-titles/",
-    "date": "Sun, 20 Dec 2026 03:07:27 +0000",
-    "date_gmt": "2026-12-20T03:07:27.000Z",
-    "title": {
-      "rendered": "Young Bucks Beat Motor City Machine Guns, Retain AEW World Tag Titles At Worlds End"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/young-bucks-beat-motor-city-machine-guns-retain-aew-world-tag-titles-at-worlds-end/l-intro-1797735820.jpg"
   }
 ]
