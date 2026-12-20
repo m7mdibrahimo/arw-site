@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/backstage-news-rusevs-surprise-aaa-appearance": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T04:50:51.236Z"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2437,12 +2442,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T08:07:48.207Z"
- },
- "https://www.wrestlinginc.com/2346196/john-cena-wwe-wrestlemania-43-dates-times-saudi-arabia": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-15T08:04:28.491Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T08:04:28.491Z"
  }
 }
