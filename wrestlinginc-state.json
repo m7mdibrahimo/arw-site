@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    5020215800,
     2334651392,
     1285200025,
     1117997086,
@@ -999,9 +998,10 @@
     1744619341,
     4990815333,
     4698490781,
-    1059003424
+    1059003424,
+    3617807797
   ],
-  "lastChecked": "2026-12-20T18:27:51.314Z",
+  "lastChecked": "2026-12-20T18:45:29.533Z",
   "waiting": [
     {
       "title": "WWE's Cody Rhodes & Paul Heyman Explain Three Keys To Wrestling Promos",
@@ -1009,13 +1009,6 @@
       "guid": "https://www.wrestlinginc.com/2349253/wwe-cody-rhodes-paul-heyman-three-keys-wrestling-promos/",
       "pubDate": "Sun, 20 Dec 2026 18:00:00 +0000",
       "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwes-cody-rhodes-paul-heyman-explain-three-keys-to-wrestling-promos/l-intro-1797522786.jpg"
-    },
-    {
-      "title": "WWE HOFer JBL Explains Why He Loved Wrestling During Holidays",
-      "link": "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas/",
-      "guid": "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas/",
-      "pubDate": "Sun, 20 Dec 2026 15:30:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-hofer-jbl-explains-why-he-loved-wrestling-during-holidays/l-intro-1797451373.jpg"
     }
   ]
 }
