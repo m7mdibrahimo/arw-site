@@ -1,5 +1,15 @@
 [
   {
+    "id": 2400776630,
+    "link": "https://www.wrestlinginc.com/2349925/charlotte-flair-izzi-dame-wwe-john-cena-classic-nxt/",
+    "date": "Sun, 20 Dec 2026 20:00:00 +0000",
+    "date_gmt": "2026-12-20T20:00:00.000Z",
+    "title": {
+      "rendered": "Charlotte Flair Reflects On Match With Izzi Dame During WWE's John Cena Classic"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/charlotte-flair-reflects-on-match-with-izzi-dame-during-wwes-john-cena-classic/l-intro-1797541957.jpg"
+  },
+  {
     "id": 2924511027,
     "link": "https://www.wrestlinginc.com/2349479/aew-tony-schiavone-provides-update-mike-tenay/",
     "date": "Sun, 20 Dec 2026 19:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Young Bucks Beat Motor City Machine Guns, Retain AEW World Tag Titles At Worlds End"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/young-bucks-beat-motor-city-machine-guns-retain-aew-world-tag-titles-at-worlds-end/l-intro-1797735820.jpg"
-  },
-  {
-    "id": 1604819127,
-    "link": "https://www.wrestlinginc.com/2351519/aew-worlds-end-2026-brawling-birds-wrathlander-womens-world-tag-titles/",
-    "date": "Sun, 20 Dec 2026 02:29:21 +0000",
-    "date_gmt": "2026-12-20T02:29:21.000Z",
-    "title": {
-      "rendered": "Brawling Birds Defeat Wrathlander, Reclaim AEW Women's World Tag Titles At Worlds End"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/brawling-birds-defeat-wrathlander-reclaim-aew-womens-world-tag-titles-at-worlds-end/l-intro-1797733665.jpg"
   }
 ]
