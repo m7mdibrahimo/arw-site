@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/spoiler-titles-change-hands-during-tna-impact-television-tapings-december-19-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T20:40:58.763Z"
+ },
  "https://www.fightful.com/wrestling/aew-dynamite-collision-averages-603000-viewers-for-nearly-four-hour-broadcast": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى («يحققان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -2442,10 +2447,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T17:13:40.997Z"
- },
- "https://www.fightful.com/wrestling/andrade-el-idolo-vs-mistico-vs-volador-jr-made-official-for-cmlls-12-18-show": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T17:02:39.522Z"
  }
 }
