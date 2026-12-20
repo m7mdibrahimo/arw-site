@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T02:50:46.579Z",
+  "tries": 5,
+  "lastTry": "2026-12-19T23:35:32.247Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -169,14 +177,6 @@
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
   "at": "2026-12-19T23:53:55.302Z"
- },
- "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive": {
-  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: AEW جاك بيري — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
-  "retry": true,
-  "at": "2026-12-19T23:35:32.247Z",
-  "tries": 5,
-  "lastTry": "2026-12-19T23:35:32.247Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/wrestling-open-results-12-17": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة السادسة: نزال فردي، المواجهة الثامنة: نزال فرق، الحدث الرئيسي (Main Event): نزال Anything Goes — اكتب الفائز زي المصدر وبالماضي",

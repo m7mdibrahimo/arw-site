@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802275427,
-    802275425,
     802275436,
     802275448,
     802275447,
@@ -999,21 +997,11 @@
     802285505,
     802285426,
     802285539,
-    802285619
+    802285619,
+    802285357,
+    802285589
   ],
-  "lastChecked": "2026-12-20T02:08:01.478Z",
-  "feedFailures": 2,
-  "waiting": [
-    {
-      "title": "Jack Perry Accuses ‘Bitter’ Veteran Wrestling Podcasters of Tearing Down the Business to Survive",
-      "link": "https://www.ringsidenews.com/jack-perry-accuses-bitter-veteran-wrestling-podcasters-tearing-down-business-survive/",
-      "guid": "https://www.ringsidenews.com/?p=2285357",
-      "pubDate": "Sat, 19 Dec 2026 20:16:51 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/jack-perry-accuses-bitter-veteran-wrestling-podcasters-of-tearing-down-the-business-to-survive-03.jpg?x83010",
-      "categories": [
-        "AEW News",
-        "Jack Perry"
-      ]
-    }
-  ]
+  "lastChecked": "2026-12-20T02:50:47.571Z",
+  "feedFailures": 0,
+  "waiting": []
 }
