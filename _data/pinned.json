@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/aew-worlds-end-2026/",
+    "title": "عرض وورلدز اند 19.12.2026 مترجم",
+    "subtitle": "AEW Worlds End (2026)",
+    "image": "/content/images/yi943guee6ejm6nd.jpg?w=800",
+    "federation": "AEW",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض وورلدز اند مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-smackdown-18-12-2026/",
     "title": "عرض سماك داون 18.12.2026 مترجم",
     "subtitle": "WWE Smackdown 18.12.2026",
@@ -152,16 +163,5 @@
     "kindLabel": "عرض",
     "badge": "حصري بتعليق عربي",
     "description": "عرض ريسلبالوزا (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-nxt-tlc-tables-ladders-chairs-2026/",
-    "title": "عرض ان اكس تي تي ال سي 12.12.2026 مترجم",
-    "subtitle": "WWE NXT TLC: Tables, Ladders & Chairs (2026)",
-    "image": "/content/images/1amuitz0ojsuvm9n.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ان اكس تي تي ال سي مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
