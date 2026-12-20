@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/paul-london-says-theres-special-vip-room-hell-triple-h-nick-khan-mark-shapiro": {
+  "reason": "المراجعة رفضته: العنوان فيه «تريبل إتش» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، العنوان فيه «نيك خان» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، العنوان فيه «مارك شابيرو» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-20T21:19:32.241Z",
+  "tries": 1,
+  "lastTry": "2026-12-20T21:19:32.241Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/update-on-jerry-lawler-street-sign-in-memphis": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2441,12 +2449,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T18:10:54.433Z"
- },
- "https://www.ringsidenews.com/kevin-hart-blames-rock-their-constant-disrespect-revealing-nsfw-microphone-joke": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T18:10:31.384Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T18:04:40.833Z"
  }
 }
