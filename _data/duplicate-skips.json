@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/chad-gable-challenging-ethan-page-for-intercontinental-championship-at-wwe-wrestlepalooza/": {
-    "matchedFile": "20261201053751-إيثان-بايج-يواجه-تشاد-غيبل-للدفاع-عن-بطولة-القارات-في-عرض-wrestlepalooza.md",
-    "reason": "الخبر الجديد يتناول نفس الحدث (إعلان نزال تشاد غيبل وإيثان بايج في عرض Wrestlepalooza) ولا يقدم تطوراً جديداً أو تفاصيل جوهرية تختلف عن الخبر المنشور مسبقاً.",
-    "at": "2026-12-01T03:21:08.003Z"
-  },
   "https://www.wrestlinginc.com/2331834/wwe-raw-946-destroy-roman-reigns-beatdown-bloodline/": {
     "matchedFile": "20261201063953-فريق-ذا-946-يترك-رومان-رينز-غارقا-في-دمائه-بعد-هجوم-وحشي-في-عرض-wwe-raw.md",
     "reason": "الخبر الجديد يغطي نفس الأحداث والتفاصيل الخاصة بالهجوم الذي نفذه فريق ذا 946 على رومان رينز في ختام عرض RAW، وهو نفس الحدث المعروض في الخبر رقم [0] مع اختلاف طفيف في صياغة تفاصيل الاعتداء.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
     "reason": "الخبر الجديد يغطي نتيجة نهائي بطولة Continental Classic في عرض AEW Worlds End، وهو حدث تم تغطيته بالفعل في تقرير نتائج العرض المنشور مسبقاً.",
     "at": "2026-12-20T04:56:31.956Z"
+  },
+  "https://www.ringsidenews.com/jon-moxley-retains-aew-continental-championship-worlds-end/": {
+    "matchedFile": "20261219233000-نتائج-عرض-aew-worlds-end-19-ديسمبر-2026-نزال-سلالم-على-بطولة-aew-العالمية-ونهائيات-بطولة-continental-classic.md",
+    "reason": "الخبر الجديد يغطي نتيجة نزال نهائي بطولة Continental Classic في عرض AEW Worlds End، وهو حدث تم تغطيته بالفعل في الخبر رقم 0 الذي استعرض نتائج العرض بالكامل بما في ذلك تأهل الطرفين للنهائي.",
+    "at": "2026-12-20T05:01:40.509Z"
   }
 }
