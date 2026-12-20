@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/mjf-reveals-plans-have-children-wife-alicia-atout": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-20T19:41:09.157Z",
+  "tries": 1,
+  "lastTry": "2026-12-20T19:41:09.157Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/jevon-evans-i-just-love-trolling-kevin-owens-he-doesnt-like-it-but-i-just-dont-care": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2436,12 +2444,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T17:00:48.432Z"
- },
- "https://www.wrestlinginc.com/2346245/gcw-brett-lauderdale-aew-revolution-2027-weekend-indie-shows-ticket-sales": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T16:40:01.526Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T15:59:49.271Z"
  }
 }
