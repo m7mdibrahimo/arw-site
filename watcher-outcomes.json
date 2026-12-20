@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2348393/wcw-eric-bischoff-bill-watts-details-working": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-20T05:57:47.104Z",
+  "tries": 4,
+  "lastTry": "2026-12-20T05:57:47.104Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
   "reason": "المراجعة رفضته: المتن (356 حرف) أطول بكثير من المصدر (54 حرف) — حشو",
   "retry": false,
@@ -119,14 +127,6 @@
   "at": "2026-12-20T05:43:24.564Z",
   "tries": 6,
   "lastTry": "2026-12-20T05:43:24.564Z",
-  "checks": "4279e32787"
- },
- "https://www.wrestlinginc.com/2348393/wcw-eric-bischoff-bill-watts-details-working": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتشاركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T05:38:44.668Z",
-  "tries": 3,
-  "lastTry": "2026-12-20T05:38:44.668Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/demonio-infernal-and-texano-jr-to-challenge-for-lucha-libre-aaa-tag-titles-on-1-2": {
