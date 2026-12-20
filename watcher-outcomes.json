@@ -1,71 +1,74 @@
 {
- "https://www.fightful.com/wrestling/keagan-garlands-noah-in-ring-debut-set-for-december-20th": {
+ "https://www.fightful.com/boxing/double-knockdown-brings-an-end-to-wild-fight": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-20T01:33:51.379Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T01:33:51.379Z",
+  "checks": "4279e32787"
+ },
+ "https://www.fightful.com/wrestling/noahs-takashi-sugiura-sidelined-due-to-knee-injury": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-20T01:29:46.679Z"
- },
- "https://www.fightful.com/boxing/double-knockdown-brings-an-end-to-wild-fight": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
-  "retry": true,
-  "at": "2026-12-20T01:28:45.328Z",
-  "tries": 1,
-  "lastTry": "2026-12-20T01:28:45.328Z",
+  "at": "2026-12-20T01:33:45.001Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T01:08:36.947Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:20.217Z"
+  "at": "2026-12-20T01:32:41.505Z"
  },
  "https://www.fightful.com/wrestling/ilja-dragunov-retains-aew-national-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:20.050Z"
+  "at": "2026-12-20T01:32:41.392Z"
  },
  "https://www.fightful.com/wrestling/details-on-wwe-interest-in-dralistico": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:19.970Z"
+  "at": "2026-12-20T01:32:41.336Z"
  },
  "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:19.844Z"
+  "at": "2026-12-20T01:32:41.250Z"
  },
  "https://www.fightful.com/wrestling/queen-aminata-retains-aew-tbs-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:19.719Z"
+  "at": "2026-12-20T01:32:41.162Z"
  },
  "https://www.fightful.com/wrestling/megan-bayne-defeats-thunder-rosa-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:19.639Z"
+  "at": "2026-12-20T01:32:41.108Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-buy-in-live-12-19-26-at-630pm-et-530pm-ct-330pm-pt": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:19.551Z"
+  "at": "2026-12-20T01:32:41.054Z"
  },
  "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:18.967Z"
+  "at": "2026-12-20T01:32:40.661Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-to-undergo-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:18.850Z"
+  "at": "2026-12-20T01:32:40.583Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:18.724Z"
+  "at": "2026-12-20T01:32:40.497Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-says-the-pressure-hes-under-is-imperative-in-making-sure-he-goes-out-and-gives-it-his-all-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:18.262Z",
+  "at": "2026-12-20T01:32:40.191Z",
   "tries": 1,
   "lastTry": "2026-12-19T14:20:56.602Z",
   "checks": "4279e32787"
@@ -73,25 +76,22 @@
  "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:17.910Z"
+  "at": "2026-12-20T01:32:39.960Z"
  },
  "https://www.fightful.com/wrestling/sami-zayn-says-he-isnt-medically-cleared-due-to-a-torn-ligament-in-his-shoulder": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:17.794Z"
+  "at": "2026-12-20T01:32:39.881Z"
  },
  "https://www.fightful.com/wrestling/johnny-gargano-says-he-tore-ligaments-in-his-hand-isnt-medically-cleared-to-face-sami-zayn-for-wwe-championship": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-20T01:28:17.664Z"
+  "at": "2026-12-20T01:32:39.791Z"
  },
- "https://www.fightful.com/wrestling/noahs-takashi-sugiura-sidelined-due-to-knee-injury": {
-  "reason": "المراجعة رفضته: اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي",
-  "retry": true,
-  "at": "2026-12-20T01:08:36.947Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T01:08:36.947Z",
-  "checks": "4279e32787"
+ "https://www.fightful.com/wrestling/keagan-garlands-noah-in-ring-debut-set-for-december-20th": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T01:29:46.679Z"
  },
  "https://www.fightful.com/wrestling/haley-j-gets-into-scuffle-with-sevyn-at-misfits-boxing-event": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
