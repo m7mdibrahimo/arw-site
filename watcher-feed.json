@@ -1,5 +1,15 @@
 [
   {
+    "id": 344818,
+    "link": "https://www.fightful.com/wrestling/details-on-wwe-interest-in-dralistico/",
+    "date": "2026-12-19T19:25:36",
+    "date_gmt": "2026-12-20T00:25:36",
+    "title": {
+      "rendered": "Details On WWE Interest In Dralistico"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/29132253/eccff64d8792c889f5adcbefa2ba5ebf-e1793294598503.jpg"
+  },
+  {
     "id": 344815,
     "link": "https://www.fightful.com/wrestling/mjf-passed-up-on-major-movie-opportunity-to-be-around-for-aew-revolution/",
     "date": "2026-12-19T19:05:10",
@@ -288,15 +298,5 @@
       "rendered": "Lucha Libre AAA Guerra de Titanes Preview, Start Time, How To Watch, Location (12/19)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/18202820/Screenshot-2026-12-18-at-8.27.51-PM.png"
-  },
-  {
-    "id": 344683,
-    "link": "https://www.fightful.com/wrestling/aew-worlds-end-2026-preview-start-time-how-to-watch-location-12-19/",
-    "date": "2026-12-19T08:00:00",
-    "date_gmt": "2026-12-19T13:00:00",
-    "title": {
-      "rendered": "AEW Worlds End 2026 Preview, Start Time, How To Watch, Location (12/19)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/18193821/938418197_1761569305685947_9192783598709963485_n.png.jpeg"
   }
 ]
