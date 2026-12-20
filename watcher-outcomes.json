@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/krule-takes-down-fan-alleged-attack-woman-jcw-holiday-event": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-20T23:55:58.749Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2445,10 +2450,5 @@
   "at": "2026-12-15T20:10:50.692Z",
   "tries": 2,
   "lastTry": "2026-12-15T20:10:50.692Z"
- },
- "https://www.fightful.com/wrestling/alisha-edwards-re-signs-with-tna-wrestling-2": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T20:10:49.111Z"
  }
 }
