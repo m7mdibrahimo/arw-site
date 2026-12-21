@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2351868/tna-impact-viewership-ratings-december-10-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
+  "retry": false,
+  "at": "2026-12-21T15:39:28.661Z"
+ },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2457,10 +2462,5 @@
   "at": "2026-12-16T01:00:53.018Z",
   "tries": 2,
   "lastTry": "2026-12-16T01:00:53.018Z"
- },
- "https://www.ringsidenews.com/izzy-moreno-deletes-twitter-account-days-quitting-professional-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T00:58:15.056Z"
  }
 }
