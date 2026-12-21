@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/vince-russo-says-mjf-kyle-fletchers-aew-worlds-end-spot-aint-wrestling-anymore": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-21T20:32:16.341Z",
+  "tries": 3,
+  "lastTry": "2026-12-21T20:32:16.341Z",
+  "checks": "2c8f4d51bf"
+ },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -80,14 +88,6 @@
   "at": "2026-12-21T19:56:41.705Z",
   "tries": 2,
   "lastTry": "2026-12-21T19:56:41.705Z",
-  "checks": "dd01884e6a"
- },
- "https://www.ringsidenews.com/vince-russo-says-mjf-kyle-fletchers-aew-worlds-end-spot-aint-wrestling-anymore": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-21T19:54:58.829Z",
-  "tries": 2,
-  "lastTry": "2026-12-21T19:54:58.829Z",
   "checks": "dd01884e6a"
  },
  "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
