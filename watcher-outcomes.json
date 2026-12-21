@@ -1,31 +1,23 @@
 {
- "https://www.wrestlinginc.com/2353473/matt-riddle-former-wwe-edris-enofe-boxing": {
-  "reason": "المراجعة رفضته: المصدر بيذكر العرض كوصف للمصارع بس (\"SmackDown star\" = نجم عرض SmackDown)، والخبر كتب إن الكلام أو الحدث حصل في عرض WWE NXT — احذف العرض أو اكتب «نجم عرض SmackDown»",
-  "retry": true,
-  "at": "2026-12-21T23:00:18.277Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T23:00:18.277Z",
-  "checks": "035ec5bc6c"
- },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-21T23:00:17.891Z"
+  "at": "2026-12-21T23:03:57.210Z"
  },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:17.537Z"
+  "at": "2026-12-21T23:03:56.878Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:17.328Z"
+  "at": "2026-12-21T23:03:56.678Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:17.198Z",
+  "at": "2026-12-21T23:03:56.549Z",
   "tries": 4,
   "lastTry": "2026-12-21T19:28:20.817Z",
   "checks": "4279e32787"
@@ -33,57 +25,65 @@
  "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:17.068Z"
+  "at": "2026-12-21T23:03:56.422Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:16.897Z"
+  "at": "2026-12-21T23:03:56.256Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:16.591Z"
+  "at": "2026-12-21T23:03:55.971Z"
  },
  "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:16.418Z"
+  "at": "2026-12-21T23:03:55.805Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:16.170Z"
+  "at": "2026-12-21T23:03:55.567Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:15.960Z"
+  "at": "2026-12-21T23:03:55.365Z"
  },
  "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:15.819Z"
+  "at": "2026-12-21T23:03:55.234Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:15.536Z"
+  "at": "2026-12-21T23:03:54.972Z"
  },
  "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:15.440Z"
+  "at": "2026-12-21T23:03:54.881Z"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:15.299Z"
+  "at": "2026-12-21T23:03:54.745Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T23:00:15.122Z"
+  "at": "2026-12-21T23:03:54.579Z"
+ },
+ "https://www.wrestlinginc.com/2353473/matt-riddle-former-wwe-edris-enofe-boxing": {
+  "reason": "المراجعة رفضته: المصدر بيذكر العرض كوصف للمصارع بس (\"SmackDown star\" = نجم عرض SmackDown)، والخبر كتب إن الكلام أو الحدث حصل في عرض WWE NXT — احذف العرض أو اكتب «نجم عرض SmackDown»",
+  "retry": true,
+  "at": "2026-12-21T23:00:18.277Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T23:00:18.277Z",
+  "checks": "035ec5bc6c"
  },
  "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
