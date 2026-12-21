@@ -1,13 +1,23 @@
 [
   {
+    "id": 345145,
+    "link": "https://www.fightful.com/wrestling/charlotte-flair-says-she-was-pitching-to-be-in-the-ring-with-john-cena-for-eight-to-ten-years/",
+    "date": "2026-12-21T17:38:53",
+    "date_gmt": "2026-12-21T22:38:53",
+    "title": {
+      "rendered": "Charlotte Flair Says She Was Pitching To Be In The Ring With John Cena For Eight To Ten Years"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/24075801/maxresdefault-119.jpg"
+  },
+  {
     "id": 345140,
-    "link": "https://www.fightful.com/?p=345140",
+    "link": "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more/",
     "date": "2026-12-21T17:35:00",
     "date_gmt": "2026-12-21T22:35:00",
     "title": {
       "rendered": "WWE Raw Results (12/21/2026): Roxanne Perez vs. Becky Lynch, Bloodline Appears, Iyo Sky Update, More"
     },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21172903/image-491.png?v=20261221223032"
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21172903/image-491.png"
   },
   {
     "id": 345139,
@@ -288,15 +298,5 @@
       "rendered": "Charlotte Flair Says Izzi Dame &#8216;Really Did Her Homework&#8217; Ahead Of Their John Cena Classic Match"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/24220714/HX8G2HPWQAAXePY-e1795576050908.jpg"
-  },
-  {
-    "id": 345056,
-    "link": "https://www.fightful.com/wrestling/kane-would-like-to-face-andre-the-giant-if-given-the-chance-to-face-anyone-in-wrestling-history/",
-    "date": "2026-12-21T08:12:46",
-    "date_gmt": "2026-12-21T13:12:46",
-    "title": {
-      "rendered": "Kane Would Like To Face Andre The Giant If Given The Chance To Face Anyone In Wrestling History"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/02082400/maxresdefault-11.jpg"
   }
 ]
