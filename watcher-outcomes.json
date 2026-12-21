@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/xia-brooksides-tna-departure-report-appears-premature-contract-decision-looms": {
+  "reason": "المراجعة رفضته: صيغة مثنى (يقدمانها/يخوضانه/انتقدا/اتفقا/أنهيا…) ممنوعة — اكتب الأسماء بفعل جمع أو أعد صياغة الجملة",
+  "retry": true,
+  "at": "2026-12-21T17:29:31.068Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T17:29:31.068Z",
+  "checks": "4279e32787"
+ },
+ "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-21T17:28:33.981Z",
+  "tries": 2,
+  "lastTry": "2026-12-21T17:28:33.981Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -68,14 +84,6 @@
   "at": "2026-12-21T17:26:31.838Z",
   "tries": 38,
   "lastTry": "2026-12-21T08:30:12.506Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-21T17:25:20.728Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T17:25:20.728Z",
   "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/tna-wrestling-couldnt-afford-lose-hardys-due-massive-ticket-merchandise-revenue": {
@@ -2444,12 +2452,5 @@
   "at": "2026-12-16T08:10:05.983Z",
   "tries": 7,
   "lastTry": "2026-12-16T08:10:05.983Z"
- },
- "https://www.fightful.com/wrestling/gcw-deck-the-halls-with-light-tubes-results-12-12": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Devious Cass، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه",
-  "retry": true,
-  "at": "2026-12-16T06:26:02.938Z",
-  "tries": 21,
-  "lastTry": "2026-12-16T06:26:02.938Z"
  }
 }
