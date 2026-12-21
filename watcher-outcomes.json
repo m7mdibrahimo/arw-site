@@ -1,4 +1,69 @@
 {
+ "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:48.521Z"
+ },
+ "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:48.404Z"
+ },
+ "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:48.243Z"
+ },
+ "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:48.152Z"
+ },
+ "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:48.009Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:47.865Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:47.772Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:47.586Z"
+ },
+ "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:47.520Z"
+ },
+ "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:47.422Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:47.297Z"
+ },
+ "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:46.947Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T18:07:46.784Z"
+ },
  "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
   "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (265 حرف) أطول بكثير من المصدر (64 حرف) — حشو",
   "retry": false,
@@ -6,71 +71,6 @@
   "tries": 1,
   "lastTry": "2026-12-21T18:04:35.457Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:23.864Z"
- },
- "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:23.709Z"
- },
- "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:23.493Z"
- },
- "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:23.370Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:23.183Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:22.997Z"
- },
- "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:22.878Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:22.626Z"
- },
- "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:22.538Z"
- },
- "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:22.417Z"
- },
- "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:22.262Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:21.801Z"
- },
- "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T18:03:21.583Z"
  },
  "https://www.wrestlinginc.com/2352769/aew-triller-tv-agree-financial-settlement-lawsuit": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
