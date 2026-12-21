@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
+  "reason": "المراجعة رفضته: «رسميا» اتكتبت «رسمي» من غير ألف، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-21T08:14:00.356Z",
+  "tries": 7,
+  "lastTry": "2026-12-21T08:14:00.356Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -65,14 +73,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T06:21:01.130Z"
- },
- "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-21T06:15:13.329Z",
-  "tries": 6,
-  "lastTry": "2026-12-21T06:15:13.329Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
   "reason": "مكرر مع خبر نزل قبل كده",
