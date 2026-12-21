@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/maple-leaf-pro-wrestling-former-tna-ring-announcer-jeff-kavanaugh-passes-away-cancer-battle": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T13:24:35.152Z"
+ },
  "https://www.fightful.com/wrestling/kane-would-like-to-face-andre-the-giant-if-given-the-chance-to-face-anyone-in-wrestling-history": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2452,12 +2457,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T22:48:57.334Z"
- },
- "https://www.fightful.com/wrestling/yoh-says-he-might-join-vietnam-pro-wrestling-if-he-loses-to-sho-at-njpw-wrestle-kingdom-21": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T22:20:36.904Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T21:56:16.734Z"
  }
 }
