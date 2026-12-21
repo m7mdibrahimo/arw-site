@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mickie-james-nearly-quit-wwe-frustrations-diva-search-direction": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T00:14:24.804Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2441,12 +2446,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T20:20:26.867Z"
- },
- "https://www.fightful.com/wrestling/watch-countdown-to-the-john-cena-classic-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T20:12:46.418Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T03:11:41.585Z"
  }
 }
