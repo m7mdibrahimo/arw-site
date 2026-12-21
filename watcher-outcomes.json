@@ -1,4 +1,12 @@
 {
+ "https://www.fightful.com/wrestling/matt-hardy-wants-michael-hayes-to-induct-the-hardys-into-the-hall-of-fame": {
+  "reason": "المراجعة رفضته: علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها",
+  "retry": true,
+  "at": "2026-12-21T22:26:45.610Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T22:26:45.610Z",
+  "checks": "c4f3a98260"
+ },
  "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -7,17 +15,17 @@
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:45.314Z"
+  "at": "2026-12-21T22:25:37.739Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:45.120Z"
+  "at": "2026-12-21T22:25:37.551Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:44.998Z",
+  "at": "2026-12-21T22:25:37.438Z",
   "tries": 4,
   "lastTry": "2026-12-21T19:28:20.817Z",
   "checks": "4279e32787"
@@ -25,57 +33,57 @@
  "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:44.874Z"
+  "at": "2026-12-21T22:25:37.324Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:44.716Z"
+  "at": "2026-12-21T22:25:37.176Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:44.434Z"
+  "at": "2026-12-21T22:25:36.909Z"
  },
  "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:44.276Z"
+  "at": "2026-12-21T22:25:36.761Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:44.046Z"
+  "at": "2026-12-21T22:25:36.546Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:43.849Z"
+  "at": "2026-12-21T22:25:36.365Z"
  },
  "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:43.721Z"
+  "at": "2026-12-21T22:25:36.246Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:43.466Z"
+  "at": "2026-12-21T22:25:36.008Z"
  },
  "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:43.376Z"
+  "at": "2026-12-21T22:25:35.924Z"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:43.245Z"
+  "at": "2026-12-21T22:25:35.801Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T22:22:43.079Z"
+  "at": "2026-12-21T22:25:35.650Z"
  },
  "https://www.fightful.com/wrestling/matt-hardy-thinks-adam-copeland-christian-cage-vs-the-hardys-is-currently-the-biggest-match-you-can-offer-in-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2424,10 +2432,5 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-07)",
   "retry": false,
   "at": "2026-12-16T15:45:20.458Z"
- },
- "https://www.fightful.com/wrestling/roman-reigns-announces-the-launch-of-bk-nutrition": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T15:39:58.701Z"
  }
 }
