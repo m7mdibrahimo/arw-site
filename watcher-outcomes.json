@@ -1,23 +1,26 @@
 {
- "https://www.ringsidenews.com/mickie-james-nearly-quit-wwe-frustrations-diva-search-direction": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T00:14:24.804Z"
- },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:43.829Z"
+  "at": "2026-12-21T00:15:43.383Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:43.589Z"
+  "at": "2026-12-21T00:15:43.223Z"
+ },
+ "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
+  "retry": true,
+  "at": "2026-12-21T00:15:43.070Z",
+  "tries": 16,
+  "lastTry": "2026-12-21T00:15:43.070Z",
+  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:42.846Z",
+  "at": "2026-12-21T00:14:40.419Z",
   "tries": 2,
   "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
@@ -25,12 +28,12 @@
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:42.514Z"
+  "at": "2026-12-21T00:14:40.176Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:42.443Z",
+  "at": "2026-12-21T00:14:40.120Z",
   "tries": 4,
   "lastTry": "2026-12-20T07:07:04.678Z",
   "checks": "4279e32787"
@@ -38,47 +41,47 @@
  "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:42.330Z"
+  "at": "2026-12-21T00:14:40.030Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:42.182Z"
+  "at": "2026-12-21T00:14:39.912Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:42.049Z"
+  "at": "2026-12-21T00:14:39.805Z"
  },
  "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:41.979Z"
+  "at": "2026-12-21T00:14:39.749Z"
  },
  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:41.841Z"
+  "at": "2026-12-21T00:14:39.640Z"
  },
  "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:41.674Z"
+  "at": "2026-12-21T00:14:39.506Z"
  },
  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:41.571Z"
+  "at": "2026-12-21T00:14:39.423Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-vs-hangman-adam-page-set-for-aew-continental-classic-final-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:41.501Z"
+  "at": "2026-12-21T00:14:39.366Z"
  },
  "https://www.fightful.com/wrestling/watch-aaa-guerra-de-titanes-dec-19-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:41.320Z",
+  "at": "2026-12-21T00:14:39.220Z",
   "tries": 10,
   "lastTry": "2026-12-20T14:31:21.173Z",
   "checks": "4279e32787"
@@ -86,7 +89,12 @@
  "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:11:41.067Z"
+  "at": "2026-12-21T00:14:39.018Z"
+ },
+ "https://www.ringsidenews.com/mickie-james-nearly-quit-wwe-frustrations-diva-search-direction": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T00:14:24.804Z"
  },
  "https://www.fightful.com/wrestling/ovw-announces-new-streaming-deal": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -102,14 +110,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T23:55:58.749Z"
- },
- "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر، فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الثانية: بطولة TNA العالمية للسيدات، في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
-  "retry": true,
-  "at": "2026-12-20T23:52:20.458Z",
-  "tries": 15,
-  "lastTry": "2026-12-20T23:52:20.458Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/attack-under-the-mistletour-night-1-results-12-19": {
   "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
