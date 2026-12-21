@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/brie-bella-explains-why-losing-lot-social-media-followers-feels-win": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T13:19:37.745Z"
+ },
  "https://www.ringsidenews.com/paige-details-creepy-hotel-room-experience-ahead-december-21-wwe-raw": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2454,10 +2459,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T21:44:34.893Z"
- },
- "https://www.fightful.com/wrestling/wwe-saturday-nights-main-event-orlando-announced-for-march-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T21:40:32.119Z"
  }
 }
