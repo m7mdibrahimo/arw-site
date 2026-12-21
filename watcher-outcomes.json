@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-21T18:08:23.154Z",
+  "tries": 3,
+  "lastTry": "2026-12-21T18:08:23.154Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -104,14 +112,6 @@
   "at": "2026-12-21T17:37:46.804Z",
   "tries": 38,
   "lastTry": "2026-12-21T08:30:12.506Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-21T17:28:33.981Z",
-  "tries": 2,
-  "lastTry": "2026-12-21T17:28:33.981Z",
   "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/tna-wrestling-couldnt-afford-lose-hardys-due-massive-ticket-merchandise-revenue": {
