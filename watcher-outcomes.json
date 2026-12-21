@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/tna-wrestling-couldnt-afford-lose-hardys-due-massive-ticket-merchandise-revenue": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T17:20:50.968Z"
+ },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2445,12 +2450,5 @@
   "at": "2026-12-16T06:15:54.423Z",
   "tries": 3,
   "lastTry": "2026-12-16T06:15:54.423Z"
- },
- "https://www.fightful.com/wrestling/jevon-evans-says-he-unplugs-from-wrestling-through-music-and-cartoons-says-jey-uso-and-trick-williams-be-watching-cartoons-too": {
-  "reason": "المراجعة رفضته: فعل مثنى («يشاهدان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T05:06:21.673Z",
-  "tries": 8,
-  "lastTry": "2026-12-16T05:06:21.673Z"
  }
 }
