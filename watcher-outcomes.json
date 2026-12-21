@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2353093/aew-full-gear-2026-mjf-will-ospreay-report-nearly-took-place": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-21T19:56:41.705Z",
+  "tries": 2,
+  "lastTry": "2026-12-21T19:56:41.705Z",
+  "checks": "dd01884e6a"
+ },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -83,14 +91,6 @@
   "at": "2026-12-21T19:54:10.370Z",
   "tries": 6,
   "lastTry": "2026-12-21T19:54:10.370Z",
-  "checks": "dd01884e6a"
- },
- "https://www.wrestlinginc.com/2353093/aew-full-gear-2026-mjf-will-ospreay-report-nearly-took-place": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-21T19:43:41.310Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T19:43:41.310Z",
   "checks": "dd01884e6a"
  },
  "https://www.fightful.com/wrestling/jevon-evans-reacts-to-future-stat-that-he-could-obtain": {
