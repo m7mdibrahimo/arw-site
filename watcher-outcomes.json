@@ -2,72 +2,80 @@
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:17.254Z"
+  "at": "2026-12-21T19:28:21.060Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:17.073Z"
+  "at": "2026-12-21T19:28:20.913Z"
+ },
+ "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
+  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (270 حرف) أطول بكثير من المصدر (64 حرف) — حشو",
+  "retry": false,
+  "at": "2026-12-21T19:28:20.817Z",
+  "tries": 4,
+  "lastTry": "2026-12-21T19:28:20.817Z",
+  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:16.847Z"
+  "at": "2026-12-21T19:27:19.938Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:16.699Z"
+  "at": "2026-12-21T19:27:19.818Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:16.470Z"
+  "at": "2026-12-21T19:27:19.635Z"
  },
  "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:16.323Z"
+  "at": "2026-12-21T19:27:19.516Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:16.109Z"
+  "at": "2026-12-21T19:27:19.343Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:15.929Z"
+  "at": "2026-12-21T19:27:19.198Z"
  },
  "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:15.815Z"
+  "at": "2026-12-21T19:27:19.104Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:15.575Z"
+  "at": "2026-12-21T19:27:18.915Z"
  },
  "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:15.491Z"
+  "at": "2026-12-21T19:27:18.848Z"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:15.370Z"
+  "at": "2026-12-21T19:27:18.750Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:15.219Z"
+  "at": "2026-12-21T19:27:18.628Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T19:23:14.781Z"
+  "at": "2026-12-21T19:27:18.269Z"
  },
  "https://www.ringsidenews.com/real-reason-hardys-re-signed-tna": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -80,14 +88,6 @@
   "at": "2026-12-21T18:52:24.322Z",
   "tries": 1,
   "lastTry": "2026-12-21T18:34:57.027Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (232 حرف) أطول بكثير من المصدر (64 حرف) — حشو",
-  "retry": false,
-  "at": "2026-12-21T18:39:57.219Z",
-  "tries": 3,
-  "lastTry": "2026-12-21T18:39:57.219Z",
   "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
