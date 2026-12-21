@@ -10,35 +10,43 @@
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:31.151Z"
+  "at": "2026-12-21T03:54:30.682Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:31.044Z"
+  "at": "2026-12-21T03:54:30.511Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:30.730Z"
+  "at": "2026-12-21T03:54:30.013Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:30.580Z"
+  "at": "2026-12-21T03:54:29.773Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-on-cm-punk-and-seth-rollins-teaming-up-it-is-kind-of-suspicious-that-they-was-just-beefing-and-now-theyre-the-bestest-of-friends-kissing-and-all-that": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:30.527Z",
+  "at": "2026-12-21T03:54:29.688Z",
   "tries": 6,
   "lastTry": "2026-12-20T20:08:21.347Z",
+  "checks": "4279e32787"
+ },
+ "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي على بطولة TNA العالمية — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-21T03:54:29.546Z",
+  "tries": 26,
+  "lastTry": "2026-12-21T03:54:29.546Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:30.045Z",
+  "at": "2026-12-21T03:53:47.392Z",
   "tries": 2,
   "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
@@ -46,12 +54,12 @@
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:29.814Z"
+  "at": "2026-12-21T03:53:47.029Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:29.761Z",
+  "at": "2026-12-21T03:53:46.943Z",
   "tries": 4,
   "lastTry": "2026-12-20T07:07:04.678Z",
   "checks": "4279e32787"
@@ -59,30 +67,22 @@
  "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:29.676Z"
+  "at": "2026-12-21T03:53:46.809Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:29.564Z"
+  "at": "2026-12-21T03:53:46.629Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T03:49:29.462Z"
+  "at": "2026-12-21T03:53:46.465Z"
  },
  "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T03:40:44.680Z"
- },
- "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
-  "retry": true,
-  "at": "2026-12-21T03:32:39.220Z",
-  "tries": 25,
-  "lastTry": "2026-12-21T03:32:39.220Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
