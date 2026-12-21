@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/charlotte-flair-calls-out-becky-lynch-becoming-everything-she-accused-her": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (مجنونان/مستعدان/قضياه/أمضيا…) ممنوعة — اجمع («مجانين»، «قضوها») أو أعد صياغة الجملة («الوقت الذي قضته معه»)، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-21T14:44:06.801Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T14:44:06.801Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -58,6 +66,14 @@
   "at": "2026-12-21T14:41:29.727Z",
   "tries": 38,
   "lastTry": "2026-12-21T08:30:12.506Z",
+  "checks": "4279e32787"
+ },
+ "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T14:34:23.896Z",
+  "tries": 8,
+  "lastTry": "2026-12-21T08:31:53.840Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-ive-always-been-becky-lynchs-best-bad-guy": {
@@ -151,14 +167,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T12:17:11.323Z"
- },
- "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
-  "reason": "المراجعة رفضته: «رسميا» اتكتبت «رسمي» من غير ألف، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-21T08:31:53.840Z",
-  "tries": 8,
-  "lastTry": "2026-12-21T08:31:53.840Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2451,12 +2459,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-16T00:44:21.527Z"
- },
- "https://www.ringsidenews.com/stephanie-vaquer-calls-out-both-la-hiedra-and-flammer-for-supporting-el-cuatrero": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-15T23:17:05.978Z",
-  "tries": 1,
-  "lastTry": "2026-12-15T23:17:05.978Z"
  }
 }

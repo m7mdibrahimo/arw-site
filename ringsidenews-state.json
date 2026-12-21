@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802276114,
     802276115,
     802276121,
     802276117,
@@ -999,21 +998,34 @@
     802286291,
     802286303,
     802286293,
-    802286304
+    802286304,
+    802286220
   ],
-  "lastChecked": "2026-12-21T14:29:43.681Z",
+  "lastChecked": "2026-12-21T14:44:06.803Z",
   "feedFailures": 0,
   "waiting": [
     {
-      "title": "Nick LoPiccolo Targeted Again as Harassment Escalates After Tracking AEW Revolution Ticket Sales",
-      "link": "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales/",
-      "guid": "https://www.ringsidenews.com/?p=2286220",
-      "pubDate": "Mon, 21 Dec 2026 02:57:29 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/nick-lopiccolo-targeted-again-as-harassment-escalates-after-tracking-aew-revolution-ticket-sales-09.jpg?x43997",
+      "title": "Charlotte Flair Admits She Feared WWE Fans Would Boo Her During John Cena Promo",
+      "link": "https://www.ringsidenews.com/charlotte-flair-admits-she-feared-wwe-fans-would-boo-her-during-john-cena-promo/",
+      "guid": "https://www.ringsidenews.com/?p=2286315",
+      "pubDate": "Mon, 21 Dec 2026 14:32:37 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/11/john-cena-tells-charlotte-flair-he-wants-her-to-break-his-17-time-world-title-record-05.jpg?x43997",
       "categories": [
-        "AEW News",
-        "AEW Revolution",
-        "Nick LoPiccolo"
+        "WWE News",
+        "Charlotte Flair",
+        "John Cena"
+      ]
+    },
+    {
+      "title": "Charlotte Flair Calls Out Becky Lynch for Becoming Everything She Accused Her of Being",
+      "link": "https://www.ringsidenews.com/charlotte-flair-calls-out-becky-lynch-becoming-everything-she-accused-her/",
+      "guid": "https://www.ringsidenews.com/?p=2286314",
+      "pubDate": "Mon, 21 Dec 2026 14:29:46 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/06/charlotte-flair-addresses-real-life-tension-with-becky-lynch-during-wwe-feud-17.jpg?x43997",
+      "categories": [
+        "WWE News",
+        "Becky Lynch",
+        "Charlotte Flair"
       ]
     }
   ]
