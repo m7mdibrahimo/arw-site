@@ -477,6 +477,19 @@ export function fixTournamentAsNewTitle(text: string, sourceText: string): strin
   return text.replace(/(?<![ء-ي])((?:ال)?(?:إعلان|إقامة|تنظيم|إطلاق)\s+(?:عن\s+)?)بطولة\s+جديدة(?![ء-ي])/g, "$1بطولة إقصائية على اللقب");
 }
 /**
+ * «Isn't expected to wrestle for the majority of 2027» was written «تغيب طوال عام 2027» (INCIDENTS #1803). Only for a
+ * year the source calls «most/the majority of» and never «all/the rest of».
+ */
+export function fixMostOfYearAsWhole(text: string, sourceText: string): string {
+  const src = String(sourceText || "");
+  if (!text) return text;
+  return text.replace(/(?<![ء-ي])(?:طوال|طيلة|كامل)\s+((?:عام\s+|سنة\s+)?)(20\d\d)(?!\d)/g, (whole, word, year) => {
+    const most = new RegExp(`\\b(?:majority|most|bulk)\\s+of\\s+(?:the\\s+year\\s+)?${year}\\b`, "i").test(src);
+    const all = new RegExp(`\\b(?:all|entire(?:ty)?|whole|rest|remainder|throughout)\\s+(?:of\\s+)?(?:the\\s+year\\s+)?${year}\\b`, "i").test(src);
+    return most && !all ? `معظم ${word}${year}` : whole;
+  });
+}
+/**
  * A results report written while the show is still on: the source lists the finishes so far with no «Main Event»
  * label, and the writer called the last finish it had «الحدث الرئيسي». UFC 334: Gane vs. Hokit labelled McKinney vs.
  * Miller (a prelim) the main event an hour before Gane vs. Hokit happened (INCIDENTS #1317). When the source title
@@ -1048,6 +1061,11 @@ export function titleVagueTopic(title: string): string | null {
   // «السبب وراء فوز داميان بريست ببطولة …» copied «Reason Behind …» and kept the reason itself for the text (INCIDENTS
   // #1802). A headline that gives it («سبب غياب … يعود إلى إصابة») or a colon stays.
   if (/^(?:(?:تقارير|تقرير)\s*:\s*)?(?:ال)?(?:سبب|أسباب)\s+[^:]*$/.test(t) && !/(?<![ء-ي])(?:هو|هي|كان|كانت|جاء|[يت]عود|[يت]كمن|[يت]رتبط|[يت]تعلق)(?![ء-ي])/.test(t)) return t;
+  // «خطط WWE الأصلية لفترة احتفاظ آيو سكاي ببطولة …» copied «WWE's Original Plans for …» and kept the plan itself for the
+  // text (INCIDENTS #1803). A verb («… انهارت في اللحظة الأخيرة») or a colon gives the news and stays.
+  const namedPlans = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?((?:ال)?خطط\s[^:]*)$/);
+  if (namedPlans && /(?<![ء-ي])(?:ال)?(?:أصلية|مستقبلية|محتملة|سابقة|مبدئية)(?![ء-ي])/.test(namedPlans[1])
+    && !/(?<![ء-ي])(?:[وف]?[يت][ء-ي]{2,}|قد|كان|سي[ء-ي]{3,}|(?!ال)[ء-ي]{2,}[^اي\s]ت)(?![ء-ي])/.test(namedPlans[1])) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
