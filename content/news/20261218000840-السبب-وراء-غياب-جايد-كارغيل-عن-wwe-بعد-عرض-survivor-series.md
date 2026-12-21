@@ -1,6 +1,7 @@
 ---
 federation: WWE
-title: "السبب وراء غياب جايد كارغيل عن WWE بعد عرض Survivor Series"
+title: "جايد كارغيل تؤكد غيابها عن WWE لفترة من أجل التعافي بعد عرض Survivor Series"
+permalink: "/news/السبب-وراء-غياب-جايد-كارغيل-عن-wwe-بعد-عرض-survivor-series/index.html"
 date: 2026-12-18T00:08:40.000+03:00
 published_at: 2026-12-17T21:10:51.714Z
 source_id: 802284555

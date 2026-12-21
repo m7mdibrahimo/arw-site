@@ -459,6 +459,15 @@ export function fixGroupStageAsTournamentEnd(text: string, sourceText: string): 
   return text.replace(/(?<![ء-ي])(?:اختتمت|انتهت)\s+(?:منافسات\s+)?بطولة(?![ء-ي])/g, "انتهت مرحلة المجموعات في بطولة");
 }
 /**
+ * «عرض Sábado De Coliseo … في صالة أرينا مكسيكو» while the source says Arena Coliseo: CMLL runs both halls in Mexico City
+ * and the writer always picked the famous one, in four reports (INCIDENTS #1802). Only when the source never names Arena México.
+ */
+export function fixArenaColiseo(text: string, sourceText: string): string {
+  const src = String(sourceText || "");
+  if (!text || !/\bArena\s+Coliseo\b/i.test(src) || /\bArena\s+M[eé]xico/i.test(src)) return text;
+  return text.replace(/(?<![ء-ي])أرينا\s+(?:مكسيكو|ميكسيكو|المكسيك)(?![ء-ي])/g, "أرينا كوليسيو");
+}
+/**
  * «Whether Pearce announces a tournament, vacates the championship…» was written «إعلان بطولة جديدة», which reads as a
  * brand-new title (INCIDENTS #1801). Only when the source speaks of a tournament and of no new championship.
  */
@@ -1036,6 +1045,9 @@ export function titleVagueTopic(title: string): string | null {
   // news (IYO SKY out for most of 2027) (INCIDENTS #1801).
   const plans = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?((?:ال)?خطط\s+(?:[^\s:]+\s+){1,3}(?:بشأن|بخصوص|حول)\s[^:]*)$/);
   if (plans && !/(?<![ء-ي])(?:[وف]?[يت][ء-ي]{2,}|قد|سي[ء-ي]{3,})(?![ء-ي])/.test(plans[1])) return t;
+  // «السبب وراء فوز داميان بريست ببطولة …» copied «Reason Behind …» and kept the reason itself for the text (INCIDENTS
+  // #1802). A headline that gives it («سبب غياب … يعود إلى إصابة») or a colon stays.
+  if (/^(?:(?:تقارير|تقرير)\s*:\s*)?(?:ال)?(?:سبب|أسباب)\s+[^:]*$/.test(t) && !/(?<![ء-ي])(?:هو|هي|كان|كانت|جاء|[يت]عود|[يت]كمن|[يت]رتبط|[يت]تعلق)(?![ء-ي])/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
@@ -1368,7 +1380,8 @@ const RULES: Rule[] = [
   // «خلال استضافتها في برنامج أن المخطط…» — the show/podcast name was dropped and the sentence has no name after «برنامج» (INCIDENTS #594)
   { code: "dropped_show_name", severity: "error", re: /(?<![ء-ي])(?:في|خلال|عبر|على)\s+(?:برنامج|بودكاست)\s+(?:أن|إن|حيث|التي|الذي)(?![ء-ي])/g, message: "«في برنامج» وبعدها مباشرة «أن/حيث» — اسم البرنامج اتشال (حصل: «استضافتها في برنامج أن المخطط»). اكتب اسم البرنامج من المصدر أو احذف «في برنامج»", fields: ["title", "body"] },
   // Latin letters glued to an Arabic stem that is not a prefix: «يOH» (for YOH), «نagai», «إيفيs» — a name half-transliterated (INCIDENTS #438)
-  { code: "mixed_script_word", severity: "error", re: /(?<![ء-ي])(?!(?:و|ب|ل|ك|ف|ال|لل|وال|بال|كال|فال|وب|ول|وبال|ولل|فب|فل|وس|س)\u0640?(?=[A-Za-z]))[ء-ي]+(?=[A-Za-z])/g, message: "حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي", fields: ["title", "body"] },
+  // …and an accented letter counts too: «مكارá» (Makará), «مغنético» (Magnético) passed because á/é are not A-Z (INCIDENTS #1802)
+  { code: "mixed_script_word", severity: "error", re: /(?<![ء-ي])(?!(?:و|ب|ل|ك|ف|ال|لل|وال|بال|كال|فال|وب|ول|وبال|ولل|فب|فل|وس|س)\u0640?(?=[A-Za-zÀ-ÖØ-öø-ɏ]))[ء-ي]+(?=[A-Za-zÀ-ÖØ-öø-ɏ])/g, message: "حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي", fields: ["title", "body"] },
   // Noun duals the verb-dual check above does not see: «إضافة نزالين»، «مواجهتين» (INCIDENTS #438)
   { code: "punt_kick_wording", severity: "error", re: /(?<![ء-ي])[وفبلك]?(?:ال)?ركلة\s+(?:ال)?(?:قاضية|مباشرة)(?![ء-ي])|(?<![ء-ي])[وفبلك]?(?:ال)?بانت\s+(?:ال)?قاضية(?![ء-ي])|ضربة\s+قاضية\s+باستخدام/g, message: "Punt Kick تتكتب «ركلة البانت» — مش «الركلة القاضية/المباشرة» (الضربة القاضية = KO)", fields: ["title", "body"] },
   // Arabic word glued to an English possessive: «جوش بارنيت's Bloodsport X» — write the whole name in English (INCIDENTS #1091)
@@ -2284,7 +2297,7 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
     if (pair) issues.push({ code: "pair_singular_verb", severity: "error", field, message: "بعد اسمين بينهم «و» الفعل يبقى جمع: «أن إيفانز وبينتا يستعدون» مش «يستعد» (ومن غير مثنى)", excerpt: excerptAround(text, pair.index, pair.match.length) });
   }
   const vagueTopic = titleVagueTopic(title || "");
-  if (vagueTopic) issues.push({ code: "title_vague_topic", severity: "error", field: "title", message: "العنوان موضوع عام من غير خبر («مستقبل…»، «آخر المستجدات حول…») — اكتب اللي حصل أو هيحصل («اتحاد TNA يخطط لتسجيل عروض Xplosion في صالة OVW»)", excerpt: vagueTopic });
+  if (vagueTopic) issues.push({ code: "title_vague_topic", severity: "error", field: "title", message: "العنوان موضوع عام من غير خبر («مستقبل…»، «آخر المستجدات حول…»، «السبب وراء…») — اكتب اللي حصل أو السبب نفسه أو هيحصل («اتحاد TNA يخطط لتسجيل عروض Xplosion في صالة OVW»)", excerpt: vagueTopic });
   // «… يتضمن نزالا على بطولة» (WWE NXT November 24 story, 2026-11-18): the headline ends on an indefinite
   // «بطولة/لقب» and never says WHICH championship — the reader learns nothing. Name it (INCIDENTS #1394).
   const bareTitle = /(?<![\u0621-\u064A])(?:على|ب|في)\s+(?:بطولة|لقب)\s*$/.exec((title || "").trim());
