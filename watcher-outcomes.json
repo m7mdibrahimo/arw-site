@@ -1,23 +1,18 @@
 {
- "https://www.fightful.com/wrestling/ovw-announces-new-streaming-deal": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T00:02:59.047Z"
- },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:23.414Z"
+  "at": "2026-12-21T00:05:10.394Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:23.253Z"
+  "at": "2026-12-21T00:05:10.230Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:22.692Z",
+  "at": "2026-12-21T00:05:09.620Z",
   "tries": 2,
   "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
@@ -25,12 +20,12 @@
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:22.452Z"
+  "at": "2026-12-21T00:05:09.369Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:22.397Z",
+  "at": "2026-12-21T00:05:09.311Z",
   "tries": 4,
   "lastTry": "2026-12-20T07:07:04.678Z",
   "checks": "4279e32787"
@@ -38,47 +33,47 @@
  "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:22.309Z"
+  "at": "2026-12-21T00:05:09.221Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:22.194Z"
+  "at": "2026-12-21T00:05:09.103Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:22.089Z"
+  "at": "2026-12-21T00:05:08.992Z"
  },
  "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:22.034Z"
+  "at": "2026-12-21T00:05:08.931Z"
  },
  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:21.927Z"
+  "at": "2026-12-21T00:05:08.818Z"
  },
  "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:21.796Z"
+  "at": "2026-12-21T00:05:08.680Z"
  },
  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:21.716Z"
+  "at": "2026-12-21T00:05:08.592Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-vs-hangman-adam-page-set-for-aew-continental-classic-final-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:21.660Z"
+  "at": "2026-12-21T00:05:08.533Z"
  },
  "https://www.fightful.com/wrestling/watch-aaa-guerra-de-titanes-dec-19-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:21.519Z",
+  "at": "2026-12-21T00:05:08.387Z",
   "tries": 10,
   "lastTry": "2026-12-20T14:31:21.173Z",
   "checks": "4279e32787"
@@ -86,7 +81,12 @@
  "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T00:01:21.318Z"
+  "at": "2026-12-21T00:05:08.183Z"
+ },
+ "https://www.fightful.com/wrestling/ovw-announces-new-streaming-deal": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T00:02:59.047Z"
  },
  "https://www.fightful.com/wrestling/ilja-dragunov-retains-aew-national-title-at-aew-worlds-end-buy-in": {
   "reason": "مكرر مع خبر نزل قبل كده",
