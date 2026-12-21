@@ -1,26 +1,26 @@
 {
- "https://www.fightful.com/wrestling/wxw-26th-anniversary-results-12-19": {
-  "reason": "المراجعة رفضته: اسم في الخبر العربي مختلف عن الإنجليزي: Pure Championship — انقل الاسم أو اللقب كما في المصدر (آش/إم/هيذر باي إليغانس مصارعات مختلفات، و«بيور» لقب غير بطولة السيدات العالمية)، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي، المواجهة الثالثة: نزال فردي — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-21T01:18:34.874Z",
-  "tries": 4,
-  "lastTry": "2026-12-21T01:18:34.874Z",
-  "checks": "4279e32787"
- },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:32.370Z"
+  "at": "2026-12-21T01:23:07.767Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:32.220Z"
+  "at": "2026-12-21T01:23:07.523Z"
+ },
+ "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
+  "reason": "المراجعة رفضته: أغلب نزالات التقرير من غير سطر «🏆 الفائز»",
+  "retry": true,
+  "at": "2026-12-21T01:23:07.299Z",
+  "tries": 19,
+  "lastTry": "2026-12-21T01:23:07.299Z",
+  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:31.676Z",
+  "at": "2026-12-21T01:22:01.604Z",
   "tries": 2,
   "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
@@ -28,12 +28,12 @@
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:31.439Z"
+  "at": "2026-12-21T01:22:01.241Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:31.382Z",
+  "at": "2026-12-21T01:22:01.157Z",
   "tries": 4,
   "lastTry": "2026-12-20T07:07:04.678Z",
   "checks": "4279e32787"
@@ -41,57 +41,57 @@
  "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:31.289Z"
+  "at": "2026-12-21T01:22:01.025Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:31.176Z"
+  "at": "2026-12-21T01:22:00.852Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:31.074Z"
+  "at": "2026-12-21T01:22:00.693Z"
  },
  "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:31.021Z"
+  "at": "2026-12-21T01:22:00.611Z"
  },
  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:30.915Z"
+  "at": "2026-12-21T01:22:00.449Z"
  },
  "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:30.787Z"
+  "at": "2026-12-21T01:22:00.253Z"
  },
  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:30.705Z"
+  "at": "2026-12-21T01:22:00.130Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-vs-hangman-adam-page-set-for-aew-continental-classic-final-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:30.649Z"
+  "at": "2026-12-21T01:22:00.046Z"
  },
  "https://www.fightful.com/wrestling/watch-aaa-guerra-de-titanes-dec-19-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:17:30.511Z",
+  "at": "2026-12-21T01:21:59.833Z",
   "tries": 10,
   "lastTry": "2026-12-20T14:31:21.173Z",
   "checks": "4279e32787"
  },
- "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
+ "https://www.fightful.com/wrestling/wxw-26th-anniversary-results-12-19": {
+  "reason": "المراجعة رفضته: اسم في الخبر العربي مختلف عن الإنجليزي: Pure Championship — انقل الاسم أو اللقب كما في المصدر (آش/إم/هيذر باي إليغانس مصارعات مختلفات، و«بيور» لقب غير بطولة السيدات العالمية)، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي، المواجهة الثالثة: نزال فردي — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
-  "at": "2026-12-21T01:00:28.897Z",
-  "tries": 18,
-  "lastTry": "2026-12-21T01:00:28.897Z",
+  "at": "2026-12-21T01:18:34.874Z",
+  "tries": 4,
+  "lastTry": "2026-12-21T01:18:34.874Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
