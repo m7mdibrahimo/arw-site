@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-21T03:02:15.835Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T03:02:15.835Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2453,10 +2461,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T20:33:41.918Z"
- },
- "https://www.fightful.com/wrestling/speedball-mike-bailey-says-he-and-andrade-el-idolo-are-keeping-united-empire-united-in-the-us-says-things-in-japan-are-a-little-bit-weird": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T20:31:21.465Z"
  }
 }
