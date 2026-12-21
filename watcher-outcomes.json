@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/tony-khan-claims-aew-revolution-2027-already-broken-companys-us-gate-record": {
+  "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
+  "retry": false,
+  "at": "2026-12-21T02:19:03.293Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T02:19:03.293Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2447,10 +2455,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T20:25:37.773Z"
- },
- "https://www.fightful.com/wrestling/jevon-evans-says-he-trick-williams-and-oba-femi-have-their-own-group-chat-called-nxt3": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T20:22:40.671Z"
  }
 }
