@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802276143,
     802276131,
     802276150,
     802276155,
@@ -999,9 +998,10 @@
     802286220,
     802286315,
     802286320,
-    802286330
+    802286330,
+    802286314
   ],
-  "lastChecked": "2026-12-21T15:07:52.051Z",
+  "lastChecked": "2026-12-21T15:14:08.049Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1013,18 +1013,6 @@
       "categories": [
         "TNA Wrestling News",
         "Enzo Amore"
-      ]
-    },
-    {
-      "title": "Charlotte Flair Calls Out Becky Lynch for Becoming Everything She Accused Her of Being",
-      "link": "https://www.ringsidenews.com/charlotte-flair-calls-out-becky-lynch-becoming-everything-she-accused-her/",
-      "guid": "https://www.ringsidenews.com/?p=2286314",
-      "pubDate": "Mon, 21 Dec 2026 14:29:46 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/06/charlotte-flair-addresses-real-life-tension-with-becky-lynch-during-wwe-feud-17.jpg?x43997",
-      "categories": [
-        "WWE News",
-        "Becky Lynch",
-        "Charlotte Flair"
       ]
     }
   ]
