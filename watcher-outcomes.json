@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-21T22:46:06.167Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -97,11 +102,6 @@
   "tries": 1,
   "lastTry": "2026-12-21T22:26:45.610Z",
   "checks": "c4f3a98260"
- },
- "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-21T22:26:34.210Z"
  },
  "https://www.fightful.com/wrestling/matt-hardy-thinks-adam-copeland-christian-cage-vs-the-hardys-is-currently-the-biggest-match-you-can-offer-in-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
