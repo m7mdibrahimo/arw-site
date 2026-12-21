@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2352769/aew-triller-tv-agree-financial-settlement-lawsuit": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T17:59:47.330Z"
+ },
  "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2441,12 +2446,5 @@
   "at": "2026-12-16T08:15:48.685Z",
   "tries": 9,
   "lastTry": "2026-12-16T08:08:44.310Z"
- },
- "https://www.fightful.com/wrestling/aew-tnt-and-tbs-title-bouts-added-to-12-16-aew-dynamite-collision": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، نص الخبر قصير جدًا أو فاضي",
-  "retry": true,
-  "at": "2026-12-16T08:11:29.828Z",
-  "tries": 7,
-  "lastTry": "2026-12-16T08:11:29.828Z"
  }
 }
