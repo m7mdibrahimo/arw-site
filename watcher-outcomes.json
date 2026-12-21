@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2351041/chelsea-green-lucha-underground-wwe-penta-2018": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T13:40:35.109Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2452,10 +2457,5 @@
   "at": "2026-12-15T22:51:21.999Z",
   "tries": 4,
   "lastTry": "2026-12-15T21:13:54.018Z"
- },
- "https://www.fightful.com/wrestling/watch-john-cena-classic-championship-ceremony-post-show-dec-14-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:49:52.746Z"
  }
 }
