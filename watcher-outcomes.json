@@ -1,61 +1,53 @@
 {
- "https://www.ringsidenews.com/enzo-amore-explains-why-he-rejected-multiple-offers-join-tna": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-21T15:07:52.049Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T15:07:52.049Z",
-  "checks": "4279e32787"
- },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:44.153Z"
+  "at": "2026-12-21T15:15:50.914Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:43.958Z"
+  "at": "2026-12-21T15:15:50.718Z"
  },
  "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:43.861Z"
+  "at": "2026-12-21T15:15:50.593Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:43.663Z"
+  "at": "2026-12-21T15:15:50.339Z"
  },
  "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:43.593Z"
+  "at": "2026-12-21T15:15:50.249Z"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:43.495Z"
+  "at": "2026-12-21T15:15:50.123Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:43.373Z"
+  "at": "2026-12-21T15:15:49.965Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:43.012Z"
+  "at": "2026-12-21T15:15:49.501Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:42.837Z"
+  "at": "2026-12-21T15:15:49.279Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-on-cm-punk-and-seth-rollins-teaming-up-it-is-kind-of-suspicious-that-they-was-just-beefing-and-now-theyre-the-bestest-of-friends-kissing-and-all-that": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:42.775Z",
+  "at": "2026-12-21T15:15:49.201Z",
   "tries": 6,
   "lastTry": "2026-12-20T20:08:21.347Z",
   "checks": "4279e32787"
@@ -63,9 +55,17 @@
  "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T15:06:42.673Z",
+  "at": "2026-12-21T15:15:49.065Z",
   "tries": 38,
   "lastTry": "2026-12-21T08:30:12.506Z",
+  "checks": "4279e32787"
+ },
+ "https://www.ringsidenews.com/enzo-amore-explains-why-he-rejected-multiple-offers-join-tna": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-21T15:07:52.049Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T15:07:52.049Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-ive-always-been-becky-lynchs-best-bad-guy": {
