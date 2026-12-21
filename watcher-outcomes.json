@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/nikki-bella-going-mystery-date-struggling-single-43": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T12:58:21.420Z"
+ },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2454,10 +2459,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-15T20:56:58.480Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-12-7-records-2-3m-global-views-on-netflix": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T20:53:18.294Z"
  }
 }
