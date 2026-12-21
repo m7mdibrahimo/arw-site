@@ -1555,7 +1555,7 @@ test("INCIDENTS #1076: dual forms in quotes become plural", async () => {
 // INCIDENTS #1093: Liv Morgan is the Women's World Champion, not «بطلة WWE للسيدات».
 test("Liv Morgan's title keeps «العالمية» (INCIDENTS #1093)", async () => {
   const { applyCorrections } = await import("../scripts/news-qa");
-  assert.equal(applyCorrections("مواجهة بطلة WWE للسيدات ليف مورغان"), "مواجهة بطلة WWE العالمية للسيدات ليف مورغان");
+  assert.equal(applyCorrections("مواجهة بطلة WWE للسيدات ليف مورغان"), "مواجهة بطلة العالم للسيدات ليف مورغان"); // «العالمية» form dropped by the style guide (INCIDENTS #1687, #1799)
 });
 
 // INCIDENTS #1107: «Mone's» / «make Mone cry» (accent dropped from the surname alone) and «مجالات بث عروض اللياقة».

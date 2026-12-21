@@ -787,7 +787,11 @@ export function womensTitleFromSource(text: string, source: string): string {
   const world = /\bWomen['’]?s World (?:Champion|Title)/i.test(source);
   const wwe = /\bWWE Women['’]?s (?:Champion|Title)/i.test(source);
   if (!world && !wwe) return text;
-  return text.replace(/(بطول[ةات]+|لقب) WWE العالمي(?:ة)? للسيدات/g, (_m, w) => world ? `${w} العالم للسيدات` : `${w} WWE للسيدات`);
+  const out = text.replace(/(بطول[ةات]+|لقب) WWE العالمي(?:ة)? للسيدات/g, (_m, w) => world ? `${w} العالم للسيدات` : `${w} WWE للسيدات`);
+  // «ليف مورغان تدافع عن بطولة WWE للسيدات» for "WWE Women's World Title" (INCIDENTS #1799): when the source names only the
+  // world title (no other "Women's Championship" in it), «بطولة WWE للسيدات» is the SmackDown title it never mentions.
+  if (!world || wwe || /\bWomen['’]?s (?:Champion|Title)/i.test(source)) return out;
+  return out.replace(/(بطول[ةات]+|لقب|بطلة) WWE للسيدات(?![ء-ي])/g, "$1 العالم للسيدات");
 }
 
 /** «ذا أوسوز | فريق ذا 946» is two tags glued in one (three stories, INCIDENTS #1687): each name is its own tag page. */
@@ -1186,6 +1190,10 @@ const RULES: Rule[] = [
   // every story, show and nostalgia page was that typo.
   // «وأأنشطته» for «وأنشطته» went live (Steve Austin story, INCIDENTS #1534): the classes above leave «أ» out, and no
   // word in any story starts with «أأ» — it is always a hamza typed twice.
+  // «قبل الدخول في ععداوة مع رومان رينز» went live (The Vision story, INCIDENTS #1799): the doubled letter at the very start
+  // of a bare word, no prefix. The same letters as above are left out (م ت ن ي … start real words: «ممكن»، «تتويج»); across
+  // every story and show page, title and body, the only hit was that typo.
+  { code: "doubled_first_letter", severity: "error", re: new RegExp(`(?<![${AR}])(?![ماتنيلأإآءوهبكفد])([${AR}])\\1[${AR}]+`, "g"), message: "حرف مكتوب مرتين في أول الكلمة («ععداوة») — غلطة كتابة", fields: ["title", "body"] },
   { code: "doubled_first_letter", severity: "error", re: /(?<![\u0621-\u064A])[وفبلك]?أأ[\u0621-\u064A]*/g, message: "«أ» مكتوبة مرتين في أول الكلمة («وأأنشطته») — غلطة كتابة", fields: ["title", "body"] },
   // «لابتتعاده» for «لابتعاده» went live (Ilja Dragunov story, INCIDENTS #1539): no word in any story, show or nostalgia
   // page has «ابتت» — it is always «ت» typed twice in a «ابتعاد/ابتكار/ابتسامة» word.
