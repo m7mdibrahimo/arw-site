@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/leon-slater-expected-leave-tna-wrestling-contract-expiration-approaches": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T17:13:39.730Z"
+ },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2447,12 +2452,5 @@
   "at": "2026-12-16T05:06:21.673Z",
   "tries": 8,
   "lastTry": "2026-12-16T05:06:21.673Z"
- },
- "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-spoilers-12-15-26": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-16T04:28:27.780Z",
-  "tries": 3,
-  "lastTry": "2026-12-16T04:28:27.780Z"
  }
 }
