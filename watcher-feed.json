@@ -1,5 +1,15 @@
 [
   {
+    "id": 345097,
+    "link": "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca/",
+    "date": "2026-12-21T13:00:35",
+    "date_gmt": "2026-12-21T18:00:35",
+    "title": {
+      "rendered": "Watch: AEW Revolution Rally at SoFi Stadium | 12/21/26, Los Angeles, CA"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21130038/maxresdefault-123.jpg"
+  },
+  {
     "id": 345081,
     "link": "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us/",
     "date": "2026-12-21T12:52:51",
@@ -288,15 +298,5 @@
       "rendered": "CM Punk And Seth Rollins Kiss Turned Into Renaissance Painting"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20204409/956580190_18669500869014050_462150886872760175_n-1.jpg"
-  },
-  {
-    "id": 345015,
-    "link": "https://www.fightful.com/wrestling/wxw-26th-anniversary-results-12-19/",
-    "date": "2026-12-20T19:21:11",
-    "date_gmt": "2026-12-21T00:21:11",
-    "title": {
-      "rendered": "wXw 26th Anniversary Results (12/19)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20192024/HZsaTBNXcAIU58m.jpg.webp"
   }
 ]
