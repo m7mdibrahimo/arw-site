@@ -1,5 +1,35 @@
 [
   {
+    "id": 5138380783,
+    "link": "https://www.wrestlinginc.com/2352531/spoiler-ej-nduka-aew-wwe-nxt-tna-wrestling-debut/",
+    "date": "Mon, 21 Dec 2026 16:30:05 +0000",
+    "date_gmt": "2026-12-21T16:30:05.000Z",
+    "title": {
+      "rendered": "Spoiler: Former AEW Star & WWE NXT Talent Debuts In TNA Wrestling"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/spoiler-former-aew-star-wwe-nxt-talent-debuts-in-tna-wrestling/l-intro-1797869642.jpg"
+  },
+  {
+    "id": 3621041257,
+    "link": "https://www.wrestlinginc.com/2352001/wwezilla-fatu-pro-wrestling-journey-saved-life/",
+    "date": "Mon, 21 Dec 2026 16:30:00 +0000",
+    "date_gmt": "2026-12-21T16:30:00.000Z",
+    "title": {
+      "rendered": "WWE's Zilla Fatu On Pro Wrestling Journey: 'This S*** Saved My Life'"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-zilla-fatu-on-pro-wrestling-journey-this-s-saved-my-life/l-intro-1797849961.jpg"
+  },
+  {
+    "id": 4054864916,
+    "link": "https://www.wrestlinginc.com/2352511/tony-khan-aew-revolution-2027-multi-million-dollar-gate-sofi-stadium/",
+    "date": "Mon, 21 Dec 2026 16:23:27 +0000",
+    "date_gmt": "2026-12-21T16:23:27.000Z",
+    "title": {
+      "rendered": "Tony Khan Says AEW Revolution 2027 Is Already Looking At A Multi-Million Dollar Gate"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tony-khan-says-aew-revolution-2027-is-already-looking-at-a-multi-million-dollar-gate/l-intro-1797870098.jpg"
+  },
+  {
     "id": 4472058735,
     "link": "https://www.wrestlinginc.com/2352442/aew-njpw-mjf-surprises-crowd-hours-winning-world-title/",
     "date": "Mon, 21 Dec 2026 16:00:47 +0000",
@@ -168,35 +198,5 @@
       "rendered": "AEW's Tony Schiavone Provides Update On Mike Tenay"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-tony-schiavone-provides-update-on-mike-tenay/l-intro-1797528080.jpg"
-  },
-  {
-    "id": 4360297478,
-    "link": "https://www.wrestlinginc.com/2351690/dangerous-new-level-cyberpunk-entrance-aew-worlds-end-2026/",
-    "date": "Sun, 20 Dec 2026 19:20:12 +0000",
-    "date_gmt": "2026-12-20T19:20:12.000Z",
-    "title": {
-      "rendered": "Backstage Details On Dangerous New Level's Cyberpunk Entrance At AEW Worlds End 2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-details-on-dangerous-new-levels-cyberpunk-entrance-at-aew-worlds-end-2026/l-intro-1797794247.jpg"
-  },
-  {
-    "id": 1697465848,
-    "link": "https://www.wrestlinginc.com/2349253/wwe-cody-rhodes-paul-heyman-three-keys-wrestling-promos/",
-    "date": "Sun, 20 Dec 2026 18:00:00 +0000",
-    "date_gmt": "2026-12-20T18:00:00.000Z",
-    "title": {
-      "rendered": "WWE's Cody Rhodes & Paul Heyman Explain Three Keys To Wrestling Promos"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-cody-rhodes-paul-heyman-explain-three-keys-to-wrestling-promos/l-intro-1797522786.jpg"
-  },
-  {
-    "id": 1059003424,
-    "link": "https://www.wrestlinginc.com/2351664/wwe-oba-femi-backstage-update-expected-return-timeframe/",
-    "date": "Sun, 20 Dec 2026 17:38:04 +0000",
-    "date_gmt": "2026-12-20T17:38:04.000Z",
-    "title": {
-      "rendered": "Backstage Update On Oba Femi's Expected WWE Return Timeframe"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-oba-femis-expected-wwe-return-timeframe/l-intro-1797787979.jpg"
   }
 ]

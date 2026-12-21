@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2352531/spoiler-ej-nduka-aew-wwe-nxt-tna-wrestling-debut": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T16:41:22.407Z"
+ },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2453,12 +2458,5 @@
   "at": "2026-12-16T03:18:00.466Z",
   "tries": 4,
   "lastTry": "2026-12-16T03:18:00.466Z"
- },
- "https://www.fightful.com/wrestling/iyo-sky-mysteriously-attacked-outside-of-wwe-performance-center": {
-  "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي",
-  "retry": true,
-  "at": "2026-12-16T02:22:23.727Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T02:22:23.727Z"
  }
 }
