@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/why-kane-decided-pursue-career-politics": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-21T13:50:10.426Z",
+  "tries": 2,
+  "lastTry": "2026-12-21T13:50:10.426Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -59,14 +67,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T13:47:41.571Z"
- },
- "https://www.ringsidenews.com/why-kane-decided-pursue-career-politics": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-21T13:46:08.664Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T13:46:08.664Z",
-  "checks": "4279e32787"
  },
  "https://www.ringsidenews.com/busta-rhymes-son-reveals-he-still-beef-kurt-angle-2002-wwe-incident": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
