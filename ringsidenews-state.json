@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802276168,
     802276191,
     802276181,
     802276179,
@@ -999,22 +998,10 @@
     802286329,
     802286353,
     802286358,
-    802286366
+    802286366,
+    802286347
   ],
-  "lastChecked": "2026-12-21T16:26:57.734Z",
+  "lastChecked": "2026-12-21T16:30:43.097Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Enzo Amore Defends WWE’s Booking of Big Cass Against Burial Accusations",
-      "link": "https://www.ringsidenews.com/enzo-amore-defends-wwes-booking-big-cass-against-burial-accusations/",
-      "guid": "https://www.ringsidenews.com/?p=2286347",
-      "pubDate": "Mon, 21 Dec 2026 15:51:16 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/enzo-amore-defends-wwes-booking-of-big-cass-against-burial-accusations-09.jpg?x43997",
-      "categories": [
-        "WWE News",
-        "Big Bill",
-        "Enzo Amore"
-      ]
-    }
-  ]
+  "waiting": []
 }
