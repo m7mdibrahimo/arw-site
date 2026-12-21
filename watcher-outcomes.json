@@ -1,18 +1,26 @@
 {
+ "https://www.fightful.com/wrestling/greektown-11th-anniversary-results-and-stream-12-19": {
+  "reason": "المراجعة رفضته: فعل مثنى («وسيباستيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-21T01:57:12.684Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T01:57:12.684Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:56.425Z"
+  "at": "2026-12-21T01:56:51.547Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:56.197Z"
+  "at": "2026-12-21T01:56:51.349Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:55.377Z",
+  "at": "2026-12-21T01:56:50.631Z",
   "tries": 2,
   "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
@@ -20,12 +28,12 @@
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:55.019Z"
+  "at": "2026-12-21T01:56:50.318Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:54.937Z",
+  "at": "2026-12-21T01:56:50.247Z",
   "tries": 4,
   "lastTry": "2026-12-20T07:07:04.678Z",
   "checks": "4279e32787"
@@ -33,42 +41,42 @@
  "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:54.802Z"
+  "at": "2026-12-21T01:56:50.132Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:54.634Z"
+  "at": "2026-12-21T01:56:49.977Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:54.470Z"
+  "at": "2026-12-21T01:56:49.835Z"
  },
  "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:54.384Z"
+  "at": "2026-12-21T01:56:49.763Z"
  },
  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:54.227Z"
+  "at": "2026-12-21T01:56:49.627Z"
  },
  "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:54.029Z"
+  "at": "2026-12-21T01:56:49.459Z"
  },
  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:53.909Z"
+  "at": "2026-12-21T01:56:49.356Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-vs-hangman-adam-page-set-for-aew-continental-classic-final-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T01:53:53.826Z"
+  "at": "2026-12-21T01:56:49.283Z"
  },
  "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
   "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الثانية: بطولة TNA العالمية للسيدات، المواجهة الثالثة: نزال فردي، في التقرير 2 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
@@ -2444,10 +2452,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T20:22:40.671Z"
- },
- "https://www.fightful.com/wrestling/aew-files-to-trademark-three-count-club": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T20:21:59.305Z"
  }
 }

@@ -1,5 +1,15 @@
 [
   {
+    "id": 345018,
+    "link": "https://www.fightful.com/wrestling/greektown-11th-anniversary-results-and-stream-12-19/",
+    "date": "2026-12-20T20:54:16",
+    "date_gmt": "2026-12-21T01:54:16",
+    "title": {
+      "rendered": "Greektown 11th Anniversary Results And Stream (12/19)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20205418/maxresdefault-121.jpg"
+  },
+  {
     "id": 345020,
     "link": "https://www.fightful.com/wrestling/cm-punk-and-seth-rollins-kiss-turned-into-renaissance-painting/",
     "date": "2026-12-20T20:45:48",
@@ -288,15 +298,5 @@
       "rendered": "Tony Khan Confirms Swerve Strickland Is Dealing With An Ankle Injury"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/24223441/HJIaPeKWIAApc1j-e1779676492246.jpg"
-  },
-  {
-    "id": 344945,
-    "link": "https://www.fightful.com/wrestling/tony-khan-addresses-report-about-aew-signing-physical-media-distribution-deal-with-mvd-entertainment-group/",
-    "date": "2026-12-20T02:10:21",
-    "date_gmt": "2026-12-20T07:10:21",
-    "title": {
-      "rendered": "Tony Khan Addresses Report About AEW Signing Physical Media Distribution Deal With MVD Entertainment Group"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/09/11093616/Screenshot-2182.png"
   }
 ]
