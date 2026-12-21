@@ -1,5 +1,15 @@
 [
   {
+    "id": 345015,
+    "link": "https://www.fightful.com/wrestling/wxw-26th-anniversary-results-12-19/",
+    "date": "2026-12-20T19:21:11",
+    "date_gmt": "2026-12-21T00:21:11",
+    "title": {
+      "rendered": "wXw 26th Anniversary Results (12/19)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20192024/HZsaTBNXcAIU58m.jpg.webp"
+  },
+  {
     "id": 345013,
     "link": "https://www.fightful.com/wrestling/ovw-announces-new-streaming-deal/",
     "date": "2026-12-20T19:01:10",
@@ -288,15 +298,5 @@
       "rendered": "Tony Khan: AEW Has A Great Future In Video Gaming"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/06/27221110/aew-fight-forever-minigames-list-1.jpg"
-  },
-  {
-    "id": 344941,
-    "link": "https://www.fightful.com/wrestling/tony-khan-says-kyle-fletcher-absolutely-got-hurt-at-aew-worlds-end-thinks-fletcher-will-be-okay/",
-    "date": "2026-12-20T01:58:36",
-    "date_gmt": "2026-12-20T06:58:36",
-    "title": {
-      "rendered": "Tony Khan Says Kyle Fletcher &#8216;Absolutely Got Hurt&#8217; At AEW Worlds End, Thinks Fletcher Will Be Okay"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20015110/Screenshot-651.png"
   }
 ]
