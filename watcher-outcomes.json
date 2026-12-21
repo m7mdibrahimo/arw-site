@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/rock-reveals-his-mother-battled-depression-he-left-home-18": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2026-12-21T14:00:10.531Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T14:00:10.531Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2449,12 +2457,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T22:57:39.015Z"
- },
- "https://www.fightful.com/wrestling/zilla-fatu-wins-mens-john-cena-classic-championship": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-15T22:57:09.089Z",
-  "tries": 4,
-  "lastTry": "2026-12-15T08:06:42.682Z"
  }
 }
