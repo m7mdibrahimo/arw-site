@@ -2,45 +2,53 @@
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:26.278Z"
+  "at": "2026-12-21T06:11:41.981Z"
  },
  "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:26.208Z"
+  "at": "2026-12-21T06:11:41.885Z"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:26.113Z"
+  "at": "2026-12-21T06:11:41.749Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:25.993Z"
+  "at": "2026-12-21T06:11:41.581Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:25.641Z"
+  "at": "2026-12-21T06:11:41.091Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:25.468Z"
+  "at": "2026-12-21T06:11:40.852Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-on-cm-punk-and-seth-rollins-teaming-up-it-is-kind-of-suspicious-that-they-was-just-beefing-and-now-theyre-the-bestest-of-friends-kissing-and-all-that": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:25.408Z",
+  "at": "2026-12-21T06:11:40.768Z",
   "tries": 6,
   "lastTry": "2026-12-20T20:08:21.347Z",
+  "checks": "4279e32787"
+ },
+ "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
+  "retry": true,
+  "at": "2026-12-21T06:11:40.629Z",
+  "tries": 32,
+  "lastTry": "2026-12-21T06:11:40.629Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:24.864Z",
+  "at": "2026-12-21T06:09:40.655Z",
   "tries": 2,
   "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
@@ -48,7 +56,7 @@
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T05:57:24.603Z"
+  "at": "2026-12-21T06:09:40.288Z"
  },
  "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -56,14 +64,6 @@
   "at": "2026-12-21T05:55:36.870Z",
   "tries": 5,
   "lastTry": "2026-12-21T05:55:36.870Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال على بطولة TNA — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-21T05:47:32.339Z",
-  "tries": 31,
-  "lastTry": "2026-12-21T05:47:32.339Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
