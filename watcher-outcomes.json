@@ -1,63 +1,71 @@
 {
+ "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
+  "reason": "المراجعة رفضته: المتن (346 حرف) أطول بكثير من المصدر (64 حرف) — حشو",
+  "retry": false,
+  "at": "2026-12-21T18:17:17.826Z",
+  "tries": 2,
+  "lastTry": "2026-12-21T18:17:17.826Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:54.520Z"
+  "at": "2026-12-21T18:16:11.885Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:54.393Z"
+  "at": "2026-12-21T18:16:11.760Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:54.216Z"
+  "at": "2026-12-21T18:16:11.586Z"
  },
  "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:54.118Z"
+  "at": "2026-12-21T18:16:11.485Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:53.961Z"
+  "at": "2026-12-21T18:16:11.335Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:53.802Z"
+  "at": "2026-12-21T18:16:11.185Z"
  },
  "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:53.701Z"
+  "at": "2026-12-21T18:16:11.089Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:53.473Z"
+  "at": "2026-12-21T18:16:10.887Z"
  },
  "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:53.401Z"
+  "at": "2026-12-21T18:16:10.815Z"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:53.290Z"
+  "at": "2026-12-21T18:16:10.717Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:53.158Z"
+  "at": "2026-12-21T18:16:10.593Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T18:13:52.771Z"
+  "at": "2026-12-21T18:16:10.224Z"
  },
  "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
@@ -71,14 +79,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T18:07:46.784Z"
- },
- "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
-  "reason": "المراجعة رفضته: نص الخبر قصير جدًا أو فاضي، المتن (265 حرف) أطول بكثير من المصدر (64 حرف) — حشو",
-  "retry": false,
-  "at": "2026-12-21T18:04:35.457Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T18:04:35.457Z",
-  "checks": "4279e32787"
  },
  "https://www.wrestlinginc.com/2352769/aew-triller-tv-agree-financial-settlement-lawsuit": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
