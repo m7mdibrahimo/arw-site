@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/wwe-catering-serves-lattes-featuring-cm-punk-seth-rollins-kiss": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T21:15:20.818Z"
+ },
+ "https://www.ringsidenews.com/former-wcw-star-crowbar-undergoes-hip-replacement-surgery": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T21:14:17.607Z"
+ },
  "https://www.wrestlinginc.com/2353283/tna-leon-slater-update-contract-expected-expire": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2422,20 +2432,5 @@
   "tries": 5,
   "lastTry": "2026-12-16T15:35:07.839Z",
   "checks": "ae3d467089"
- },
- "https://www.fightful.com/wrestling/wwe-live-results-from-brisbane-australia-12-15": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T15:29:59.640Z",
-  "tries": 6,
-  "lastTry": "2026-12-15T22:15:51.016Z"
- },
- "https://www.ringsidenews.com/conrad-thompson-accuses-tna-front-office-trying-discredit-his-hardy-boyz-report": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T15:15:26.614Z",
-  "tries": 3,
-  "lastTry": "2026-12-16T15:06:50.952Z",
-  "checks": "e82b9891f3"
  }
 }
