@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    3098249896,
     2854147357,
     3008729996,
     4622867585,
@@ -999,8 +998,17 @@
     1375318744,
     1410931500,
     1743873179,
-    4361778306
+    4361778306,
+    1838302324
   ],
-  "lastChecked": "2026-12-21T21:07:02.301Z",
-  "waiting": []
+  "lastChecked": "2026-12-21T21:14:17.341Z",
+  "waiting": [
+    {
+      "title": "WWE Raw Results 12/21/26 W/ Live Updates",
+      "link": "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results/",
+      "guid": "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results/",
+      "pubDate": "Mon, 21 Dec 2026 21:00:00 +0000",
+      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-raw-results-122126-w-live-updates/l-intro-1797871457.jpg"
+    }
+  ]
 }

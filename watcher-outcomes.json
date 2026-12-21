@@ -1,8 +1,18 @@
 {
+ "https://www.wrestlinginc.com/2353283/tna-leon-slater-update-contract-expected-expire": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T21:14:17.339Z"
+ },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T21:13:09.858Z"
+ },
+ "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-21T21:13:09.820Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2427,18 +2437,5 @@
   "tries": 3,
   "lastTry": "2026-12-16T15:06:50.952Z",
   "checks": "e82b9891f3"
- },
- "https://www.wrestlinginc.com/2347569/wwe-john-cena-classic-clarifies-elements-his-idea": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
-  "retry": true,
-  "at": "2026-12-16T15:14:54.927Z",
-  "tries": 1,
-  "lastTry": "2026-12-16T15:14:54.927Z",
-  "checks": "e82b9891f3"
- },
- "https://www.ringsidenews.com/shayna-baszler-addresses-ronda-rousey-potentially-returning-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T14:48:33.794Z"
  }
 }
