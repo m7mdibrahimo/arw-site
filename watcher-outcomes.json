@@ -2,39 +2,47 @@
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T06:34:56.570Z"
+  "at": "2026-12-21T06:43:09.794Z"
  },
  "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T06:34:56.475Z"
+  "at": "2026-12-21T06:43:09.711Z"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T06:34:56.343Z"
+  "at": "2026-12-21T06:43:09.597Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T06:34:56.174Z"
+  "at": "2026-12-21T06:43:09.452Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T06:34:55.678Z"
+  "at": "2026-12-21T06:43:09.028Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T06:34:55.442Z"
+  "at": "2026-12-21T06:43:08.825Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-on-cm-punk-and-seth-rollins-teaming-up-it-is-kind-of-suspicious-that-they-was-just-beefing-and-now-theyre-the-bestest-of-friends-kissing-and-all-that": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T06:34:55.359Z",
+  "at": "2026-12-21T06:43:08.754Z",
   "tries": 6,
   "lastTry": "2026-12-20T20:08:21.347Z",
+  "checks": "4279e32787"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T06:43:08.103Z",
+  "tries": 2,
+  "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
@@ -43,14 +51,6 @@
   "at": "2026-12-21T06:34:55.217Z",
   "tries": 33,
   "lastTry": "2026-12-21T06:34:55.217Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T06:32:56.851Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
