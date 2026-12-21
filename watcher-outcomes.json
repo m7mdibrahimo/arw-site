@@ -1,63 +1,73 @@
 {
+ "https://www.fightful.com/wrestling/report-leon-slater-contract-with-tna-wrestling-ends-on-january-1": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T17:39:02.470Z"
+ },
+ "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T17:37:49.027Z"
+ },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:57.185Z"
+  "at": "2026-12-21T17:37:48.823Z"
  },
  "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:57.056Z"
+  "at": "2026-12-21T17:37:48.705Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:56.848Z"
+  "at": "2026-12-21T17:37:48.526Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:56.640Z"
+  "at": "2026-12-21T17:37:48.347Z"
  },
  "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:56.509Z"
+  "at": "2026-12-21T17:37:48.231Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:56.238Z"
+  "at": "2026-12-21T17:37:47.990Z"
  },
  "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:56.143Z"
+  "at": "2026-12-21T17:37:47.907Z"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:56.009Z"
+  "at": "2026-12-21T17:37:47.790Z"
  },
  "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:55.828Z"
+  "at": "2026-12-21T17:37:47.637Z"
  },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:55.336Z"
+  "at": "2026-12-21T17:37:47.204Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:55.093Z"
+  "at": "2026-12-21T17:37:46.998Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-on-cm-punk-and-seth-rollins-teaming-up-it-is-kind-of-suspicious-that-they-was-just-beefing-and-now-theyre-the-bestest-of-friends-kissing-and-all-that": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:55.010Z",
+  "at": "2026-12-21T17:37:46.926Z",
   "tries": 6,
   "lastTry": "2026-12-20T20:08:21.347Z",
   "checks": "4279e32787"
@@ -65,7 +75,7 @@
  "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T17:33:54.870Z",
+  "at": "2026-12-21T17:37:46.804Z",
   "tries": 38,
   "lastTry": "2026-12-21T08:30:12.506Z",
   "checks": "4279e32787"
@@ -2438,19 +2448,5 @@
   "at": "2026-12-16T08:11:29.828Z",
   "tries": 7,
   "lastTry": "2026-12-16T08:11:29.828Z"
- },
- "https://www.ringsidenews.com/eddie-guerreros-daughter-shaul-guerrero-returning-wrestling-tna": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T08:11:20.048Z",
-  "tries": 7,
-  "lastTry": "2026-12-16T05:43:59.154Z"
- },
- "https://www.fightful.com/wrestling/john-cena-thanks-hiroshi-tanahashi-for-greeting-him-in-tokyo": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-16T08:10:05.983Z",
-  "tries": 7,
-  "lastTry": "2026-12-16T08:10:05.983Z"
  }
 }
