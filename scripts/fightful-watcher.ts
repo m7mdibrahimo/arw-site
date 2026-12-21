@@ -2627,6 +2627,25 @@ export function isUnrelatedTopicTag(tag: string, title: string, body: string): b
   return !fold(`${title}\n${body}`).includes(stem);
 }
 
+/** A person's name left half in Arabic, half in English («كودي Brennan» — Corey Brennan, the Fightful writer whose byline
+ *  the source page carries — and «كylon King») names nobody a reader can follow: drop it. Topic tags that keep an English
+ *  proper name («ملعب SoFi Stadium», «بطولة X Division») don't start with a first name and stay (INCIDENTS #1800). */
+let glossaryFirstNames: Set<string> | null = null;
+export function isHalfTranslatedNameTag(tag: string): boolean {
+  const t = String(tag || "").trim();
+  if (/(?<![\u0621-\u064A])[\u0621-\u064A][a-z]{2,}/.test(t)) return true;
+  const m = t.match(/^([\u0621-\u064A]+)(?:\s+[A-Z][a-z][A-Za-z'’.-]*){1,2}$/);
+  if (!m) return false;
+  if (!glossaryFirstNames) {
+    // Only two- and three-word people: the word before an English surname must be a first name, not «فريق» / «عرض»
+    glossaryFirstNames = new Set(Object.entries(WRESTLER_NAMES_MAP)
+      .filter(([en, ar]) => /^[A-Z][A-Za-z'’.-]+(?: [A-Z][A-Za-z'’.-]+){1,2}$/.test(en) && /^[\u0621-\u064A]+(?: [\u0621-\u064A]+){1,2}$/.test(ar))
+      .map(([, ar]) => ar.split(" ")[0])
+      .filter(w => !/^(?:ال.*|ذا|فريق|عرض|عروض|بطولة|بطل|بطلة|نزال|ملعب|صالة|منصة|برنامج|بودكاست|اتحاد|فيلم|مسلسل|لعبة|كتاب|قناة|شركة|تطبيق|جائزة|حقيبة|كأس|حزام|قاعة|جولة|مدرسة|حركة|مدينة)$/.test(w)));
+  }
+  return glossaryFirstNames.has(m[1]);
+}
+
 export function tagInArabic(tag: string): string {
   // A nickname in quotes doesn't belong in a tag: «تشانينغ “ستاكس” لورينزو» (INCIDENTS #147)
   const t = tag.replace(/\s*[“"«][^”"»]*[”"»]\s*/g, " ").replace(/\s{2,}/g, " ").trim();
@@ -5267,7 +5286,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
   // The editor must never reintroduce a known mistake.
   const fixText = (t: string) => applyCorrections(autoFix(applyCorrections(t)));
-  draft = { title: fixText(draft.title), body: spelledAgesToDigits(spelledMoneyToDigits(fixText(draft.body))), tags: [...new Set(splitGluedTags(draft.tags).map(fixText).map(tagInArabic))].filter(t => !isJunkTag(t) && !isHeadlineTag(t, draft.title) && !isUnrelatedNameTag(t, draft.title, draft.body) && !isUnrelatedTopicTag(t, draft.title, draft.body)) };
+  draft = { title: fixText(draft.title), body: spelledAgesToDigits(spelledMoneyToDigits(fixText(draft.body))), tags: [...new Set(splitGluedTags(draft.tags).map(fixText).map(tagInArabic))].filter(t => !isJunkTag(t) && !isHeadlineTag(t, draft.title) && !isUnrelatedNameTag(t, draft.title, draft.body) && !isUnrelatedTopicTag(t, draft.title, draft.body) && !isHalfTranslatedNameTag(t)) };
   draft.tags = canonicalTags(dropPartialNameTags(titleNamesAsTags(draft.title, draft.tags)));
   // A source name the story spells one letter off («قوين أميناتا»، «جوش أكسندر») takes the glossary spelling (INCIDENTS #956).
   {
