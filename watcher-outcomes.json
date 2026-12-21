@@ -1,26 +1,18 @@
 {
- "https://www.ringsidenews.com/tony-khan-claims-aew-revolution-2027-already-broken-companys-us-gate-record": {
-  "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
-  "retry": false,
-  "at": "2026-12-21T02:19:03.293Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T02:19:03.293Z",
-  "checks": "4279e32787"
- },
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:47.960Z"
+  "at": "2026-12-21T02:22:47.605Z"
  },
  "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:47.759Z"
+  "at": "2026-12-21T02:22:47.373Z"
  },
  "https://www.fightful.com/wrestling/jevon-evans-on-cm-punk-and-seth-rollins-teaming-up-it-is-kind-of-suspicious-that-they-was-just-beefing-and-now-theyre-the-bestest-of-friends-kissing-and-all-that": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:47.689Z",
+  "at": "2026-12-21T02:22:47.292Z",
   "tries": 6,
   "lastTry": "2026-12-20T20:08:21.347Z",
   "checks": "4279e32787"
@@ -28,7 +20,7 @@
  "https://www.fightful.com/wrestling/tony-khan-wasnt-survivor-series-longer-than-all-in-i-believe-half-as-much-wrestling-time": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:47.041Z",
+  "at": "2026-12-21T02:22:46.544Z",
   "tries": 2,
   "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
@@ -36,12 +28,12 @@
  "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:46.730Z"
+  "at": "2026-12-21T02:22:46.185Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-worlds-end-post-show-media-scrum-12-19-26": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:46.655Z",
+  "at": "2026-12-21T02:22:46.103Z",
   "tries": 4,
   "lastTry": "2026-12-20T07:07:04.678Z",
   "checks": "4279e32787"
@@ -49,37 +41,45 @@
  "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:46.541Z"
+  "at": "2026-12-21T02:22:45.971Z"
  },
  "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:46.394Z"
+  "at": "2026-12-21T02:22:45.796Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-retains-aew-womens-world-title-against-starlight-kid-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:46.259Z"
+  "at": "2026-12-21T02:22:45.632Z"
  },
  "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:46.189Z"
+  "at": "2026-12-21T02:22:45.551Z"
  },
  "https://www.fightful.com/wrestling/darby-allin-beats-kevin-knight-and-speedball-mike-bailey-to-retain-tnt-title-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:46.048Z"
+  "at": "2026-12-21T02:22:45.391Z"
  },
  "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:45.879Z"
+  "at": "2026-12-21T02:22:45.193Z"
  },
  "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-21T02:17:45.772Z"
+  "at": "2026-12-21T02:22:45.071Z"
+ },
+ "https://www.ringsidenews.com/tony-khan-claims-aew-revolution-2027-already-broken-companys-us-gate-record": {
+  "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
+  "retry": false,
+  "at": "2026-12-21T02:19:03.293Z",
+  "tries": 1,
+  "lastTry": "2026-12-21T02:19:03.293Z",
+  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/greektown-11th-anniversary-results-and-stream-12-19": {
   "reason": "المراجعة رفضته: فعل مثنى («وسيباستيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
