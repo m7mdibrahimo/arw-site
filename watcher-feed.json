@@ -1,5 +1,25 @@
 [
   {
+    "id": 345083,
+    "link": "https://www.fightful.com/wrestling/cyberfight-reports-net-losses-of-7-million-yen/",
+    "date": "2026-12-21T12:00:30",
+    "date_gmt": "2026-12-21T17:00:30",
+    "title": {
+      "rendered": "CyberFight Reports Net Losses Of 7 Million Yen"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21120009/images-14.jpeg"
+  },
+  {
+    "id": 344382,
+    "link": "https://www.fightful.com/wrestling/alex-shelley-says-he-picked-chris-sabin-from-a-list-of-30-potential-partners-in-2006/",
+    "date": "2026-12-21T12:00:00",
+    "date_gmt": "2026-12-21T17:00:00",
+    "title": {
+      "rendered": "Alex Shelley Says He Picked Chris Sabin From A List Of 30 Potential Partners In 2006"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16154520/maxresdefault-92.jpg"
+  },
+  {
     "id": 345077,
     "link": "https://www.fightful.com/gaming/wwe-fight-or-ride-roblox-game-announced/",
     "date": "2026-12-21T11:30:27",
@@ -278,25 +298,5 @@
       "rendered": "AEW Dynamite/Collision Averages 603,000 Viewers For Nearly Four Hour Broadcast"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20153406/maxresdefault-120.jpg"
-  },
-  {
-    "id": 345000,
-    "link": "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19/",
-    "date": "2026-12-20T15:15:45",
-    "date_gmt": "2026-12-20T20:15:45",
-    "title": {
-      "rendered": "TNA iMPACT! Spoilers (Taped On 12/19)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/02122859/G7LBws8aUAA4Q2x.jpg"
-  },
-  {
-    "id": 344995,
-    "link": "https://www.fightful.com/wrestling/bayley-on-roxanne-perez-i-dont-think-she-gets-enough-credit-i-know-she-will-someday/",
-    "date": "2026-12-20T14:52:04",
-    "date_gmt": "2026-12-20T19:52:04",
-    "title": {
-      "rendered": "Bayley On Roxanne Perez: &#8216;I Don’t Think She Gets Enough Credit. I Know She Will Someday&#8217;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/20144917/dchiraw1700_05_ntwk_rev_1.jpg"
   }
 ]
