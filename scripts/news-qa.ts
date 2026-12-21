@@ -459,6 +459,15 @@ export function fixGroupStageAsTournamentEnd(text: string, sourceText: string): 
   return text.replace(/(?<![ء-ي])(?:اختتمت|انتهت)\s+(?:منافسات\s+)?بطولة(?![ء-ي])/g, "انتهت مرحلة المجموعات في بطولة");
 }
 /**
+ * «Whether Pearce announces a tournament, vacates the championship…» was written «إعلان بطولة جديدة», which reads as a
+ * brand-new title (INCIDENTS #1801). Only when the source speaks of a tournament and of no new championship.
+ */
+export function fixTournamentAsNewTitle(text: string, sourceText: string): string {
+  const src = String(sourceText || "");
+  if (!text || !/\btournament\b/i.test(src) || /\b(?:new|inaugural|first[- ]ever)\s+(?:[\w'’-]+\s+){0,4}(?:championships?|titles?|belts?)\b/i.test(src)) return text;
+  return text.replace(/(?<![ء-ي])((?:ال)?(?:إعلان|إقامة|تنظيم|إطلاق)\s+(?:عن\s+)?)بطولة\s+جديدة(?![ء-ي])/g, "$1بطولة إقصائية على اللقب");
+}
+/**
  * A results report written while the show is still on: the source lists the finishes so far with no «Main Event»
  * label, and the writer called the last finish it had «الحدث الرئيسي». UFC 334: Gane vs. Hokit labelled McKinney vs.
  * Miller (a prelim) the main event an hour before Gane vs. Hokit happened (INCIDENTS #1317). When the source title
@@ -1023,6 +1032,10 @@ export function titleVagueTopic(title: string): string | null {
   // «ردود الفعل في الكواليس على صعود إيثان بايج» / «رد الفعل الداخلي بخصوص مسيرة …» copied Ringside News' «Backstage
   // Reaction To …» word for word and never said WHAT the reaction was (INCIDENTS #1611, #1612): say it («يحظى بإشادة»).
   const reaction = /^(?:رد|ردود)\s+(?:ال)?فعل\s+(?:(?:ال)?داخلي(?:ة)?|(?:في|خلف|داخل)\s+(?:ال)?كواليس)(?![ء-ي])/.test(t);
+  // «تقارير: خطط WWE بشأن بطولة القارات للسيدات قبل عرض …» copied «WWE's Plans for …» and never said the plan or the
+  // news (IYO SKY out for most of 2027) (INCIDENTS #1801).
+  const plans = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?((?:ال)?خطط\s+(?:[^\s:]+\s+){1,3}(?:بشأن|بخصوص|حول)\s[^:]*)$/);
+  if (plans && !/(?<![ء-ي])(?:[وف]?[يت][ء-ي]{2,}|قد|سي[ء-ي]{3,})(?![ء-ي])/.test(plans[1])) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
