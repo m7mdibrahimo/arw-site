@@ -1,4 +1,65 @@
 {
+ "https://www.fightful.com/wrestling/kane-would-like-to-face-andre-the-giant-if-given-the-chance-to-face-anyone-in-wrestling-history": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T13:22:02.874Z"
+ },
+ "https://www.fightful.com/wrestling/ring-announcer-and-personality-jeff-kavanaugh-passes-away": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T13:20:52.540Z"
+ },
+ "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:48.205Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:47.967Z"
+ },
+ "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:47.884Z"
+ },
+ "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:47.766Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:47.618Z"
+ },
+ "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:47.181Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:46.975Z"
+ },
+ "https://www.fightful.com/wrestling/jevon-evans-on-cm-punk-and-seth-rollins-teaming-up-it-is-kind-of-suspicious-that-they-was-just-beefing-and-now-theyre-the-bestest-of-friends-kissing-and-all-that": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:46.901Z",
+  "tries": 6,
+  "lastTry": "2026-12-20T20:08:21.347Z",
+  "checks": "4279e32787"
+ },
+ "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-21T13:19:46.775Z",
+  "tries": 38,
+  "lastTry": "2026-12-21T08:30:12.506Z",
+  "checks": "4279e32787"
+ },
  "https://www.ringsidenews.com/brie-bella-explains-why-losing-lot-social-media-followers-feels-win": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -13,52 +74,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T13:05:29.336Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T13:02:25.502Z"
- },
- "https://www.fightful.com/wrestling/jade-cargill-im-cool-with-yall-coming-at-my-character-but-i-dont-fuck-around-about-my-family-i-will-sue-you": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T13:02:25.406Z"
- },
- "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T13:02:25.275Z"
- },
- "https://www.fightful.com/wrestling/details-on-aew-world-title-plans": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T13:02:25.102Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-19": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T13:02:24.610Z"
- },
- "https://www.fightful.com/wrestling/mjf-reacts-to-winning-fourth-aew-world-title-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T13:02:24.372Z"
- },
- "https://www.fightful.com/wrestling/jevon-evans-on-cm-punk-and-seth-rollins-teaming-up-it-is-kind-of-suspicious-that-they-was-just-beefing-and-now-theyre-the-bestest-of-friends-kissing-and-all-that": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T13:02:24.287Z",
-  "tries": 6,
-  "lastTry": "2026-12-20T20:08:21.347Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/spoilers-matches-set-for-tna-genesis-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T13:02:24.145Z",
-  "tries": 38,
-  "lastTry": "2026-12-21T08:30:12.506Z",
-  "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/son-of-busta-rhymes-explains-his-beef-with-kurt-angle": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2444,20 +2459,5 @@
   "at": "2026-12-15T22:20:36.904Z",
   "tries": 2,
   "lastTry": "2026-12-15T21:56:16.734Z"
- },
- "https://www.wrestlinginc.com/2347368/tna-ryan-nemeth-cedric-alexander-alisha-edwards-more-stars-announce-re-signed-company": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T22:11:47.616Z"
- },
- "https://www.fightful.com/wrestling/alisha-edwards-wants-to-ensure-tnas-the-system-faction-is-talked-about-for-years-to-come": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T22:03:26.578Z"
- },
- "https://www.fightful.com/wrestling/undefeated-boxer-stephanie-han-to-corner-indi-hartwell-for-tna-knockouts-world-title-match": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-15T21:44:34.893Z"
  }
 }
