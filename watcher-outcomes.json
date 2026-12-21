@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-21T03:18:35.639Z",
+  "tries": 2,
+  "lastTry": "2026-12-21T03:18:35.639Z",
+  "checks": "4279e32787"
+ },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -87,14 +95,6 @@
   "at": "2026-12-21T03:11:06.287Z",
   "tries": 24,
   "lastTry": "2026-12-21T03:11:06.287Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-21T03:02:15.835Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T03:02:15.835Z",
   "checks": "4279e32787"
  },
  "https://www.fightful.com/wrestling/greektown-11th-anniversary-results-and-stream-12-19": {
