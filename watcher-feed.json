@@ -1,5 +1,15 @@
 [
   {
+    "id": 345125,
+    "link": "https://www.fightful.com/wrestling/attack-under-the-mistletour-night-two-results-12-20/",
+    "date": "2026-12-21T15:54:38",
+    "date_gmt": "2026-12-21T20:54:38",
+    "title": {
+      "rendered": "ATTACK! Under The Mistletour Night Two Results (12/20)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21155347/Screenshot-2026-12-21-at-3.53.37-PM.png"
+  },
+  {
     "id": 345105,
     "link": "https://www.fightful.com/wrestling/jevon-evans-admits-hes-nervous-all-the-time-when-it-comes-to-his-wrestling-career/",
     "date": "2026-12-21T14:02:35",
@@ -288,15 +298,5 @@
       "rendered": "Rey Mysterio Files To Trademark &#8216;The Last 619&#8217;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21072842/maxresdefault-122.jpg"
-  },
-  {
-    "id": 345049,
-    "link": "https://www.fightful.com/wrestling/mistico-chooses-mascara-dorada-as-wrestle-kingdom-21-tag-team-partner/",
-    "date": "2026-12-21T07:15:15",
-    "date_gmt": "2026-12-21T12:15:15",
-    "title": {
-      "rendered": "Mistico Chooses Mascara Dorada As Wrestle Kingdom 21 Tag Team Partner"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21071452/Screenshot-2026-12-21-at-7.14.11-AM.png"
   }
 ]
