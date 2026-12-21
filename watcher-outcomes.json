@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2348972/chelsea-green-wwe-pretty-deadly-kit-wilson-secret-hervice-pitched": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T05:06:35.593Z"
+ },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2454,12 +2459,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-15T20:52:31.079Z"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-i-wanted-to-be-best-version-of-myself-for-izzi-dame-at-wwe-john-cena-classic": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-15T20:47:50.013Z",
-  "tries": 2,
-  "lastTry": "2026-12-15T20:47:50.013Z"
  }
 }
