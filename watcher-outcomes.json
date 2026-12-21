@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/real-reason-hardys-re-signed-tna": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-21T19:12:19.768Z"
+ },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2438,10 +2443,5 @@
   "tries": 1,
   "lastTry": "2026-12-16T12:41:54.277Z",
   "checks": "d3db86ccae"
- },
- "https://www.fightful.com/wrestling/wwe-confirms-wrestlemania-43-is-still-in-saudi-arabia": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T12:37:34.525Z"
  }
 }
