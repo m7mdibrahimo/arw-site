@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2351114/wwe-tna-cedric-alexander-hurt-business-learned-partners": {
+  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
+  "retry": false,
+  "at": "2026-12-22T02:16:21.970Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T02:16:21.970Z",
+  "checks": "02fd579429"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2433,10 +2441,5 @@
   "tries": 4,
   "lastTry": "2026-12-16T16:28:20.953Z",
   "checks": "ae3d467089"
- },
- "https://www.ringsidenews.com/espn-executive-hints-future-wwe-disney-crossovers-worlds-collide-doomsday": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T16:16:39.308Z"
  }
 }
