@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/vince-mcmahon-thought-charles-barkley-still-playing-nba-2019": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T23:31:22.814Z"
+ },
  "https://www.fightful.com/wrestling/detroit-pistons-to-host-wwe-night-on-december-27-wwe-raw-highlights-more-fight-size": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Copeland",
   "retry": true,
@@ -2419,10 +2424,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T14:16:51.854Z"
- },
- "https://www.ringsidenews.com/tna-star-jada-stone-accuses-promoter-threatening-sue-her-saying-she-felt-unsafe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T13:49:26.471Z"
  }
 }
