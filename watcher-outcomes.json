@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/b-fab-wants-system-of-a-down-to-remix-her-theme-song-for-wrestlemania-i-think-itd-be-an-amazing-mashup": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T19:33:54.694Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T19:29:46.650Z"
+  "at": "2026-12-22T19:33:03.614Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T19:29:46.040Z"
+  "at": "2026-12-22T19:33:03.088Z"
  },
  "https://www.ringsidenews.com/steve-austin-once-suffered-panic-attack-pressure-headlining-wwe-wrestlemania": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2419,10 +2424,5 @@
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
   "at": "2026-12-17T02:10:57.802Z"
- },
- "https://www.wrestlinginc.com/2348662/wwe-worlds-collide-avengers-doomsday-12-16-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-17T02:03:26.802Z"
  }
 }
