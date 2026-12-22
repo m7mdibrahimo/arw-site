@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    1635281357,
     900902263,
     4104854406,
     2391864877,
@@ -999,9 +998,10 @@
     1163469249,
     2888476990,
     1087540079,
-    4643243006
+    4643243006,
+    3300812454
   ],
-  "lastChecked": "2026-12-22T22:28:41.884Z",
+  "lastChecked": "2026-12-22T22:44:28.398Z",
   "waiting": [
     {
       "title": "WWE NXT Results 12/22/26 W/ Live Updates",
@@ -1009,13 +1009,6 @@
       "guid": "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results/",
       "pubDate": "Tue, 22 Dec 2026 22:00:00 +0000",
       "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-122226-w-live-updates/l-intro-1797912005.jpg"
-    },
-    {
-      "title": "Report: WWE Is 'Very Concerned' About Aging Roster",
-      "link": "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster/",
-      "guid": "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster/",
-      "pubDate": "Tue, 22 Dec 2026 17:34:20 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/report-wwe-is-very-concerned-about-aging-roster/l-intro-1797964542.jpg"
     }
   ]
 }
