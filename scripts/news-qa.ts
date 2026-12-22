@@ -958,6 +958,15 @@ export function fixWinnerSurnameFromGlossary(body: string, source: string, names
   return out;
 }
 
+/** «He also posted a video of his badly swollen ankle» written «نشر بانديدو لاحقا صورة لكاحله» (INCIDENTS #1819). Only when
+ *  the source posts a video and names no picture at all, and only before a word that needs no agreement («صورة جديدة» stays). */
+export function videoNotPhoto(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\b(?:post|shar|upload|releas)(?:ed|es|ing|e)?\s+(?:a|the|another)\s+(?:[\w-]+\s+){0,2}(?:video|clip)\b/i.test(src)) return text;
+  if (/\b(?:photo\w*|pictures?|pics?|images?|selfies?|snapshots?|screenshots?)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])(و?نشرت?(?:\s+[ء-ي]+){0,4}?\s+)صورة(?=\s+(?:ل[ء-ي]{3,}|من|عبر|على)(?![ء-ي]))/g, "$1مقطع فيديو");
+}
+
 /** «Hardcore Match» is «نزال هاردكور», not «نزال دموي»: a bloody match is another thing (GCW results, INCIDENTS #1818). */
 export function hardcoreIsNotBloody(text: string, source: string): string {
   if (!/\bhardcore\b/i.test(String(source || "")) || /\b(?:death\s?match(?:es)?|blood\w*|bled|bleeding)\b/i.test(String(source || ""))) return text;
@@ -1238,6 +1247,9 @@ export function titleVagueTopic(title: string): string | null {
   // «ديف ميلتزر يقيم مبيعات تذاكر اليوم الأول …» copied «Assesses …» and never gave the verdict (INCIDENTS #1817). A colon, a
   // second verb or «بأنه» says it; «يقيم حفلا/عرضا/نزالا» (holds an event) is another verb.
   if (/^[^:]*(?<![ء-ي])[يت]قي[ّ]?م\s+(?!(?:ال)?(?:حفل|عرض|عروض|نزال|معسكر|بطول|مؤتمر|فعالي|مهرجان|دعوى|في(?![ء-ي])))[ء-ي][^:]*$/.test(t) && !/(?<![ء-ي])(?:لا|لن|لم|ب?أن|ب?أنه|ب?أنها)(?![ء-ي])|(?<![ء-ي])[يت]قي[ّ]?م\s.*(?<![ء-ي])(?:و[يت][ء-ي]{3,}|[0-9]+ من [0-9]+)(?![ء-ي])/.test(t)) return t;
+  // «كواليس تأثير إصابة بانديدو على خطط …» copied «Backstage Update on Whether …» and never said that nothing changed; «كواليس
+  // رد فعل WWE تجاه …» hid the reaction the same way (INCIDENTS #1819). A colon or a verb in the present says it.
+  if (/^(?:كواليس\s+)?(?:تأثير|مدى\s+تأثير)\s[^:]*$|^كواليس\s+(?:رد|ردود)\s+(?:ال)?(?:فعل|أفعال)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:[وف]?[يت](?!أثير|جاه)[ء-ي]{3,}|قد|لم|لن|لا|سي[ء-ي]{3,})(?![ء-ي])/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");

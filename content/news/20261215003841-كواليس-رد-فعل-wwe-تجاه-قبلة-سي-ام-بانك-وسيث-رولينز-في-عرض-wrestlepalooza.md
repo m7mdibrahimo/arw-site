@@ -1,6 +1,6 @@
 ---
 federation: WWE
-title: "كواليس رد فعل WWE تجاه قبلة سي ام بانك وسيث رولينز في عرض WrestlePalooza"
+title: "تقرير: مسؤولو WWE اعتبروا قبلة سي ام بانك وسيث رولينز في عرض WrestlePalooza فقرة طريفة"
 date: 2026-12-15T00:38:41.000+03:00
 published_at: 2026-12-14T21:44:10.770Z
 source_id: 802282914
@@ -19,6 +19,7 @@ tags:
   - Wrestlepalooza
 image: /content/images/t3njr0das2fwbgep.jpg
 layout: post-layout.njk
+permalink: "/news/كواليس-رد-فعل-wwe-تجاه-قبلة-سي-ام-بانك-وسيث-رولينز-في-عرض-wrestlepalooza/index.html"
 ---
 أثارت القبلة التي جمعت بين سي ام بانك وسيث رولينز في عرض WrestlePalooza جدلا كبيرا بين الجماهير، لكن الوضع خلف كواليس WWE بدا مختلفا تماما، حيث لم يركز المسؤولون كثيرا على هذا الأمر واعتبروه مجرد فقرة طريفة لإسعاد الجماهير الحاضرة.
 
