@@ -1,4 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2354627/wwe-roblox-orange-comet-fight-ride-standalone-game-announces": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T20:49:55.329Z"
+ },
+ "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-22T20:48:16.992Z",
+  "tries": 7,
+  "lastTry": "2026-12-22T20:48:16.992Z",
+  "checks": "34d36ce136"
+ },
  "https://www.ringsidenews.com/wwe-raw-ranks-10-globally-netflix-december-14-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -13,14 +26,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T20:43:20.893Z"
- },
- "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-22T20:41:05.854Z",
-  "tries": 6,
-  "lastTry": "2026-12-22T20:41:05.854Z",
-  "checks": "34d36ce136"
  },
  "https://www.fightful.com/wrestling/wwe-raw-12-14-records-1-8m-global-views-on-netflix": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2419,10 +2424,5 @@
   "tries": 17,
   "lastTry": "2026-12-17T04:26:54.967Z",
   "checks": "4bc170bb6e"
- },
- "https://www.ringsidenews.com/reason-why-wwe-main-event-didnt-air-rumble-revealed": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T03:49:28.744Z"
  }
 }
