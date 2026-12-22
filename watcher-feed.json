@@ -1,5 +1,15 @@
 [
   {
+    "id": 345231,
+    "link": "https://www.fightful.com/wrestling/crowbar-undergoes-successful-hip-surgery/",
+    "date": "2026-12-22T09:29:41",
+    "date_gmt": "2026-12-22T14:29:41",
+    "title": {
+      "rendered": "Crowbar Undergoes Successful Hip Surgery"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2022/12/27230811/crowbar_aew_1.jpg"
+  },
+  {
     "id": 345215,
     "link": "https://www.fightful.com/wrestling/chelsea-green-wants-another-audition-for-baywatch-i-auditioned-for-season-one-lets-go-again-for-season-two/",
     "date": "2026-12-22T09:09:44",
@@ -288,15 +298,5 @@
       "rendered": "CMLL Domingo Familiar Results (12/20/2026): Máscara Dorada &amp; Titán vs. Volador Jr. &amp; Bárbaro Cavernario, More"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21162123/image-490.png"
-  },
-  {
-    "id": 345129,
-    "link": "https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-19-2026-templario-esfinge-vs-galeon-fantasma-more/",
-    "date": "2026-12-21T16:15:00",
-    "date_gmt": "2026-12-21T21:15:00",
-    "title": {
-      "rendered": "CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488.png"
   }
 ]
