@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-raw-ranks-10-globally-netflix-december-14-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T20:44:22.387Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2419,10 +2424,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T03:49:28.744Z"
- },
- "https://www.ringsidenews.com/former-wwe-star-eugene-breathing-mostly-his-own-weeks-hospital": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T02:57:53.564Z"
  }
 }
