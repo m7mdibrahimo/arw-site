@@ -854,10 +854,15 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   }
   const found = new Set([...src.matchAll(/\b(?:interview|[Ss]peaking|spoke|appear(?:ed|ance|ing)|guest|talk(?:ed|ing))\b(?:(?![.!?]\s)[^"“”]){0,60}?\b(?:on|with)\s+((?:[Tt]he )?(?:[A-Z][\w'’&]* ){1,4}(?:Show|Podcast|Radio))\b/g)]
     .map((m) => m[1].replace(/^the /, "The ")));
+  // «في تصريحات صحفية» for "Speaking on Developmentally Speaking, London was asked": a name with no «Show/Podcast/Radio»,
+  // taken only when the sentence opens with it and a comma closes it (INCIDENTS #1820)
+  if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)Speaking on ((?:[A-Z][\w'’&]* ){0,4}[A-Z][\w'’&]*),/g)) {
+    if (!/^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|May|June|July|August|September|October|November|December|X|Twitter|Instagram|Facebook|TikTok|YouTube|Twitch)$/.test(m[1])) found.add(m[1]);
+  }
   if (found.size !== 1) return body;
   const name = [...found][0];
   if (/Fightful|Ringside|Wrestling Inc|WrestleTalk|WWE|AEW|TNA|NXT|ROH|Sapp/i.test(name) || /(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body) || body.includes(name.replace(/^The /, ""))) return body;
-  return body.replace(/(?<![ء-ي])في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, `في برنامج ${name}`);
+  return body.replace(/(?<![ء-ي])في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `في برنامج ${name}`);
 }
 
 /** «جون سينا نجم WWE يؤكد أن…» for "WWE's John Cena Confirms…" (INCIDENTS #1776): the possessive is the site's way to open a
@@ -965,6 +970,15 @@ export function videoNotPhoto(text: string, source: string): string {
   if (!/\b(?:post|shar|upload|releas)(?:ed|es|ing|e)?\s+(?:a|the|another)\s+(?:[\w-]+\s+){0,2}(?:video|clip)\b/i.test(src)) return text;
   if (/\b(?:photo\w*|pictures?|pics?|images?|selfies?|snapshots?|screenshots?)\b/i.test(src)) return text;
   return String(text || "").replace(/(?<![ء-ي])(و?نشرت?(?:\s+[ء-ي]+){0,4}?\s+)صورة(?=\s+(?:ل[ء-ي]{3,}|من|عبر|على)(?![ء-ي]))/g, "$1مقطع فيديو");
+}
+
+/** «Lesnar wasn't just dropping the WWE Championship» written «تجريد بروك ليسنر من اللقب» (INCIDENTS #1820): a champion who
+ *  loses his match is not stripped. Only when the source says he dropped/lost it and never speaks of stripping or vacating. */
+export function lostNotStripped(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\b(?:drop(?:s|ped|ping)?|los(?:e|es|ing|t))\s+(?:the|his|her|their)\s+(?:[\w'’-]+\s+){0,5}?(?:title|championship|belt)s?\b/i.test(src)) return text;
+  if (/\b(?:strip\w*|vacat\w*|relinquish\w*|forfeit\w*|surrender\w*)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وبل]?)تجريد((?:\s+[ء-ي]+){1,3}?)\s+من\s+(اللقب|لقب|بطولة)(?![ء-ي])/g, "$1خسارة$2 $3");
 }
 
 /** «Hardcore Match» is «نزال هاردكور», not «نزال دموي»: a bloody match is another thing (GCW results, INCIDENTS #1818). */
@@ -1250,6 +1264,10 @@ export function titleVagueTopic(title: string): string | null {
   // «كواليس تأثير إصابة بانديدو على خطط …» copied «Backstage Update on Whether …» and never said that nothing changed; «كواليس
   // رد فعل WWE تجاه …» hid the reaction the same way (INCIDENTS #1819). A colon or a verb in the present says it.
   if (/^(?:كواليس\s+)?(?:تأثير|مدى\s+تأثير)\s[^:]*$|^كواليس\s+(?:رد|ردود)\s+(?:ال)?(?:فعل|أفعال)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:[وف]?[يت](?!أثير|جاه)[ء-ي]{3,}|قد|لم|لن|لا|سي[ء-ي]{3,})(?![ء-ي])/.test(t)) return t;
+  // «ديف ميلتزر يناقش توقيت بدء عرض …» copied «Assesses Start Times Of …» and never said the time he expects (INCIDENTS #1820).
+  // A colon, «أن» or a second verb after it says it; «يناقش مع فلان» and «يناقش تفكيك فريق» are news themselves.
+  const discussed = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?[^:]*(?<![ء-ي])[يت]ناقش\s+(?:ال)?(?:توقيت|توقيتات|موعد|مواعيد|نهج|استراتيجي(?:ة|ته|تها))(?![ء-ي])([^:]*)$/);
+  if (discussed && !/(?<![ء-ي])(?:ب?أن|ب?أنه|ب?أنها|لا|لن|لم|و[يت][ء-ي]{3,})(?![ء-ي])/.test(discussed[1])) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
