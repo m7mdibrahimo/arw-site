@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-22T23:26:18.159Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -27,11 +32,6 @@
   "tries": 2,
   "lastTry": "2026-12-22T22:44:03.028Z",
   "checks": "78e07391dc"
- },
- "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-22T23:06:39.679Z"
  },
  "https://www.wrestlinginc.com/2354869/tna-wwe-aew-leon-slater-dave-meltzer-speculates-future-exit": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
