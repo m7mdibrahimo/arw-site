@@ -1,4 +1,22 @@
 {
+ "https://www.fightful.com/wrestling/blake-monroe-on-being-compared-to-tiffany-stratton-people-online-have-a-low-iq": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-22T21:56:30.288Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T21:56:30.288Z",
+  "checks": "0c4da059b1"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T21:55:18.146Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T21:55:17.531Z"
+ },
  "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -6,16 +24,6 @@
   "tries": 9,
   "lastTry": "2026-12-22T21:53:03.421Z",
   "checks": "0c4da059b1"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T21:50:58.921Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T21:50:58.328Z"
  },
  "https://www.fightful.com/wrestling/samoa-joe-leaned-towards-tna-departure-after-dealing-with-inebriated-boss-during-2015-european-tour": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2410,13 +2418,5 @@
   "tries": 4,
   "lastTry": "2026-12-17T09:40:07.193Z",
   "checks": "5926810674"
- },
- "https://www.wrestlinginc.com/2348850/queen-aminata-comes-dynamite-collision-aew-tbs-title": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T07:27:44.926Z",
-  "tries": 7,
-  "lastTry": "2026-12-17T07:27:44.926Z",
-  "checks": "ce6f97e4b4"
  }
 }
