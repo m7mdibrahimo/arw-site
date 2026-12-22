@@ -868,6 +868,17 @@ export function womensTitleFromSource(text: string, source: string): string {
   return out.replace(/(بطول[ةات]+|لقب|بطلة) WWE للسيدات(?![ء-ي])/g, "$1 العالم للسيدات");
 }
 
+/** The men's tag titles are two belts: the World Tag Team Championship (RAW) is «بطولة العالم للفرق», the WWE Tag Team
+ *  Championship (SmackDown) is «بطولة WWE للفرق». The 28 December RAW card put the SmackDown belt on Evans and Penta
+ *  (INCIDENTS #1806). Only when the source names no tag title but WWE's world one; the women's belt is never touched. */
+export function worldTagTitleFromSource(text: string, source: string): string {
+  const src = String(source || "").replace(/\bWWE World Tag/gi, "World Tag");
+  if (!/\bWWE\b/.test(String(source || ""))) return text;
+  const others = src.replace(/(?<!\b(?:AEW|TNA|ROH|MLW|AAA|GCW|NWA|CMLL|Knockouts|Women['’]?s) )\bWorld Tag Team (?:Champion|Title)/gi, "");
+  if (others === src || /\bTag(?: Team)? (?:Champion|Title)/i.test(others)) return text;
+  return text.replace(/(بطول[ةات]+|لقب|ألقاب) WWE (?:العالمي(?:ة)? )?للفرق(?! (?:للسيدات|النسائية))(?![ء-ي])/g, "$1 العالم للفرق");
+}
+
 /** «ذا أوسوز | فريق ذا 946» is two tags glued in one (three stories, INCIDENTS #1687): each name is its own tag page. */
 export function splitGluedTags(tags: string[]): string[] {
   return [...new Set(tags.flatMap((t) => String(t || "").split(/\s*[|｜]\s*/)).map((t) => t.trim()).filter(Boolean))];
@@ -1109,6 +1120,9 @@ export function titleVagueTopic(title: string): string | null {
   const namedPlans = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?((?:ال)?خطط\s[^:]*)$/);
   if (namedPlans && /(?<![ء-ي])(?:ال)?(?:أصلية|مستقبلية|محتملة|سابقة|مبدئية)(?![ء-ي])/.test(namedPlans[1])
     && !/(?<![ء-ي])(?:[وف]?[يت][ء-ي]{2,}|قد|كان|سي[ء-ي]{3,}|(?!ال)[ء-ي]{2,}[^اي\s]ت)(?![ء-ي])/.test(namedPlans[1])) return t;
+  // «WWE SmackDown: تفاصيل نزالات عرض 25 ديسمبر 2026 وكواليسه» copied «Full Match Card and Backstage Notes Revealed» and
+  // named not one match (INCIDENTS #1806).
+  if (/^(?:[^:]{2,40}:\s*)?(?:ال)?تفاصيل\s+(?:ال)?(?:نزالات|مواجهات|بطاقة|قائمة)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:[وف]?[يت](?!فاصيل)[ء-ي]{2,}|قد|سي[ء-ي]{3,}|ضد)(?![ء-ي])/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
