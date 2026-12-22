@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T05:06:21.255Z",
+  "tries": 19,
+  "lastTry": "2026-12-22T04:06:28.700Z",
+  "checks": "f0f6b58ecb"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -64,14 +72,6 @@
   "tries": 6,
   "lastTry": "2026-12-22T04:24:01.397Z",
   "checks": "951b2d716b"
- },
- "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-22T04:06:28.700Z",
-  "tries": 19,
-  "lastTry": "2026-12-22T04:06:28.700Z",
-  "checks": "f0f6b58ecb"
  },
  "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-is-already-aews-biggest-gate-ever-in-america-based-on-presale-advance-orders-only": {
   "reason": "مكرر مع خبر نزل قبل كده",

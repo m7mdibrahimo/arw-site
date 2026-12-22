@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802276329,
     802276357,
     802276364,
     802276368,
@@ -999,20 +998,10 @@
     802286562,
     802286623,
     802286431,
-    802286787
+    802286787,
+    802286393
   ],
-  "lastChecked": "2026-12-22T04:44:22.202Z",
+  "lastChecked": "2026-12-22T05:06:21.259Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Spoiler: Two New Names Set to Appear on TNA Wrestling Television in January",
-      "link": "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january/",
-      "guid": "https://www.ringsidenews.com/?p=2286393",
-      "pubDate": "Mon, 21 Dec 2026 17:20:46 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2025/01/tna-impact-spoiler-results-from-january-23-taping-in-san-antonio-texas-37.jpg?x43997",
-      "categories": [
-        "TNA Wrestling News"
-      ]
-    }
-  ]
+  "waiting": []
 }
