@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802276798,
-    802276781,
     802276806,
     802276818,
     802276819,
@@ -999,23 +997,11 @@
     802286974,
     802286983,
     802286977,
-    802287000
+    802287000,
+    802286988,
+    802287015
   ],
-  "lastChecked": "2026-12-22T22:52:43.115Z",
+  "lastChecked": "2026-12-22T22:56:48.577Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Hulk Hogan Allegedly Walked Away From WWE After Vince McMahon Refused to Give Him a Win Over Brock Lesnar",
-      "link": "https://www.ringsidenews.com/hulk-hogan-allegedly-walked-away-wwe-vince-mcmahon-refused-give-him-win-brock-lesnar/",
-      "guid": "https://www.ringsidenews.com/?p=2286988",
-      "pubDate": "Tue, 22 Dec 2026 22:48:10 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/hulk-hogan-allegedly-walked-away-from-wwe-after-vince-mcmahon-refused-to-give-him-a-win-over-brock-lesnar-10.jpg?x11060",
-      "categories": [
-        "WWE News",
-        "Brock Lesnar",
-        "Hulk Hogan",
-        "Vince McMahon"
-      ]
-    }
-  ]
+  "waiting": []
 }

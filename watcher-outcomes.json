@@ -1,16 +1,21 @@
 {
+ "https://www.ringsidenews.com/rey-mysterios-daughter-aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T22:56:48.575Z"
+ },
+ "https://www.ringsidenews.com/hulk-hogan-allegedly-walked-away-wwe-vince-mcmahon-refused-give-him-win-brock-lesnar": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T22:55:41.002Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T22:52:43.109Z",
+  "checks": "78e07391dc"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T22:54:17.650Z"
- },
- "https://www.ringsidenews.com/hulk-hogan-allegedly-walked-away-wwe-vince-mcmahon-refused-give-him-win-brock-lesnar": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-22T22:52:43.109Z",
-  "tries": 1,
-  "lastTry": "2026-12-22T22:52:43.109Z",
-  "checks": "78e07391dc"
  },
  "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -2416,10 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T13:12:42.243Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-17": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T13:06:57.618Z"
  }
 }
