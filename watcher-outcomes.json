@@ -1,26 +1,26 @@
 {
- "https://www.ringsidenews.com/paul-london-threatens-send-wwe-cease-desist-if-hes-added-alumni-page": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T21:58:46.950Z"
- },
  "https://www.fightful.com/wrestling/blake-monroe-on-being-compared-to-tiffany-stratton-people-online-have-a-low-iq": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
   "retry": true,
-  "at": "2026-12-22T21:56:30.288Z",
-  "tries": 1,
-  "lastTry": "2026-12-22T21:56:30.288Z",
+  "at": "2026-12-22T21:59:56.597Z",
+  "tries": 2,
+  "lastTry": "2026-12-22T21:59:56.597Z",
   "checks": "0c4da059b1"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T21:55:18.146Z"
+  "at": "2026-12-22T21:59:40.772Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T21:55:17.531Z"
+  "at": "2026-12-22T21:59:40.236Z"
+ },
+ "https://www.ringsidenews.com/paul-london-threatens-send-wwe-cease-desist-if-hes-added-alumni-page": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T21:58:46.950Z"
  },
  "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
