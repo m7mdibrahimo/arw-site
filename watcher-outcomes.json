@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/samoa-joe-leaned-towards-tna-departure-after-dealing-with-inebriated-boss-during-2015-european-tour": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T21:44:37.370Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T21:31:17.065Z"
+  "at": "2026-12-22T21:42:44.169Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T21:31:16.532Z"
+  "at": "2026-12-22T21:42:43.613Z"
  },
  "https://www.ringsidenews.com/abdullah-butcher-diagnosed-bone-infection-year-long-hospital-stay-continues": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2413,13 +2418,5 @@
   "tries": 7,
   "lastTry": "2026-12-17T07:27:44.926Z",
   "checks": "ce6f97e4b4"
- },
- "https://www.wrestlinginc.com/2348880/darby-allin-makes-aew-tnt-title-match-worlds-end": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى منصوب (لتحصلا/ليحسما/أن يلتقيا) ممنوع — اجمع الفعل («ليحسموا») أو استخدم المفرد لغير العاقل («لتنضم إلى البطاقة»)",
-  "retry": true,
-  "at": "2026-12-17T04:50:38.127Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T04:50:38.127Z",
-  "checks": "c18c3061ed"
  }
 }
