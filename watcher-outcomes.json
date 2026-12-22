@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/john-skyler-re-signs-tna-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T15:38:01.644Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2433,10 +2438,5 @@
   "at": "2026-12-16T21:04:06.399Z",
   "tries": 1,
   "lastTry": "2026-12-15T21:15:51.660Z"
- },
- "https://www.ringsidenews.com/paige-details-wild-unaired-total-divas-fight-where-she-headbutted-woman": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T20:55:40.346Z"
  }
 }
