@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2351331/aew-jeff-jarrett-wwe-bronson-reed-death": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T13:53:01.653Z"
+ },
  "https://www.ringsidenews.com/chelsea-green-contacted-stephen-amell-another-baywatch-audition-season-1-snub": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
   "retry": true,
@@ -2439,10 +2444,5 @@
   "tries": 4,
   "lastTry": "2026-12-16T18:37:30.116Z",
   "checks": "d926e1fbc0"
- },
- "https://www.fightful.com/wrestling/shayna-baszler-i-kind-of-want-to-do-an-ultimate-x-match-again-i-just-want-it-to-be-for-a-reason": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T19:09:22.472Z"
  }
 }
