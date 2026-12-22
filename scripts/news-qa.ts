@@ -935,6 +935,35 @@ export function championCalledRival(text: string, source: string, names: Record<
   return out;
 }
 
+/** «ري فيوركس» for Rey Horus in a GCW results report, although the glossary says «ري هوروس» (INCIDENTS #1818). In a «🏆 الفائز»
+ *  line, a two-word name with the first name of a glossary wrestler the source names and the story never writes is that wrestler.
+ *  Only when the source has that first name with one surname, and the written name is nobody else the source names. */
+export function fixWinnerSurnameFromGlossary(body: string, source: string, names: Record<string, string>): string {
+  let out = String(body || "");
+  const src = String(source || "").replace(/[\u2018\u2019\u02BC]/g, "'");
+  const winners = out.split("\n").filter(l => /^🏆/.test(l.trim())).flatMap(l => l.replace(/^[^:]*:\**/, "").split(/[()،,|]|\sو(?=[ء-ي])/)).map(n => n.trim().replace(/^و(?=[ء-ي]+\s[ء-ي]+$)/, "")).filter(n => /^[ء-ي]+\s[ء-ي]+$/.test(n));
+  if (!winners.length) return out;
+  const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const inSource = Object.entries(names).filter(([en]) => src.includes(en) && new RegExp(`(?<!\\p{L})${esc(en)}(?!\\p{L})`, "u").test(src));
+  const known = new Set(inSource.map(([, ar]) => ar));
+  for (const [en, ar] of inSource) {
+    if (!/^\S+ \S+$/.test(en) || !/^[ء-ي]+ [ء-ي]+$/.test(ar) || out.includes(ar)) continue;
+    const first = en.split(" ")[0];
+    const surnames = new Set([...src.matchAll(new RegExp(`(?<!\\p{L})${esc(first)}\\s+(\\p{Lu}[\\p{L}'.-]*)`, "gu"))].map(m => m[1].replace(/(?:'s|[.'])$/, "")));
+    if (surnames.size !== 1) continue;
+    const wrong = [...new Set(winners.filter(n => n.split(/\s/)[0] === ar.split(" ")[0] && !known.has(n)))];
+    if (wrong.length !== 1) continue;
+    out = out.replace(new RegExp(`(?<![ء-ي])([وبلف]?)${esc(wrong[0])}(?![ء-ي])`, "g"), (_m, p) => p + ar);
+  }
+  return out;
+}
+
+/** «Hardcore Match» is «نزال هاردكور», not «نزال دموي»: a bloody match is another thing (GCW results, INCIDENTS #1818). */
+export function hardcoreIsNotBloody(text: string, source: string): string {
+  if (!/\bhardcore\b/i.test(String(source || "")) || /\b(?:death\s?match(?:es)?|blood\w*|bled|bleeding)\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/النزال(ات)? الدموي(?:ة)?(?![ء-ي])/g, "نزال$1 الهاردكور").replace(/(نزالا?|نزالات|مواجهة) دموي(?:ا|ة)?(?![ء-ي])/g, "$1 هاردكور");
+}
+
 /** "You can check out the full advertised card for this week's show below" in a story about a live event: the Madison
  *  Square Garden matches were written as the card of the next RAW (INCIDENTS #1816). Returns the sentence that puts a
  *  list of matches on the TV show. */
