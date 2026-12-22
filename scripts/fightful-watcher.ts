@@ -2576,9 +2576,12 @@ export function headlineFlaws(title: string): string[] {
  *  so the adjective goes and the noun stays («في نزال جمع بين»); one followed by «و…» stays, since «قوية وسريعة» would leave «مواجهة وسريعة». Quotes («> …») keep their words (INCIDENTS #1398). */
 const HYPE_ADJ = "(?:قوي|قويا|قوية|مثير|مثيرا|مثيرة|حماسي|حماسيا|حماسية|ناري|ناريا|نارية|ملحمي|ملحميا|ملحمية|شرس|شرسا|شرسة)";
 const HYPE_RE = new RegExp(`(?<![\u0621-\u064A])((?:ال)?(?:مواجهة|مواجهات|نزال|نزالا|نزالات))\\s+(?:ال)?${HYPE_ADJ}(?:\\s+و(?:ال)?${HYPE_ADJ})*(?:\\s+(?:جدا|للغاية))?(?![\u0621-\u064A])(?!\\s+و)`, "g");
+/** What the strip leaves of «…بالمكسيك، وشهد العرض مواجهات قوية.» says nothing («the show had matches»), and so does
+ *  «وشهد مواجهات متنوعة.»: the whole clause goes when nothing follows the noun (INCIDENTS #1810). */
+const EMPTY_LEAD_RE = /([ء-ي\w)»])[ \t]*[،,]\s*(?:و)?(?:شهد|شهدت|تضمن|تضمنت|ضم|ضمت)(?:\s+(?:العرض|الأمسية|الليلة|الحدث))?\s+(?:عدة\s+)?(?:مواجهات|نزالات)(?:\s+(?:متنوعة|مختلفة|عديدة))?(?=\s*(?:\.|$))/g;
 export function stripInventedMatchHype(text: string): string {
   if (!text || !text.includes("🏆")) return text;
-  return text.split("\n").map((line) => (/^\s*>/.test(line) ? line : line.replace(HYPE_RE, "$1"))).join("\n");
+  return text.split("\n").map((line) => (/^\s*>/.test(line) ? line : line.replace(HYPE_RE, "$1").replace(EMPTY_LEAD_RE, "$1"))).join("\n");
 }
 
 function formatResultsMarkdown(text: string): string {
