@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-22T03:11:47.710Z",
+  "tries": 17,
+  "lastTry": "2026-12-22T03:11:47.710Z",
+  "checks": "7d3038bf1c"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -73,14 +81,6 @@
   "at": "2026-12-22T03:03:27.132Z",
   "tries": 8,
   "lastTry": "2026-12-22T03:03:27.132Z",
-  "checks": "7d3038bf1c"
- },
- "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-22T02:57:13.354Z",
-  "tries": 16,
-  "lastTry": "2026-12-22T02:57:13.354Z",
   "checks": "7d3038bf1c"
  },
  "https://www.fightful.com/wrestling/leila-grey-reveals-she-underwent-second-surgery-in-september": {
