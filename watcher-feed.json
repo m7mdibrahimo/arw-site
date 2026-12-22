@@ -40,6 +40,16 @@
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21205301/HaG4mfwXIAA7WnA.jpg"
   },
   {
+    "id": 10390,
+    "link": "https://www.fightful.com/wrestling/wwe-impact-njpw-roh-injury-report-expected-returns-more/",
+    "date": "2026-12-21T20:51:00",
+    "date_gmt": "2026-12-22T01:51:00",
+    "title": {
+      "rendered": "WWE, AEW, TNA, NJPW Wrestler Injury Report List: Expected Returns, Inactives | Fightful"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/02/17140514/Resources.png"
+  },
+  {
     "id": 345168,
     "link": "https://www.fightful.com/wrestling/joe-hendry-returns-to-raw-saves-chad-gable-from-ethan-page-attack/",
     "date": "2026-12-21T20:23:32",
@@ -288,15 +298,5 @@
       "rendered": "Alex Shelley Says He Picked Chris Sabin From A List Of 30 Potential Partners In 2006"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/16154520/maxresdefault-92.jpg"
-  },
-  {
-    "id": 14463,
-    "link": "https://www.fightful.com/wrestling/confirmed-wrestling-contract-expirations/",
-    "date": "2026-12-21T11:40:00",
-    "date_gmt": "2026-12-21T16:40:00",
-    "title": {
-      "rendered": "Wrestling Contract Expiration Dates: WWE, AEW, NJPW, TNA, Misc."
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/14163827/Resources4.png"
   }
 ]
