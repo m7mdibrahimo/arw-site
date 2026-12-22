@@ -1,8 +1,16 @@
 {
+ "https://www.fightful.com/wrestling/detroit-pistons-to-host-wwe-night-on-december-27-wwe-raw-highlights-more-fight-size": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-22T23:02:34.227Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T23:02:34.227Z",
+  "checks": "78e07391dc"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T22:58:01.963Z"
+  "at": "2026-12-22T23:01:31.004Z"
  },
  "https://www.ringsidenews.com/rey-mysterios-daughter-aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2416,10 +2424,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T13:18:20.965Z"
- },
- "https://www.ringsidenews.com/na-wrestling-re-signs-multiple-stars-contract-renewals-continue": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T13:12:42.243Z"
  }
 }
