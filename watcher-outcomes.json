@@ -1,33 +1,28 @@
 {
- "https://www.fightful.com/wrestling/tna-re-signs-john-skyler": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T16:02:11.346Z"
- },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T16:01:15.719Z"
+  "at": "2026-12-22T16:05:20.338Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T16:01:15.113Z"
+  "at": "2026-12-22T16:05:19.830Z"
  },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T16:01:14.759Z"
+  "at": "2026-12-22T16:05:19.530Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T16:01:14.551Z"
+  "at": "2026-12-22T16:05:19.348Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T16:01:14.413Z",
+  "at": "2026-12-22T16:05:19.234Z",
   "tries": 4,
   "lastTry": "2026-12-21T19:28:20.817Z",
   "checks": "4279e32787"
@@ -35,17 +30,22 @@
  "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T16:01:14.279Z"
+  "at": "2026-12-22T16:05:19.119Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T16:01:14.107Z"
+  "at": "2026-12-22T16:05:18.971Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T16:01:13.801Z"
+  "at": "2026-12-22T16:05:18.705Z"
+ },
+ "https://www.fightful.com/wrestling/tna-re-signs-john-skyler": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T16:02:11.346Z"
  },
  "https://www.wrestlinginc.com/2353668/wwe-nxt-tlc-tables-ladders-chairs-viewership-ratings-december-12-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-12)",
