@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/steve-austin-once-suffered-panic-attack-pressure-headlining-wwe-wrestlemania": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T19:26:19.862Z"
+ },
  "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -2419,13 +2424,5 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-17T02:03:26.802Z"
- },
- "https://www.fightful.com/wrestling/the-hardys-to-headline-house-of-glorys-culture-clash-on-april-9th": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T01:46:57.687Z",
-  "tries": 4,
-  "lastTry": "2026-12-17T00:58:30.369Z",
-  "checks": "45e6bf6cd7"
  }
 }
