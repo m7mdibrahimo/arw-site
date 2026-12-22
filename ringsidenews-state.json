@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802276368,
-    802276127,
     802276423,
     802276630,
     802276612,
@@ -999,9 +997,55 @@
     802286787,
     802286393,
     802286791,
-    802286822
+    802286822,
+    802286811,
+    802286807
   ],
-  "lastChecked": "2026-12-22T13:18:25.119Z",
+  "lastChecked": "2026-12-22T13:32:34.641Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "Vince Russo Says Wrestling Isn’t Hot Enough for Ready to Rumble Remake",
+      "link": "https://www.ringsidenews.com/vince-russo-says-wrestling-isnt-hot-enough-ready-rumble-remake/",
+      "guid": "https://www.ringsidenews.com/?p=2286463",
+      "pubDate": "Tue, 22 Dec 2026 13:20:23 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/vince-russo-says-wrestling-isnt-hot-enough-for-ready-to-rumble-remake-47.jpg?x11060",
+      "categories": [
+        "WWE News",
+        "Vince Russo"
+      ]
+    },
+    {
+      "title": "The Grinch Nails Santa Claus With Insane 450 Splash During Christmas Street Fight",
+      "link": "https://www.ringsidenews.com/grinch-nails-santa-claus-insane-450-splash-during-christmas-street-fight/",
+      "guid": "https://www.ringsidenews.com/?p=2286449",
+      "pubDate": "Tue, 22 Dec 2026 13:17:54 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/the-grinch-nails-santa-claus-with-insane-450-splash-during-christmas-street-fight-07.jpg?x11060",
+      "categories": [
+        "Indy Wrestling News",
+        "Indy Wrestling Videos"
+      ]
+    },
+    {
+      "title": "Chelsea Green Contacted Stephen Amell for Another Baywatch Audition After Season 1 Snub",
+      "link": "https://www.ringsidenews.com/chelsea-green-contacted-stephen-amell-another-baywatch-audition-season-1-snub/",
+      "guid": "https://www.ringsidenews.com/?p=2286816",
+      "pubDate": "Tue, 22 Dec 2026 13:15:13 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/chelsea-green-contacted-stephen-amell-for-another-baywatch-audition-after-season-1-snub-45.jpg?x11060",
+      "categories": [
+        "WWE News",
+        "Chelsea Green"
+      ]
+    },
+    {
+      "title": "Aalyah Mysterio Gets Engaged to Longtime Boyfriend Joshua Thomas",
+      "link": "https://www.ringsidenews.com/aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas/",
+      "guid": "https://www.ringsidenews.com/?p=2286796",
+      "pubDate": "Tue, 22 Dec 2026 13:06:26 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aalyah-mysterio-gets-engaged-to-longtime-boyfriend-joshua-thomas-25.jpg?x11060",
+      "categories": [
+        "WWE News"
+      ]
+    }
+  ]
 }

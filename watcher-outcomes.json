@@ -1,4 +1,22 @@
 {
+ "https://www.ringsidenews.com/identity-medical-staff-chad-gables-segment-december-21-wwe-raw": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T13:32:34.639Z"
+ },
+ "https://www.ringsidenews.com/kelani-jordan-reveals-plans-start-family-carmelo-hayes": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T13:28:56.304Z"
+ },
+ "https://www.ringsidenews.com/aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-22T13:28:36.718Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T13:28:36.718Z",
+  "checks": "6c1086a382"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2423,23 +2441,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-16T18:58:10.326Z"
- },
- "https://www.ringsidenews.com/harley-hudson-re-signs-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T18:38:31.168Z"
- },
- "https://www.wrestlinginc.com/2348309/wwe-worlds-collide-doomsday-spoilers-december-15-orlando-espn": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-16T18:30:14.069Z"
- },
- "https://www.fightful.com/wrestling/harley-cameron-and-kris-statlander-deny-attacking-toni-storm-were-the-good-guys": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فعل مثنى («تنفيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-16T18:20:18.496Z",
-  "tries": 7,
-  "lastTry": "2026-12-16T18:20:18.496Z",
-  "checks": "21084412b7"
  }
 }
