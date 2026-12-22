@@ -3496,7 +3496,12 @@ export function isRosterReferencePage(rawTitle: string): boolean {
   // Evergreen reference pages (rosters, the free-agent list, current champions)
   // are 100+ names that can't fit the news format — rewriting them produced an
   // article promising «a list» with no names in it (2026-09-25, INCIDENTS #49).
-  return /^(?:full|complete|updated)\s+[a-z0-9\s]{0,40}\broster$/i.test(title)
+  // «Full WWE Rosters For Raw, Smackdown, & Free Agents» (plural, brands after
+  // it) and a bare «AAA Roster» are the same pages (2026-12-22, INCIDENTS #1808).
+  const brand = "(?:wwe|raw|smackdown|nxt|evolve|aew|roh|tna|aaa|cmll|njpw|mlw|nwa|gcw|free\\s+agents?)";
+  const brands = brand + "(?:(?:\\s|,|&(?:amp;|#0?38;)?|\\band\\b)+" + brand + ")*";
+  return new RegExp("^(?:full|complete|updated)\\s+[a-z0-9\\s]{0,40}\\brosters?(?:\\s+for\\s+" + brands + ")?$", "i").test(title)
+    || new RegExp("^" + brand + "(?:\\s+" + brand + ")?(?:\\s+wrestling)?\\s+rosters?$", "i").test(title)
     || /^(?:pro\s+wrestling\s+|wrestling\s+|wwe\s+|aew\s+)?free\s+agents?(?:\s+list|\s+tracker)?$/i.test(title)
     || /^(?:all\s+)?(?:current\s+)?(?:pro\s+)?wrestling\s+champions(?:\s+list)?$/i.test(title)
     || /^(?:list\s+of\s+)?all\s+current\s+champions$/i.test(title);

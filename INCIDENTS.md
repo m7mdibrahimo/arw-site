@@ -13486,3 +13486,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 - اللي حصل: الجملة كانت «مبيعات التذاكر تجاوزت حاجز 12,100 تذكرة موزعة» و«سعة استيعابية أولية»، كلام ثقيل وبيخلط الموزع بالمبيع.
 - السبب: ترجمة حرفية لـ tickets distributed وcurrent setup، ومفيش تصحيح ليهم.
 - الإصلاح: 3 تصحيحات تلقائية قبل النشر وسطر في دليل الأسلوب، مع tests/tickets-distributed-1807؛ والخبر اتصلح بنفس الرابط.
+
+## #1808 — 2026-12-22: صفحة قائمة المصارعين اتبعتت للكتابة 6 مرات
+- اللي حصل: صفحة «Full WWE Rosters For Raw, Smackdown, & Free Agents» في Fightful اتكتبت بجيميني 6 مرات والمراجعة رفضتها كل مرة.
+- السبب: isRosterReferencePage كانت بتعرف Roster بالمفرد وفي آخر العنوان بس، والعنوان ده جمع وبعده أسماء العروض.
+- الإصلاح: الفحص بقى يعرف الجمع والعروض بعده و«AAA Roster» لوحدها ويتخطاها قبل أي طلب، مع tests/roster-reference-page.
