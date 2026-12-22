@@ -1,4 +1,14 @@
 {
+ "https://www.wrestlinginc.com/2354869/tna-wwe-aew-leon-slater-dave-meltzer-speculates-future-exit": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T23:03:53.620Z"
+ },
+ "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-22T23:03:26.322Z"
+ },
  "https://www.fightful.com/wrestling/detroit-pistons-to-host-wwe-night-on-december-27-wwe-raw-highlights-more-fight-size": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
@@ -24,11 +34,6 @@
   "tries": 1,
   "lastTry": "2026-12-22T22:52:43.109Z",
   "checks": "78e07391dc"
- },
- "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-22T22:44:28.396Z"
  },
  "https://www.fightful.com/wrestling/aalyah-mysterio-and-longtime-partner-joshua-thomas-get-engaged": {
   "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
@@ -2419,10 +2424,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T13:49:26.471Z"
- },
- "https://www.fightful.com/wrestling/aew-files-to-trademark-halftime-havoc": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T13:18:20.965Z"
  }
 }
