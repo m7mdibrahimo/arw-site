@@ -1,4 +1,9 @@
 {
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T22:58:01.963Z"
+ },
  "https://www.ringsidenews.com/rey-mysterios-daughter-aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -11,11 +16,6 @@
   "tries": 1,
   "lastTry": "2026-12-22T22:52:43.109Z",
   "checks": "78e07391dc"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T22:54:17.650Z"
  },
  "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
