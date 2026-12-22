@@ -1,5 +1,15 @@
 [
   {
+    "id": 345215,
+    "link": "https://www.fightful.com/wrestling/chelsea-green-wants-another-audition-for-baywatch-i-auditioned-for-season-one-lets-go-again-for-season-two/",
+    "date": "2026-12-22T09:09:44",
+    "date_gmt": "2026-12-22T14:09:44",
+    "title": {
+      "rendered": "Chelsea Green Wants Another Audition For &#8216;Baywatch&#8217;: &#8216;I Auditioned For Season One, Let&#8217;s Go Again For Season Two&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2024/11/17200346/chelsea_green_4.jpg"
+  },
+  {
     "id": 345213,
     "link": "https://www.fightful.com/wrestling/chelsea-green-i-still-am-the-exact-same-person-that-i-was-when-i-left-victoria-20-years-ago-and-i-actually-like-that-about-myself/",
     "date": "2026-12-22T08:48:17",
@@ -288,15 +298,5 @@
       "rendered": "CMLL Sábado De Coliseo Results (12/19/2026): Templario &amp; Esfinge vs. Galeón Fantasma, More"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21160329/image-488.png"
-  },
-  {
-    "id": 345125,
-    "link": "https://www.fightful.com/wrestling/attack-under-the-mistletour-night-two-results-12-20/",
-    "date": "2026-12-21T15:54:38",
-    "date_gmt": "2026-12-21T20:54:38",
-    "title": {
-      "rendered": "ATTACK! Under The Mistletour Night Two Results (12/20)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21155347/Screenshot-2026-12-21-at-3.53.37-PM.png"
   }
 ]
