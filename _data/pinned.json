@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/wwe-raw-21-12-2026/",
+    "title": "عرض الرو 21.12.2026 مترجم",
+    "subtitle": "WWE RAW 21.12.2026",
+    "image": "/content/images/08k5c0q5b1c19i48.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض الرو مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/aew-worlds-end-2026/",
     "title": "عرض وورلدز اند 19.12.2026 مترجم",
     "subtitle": "AEW Worlds End (2026)",
@@ -119,49 +130,5 @@
     "kindLabel": "عرض",
     "badge": "حصري بتعليق عربي",
     "description": "عرض الرو بطولة جون سينا كلاسيك (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-raw-14-12-2026/",
-    "title": "عرض الرو 14.12.2026 مترجم",
-    "subtitle": "WWE RAW 14.12.2026",
-    "image": "/content/images/ozwul29yhkxr4w4k.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض الرو مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-raw-14-12-2026-تعليق-عربي/",
-    "title": "عرض الرو 14.12.2026 (تعليق عربي)",
-    "subtitle": "WWE RAW 14.12.2026 (تعليق عربي)",
-    "image": "/content/images/qdqrve718peqe0h0.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري بتعليق عربي",
-    "description": "عرض الرو (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-wrestlepalooza-perth-2026/",
-    "title": "عرض ريسلبالوزا 12.12.2026 مترجم",
-    "subtitle": "WWE Wrestlepalooza Perth (2026)",
-    "image": "/content/images/1hgw0b18y5h1fsg9.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ريسلبالوزا مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-wrestlepalooza-perth-2026-تعليق-عربي/",
-    "title": "عرض ريسلبالوزا 12.12.2026 (تعليق عربي)",
-    "subtitle": "WWE Wrestlepalooza Perth (2026) تعليق عربي",
-    "image": "/content/images/aynvowgl54rd3duq.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري بتعليق عربي",
-    "description": "عرض ريسلبالوزا (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
   }
 ]
