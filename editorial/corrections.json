@@ -14475,6 +14475,9 @@
  {"wrong":"لدفعته الجديدة","right":"لدور أكبر من جديد","note":"«push» = دور أكبر (خبر داميان بريست، INCIDENTS #1802)"},
  {"wrong":"بالكسيك","right":"بالمكسيك","note":"غلطة كتابة (نتائج CMLL، INCIDENTS #1802)"},
  {"wrong":"بنظام الحولات","right":"بنظام الجولات","note":"غلطة كتابة (نتائج CMLL، INCIDENTS #1802)"},
- {"wrong":"سيبريو نيغرو","right":"سيريبرو نيغرو","note":"Cerebro Negro (نتائج CMLL، INCIDENTS #1802)"}
+ {"wrong":"سيبريو نيغرو","right":"سيريبرو نيغرو","note":"Cerebro Negro (نتائج CMLL، INCIDENTS #1802)"},
+ {"wrong":"لولا فيتز","right":"لولا فايس","note":"Lola Vice في القاموس «لولا فايس» (نتائج الرو، INCIDENTS #1804)"},
+ {"wrong":"برافا أمريكانو","right":"برافو أمريكانو","note":"Bravo Americano (نتائج الرو، INCIDENTS #1804)"},
+ {"wrong":"بطلة جديدة لـ WWE للقارات للسيدات","right":"بطلة جديدة لبطولة WWE للقارات للسيدات","note":"«بطلة جديدة لـ WWE للقارات» جملة ملخبطة (خبر نزال السلالم، INCIDENTS #1804)"}
  ]
 }

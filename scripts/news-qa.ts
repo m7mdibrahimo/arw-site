@@ -519,6 +519,49 @@ export function demoteUnplayedMainEvent(body: string, sourceTitle: string, sourc
 }
 
 /**
+ * Is the show the live results page covers still on? The page gives its date (in the title) and its start («The show
+ * kicks off at 7:00 PM ET»). Counted short of the usual length, so a real main event is not taken for a mid-card match.
+ */
+export function showStillOn(sourceTitle: string, sourceText: string, now: Date = new Date()): boolean {
+  const day = String(sourceTitle || "").match(/\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),?\s+(20\d\d)\b/i);
+  const start = String(sourceText || "").match(/\b(?:kicks?\s+off|starts?|begins?|airs?)\s+(?:live\s+)?at\s+(\d{1,2})(?::(\d\d))?\s*([ap])\.?m\.?\s*(?:ET|EST|EDT|Eastern)\b/i);
+  if (!day || !start) return false;
+  const month = new Date(`${day[1]} 1, 2000 UTC`).getUTCMonth();
+  const startsAt = Date.UTC(+day[3], month, +day[2], (+start[1] % 12) + (start[3].toLowerCase() === "p" ? 12 : 0), +(start[2] || 0));
+  const p = Object.fromEntries(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hourCycle: "h23", year: "numeric", month: "numeric", day: "numeric", hour: "numeric", minute: "numeric" }).formatToParts(now).map(x => [x.type, +x.value]));
+  const minutes = (Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute) - startsAt) / 60_000;
+  return minutes < (/\b(?:RAW|SmackDown)\b/i.test(sourceTitle) ? 140 : 110);
+}
+
+/**
+ * WWE Raw 21 December, an hour in: Becky Lynch vs. Roxanne Perez, the second match, was labelled and titled «الحدث
+ * الرئيسي» with Keys vs. Sikoa still to come (INCIDENTS #1804). While the show is on and the source calls no match the
+ * main event («Main Event» Jey Uso is a nickname), the last finish so far takes its place number and the title drops the claim.
+ */
+export function demoteMainEventWhileOn(title: string, body: string, sourceTitle: string, sourceText: string, now: Date = new Date()): { title: string; body: string } {
+  const src = String(sourceText || "").replace(/["“”'‘’]?\bmain event\b["“”'‘’]?\s+(?:Jey|Uso)\b/gi, "");
+  if (!`${title}${body}`.includes("الحدث الرئيسي") || /main[\s-]*event/i.test(src) || !showStillOn(sourceTitle, sourceText, now)) return { title, body };
+  const heads = [...body.matchAll(/^\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*\*\*[ \t]*$/gm)];
+  let out = body;
+  for (let i = heads.length - 1; i >= 0; i--) {
+    const h = heads[i];
+    if (!/^\*\*الحدث الرئيسي/.test(h[0]) || i >= MATCH_ORDINALS.length) continue;
+    const rest = (h[0].match(/^\*\*الحدث الرئيسي(?:\s*\(Main Event\))?\s*(?::\s*(.*?))?\s*\*\*[ \t]*$/i)?.[1] || "").trim();
+    out = out.slice(0, h.index!) + `**المواجهة ${MATCH_ORDINALS[i]}${rest ? `: ${rest}` : ""}**` + out.slice(h.index! + h[0].length);
+  }
+  out = out.replace(/(^|[.!؟\n]\s*)(و?)في\s+الحدث\s+الرئيسي(?:\s+(?:للعرض|من\s+العرض))?(?=[،\s])/g, "$1$2في هذه المواجهة");
+  return { title: title.replace(/\s+(?:في|ب)\s*الحدث\s+الرئيسي(?:\s+للعرض)?\s*$/, ""), body: out };
+}
+
+/** «a multi-woman ladder match» written «نزال سداسي بالسلالم»: a number of entrants the source never gave (INCIDENTS #1804). */
+export function fixInventedEntrantCount(text: string, sourceText: string): string {
+  const src = String(sourceText || "");
+  if (!text || !/\bmulti-?\s?(?:wom[ae]n|m[ae]n|person)\b/i.test(src)) return text;
+  if (/\b(?:six|6)[-\s]?(?:way|pack|wom[ae]n|m[ae]n|person|team|competitors?|superstars?|wrestlers?|participants?)\b/i.test(src)) return text;
+  return text.replace(/(?<![ء-ي])(و?(?:ال|لل|ل|ب)?نزال)\s+(?:ال)?سداسي(?![ء-ي])/g, "$1");
+}
+
+/**
  * «الحدث الرئيسي» given to a match that was not the show's last: WWE Raw 16 Nov put 946 vs. The Usos (the last
  * result on Fightful) first and called Iyo Sky's title win the main event, title «فوز آيو سكاي في الحدث الرئيسي»
  * (INCIDENTS #1376). The source's last result line (or the last one it calls «main event») names the headliner's
