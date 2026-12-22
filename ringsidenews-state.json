@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802276595,
-    802276605,
     802276600,
     802276620,
     802276645,
@@ -999,20 +997,11 @@
     802286463,
     802286828,
     802286796,
-    802286816
+    802286816,
+    802286833,
+    802286843
   ],
-  "lastChecked": "2026-12-22T15:11:13.790Z",
+  "lastChecked": "2026-12-22T15:32:26.117Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "WWE Accidentally Aired Bloodline and 946 Rehearsal Segment on December 21 RAW",
-      "link": "https://www.ringsidenews.com/wwe-accidentally-aired-bloodline-946-rehearsal-segment-december-21-raw/",
-      "guid": "https://www.ringsidenews.com/?p=2286833",
-      "pubDate": "Tue, 22 Dec 2026 14:45:33 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-accidentally-aired-bloodline-and-946-rehearsal-segment-on-december-21-raw-50.jpg?x11060",
-      "categories": [
-        "WWE News"
-      ]
-    }
-  ]
+  "waiting": []
 }
