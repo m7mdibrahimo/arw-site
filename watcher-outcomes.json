@@ -1,4 +1,14 @@
 {
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T22:05:39.150Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T22:05:38.753Z"
+ },
  "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -11,16 +21,6 @@
   "tries": 2,
   "lastTry": "2026-12-22T21:59:56.597Z",
   "checks": "0c4da059b1"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T21:59:40.772Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T21:59:40.236Z"
  },
  "https://www.ringsidenews.com/paul-london-threatens-send-wwe-cease-desist-if-hes-added-alumni-page": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
