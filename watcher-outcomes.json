@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/vince-russo-says-wrestling-isnt-hot-enough-ready-rumble-remake": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T13:44:25.786Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -52,6 +57,27 @@
   "retry": false,
   "at": "2026-12-22T13:42:44.652Z"
  },
+ "https://www.ringsidenews.com/grinch-nails-santa-claus-insane-450-splash-during-christmas-street-fight": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T13:42:03.822Z"
+ },
+ "https://www.ringsidenews.com/chelsea-green-contacted-stephen-amell-another-baywatch-audition-season-1-snub": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Steven Borden",
+  "retry": true,
+  "at": "2026-12-22T13:36:46.684Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T13:36:46.684Z",
+  "checks": "e8a573b109"
+ },
+ "https://www.ringsidenews.com/aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-22T13:35:22.989Z",
+  "tries": 2,
+  "lastTry": "2026-12-22T13:35:22.989Z",
+  "checks": "e8a573b109"
+ },
  "https://www.ringsidenews.com/identity-medical-staff-chad-gables-segment-december-21-wwe-raw": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -61,14 +87,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T13:28:56.304Z"
- },
- "https://www.ringsidenews.com/aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-22T13:28:36.718Z",
-  "tries": 1,
-  "lastTry": "2026-12-22T13:28:36.718Z",
-  "checks": "6c1086a382"
  },
  "https://www.fightful.com/wrestling/henare-replacing-will-ospreay-in-match-against-callum-newman-at-njpw-wrestle-kingdom-21": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2426,20 +2444,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-16T19:09:22.472Z"
- },
- "https://www.fightful.com/wrestling/dann-read-i-never-look-back-we-always-look-forward-at-pro-wrestling-eve": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T19:03:50.262Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-talks-cm-punk-seth-rollins-kiss-praises-punk-for-being-the-greatest-servant-of-the-live-crowd": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T19:01:59.958Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-would-only-give-mick-foley-a-match-if-its-safe-and-hes-physically-able": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-16T18:58:10.326Z"
  }
 }
