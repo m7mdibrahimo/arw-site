@@ -2,15 +2,15 @@
  "https://www.fightful.com/wrestling/aalyah-mysterio-and-longtime-partner-joshua-thomas-get-engaged": {
   "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
   "retry": true,
-  "at": "2026-12-22T22:39:34.648Z",
-  "tries": 1,
-  "lastTry": "2026-12-22T22:39:34.648Z",
+  "at": "2026-12-22T22:44:03.028Z",
+  "tries": 2,
+  "lastTry": "2026-12-22T22:44:03.028Z",
   "checks": "78e07391dc"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T22:38:35.158Z"
+  "at": "2026-12-22T22:43:24.511Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
