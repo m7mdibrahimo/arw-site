@@ -1,5 +1,15 @@
 [
   {
+    "id": 345204,
+    "link": "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21/",
+    "date": "2026-12-22T06:49:42",
+    "date_gmt": "2026-12-22T11:49:42",
+    "title": {
+      "rendered": "WWE SmackDown Spoilers For 12/25 (Taped On 12/21)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08195538/WWE-SmackDown-logo-new-2024-e1726613767434.jpg"
+  },
+  {
     "id": 345201,
     "link": "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-12-21-2026-sky-team-vs-infernales-galeon-fantasma-xelhua-more/",
     "date": "2026-12-22T01:35:00",
@@ -288,15 +298,5 @@
       "rendered": "Report: Leon Slater&#8217;s Contract With TNA Wrestling Ends On January 1"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21131622/maxresdefault-124.jpg"
-  },
-  {
-    "id": 345078,
-    "link": "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe/",
-    "date": "2026-12-21T12:32:25",
-    "date_gmt": "2026-12-21T17:32:25",
-    "title": {
-      "rendered": "Enzo Amore: My Mother Has Said So Many Prayers About Me Possibly Returning To WWE"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2018/06/28025232/enzoamore1.jpg"
   }
 ]
