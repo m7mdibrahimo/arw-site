@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-accidentally-aired-bloodline-946-rehearsal-segment-december-21-raw": {
+  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
+  "retry": true,
+  "at": "2026-12-22T14:49:38.651Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T14:49:38.651Z",
+  "checks": "8efd382b10"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2433,13 +2441,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-16T20:19:40.956Z"
- },
- "https://www.ringsidenews.com/backstage-update-several-tna-contracts-amid-wwe-interest-possible-exits": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T20:14:30.247Z",
-  "tries": 2,
-  "lastTry": "2026-12-16T19:34:04.224Z",
-  "checks": "24dc240a18"
  }
 }
