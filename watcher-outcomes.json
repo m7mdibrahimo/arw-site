@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-22T18:29:03.079Z",
+  "tries": 3,
+  "lastTry": "2026-12-22T18:29:03.079Z",
+  "checks": "33485920f3"
+ },
  "https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19": {
   "reason": "المراجعة رفضته: حروف من لغة أخرى (يابانية/روسية/عبرية/بورمية...) داخل النص",
   "retry": true,
@@ -44,14 +52,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T18:04:03.028Z"
- },
- "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-22T17:56:46.384Z",
-  "tries": 2,
-  "lastTry": "2026-12-22T17:56:46.384Z",
-  "checks": "5f180ab14a"
  },
  "https://www.ringsidenews.com/rock-roasts-older-gta-6-players-who-still-live-their-parents": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
