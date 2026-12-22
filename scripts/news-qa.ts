@@ -506,6 +506,28 @@ export function fixMostOfYearAsWhole(text: string, sourceText: string): string {
   });
 }
 /**
+ * «According to PWInsider, …» written «وبحسب تقارير صحفية»: three stories in one hour hid who said it, although the style
+ * guide asks for the name (INCIDENTS #1815). Only when PWInsider is the one outlet the source credits.
+ */
+export function namePWInsider(text: string, sourceText: string): string {
+  const src = String(sourceText || "");
+  if (!text || !/\b(?:according\s+to|per)\s+(?:a\s+(?:new\s+)?report\s+(?:from|by)\s+)?PW\s?Insider\b/i.test(src)) return text;
+  if (/Fightful\s+Select|WrestleVotes|Body\s?Slam|Self\s+Made\s+Pro|Wrestling\s+Observer|Meltzer|Sapp|\bother\s+(?:reports|outlets)\b/i.test(src)) return text;
+  const verbs: Record<string, string> = { "كشفت": "كشف", "أفادت": "أفاد", "أكدت": "أكد", "ذكرت": "ذكر", "أوضحت": "أوضح" };
+  return text
+    .replace(/(?<![ء-ي])([وف]?)(?:بحسب|حسب|وفقا\s+ل)\s*تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?(?![ء-ي])/g, "$1بحسب موقع PWInsider")
+    .replace(/(?<![ء-ي])([وف]?)(كشفت|أفادت|أكدت|ذكرت|أوضحت)\s+تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?\s+(ب?أن|عن)(?=[ء-ي\s])/g, (_m, w, v, next) => `${w}${verbs[v]} موقع PWInsider ${next}`);
+}
+/**
+ * «Blake Monroe: I … Would Do Really Good …, Given My History» became «بليك مونرو: أعتقد أنني … نظرا لماضيها المتميز»: the
+ * quote starts as «I» and ends as «her» (INCIDENTS #1815). When the source's quote gives «my …» as the reason, the reason
+ * at the end of the Arabic quote is the speaker's own.
+ */
+export function fixMyReasonInQuote(title: string, rawTitle: string): string {
+  if (!/:[^:]*\bI\b[^:]*\b(?:given|because\s+of|due\s+to|thanks\s+to|considering)\s+my\b/i.test(String(rawTitle || ""))) return title;
+  return (title || "").replace(/^([^:]+:[^:]*(?<![ء-ي])(?:[وف]?[أإ]نني|سأ[ء-ي]+|أعتقد)(?![ء-ي])[^:]*(?:نظرا\s+ل|بفضل\s+|بسبب\s+)[ء-ي]{2,}?)(?:ها|ه)((?:\s+ال[ء-ي]+)?)\s*$/, "$1ي$2");
+}
+/**
  * A results report written while the show is still on: the source lists the finishes so far with no «Main Event»
  * label, and the writer called the last finish it had «الحدث الرئيسي». UFC 334: Gane vs. Hokit labelled McKinney vs.
  * Miller (a prelim) the main event an hour before Gane vs. Hokit happened (INCIDENTS #1317). When the source title
@@ -1148,6 +1170,9 @@ export function titleVagueTopic(title: string): string | null {
   if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s[^:]*(?<![ء-ي])(?:ال)?(?:نصيحة|نصائح)(?![ء-ي])[^:]*$/.test(t) && !/(?:نصيحة|نصائح)[^:]*(?<![ء-ي])(?:ب?أن|ب?ألا|بعدم)(?![ء-ي])/.test(t)) return t;
   // «بات ماك أفي يشيد باتحاد AEW …، والأخير يرد» copied «…, MJF Responds» and never said the answer (INCIDENTS #1814).
   if (/(?<![ء-ي])و?(?:الأخير|الأخيرة)\s+(?:[يت]رد|[يت]علق|[يت]جيب)(?:\s+علي(?:ه|ها|هم))?\s*$/.test(t)) return t;
+  // «كواليس تفاعل WWE الداخلي مع أداء فريق ذا 946» copied «WWE's Internal Reaction to …» past the rule above: «كواليس» came
+  // first and the promotion's name stood before «الداخلي» (INCIDENTS #1815).
+  if (/^(?:كواليس\s+)?(?:رد(?:ود)?\s+(?:ال)?فعل|تفاعل)\s+(?:[^\s:]+\s+){0,2}?(?:ال)?داخلي(?:ة)?(?![ء-ي])[^:]*$/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
