@@ -1,5 +1,15 @@
 [
   {
+    "id": 345198,
+    "link": "https://www.fightful.com/wrestling/los-perros-del-mal-presented-with-new-aaa-trios-championships/",
+    "date": "2026-12-21T22:52:39",
+    "date_gmt": "2026-12-22T03:52:39",
+    "title": {
+      "rendered": "Los Perros Del Mal Presented With New AAA Trios Championships"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21225211/Screenshot-2026-12-21-at-10.42.13-PM.png"
+  },
+  {
     "id": 345195,
     "link": "https://www.fightful.com/wrestling/report-12100-tickets-currently-distributed-for-aew-revolution-2027/",
     "date": "2026-12-21T22:13:01",
@@ -288,15 +298,5 @@
       "rendered": "Liv Morgan To Defend WWE Women&#8217;s World Title Against Bayley On 12/26 Madison Square Garden Live Event"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21115558/Liv-Bayley-e1797872177200.jpg"
-  },
-  {
-    "id": 345083,
-    "link": "https://www.fightful.com/wrestling/cyberfight-reports-net-losses-of-7-million-yen/",
-    "date": "2026-12-21T12:00:30",
-    "date_gmt": "2026-12-21T17:00:30",
-    "title": {
-      "rendered": "CyberFight Reports Net Losses Of 7 Million Yen"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21120009/images-14.jpeg"
   }
 ]
