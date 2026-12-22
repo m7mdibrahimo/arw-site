@@ -1,8 +1,16 @@
 {
+ "https://www.fightful.com/wrestling/aalyah-mysterio-and-longtime-partner-joshua-thomas-get-engaged": {
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-22T22:39:34.648Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T22:39:34.648Z",
+  "checks": "78e07391dc"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T22:35:28.292Z"
+  "at": "2026-12-22T22:38:35.158Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2410,13 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T12:57:34.101Z"
- },
- "https://www.fightful.com/wrestling/the-righteous-re-sign-with-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T12:57:25.015Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T12:22:35.803Z",
-  "checks": "70a07337ed"
  }
 }
