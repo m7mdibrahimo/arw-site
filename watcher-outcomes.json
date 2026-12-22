@@ -1,13 +1,26 @@
 {
+ "https://www.fightful.com/wrestling/anthony-bowens-explains-how-authors-of-pain-made-up-for-brutal-2016-wwe-nxt-botch": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T18:53:56.582Z"
+ },
+ "https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال سكرامبل (العرض التمهيدي)، المواجهة الثالثة: نزال فردي، المواجهة الرابعة: نزال فرق، المواجهة الخامسة: نزال فرق، المواجهة السادسة: نزال فردي، المواجهة السابعة: نزال هاردكور على بطولة GCW للفرق، المواجهة الثامنة: نزال فردي، المواجهة التاسعة: نزال هاردكور، الحدث الرئيسي (المواجهة العاشرة): نزال هاردكور — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-22T18:50:47.789Z",
+  "tries": 3,
+  "lastTry": "2026-12-22T18:50:47.789Z",
+  "checks": "33485920f3"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T18:46:43.221Z"
+  "at": "2026-12-22T18:50:12.003Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T18:46:42.550Z"
+  "at": "2026-12-22T18:50:11.614Z"
  },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -40,14 +53,6 @@
   "at": "2026-12-22T18:31:55.736Z",
   "tries": 2,
   "lastTry": "2026-12-22T18:31:55.736Z",
-  "checks": "33485920f3"
- },
- "https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19": {
-  "reason": "المراجعة رفضته: حروف من لغة أخرى (يابانية/روسية/عبرية/بورمية...) داخل النص",
-  "retry": true,
-  "at": "2026-12-22T18:30:07.375Z",
-  "tries": 2,
-  "lastTry": "2026-12-22T18:30:07.375Z",
   "checks": "33485920f3"
  },
  "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
@@ -2424,14 +2429,6 @@
   "at": "2026-12-17T01:06:48.901Z",
   "tries": 4,
   "lastTry": "2026-12-17T01:06:48.901Z",
-  "checks": "45e6bf6cd7"
- },
- "https://www.fightful.com/wrestling/dusk-pro-x-pandemonium-pro-see-you-in-vancouver-results-and-stream-12-5": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T01:02:07.171Z",
-  "tries": 6,
-  "lastTry": "2026-12-17T01:02:07.171Z",
   "checks": "45e6bf6cd7"
  }
 }
