@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/blake-monroe-reveals-she-chess-champion-before-becoming-wrestler": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T18:32:59.936Z"
+ },
+ "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-22T18:31:55.736Z",
+  "tries": 2,
+  "lastTry": "2026-12-22T18:31:55.736Z",
+  "checks": "33485920f3"
+ },
  "https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19": {
   "reason": "المراجعة رفضته: حروف من لغة أخرى (يابانية/روسية/عبرية/بورمية...) داخل النص",
   "retry": true,
@@ -34,14 +47,6 @@
   "tries": 3,
   "lastTry": "2026-12-22T18:29:03.079Z",
   "checks": "33485920f3"
- },
- "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-22T18:22:59.792Z",
-  "tries": 1,
-  "lastTry": "2026-12-22T18:22:59.792Z",
-  "checks": "5f180ab14a"
  },
  "https://www.fightful.com/wrestling/speedball-mike-bailey-believes-their-continental-classic-match-with-kevin-knight-is-the-best-match-of-their-career": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2431,13 +2436,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-17T00:38:38.103Z"
- },
- "https://www.fightful.com/wrestling/mystery-wrestling-announces-second-show-in-los-angeles-during-aew-revolution-week": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T00:31:25.649Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T00:07:28.832Z",
-  "checks": "1f7fce2b8d"
  }
 }

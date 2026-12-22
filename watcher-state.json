@@ -1,7 +1,6 @@
 {
   "enabled": true,
   "processedIds": [
-    343005,
     340225,
     340232,
     340235,
@@ -1000,10 +999,11 @@
     335905,
     335271,
     342950,
-    345257
+    345257,
+    342882
   ],
   "lastChecked": "2026-12-22T18:31:22.203Z",
-  "apiCallsToday": 193,
+  "apiCallsToday": 196,
   "apiCallDate": "2026-12-22",
   "feedFailures": 0,
   "sourceFixes": {}
