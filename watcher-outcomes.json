@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-22T00:56:39.494Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -76,11 +81,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T00:53:17.697Z"
- },
- "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-22T00:37:00.321Z"
  },
  "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-21-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
