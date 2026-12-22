@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/vince-russo-suggests-someone-within-wwe-sabotaged-izzy-morenos-wrestling-career": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-22T18:56:02.586Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T18:56:02.586Z",
+  "checks": "33485920f3"
+ },
+ "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-22T18:55:00.263Z",
+  "tries": 3,
+  "lastTry": "2026-12-22T18:55:00.263Z",
+  "checks": "33485920f3"
+ },
  "https://www.fightful.com/wrestling/anthony-bowens-explains-how-authors-of-pain-made-up-for-brutal-2016-wwe-nxt-botch": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -46,14 +62,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T18:32:59.936Z"
- },
- "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-22T18:31:55.736Z",
-  "tries": 2,
-  "lastTry": "2026-12-22T18:31:55.736Z",
-  "checks": "33485920f3"
  },
  "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2421,14 +2429,6 @@
   "at": "2026-12-17T01:21:55.029Z",
   "tries": 1,
   "lastTry": "2026-12-17T01:21:55.029Z",
-  "checks": "45e6bf6cd7"
- },
- "https://www.ringsidenews.com/title-match-added-december-18-smackdown": {
-  "reason": "المراجعة رفضته: فعل مثنى («ستدافعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T01:06:48.901Z",
-  "tries": 4,
-  "lastTry": "2026-12-17T01:06:48.901Z",
   "checks": "45e6bf6cd7"
  }
 }
