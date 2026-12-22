@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/wwes-reaction-aew-pitting-revolution-2027-against-wrestlemania-43/": {
-    "matchedFile": "20261202202903-توني-خان-يتحدث-عن-استغلال-إقامة-عرض-wrestlemania-43-في-السعودية.md",
-    "reason": "الخبر الجديد يعيد تكرار تصريحات توني خان حول استغلال إقامة عرض WrestleMania 43 في السعودية لملء الفراغ في أمريكا بعرض AEW Revolution 2027 في ملعب SoFi، وهي نفس النقطة التي تم تغطيتها في الخبر رقم 3.",
-    "at": "2026-12-02T18:24:02.698Z"
-  },
   "https://www.fightful.com/wrestling/tony-khan-confirms-roh-will-be-part-of-aew-revolution-weekend/": {
     "matchedFile": "20261202205622-توني-خان-يؤكد-خطط-إقامة-فعاليات-لـ-roh-خلال-أيام-عرض-aew-revolution-2027.md",
     "reason": "الخبر الجديد يغطي نفس التصريح الذي أدلى به توني خان لبرنامج TMZ حول إقامة عروض ROH خلال عطلة نهاية أسبوع عرض AEW Revolution في ملعب SoFi Stadium، وهو مطابق للخبر المنشور بالفعل.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261222023100-نتائج-عرض-wwe-raw-21-ديسمبر-2026-مواجهة-فريق-ذا-946-ضد-جيفون-إيفانز-وبينتا.md",
     "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
     "at": "2026-12-22T01:33:19.694Z"
+  },
+  "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results/": {
+    "matchedFile": "20261222023100-نتائج-عرض-wwe-raw-21-ديسمبر-2026-مواجهة-فريق-ذا-946-ضد-جيفون-إيفانز-وبينتا.md",
+    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
+    "at": "2026-12-22T01:53:36.126Z"
   }
 }
