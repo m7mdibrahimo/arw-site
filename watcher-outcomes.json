@@ -1,4 +1,29 @@
 {
+ "https://www.fightful.com/wrestling/samoa-joe-reveals-2026-gaming-yearbook-praises-games-like-grand-theft-auto-vi-pragmata-hades-ii-more": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T18:36:05.207Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T18:35:16.493Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T18:35:15.956Z"
+ },
+ "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T18:35:15.641Z"
+ },
+ "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T18:35:15.444Z"
+ },
  "https://www.ringsidenews.com/blake-monroe-reveals-she-chess-champion-before-becoming-wrestler": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -19,26 +44,6 @@
   "tries": 2,
   "lastTry": "2026-12-22T18:30:07.375Z",
   "checks": "33485920f3"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:29:26.946Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:29:26.531Z"
- },
- "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:29:26.285Z"
- },
- "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:29:26.129Z"
  },
  "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2431,10 +2436,5 @@
   "tries": 4,
   "lastTry": "2026-12-17T00:49:36.362Z",
   "checks": "45e6bf6cd7"
- },
- "https://www.fightful.com/wrestling/solo-sikoa-originally-it-was-supposed-to-be-jacob-fatu-being-brought-in-as-roman-reigns-enforcer-not-me": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T00:38:38.103Z"
  }
 }
