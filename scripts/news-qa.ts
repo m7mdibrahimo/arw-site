@@ -908,13 +908,25 @@ export function womensTitleFromSource(text: string, source: string): string {
 
 /** The men's tag titles are two belts: the World Tag Team Championship (RAW) is «بطولة العالم للفرق», the WWE Tag Team
  *  Championship (SmackDown) is «بطولة WWE للفرق». The 28 December RAW card put the SmackDown belt on Evans and Penta
- *  (INCIDENTS #1806). Only when the source names no tag title but WWE's world one; the women's belt is never touched. */
+ *  (INCIDENTS #1806); «WWE World Tag Titles» without «Team» slipped past (INCIDENTS #1816). Only when the source names no tag title but WWE's world one; the women's belt is never touched. */
 export function worldTagTitleFromSource(text: string, source: string): string {
   const src = String(source || "").replace(/\bWWE World Tag/gi, "World Tag");
   if (!/\bWWE\b/.test(String(source || ""))) return text;
-  const others = src.replace(/(?<!\b(?:AEW|TNA|ROH|MLW|AAA|GCW|NWA|CMLL|Knockouts|Women['’]?s) )\bWorld Tag Team (?:Champion|Title)/gi, "");
+  const others = src.replace(/(?<!\b(?:AEW|TNA|ROH|MLW|AAA|GCW|NWA|CMLL|Knockouts|Women['’]?s) )\bWorld Tag (?:Team )?(?:Champion|Title)/gi, "");
   if (others === src || /\bTag(?: Team)? (?:Champion|Title)/i.test(others)) return text;
   return text.replace(/(بطول[ةات]+|لقب|ألقاب) WWE (?:العالمي(?:ة)? )?للفرق(?! (?:للسيدات|النسائية))(?![ء-ي])/g, "$1 العالم للفرق");
+}
+
+/** "You can check out the full advertised card for this week's show below" in a story about a live event: the Madison
+ *  Square Garden matches were written as the card of the next RAW (INCIDENTS #1816). Returns the sentence that puts a
+ *  list of matches on the TV show. */
+export function liveEventCardOnTv(body: string, rawTitle: string, source: string): string {
+  if (!/\b(?:live event|house show)\b/i.test(String(rawTitle || "")) || !/\bcard for (?:this|the|that)\b[^.\n]{0,40}\b(?:show|event)\b/i.test(String(source || ""))) return "";
+  for (const s of String(body || "").split(/[.!؟\n]+/)) {
+    const tv = /(?<![A-Za-z])(?:WWE )?(?:RAW|SmackDown|NXT)(?![A-Za-z])/i.exec(s);
+    if (tv && /(?<![ء-ي])[وبل]?(?:ال)?(?:بطاقة|قائمة|جدول)(?![ء-ي])/.test(s) && (s.match(/(?<![ء-ي])[وبل]?(?:ال)?(?:نزال|مواجهة|نزالا)(?![ء-ي])/g) || []).length >= 2) return s.trim();
+  }
+  return "";
 }
 
 /** «ذا أوسوز | فريق ذا 946» is two tags glued in one (three stories, INCIDENTS #1687): each name is its own tag page. */
@@ -1173,6 +1185,9 @@ export function titleVagueTopic(title: string): string | null {
   // «كواليس تفاعل WWE الداخلي مع أداء فريق ذا 946» copied «WWE's Internal Reaction to …» past the rule above: «كواليس» came
   // first and the promotion's name stood before «الداخلي» (INCIDENTS #1815).
   if (/^(?:كواليس\s+)?(?:رد(?:ود)?\s+(?:ال)?فعل|تفاعل)\s+(?:[^\s:]+\s+){0,2}?(?:ال)?داخلي(?:ة)?(?![ء-ي])[^:]*$/.test(t)) return t;
+  // «ويل أوسبراي يكشف تطورات تعافيه …» copied «Provides An Update On …» and never said whether he is better (INCIDENTS
+  // #1816). An adjective («مستجدات مقلقة بشأن إصابتها») or a colon says it and stays.
+  if (/(?<![ء-ي])[يت]كشف\s+(?:عن\s+)?(?:آخر\s+)?(?:ال)?(?:تطورات|مستجدات)\s+(?:(?:حول|بشأن)\s+)?(?:تعافي|حالت|إصابت|وضع)(?:ه|ها|هم)(?![ء-ي])[^:]*$/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
@@ -4598,6 +4613,8 @@ export function dropDanglingSpeaker(body: string): string {
 // «هارلي كاميرون وكريس ستاتلاندر تنفي» (INCIDENTS #1723, the rule is #682): two people open the title, the verb after them is
 // plural. Only when both are glossary names; hollow verbs («تعود/يريد») change their stem and are left alone.
 // The dual after them («تكشفان», «تنفيان») refused two stories 7–8 times and takes the same plural (INCIDENTS #1724).
+// «بينتا وجيفون إيفانز يدافع عن …»: the verbs of a match were not in the list of talking verbs (INCIDENTS #1816).
+const PAIR_MATCH_VERBS = new Set(["دافع", "حتفظ", "هزم", "خسر", "نتزع", "تغلب", "تأهل", "نافس", "تنافس"]);
 export function fixTwoNamesSingularVerb(title: string, body: string): string {
   const d = String(title || "").match(/^((?:[ء-ي]+ ){1,4}?)و((?:[ء-ي]+ ){1,4}?)([يت])([ء-ي]{2,6})ان(?= )/);
   if (d) {
@@ -4611,7 +4628,7 @@ export function fixTwoNamesSingularVerb(title: string, body: string): string {
   if (!m) return title;
   noWawRe();
   const [a, b, verb] = [m[1].trim(), m[2].trim(), m[3]];
-  if (!ALL_AR_NAMES.includes(a) || !ALL_AR_NAMES.includes(b) || !FEM_PRESENT_TITLE_VERBS.has(`ت${verb.slice(1)}`)) return title;
+  if (!ALL_AR_NAMES.includes(a) || !ALL_AR_NAMES.includes(b) || !(FEM_PRESENT_TITLE_VERBS.has(`ت${verb.slice(1)}`) || PAIR_MATCH_VERBS.has(verb.slice(1)))) return title;
   if (/[اوي][ء-ي]$/.test(verb)) return title;
   const aMan = new RegExp(`(?<![ء-ي])[وف]?(?:${MASC_SPEECH})\\s+(?:${a}|${b})(?![ء-ي])`).test(body);
   const stem = `ي${verb.slice(1)}`;
