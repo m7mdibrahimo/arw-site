@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-22T21:49:03.008Z",
+  "tries": 8,
+  "lastTry": "2026-12-22T21:49:03.008Z",
+  "checks": "0c4da059b1"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -31,14 +39,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T20:49:55.329Z"
- },
- "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-22T20:48:16.992Z",
-  "tries": 7,
-  "lastTry": "2026-12-22T20:48:16.992Z",
-  "checks": "34d36ce136"
  },
  "https://www.ringsidenews.com/wwe-raw-ranks-10-globally-netflix-december-14-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
