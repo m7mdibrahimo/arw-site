@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/aew-revolution-2027-likely-take-place-same-day-wwe-wrestlemania-43/": {
-    "matchedFile": "20261202200503-الكشف-عن-موعد-ومكان-إقامة-عرض-aew-revolution-2027.md",
-    "reason": "الخبر الجديد يكرر نفس تفاصيل إقامة عرض AEW Revolution 2027 في ملعب SoFi Stadium يوم 10 أبريل 2027 المذكورة في الخبر [0]، ويجمع معها تصريحات توني خان المذكورة بالفعل في الخبر [1].",
-    "at": "2026-12-02T17:39:44.047Z"
-  },
   "https://www.ringsidenews.com/wwes-reaction-aew-pitting-revolution-2027-against-wrestlemania-43/": {
     "matchedFile": "20261202202903-توني-خان-يتحدث-عن-استغلال-إقامة-عرض-wrestlemania-43-في-السعودية.md",
     "reason": "الخبر الجديد يعيد تكرار تصريحات توني خان حول استغلال إقامة عرض WrestleMania 43 في السعودية لملء الفراغ في أمريكا بعرض AEW Revolution 2027 في ملعب SoFi، وهي نفس النقطة التي تم تغطيتها في الخبر رقم 3.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261222033832-آدم-بيرس-يعلن-عن-نزال-سلالم-لتتويج-بطلة-جديدة-لـ-wwe-للقارات-للسيدات.md",
     "reason": "الخبر الجديد يعيد نفس تفاصيل إعلان آدم بيرس عن نزال السلالم لتتويج بطلة جديدة لـ WWE للقارات للسيدات والمشادة بين ليرا فالكيريا ولولا فايس والتي تم نشرها بالفعل في الخبر رقم [0].",
     "at": "2026-12-22T01:14:14.423Z"
+  },
+  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more/": {
+    "matchedFile": "20261222023100-نتائج-عرض-wwe-raw-21-ديسمبر-2026-مواجهة-فريق-ذا-946-ضد-جيفون-إيفانز-وبينتا.md",
+    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
+    "at": "2026-12-22T01:33:19.694Z"
   }
 }

@@ -20,6 +20,16 @@
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/17100228/IYO-SKY-2-e1794927766425.jpg"
   },
   {
+    "id": 234901,
+    "link": "https://www.fightful.com/wrestling/full-wwe-nxt-rosters/",
+    "date": "2026-12-21T19:26:00",
+    "date_gmt": "2026-12-22T00:26:00",
+    "title": {
+      "rendered": "Full WWE NXT Roster"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/11114240/8.png"
+  },
+  {
     "id": 345149,
     "link": "https://www.fightful.com/wrestling/peter-avalon-returns-to-in-ring-action-after-two-years/",
     "date": "2026-12-21T18:38:43",
@@ -288,15 +298,5 @@
       "rendered": "Full AEW Roster"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/11114236/6.png"
-  },
-  {
-    "id": 345073,
-    "link": "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open/",
-    "date": "2026-12-21T10:32:23",
-    "date_gmt": "2026-12-21T15:32:23",
-    "title": {
-      "rendered": "The Rock On Wrestling Potentially One More Match In WWE: &#8216;I Always Leave It Open&#8217;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/14132012/Screenshot-2026-08-14-at-1.20.04-PM.png"
   }
 ]
