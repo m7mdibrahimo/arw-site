@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/hulk-hogan-allegedly-walked-away-wwe-vince-mcmahon-refused-give-him-win-brock-lesnar": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-22T22:52:43.109Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T22:52:43.109Z",
+  "checks": "78e07391dc"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2413,10 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T13:06:57.618Z"
- },
- "https://www.ringsidenews.com/paige-explains-what-led-downfall-total-divas": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T12:57:34.101Z"
  }
 }
