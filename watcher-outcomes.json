@@ -1,4 +1,32 @@
 {
+ "https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19": {
+  "reason": "المراجعة رفضته: حروف من لغة أخرى (يابانية/روسية/عبرية/بورمية...) داخل النص",
+  "retry": true,
+  "at": "2026-12-22T18:30:07.375Z",
+  "tries": 2,
+  "lastTry": "2026-12-22T18:30:07.375Z",
+  "checks": "33485920f3"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T18:29:26.946Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T18:29:26.531Z"
+ },
+ "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T18:29:26.285Z"
+ },
+ "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-22T18:29:26.129Z"
+ },
  "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -6,34 +34,6 @@
   "tries": 3,
   "lastTry": "2026-12-22T18:29:03.079Z",
   "checks": "33485920f3"
- },
- "https://www.fightful.com/wrestling/gcw-highest-in-the-room-5-results-12-19": {
-  "reason": "المراجعة رفضته: حروف من لغة أخرى (يابانية/روسية/عبرية/بورمية...) داخل النص",
-  "retry": true,
-  "at": "2026-12-22T18:26:12.048Z",
-  "tries": 1,
-  "lastTry": "2026-12-22T18:26:12.048Z",
-  "checks": "33485920f3"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:25:36.790Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:25:36.399Z"
- },
- "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:25:36.168Z"
- },
- "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:25:36.028Z"
  },
  "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
