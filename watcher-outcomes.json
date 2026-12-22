@@ -1,31 +1,23 @@
 {
- "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T05:06:21.255Z",
-  "tries": 19,
-  "lastTry": "2026-12-22T04:06:28.700Z",
-  "checks": "f0f6b58ecb"
- },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:47.353Z"
+  "at": "2026-12-22T05:07:50.225Z"
  },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:46.928Z"
+  "at": "2026-12-22T05:07:49.903Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:46.693Z"
+  "at": "2026-12-22T05:07:49.703Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:46.542Z",
+  "at": "2026-12-22T05:07:49.581Z",
   "tries": 4,
   "lastTry": "2026-12-21T19:28:20.817Z",
   "checks": "4279e32787"
@@ -33,37 +25,45 @@
  "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:46.396Z"
+  "at": "2026-12-22T05:07:49.458Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:46.206Z"
+  "at": "2026-12-22T05:07:49.295Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:45.867Z"
+  "at": "2026-12-22T05:07:49.008Z"
  },
  "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:45.679Z"
+  "at": "2026-12-22T05:07:48.850Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:45.400Z"
+  "at": "2026-12-22T05:07:48.620Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:45.168Z"
+  "at": "2026-12-22T05:07:48.423Z"
  },
  "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T05:04:45.012Z"
+  "at": "2026-12-22T05:07:48.299Z"
+ },
+ "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T05:06:21.255Z",
+  "tries": 19,
+  "lastTry": "2026-12-22T04:06:28.700Z",
+  "checks": "f0f6b58ecb"
  },
  "https://www.fightful.com/wrestling/complete-wwe-roster": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Charlotte Flair (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Street Profits (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Tatum Paxley (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Alexa Bliss (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Dragon Lee (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Logan Paul (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Brie Bella (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Fatal Influence (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Bravo Americano (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Rayo Americano (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
