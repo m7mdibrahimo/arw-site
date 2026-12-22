@@ -852,6 +852,12 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (/\b(?:[Ss]peaking|spoke|interview(?:ed)?)\s+(?:to|with|by)\s+TV ?Insider\b/.test(src) && !/TV ?Insider/i.test(body)) {
     return body.replace(/(?<![ء-ي])(و?)في مقابلة (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, "$1في مقابلة مع موقع TVInsider");
   }
+  // «في أحد برامج البودكاست» for "Speaking on the Two Man Power Trip of Wrestling podcast," (INCIDENTS #1821)
+  const casts = new Set([...src.matchAll(/\b(?:[Ss]peaking|spoke|[Aa]ppear(?:ed|ance|ing)|guest|interview|talk(?:ed|ing)|episode)\b(?:(?![.!?]\s)[^"“”]){0,40}?\b(?:on|of|with)\s+(?:the |his |her |their )?["“]?((?:[A-Z][\w'’&]*)(?:\s+(?:(?:of|the|and|with|to|in)\s+)?[A-Z][\w'’&]*){0,7})["”]?,?\s+[Pp]odcast\b/g)].map((m) => m[1]));
+  if (casts.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp/i.test([...casts][0]) && !body.includes([...casts][0])) {
+    const named = body.replace(/(?<![ء-ي])أحد (?:برامج البودكاست|البودكاستات)(?![ء-ي])/, () => `بودكاست ${[...casts][0]}`);
+    if (named !== body) return named;
+  }
   const found = new Set([...src.matchAll(/\b(?:interview|[Ss]peaking|spoke|appear(?:ed|ance|ing)|guest|talk(?:ed|ing))\b(?:(?![.!?]\s)[^"“”]){0,60}?\b(?:on|with)\s+((?:[Tt]he )?(?:[A-Z][\w'’&]* ){1,4}(?:Show|Podcast|Radio))\b/g)]
     .map((m) => m[1].replace(/^the /, "The ")));
   // «في تصريحات صحفية» for "Speaking on Developmentally Speaking, London was asked": a name with no «Show/Podcast/Radio»,
@@ -1268,6 +1274,10 @@ export function titleVagueTopic(title: string): string | null {
   // A colon, «أن» or a second verb after it says it; «يناقش مع فلان» and «يناقش تفكيك فريق» are news themselves.
   const discussed = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?[^:]*(?<![ء-ي])[يت]ناقش\s+(?:ال)?(?:توقيت|توقيتات|موعد|مواعيد|نهج|استراتيجي(?:ة|ته|تها))(?![ء-ي])([^:]*)$/);
   if (discussed && !/(?<![ء-ي])(?:ب?أن|ب?أنه|ب?أنها|لا|لن|لم|و[يت][ء-ي]{3,})(?![ء-ي])/.test(discussed[1])) return t;
+  // «تقارير تكشف تفاصيل خطط جيمي فالون الملغاة لاستضافة …» copied «Scrapped … Plans Revealed» past the #1812 rule, which
+  // starts at «تفاصيل», and never said why they were scrapped (INCIDENTS #1821). A colon or a second verb says it.
+  const showsPlans = t.match(/^[^:]*?(?<![ء-ي])[يت]كشف(?:ون)?\s+(?:عن\s+)?(?:ال)?تفاصيل\s+(?:ال)?خطط(?![ء-ي])([^:]*)$/);
+  if (showsPlans && !/(?<![ء-ي])(?:ب?أن|ب?أنه|ب?أنها|بسبب|لا|لن|لم|و[يت][ء-ي]{3,})(?![ء-ي])/.test(showsPlans[1])) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
