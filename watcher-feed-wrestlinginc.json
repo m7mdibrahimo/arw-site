@@ -1,5 +1,15 @@
 [
   {
+    "id": 3195954130,
+    "link": "https://www.wrestlinginc.com/2353581/wwe-womens-ic-title-vacated-new-champion-ladder-match-iyo-sky-raw/",
+    "date": "Tue, 22 Dec 2026 01:04:00 +0000",
+    "date_gmt": "2026-12-22T01:04:00.000Z",
+    "title": {
+      "rendered": "WWE Women's IC Title Vacated, New Champion To Be Crowned In Multi-Woman Ladder Match"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-womens-ic-title-vacated-new-champion-to-be-crowned-in-multi-woman-ladder-match/l-intro-1797901241.jpg"
+  },
+  {
     "id": 4832109612,
     "link": "https://www.wrestlinginc.com/2353490/wwe-iyo-sky-womens-intercontinental-title-status-addressed-imminently/",
     "date": "Mon, 21 Dec 2026 22:53:37 +0000",
@@ -188,15 +198,5 @@
       "rendered": "TNA Impact Viewership & Ratings Report: 12/10/2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-impact-viewership-ratings-report-12102026/l-intro-1797841616.jpg"
-  },
-  {
-    "id": 2483639364,
-    "link": "https://www.wrestlinginc.com/2351852/hangman-adam-page-blows-up-aew-worlds-end-2026-continental-classic/",
-    "date": "Mon, 21 Dec 2026 15:00:00 +0000",
-    "date_gmt": "2026-12-21T15:00:00.000Z",
-    "title": {
-      "rendered": "Hangman Adam Page Blows Up Backstage After Coming Up Short At AEW Worlds End 2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/hangman-adam-page-blows-up-backstage-after-coming-up-short-at-aew-worlds-end-2026/l-intro-1797836890.jpg"
   }
 ]
