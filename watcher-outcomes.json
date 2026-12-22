@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/blake-monroe-says-wrestling-fans-twitter-have-low-iq": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T19:20:55.124Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2421,14 +2426,6 @@
   "at": "2026-12-17T01:46:57.687Z",
   "tries": 4,
   "lastTry": "2026-12-17T00:58:30.369Z",
-  "checks": "45e6bf6cd7"
- },
- "https://www.ringsidenews.com/jim-ross-receives-special-tribute-sting-mick-foley-aew-dynamite": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T01:21:55.029Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T01:21:55.029Z",
   "checks": "45e6bf6cd7"
  }
 }
