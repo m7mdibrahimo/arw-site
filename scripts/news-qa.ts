@@ -1146,6 +1146,8 @@ export function titleVagueTopic(title: string): string | null {
   // «كيلاني جوردان تكشف النصيحة التي تلقتها من جون سينا» copied «Reveals Advice She Got From …» and kept the advice itself
   // for the text (INCIDENTS #1811). A colon or «أن/بعدم» after the advice says it and stays.
   if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s[^:]*(?<![ء-ي])(?:ال)?(?:نصيحة|نصائح)(?![ء-ي])[^:]*$/.test(t) && !/(?:نصيحة|نصائح)[^:]*(?<![ء-ي])(?:ب?أن|ب?ألا|بعدم)(?![ء-ي])/.test(t)) return t;
+  // «بات ماك أفي يشيد باتحاد AEW …، والأخير يرد» copied «…, MJF Responds» and never said the answer (INCIDENTS #1814).
+  if (/(?<![ء-ي])و?(?:الأخير|الأخيرة)\s+(?:[يت]رد|[يت]علق|[يت]جيب)(?:\s+علي(?:ه|ها|هم))?\s*$/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
@@ -1776,6 +1778,15 @@ export function noWinnerLines(body: string): string {
   });
 }
 
+
+/** «…للمرة الرابعة في مسيرته. 🏆 الفائز: ام جيه اف. وكشف ماك أفي…»: the copy editor put a results report's winner line in
+ *  the middle of a news paragraph (INCIDENTS #1814). A winner line stands on a line of its own; one that follows a finished
+ *  sentence on the same line, in a story with no real winner line, only repeats what the sentence said, so it goes. */
+export function dropInlineWinner(body: string): string {
+  const text = String(body || "");
+  if (/^[ \t]*(?:[*-][ \t]+)?🏆/m.test(text)) return text;
+  return text.replace(/(?<=[.!؟»"])[ \t]+🏆[ \t]*\*{0,2}[ \t]*الفائز(?:ة|ان|تان|ون|ات)?[ \t]*:[ \t]*\*{0,2}[ \t]*[^\n.]{2,80}(?:\.|(?=\n|$))/g, "");
+}
 
 /** A headline that joins a presence word to a show name with no preposition:
  *  «حضور مسؤولي وارنر براذرز عرض AEW Dynamite» instead of «… في عرض AEW Dynamite»
