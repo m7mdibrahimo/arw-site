@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-22T04:06:28.700Z",
+  "tries": 19,
+  "lastTry": "2026-12-22T04:06:28.700Z",
+  "checks": "f0f6b58ecb"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -61,14 +69,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T04:02:14.529Z"
- },
- "https://www.ringsidenews.com/spoiler-two-new-names-set-appear-tna-wrestling-television-january": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-22T04:02:12.288Z",
-  "tries": 18,
-  "lastTry": "2026-12-22T04:02:12.288Z",
-  "checks": "f0f6b58ecb"
  },
  "https://www.fightful.com/wrestling/los-perros-del-mal-presented-with-new-aaa-trios-championships": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
