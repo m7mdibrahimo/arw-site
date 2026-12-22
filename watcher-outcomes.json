@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/wwe-raw-12-14-records-1-8m-global-views-on-netflix": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T20:40:07.333Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T20:33:30.601Z"
+  "at": "2026-12-22T20:38:43.894Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T20:33:30.164Z"
+  "at": "2026-12-22T20:38:43.335Z"
  },
  "https://www.ringsidenews.com/bret-hart-admits-even-accidental-fall-could-kill-him": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
@@ -2419,13 +2424,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T02:57:53.564Z"
- },
- "https://www.fightful.com/wrestling/wwe-evolve-results-12-16": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي، المواجهة الثانية: نزال لتحديد المنافس الأول على لقب بطولة WWE EVOLVE للسيدات، المواجهة الثالثة: نزال Extreme Rules على بطولة WWE EVOLVE — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-17T02:43:55.234Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T02:43:55.234Z",
-  "checks": "f9e79a9dd5"
  }
 }
