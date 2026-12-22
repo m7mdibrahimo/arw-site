@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802276751,
     802276740,
     802276743,
     802276777,
@@ -999,21 +998,10 @@
     802286946,
     802286948,
     802286957,
-    802286960
+    802286960,
+    802286887
   ],
-  "lastChecked": "2026-12-22T21:06:58.132Z",
+  "lastChecked": "2026-12-22T21:10:42.459Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Backstage Update on Whether Bandido’s Injury Forced AEW to Change Continental Classic Plans",
-      "link": "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans/",
-      "guid": "https://www.ringsidenews.com/?p=2286887",
-      "pubDate": "Tue, 22 Dec 2026 18:18:08 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/backstage-update-on-whether-bandidos-injury-forced-aew-to-change-continental-classic-plans-19.jpg?x11060",
-      "categories": [
-        "AEW News",
-        "AEW Featured"
-      ]
-    }
-  ]
+  "waiting": []
 }
