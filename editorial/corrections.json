@@ -14482,6 +14482,9 @@
  {"wrong":"قصت(?<s>ه|ها|هم) السيناريوية","right":"قصت$<s> الحالية","regex":true,"note":"«ongoing WWE storyline» = «قصته الحالية»، و«السيناريوية» كلمة ثقيلة (خبر دومينيك، INCIDENTS #1805)"},
  {"wrong":"القصة السيناريوية","right":"القصة","note":"«storyline» = «القصة» بس (INCIDENTS #1805)"},
  {"wrong":"النزالات المباشرة غير المتلفزة","right":"العروض المباشرة غير المتلفزة","note":"«untelevised live events» عروض مش نزالات (خبر جو هندري، INCIDENTS #1805)"},
- {"wrong":"فريق المحبوبين","right":"فريق محبوبي الجماهير","note":"«babyface team» = «فريق محبوبي الجماهير» (تسريبات SmackDown، INCIDENTS #1806)"}
+ {"wrong":"فريق المحبوبين","right":"فريق محبوبي الجماهير","note":"«babyface team» = «فريق محبوبي الجماهير» (تسريبات SmackDown، INCIDENTS #1806)"},
+ {"wrong":"مبيعات (?:ال)?تذاكر(?<m>[^.\n]{0,90}?) (?<k>قد )?تجاوزت (?:حاجز )?(?<n>[0-9][0-9,]*) تذكرة موزعة","right":"عدد التذاكر الموزعة$<m> $<k>تجاوز $<n> تذكرة","regex":true,"note":"«tickets distributed» موزعة مش مبيعة (خبر تذاكر AEW Revolution، INCIDENTS #1807)"},
+ {"wrong":"السعة الاستيعابية","right":"السعة","note":"كلمة ثقيلة (INCIDENTS #1807)"},
+ {"wrong":"سعة استيعابية","right":"سعة","note":"كلمة ثقيلة (INCIDENTS #1807)"}
  ]
 }
