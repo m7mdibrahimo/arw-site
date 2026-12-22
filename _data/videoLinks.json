@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-21T18:41:48.887Z",
+ "checkedAt": "2026-12-22T12:18:13.827Z",
  "links": {
   "https://ok.ru/videoembed/17533505243744": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-05-10-2026/",
@@ -16072,38 +16072,76 @@
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-21T18:41:48.887Z"
+   "checked": "2026-12-22T12:18:13.827Z"
   },
   "https://hgcloud.to/e/hry5rpdpxujq": {
    "page": "https://arab-wrestling.com/shows/aew-worlds-end-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-21T18:41:48.887Z",
-   "lastOk": "2026-12-21T18:41:48.887Z"
+   "checked": "2026-12-22T12:18:13.827Z",
+   "lastOk": "2026-12-22T12:18:13.827Z"
   },
   "https://vidmoly.org/embed-r7ig5qsvdy95.html": {
    "page": "https://arab-wrestling.com/shows/aew-worlds-end-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-21T18:41:48.887Z",
-   "lastOk": "2026-12-21T18:41:48.887Z"
+   "checked": "2026-12-22T12:18:13.827Z",
+   "lastOk": "2026-12-22T12:18:13.827Z"
   },
   "https://ok.ru/videoembed/18658057063008": {
    "page": "https://arab-wrestling.com/shows/aew-worlds-end-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-21T18:41:48.887Z"
+   "checked": "2026-12-22T12:18:13.827Z"
   },
   "https://fembed.co/embed/k_fc3-wOqK17S": {
    "page": "https://arab-wrestling.com/shows/aew-worlds-end-2026/",
    "status": "ok",
+   "reason": "the video plays",
+   "strikes": 0,
+   "checked": "2026-12-22T12:18:13.827Z",
+   "lastOk": "2026-12-22T12:18:13.827Z"
+  },
+  "https://vidtube.one/embed-jsixbp94f0f8.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-raw-21-12-2026/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-22T12:18:13.827Z"
+  },
+  "https://hgcloud.to/e/3kq7ldg7e8z9": {
+   "page": "https://arab-wrestling.com/shows/wwe-raw-21-12-2026/",
+   "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-21T18:41:48.887Z",
-   "lastOk": "2026-12-21T18:41:48.887Z"
+   "checked": "2026-12-22T12:18:13.827Z",
+   "lastOk": "2026-12-22T12:18:13.827Z"
+  },
+  "https://vidmoly.org/embed-qsl6vuwelpeh.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-raw-21-12-2026/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-22T12:18:13.827Z",
+   "lastOk": "2026-12-22T12:18:13.827Z"
+  },
+  "https://ok.ru/videoembed/18688591858272": {
+   "page": "https://arab-wrestling.com/shows/wwe-raw-21-12-2026/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-22T12:18:13.827Z"
+  },
+  "https://fembed.co/embed/oM_g-dX4P2UMQ": {
+   "page": "https://arab-wrestling.com/shows/wwe-raw-21-12-2026/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-22T12:18:13.827Z",
+   "lastOk": "2026-12-22T12:18:13.827Z"
   }
  },
  "broken": [
