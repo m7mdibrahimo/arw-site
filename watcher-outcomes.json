@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/chelsea-green-contacted-stephen-amell-another-baywatch-audition-season-1-snub": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T14:13:57.021Z",
+  "tries": 2,
+  "lastTry": "2026-12-22T13:51:37.236Z",
+  "checks": "e8a573b109"
+ },
+ "https://www.ringsidenews.com/aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T14:13:09.988Z",
+  "tries": 2,
+  "lastTry": "2026-12-22T13:35:22.989Z",
+  "checks": "e8a573b109"
+ },
  "https://www.fightful.com/wrestling/chelsea-green-wants-another-audition-for-baywatch-i-auditioned-for-season-one-lets-go-again-for-season-two": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -67,14 +83,6 @@
   "retry": false,
   "at": "2026-12-22T13:53:01.653Z"
  },
- "https://www.ringsidenews.com/chelsea-green-contacted-stephen-amell-another-baywatch-audition-season-1-snub": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-22T13:51:37.236Z",
-  "tries": 2,
-  "lastTry": "2026-12-22T13:51:37.236Z",
-  "checks": "e8a573b109"
- },
  "https://www.ringsidenews.com/vince-russo-says-wrestling-isnt-hot-enough-ready-rumble-remake": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -84,14 +92,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T13:42:03.822Z"
- },
- "https://www.ringsidenews.com/aalyah-mysterio-gets-engaged-longtime-boyfriend-joshua-thomas": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-22T13:35:22.989Z",
-  "tries": 2,
-  "lastTry": "2026-12-22T13:35:22.989Z",
-  "checks": "e8a573b109"
  },
  "https://www.ringsidenews.com/identity-medical-staff-chad-gables-segment-december-21-wwe-raw": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
