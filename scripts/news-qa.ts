@@ -1134,8 +1134,12 @@ export function titleVagueTopic(title: string): string | null {
   // «خطط WWE الأصلية لفترة احتفاظ آيو سكاي ببطولة …» copied «WWE's Original Plans for …» and kept the plan itself for the
   // text (INCIDENTS #1803). A verb («… انهارت في اللحظة الأخيرة») or a colon gives the news and stays.
   const namedPlans = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?((?:ال)?خطط\s[^:]*)$/);
-  if (namedPlans && /(?<![ء-ي])(?:ال)?(?:أصلية|مستقبلية|محتملة|سابقة|مبدئية)(?![ء-ي])/.test(namedPlans[1])
+  if (namedPlans && /(?<![ء-ي])(?:ال)?(?:أصلية|حالية|مستقبلية|محتملة|سابقة|مبدئية)(?![ء-ي])/.test(namedPlans[1])
     && !/(?<![ء-ي])(?:[وف]?[يت][ء-ي]{2,}|قد|كان|سي[ء-ي]{3,}|(?!ال)[ء-ي]{2,}[^اي\s]ت)(?![ء-ي])/.test(namedPlans[1])) return t;
+  // «الكشف عن خطط WWE طويلة الأجل لبطولة جون سينا الكلاسيكية» / «تفاصيل خطط WWE لظهور ذا روك …» promise a plan and never
+  // say it (INCIDENTS #1812). A plan named by its deed («لفوز/لنزال/تصعيد …») or a verb in the present stays.
+  const revealed = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?(?:(?:ال)?كشف\s+عن|(?:ال)?تفاصيل|توقعات\s+(?:حول|بشأن))\s+((?:ال)?خطط\s[^:]*)$/);
+  if (revealed && !/(?<![ء-ي])(?:ل?(?:فوز|نزال|مواجهة|تصعيد|نقل|إقامة|ضم)|[وف]?[يت][ء-ي]{2,}|سي[ء-ي]{3,})(?![ء-ي])/.test(revealed[1].replace(/(?<![ء-ي])التي\s+لم\s+\S+/g, " "))) return t;
   // «WWE SmackDown: تفاصيل نزالات عرض 25 ديسمبر 2026 وكواليسه» copied «Full Match Card and Backstage Notes Revealed» and
   // named not one match (INCIDENTS #1806).
   if (/^(?:[^:]{2,40}:\s*)?(?:ال)?تفاصيل\s+(?:ال)?(?:نزالات|مواجهات|بطاقة|قائمة)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:[وف]?[يت](?!فاصيل)[ء-ي]{2,}|قد|سي[ء-ي]{3,}|ضد)(?![ء-ي])/.test(t)) return t;
@@ -2022,7 +2026,10 @@ export function garbledSurnames(text: string): Array<[string, string]> {
         if (w.length < 5 || w === s || GLOSSARY_WORDS!.has(w) || GLOSSARY_WORDS!.has(raw) || w.slice(0, 3) !== s.slice(0, 3)) continue;
         if (present.some((o) => o.split(" ").includes(w)) || newsCommonWords().has(w) || newsCommonWords().has(raw)) continue;
         // a word right after an uncommon one is a full name of its own («بيانكا كاريلي» next to «كيانو كارفر»)
-        const own = [...plain.matchAll(new RegExp(`([\\u0621-\\u064A]+) ${raw}(?![\\u0621-\\u064A])`, "g"))].some((m) => m[1].length >= 3 && !newsCommonWords().has(m[1]) && !/^[وفب]?ال/.test(m[1]));
+        // or after another wrestler's first name: «بيانكا» is common in the archive, and «كاريلي» stopped being so once old
+        // stories were deleted, so a correct name was blocked (INCIDENTS #1813).
+        const own = [...plain.matchAll(new RegExp(`([\\u0621-\\u064A]+) ${raw}(?![\\u0621-\\u064A])`, "g"))].some((m) => m[1].length >= 3 && !/^[وفب]?ال/.test(m[1])
+          && (!newsCommonWords().has(m[1]) || (m[1] !== n.split(" ")[0] && GLOSSARY_FULL!.some((o) => o.startsWith(`${m[1]} `)))));
         if (own) continue;
         const dist = editDistance(w, s);
         if (dist >= 2 && dist <= 3 && w.length >= s.length && !out.some(([, g]) => g === w)) out.push([s, w]);

@@ -15,3 +15,9 @@ test("real words and other people's full names are left alone", () => {
   assert.deepEqual(garbledSurnames("تحدث ليون سلاتر عن نزال السلالم"), []);
   assert.deepEqual(garbledSurnames("حذف كيانو كارفر بعد شكوى زميلته بيانكا كاريلي، وتقدمت كاريلي بطلب"), []);
 });
+
+// The archive forgets old stories, so the check can't lean on it alone (INCIDENTS #1813).
+test("a surname after another wrestler's first name is a name of its own", () => {
+  assert.deepEqual(garbledSurnames("حذف كيانو كارفر الصورة، ثم ردت بيانكا كاريلي عليه"), []);
+  assert.deepEqual(garbledSurnames("حذف كيانو كارفر الصورة، ثم رد كيانو كاريلي عليه"), [["كارفر", "كاريلي"]]);
+});
