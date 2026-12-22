@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/odyssey-jones-defamation-lawsuit-against-ex-girlfriend-gets-january-2027-jury-trial-date": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T20:03:24.113Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -8,6 +13,14 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T20:02:53.785Z"
+ },
+ "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-22T20:00:33.171Z",
+  "tries": 5,
+  "lastTry": "2026-12-22T20:00:33.171Z",
+  "checks": "63588e3a3d"
  },
  "https://www.ringsidenews.com/vince-russo-suggests-someone-within-wwe-sabotaged-izzy-morenos-wrestling-career": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -39,14 +52,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T19:20:55.124Z"
- },
- "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-22T19:13:58.686Z",
-  "tries": 4,
-  "lastTry": "2026-12-22T19:13:58.686Z",
-  "checks": "33485920f3"
  },
  "https://www.fightful.com/wrestling/anthony-bowens-explains-how-authors-of-pain-made-up-for-brutal-2016-wwe-nxt-botch": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2419,10 +2424,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-17T02:38:28.495Z"
- },
- "https://www.ringsidenews.com/aew-dynamitecollision-results-highlights-key-moments-december-16-2026": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-17T02:10:57.802Z"
  }
 }
