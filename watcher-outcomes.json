@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2353668/wwe-nxt-tlc-tables-ladders-chairs-viewership-ratings-december-12-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-12)",
+  "retry": false,
+  "at": "2026-12-22T15:47:49.753Z"
+ },
  "https://www.fightful.com/wrestling/will-ospreay-apologizes-for-missing-wrestle-kingdom-21": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2427,14 +2432,6 @@
   "at": "2026-12-16T21:04:54.977Z",
   "tries": 2,
   "lastTry": "2026-12-16T20:41:18.644Z",
-  "checks": "84c4b75320"
- },
- "https://www.fightful.com/wrestling/wwe-trademarks-fight-or-ride-for-gaming-purposes": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T21:04:19.747Z",
-  "tries": 4,
-  "lastTry": "2026-12-16T20:59:49.352Z",
   "checks": "84c4b75320"
  }
 }
