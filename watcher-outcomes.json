@@ -1,28 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/chelsea-green-i-dont-watch-myself-wrestle-id-rather-die-than-watch-myself": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Matt Cardona",
+  "retry": true,
+  "at": "2026-12-22T13:03:08.639Z",
+  "tries": 1,
+  "lastTry": "2026-12-22T13:03:08.639Z",
+  "checks": "6c1086a382"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:03.033Z"
+  "at": "2026-12-22T13:00:34.853Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-21-2026-roxanne-perez-vs-becky-lynch-bloodline-appears-iyo-sky-update-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:02.635Z"
+  "at": "2026-12-22T13:00:34.200Z"
  },
  "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:02.399Z"
+  "at": "2026-12-22T13:00:33.813Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-kelani-jordan-is-a-star": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:02.258Z"
+  "at": "2026-12-22T13:00:33.581Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:02.165Z",
+  "at": "2026-12-22T13:00:33.438Z",
   "tries": 4,
   "lastTry": "2026-12-21T19:28:20.817Z",
   "checks": "4279e32787"
@@ -30,27 +38,27 @@
  "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:02.073Z"
+  "at": "2026-12-22T13:00:33.293Z"
  },
  "https://www.fightful.com/wrestling/enzo-amore-my-mother-has-said-so-many-prayers-about-me-possibly-returning-to-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:01.955Z"
+  "at": "2026-12-22T13:00:33.100Z"
  },
  "https://www.fightful.com/wrestling/swerve-strickland-pulled-from-1-9-apc-catch-event-due-to-injury": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:01.752Z"
+  "at": "2026-12-22T13:00:32.774Z"
  },
  "https://www.fightful.com/uncategorized/the-rock-on-wrestling-potentially-one-more-match-in-wwe-i-always-leave-it-open": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:01.638Z"
+  "at": "2026-12-22T13:00:32.588Z"
  },
  "https://www.fightful.com/wrestling/charlotte-flair-says-izzi-dame-really-did-her-homework-ahead-of-their-john-cena-classic-match": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T12:57:01.470Z"
+  "at": "2026-12-22T13:00:32.316Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2433,13 +2441,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-16T17:52:43.545Z"
- },
- "https://www.fightful.com/wrestling/matt-jackson-reflects-on-the-young-bucks-first-ever-match-with-the-motor-city-machine-guns": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T17:35:04.489Z",
-  "tries": 2,
-  "lastTry": "2026-12-16T17:12:56.924Z",
-  "checks": "07ad29a4e9"
  }
 }
