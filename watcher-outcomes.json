@@ -2,15 +2,15 @@
  "https://www.fightful.com/wrestling/blake-monroe-on-being-compared-to-tiffany-stratton-people-online-have-a-low-iq": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
   "retry": true,
-  "at": "2026-12-22T23:12:49.797Z",
-  "tries": 5,
-  "lastTry": "2026-12-22T23:12:49.797Z",
+  "at": "2026-12-22T23:16:04.273Z",
+  "tries": 6,
+  "lastTry": "2026-12-22T23:16:04.273Z",
   "checks": "78e07391dc"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-22T23:11:47.656Z"
+  "at": "2026-12-22T23:15:55.244Z"
  },
  "https://www.fightful.com/wrestling/detroit-pistons-to-host-wwe-night-on-december-27-wwe-raw-highlights-more-fight-size": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
