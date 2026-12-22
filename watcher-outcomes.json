@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/abdullah-butcher-diagnosed-bone-infection-year-long-hospital-stay-continues": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T21:06:58.130Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -8,6 +13,14 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T21:05:07.318Z"
+ },
+ "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
+  "reason": "المراجعة رفضته: علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها",
+  "retry": true,
+  "at": "2026-12-22T21:04:36.538Z",
+  "tries": 7,
+  "lastTry": "2026-12-22T21:04:36.538Z",
+  "checks": "34d36ce136"
  },
  "https://www.wrestlinginc.com/2354627/wwe-roblox-orange-comet-fight-ride-standalone-game-announces": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -38,14 +51,6 @@
   "at": "2026-12-22T20:22:39.688Z",
   "tries": 1,
   "lastTry": "2026-12-22T20:22:39.688Z",
-  "checks": "63588e3a3d"
- },
- "https://www.ringsidenews.com/backstage-update-whether-bandidos-injury-forced-aew-change-continental-classic-plans": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-22T20:06:57.895Z",
-  "tries": 6,
-  "lastTry": "2026-12-22T20:06:57.895Z",
   "checks": "63588e3a3d"
  },
  "https://www.ringsidenews.com/odyssey-jones-defamation-lawsuit-against-ex-girlfriend-gets-january-2027-jury-trial-date": {
@@ -2416,13 +2421,5 @@
   "tries": 1,
   "lastTry": "2026-12-17T04:50:38.127Z",
   "checks": "c18c3061ed"
- },
- "https://www.wrestlinginc.com/2347510/aew-dynamite-collision-december-16-2026-results": {
-  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الخامسة: نزال فردي ضمن منافسات Blue League لبطولة 2026 Continental Classic",
-  "retry": true,
-  "at": "2026-12-17T04:26:54.967Z",
-  "tries": 17,
-  "lastTry": "2026-12-17T04:26:54.967Z",
-  "checks": "4bc170bb6e"
  }
 }
