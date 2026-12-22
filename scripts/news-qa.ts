@@ -917,6 +917,24 @@ export function worldTagTitleFromSource(text: string, source: string): string {
   return text.replace(/(بطول[ةات]+|لقب|ألقاب) WWE (?:العالمي(?:ة)? )?للفرق(?! (?:للسيدات|النسائية))(?![ء-ي])/g, "$1 العالم للفرق");
 }
 
+/** «نزالا يجمع بين كيني أوميغا والمنافس يوتا تسوجي»: Tsuji is the champion, Omega challenges him (INCIDENTS #1817). A man the
+ *  source marks «(c)» and never as the challenger is «البطل», not «المنافس». `names` is the glossary (English → Arabic). */
+export function championCalledRival(text: string, source: string, names: Record<string, string>): string {
+  let out = String(text || "");
+  if (!/(?<![ء-ي])و?المنافس\s/.test(out)) return out;
+  for (const m of String(source || "").matchAll(/([A-Z][\p{L}'.-]*(?:[ \t]+[A-Z][\p{L}'.-]*){0,3})\s*\((?:c|C)\)/gu)) {
+    const words = m[1].trim().split(/\s+/);
+    for (let i = 0; i < words.length; i++) {
+      const ar = names[words.slice(i).join(" ")];
+      if (!ar) continue;
+      const esc = ar.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      out = out.replace(new RegExp(`(?<![ء-ي])(و?)المنافس(?=\\s+${esc}(?![ء-ي]))`, "g"), "$1البطل");
+      break;
+    }
+  }
+  return out;
+}
+
 /** "You can check out the full advertised card for this week's show below" in a story about a live event: the Madison
  *  Square Garden matches were written as the card of the next RAW (INCIDENTS #1816). Returns the sentence that puts a
  *  list of matches on the TV show. */
@@ -1188,6 +1206,9 @@ export function titleVagueTopic(title: string): string | null {
   // «ويل أوسبراي يكشف تطورات تعافيه …» copied «Provides An Update On …» and never said whether he is better (INCIDENTS
   // #1816). An adjective («مستجدات مقلقة بشأن إصابتها») or a colon says it and stays.
   if (/(?<![ء-ي])[يت]كشف\s+(?:عن\s+)?(?:آخر\s+)?(?:ال)?(?:تطورات|مستجدات)\s+(?:(?:حول|بشأن)\s+)?(?:تعافي|حالت|إصابت|وضع)(?:ه|ها|هم)(?![ء-ي])[^:]*$/.test(t)) return t;
+  // «ديف ميلتزر يقيم مبيعات تذاكر اليوم الأول …» copied «Assesses …» and never gave the verdict (INCIDENTS #1817). A colon, a
+  // second verb or «بأنه» says it; «يقيم حفلا/عرضا/نزالا» (holds an event) is another verb.
+  if (/^[^:]*(?<![ء-ي])[يت]قي[ّ]?م\s+(?!(?:ال)?(?:حفل|عرض|عروض|نزال|معسكر|بطول|مؤتمر|فعالي|مهرجان|دعوى|في(?![ء-ي])))[ء-ي][^:]*$/.test(t) && !/(?<![ء-ي])(?:لا|لن|لم|ب?أن|ب?أنه|ب?أنها)(?![ء-ي])|(?<![ء-ي])[يت]قي[ّ]?م\s.*(?<![ء-ي])(?:و[يت][ء-ي]{3,}|[0-9]+ من [0-9]+)(?![ء-ي])/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
