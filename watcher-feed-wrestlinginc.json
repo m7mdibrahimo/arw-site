@@ -1,5 +1,15 @@
 [
   {
+    "id": 1163469249,
+    "link": "https://www.wrestlinginc.com/2354420/aew-revolution-2027-dave-meltzer-assesses-first-day-ticket-sales/",
+    "date": "Tue, 22 Dec 2026 18:51:57 +0000",
+    "date_gmt": "2026-12-22T18:51:57.000Z",
+    "title": {
+      "rendered": "Dave Meltzer Assesses First Day Of Ticket Sales For AEW Revolution 2027"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-assesses-first-day-of-ticket-sales-for-aew-revolution-2027/l-intro-1797965375.jpg"
+  },
+  {
     "id": 1391875427,
     "link": "https://www.wrestlinginc.com/2354262/aew-njpw-wrestle-kingdom-21-will-ospreay-officially-removed-injury/",
     "date": "Tue, 22 Dec 2026 17:39:44 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Update On When Leon Slater's TNA Contract Is Expected To Expire"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/update-on-when-leon-slaters-tna-contract-is-expected-to-expire/l-intro-1797886349.jpg"
-  },
-  {
-    "id": 4361778306,
-    "link": "https://www.wrestlinginc.com/2353199/aew-collision-winter-is-coming-viewership-ratings-december-12-2026/",
-    "date": "Mon, 21 Dec 2026 20:22:44 +0000",
-    "date_gmt": "2026-12-21T20:22:44.000Z",
-    "title": {
-      "rendered": "AEW Collision Winter Is Coming Viewership & Ratings Report: 12/12/2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-collision-winter-is-coming-viewership-ratings-report-12122026/l-intro-1797884368.jpg"
   }
 ]
