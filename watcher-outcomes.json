@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kevin-owens-working-new-film-television-projects": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-22T17:35:51.936Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2425,10 +2430,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-16T22:33:41.176Z"
- },
- "https://www.ringsidenews.com/stephanie-mcmahon-addresses-possibility-her-daughter-dating-wrestler": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-16T22:05:45.945Z"
  }
 }
