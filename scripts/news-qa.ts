@@ -477,6 +477,22 @@ export function fixTournamentAsNewTitle(text: string, sourceText: string): strin
   return text.replace(/(?<![ء-ي])((?:ال)?(?:إعلان|إقامة|تنظيم|إطلاق)\s+(?:عن\s+)?)بطولة\s+جديدة(?![ء-ي])/g, "$1بطولة إقصائية على اللقب");
 }
 /**
+ * «Fans can watch the show commercial-free on Netflix by using NordVPN.com/Fightful» is Fightful's own advert; it went
+ * live as «فرصة متابعة العرض دون فواصل عبر Netflix باستخدام خدمة VPN» (INCIDENTS #1811). The advert's clause goes, or the
+ * whole sentence when it says nothing else. Only for a source that carries the advert, never for news about a VPN company.
+ */
+export function dropVpnAdvert(body: string, sourceText: string): string {
+  if (!body || !/\b(?:Nord|Express|Surfshark|Proton)\s?VPN\b[^.!?]{0,3}\.com\b|\b(?:by )?using (?:Nord|Express|Surfshark|Proton)\s?VPN\b/i.test(String(sourceText || ""))) return body;
+  return body.split("\n").map((line) => {
+    if (!/VPN/i.test(line) || /^\s*(?:https?:|>)/.test(line)) return line;
+    return line.split(/(?<=[.!؟])\s+/).map((s) => {
+      if (!/VPN/i.test(s)) return s;
+      const cut = s.search(/،\s*(?:بينما|فيما|كما|مع\s|و)(?:(?!،\s*(?:بينما|فيما|كما|مع\s|و))[\s\S])*VPN/i);
+      return cut > 0 ? `${s.slice(0, cut).trim()}.` : "";
+    }).filter(Boolean).join(" ");
+  }).join("\n").replace(/\n{3,}/g, "\n\n").trim();
+}
+/**
  * «Isn't expected to wrestle for the majority of 2027» was written «تغيب طوال عام 2027» (INCIDENTS #1803). Only for a
  * year the source calls «most/the majority of» and never «all/the rest of».
  */
@@ -1123,6 +1139,9 @@ export function titleVagueTopic(title: string): string | null {
   // «WWE SmackDown: تفاصيل نزالات عرض 25 ديسمبر 2026 وكواليسه» copied «Full Match Card and Backstage Notes Revealed» and
   // named not one match (INCIDENTS #1806).
   if (/^(?:[^:]{2,40}:\s*)?(?:ال)?تفاصيل\s+(?:ال)?(?:نزالات|مواجهات|بطاقة|قائمة)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:[وف]?[يت](?!فاصيل)[ء-ي]{2,}|قد|سي[ء-ي]{3,}|ضد)(?![ء-ي])/.test(t)) return t;
+  // «كيلاني جوردان تكشف النصيحة التي تلقتها من جون سينا» copied «Reveals Advice She Got From …» and kept the advice itself
+  // for the text (INCIDENTS #1811). A colon or «أن/بعدم» after the advice says it and stays.
+  if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s[^:]*(?<![ء-ي])(?:ال)?(?:نصيحة|نصائح)(?![ء-ي])[^:]*$/.test(t) && !/(?:نصيحة|نصائح)[^:]*(?<![ء-ي])(?:ب?أن|ب?ألا|بعدم)(?![ء-ي])/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");
