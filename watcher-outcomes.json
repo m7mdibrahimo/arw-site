@@ -1,33 +1,41 @@
 {
+ "https://www.fightful.com/wrestling/orange-cassidy-i-feel-that-when-the-continental-classic-is-on-our-television-for-aew-thats-when-we-are-functioning-at-our-highest-level": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T14:03:36.457Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T14:03:36.457Z",
+  "checks": "e865414356"
+ },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:58:35.426Z"
+  "at": "2026-12-23T14:02:15.992Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:58:35.239Z"
+  "at": "2026-12-23T14:02:15.761Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:58:35.091Z"
+  "at": "2026-12-23T14:02:15.582Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:58:34.937Z"
+  "at": "2026-12-23T14:02:15.392Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:58:34.787Z"
+  "at": "2026-12-23T14:02:15.193Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:58:34.666Z"
+  "at": "2026-12-23T14:02:15.037Z"
  },
  "https://www.fightful.com/wrestling/orange-cassidy-if-someone-says-they-predicted-aews-success-theyre-wrong": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2407,13 +2415,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T21:44:34.338Z"
- },
- "https://www.fightful.com/wrestling/aew-and-trillertv-agree-to-5-2m-judgment": {
-  "reason": "المراجعة رفضته: فعل مثنى («يتفقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T21:39:43.280Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T21:39:43.280Z",
-  "checks": "6159651d1f"
  }
 }
