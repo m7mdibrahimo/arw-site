@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/karmen-petrovic-calls-out-westjet-airline-loses-her-luggage-during-holiday-travel": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T15:24:31.350Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,10 +2415,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T00:05:57.684Z"
- },
- "https://www.fightful.com/wrestling/ena-tries-to-rko-matt-riddle-ahead-of-misfits-boxing-bout": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T23:56:38.282Z"
  }
 }
