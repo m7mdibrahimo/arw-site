@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jessy-venturas-condition-revealed-surviving-fatal-car-crash-that-killed-aaa-wrestler-centella": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T21:56:24.553Z"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,10 +2415,5 @@
   "tries": 1,
   "lastTry": "2026-12-18T13:38:54.637Z",
   "checks": "15c30617c1"
- },
- "https://www.ringsidenews.com/matt-riddle-says-he-wont-beg-aew-opportunity-tony-khan-questions-his-availability": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T13:24:46.648Z"
  }
 }
