@@ -1,48 +1,53 @@
 {
+ "https://www.fightful.com/wrestling/michin-says-ladder-match-with-iyo-sky-was-almost-stopped-when-she-started-bleeding": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T21:12:52.080Z"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:58.388Z"
+  "at": "2026-12-23T21:11:41.950Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:58.259Z"
+  "at": "2026-12-23T21:11:41.820Z"
  },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:57.722Z"
+  "at": "2026-12-23T21:11:41.278Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:57.407Z"
+  "at": "2026-12-23T21:11:40.959Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:57.203Z"
+  "at": "2026-12-23T21:11:40.754Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:57.045Z"
+  "at": "2026-12-23T21:11:40.596Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:56.879Z"
+  "at": "2026-12-23T21:11:40.427Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:56.708Z"
+  "at": "2026-12-23T21:11:40.252Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T21:07:56.572Z"
+  "at": "2026-12-23T21:11:40.117Z"
  },
  "https://www.fightful.com/wrestling/michin-recalls-rejected-pitches-for-street-fight-with-jaida-parker": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2410,10 +2415,5 @@
   "tries": 1,
   "lastTry": "2026-12-18T13:19:06.239Z",
   "checks": "b37af8e6ef"
- },
- "https://www.ringsidenews.com/nikki-bella-claims-she-doesnt-center-attention-outside-wwe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T13:16:42.843Z"
  }
 }
