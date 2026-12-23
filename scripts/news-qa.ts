@@ -877,6 +877,13 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (/\b(?:[Ss]peaking|spoke|interview(?:ed)?)\s+(?:to|with|by)\s+TV ?Insider\b/.test(src) && !/TV ?Insider/i.test(body)) {
     return body.replace(/(?<![ء-ي])(و?)في مقابلة (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, "$1في مقابلة مع موقع TVInsider");
   }
+  // «While speaking to Good Karma Wrestling in a new interview» (INCIDENTS #1833): whoever is named there, outlet or host,
+  // did the interview. Only when the source names one, and never another news site.
+  const hosts = new Set([...src.matchAll(/\b[Ss]peaking (?:to|with) ((?:[A-Z][\w'’&]*)(?: (?:(?:of|the|and) )?[A-Z][\w'’&]*){0,5}) (?:in|during|for) an? (?:(?:new|recent|exclusive) )?interview\b/g)].map((m) => m[1]));
+  if (hosts.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp/i.test([...hosts][0]) && !body.includes([...hosts][0])) {
+    const named = body.replace(/(?<![ء-ي])(و?)(?:في|خلال) (?:مقابلة (?:صحفية|إذاعية)|لقاء (?:صحفي|إذاعي))(?= ?[،.:]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في مقابلة مع ${[...hosts][0]}`);
+    if (named !== body) return named;
+  }
   // «في أحد برامج البودكاست» for "Speaking on the Two Man Power Trip of Wrestling podcast," (INCIDENTS #1821)
   const casts = new Set([...src.matchAll(/\b(?:[Ss]peaking|spoke|[Aa]ppear(?:ed|ance|ing)|guest|interview|talk(?:ed|ing)|episode)\b(?:(?![.!?]\s)[^"“”]){0,40}?\b(?:on|of|with)\s+(?:the |his |her |their )?["“]?((?:[A-Z][\w'’&]*)(?:\s+(?:(?:of|the|and|with|to|in)\s+)?[A-Z][\w'’&]*){0,7})["”]?,?\s+[Pp]odcast\b/g)].map((m) => m[1]));
   if (casts.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp/i.test([...casts][0]) && !body.includes([...casts][0])) {
@@ -899,7 +906,10 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   const name = [...found][0];
   if (/Fightful|Ringside|Wrestling Inc|WrestleTalk|WWE|AEW|TNA|NXT|ROH|Sapp/i.test(name) || /(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body) || body.includes(name.replace(/^The /, ""))) return body;
   const named = body.replace(/(?<![ء-ي])(و?)في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
-  return named !== body ? named : body.replace(/(?<![ء-ي])(و?خلال حديث(?:ه|ها))(?= ?[،.]| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1 في برنامج ${name}`);
+  if (named !== body) return named;
+  const talk = body.replace(/(?<![ء-ي])(و?خلال حديث(?:ه|ها))(?= ?[،.]| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1 في برنامج ${name}`);
+  // «تحدث المصارع بول لندن عن مسيرته» opens the story and never says where he spoke (INCIDENTS #1833)
+  return talk !== body ? talk : body.replace(/^(\s*تحدثت?(?: (?!عن |مع |في |إلى |خلال )[ء-ي]+){1,6}) (?=عن )/, `$1 في برنامج ${name} `);
 }
 
 /** «جون سينا نجم WWE يؤكد أن…» for "WWE's John Cena Confirms…" (INCIDENTS #1776): the possessive is the site's way to open a
