@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/blake-monroe-calls-out-wrestlers-who-use-blood-hardcore-matches-just-get-attention": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T00:36:25.077Z",
+  "tries": 2,
+  "lastTry": "2026-12-23T00:14:09.790Z",
+  "checks": "09ce70af5a"
+ },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -21,14 +29,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-23T00:23:38.171Z"
- },
- "https://www.ringsidenews.com/blake-monroe-calls-out-wrestlers-who-use-blood-hardcore-matches-just-get-attention": {
-  "reason": "المراجعة رفضته: فعل مثنى («يكرهان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T00:14:09.790Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T00:14:09.790Z",
-  "checks": "09ce70af5a"
  },
  "https://www.fightful.com/wrestling/darby-allin-announced-for-andy-williams-memorial-show": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
