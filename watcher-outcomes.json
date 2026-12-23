@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-rookie-tayleigh-robertson-says-santas-elves-trying-kidnap-her-wild-bikini-photoshoot": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-23T23:50:37.312Z",
+  "tries": 2,
+  "lastTry": "2026-12-23T23:50:37.312Z",
+  "checks": "3ac459828e"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -61,14 +69,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T23:39:28.638Z"
- },
- "https://www.ringsidenews.com/wwe-rookie-tayleigh-robertson-says-santas-elves-trying-kidnap-her-wild-bikini-photoshoot": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-23T23:31:16.017Z",
-  "tries": 1,
-  "lastTry": "2026-12-23T23:31:16.017Z",
-  "checks": "3ac459828e"
  },
  "https://www.fightful.com/wrestling/the-rock-recounts-harvey-wippleman-refusing-to-accept-a-house-being-bought-for-him": {
   "reason": "المراجعة رفضته: فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
