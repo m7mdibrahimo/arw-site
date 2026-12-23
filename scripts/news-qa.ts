@@ -954,6 +954,13 @@ export function gorillaNotControlRoom(text: string, source: string): string {
   return (text || "").replace(/(?<![ء-ي])في غرفة التحكم(?![ء-ي])/g, "خلف الستار في منطقة Gorilla");
 }
 
+/** «كشف ديف ميلتزر في تقرير صحفي» for "the December 21 edition of Wrestling Observer Radio" (INCIDENTS #1840): he said it on his radio
+ *  programme. Only when the source names the programme and never the written newsletter, and the story doesn't name it yet. */
+export function observerRadioNotReport(text: string, source: string): string {
+  if (!/\bWrestling Observer Radio\b/.test(source || "") || /\bnewsletter\b/i.test(source) || /Observer/i.test(text || "")) return text;
+  return (text || "").replace(/((?:ميلتزر|ألفاريز) )(?:في|عبر|خلال) تقرير(?: صحفي)?(?: (?:له|جديد|حديث))?(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, "$1في برنامج Wrestling Observer Radio");
+}
+
 /** «خرج من العرض محتفظا ببطولة AEW العالمية» for "MJF walked out of Worlds End with the AEW World Championship" (INCIDENTS #1838): the title
  *  was vacant and he won it. When the source never says he kept or defended a title, the story says only that he left with it. */
 export function leftWithNotRetained(text: string, source: string): string {
@@ -1927,6 +1934,8 @@ export function isJunkTag(tag: string): boolean {
   const t = (tag || "").trim();
   // A one-word generic tag (a medium, «independent») names no one and no show (INCIDENTS #169)
   return !t || /^تاريخ(?:\s|$)/.test(t) || /^\d+$/.test(t) || /^(?:pro[ -])?wrestling$/i.test(t) || /^(?:تلفزيون|التلفزيون|اندبندنت|إندبندنت|مستقل|المستقلة|رياضة|مصارعة|المصارعة|الرجل|رجل|المرأة|البطل|البطلة)$/.test(t)
+    // «تحديد المنافس الأول» is a match stipulation with no title named (MJF ladder story, INCIDENTS #1840)
+    || /^(?:نزال\s+)?(?:ل)?تحديد\s+(?:المنافس|المنافسة)(?:\s+(?:الأول|الأولى|القادم|القادمة))?$/.test(t)
     // INDIE is the site's own section, not a promotion: «اتحاد INDIE» names nobody (INCIDENTS #194)
     || /^اتحاد\s+INDIE$/i.test(t)
     // «تيم عرض TNA iMPACT» (Destination X travel story, INCIDENTS #1286): «تيم/فريق» glued to «عرض» names no team and no show

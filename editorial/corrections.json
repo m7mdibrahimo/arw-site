@@ -14540,6 +14540,8 @@
  {"wrong":"(?<![ء-ي])من عرض معرض(?![ء-ي])","right":"من عرض في معرض","regex":true,"note":"working the Expo Fair (INCIDENTS #1836)"},
  {"wrong":"(?<![ء-ي])(?<p>[وفبل]?)أدم بيرس(?![ء-ي])","right":"$<p>آدم بيرس","regex":true,"note":"Adam Pearce بالمد (INCIDENTS #1839)"},
  {"wrong":"(?<=(?:ناجم|ناتج|ناجما|ناتجا|نتج|نجم) عن )عنصر بشري(?![ء-ي])","right":"خطأ بشري","regex":true,"note":"human error (خبر بروفات RAW، INCIDENTS #1839)"},
- {"wrong":"(?<![ء-ي])لا يملك أي احترام لمن(?![ء-ي])","right":"لا يحترم من","regex":true,"note":"ترجمة حرفية لـ«don't have respect for» (خبر لوغان بول، INCIDENTS #1839)"}
+ {"wrong":"(?<![ء-ي])لا يملك أي احترام لمن(?![ء-ي])","right":"لا يحترم من","regex":true,"note":"ترجمة حرفية لـ«don't have respect for» (خبر لوغان بول، INCIDENTS #1839)"},
+ {"wrong":"(?<![ء-ي])(?<p>[وفبكل]?(?:ال)?|لل)(?:براينبستر|براينباستر|براين بستر)(?![ء-ي])","right":"$<p>برين باستر","regex":true,"note":"حركة Brainbuster (خبر نزالات السلالم، INCIDENTS #1840)"},
+ {"wrong":"(?<=«)الأمر هو أن(?<s>ه|ها|هم|ني|نا)?(?![ء-ي])","right":"الحقيقة أن$<s>","regex":true,"note":"ترجمة حرفية لـ«The thing is» في أول الاقتباس (INCIDENTS #1840)"}
  ]
 }
