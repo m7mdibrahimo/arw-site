@@ -24,6 +24,14 @@
   "retry": false,
   "at": "2026-12-23T12:45:28.083Z"
  },
+ "https://www.ringsidenews.com/paul-london-calls-undertaker-mafia-boss-mark-himself": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: El Grande Americano",
+  "retry": true,
+  "at": "2026-12-23T12:44:27.788Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T12:44:27.788Z",
+  "checks": "46b79af606"
+ },
  "https://www.ringsidenews.com/sombra-del-dragon-dies-same-car-crash-that-claimed-centellas-life": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2410,13 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T19:03:33.910Z"
- },
- "https://www.ringsidenews.com/rock-reveals-how-ari-emanuel-helped-build-his-hollywood-empire": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T18:54:28.031Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T18:52:19.541Z",
-  "checks": "b092cd0d3e"
  }
 }

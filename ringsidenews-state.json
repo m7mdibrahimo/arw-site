@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802277268,
     802277275,
     802277243,
     802277288,
@@ -999,9 +998,22 @@
     802287095,
     802287099,
     802287105,
-    802287111
+    802287111,
+    802287129
   ],
-  "lastChecked": "2026-12-23T12:39:30.983Z",
+  "lastChecked": "2026-12-23T12:45:39.284Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "Paul London Calls The Undertaker a ‘Mafia Boss’ and ‘Mark for Himself’",
+      "link": "https://www.ringsidenews.com/paul-london-calls-undertaker-mafia-boss-mark-himself/",
+      "guid": "https://www.ringsidenews.com/?p=2287116",
+      "pubDate": "Wed, 23 Dec 2026 12:39:49 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/paul-london-calls-the-undertaker-a-mafia-boss-and-mark-for-himself-43.jpg?x57378",
+      "categories": [
+        "WWE News",
+        "The Undertaker"
+      ]
+    }
+  ]
 }
