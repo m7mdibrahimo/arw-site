@@ -1,4 +1,34 @@
 {
+ "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T13:14:49.129Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T13:14:48.930Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T13:14:48.777Z"
+ },
+ "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T13:14:48.614Z"
+ },
+ "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T13:14:48.449Z"
+ },
+ "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T13:14:48.316Z"
+ },
  "https://www.ringsidenews.com/aj-styles-explains-why-he-no-sympathy-son-avery-during-his-injury": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -19,36 +49,6 @@
   "tries": 2,
   "lastTry": "2026-12-23T13:13:34.578Z",
   "checks": "46b79af606"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T13:11:15.121Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T13:11:14.939Z"
- },
- "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T13:11:14.799Z"
- },
- "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T13:11:14.650Z"
- },
- "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T13:11:14.497Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T13:11:14.378Z"
  },
  "https://www.fightful.com/wrestling/gleat-announces-they-will-suspend-activities-at-the-end-of-february-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
