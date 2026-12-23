@@ -1,4 +1,55 @@
 {
+ "https://www.fightful.com/wrestling/orange-cassidy-says-he-has-been-going-through-a-little-bit-of-an-identity-crisis-lately": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-23T16:47:19.856Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T16:47:19.856Z",
+  "checks": "57c3443594"
+ },
+ "https://www.fightful.com/wrestling/nwa-powerrr-results-12-19": {
+  "reason": "المراجعة رفضته: جملة افتتاحية من غير فعل («عرض اتحاد X أحدث عرض من…») — ابدأ بفعل: «قدم اتحاد X أحدث حلقة من…» (INCIDENTS #783)، تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: الحدث الرئيسي (Main Event): نزال بدون استبعاد على بطولة NWA ميد أريكا — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-23T16:46:03.320Z",
+  "tries": 3,
+  "lastTry": "2026-12-23T16:46:03.320Z",
+  "checks": "57c3443594"
+ },
+ "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:44:31.836Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:44:31.616Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:44:31.469Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:44:31.354Z"
+ },
+ "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:44:31.234Z"
+ },
+ "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:44:31.110Z"
+ },
+ "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:44:31.013Z"
+ },
  "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
@@ -20,55 +71,12 @@
   "lastTry": "2026-12-23T16:37:44.452Z",
   "checks": "57c3443594"
  },
- "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:37:42.747Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:37:42.455Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:37:42.267Z"
- },
- "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:37:42.123Z"
- },
- "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:37:41.970Z"
- },
- "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:37:41.815Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:37:41.688Z"
- },
  "https://www.fightful.com/wrestling/mr-elegance-re-signs-with-tna-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T16:30:29.391Z",
   "tries": 2,
   "lastTry": "2026-12-23T16:03:29.730Z",
-  "checks": "64d20128be"
- },
- "https://www.fightful.com/wrestling/nwa-powerrr-results-12-19": {
-  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-23T16:23:13.346Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T16:23:13.346Z",
   "checks": "64d20128be"
  },
  "https://www.wrestlinginc.com/2355002/wwe-tna-dave-meltzer-matt-jeff-hardy-speculates-opting-return": {
@@ -2409,14 +2417,6 @@
   "at": "2026-12-18T03:14:05.344Z",
   "tries": 3,
   "lastTry": "2026-12-18T03:14:05.344Z",
-  "checks": "8be4efe532"
- },
- "https://www.wrestlinginc.com/2350128/tna-impact-elayna-black-m-by-elegance-knockouts-tv-title-captures": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T03:09:46.644Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T02:46:29.210Z",
   "checks": "8be4efe532"
  }
 }
