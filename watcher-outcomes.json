@@ -1,4 +1,49 @@
 {
+ "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:48.613Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:48.477Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:47.895Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:47.551Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:47.336Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:47.169Z"
+ },
+ "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:46.994Z"
+ },
+ "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:46.813Z"
+ },
+ "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T20:10:46.673Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-recounts-harvey-wippleman-refusing-to-accept-a-house-being-bought-for-him": {
   "reason": "المراجعة رفضته: فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -6,51 +51,6 @@
   "tries": 2,
   "lastTry": "2026-12-23T20:06:28.819Z",
   "checks": "ae4022facf"
- },
- "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:12.638Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:12.520Z"
- },
- "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:12.015Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:11.724Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:11.536Z"
- },
- "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:11.392Z"
- },
- "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:11.240Z"
- },
- "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:11.083Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T20:06:10.961Z"
  },
  "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
