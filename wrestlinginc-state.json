@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    2391864877,
     3926316983,
     4223163229,
     2287522079,
@@ -999,16 +998,9 @@
     4643243006,
     3300812454,
     970611441,
-    1195244149
+    1195244149,
+    3678624998
   ],
-  "lastChecked": "2026-12-23T01:50:31.050Z",
-  "waiting": [
-    {
-      "title": "WWE NXT Results 12/22/26 W/ Live Updates",
-      "link": "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results/",
-      "guid": "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results/",
-      "pubDate": "Tue, 22 Dec 2026 22:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-122226-w-live-updates/l-intro-1797912005.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-23T02:08:09.055Z",
+  "waiting": []
 }
