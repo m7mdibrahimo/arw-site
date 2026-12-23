@@ -28701,19 +28701,19 @@
     "kind": "show",
     "slug": "20261223195838-cmll-domingo-familiar-20-12-20",
     "image": "/content/images/gqjsh5lfof17zyta.jpg",
-    "renderedAt": 1798050438200
+    "renderedAt": 1798049861303
   },
   {
-    "videoUrl": "/videos/reel-20261223200120-cmll-lunes-clasico-21-12-2026.mp4",
-    "filename": "reel-20261223200120-cmll-lunes-clasico-21-12-2026.mp4",
-    "title": "عرض سي ام ال ال لونيس كلاسيكو 21.12.2026 مترجم",
-    "secondaryTitle": "CMLL Lunes Clasico 21.12.2026",
-    "description": "عرض سي ام ال ال لونيس كلاسيكو مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261223200120-cmll-lunes-clasico-21-12-2026",
+    "videoUrl": "/videos/reel-20261223201805-njpw-road-to-tokyo-dome-day-3-.mp4",
+    "filename": "reel-20261223201805-njpw-road-to-tokyo-dome-day-3-.mp4",
+    "title": "عرض ان جيه بي دبليو رود تو طوكيو دوم (الليلة الثالثة) 21.12.2026 مترجم",
+    "secondaryTitle": "NJPW Road To Tokyo Dome Day 3 21.12.2026",
+    "description": "عرض ان جيه بي دبليو رود تو طوكيو دوم (الليلة الثالثة) مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261223201805-njpw-road-to-tokyo-dome-day-3-",
     "kind": "show",
-    "slug": "20261223200120-cmll-lunes-clasico-21-12-2026",
-    "image": "/content/images/5ib0prcb118iz31p.jpg",
-    "renderedAt": 1798050536585
+    "slug": "20261223201805-njpw-road-to-tokyo-dome-day-3-",
+    "image": "/content/images/1qahzq9jrp8bbvpo.jpg",
+    "renderedAt": 1798051190144
   },
   {
     "videoUrl": "/videos/reel-20261223200614-mlw-fusion-19-12-2026.mp4",
@@ -28725,7 +28725,7 @@
     "kind": "show",
     "slug": "20261223200614-mlw-fusion-19-12-2026",
     "image": "/content/images/cnwz0xdp604xztn6.jpg",
-    "renderedAt": 1798050636824
+    "renderedAt": 1798051288029
   },
   {
     "videoUrl": "/videos/reel-20261223200821-gcw-highest-in-the-room-5-2026.mp4",
@@ -28737,7 +28737,7 @@
     "kind": "show",
     "slug": "20261223200821-gcw-highest-in-the-room-5-2026",
     "image": "/content/images/7yf7lvm667uv8hkn.jpg",
-    "renderedAt": 1798050734944
+    "renderedAt": 1798051383157
   },
   {
     "videoUrl": "/videos/reel-20261223201207-gcw-for-all-the-dogs-2026.mp4",
@@ -28749,6 +28749,18 @@
     "kind": "show",
     "slug": "20261223201207-gcw-for-all-the-dogs-2026",
     "image": "/content/images/zx81m32bkt6fhxpc.jpg",
-    "renderedAt": 1798050831847
+    "renderedAt": 1798051477047
+  },
+  {
+    "videoUrl": "/videos/reel-20261223201435-njpw-road-to-tokyo-dome-day-2-.mp4",
+    "filename": "reel-20261223201435-njpw-road-to-tokyo-dome-day-2-.mp4",
+    "title": "عرض ان جيه بي دبليو رود تو طوكيو دوم (الليلة الثانية) 20.12.2026 مترجم",
+    "secondaryTitle": "NJPW Road To Tokyo Dome Day 2 20.12.2026",
+    "description": "عرض ان جيه بي دبليو رود تو طوكيو دوم (الليلة الثانية) مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261223201435-njpw-road-to-tokyo-dome-day-2-",
+    "kind": "show",
+    "slug": "20261223201435-njpw-road-to-tokyo-dome-day-2-",
+    "image": "/content/images/08ubiqm9qx05ubqg.jpg",
+    "renderedAt": 1798051572535
   }
 ]
