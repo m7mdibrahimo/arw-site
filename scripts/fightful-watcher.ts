@@ -4365,9 +4365,12 @@ function stemPlural(word: string): string {
   if (word.length > 3 && word.endsWith("s") && !word.endsWith("ss")) return word.slice(0, -1);
   return word;
 }
+// «Dragón» is the «dragon» of the other source's address: read letter by letter it was «drag» and «n», and one death went
+// out from two sources (INCIDENTS #1835).
+const withoutAccents = (text: string) => text.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 function tokenizeForDuplicateCheck(text: string): Set<string> {
   return new Set(
-    (text.toLowerCase().match(/[a-z0-9']+/g) || [])
+    (withoutAccents(text).toLowerCase().match(/[a-z0-9']+/g) || [])
       .filter(w => w.length > 2 && !DUPLICATE_STOPWORDS.has(w))
       .map(stemPlural)
   );
@@ -4402,7 +4405,7 @@ function personNames(): string[] {
 // A URL slug drops the apostrophe («tony-dangelo») that the title keeps («Tony D'Angelo»), so both
 // sides are compared without it — or one man reads as two and a copy passes as «different people» (INCIDENTS #507).
 function peopleIn(text: string): Set<string> {
-  const bare = (x: string) => x.replace(/['’‘]/g, "");
+  const bare = (x: string) => withoutAccents(x).replace(/['’‘]/g, "");
   const t = " " + bare((text || "").toLowerCase()).replace(/[-_]/g, " ").replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ") + " ";
   return new Set(personNames().filter(n => t.includes(" " + bare(n) + " ")).map(bare));
 }

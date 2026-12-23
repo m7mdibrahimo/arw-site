@@ -877,11 +877,11 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (/\b(?:[Ss]peaking|spoke|interview(?:ed)?)\s+(?:to|with|by)\s+TV ?Insider\b/.test(src) && !/TV ?Insider/i.test(body)) {
     return body.replace(/(?<![ء-ي])(و?)في مقابلة (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?![ء-ي]))/, "$1في مقابلة مع موقع TVInsider");
   }
-  // «While speaking to Good Karma Wrestling in a new interview» (INCIDENTS #1833): whoever is named there, outlet or host,
+  // «While speaking to Good Karma Wrestling in a new interview» (INCIDENTS #1833), «to Fox 32 Chicago» with its number (#1835): whoever is named there, outlet or host,
   // did the interview. Only when the source names one, and never another news site.
-  const hosts = new Set([...src.matchAll(/\b[Ss]peaking (?:to|with) ((?:[A-Z][\w'’&]*)(?: (?:(?:of|the|and) )?[A-Z][\w'’&]*){0,5}) (?:in|during|for) an? (?:(?:new|recent|exclusive) )?interview\b/g)].map((m) => m[1]));
+  const hosts = new Set([...src.matchAll(/\b[Ss]peaking (?:to|with) ((?:[A-Z][\w'’&]*)(?: (?:(?:of|the|and) )?[A-Z\d][\w'’&]*){0,5}) (?:in|during|for) an? (?:(?:new|recent|exclusive) )?interview\b/g)].map((m) => m[1]));
   if (hosts.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp/i.test([...hosts][0]) && !body.includes([...hosts][0])) {
-    const named = body.replace(/(?<![ء-ي])(و?)(?:في|خلال) (?:مقابلة (?:صحفية|إذاعية)|لقاء (?:صحفي|إذاعي))(?= ?[،.:]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في مقابلة مع ${[...hosts][0]}`);
+    const named = body.replace(/(?<![ء-ي])(و?)(?:في|خلال) (?:مقابلة (?:صحفية|إذاعية)(?: (?:جديدة|حديثة|أخيرة))?|لقاء (?:صحفي|إذاعي)(?: (?:جديد|حديث|أخير))?)(?= ?[،.:]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في مقابلة مع ${[...hosts][0]}`);
     if (named !== body) return named;
     const opened = nameInOpening(body, `في مقابلة مع ${[...hosts][0]}`);
     if (opened !== body) return opened;
@@ -1885,7 +1885,7 @@ const TRANSLITERATED_SHOWS = /(?:سماك\s*داون|(?:داينامايت|دي�
 export function isJunkTag(tag: string): boolean {
   const t = (tag || "").trim();
   // A one-word generic tag (a medium, «independent») names no one and no show (INCIDENTS #169)
-  return !t || /^تاريخ(?:\s|$)/.test(t) || /^\d+$/.test(t) || /^(?:تلفزيون|التلفزيون|اندبندنت|إندبندنت|مستقل|المستقلة|رياضة|مصارعة|المصارعة|الرجل|رجل|المرأة|البطل|البطلة)$/.test(t)
+  return !t || /^تاريخ(?:\s|$)/.test(t) || /^\d+$/.test(t) || /^(?:pro[ -])?wrestling$/i.test(t) || /^(?:تلفزيون|التلفزيون|اندبندنت|إندبندنت|مستقل|المستقلة|رياضة|مصارعة|المصارعة|الرجل|رجل|المرأة|البطل|البطلة)$/.test(t)
     // INDIE is the site's own section, not a promotion: «اتحاد INDIE» names nobody (INCIDENTS #194)
     || /^اتحاد\s+INDIE$/i.test(t)
     // «تيم عرض TNA iMPACT» (Destination X travel story, INCIDENTS #1286): «تيم/فريق» glued to «عرض» names no team and no show
