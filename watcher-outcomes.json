@@ -1,31 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T02:50:24.918Z"
+ },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T02:46:05.977Z"
+  "at": "2026-12-23T02:50:24.743Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T02:46:05.742Z"
+  "at": "2026-12-23T02:50:24.475Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T02:46:05.622Z"
+  "at": "2026-12-23T02:50:24.339Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال على بطولة WWE NXT لأمريكا الشمالية، المواجهة الثانية: نزال Christmas Chaos للفرق المختلطة، المواجهة الثالثة: نزال على بطولة WWE NXT، المواجهة الرابعة: نزال على بطولة WWE NXT للسيدات — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-23T02:50:24.072Z",
+  "tries": 2,
+  "lastTry": "2026-12-23T02:50:24.072Z",
+  "checks": "a9b5bee4be"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T02:46:03.983Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: بطولة أمريكا الشمالية، المواجهة الثانية: نزال Christmas Chaos للفرق المختلطة، المواجهة الثالثة: بطولة NXT — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-23T02:37:46.111Z",
-  "tries": 1,
-  "lastTry": "2026-12-23T02:37:46.111Z",
-  "checks": "a9b5bee4be"
+  "at": "2026-12-23T02:49:58.604Z"
  },
  "https://www.ringsidenews.com/undertaker-reacts-aaa-wrestler-centellas-death-following-tragic-car-accident": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2413,10 +2418,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-17T17:53:51.703Z"
- },
- "https://www.ringsidenews.com/roman-reigns-launches-new-supplement-company-his-personal-bodybuilding-coach": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T17:47:41.296Z"
  }
 }
