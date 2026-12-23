@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/paul-walter-hauser-reacts-clint-eastwoods-death-stories-richard-jewell": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T03:49:27.521Z"
+ },
  "https://www.fightful.com/wrestling/mckenzie-mitchell-shares-that-raf-dates-conflicted-with-tna-schedule-hoping-to-find-alignment-in-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2413,13 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T18:10:42.232Z"
- },
- "https://www.ringsidenews.com/wwe-considering-making-john-cena-classic-annual-event-walt-disney-world": {
-  "reason": "المراجعة رفضته: فعل مثنى («تمنحان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T18:09:34.376Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T18:09:34.376Z",
-  "checks": "f149566c3f"
  }
 }
