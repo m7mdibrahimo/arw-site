@@ -28644,16 +28644,16 @@
     "renderedAt": 1798039348762
   },
   {
-    "videoUrl": "/videos/reel-20261223195517-cmll-viernes-espectacular-18-1.mp4",
-    "filename": "reel-20261223195517-cmll-viernes-espectacular-18-1.mp4",
-    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 18.12.2026 مترجم",
-    "secondaryTitle": "CMLL Viernes Espectacular 18.12.2026",
-    "description": "عرض سي ام ال ال فيرنس اسبكتكيولار مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261223195517-cmll-viernes-espectacular-18-1",
+    "videoUrl": "/videos/reel-20261223200120-cmll-lunes-clasico-21-12-2026.mp4",
+    "filename": "reel-20261223200120-cmll-lunes-clasico-21-12-2026.mp4",
+    "title": "عرض سي ام ال ال لونيس كلاسيكو 21.12.2026 مترجم",
+    "secondaryTitle": "CMLL Lunes Clasico 21.12.2026",
+    "description": "عرض سي ام ال ال لونيس كلاسيكو مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261223200120-cmll-lunes-clasico-21-12-2026",
     "kind": "show",
-    "slug": "20261223195517-cmll-viernes-espectacular-18-1",
-    "image": "/content/images/b81wnque6sduo5yx.jpg",
-    "renderedAt": 1798048970436
+    "slug": "20261223200120-cmll-lunes-clasico-21-12-2026",
+    "image": "/content/images/5ib0prcb118iz31p.jpg",
+    "renderedAt": 1798049453040
   },
   {
     "videoUrl": "/videos/reel-20261025192311-aaa-heroes-inmortales-week-24-.mp4",
@@ -28665,6 +28665,42 @@
     "kind": "show",
     "slug": "20261025192311-aaa-heroes-inmortales-week-24-",
     "image": "/content/images/73t7dmxfarjg13yl.jpg",
-    "renderedAt": 1798049068111
+    "renderedAt": 1798049553411
+  },
+  {
+    "videoUrl": "/videos/reel-20261223195517-cmll-viernes-espectacular-18-1.mp4",
+    "filename": "reel-20261223195517-cmll-viernes-espectacular-18-1.mp4",
+    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 18.12.2026 مترجم",
+    "secondaryTitle": "CMLL Viernes Espectacular 18.12.2026",
+    "description": "عرض سي ام ال ال فيرنس اسبكتكيولار مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261223195517-cmll-viernes-espectacular-18-1",
+    "kind": "show",
+    "slug": "20261223195517-cmll-viernes-espectacular-18-1",
+    "image": "/content/images/b81wnque6sduo5yx.jpg",
+    "renderedAt": 1798049656240
+  },
+  {
+    "videoUrl": "/videos/reel-20261223195654-cmll-sabados-de-coliseo-19-12-.mp4",
+    "filename": "reel-20261223195654-cmll-sabados-de-coliseo-19-12-.mp4",
+    "title": "عرض سي ام ال ال سابادوس دي كوليسيو 19.12.2026 مترجم",
+    "secondaryTitle": "CMLL Sabados De Coliseo 19.12.2026",
+    "description": "عرض سي ام ال ال سابادوس دي كوليسيو مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261223195654-cmll-sabados-de-coliseo-19-12-",
+    "kind": "show",
+    "slug": "20261223195654-cmll-sabados-de-coliseo-19-12-",
+    "image": "/content/images/qeizra2elptba3t1.jpg",
+    "renderedAt": 1798049758926
+  },
+  {
+    "videoUrl": "/videos/reel-20261223195838-cmll-domingo-familiar-20-12-20.mp4",
+    "filename": "reel-20261223195838-cmll-domingo-familiar-20-12-20.mp4",
+    "title": "عرض سي ام ال ال دومينغو فاميليار 20.12.2026 مترجم",
+    "secondaryTitle": "CMLL Domingo Familiar 20.12.2026",
+    "description": "عرض سي ام ال ال دومينغو فاميليار مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261223195838-cmll-domingo-familiar-20-12-20",
+    "kind": "show",
+    "slug": "20261223195838-cmll-domingo-familiar-20-12-20",
+    "image": "/content/images/gqjsh5lfof17zyta.jpg",
+    "renderedAt": 1798049861303
   }
 ]
