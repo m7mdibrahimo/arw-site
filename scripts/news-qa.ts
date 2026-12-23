@@ -1039,6 +1039,16 @@ export function keepNearlyYears(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])منذ (\d{1,2}) (عاما|سنة|أعوام|سنوات)(?![ء-ي])/g, (m, n, unit) => (near.has(+n) && !plain.has(+n) ? `منذ قرابة ${n} ${unit}` : m));
 }
 
+/** «It seems like The Culling split up» written «شهدت الأحداث انفصال أعضاء فريق ذا كولينغ»: when every split in the source is a
+ *  «seems», the story says «بدا أن» (NXT 22 Dec, INCIDENTS #1829). */
+export function keepSeemsSplit(text: string, source: string): string {
+  const src = String(source || "");
+  const splits = src.match(/\b(?:split(?:s|ting)?(?: up)?|br(?:eak|oke)(?:s|ing)? up|disband(?:s|ed|ing)?)\b/gi) || [];
+  const seems = src.match(/\b(?:seem(?:s|ed|ingly)|appear(?:s|ed)|apparently)\b[^.\n]{0,60}?\b(?:split(?:s|ting)?(?: up)?|br(?:eak|oke)(?:s|ing)? up|disband(?:s|ed|ing)?)\b/gi) || [];
+  if (!seems.length || seems.length < splits.length) return text;
+  return String(text || "").replace(/(?<![ء-ي])(و|كما )?شهدت? (?:الأحداث|العرض|الكواليس) انفصال (?:أعضاء )?(فريق [^.،\n]+?)(?= بعد |[.،\n]|$)/g, (_m, lead, team) => `${lead ? "و" : ""}بدا أن ${team} انفصل`);
+}
+
 /** «A chop kicked off the match» written «بضربة قاضية» (Waller vs. Rook, INCIDENTS #1826): a chop is a strike on the chest, a
  *  lariat keeps its name (Bayley vs. Vaquer), and
  *  no blow is a knockout when the source never speaks of one. */
