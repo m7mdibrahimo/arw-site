@@ -886,6 +886,14 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
     const opened = nameInOpening(body, `في مقابلة مع ${[...hosts][0]}`);
     if (opened !== body) return opened;
   }
+  // «during an interview with "Notsam Wrestling," but…» and Wrestling Inc's closing «please credit "Notsam Wrestling"» (INCIDENTS #1837):
+  // the name is in quotes. A nickname («"Stone Cold" Steve Austin») is followed by the rest of the name, so it is never taken.
+  const quotedNames = new Map([...src.matchAll(/\binterview(?:ed)? (?:with|on|by|for) (?:the )?["“]([A-Z][^"“”]{2,50}?),?["”](?! [A-Z])/g), ...src.matchAll(/\bplease credit ["“]([A-Za-z\d][^"“”]{2,50}?),?["”](?! (?:and|or|&) ["“])/g)].map((m) => m[1].trim().replace(/[.]$/, "").replace(/^[a-z]/, (c) => c.toUpperCase())).map((n) => [n.toLowerCase().replace(/^the /, ""), n] as const));
+  const outlet = [...quotedNames.values()][0] || "";
+  if (quotedNames.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp|\b(?:WWE|AEW|TNA|NXT|ROH|Raw|Smack[Dd]own|Dynamite|Collision)\b/i.test(outlet) && !body.toLowerCase().includes(outlet.replace(/^The /, "").toLowerCase()) && !/(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body)) {
+    const named = body.replace(/(?<![ء-ي])(و?)(?:في|خلال) (?:مقابلة (?:صحفية|إذاعية)(?: (?:جديدة|حديثة|أخيرة))?|تصريحات (?:صحفية|إذاعية))(?= ?[،.:]| عن(?![ء-ي])| [أإ]ن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في مقابلة مع ${outlet}`);
+    return named !== body ? named : nameInOpening(body, `في مقابلة مع ${outlet}`);
+  }
   // «في أحد برامج البودكاست» for "Speaking on the Two Man Power Trip of Wrestling podcast," (INCIDENTS #1821)
   const casts = new Set([...src.matchAll(/\b(?:[Ss]peaking|spoke|[Aa]ppear(?:ed|ance|ing)|guest|interview|talk(?:ed|ing)|episode)\b(?:(?![.!?]\s)[^"“”]){0,40}?\b(?:on|of|with)\s+(?:the |his |her |their )?["“]?((?:[A-Z][\w'’&]*)(?:\s+(?:(?:of|the|and|with|to|in)\s+)?[A-Z][\w'’&]*){0,7})["”]?,?\s+[Pp]odcast\b/g)].map((m) => m[1]));
   if (casts.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp/i.test([...casts][0]) && !body.includes([...casts][0])) {
