@@ -34,6 +34,19 @@
   "retry": false,
   "at": "2026-12-23T15:50:15.669Z"
  },
+ "https://www.ringsidenews.com/rock-reveals-huge-fight-his-dad-around-christmas-before-his-sudden-death": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T15:49:57.816Z"
+ },
+ "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
+  "reason": "المراجعة رفضته: فعل مثنى («سيقودانه») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T15:48:11.532Z",
+  "tries": 7,
+  "lastTry": "2026-12-23T15:48:11.532Z",
+  "checks": "64d20128be"
+ },
  "https://www.ringsidenews.com/rock-claims-his-father-took-credit-his-wrestling-success": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
   "retry": false,
@@ -72,14 +85,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T14:57:14.526Z"
- },
- "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
-  "reason": "المراجعة رفضته: فعل مثنى («سيساعدانه») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T14:55:40.093Z",
-  "tries": 6,
-  "lastTry": "2026-12-23T14:55:40.093Z",
-  "checks": "f9d111b873"
  },
  "https://www.ringsidenews.com/octagons-son-confirms-his-dad-not-fatal-car-crash-that-killed-aaa-wrestler-centella": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
@@ -2413,10 +2418,5 @@
   "tries": 2,
   "lastTry": "2026-12-18T02:19:36.358Z",
   "checks": "8be4efe532"
- },
- "https://www.fightful.com/wrestling/wwe-worlds-collide-doomsday-results-12-16-cody-rhodes-kevin-owens-compete": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T01:13:40.280Z"
  }
 }
