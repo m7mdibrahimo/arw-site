@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-23T01:20:59.768Z"
+ },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -26,11 +31,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T01:06:25.944Z"
- },
- "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-23T01:02:40.058Z"
  },
  "https://www.ringsidenews.com/blake-monroe-calls-out-wrestlers-who-use-blood-hardcore-matches-just-get-attention": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
