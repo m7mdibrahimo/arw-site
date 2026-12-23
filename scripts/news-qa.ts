@@ -890,10 +890,16 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)Speaking (?:(?:to|with) (?:(?:and )?[A-Z][\w'’.-]*,? ){1,8})?on ((?:[A-Z][\w'’&]* ){0,4}[A-Z][\w'’&]*),/g)) {
     if (!/^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|May|June|July|August|September|October|November|December|X|Twitter|Instagram|Facebook|TikTok|YouTube|Twitch)$/.test(m[1])) found.add(m[1]);
   }
+  // «أوضح خلال حديثه أن» for "During an episode of Marking Out with MVP and Dwayne Swayze, MVP was asked" (INCIDENTS #1832):
+  // an episode of a talk programme, never of a wrestling show; the hosts after «with» are not part of the name
+  if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)(?:During|On|In) (?:an?|the)(?: (?:recent|latest|new|newest|most recent))? episode of (?:the |his |her |their )?["“]?((?:[A-Z][\w'’&]*)(?: (?:(?:of|the|and|to|in) )?[A-Z][\w'’&]*){0,5})["”]?(?: with (?:(?:and )?[A-Z][\w'’.-]*,? ?){1,8})?,? ?(?=[A-Z][\w'’.-]* |he |she |the )/g)) {
+    if (!/\b(?:Raw|RAW|Smack[Dd]own|Dynamite|Collision|Rampage|Impact|iMPACT|Fusion|Main Event|Evolve|Unreal|Dark Side|Saturday Night|Monday Night|Friday Night|Nitro|Thunder|Netflix)\b/.test(m[1])) found.add(m[1]);
+  }
   if (found.size !== 1) return body;
   const name = [...found][0];
   if (/Fightful|Ringside|Wrestling Inc|WrestleTalk|WWE|AEW|TNA|NXT|ROH|Sapp/i.test(name) || /(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body) || body.includes(name.replace(/^The /, ""))) return body;
-  return body.replace(/(?<![ء-ي])(و?)في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
+  const named = body.replace(/(?<![ء-ي])(و?)في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
+  return named !== body ? named : body.replace(/(?<![ء-ي])(و?خلال حديث(?:ه|ها))(?= ?[،.]| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1 في برنامج ${name}`);
 }
 
 /** «جون سينا نجم WWE يؤكد أن…» for "WWE's John Cena Confirms…" (INCIDENTS #1776): the possessive is the site's way to open a
