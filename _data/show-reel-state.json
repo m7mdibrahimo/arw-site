@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1798050795594,
+    "lastAttempt": 1798051668502,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7589,7 +7589,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 18.12.2026 مترجم",
-    "lastAttempt": 1798050830222,
+    "lastAttempt": 1798051672250,
     "errors": {
       "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
@@ -7606,9 +7606,13 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض سي ام ال ال سابادوس دي كوليسيو 19.12.2026 مترجم",
-    "lastAttempt": 1798050026615,
-    "errors": {},
-    "processing": [],
+    "lastAttempt": 1798051673209,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -7633,6 +7637,71 @@
     "instagram_story": false,
     "title": "عرض سي ام ال ال لونيس كلاسيكو 21.12.2026 مترجم",
     "lastAttempt": 1798050115920,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223200614-mlw-fusion-19-12-2026": {
+    "publishedAt": 1798051696006,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ام ال دبليو فيوجن 19.12.2026 مترجم",
+    "lastAttempt": 1798051709083,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223200821-gcw-highest-in-the-room-5-2026": {
+    "publishedAt": 1798051739160,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض جي سي دبليو هايست ان ذا روم 5 19.12.2026 مترجم",
+    "lastAttempt": 1798051750858,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223201207-gcw-for-all-the-dogs-2026": {
+    "publishedAt": 1798051776516,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض جي سي دبليو فور اول ذا دوجز 20.12.2026 مترجم",
+    "lastAttempt": 1798051788491,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223201435-njpw-road-to-tokyo-dome-day-2-20-12-2026": {
+    "publishedAt": 1798051816375,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو رود تو طوكيو دوم (الليلة الثانية) 20.12.2026 مترجم",
+    "lastAttempt": 1798051829947,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223201805-njpw-road-to-tokyo-dome-day-3-21-12-2026": {
+    "publishedAt": 1798051852048,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان جيه بي دبليو رود تو طوكيو دوم (الليلة الثالثة) 21.12.2026 مترجم",
+    "lastAttempt": 1798051864190,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
