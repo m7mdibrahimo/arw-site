@@ -1,5 +1,15 @@
 [
   {
+    "id": 345401,
+    "link": "https://www.fightful.com/wrestling/diamond-dallas-page-rey-mysterio-does-everything-to-hold-back-the-hands-of-time/",
+    "date": "2026-12-23T12:58:40",
+    "date_gmt": "2026-12-23T17:58:40",
+    "title": {
+      "rendered": "Diamond Dallas Page: Rey Mysterio Does Everything To Hold Back The Hands Of Time"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21072842/maxresdefault-122.jpg"
+  },
+  {
     "id": 345392,
     "link": "https://www.fightful.com/wrestling/vampiro-is-50-50-on-modern-wrestling-i-think-the-industry-has-changed-too-quick/",
     "date": "2026-12-23T12:36:02",
@@ -288,15 +298,5 @@
       "rendered": "Centella Passes Away"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/22191531/HaLqYGla4AAYYDj.jpeg"
-  },
-  {
-    "id": 345304,
-    "link": "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more/",
-    "date": "2026-12-22T19:15:00",
-    "date_gmt": "2026-12-23T00:15:00",
-    "title": {
-      "rendered": "WWE NXT Results (12/22/2026): Kendal Grey vs. Thea Hail, Grayson Waller vs. Mason Rook, More"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/22172103/image-494.png"
   }
 ]
