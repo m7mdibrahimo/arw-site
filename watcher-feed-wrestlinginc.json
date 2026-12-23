@@ -1,5 +1,15 @@
 [
   {
+    "id": 3207980246,
+    "link": "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results/",
+    "date": "Wed, 23 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-23T22:00:00.000Z",
+    "title": {
+      "rendered": "AEW Dynamite Holiday Bash Results 12/23/26 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-holiday-bash-results-122326-w-live-updates/l-intro-1797997788.jpg"
+  },
+  {
     "id": 4496545185,
     "link": "https://www.wrestlinginc.com/2355803/tna-aj-francis-re-sign-international-champion/",
     "date": "Wed, 23 Dec 2026 20:05:56 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Dave Meltzer Speculates On Leon Slater's Future Ahead Of Reported TNA Exit"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-speculates-on-leon-slaters-future-ahead-of-reported-tna-exit/l-intro-1797979780.jpg"
-  },
-  {
-    "id": 3678624998,
-    "link": "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results/",
-    "date": "Tue, 22 Dec 2026 22:00:00 +0000",
-    "date_gmt": "2026-12-22T22:00:00.000Z",
-    "title": {
-      "rendered": "WWE NXT Results 12/22/26 W/ Live Updates: Vanity Project Use Loophole, Title Matches, More"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-122226-w-live-updates/l-intro-1797912005.jpg"
   }
 ]
