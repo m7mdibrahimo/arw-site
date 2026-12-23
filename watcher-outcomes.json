@@ -1,48 +1,56 @@
 {
+ "https://www.fightful.com/wrestling/the-rock-recounts-harvey-wippleman-refusing-to-accept-a-house-being-bought-for-him": {
+  "reason": "المراجعة رفضته: فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T19:55:25.555Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T19:55:25.555Z",
+  "checks": "ae4022facf"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:45:00.325Z"
+  "at": "2026-12-23T19:54:41.706Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:45:00.175Z"
+  "at": "2026-12-23T19:54:41.607Z"
  },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:44:59.542Z"
+  "at": "2026-12-23T19:54:41.181Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:44:59.170Z"
+  "at": "2026-12-23T19:54:40.927Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:44:58.935Z"
+  "at": "2026-12-23T19:54:40.768Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:44:58.746Z"
+  "at": "2026-12-23T19:54:40.644Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:44:58.553Z"
+  "at": "2026-12-23T19:54:40.513Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:44:58.354Z"
+  "at": "2026-12-23T19:54:40.374Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:44:58.200Z"
+  "at": "2026-12-23T19:54:40.266Z"
  },
  "https://www.ringsidenews.com/pimpinela-escarlata-confirmed-safe-false-reports-linking-her-fatal-aaa-wrestler-car-crash": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2407,13 +2415,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T12:23:04.568Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-spoilers-for-12-22-and-12-29-taped-on-12-16": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T12:21:38.926Z",
-  "tries": 5,
-  "lastTry": "2026-12-17T16:07:45.851Z",
-  "checks": "cb70406ab4"
  }
 }
