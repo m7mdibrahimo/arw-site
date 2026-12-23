@@ -1,5 +1,15 @@
 [
   {
+    "id": 345345,
+    "link": "https://www.fightful.com/wrestling/clint-eastwood-passes-away-at-96/",
+    "date": "2026-12-22T21:37:10",
+    "date_gmt": "2026-12-23T02:37:10",
+    "title": {
+      "rendered": "Clint Eastwood Passes Away At 96"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/22212522/Clint-Eastwood.jpg"
+  },
+  {
     "id": 345336,
     "link": "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error/",
     "date": "2026-12-22T21:25:14",
@@ -288,15 +298,5 @@
       "rendered": "Will Ospreay Apologizes For Missing Wrestle Kingdom 21"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/22104543/maxresdefault-128.jpg"
-  },
-  {
-    "id": 345226,
-    "link": "https://www.fightful.com/wrestling/blake-monroe-i-personally-think-i-would-do-really-good-in-the-elimination-chamber-given-my-history/",
-    "date": "2026-12-22T10:32:06",
-    "date_gmt": "2026-12-22T15:32:06",
-    "title": {
-      "rendered": "Blake Monroe: I Personally Think I Would Do Really Good In The Elimination Chamber, Given My History"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/17122452/Blake-Monroe-WWE.jpg"
   }
 ]
