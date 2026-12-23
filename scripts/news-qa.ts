@@ -1040,6 +1040,16 @@ export function chopIsNotKnockout(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])([وفبل]{0,2})ضربة قاضية(?![ء-ي])/g, `$1ضربة ${blow}`);
 }
 
+/** «2/3 Falls Match» written «نزال من ثلاث جولات» in the CMLL results (INCIDENTS #1827): it ends at the second fall for one
+ *  side, so it is «نزال بنظام 2 من 3 سقطات». Only when the source has such a match and no real three-round bout. */
+export function twoOfThreeFalls(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/(?<!\w)(?:2|two)\s*(?:\/|[-\s]out[-\s]of[-\s])\s*(?:3|three)[-\s]+falls?\b/i.test(src) || /\b(?:3|three)[-\s]+rounds?\b/i.test(src)) return text;
+  return String(text || "")
+    .replace(/(?<=(?<![ء-ي])نزال(?: فرق| سداسي| ثلاثي)? )(?:بنظام )?(?:(?:ال)?أفضل )?من (?:ثلاث|3) (?:جولات|سقطات)(?![ء-ي])/g, "بنظام 2 من 3 سقطات")
+    .replace(/(?<!\d)2 من 3 جولات(?![ء-ي])/g, "2 من 3 سقطات");
+}
+
 /** «The Rock Reacts to Clint Eastwood's Death» with a source that says he is mourning: «ينعى …», not «يعلق على وفاة …», which
  *  hides what he said (INCIDENTS #1826). Only when the source calls it mourning or a tribute. */
 export function mournsNotComments(title: string, source: string): string {
