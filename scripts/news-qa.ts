@@ -4690,6 +4690,8 @@ export function keepHeadlineDoubt(title: string, rawTitle: string): string {
     noWawRe();
     const m = out.match(/^(.+?) [يت][ء-ي]{2,}(?= )/);
     if (m && (/^(?:WWE|AEW|TNA|ROH|NJPW|UFC|NXT)$/.test(m[1]) || ALL_AR_NAMES.includes(m[1]))) out = `يبدو أن ${out}`;
+    // «إلغاء قصة عداوة بيكي لينش …» for «WWE Appears to Have Scrapped …»: no verb to hang «يبدو أن» on (INCIDENTS #1822).
+    else if (/^(?:إلغاء|إنهاء|التخلي|تخلي|توقف|استبعاد|تأجيل)(?= )/.test(out)) out = `تقارير: ${out}`;
   }
   return out;
 }
