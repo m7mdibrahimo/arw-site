@@ -1,8 +1,5 @@
 {
   "processedIds": [
-    3926316983,
-    4223163229,
-    2287522079,
     4514812449,
     3252686134,
     3334495371,
@@ -999,8 +996,19 @@
     3300812454,
     970611441,
     1195244149,
-    3678624998
+    3678624998,
+    3312656337,
+    4910551309,
+    4283129915
   ],
-  "lastChecked": "2026-12-23T02:27:23.884Z",
-  "waiting": []
+  "lastChecked": "2026-12-23T03:03:18.965Z",
+  "waiting": [
+    {
+      "title": "Grayson Waller Retains WWE NXT Title Over Mason Rook Once Again",
+      "link": "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again/",
+      "guid": "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again/",
+      "pubDate": "Wed, 23 Dec 2026 01:54:32 +0000",
+      "thumbnail": "https://www.wrestlinginc.com/img/gallery/grayson-waller-retains-wwe-nxt-title-over-mason-rook-once-again/l-intro-1797990754.jpg"
+    }
+  ]
 }

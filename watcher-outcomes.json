@@ -40,6 +40,14 @@
   "lastTry": "2026-12-23T02:50:24.072Z",
   "checks": "a9b5bee4be"
  },
+ "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-23T02:50:15.329Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T02:50:15.329Z",
+  "checks": "a9b5bee4be"
+ },
  "https://www.ringsidenews.com/undertaker-reacts-aaa-wrestler-centellas-death-following-tragic-car-accident": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2413,10 +2421,5 @@
   "tries": 1,
   "lastTry": "2026-12-17T18:01:17.109Z",
   "checks": "f149566c3f"
- },
- "https://www.fightful.com/wrestling/seth-rollins-and-royce-keys-to-face-off-in-steel-cage-match-on-12-26-madison-square-garden-wwe-live-event": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T17:53:51.703Z"
  }
 }
