@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2355008/wwe-raw-perth-ratings-viewership-report-december-14-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-14)",
+  "retry": false,
+  "at": "2026-12-23T14:36:16.750Z"
+ },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2407,10 +2412,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T22:09:18.563Z"
- },
- "https://www.fightful.com/wrestling/wwe-superstars-dress-as-marvel-characters-for-worlds-collide-doomsday": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-17T22:06:17.930Z"
  }
 }
