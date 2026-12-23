@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/matt-cardona-gives-sneak-peek-potential-reality-show-filming-chelsea-greens-urine-sample": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، نفس المعلومة مكتوبة مرتين في جملتين مختلفتين — احذف الجملة المكررة",
+  "retry": true,
+  "at": "2026-12-23T17:43:24.159Z",
+  "tries": 3,
+  "lastTry": "2026-12-23T17:43:24.159Z",
+  "checks": "620d8e1b7d"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -33,14 +41,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-23T17:41:51.519Z"
- },
- "https://www.ringsidenews.com/matt-cardona-gives-sneak-peek-potential-reality-show-filming-chelsea-greens-urine-sample": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، نفس المعلومة مكتوبة مرتين في جملتين مختلفتين — احذف الجملة المكررة",
-  "retry": true,
-  "at": "2026-12-23T17:41:04.990Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T17:41:04.990Z",
-  "checks": "620d8e1b7d"
  },
  "https://www.fightful.com/wrestling/vampiro-is-50-50-on-modern-wrestling-i-think-the-industry-has-changed-too-quick": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
