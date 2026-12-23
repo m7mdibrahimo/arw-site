@@ -1,28 +1,33 @@
 {
+ "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T13:05:18.123Z"
+ },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:01:11.046Z"
+  "at": "2026-12-23T13:05:17.932Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:01:10.901Z"
+  "at": "2026-12-23T13:05:17.786Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:01:10.750Z"
+  "at": "2026-12-23T13:05:17.631Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:01:10.593Z"
+  "at": "2026-12-23T13:05:17.468Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T13:01:10.472Z"
+  "at": "2026-12-23T13:05:17.344Z"
  },
  "https://www.fightful.com/wrestling/gleat-announces-they-will-suspend-activities-at-the-end-of-february-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2409,14 +2414,6 @@
   "at": "2026-12-17T19:44:26.927Z",
   "tries": 1,
   "lastTry": "2026-12-17T19:44:26.927Z",
-  "checks": "b092cd0d3e"
- },
- "https://www.fightful.com/wrestling/alex-shelley-explains-why-every-young-bucks-vs-motor-city-machine-guns-match-is-special": {
-  "reason": "المراجعة رفضته: فعل مثنى («سينافسان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T19:27:43.879Z",
-  "tries": 5,
-  "lastTry": "2026-12-17T19:27:43.879Z",
   "checks": "b092cd0d3e"
  }
 }
