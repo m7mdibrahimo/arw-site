@@ -1,5 +1,15 @@
 [
   {
+    "id": 345334,
+    "link": "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest/",
+    "date": "2026-12-22T21:19:32",
+    "date_gmt": "2026-12-23T02:19:32",
+    "title": {
+      "rendered": "Leon Slater And Xia Brookside Garnering WWE Interest"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21131622/maxresdefault-124.jpg"
+  },
+  {
     "id": 345326,
     "link": "https://www.fightful.com/wrestling/mlw-fusion-results-12-17/",
     "date": "2026-12-22T20:00:04",
@@ -288,15 +298,5 @@
       "rendered": "Shayna Baszler Recalls Ronda Rousey Approaching WWE Creative About Time For Women Being Short"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/05/27222039/ronda_rousey_shayna_baszler_wwe.jpg"
-  },
-  {
-    "id": 345231,
-    "link": "https://www.fightful.com/wrestling/crowbar-undergoes-successful-hip-surgery/",
-    "date": "2026-12-22T09:29:41",
-    "date_gmt": "2026-12-22T14:29:41",
-    "title": {
-      "rendered": "Crowbar Undergoes Successful Hip Surgery"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2022/12/27230811/crowbar_aew_1.jpg"
   }
 ]
