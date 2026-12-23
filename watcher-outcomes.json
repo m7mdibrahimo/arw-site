@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T15:37:07.026Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T15:37:07.026Z",
+  "checks": "64d20128be"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,10 +2418,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T00:20:11.969Z"
- },
- "https://www.ringsidenews.com/matt-riddle-blocks-rko-attempt-edris-enofe-during-misfits-boxing-weigh": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T00:05:57.684Z"
  }
 }

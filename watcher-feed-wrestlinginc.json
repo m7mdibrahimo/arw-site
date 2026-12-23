@@ -1,5 +1,15 @@
 [
   {
+    "id": 2759012912,
+    "link": "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026/",
+    "date": "Wed, 23 Dec 2026 15:30:00 +0000",
+    "date_gmt": "2026-12-23T15:30:00.000Z",
+    "title": {
+      "rendered": "AEW Dynamite & Collision Viewership & Ratings Report, 12/16/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-viewership-ratings-report-12162026/l-intro-1798010410.jpg"
+  },
+  {
     "id": 3255381060,
     "link": "https://www.wrestlinginc.com/2355002/wwe-tna-dave-meltzer-matt-jeff-hardy-speculates-opting-return/",
     "date": "Wed, 23 Dec 2026 15:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE SmackDown Christmas Spoilers From 12/21 Washington DC Taping Reportedly Revealed"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-christmas-spoilers-from-1221-washington-dc-taping-reportedly-revealed/l-intro-1797932889.jpg"
-  },
-  {
-    "id": 4258943760,
-    "link": "https://www.wrestlinginc.com/2354096/wwe-bayley-report-not-yet-signed-new-contract/",
-    "date": "Tue, 22 Dec 2026 16:08:45 +0000",
-    "date_gmt": "2026-12-22T16:08:45.000Z",
-    "title": {
-      "rendered": "Report: Bayley Has Not Yet Signed New WWE Contract"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/report-bayley-has-not-yet-signed-new-wwe-contract/l-intro-1797955329.jpg"
   }
 ]
