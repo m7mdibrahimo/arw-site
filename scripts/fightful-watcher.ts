@@ -4441,6 +4441,21 @@ export function clearlyDifferentStories(a: string, b: string): boolean {
   return false;
 }
 
+/**
+ * A full results report is a copy of another results report only, never of the show's watch guide or of one match's story.
+ * «WWE NXT Results (12/22/2026)» was dropped for good as a copy of that night's «Preview, Start Time», whose address
+ * («?p=345159») carries no words to compare, and Wrestling Inc's as a copy of one title match (INCIDENTS #1829).
+ * `matched` is the front matter of the story Gemini named. Standings and archive pages are not one show's report.
+ */
+export function resultsReportNotACopy(rawTitle: string, matched: Record<string, any>): boolean {
+  const title = namedAsResults(rawTitle);
+  if (!isShowResultsArticle(title) || /\b(?:standings|archive|bracket|updates?)\b/i.test(title)) return false;
+  if (matched.source_title || /^(?:نتائج|تسريبات|تغطية حية)/.test(String(matched.title || "").trim())) return false;
+  const headline = namedAsResults(String(matched.source_headline || ""));
+  if (headline) return storyKind(headline) !== "results" && !isShowResultsArticle(headline);
+  return !!matched.title;
+}
+
 /** "AEW All Out Results 9/26 - Several Titles…" / "AEW All Out 2026 Results (9/26)" → { name: "aew all out", md: "9/26" } */
 export function showResultsKey(title: string): { name: string; md: string } {
   const t = String(title || "").toLowerCase().replace(/&#8217;|’/g, "'");
@@ -5260,12 +5275,13 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
       const verdict = parseDuplicateAnswer(answer, candidates);
       // Gemini judges "same event" too eagerly: a start-time preview, a predictions
       // piece and a results report of one show are three different stories.
-      let matchedSource = "";
-      try { matchedSource = String(matter(fs.readFileSync(path.join(NEWS_DIR, verdict ? verdict.file : ""), "utf-8")).data.source_url || ""); } catch {}
-      const matchedSlug = matchedSource.replace(/[?#].*$/, "").replace(/\/+$/, "").split("/").pop() || "";
+      let matched: Record<string, any> = {};
+      try { matched = matter(fs.readFileSync(path.join(NEWS_DIR, verdict ? verdict.file : ""), "utf-8")).data; } catch {}
+      // The source's own headline says what the story is; the address may be a bare «?p=345159» (INCIDENTS #1829)
+      const matchedSlug = String(matched.source_title || matched.source_headline || "") || String(matched.source_url || "").replace(/[?#].*$/, "").replace(/\/+$/, "").split("/").pop() || "";
       const matchedNews = verdict ? recentNews.find(n => n.file === verdict.file) : undefined;
       const subject = matchedNews ? newSubject(draft, matchedNews) || newMedicalOutcome(draft, matchedNews) : null;
-      if (verdict && matchedSlug && clearlyDifferentStories(rawTitle, matchedSlug)) {
+      if (verdict && ((matchedSlug && clearlyDifferentStories(rawTitle, matchedSlug)) || resultsReportNotACopy(rawTitle, matched))) {
         console.log(`[Watcher] ↪️ Gemini called #${postId} a duplicate of ${verdict.file}, but they are different kinds of story / different people — publishing.`);
       } else if (verdict && subject) {
         console.log(`[Watcher] ↪️ Gemini called #${postId} a duplicate of ${verdict.file}, but that story never mentions «${subject}» — publishing.`);
