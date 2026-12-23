@@ -947,6 +947,13 @@ export function rallyIsNotTheShow(text: string, source: string): string {
   return text.replace(/(?<![ء-ي])([وبل]?)(?:ال)?فعالية(?: الجماهيرية)? (?:ل)?عرض ((?:[A-Z][\w'’]*)(?: [A-Z\d][\w'’]*){0,4}) (?:الذي أقيم|التي أقيمت)(?![ء-ي])/g, (_m, w, show) => `${w === "ل" ? "لل" : `${w}ال`}فعالية الترويجية لعرض ${show} التي أقيمت`);
 }
 
+/** «لو كان فينس جالسا في غرفة التحكم» for "if Vince was still sitting at Gorilla" (INCIDENTS #1839): Gorilla is the spot right behind
+ *  the curtain. A source that also mentions a control room or production truck is left alone. */
+export function gorillaNotControlRoom(text: string, source: string): string {
+  if (!/\bgorilla\b(?! monsoon)/i.test(source || "") || /\bcontrol room\b|\bproduction truck\b/i.test(source || "")) return text;
+  return (text || "").replace(/(?<![ء-ي])في غرفة التحكم(?![ء-ي])/g, "خلف الستار في منطقة Gorilla");
+}
+
 /** «خرج من العرض محتفظا ببطولة AEW العالمية» for "MJF walked out of Worlds End with the AEW World Championship" (INCIDENTS #1838): the title
  *  was vacant and he won it. When the source never says he kept or defended a title, the story says only that he left with it. */
 export function leftWithNotRetained(text: string, source: string): string {
