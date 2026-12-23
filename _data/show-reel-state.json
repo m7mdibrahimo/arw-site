@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1798049026576,
+    "lastAttempt": 1798049931490,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7577,6 +7577,64 @@
     "instagram_story": true,
     "title": "عرض ان اكس تي 22.12.2026 مترجم",
     "lastAttempt": 1798002569470,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223195517-cmll-viernes-espectacular-18-12-2026": {
+    "publishedAt": 1798049962414,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال فيرنس اسبكتكيولار 18.12.2026 مترجم",
+    "lastAttempt": 1798049979449,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223195654-cmll-sabados-de-coliseo-19-12-2026": {
+    "publishedAt": 1798050010231,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال سابادوس دي كوليسيو 19.12.2026 مترجم",
+    "lastAttempt": 1798050026615,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223195838-cmll-domingo-familiar-20-12-2026": {
+    "publishedAt": 1798050054660,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال دومينغو فاميليار 20.12.2026 مترجم",
+    "lastAttempt": 1798050069675,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261223200120-cmll-lunes-clasico-21-12-2026": {
+    "publishedAt": 1798050100302,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال لونيس كلاسيكو 21.12.2026 مترجم",
+    "lastAttempt": 1798050115920,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
