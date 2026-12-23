@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2334473/young-bucks-defend-aew-world-tag-titles-mcmg-worlds-end/": {
-    "matchedFile": "20261203075045-مواجهة-ذا-يانغ-باكس-ضد-موتور-سيتي-ماشين-جانز-رسمية-في-عرض-aew-worlds-end.md",
-    "reason": "الخبر الجديد يعيد الإعلان عن نفس النزال على لقب AEW للفرق بين ذا يانغ باكس وموتور سيتي ماشين جانز في عرض AEW Worlds End المذكور في الخبر المنشور، والتفاصيل المضافة عن عرض Collision ونتائج النزال الجماعي لا تعتبر تطوراً رئيسياً جديداً يمنع كونه تكراراً لنفس الإعلان الأساسي.",
-    "at": "2026-12-03T10:21:21.578Z"
-  },
   "https://www.fightful.com/wrestling/continental-classic-bout-set-for-aew-dynamite-winter-is-coming/": {
     "matchedFile": "20261203070823-إضافة-نزالات-ضمن-بطولة-continental-classic-والمزيد-إلى-عرض-aew-collision-القادم.md",
     "reason": "الخبر الجديد يعلن عن بطاقة نزالات عرض AEW Dynamite Winter Is Coming وتحديداً نزالات بطولة Continental Classic مثل نزال كيفن نايت وأورانج كاسيدي، وهو نفس الإعلان المتعلق بنزالات البطولة لعرض AEW القادم والذي تم تغطيته مسبقاً في الأخبار المنشورة.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261223050927-نقل-حفل-wwe-hall-of-fame-إلى-أيام-عرض-summerslam-يواجه-معارضة-داخل-wwe.md",
     "reason": "الخبر الجديد يعيد سرد نفس المعلومات الواردة في الخبر المنشور حول نقاشات WWE بشأن نقل حفل Hall of Fame إلى عطلة SummerSlam والتحديات اللوجستية المرتبطة بذلك، ولا يقدم تطوراً جديداً أو قراراً مختلفاً.",
     "at": "2026-12-23T02:46:07.443Z"
+  },
+  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more/": {
+    "matchedFile": "20261222160000-دليل-مشاهدة-وموعد-وتفاصيل-عرض-wwe-nxt-الليلة.md",
+    "reason": "الخبر الجديد يمثل نتائج عرض WWE NXT (23 ديسمبر 2026)، بينما الخبر رقم [0] هو دليل مشاهدة ونفس تفاصيل ونتائج ونزالات هذا العرض التي أعلنت مسبقاً، وتعتبر تغطية لنفس الحدث.",
+    "at": "2026-12-23T03:13:32.478Z"
   }
 }
