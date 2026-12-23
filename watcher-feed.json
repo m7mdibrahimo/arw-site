@@ -1,5 +1,15 @@
 [
   {
+    "id": 345417,
+    "link": "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew/",
+    "date": "2026-12-23T14:40:33",
+    "date_gmt": "2026-12-23T19:40:33",
+    "title": {
+      "rendered": "Details On Bayley-WWE-AEW"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14203415/011_RAW_12142026GD_88338.jpg"
+  },
+  {
     "id": 345413,
     "link": "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu/",
     "date": "2026-12-23T14:22:54",
@@ -288,15 +298,5 @@
       "rendered": "Blake Monroe Expected To Become Creative Priority"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/03205238/Screenshot-2026-10-03-at-8.47.15-PM.png"
-  },
-  {
-    "id": 345334,
-    "link": "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest/",
-    "date": "2026-12-22T21:19:32",
-    "date_gmt": "2026-12-23T02:19:32",
-    "title": {
-      "rendered": "Leon Slater And Xia Brookside Garnering WWE Interest"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21131622/maxresdefault-124.jpg"
   }
 ]
