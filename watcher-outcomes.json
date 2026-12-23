@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T17:16:58.697Z",
+  "tries": 2,
+  "lastTry": "2026-12-23T16:55:23.171Z",
+  "checks": "57c3443594"
+ },
  "https://www.fightful.com/wrestling/orange-cassidy-says-he-has-been-going-through-a-little-bit-of-an-identity-crisis-lately": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
@@ -69,14 +77,6 @@
   "at": "2026-12-23T16:59:01.666Z",
   "tries": 6,
   "lastTry": "2026-12-23T16:59:01.666Z",
-  "checks": "57c3443594"
- },
- "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-23T16:55:23.171Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T16:55:23.171Z",
   "checks": "57c3443594"
  },
  "https://www.wrestlinginc.com/2355053/wwe-nxt-viewership-ratings-december-15-2026": {
