@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/woman-roasted-mjf-goes-private-post-wishing-death-zilla-fatu-resurfaces": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T17:06:13.287Z"
+ },
  "https://www.fightful.com/wrestling/sombra-del-dragon-passes-away": {
   "reason": "المراجعة رفضته: العنوان مش جملة عربية (أقل من 3 كلمات عربية)",
   "retry": false,
@@ -2413,10 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T03:15:38.126Z"
- },
- "https://www.wrestlinginc.com/2350131/tna-impact-ryan-nic-nemeth-tjp-trey-miguel-tag-title-hang-onto-beating": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T03:14:11.180Z"
  }
 }
