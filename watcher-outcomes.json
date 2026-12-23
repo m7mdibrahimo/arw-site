@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mjf-roasts-womans-profile-picture-she-claims-he-looks-40": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T01:16:28.036Z"
+ },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2413,13 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T15:46:31.075Z"
- },
- "https://www.ringsidenews.com/wwe-nxt-spoiler-results-december-29-2026": {
-  "reason": "المراجعة رفضته: في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
-  "retry": true,
-  "at": "2026-12-17T15:40:30.464Z",
-  "tries": 6,
-  "lastTry": "2026-12-17T15:40:30.464Z",
-  "checks": "cb70406ab4"
  }
 }
