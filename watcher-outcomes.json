@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/chelsea-green-claims-some-people-wwe-werent-happy-about-her-womens-title-win": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T19:16:09.857Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2413,10 +2418,5 @@
   "tries": 10,
   "lastTry": "2026-12-18T10:05:16.311Z",
   "checks": "ab34811ce7"
- },
- "https://www.wrestlinginc.com/2350149/tna-impact-december-17-2026-hated-loved-opinion-review": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T05:00:18.423Z"
  }
 }
