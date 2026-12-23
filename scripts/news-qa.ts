@@ -1018,6 +1018,44 @@ export function fixInventedMoreThan(text: string, source: string): string {
   });
 }
 
+const YEAR_COUNTS: Record<string, number> = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, twenty: 20 };
+/** «First match in nearly 13 years» written «منذ 13 عاما» (Cody Rhodes in NXT, INCIDENTS #1826): «nearly» is kept when every
+ *  mention of that count of years in the source carries it. */
+export function keepNearlyYears(text: string, source: string): string {
+  const src = String(source || "");
+  const near = new Set<number>(), plain = new Set<number>();
+  for (const m of src.matchAll(/\b(?:(nearly|almost)\s+)?(\d{1,2}|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|twenty)[\s-]+years?\b/gi)) {
+    (m[1] ? near : plain).add(YEAR_COUNTS[m[2].toLowerCase()] ?? Number(m[2]));
+  }
+  return String(text || "").replace(/(?<![ء-ي])منذ (\d{1,2}) (عاما|سنة|أعوام|سنوات)(?![ء-ي])/g, (m, n, unit) => (near.has(+n) && !plain.has(+n) ? `منذ قرابة ${n} ${unit}` : m));
+}
+
+/** «A chop kicked off the match» written «بضربة قاضية» (Waller vs. Rook, INCIDENTS #1826): a chop is a strike on the chest, a
+ *  lariat keeps its name (Bayley vs. Vaquer), and
+ *  no blow is a knockout when the source never speaks of one. */
+export function chopIsNotKnockout(text: string, source: string): string {
+  const src = String(source || "");
+  const blow = /\bchop(?:s|ped)?\b/i.test(src) ? "على الصدر" : /\blariat\b/i.test(src) ? "لاريات" : "";
+  if (!blow || /\bknock(?:s|ed|ing)?[\s-]?out\b|\bK\.?O\b|\bTKO\b|\bfinish(?:er|ing)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفبل]{0,2})ضربة قاضية(?![ء-ي])/g, `$1ضربة ${blow}`);
+}
+
+/** «The Rock Reacts to Clint Eastwood's Death» with a source that says he is mourning: «ينعى …», not «يعلق على وفاة …», which
+ *  hides what he said (INCIDENTS #1826). Only when the source calls it mourning or a tribute. */
+export function mournsNotComments(title: string, source: string): string {
+  if (!/\bmourn(?:s|ed|ing)?\b|\bpa(?:ys|id|ying) tribute\b/i.test(String(source || ""))) return title;
+  return String(title || "").replace(/(?<![ء-ي])([يت])علق على وفاة(?= [ء-يA-Za-z])/, "$1نعى");
+}
+
+/** «سبق لكودي رودز وزيلا فاتو أن يواجهن في الحدث الرئيسي» (INCIDENTS #1826): two named wrestlers who met each other is «سبق أن واجه
+ *  أ ب», and two men never take the women's plural. */
+export function fixMetEachOther(text: string, source: string): string {
+  const women = /\b(?:she|her|women'?s)\b/i.test(String(source || "")) && !/\b(?:he|him|his)\b/i.test(String(source || ""));
+  noWawRe();
+  return String(text || "").replace(/(?<![ء-ي])سبق ل((?:[ء-ي]+ ){1,4}?)و((?:[ء-ي]+ ){1,4}?)أن ي(?:ت)?واجه(?:ن|وا|ان|ا)(?= (?:في|خلال|على|يوم|من))/g, (m, a, b) =>
+    ALL_AR_NAMES.includes(a.trim()) && ALL_AR_NAMES.includes(b.trim()) ? `سبق أن ${women ? "واجهت" : "واجه"} ${a}${b.trim()}` : m);
+}
+
 /** «Hardcore Match» is «نزال هاردكور», not «نزال دموي»: a bloody match is another thing (GCW results, INCIDENTS #1818). */
 export function hardcoreIsNotBloody(text: string, source: string): string {
   if (!/\bhardcore\b/i.test(String(source || "")) || /\b(?:death\s?match(?:es)?|blood\w*|bled|bleeding)\b/i.test(String(source || ""))) return text;
@@ -1772,7 +1810,7 @@ const TRANSLITERATED_SHOWS = /(?:سماك\s*داون|(?:داينامايت|دي�
 export function isJunkTag(tag: string): boolean {
   const t = (tag || "").trim();
   // A one-word generic tag (a medium, «independent») names no one and no show (INCIDENTS #169)
-  return !t || /^تاريخ(?:\s|$)/.test(t) || /^\d+$/.test(t) || /^(?:تلفزيون|التلفزيون|اندبندنت|إندبندنت|مستقل|المستقلة|رياضة|مصارعة|المصارعة)$/.test(t)
+  return !t || /^تاريخ(?:\s|$)/.test(t) || /^\d+$/.test(t) || /^(?:تلفزيون|التلفزيون|اندبندنت|إندبندنت|مستقل|المستقلة|رياضة|مصارعة|المصارعة|الرجل|رجل|المرأة|البطل|البطلة)$/.test(t)
     // INDIE is the site's own section, not a promotion: «اتحاد INDIE» names nobody (INCIDENTS #194)
     || /^اتحاد\s+INDIE$/i.test(t)
     // «تيم عرض TNA iMPACT» (Destination X travel story, INCIDENTS #1286): «تيم/فريق» glued to «عرض» names no team and no show
