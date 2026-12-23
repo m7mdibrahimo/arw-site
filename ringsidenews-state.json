@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802277427,
-    802277425,
     802277444,
     802277456,
     802277468,
@@ -999,23 +997,11 @@
     802287272,
     802287227,
     802287286,
-    802287294
+    802287294,
+    802287254,
+    802287292
   ],
-  "lastChecked": "2026-12-23T18:35:07.597Z",
+  "lastChecked": "2026-12-23T18:41:20.162Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Matt Cardona Gives Sneak Peek at Potential Reality Show by Filming Chelsea Green’s Urine Sample",
-      "link": "https://www.ringsidenews.com/matt-cardona-gives-sneak-peek-potential-reality-show-filming-chelsea-greens-urine-sample/",
-      "guid": "https://www.ringsidenews.com/?p=2287254",
-      "pubDate": "Wed, 23 Dec 2026 17:24:29 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/matt-cardona-gives-sneak-peek-at-potential-reality-show-by-filming-chelsea-greens-urine-sample-09.jpg?x57378",
-      "categories": [
-        "WWE News",
-        "WWE Videos",
-        "Chelsea Green",
-        "Matt Cardona"
-      ]
-    }
-  ]
+  "waiting": []
 }
