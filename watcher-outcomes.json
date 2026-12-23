@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/mvp-admits-he-no-respect-tony-atlas-bitter-las-vegas-encounter": {
+  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)",
+  "retry": false,
+  "at": "2026-12-23T14:44:43.906Z",
+  "tries": 3,
+  "lastTry": "2026-12-23T14:44:43.906Z",
+  "checks": "f9d111b873"
+ },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -41,14 +49,6 @@
   "tries": 3,
   "lastTry": "2026-12-23T14:27:29.933Z",
   "checks": "f9d111b873"
- },
- "https://www.ringsidenews.com/mvp-admits-he-no-respect-tony-atlas-bitter-las-vegas-encounter": {
-  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يطيقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T14:12:12.173Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T14:12:12.173Z",
-  "checks": "e865414356"
  },
  "https://www.fightful.com/wrestling/orange-cassidy-i-feel-that-when-the-continental-classic-is-on-our-television-for-aew-thats-when-we-are-functioning-at-our-highest-level": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
