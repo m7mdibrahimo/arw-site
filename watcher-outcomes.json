@@ -1,43 +1,48 @@
 {
+ "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T19:45:00.325Z"
+ },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:41:05.336Z"
+  "at": "2026-12-23T19:45:00.175Z"
  },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:41:04.951Z"
+  "at": "2026-12-23T19:44:59.542Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:41:04.727Z"
+  "at": "2026-12-23T19:44:59.170Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:41:04.581Z"
+  "at": "2026-12-23T19:44:58.935Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:41:04.468Z"
+  "at": "2026-12-23T19:44:58.746Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:41:04.348Z"
+  "at": "2026-12-23T19:44:58.553Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:41:04.220Z"
+  "at": "2026-12-23T19:44:58.354Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T19:41:04.121Z"
+  "at": "2026-12-23T19:44:58.200Z"
  },
  "https://www.ringsidenews.com/pimpinela-escarlata-confirmed-safe-false-reports-linking-her-fatal-aaa-wrestler-car-crash": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2410,10 +2415,5 @@
   "tries": 5,
   "lastTry": "2026-12-17T16:07:45.851Z",
   "checks": "cb70406ab4"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-tlc-draws-over-400000-viewers": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T12:13:07.988Z"
  }
 }
