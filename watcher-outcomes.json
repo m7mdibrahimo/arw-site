@@ -1,38 +1,46 @@
 {
+ "https://www.fightful.com/wrestling/sareee-talks-sareee-ism-chapter-xiii-final-match-with-natsupoi-spark-rush-2027-goals": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T17:50:51.688Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T17:37:56.482Z",
+  "checks": "620d8e1b7d"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T17:46:46.697Z"
+  "at": "2026-12-23T17:49:38.728Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T17:46:46.467Z"
+  "at": "2026-12-23T17:49:38.438Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T17:46:46.321Z"
+  "at": "2026-12-23T17:49:38.250Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T17:46:46.207Z"
+  "at": "2026-12-23T17:49:38.105Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T17:46:46.086Z"
+  "at": "2026-12-23T17:49:37.951Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T17:46:45.954Z"
+  "at": "2026-12-23T17:49:37.795Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T17:46:45.860Z"
+  "at": "2026-12-23T17:49:37.673Z"
  },
  "https://www.ringsidenews.com/matt-cardona-gives-sneak-peek-potential-reality-show-filming-chelsea-greens-urine-sample": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، نفس المعلومة مكتوبة مرتين في جملتين مختلفتين — احذف الجملة المكررة",
@@ -46,14 +54,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T17:38:55.579Z"
- },
- "https://www.fightful.com/wrestling/sareee-talks-sareee-ism-chapter-xiii-final-match-with-natsupoi-spark-rush-2027-goals": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Chi Chi (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-23T17:37:56.482Z",
-  "tries": 1,
-  "lastTry": "2026-12-23T17:37:56.482Z",
-  "checks": "620d8e1b7d"
  },
  "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
