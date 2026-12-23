@@ -1,5 +1,15 @@
 [
   {
+    "id": 3255381060,
+    "link": "https://www.wrestlinginc.com/2355002/wwe-tna-dave-meltzer-matt-jeff-hardy-speculates-opting-return/",
+    "date": "Wed, 23 Dec 2026 15:00:00 +0000",
+    "date_gmt": "2026-12-23T15:00:00.000Z",
+    "title": {
+      "rendered": "Dave Meltzer Speculates On Matt & Jeff Hardy Opting For TNA Over WWE Return"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-speculates-on-matt-jeff-hardy-opting-for-tna-over-wwe-return/l-intro-1798015624.jpg"
+  },
+  {
     "id": 4155641475,
     "link": "https://www.wrestlinginc.com/2355008/wwe-raw-perth-ratings-viewership-report-december-14-2026/",
     "date": "Wed, 23 Dec 2026 14:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Report: Bayley Has Not Yet Signed New WWE Contract"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/report-bayley-has-not-yet-signed-new-wwe-contract/l-intro-1797955329.jpg"
-  },
-  {
-    "id": 3049585966,
-    "link": "https://www.wrestlinginc.com/2354094/aew-revolution-2027-first-day-ticket-sales/",
-    "date": "Tue, 22 Dec 2026 16:07:31 +0000",
-    "date_gmt": "2026-12-22T16:07:31.000Z",
-    "title": {
-      "rendered": "Report On First Day Of Ticket Sales For AEW Revolution 2027 At SoFi Stadium"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/report-on-first-day-of-ticket-sales-for-aew-revolution-2027-at-sofi-stadium/l-intro-1797957943.jpg"
   }
 ]
