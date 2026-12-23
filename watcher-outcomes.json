@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/sombra-del-dragon-dies-same-car-crash-that-claimed-centellas-life": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T12:39:30.980Z"
+ },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2413,13 +2418,5 @@
   "tries": 1,
   "lastTry": "2026-12-17T18:52:19.541Z",
   "checks": "b092cd0d3e"
- },
- "https://www.fightful.com/wrestling/wwe-looking-to-spotlight-aaas-la-parka-in-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T18:52:39.694Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T18:39:32.299Z",
-  "checks": "f149566c3f"
  }
 }
