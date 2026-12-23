@@ -1,4 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2355803/tna-aj-francis-re-sign-international-champion": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T20:23:52.594Z"
+ },
+ "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-23T20:22:51.656Z",
+  "tries": 10,
+  "lastTry": "2026-12-23T20:22:51.656Z",
+  "checks": "ae4022facf"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -50,14 +63,6 @@
   "at": "2026-12-23T20:06:28.819Z",
   "tries": 2,
   "lastTry": "2026-12-23T20:06:28.819Z",
-  "checks": "ae4022facf"
- },
- "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-23T20:03:34.825Z",
-  "tries": 9,
-  "lastTry": "2026-12-23T20:03:34.825Z",
   "checks": "ae4022facf"
  },
  "https://www.ringsidenews.com/pimpinela-escarlata-confirmed-safe-false-reports-linking-her-fatal-aaa-wrestler-car-crash": {
@@ -2410,10 +2415,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T12:31:44.265Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-winter-is-coming-12-12-scores-300000-viewers-against-wwe-nxt-tlc": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T12:23:04.568Z"
  }
 }
