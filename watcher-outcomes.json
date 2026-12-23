@@ -2,32 +2,40 @@
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T06:23:22.278Z"
+  "at": "2026-12-23T06:27:06.110Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T06:23:22.146Z"
+  "at": "2026-12-23T06:27:06.003Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T06:23:22.005Z"
+  "at": "2026-12-23T06:27:05.884Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-a-potential-chelsea-green-and-matt-cardona-reality-show": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-23T06:27:05.783Z",
+  "tries": 9,
+  "lastTry": "2026-12-23T06:27:05.783Z",
+  "checks": "a1388ed63f"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T06:23:21.782Z"
+  "at": "2026-12-23T06:26:43.416Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T06:23:21.670Z"
+  "at": "2026-12-23T06:26:43.321Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T06:23:21.456Z",
+  "at": "2026-12-23T06:26:43.146Z",
   "tries": 2,
   "lastTry": "2026-12-23T02:50:24.072Z",
   "checks": "a9b5bee4be"
@@ -35,7 +43,7 @@
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T06:23:20.285Z"
+  "at": "2026-12-23T06:26:42.188Z"
  },
  "https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-22-2026-sky-team-vs-hechicero-angel-de-oro-two-title-matches-more": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -51,14 +59,6 @@
   "at": "2026-12-23T04:46:03.668Z",
   "tries": 1,
   "lastTry": "2026-12-23T04:46:03.668Z",
-  "checks": "8abb564f74"
- },
- "https://www.fightful.com/wrestling/details-on-a-potential-chelsea-green-and-matt-cardona-reality-show": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
-  "retry": true,
-  "at": "2026-12-23T04:45:48.834Z",
-  "tries": 8,
-  "lastTry": "2026-12-23T04:45:48.834Z",
   "checks": "8abb564f74"
  },
  "https://www.ringsidenews.com/paul-walter-hauser-reacts-clint-eastwoods-death-stories-richard-jewell": {
