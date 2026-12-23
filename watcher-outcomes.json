@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/aj-francis-signs-new-deal-tna-wrestling-company-continues-locking-down-talent": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T18:35:07.595Z"
+ },
+ "https://www.ringsidenews.com/matt-cardona-gives-sneak-peek-potential-reality-show-filming-chelsea-greens-urine-sample": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T18:34:02.862Z",
+  "tries": 4,
+  "lastTry": "2026-12-23T18:34:02.862Z",
+  "checks": "cc8a93fea2"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -61,14 +74,6 @@
   "at": "2026-12-23T17:50:51.688Z",
   "tries": 1,
   "lastTry": "2026-12-23T17:37:56.482Z",
-  "checks": "620d8e1b7d"
- },
- "https://www.ringsidenews.com/matt-cardona-gives-sneak-peek-potential-reality-show-filming-chelsea-greens-urine-sample": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، نفس المعلومة مكتوبة مرتين في جملتين مختلفتين — احذف الجملة المكررة",
-  "retry": true,
-  "at": "2026-12-23T17:43:24.159Z",
-  "tries": 3,
-  "lastTry": "2026-12-23T17:43:24.159Z",
   "checks": "620d8e1b7d"
  },
  "https://www.fightful.com/wrestling/vampiro-is-50-50-on-modern-wrestling-i-think-the-industry-has-changed-too-quick": {
@@ -2416,10 +2421,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T04:44:36.094Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-vs-jeff-hardy-world-title-match-to-air-on-first-tna-impact-of-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T04:41:01.103Z"
  }
 }
