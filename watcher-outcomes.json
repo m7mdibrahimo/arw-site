@@ -1,4 +1,39 @@
 {
+ "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:14:42.852Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:14:42.622Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:14:42.472Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:14:42.358Z"
+ },
+ "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:14:42.237Z"
+ },
+ "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:14:42.112Z"
+ },
+ "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T16:14:42.013Z"
+ },
  "https://www.fightful.com/wrestling/nwa-powerrr-results-12-19": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
@@ -6,41 +41,6 @@
   "tries": 1,
   "lastTry": "2026-12-23T16:11:14.198Z",
   "checks": "64d20128be"
- },
- "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:10:28.147Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:10:27.848Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:10:27.656Z"
- },
- "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:10:27.504Z"
- },
- "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:10:27.347Z"
- },
- "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:10:27.186Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T16:10:27.057Z"
  },
  "https://www.wrestlinginc.com/2355002/wwe-tna-dave-meltzer-matt-jeff-hardy-speculates-opting-return": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يدركان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
