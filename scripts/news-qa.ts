@@ -519,6 +519,22 @@ export function namePWInsider(text: string, sourceText: string): string {
     .replace(/(?<![ء-ي])([وف]?)(كشفت|أفادت|أكدت|ذكرت|أوضحت)\s+تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?\s+(ب?أن|عن)(?=[ء-ي\s])/g, (_m, w, v, next) => `${w}${verbs[v]} موقع PWInsider ${next}`);
 }
 /**
+ * «According to WrestleVotes on Fightful Select, …» and «According to Super Luchas, …» written «تشير تقارير صحفية إلى»: three
+ * stories in one round hid who said it, namePWInsider knew one outlet only (INCIDENTS #1824). Only when it is the one credited.
+ */
+export function nameCreditedOutlet(text: string, sourceText: string): string {
+  const src = String(sourceText || "");
+  const outlets: [string, RegExp][] = [["WrestleVotes", /\bWrestleVotes\b/], ["Super Luchas", /\bS[uú]per ?Luchas\b/i]];
+  const credited = outlets.filter(([, re]) => new RegExp(`\\b(?:according\\s+to|per)\\s+(?:${re.source})`, "i").test(src));
+  if (!text || credited.length !== 1 || credited[0][1].test(text)) return text;
+  if (/PW\s?Insider|Body\s?Slam|Self\s+Made\s+Pro|Wrestling\s+Observer|Meltzer|Alvarez|\bother\s+(?:reports|outlets)\b/i.test(src)) return text;
+  const site = `موقع ${credited[0][0]}`;
+  const verbs: Record<string, string> = { "كشفت": "كشف", "أفادت": "أفاد", "أكدت": "أكد", "ذكرت": "ذكر", "أوضحت": "أوضح", "أشارت": "أشار", "تشير": "يشير" };
+  return text
+    .replace(/(?<![ء-ي])([وف]?)(?:بحسب|حسب|وفقا\s+ل)\s*تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?(?![ء-ي])/, `$1بحسب ${site}`)
+    .replace(/(?<![ء-ي])([وف]?)(كشفت|أفادت|أكدت|ذكرت|أوضحت|أشارت|تشير)\s+(?:تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?|التقارير)\s+(ب?أن|عن|إلى)(?=[ء-ي\s])/, (_m, w, v, next) => `${w}${verbs[v]} ${site} ${next}`);
+}
+/**
  * «Blake Monroe: I … Would Do Really Good …, Given My History» became «بليك مونرو: أعتقد أنني … نظرا لماضيها المتميز»: the
  * quote starts as «I» and ends as «her» (INCIDENTS #1815). When the source's quote gives «my …» as the reason, the reason
  * at the end of the Arabic quote is the speaker's own.
@@ -862,13 +878,13 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
     .map((m) => m[1].replace(/^the /, "The ")));
   // «في تصريحات صحفية» for "Speaking on Developmentally Speaking, London was asked": a name with no «Show/Podcast/Radio»,
   // taken only when the sentence opens with it and a comma closes it (INCIDENTS #1820)
-  if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)Speaking on ((?:[A-Z][\w'’&]* ){0,4}[A-Z][\w'’&]*),/g)) {
+  if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)Speaking (?:(?:to|with) (?:(?:and )?[A-Z][\w'’.-]*,? ){1,8})?on ((?:[A-Z][\w'’&]* ){0,4}[A-Z][\w'’&]*),/g)) {
     if (!/^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|May|June|July|August|September|October|November|December|X|Twitter|Instagram|Facebook|TikTok|YouTube|Twitch)$/.test(m[1])) found.add(m[1]);
   }
   if (found.size !== 1) return body;
   const name = [...found][0];
   if (/Fightful|Ringside|Wrestling Inc|WrestleTalk|WWE|AEW|TNA|NXT|ROH|Sapp/i.test(name) || /(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body) || body.includes(name.replace(/^The /, ""))) return body;
-  return body.replace(/(?<![ء-ي])في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `في برنامج ${name}`);
+  return body.replace(/(?<![ء-ي])(و?)في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
 }
 
 /** «جون سينا نجم WWE يؤكد أن…» for "WWE's John Cena Confirms…" (INCIDENTS #1776): the possessive is the site's way to open a
@@ -984,7 +1000,10 @@ export function lostNotStripped(text: string, source: string): string {
   const src = String(source || "");
   if (!/\b(?:drop(?:s|ped|ping)?|los(?:e|es|ing|t))\s+(?:the|his|her|their)\s+(?:[\w'’-]+\s+){0,5}?(?:title|championship|belt)s?\b/i.test(src)) return text;
   if (/\b(?:strip\w*|vacat\w*|relinquish\w*|forfeit\w*|surrender\w*)\b/i.test(src)) return text;
-  return String(text || "").replace(/(?<![ء-ي])([وبل]?)تجريد((?:\s+[ء-ي]+){1,3}?)\s+من\s+(اللقب|لقب|بطولة)(?![ء-ي])/g, "$1خسارة$2 $3");
+  return String(text || "").replace(/(?<![ء-ي])([وبل]?)تجريد((?:\s+[ء-ي]+){1,3}?)\s+من\s+(اللقب|لقب|بطولة)(?![ء-ي])/g, "$1خسارة$2 $3")
+    // «وتنازله عن بطولة TNA العالمية لصالح جيف هاردي» for «dropped the TNA World Championship to Jeff Hardy» (INCIDENTS #1824)
+    .replace(/(?<![ء-ي])([وبل]?)تنازل(ه|ها)\s+عن\s+((?:اللقب|لقب|بطولة)(?![ء-ي])[^.،؛\n]{0,50}?)\s+لصالح(?![ء-ي])/g, "$1خسارت$2 $3 أمام")
+    .replace(/(?<![ء-ي])([وف]?)تنازل(ت?)((?:\s+[ء-ي]+){0,3}?)\s+عن\s+((?:اللقب|لقب|بطولة)(?![ء-ي])[^.،؛\n]{0,50}?)\s+لصالح(?![ء-ي])/g, "$1خسر$2$3 $4 أمام");
 }
 
 /** «Hardcore Match» is «نزال هاردكور», not «نزال دموي»: a bloody match is another thing (GCW results, INCIDENTS #1818). */
@@ -1278,6 +1297,11 @@ export function titleVagueTopic(title: string): string | null {
   // starts at «تفاصيل», and never said why they were scrapped (INCIDENTS #1821). A colon or a second verb says it.
   const showsPlans = t.match(/^[^:]*?(?<![ء-ي])[يت]كشف(?:ون)?\s+(?:عن\s+)?(?:ال)?تفاصيل\s+(?:ال)?خطط(?![ء-ي])([^:]*)$/);
   if (showsPlans && !/(?<![ء-ي])(?:ب?أن|ب?أنه|ب?أنها|بسبب|لا|لن|لم|و[يت][ء-ي]{3,})(?![ء-ي])/.test(showsPlans[1])) return t;
+  // «شينا باسلر تكشف تواصل روندا روزي مع فريق إبداع WWE بسبب …» copied «Recalls … Approaching WWE Creative» and never said
+  // what she told them; «يحصل على مساعدة للدفاع عن بطولة …» copied «Gets Assist In Defending» and hid that he kept the title
+  // (INCIDENTS #1824). A colon or a second verb says it.
+  if (/^[^:]*(?<![ء-ي])[يت]كشف\s+(?:عن\s+)?تواصل\s[^:]*(?<![ء-ي])مع\s+(?:فريق\s+)?(?:ال)?(?:إبداع|كتابة|إدارة|مسؤولي)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:ب?أن|ب?أنه|ب?أنها|و[يت][ء-ي]{3,})(?![ء-ي])/.test(t)) return t;
+  if (/^[^:]*(?<![ء-ي])(?:[يت]حصل\s+على|[يت]تلقى)\s+مساعدة\s[^:]*(?:للدفاع|في\s+الدفاع|في\s+دفاع(?:ه|ها))\s+عن\s[^:]*$/.test(t)) return t;
   const topic = reaction || /^(?:آخر\s+(?:المستجدات|التطورات)|تطورات(?:\s+[^\s:]+)?|مستجدات)\s+(?:حول|بشأن)\s/.test(t) && !t.includes(":");
   if (!topic && !/^مستقبل\s/.test(t)) return null;
   const rest = t.split(/\s+/).slice(1).join(" ");

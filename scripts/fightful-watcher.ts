@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { lostNotStripped, videoNotPhoto, fixWinnerSurnameFromGlossary, hardcoreIsNotBloody, championCalledRival, liveEventCardOnTv, namePWInsider, fixMyReasonInQuote, dropInlineWinner, dropVpnAdvert, demoteMainEventWhileOn, fixInventedEntrantCount, fixMostOfYearAsWhole, fixArenaColiseo, fixTournamentAsNewTitle, fixDroppedSurnames, weekdayNotInSource, nameTheProgramme, dropPromotionAfterName, careerChangeNotInSource, addressIsNotVenue, returnDateNotAnnounced, fixOfferedHelp, restoreEnglishTitle, fixExAsOpponent, fixCountInEachMatch, mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixPreviousRatingDay, fixSpanAlreadyPassed, fixWeekendAsWeekly, fixGuessedNiece, fixWrongWorldChampion, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, worldTagTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixFormerTntChampion, keepHeadlineDoubt, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, fixGroupStageAsTournamentEnd, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, weaponsMatchNotInSource, shortSourceAllowsShortBody, dropRepeatedEnglishQuote, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { nameCreditedOutlet, lostNotStripped, videoNotPhoto, fixWinnerSurnameFromGlossary, hardcoreIsNotBloody, championCalledRival, liveEventCardOnTv, namePWInsider, fixMyReasonInQuote, dropInlineWinner, dropVpnAdvert, demoteMainEventWhileOn, fixInventedEntrantCount, fixMostOfYearAsWhole, fixArenaColiseo, fixTournamentAsNewTitle, fixDroppedSurnames, weekdayNotInSource, nameTheProgramme, dropPromotionAfterName, careerChangeNotInSource, addressIsNotVenue, returnDateNotAnnounced, fixOfferedHelp, restoreEnglishTitle, fixExAsOpponent, fixCountInEachMatch, mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixPreviousRatingDay, fixSpanAlreadyPassed, fixWeekendAsWeekly, fixGuessedNiece, fixWrongWorldChampion, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, worldTagTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixFormerTntChampion, keepHeadlineDoubt, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, fixGroupStageAsTournamentEnd, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, weaponsMatchNotInSource, shortSourceAllowsShortBody, dropRepeatedEnglishQuote, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, sameDeathStory, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -4718,6 +4718,20 @@ export function federationFromHistory(federation: string, tags: string[], source
 }
 
 /**
+ * The Centella crash story — AAA wrestlers, the source never names AEW — came out «AEW» with an «AEW» tag (INCIDENTS #1824).
+ * When the text never names the promotion the writer picked and names a Mexican/independent one, the site's box is INDIE.
+ */
+export function federationIsIndie(federation: string, tags: string[], sourceText: string): { federation: string; tags: string[] } {
+  const fed = String(federation || "").toUpperCase();
+  if (!PROMOTION_IN_TEXT[fed] || Object.values(PROMOTION_IN_TEXT).some(re => re.test(sourceText))) return { federation, tags };
+  const named = String(sourceText || "").match(/\b(?:AAA|CMLL|MLW|GCW|NWA)\b/)?.[0];
+  if (!named) return { federation, tags };
+  const kept = tags.filter(t => !new RegExp(`(?:^|\\s)${fed}(?:\\s|$)`, "i").test(t));
+  if (!kept.includes(named)) kept.unshift(named);
+  return { federation: "INDIE", tags: kept };
+}
+
+/**
  * Ringside News files each story under its promotion's desk («TNA Wrestling News», «WWE News», «AEW News»). The
  * Jeff Hardy family story — a «TNA Wrestling News» item whose text names no promotion — came out «WWE» from the
  * model's memory, and his mixed history (TNA, WWE, AEW) gave federationFromHistory no clear answer (INCIDENTS #1327).
@@ -5112,7 +5126,9 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     rewritten.federation = fixed.federation; rewritten.tags = fixed.tags;
     const desk = federationFromSourceDesk(rewritten.federation || "", rewritten.tags || [], post?.source_categories, `${rawTitle}\n${plainText}`);
     if (desk.federation !== rewritten.federation) console.log(`[Watcher] Federation ${rewritten.federation} → ${desk.federation} (the source files it under that promotion and never names the other)`);
-    rewritten.federation = desk.federation; rewritten.tags = desk.tags;
+    const indie = federationIsIndie(desk.federation, desk.tags, `${rawTitle}\n${plainText}`);
+    if (indie.federation !== desk.federation) console.log(`[Watcher] Federation ${desk.federation} → INDIE (the source names no big promotion)`);
+    rewritten.federation = indie.federation; rewritten.tags = indie.tags;
   }
   console.log(`[Watcher] Federation: ${rewritten.federation} | Tags (${rewritten.tags.length}): ${rewritten.tags.join(", ")}`);
 
@@ -5375,7 +5391,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     // «the majority of 2027» written «طوال عام 2027» (INCIDENTS #1803).
     draft = { ...draft, title: fixMostOfYearAsWhole(draft.title, src), body: fixMostOfYearAsWhole(draft.body, src) };
     // «According to PWInsider» written «تقارير صحفية», and «Given My History» written «نظرا لماضيها» (INCIDENTS #1815).
-    draft = { ...draft, title: fixMyReasonInQuote(draft.title, decodeHtmlEntities(rawTitle)), body: namePWInsider(draft.body, src) };
+    draft = { ...draft, title: fixMyReasonInQuote(draft.title, decodeHtmlEntities(rawTitle)), body: nameCreditedOutlet(namePWInsider(draft.body, src), src) };
     // Fightful's own NordVPN advert at the end of its previews (INCIDENTS #1811).
     draft = { ...draft, body: dropVpnAdvert(draft.body, src) };
     // An English title with an Arabic name inside, «her ex» as an opponent, 40 in each match (INCIDENTS #1753).
