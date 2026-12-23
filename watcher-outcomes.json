@@ -1,26 +1,26 @@
 {
- "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-23T00:23:38.171Z"
- },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-23T00:17:59.219Z"
+  "at": "2026-12-23T00:27:07.522Z"
  },
  "https://www.fightful.com/wrestling/detroit-pistons-to-host-wwe-night-on-december-27-wwe-raw-highlights-more-fight-size": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
-  "at": "2026-12-23T00:17:59.092Z",
-  "tries": 4,
-  "lastTry": "2026-12-23T00:17:59.092Z",
-  "checks": "09ce70af5a"
+  "at": "2026-12-23T00:27:07.413Z",
+  "tries": 5,
+  "lastTry": "2026-12-23T00:27:07.413Z",
+  "checks": "59b5e62447"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T00:17:32.573Z"
+  "at": "2026-12-23T00:26:54.588Z"
+ },
+ "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-23T00:23:38.171Z"
  },
  "https://www.ringsidenews.com/blake-monroe-calls-out-wrestlers-who-use-blood-hardcore-matches-just-get-attention": {
   "reason": "المراجعة رفضته: فعل مثنى («يكرهان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
