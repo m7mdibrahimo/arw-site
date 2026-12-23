@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    3102823210,
-    4743370605,
     3346763636,
     935528258,
     2958851165,
@@ -999,9 +997,11 @@
     4155641475,
     2749842048,
     4367056469,
-    2803547874
+    2803547874,
+    3255381060,
+    4846449973
   ],
-  "lastChecked": "2026-12-23T17:57:34.571Z",
+  "lastChecked": "2026-12-23T18:09:02.206Z",
   "waiting": [
     {
       "title": "AEW Dynamite & Collision Viewership & Ratings Report, 12/16/2026",
@@ -1009,13 +1009,6 @@
       "guid": "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026/",
       "pubDate": "Wed, 23 Dec 2026 15:30:00 +0000",
       "thumbnail": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-viewership-ratings-report-12162026/l-intro-1798010410.jpg"
-    },
-    {
-      "title": "Dave Meltzer Speculates On Matt & Jeff Hardy Opting For TNA Over WWE Return",
-      "link": "https://www.wrestlinginc.com/2355002/wwe-tna-dave-meltzer-matt-jeff-hardy-speculates-opting-return/",
-      "guid": "https://www.wrestlinginc.com/2355002/wwe-tna-dave-meltzer-matt-jeff-hardy-speculates-opting-return/",
-      "pubDate": "Wed, 23 Dec 2026 15:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-speculates-on-matt-jeff-hardy-opting-for-tna-over-wwe-return/l-intro-1798015624.jpg"
     }
   ]
 }
