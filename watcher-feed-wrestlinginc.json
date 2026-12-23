@@ -1,5 +1,25 @@
 [
   {
+    "id": 2803547874,
+    "link": "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report/",
+    "date": "Wed, 23 Dec 2026 16:30:23 +0000",
+    "date_gmt": "2026-12-23T16:30:23.000Z",
+    "title": {
+      "rendered": "WWE Raw John Cena Classic Ratings & Viewership Report"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-john-cena-classic-ratings-viewership-report/l-intro-1798043245.jpg"
+  },
+  {
+    "id": 4367056469,
+    "link": "https://www.wrestlinginc.com/2355053/wwe-nxt-viewership-ratings-december-15-2026/",
+    "date": "Wed, 23 Dec 2026 16:30:00 +0000",
+    "date_gmt": "2026-12-23T16:30:00.000Z",
+    "title": {
+      "rendered": "WWE NXT Viewership & Ratings Report: 12/15/2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-viewership-ratings-report-12152026/l-intro-1798026018.jpg"
+  },
+  {
     "id": 2749842048,
     "link": "https://www.wrestlinginc.com/2355026/backstage-report-wrestlers-hesitant-work-ladder-matches-not-worth/",
     "date": "Wed, 23 Dec 2026 16:00:00 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Dave Meltzer Assesses First Day Of Ticket Sales For AEW Revolution 2027"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-assesses-first-day-of-ticket-sales-for-aew-revolution-2027/l-intro-1797965375.jpg"
-  },
-  {
-    "id": 1391875427,
-    "link": "https://www.wrestlinginc.com/2354262/aew-njpw-wrestle-kingdom-21-will-ospreay-officially-removed-injury/",
-    "date": "Tue, 22 Dec 2026 17:39:44 +0000",
-    "date_gmt": "2026-12-22T17:39:44.000Z",
-    "title": {
-      "rendered": "AEW's Will Ospreay Officially Removed From NJPW Wrestle Kingdom 21 Amid Injury"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-will-ospreay-officially-removed-from-njpw-wrestle-kingdom-21-amid-injury/l-intro-1797960965.jpg"
-  },
-  {
-    "id": 3300812454,
-    "link": "https://www.wrestlinginc.com/2354255/wwe-dave-meltzer-very-concerned-aging-roster/",
-    "date": "Tue, 22 Dec 2026 17:34:20 +0000",
-    "date_gmt": "2026-12-22T17:34:20.000Z",
-    "title": {
-      "rendered": "Report: WWE Is 'Very Concerned' About Aging Roster"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/report-wwe-is-very-concerned-about-aging-roster/l-intro-1797964542.jpg"
   }
 ]

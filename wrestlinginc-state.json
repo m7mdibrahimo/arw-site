@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    1130719291,
     4810026470,
     3102823210,
     4743370605,
@@ -999,10 +998,18 @@
     3656706799,
     1421237372,
     4155641475,
-    2749842048
+    2749842048,
+    4367056469
   ],
-  "lastChecked": "2026-12-23T16:28:46.097Z",
+  "lastChecked": "2026-12-23T16:38:42.979Z",
   "waiting": [
+    {
+      "title": "WWE Raw John Cena Classic Ratings & Viewership Report",
+      "link": "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report/",
+      "guid": "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report/",
+      "pubDate": "Wed, 23 Dec 2026 16:30:23 +0000",
+      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-raw-john-cena-classic-ratings-viewership-report/l-intro-1798043245.jpg"
+    },
     {
       "title": "AEW Dynamite & Collision Viewership & Ratings Report, 12/16/2026",
       "link": "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026/",
