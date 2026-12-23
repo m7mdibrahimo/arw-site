@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/laksmy-undergoes-surgery-following-fatal-car-crash-that-killed-aaa-wrestler-centella": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T14:57:14.526Z"
+ },
+ "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
+  "reason": "المراجعة رفضته: فعل مثنى («سيساعدانه») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T14:55:40.093Z",
+  "tries": 6,
+  "lastTry": "2026-12-23T14:55:40.093Z",
+  "checks": "f9d111b873"
+ },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -35,14 +48,6 @@
   "at": "2026-12-23T14:52:31.792Z",
   "tries": 1,
   "lastTry": "2026-12-23T14:52:31.792Z",
-  "checks": "f9d111b873"
- },
- "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
-  "reason": "المراجعة رفضته: فعل مثنى («سيساعدانه») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T14:49:16.525Z",
-  "tries": 5,
-  "lastTry": "2026-12-23T14:49:16.525Z",
   "checks": "f9d111b873"
  },
  "https://www.ringsidenews.com/mvp-admits-he-no-respect-tony-atlas-bitter-las-vegas-encounter": {
@@ -2410,10 +2415,5 @@
   "tries": 2,
   "lastTry": "2026-12-17T22:46:38.546Z",
   "checks": "6159651d1f"
- },
- "https://www.fightful.com/wrestling/richard-adonis-named-damon-voss-in-wwe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T22:40:48.521Z"
  }
 }
