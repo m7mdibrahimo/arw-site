@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/matt-cardona-gives-sneak-peek-potential-reality-show-filming-chelsea-greens-urine-sample": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-23T17:25:26.493Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T17:25:26.493Z",
+  "checks": "620d8e1b7d"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2413,10 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T03:29:56.368Z"
- },
- "https://www.fightful.com/wrestling/aj-francis-def-jason-hotch-to-capture-tna-international-championship": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T03:15:38.126Z"
  }
 }
