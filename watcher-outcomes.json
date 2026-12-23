@@ -1,4 +1,25 @@
 {
+ "https://www.ringsidenews.com/aj-styles-explains-why-he-no-sympathy-son-avery-during-his-injury": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T13:14:15.053Z"
+ },
+ "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
+  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فعل مثنى («سيضمنان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T13:13:48.242Z",
+  "tries": 2,
+  "lastTry": "2026-12-23T13:13:48.242Z",
+  "checks": "46b79af606"
+ },
+ "https://www.ringsidenews.com/paul-london-calls-undertaker-mafia-boss-mark-himself": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: El Grande Americano",
+  "retry": true,
+  "at": "2026-12-23T13:13:34.578Z",
+  "tries": 2,
+  "lastTry": "2026-12-23T13:13:34.578Z",
+  "checks": "46b79af606"
+ },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -33,22 +54,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T12:57:22.191Z"
- },
- "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («سيحققان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T12:57:08.346Z",
-  "tries": 1,
-  "lastTry": "2026-12-23T12:57:08.346Z",
-  "checks": "46b79af606"
- },
- "https://www.ringsidenews.com/paul-london-calls-undertaker-mafia-boss-mark-himself": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: El Grande Americano",
-  "retry": true,
-  "at": "2026-12-23T12:44:27.788Z",
-  "tries": 1,
-  "lastTry": "2026-12-23T12:44:27.788Z",
-  "checks": "46b79af606"
  },
  "https://www.ringsidenews.com/sombra-del-dragon-dies-same-car-crash-that-claimed-centellas-life": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2407,13 +2412,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T20:02:46.027Z"
- },
- "https://www.ringsidenews.com/tony-khan-addresses-possibility-aew-launching-new-youtube-show": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T19:44:26.927Z",
-  "tries": 1,
-  "lastTry": "2026-12-17T19:44:26.927Z",
-  "checks": "b092cd0d3e"
  }
 }
