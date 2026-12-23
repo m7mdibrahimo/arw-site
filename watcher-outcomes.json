@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/chelsea-green-matt-cardona-reality-tv-show-backing-within-tko": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T01:58:23.850Z"
+ },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2413,10 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T15:56:36.239Z"
- },
- "https://www.ringsidenews.com/wwe-drops-exclusive-john-cena-varsity-jacket-behind-club-wwe-membership": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T15:46:31.075Z"
  }
 }
