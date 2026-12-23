@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again": {
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-23T03:31:17.885Z",
+  "tries": 3,
+  "lastTry": "2026-12-23T03:31:17.885Z",
+  "checks": "9bcf51b10f"
+ },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -46,14 +54,6 @@
   "at": "2026-12-23T03:21:19.517Z",
   "tries": 2,
   "lastTry": "2026-12-23T03:21:19.517Z",
-  "checks": "a9b5bee4be"
- },
- "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-23T03:06:30.054Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T03:06:30.054Z",
   "checks": "a9b5bee4be"
  },
  "https://www.fightful.com/wrestling/details-on-a-potential-chelsea-green-and-matt-cardona-reality-show": {
