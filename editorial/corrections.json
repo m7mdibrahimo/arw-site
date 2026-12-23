@@ -14513,6 +14513,8 @@
  {"wrong":"وخلال الاحتفالات، احتفل","right":"وبعد النزال، احتفل","note":"تكرار نفس الكلمة (نتائج MLW Fusion، INCIDENTS #1823)"},
  {"wrong":"يتمتعون بذكاء منخفض","right":"ذكاؤهم محدود","note":"«have a low IQ»، و«يتمتع» للميزة مش للعيب (خبر بليك مونرو، INCIDENTS #1824)"},
  {"wrong":"مونستهر كلاون","right":"مونستر كلاون","note":"Monsther Clown زي القاموس (INCIDENTS #1824)"},
- {"wrong":"معرض هويتامو","right":"معرض ويتامو","note":"Huetamo بتتنطق ويتامو (INCIDENTS #1824)"}
+ {"wrong":"معرض هويتامو","right":"معرض ويتامو","note":"Huetamo بتتنطق ويتامو (INCIDENTS #1824)"},
+ {"wrong":"مواجهة المنافسة(?= على (?:بطولة|لقب))","right":"نزال","regex":true,"note":"«Set For Title Match» = «نزال على بطولة» (خبر فانيتي بروجيكت، INCIDENTS #1825)"},
+ {"wrong":"مواجهة إعادة(?= على (?:بطولة|لقب|اللقب))","right":"نزال إعادة","regex":true,"note":"title rematch = نزال إعادة على البطولة (INCIDENTS #1825)"}
  ]
 }

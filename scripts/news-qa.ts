@@ -1006,6 +1006,18 @@ export function lostNotStripped(text: string, source: string): string {
     .replace(/(?<![ء-ي])([وف]?)تنازل(ت?)((?:\s+[ء-ي]+){0,3}?)\s+عن\s+((?:اللقب|لقب|بطولة)(?![ء-ي])[^.،؛\n]{0,50}?)\s+لصالح(?![ء-ي])/g, "$1خسر$2$3 $4 أمام");
 }
 
+/** «in the acting/directing space for seven decades» written «لأكثر من سبعة عقود» (Clint Eastwood, INCIDENTS #1825): «more than» is
+ *  kept only when the source says it. Only for a count of decades the source gives with a plain «for». */
+export function fixInventedMoreThan(text: string, source: string): string {
+  const src = String(source || "");
+  const counts: Record<string, string> = { "ثلاثة": "three|3", "أربعة": "four|4", "خمسة": "five|5", "ستة": "six|6", "سبعة": "seven|7", "ثمانية": "eight|8", "تسعة": "nine|9" };
+  return String(text || "").replace(/(?<![ء-ي])(?:لأكثر من|على مدار أكثر من|على مدى أكثر من) (ثلاثة|أربعة|خمسة|ستة|سبعة|ثمانية|تسعة) عقود(?![ء-ي])/g, (m, n) => {
+    const plain = new RegExp(`\\bfor (?:${counts[n]}) decades\\b`, "i").test(src);
+    const more = /\b(?:more than|over|upwards of|in excess of|nearly|almost)\s+(?:\w+\s+)?decades\b|\bdecades?\s+(?:plus|and counting)\b|\bdecades-plus\b/i.test(src);
+    return plain && !more ? `على مدار ${n} عقود` : m;
+  });
+}
+
 /** «Hardcore Match» is «نزال هاردكور», not «نزال دموي»: a bloody match is another thing (GCW results, INCIDENTS #1818). */
 export function hardcoreIsNotBloody(text: string, source: string): string {
   if (!/\bhardcore\b/i.test(String(source || "")) || /\b(?:death\s?match(?:es)?|blood\w*|bled|bleeding)\b/i.test(String(source || ""))) return text;
