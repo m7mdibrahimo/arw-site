@@ -4,38 +4,38 @@
   "retry": false,
   "at": "2026-12-23T03:49:27.521Z"
  },
- "https://www.fightful.com/wrestling/mckenzie-mitchell-shares-that-raf-dates-conflicted-with-tna-schedule-hoping-to-find-alignment-in-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T03:42:44.698Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T03:21:19.517Z",
-  "checks": "a9b5bee4be"
- },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:42:24.973Z"
+  "at": "2026-12-23T03:45:33.154Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:42:24.847Z"
+  "at": "2026-12-23T03:45:33.028Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-a-potential-chelsea-green-and-matt-cardona-reality-show": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، فعل مثنى («ويغيبان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T03:45:32.927Z",
+  "tries": 5,
+  "lastTry": "2026-12-23T03:45:32.927Z",
+  "checks": "9bcf51b10f"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:42:24.640Z"
+  "at": "2026-12-23T03:45:16.835Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:42:24.537Z"
+  "at": "2026-12-23T03:45:16.735Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:42:24.338Z",
+  "at": "2026-12-23T03:45:16.544Z",
   "tries": 2,
   "lastTry": "2026-12-23T02:50:24.072Z",
   "checks": "a9b5bee4be"
@@ -43,7 +43,15 @@
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:42:23.259Z"
+  "at": "2026-12-23T03:45:15.462Z"
+ },
+ "https://www.fightful.com/wrestling/mckenzie-mitchell-shares-that-raf-dates-conflicted-with-tna-schedule-hoping-to-find-alignment-in-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T03:42:44.698Z",
+  "tries": 2,
+  "lastTry": "2026-12-23T03:21:19.517Z",
+  "checks": "a9b5bee4be"
  },
  "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again": {
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
@@ -59,14 +67,6 @@
   "at": "2026-12-23T03:24:21.900Z",
   "tries": 7,
   "lastTry": "2026-12-23T02:31:12.022Z",
-  "checks": "a9b5bee4be"
- },
- "https://www.fightful.com/wrestling/details-on-a-potential-chelsea-green-and-matt-cardona-reality-show": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة، فعل مثنى («يغيبان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T02:57:27.203Z",
-  "tries": 4,
-  "lastTry": "2026-12-23T02:57:27.203Z",
   "checks": "a9b5bee4be"
  },
  "https://www.ringsidenews.com/undertaker-reacts-aaa-wrestler-centellas-death-following-tragic-car-accident": {
