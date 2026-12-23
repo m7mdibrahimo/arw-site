@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/pimpinela-escarlata-confirmed-safe-false-reports-linking-her-fatal-aaa-wrestler-car-crash": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T19:28:24.500Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,13 +2415,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T12:09:08.054Z"
- },
- "https://www.fightful.com/wrestling/aaas-aerostar-dinamico-set-for-tna-tapings": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T11:01:09.459Z",
-  "tries": 10,
-  "lastTry": "2026-12-18T10:05:16.311Z",
-  "checks": "ab34811ce7"
  }
 }
