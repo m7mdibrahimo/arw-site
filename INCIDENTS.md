@@ -13586,3 +13586,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 - اللي حصل: نزالات «2/3 Falls» في نتائج CMLL مكتوبة كأنها نزال ملاكمة من ثلاث جولات، و«قناة CMLL المكسيكي على يوتيوب للمنتسبين».
 - السبب: التصحيح القديم كان بيمسك «جولتين من ثلاث» بس، ومفيش مقارنة بنوع النزال في المصدر.
 - الإصلاح: twoOfThreeFalls قبل النشر، وتصحيحين تلقائيين، مع tests/two-of-three-falls-1827؛ والنتائج القديمة اتصلحت بنفس الرابط.
+
+## #1828 — 2026-12-23: «عرض NXT الأخير قبل نهاية 2026» ولسه فيه عرض كمان، و«تقارير صحفية» بدل WrestleVotes
+- اللي حصل: مراجعة NXT غلطت في ترتيب العرض وشرط نزال أمريكا الشمالية، وخبر برنامج تشيلسي غرين عنوانه «تفاصيل حول» وخبّى المصدر.
+- السبب: nameCreditedOutlet بتعرف «According to» بس ومش «WrestleVotes … reports»، ومفيش فحص لـ«one more edition» ولا لعنوان «تفاصيل حول».
+- الإصلاح: fixNotLastShowOfYear قبل النشر، وتوسيع nameCreditedOutlet وtitleVagueTopic، وسطر في دليل الأسلوب، مع tests/details-on-1828؛ والخبرين وخبر أقدم اتصلحوا بنفس الرابط.

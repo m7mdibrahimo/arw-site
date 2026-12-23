@@ -525,7 +525,8 @@ export function namePWInsider(text: string, sourceText: string): string {
 export function nameCreditedOutlet(text: string, sourceText: string): string {
   const src = String(sourceText || "");
   const outlets: [string, RegExp][] = [["WrestleVotes", /\bWrestleVotes\b/], ["Super Luchas", /\bS[uú]per ?Luchas\b/i]];
-  const credited = outlets.filter(([, re]) => new RegExp(`\\b(?:according\\s+to|per)\\s+(?:${re.source})`, "i").test(src));
+  // «WrestleVotes on Fightful Select reports, “…”» credits it just as well (INCIDENTS #1828).
+  const credited = outlets.filter(([, re]) => new RegExp(`\\b(?:according\\s+to|per)\\s+(?:${re.source})|(?:${re.source})(?:\\s+(?:on|of|via)\\s+Fightful\\s+Select)?\\s+(?:reports|reported|is\\s+reporting|has\\s+reported)\\b`, "i").test(src));
   if (!text || credited.length !== 1 || credited[0][1].test(text)) return text;
   if (/PW\s?Insider|Body\s?Slam|Self\s+Made\s+Pro|Wrestling\s+Observer|Meltzer|Alvarez|\bother\s+(?:reports|outlets)\b/i.test(src)) return text;
   const site = `موقع ${credited[0][0]}`;
@@ -533,6 +534,14 @@ export function nameCreditedOutlet(text: string, sourceText: string): string {
   return text
     .replace(/(?<![ء-ي])([وف]?)(?:بحسب|حسب|وفقا\s+ل)\s*تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?(?![ء-ي])/, `$1بحسب ${site}`)
     .replace(/(?<![ء-ي])([وف]?)(كشفت|أفادت|أكدت|ذكرت|أوضحت|أشارت|تشير)\s+(?:تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?|التقارير)\s+(ب?أن|عن|إلى)(?=[ء-ي\s])/, (_m, w, v, next) => `${w}${verbs[v]} ${site} ${next}`);
+}
+/**
+ * «There is just one more edition of NXT until the new year» became «عرض NXT الأخير قبل نهاية عام 2026»: the show before
+ * the last was called the last (INCIDENTS #1828). Only when the source says one more is still to come this year.
+ */
+export function fixNotLastShowOfYear(text: string, sourceText: string): string {
+  if (!text || !/\bone\s+more\s+(?:edition|episode|show|installment)\b[^.!?]{0,60}\b(?:new\s+year|end\s+of\s+the\s+year|year\s+(?:ends|is\s+over)|20\d\d)\b/i.test(String(sourceText || ""))) return text;
+  return text.replace(/(?<![ء-ي])(?<!قبل\s)الأخير((?:\s+له)?)\s+(?:قبل\s+نهاية|في|من)\s+((?:ال)?(?:عام|سنة)(?:\s+(?:20\d\d|الحالي|الجاري))?)(?![ء-ي])/g, "قبل الأخير$1 في $2");
 }
 /**
  * «Blake Monroe: I … Would Do Really Good …, Given My History» became «بليك مونرو: أعتقد أنني … نظرا لماضيها المتميز»: the
@@ -1332,6 +1341,9 @@ export function titleVagueTopic(title: string): string | null {
   // «WWE SmackDown: تفاصيل نزالات عرض 25 ديسمبر 2026 وكواليسه» copied «Full Match Card and Backstage Notes Revealed» and
   // named not one match (INCIDENTS #1806).
   if (/^(?:[^:]{2,40}:\s*)?(?:ال)?تفاصيل\s+(?:ال)?(?:نزالات|مواجهات|بطاقة|قائمة)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:[وف]?[يت](?!فاصيل)[ء-ي]{2,}|قد|سي[ء-ي]{3,}|ضد)(?![ء-ي])/.test(t)) return t;
+  // «تفاصيل حول برنامج واقعي محتمل يجمع بين …» copied «Details On A Potential …» and kept the news (TKO people back it)
+  // for the text (INCIDENTS #1828). A colon says it and stays.
+  if (/^(?:ال)?تفاصيل\s+(?:حول|عن|بشأن|بخصوص)\s[^:]*$/.test(t)) return t;
   // «كيلاني جوردان تكشف النصيحة التي تلقتها من جون سينا» copied «Reveals Advice She Got From …» and kept the advice itself
   // for the text (INCIDENTS #1811). A colon or «أن/بعدم» after the advice says it and stays.
   if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s[^:]*(?<![ء-ي])(?:ال)?(?:نصيحة|نصائح)(?![ء-ي])[^:]*$/.test(t) && !/(?:نصيحة|نصائح)[^:]*(?<![ء-ي])(?:ب?أن|ب?ألا|بعدم)(?![ء-ي])/.test(t)) return t;
