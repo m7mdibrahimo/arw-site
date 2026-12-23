@@ -1,48 +1,53 @@
 {
+ "https://www.fightful.com/wrestling/paul-walter-hauser-pays-tribute-to-clint-eastwood": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T23:39:28.638Z"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:09.823Z"
+  "at": "2026-12-23T23:39:04.665Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:09.736Z"
+  "at": "2026-12-23T23:39:04.547Z"
  },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:09.370Z"
+  "at": "2026-12-23T23:39:04.045Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:09.157Z"
+  "at": "2026-12-23T23:39:03.752Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:09.016Z"
+  "at": "2026-12-23T23:39:03.564Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:08.901Z"
+  "at": "2026-12-23T23:39:03.418Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:08.777Z"
+  "at": "2026-12-23T23:39:03.265Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:08.665Z"
+  "at": "2026-12-23T23:39:03.111Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T23:36:08.576Z"
+  "at": "2026-12-23T23:39:02.988Z"
  },
  "https://www.ringsidenews.com/wwe-rookie-tayleigh-robertson-says-santas-elves-trying-kidnap-her-wild-bikini-photoshoot": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
@@ -2404,13 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T15:09:46.008Z"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-12-17": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: بطولة AAA للوزن الخفيف، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فرق سداسي، المواجهة الرابعة: نزال فردي، المواجهة الخامسة: بطولة الولايات المتحدة، المواجهة السادسة: نزال فرق، الحدث الرئيسي (Main Event): نزال شوارع — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-18T15:04:52.324Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T15:04:52.324Z",
-  "checks": "9898d5630e"
  }
 }
