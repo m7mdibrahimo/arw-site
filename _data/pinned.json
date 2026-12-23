@@ -11,6 +11,28 @@
     "description": "عرض الرو مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
+    "url": "/shows/wwe-nxt-22-12-2026/",
+    "title": "عرض ان اكس تي 22.12.2026 مترجم",
+    "subtitle": "WWE NXT 22.12.2026",
+    "image": "/content/images/p2p9nlhvrkl9rc7m.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ان اكس تي مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/wwe-raw-21-12-2026-تعليق-عربي/",
+    "title": "عرض الرو 21.12.2026 (تعليق عربي)",
+    "subtitle": "WWE RAW 21.12.2026 (تعليق عربي)",
+    "image": "/content/images/yyp5qk0i7rx725be.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري بتعليق عربي",
+    "description": "عرض الرو (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/aew-worlds-end-2026/",
     "title": "عرض وورلدز اند 19.12.2026 مترجم",
     "subtitle": "AEW Worlds End (2026)",
@@ -97,38 +119,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض مين ايفنت مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-nxt-15-12-2026/",
-    "title": "عرض ان اكس تي 15.12.2026 مترجم",
-    "subtitle": "WWE NXT 15.12.2026",
-    "image": "/content/images/opppb570jj8rv4q8.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ان اكس تي مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-raw-john-cena-classic-2026/",
-    "title": "عرض الرو بطولة جون سينا كلاسيك 14.12.2026 مترجم",
-    "subtitle": "WWE RAW John Cena Classic (2026)",
-    "image": "/content/images/2v2tdu80jtkoxvxh.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض الرو بطولة جون سينا كلاسيك مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-raw-john-cena-classic-2026-تعليق-عربي/",
-    "title": "عرض الرو بطولة جون سينا كلاسيك 14.12.2026 (تعليق عربي)",
-    "subtitle": "WWE RAW John Cena Classic (2026) تعليق عربي",
-    "image": "/content/images/faat8yw2mehdai86.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري بتعليق عربي",
-    "description": "عرض الرو بطولة جون سينا كلاسيك (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
   }
 ]
