@@ -1,18 +1,18 @@
 {
- "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-23T01:20:59.768Z"
- },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-23T01:18:00.979Z"
+  "at": "2026-12-23T01:22:37.779Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T01:17:59.562Z"
+  "at": "2026-12-23T01:22:36.110Z"
+ },
+ "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-23T01:20:59.768Z"
  },
  "https://www.ringsidenews.com/mjf-roasts-womans-profile-picture-she-claims-he-looks-40": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
