@@ -1,28 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/mckenzie-mitchell-shares-that-raf-dates-conflicted-with-tna-schedule-hoping-to-find-alignment-in-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T03:42:44.698Z",
+  "tries": 2,
+  "lastTry": "2026-12-23T03:21:19.517Z",
+  "checks": "a9b5bee4be"
+ },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:40:06.145Z"
+  "at": "2026-12-23T03:42:24.973Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:40:05.992Z"
+  "at": "2026-12-23T03:42:24.847Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:40:05.753Z"
+  "at": "2026-12-23T03:42:24.640Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:40:05.632Z"
+  "at": "2026-12-23T03:42:24.537Z"
  },
  "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:40:05.401Z",
+  "at": "2026-12-23T03:42:24.338Z",
   "tries": 2,
   "lastTry": "2026-12-23T02:50:24.072Z",
   "checks": "a9b5bee4be"
@@ -30,7 +38,7 @@
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T03:40:04.121Z"
+  "at": "2026-12-23T03:42:23.259Z"
  },
  "https://www.wrestlinginc.com/2354941/grayson-waller-retains-wwe-nxt-title-mason-rook-again": {
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
@@ -46,14 +54,6 @@
   "at": "2026-12-23T03:24:21.900Z",
   "tries": 7,
   "lastTry": "2026-12-23T02:31:12.022Z",
-  "checks": "a9b5bee4be"
- },
- "https://www.fightful.com/wrestling/mckenzie-mitchell-shares-that-raf-dates-conflicted-with-tna-schedule-hoping-to-find-alignment-in-2027": {
-  "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
-  "retry": true,
-  "at": "2026-12-23T03:21:19.517Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T03:21:19.517Z",
   "checks": "a9b5bee4be"
  },
  "https://www.fightful.com/wrestling/details-on-a-potential-chelsea-green-and-matt-cardona-reality-show": {
