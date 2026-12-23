@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/big-cass-open-to-reunion-with-enzo-down-the-line-focused-on-being-a-singles-wrestler/": {
-    "matchedFile": "20261203153700-بيج-كاس-يتحدث-عن-إمكانية-التحالف-مجددا-مع-إنزو-أموري-في-wwe.md",
-    "reason": "الخبر الجديد يتناول نفس التصريحات التي أدلى بها بيج كاس في برنامج Insight مع كريس فان فليت بشأن إمكانية لم شمله مع إنزو أموري مستقبلا وركيزه الحالي على مسيرته الفردية، وهو نفس مضمون الخبر المنشور برقم 0 المأخوذ من نفس المقابلة.",
-    "at": "2026-12-03T13:01:08.406Z"
-  },
   "https://www.fightful.com/wrestling/kitsune-womens-wrestling-announces-show-for-2027-aew-revolution-weekend/": {
     "matchedFile": "20261203044300-عرض-devils-in-the-city-of-angels-من-تنظيم-produce-وجوش-بارنيت-في-لوس-أنجلوس-يوم-9-أبريل-2027.md",
     "reason": "الخبر الجديد يكرر نفس تفاصيل إعلان اتحاد Kitsune Women's Wrestling عن إقامة عرضه يوم 9 أبريل 2027 في صالة Xander Sports Complex بمدينة كارسون، وهي معلومة تم ذكرها بالفعل في الخبر المنشور رقم [0].",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261223154050-عرض-aew-dynamite-الليلة-المواجهات-المؤكدة-وموعد-الانطلاق-وطريقة-المتابعة.md",
     "reason": "الخبر الجديد يغطي نفس تفاصيل وموعد وجدول عرض AEW Dynamite Holiday Bash لشيكاغو 23 ديسمبر 2026 والمذكور بالفعل في الخبر المنشور.",
     "at": "2026-12-23T13:01:13.113Z"
+  },
+  "https://www.wrestlinginc.com/2355036/centella-dead-aaa-star-dies-age-25/": {
+    "matchedFile": "20261223031142-وفاة-مصارعة-اتحاد-aaa-centella-عن-عمر-25-عاما-بعد-حادث-سير-في-المكسيك.md",
+    "reason": "نفس خبر الوفاة بنفس المنشور الرسمي",
+    "at": "2026-12-23T14:06:34.945Z"
   }
 }

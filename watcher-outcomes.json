@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2351665/raquel-rodriguez-passing-wwe-bronson-reed-jermaine-haley": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T14:05:34.685Z"
+ },
  "https://www.fightful.com/wrestling/orange-cassidy-i-feel-that-when-the-continental-classic-is-on-our-television-for-aew-thats-when-we-are-functioning-at-our-highest-level": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -2410,10 +2415,5 @@
   "tries": 2,
   "lastTry": "2026-12-17T21:57:46.899Z",
   "checks": "6159651d1f"
- },
- "https://www.fightful.com/wrestling/nyla-rose-thanks-hangman-page-for-tribute-move-in-oklahoma": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T21:44:34.338Z"
  }
 }
