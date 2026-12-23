@@ -424,6 +424,29 @@ ${list}
 أعد JSON فقط: {"duplicate_of": رقم الخبر المكرر أو null, "reason": "سبب مختصر"}`;
 }
 
+/** Consonants a name is heard by, the same from Arabic and Latin letters: «سينتيلا» and "Centella" are both "sntl". */
+export function soundKey(word: string): string {
+  const AR: Record<string, string> = { ب: "b", پ: "b", ت: "t", ط: "t", ة: "", ث: "t", ج: "j", ح: "h", خ: "k", د: "d", ض: "d", ذ: "d", ر: "r", ز: "s", ظ: "s", س: "s", ص: "s", ش: "x", غ: "g", ف: "f", ڤ: "f", ق: "k", ك: "k", ل: "l", م: "m", ن: "n", ه: "h" };
+  const key = /[A-Za-z]/.test(word)
+    ? word.normalize("NFD").replace(/[^A-Za-z]/g, "").toLowerCase().replace(/ph/g, "f").replace(/sh|ch/g, "x").replace(/th/g, "t").replace(/ck/g, "k")
+      .replace(/c(?=[eiy])/g, "s").replace(/[cq]/g, "k").replace(/z/g, "s").replace(/v/g, "f").replace(/p/g, "b").replace(/[aeiouyw]/g, "")
+    : [...word].map(c => AR[c] ?? "").join("");
+  return key.replace(/(.)\1+/g, "$1");
+}
+
+/**
+ * One death told by two sources that embed the same announcement: the same story, whatever the names' spelling. «وفاة مصارعة
+ * اتحاد AAA Centella…» (Ringside News) and «وفاة المصارعة سينتيلا» (Fightful) went out three minutes apart (INCIDENTS #1823).
+ * Tributes and «the show becomes a tribute» do not open with the death, so they stay stories of their own.
+ */
+export function sameDeathStory(a: { title: string; body: string }, b: { title: string; body: string }): boolean {
+  const death = /^(?:(?:عاجل|رسميا)\s*:\s*)?(?:وفاة|رحيل|توفي|توفيت)(?![ء-ي])/;
+  if (!death.test(a.title.trim()) || !death.test(b.title.trim())) return false;
+  const posts = (t: string) => new Set([...t.matchAll(/\/status\/(\d+)/g)].map(m => m[1]));
+  const other = posts(b.body);
+  return [...posts(a.body)].some(id => other.has(id));
+}
+
 /**
  * The person the new story is about, when the story it was matched with never mentions them:
  * «كيماليتو يرثي باك» is not «ذا روك يشيد بـ باك», whatever the same-story check says —
@@ -437,7 +460,9 @@ export function newSubject(draft: ArticleDraft, matched: { title: string; body: 
   // or a second spelling of one company reads as someone new (INCIDENTS #303).
   const skel = (s: string) => s.replace(/[\sاويىأإآ]/g, "");
   const seenSkel = skel(seen);
-  const missing = (w: string) => !seen.includes(w) && (skel(w).length < 4 || !seenSkel.includes(skel(w)));
+  // The other story may have left the name in English: «سينتيلا» is its "Centella" (INCIDENTS #1823).
+  const latin = new Set((seen.replace(/https?:\/\/\S+/g, " ").match(/[A-Za-zÀ-ÿ]{4,}/g) || []).map(soundKey).filter(k => k.length >= 4));
+  const missing = (w: string) => !seen.includes(w) && (skel(w).length < 4 || !seenSkel.includes(skel(w))) && !latin.has(soundKey(w));
   for (const tag of draft.tags) {
     const t = tag.trim();
     if (t.length < 3 || !/[؀-ۿ]/.test(t) || generic.test(t)) continue;

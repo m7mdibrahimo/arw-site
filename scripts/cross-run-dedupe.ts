@@ -13,7 +13,7 @@ import fs from "fs";
 import path from "path";
 import { execFileSync } from "child_process";
 import matter from "gray-matter";
-import { findDuplicateCandidates, duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, recordDuplicate } from "./editorial";
+import { findDuplicateCandidates, duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, recordDuplicate, sameDeathStory } from "./editorial";
 import type { NewsFile } from "./news-qa";
 
 const NEWS_DIR = path.join(process.cwd(), "content", "news");
@@ -28,6 +28,8 @@ export async function crossRunDuplicates(ours: NewsFile[], arrived: NewsFile[], 
   const hits: CrossRunHit[] = [];
   if (!arrived.length) return hits;
   for (const mine of ours) {
+    const death = arrived.find(a => sameDeathStory(mine, a));
+    if (death) { hits.push({ file: mine.file, matchedFile: death.file, reason: "نفس خبر الوفاة بنفس المنشور الرسمي نزل من بوت تاني في نفس الوقت" }); continue; }
     // The same embedded post (tweet) puts a story first in line; one tweet can carry two stories
     // (INCIDENTS #115), so the same-story check decides — and only if it can't answer, the tweet does.
     const links = statusLinks(mine.body);
