@@ -904,7 +904,12 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
     .map((m) => m[1].replace(/^the /, "The ")));
   // «في تصريحات صحفية» for "Speaking on Developmentally Speaking, London was asked": a name with no «Show/Podcast/Radio»,
   // taken only when the sentence opens with it and a comma closes it (INCIDENTS #1820)
-  if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)Speaking (?:(?:to|with) (?:(?:and )?[A-Z][\w'’.-]*,? ){1,8})?on ((?:[A-Z][\w'’&]* ){0,4}[A-Z][\w'’&]*),/g)) {
+  if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)Speaking (?:(?:to|with) (?:(?:and )?[A-Z][\w'’.-]*,? ){1,8})?on ((?:[A-Z][\w'’&]* (?:(?:and|of|the|to|with|in) )?){0,4}[A-Z][\w'’&]*),/g)) {
+    // «Speaking on Coach and Bro, Russo…» (INCIDENTS #1838). «Speaking on Punk and Rollins,» is what he spoke about: those names
+    // come back elsewhere in the source, a programme's halves don't. A wrestling show is never the programme.
+    if (/\b(?:Raw|RAW|Smack[Dd]own|Dynamite|Collision|Rampage|Impact|iMPACT|Nitro)\b/.test(m[1])) continue;
+    const rest = src.split(m[1]).join(" ");
+    if (/ and /.test(m[1]) && m[1].split(" and ").some((half) => half.split(" ").some((w) => /^[A-Z]/.test(w) && new RegExp(`\\b${w}\\b`).test(rest)))) continue;
     if (!/^(?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday|January|February|March|April|May|June|July|August|September|October|November|December|X|Twitter|Instagram|Facebook|TikTok|YouTube|Twitch)$/.test(m[1])) found.add(m[1]);
   }
   // «أوضح خلال حديثه أن» for "During an episode of Marking Out with MVP and Dwayne Swayze, MVP was asked" (INCIDENTS #1832):
@@ -917,6 +922,9 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (/Fightful|Ringside|Wrestling Inc|WrestleTalk|WWE|AEW|TNA|NXT|ROH|Sapp/i.test(name) || /(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body) || body.includes(name.replace(/^The /, ""))) return body;
   const named = body.replace(/(?<![ء-ي])(و?)في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
   if (named !== body) return named;
+  // «أوضح روسو في تصريحاته أن» (INCIDENTS #1838)
+  const remarks = body.replace(/(?<![ء-ي])(و?)في تصريحات(?:ه|ها)(?= ?[،.]| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
+  if (remarks !== body) return remarks;
   const talk = body.replace(/(?<![ء-ي])(و?خلال حديث(?:ه|ها))(?= ?[،.]| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1 في برنامج ${name}`);
   // «تحدث المصارع بول لندن عن مسيرته» opens the story and never says where he spoke (INCIDENTS #1833)
   if (talk !== body) return talk;
@@ -930,6 +938,21 @@ function nameInOpening(body: string, where: string): string {
   if (/(?<![ء-ي])[وفبل]?(?:ال)?(?:مقابلة|حوار|لقاء|حديثه|حديثها|بودكاست|برنامج|تصريحات)(?![ء-ي])/.test(body)) return body;
   const said = body.replace(/^(\s*(?:أكد|كشف|أوضح|صرح|اعترف|ذكر)ت?(?: (?!عن |مع |في |إلى |خلال |عبر |على |أن )[ء-ي]+){1,8}) (?=أن(?:ه|ها)? )/, `$1 ${where} `);
   return said !== body ? said : body.replace(/^(\s*(?:استرجع|استعاد)ت?(?: (?!عن |مع |في |خلال |عبر )[ء-ي]+){1,4} ذكريات(?:ه|ها| [ء-ي]+(?:ه|ها))) (?=عندما |حين |مع |عن )/, `$1 ${where} `);
+}
+
+/** «فعالية عرض AEW Revolution الذي أقيم يوم 21 ديسمبر» for "AEW's December 21 Revolution rally" (INCIDENTS #1838): the rally was held to
+ *  promote a show that is still months away, so the show itself was never «held» that day. */
+export function rallyIsNotTheShow(text: string, source: string): string {
+  if (!/\brally\b/i.test(source)) return text;
+  return text.replace(/(?<![ء-ي])([وبل]?)(?:ال)?فعالية(?: الجماهيرية)? (?:ل)?عرض ((?:[A-Z][\w'’]*)(?: [A-Z\d][\w'’]*){0,4}) (?:الذي أقيم|التي أقيمت)(?![ء-ي])/g, (_m, w, show) => `${w === "ل" ? "لل" : `${w}ال`}فعالية الترويجية لعرض ${show} التي أقيمت`);
+}
+
+/** «خرج من العرض محتفظا ببطولة AEW العالمية» for "MJF walked out of Worlds End with the AEW World Championship" (INCIDENTS #1838): the title
+ *  was vacant and he won it. When the source never says he kept or defended a title, the story says only that he left with it. */
+export function leftWithNotRetained(text: string, source: string): string {
+  if (!/\b(?:walk(?:s|ed|ing)?|le(?:ft|aves?|aving)|came|comes?)\b[^.!?]{0,60}\b(?:with|as)\b[^.!?]{0,40}\b(?:champion(?:ship)?|title|belt|gold)\b/i.test(source)) return text;
+  if (/\b(?:retain\w*|defen[cds]\w*|kept|keeps?|keeping|still (?:the )?[\w ]{0,20}champion|reigning|successful\w*)\b/i.test(source)) return text;
+  return text.replace(/(?<![ء-ي])((?:خرج|غادر)ت? (?:من )?(?:ال)?عرض(?: [A-Z][\w'’]*(?: [A-Z\d][\w'’]*){0,4})?) محتفظ(ا|ة) ب(?=(?:بطولة|لقب|حزام)(?![ء-ي]))/g, (_m, left, g) => `${left} ${g === "ة" ? "وهي تحمل" : "وهو يحمل"} `);
 }
 
 /** «من بين هؤلاء المصارعين كريستيان كيج» for "One of them was not Christian Cage" (ladder matches report, INCIDENTS #1834): the
