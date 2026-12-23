@@ -1,4 +1,14 @@
 {
+ "https://www.fightful.com/wrestling/darby-allin-announced-for-andy-williams-memorial-show": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T00:14:02.847Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-23T00:12:51.384Z"
+ },
  "https://www.fightful.com/wrestling/blake-monroe-on-being-compared-to-tiffany-stratton-people-online-have-a-low-iq": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
@@ -6,11 +16,6 @@
   "tries": 8,
   "lastTry": "2026-12-23T00:09:54.743Z",
   "checks": "09ce70af5a"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T00:09:37.986Z"
  },
  "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -2422,10 +2427,5 @@
   "tries": 1,
   "lastTry": "2026-12-17T14:43:15.705Z",
   "checks": "22294e2c90"
- },
- "https://www.wrestlinginc.com/2348902/wwe-roman-reigns-supplements-burak-king-bk-nutrition": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-17T14:42:38.078Z"
  }
 }
