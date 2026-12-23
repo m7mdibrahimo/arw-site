@@ -1,61 +1,61 @@
 {
- "https://www.fightful.com/wrestling/mjf-says-violent-night-2-producer-high-fived-him-after-tables-n-tacks-match-with-mark-briscoe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T22:25:51.823Z"
- },
  "https://www.fightful.com/wrestling/the-rock-recounts-harvey-wippleman-refusing-to-accept-a-house-being-bought-for-him": {
   "reason": "المراجعة رفضته: فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-23T22:25:34.715Z",
-  "tries": 7,
-  "lastTry": "2026-12-23T22:25:34.715Z",
+  "at": "2026-12-23T22:29:33.304Z",
+  "tries": 8,
+  "lastTry": "2026-12-23T22:29:33.304Z",
   "checks": "b86e89e3ab"
  },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:06.756Z"
+  "at": "2026-12-23T22:29:22.814Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:06.663Z"
+  "at": "2026-12-23T22:29:22.680Z"
  },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:06.284Z"
+  "at": "2026-12-23T22:29:22.114Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:06.066Z"
+  "at": "2026-12-23T22:29:21.783Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:05.925Z"
+  "at": "2026-12-23T22:29:21.569Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:05.817Z"
+  "at": "2026-12-23T22:29:21.405Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:05.704Z"
+  "at": "2026-12-23T22:29:21.233Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:05.589Z"
+  "at": "2026-12-23T22:29:21.057Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-23T22:23:05.497Z"
+  "at": "2026-12-23T22:29:20.919Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-violent-night-2-producer-high-fived-him-after-tables-n-tacks-match-with-mark-briscoe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T22:25:51.823Z"
  },
  "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
