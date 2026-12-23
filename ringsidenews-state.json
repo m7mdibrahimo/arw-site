@@ -1001,7 +1001,20 @@
     802287338,
     802287346
   ],
-  "lastChecked": "2026-12-23T21:14:58.700Z",
+  "lastChecked": "2026-12-23T21:26:18.707Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "MJF Calls for an End to Ladder Matches After Brutal AEW Worlds End Main Event",
+      "link": "https://www.ringsidenews.com/mjf-calls-end-ladder-matches-brutal-aew-worlds-end-main-event/",
+      "guid": "https://www.ringsidenews.com/?p=2287353",
+      "pubDate": "Wed, 23 Dec 2026 21:22:15 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/mjf-calls-for-an-end-to-ladder-matches-after-brutal-aew-worlds-end-main-event-23.jpg?x57378",
+      "categories": [
+        "AEW News",
+        "AEW Worlds End",
+        "MJF"
+      ]
+    }
+  ]
 }
