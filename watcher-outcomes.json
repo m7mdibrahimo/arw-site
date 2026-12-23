@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-revolution-ticket-sales-hit-major-slowdown-strong-opening-days": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T22:18:52.319Z"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2407,10 +2412,5 @@
   "tries": 3,
   "lastTry": "2026-12-18T13:52:34.354Z",
   "checks": "15c30617c1"
- },
- "https://www.wrestlinginc.com/2346720/big-boom-aj-travel-aew-full-gear-2026-faa-ground-stop": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T13:39:48.478Z"
  }
 }
