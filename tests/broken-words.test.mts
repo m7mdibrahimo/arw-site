@@ -774,6 +774,8 @@ test('no published story writes «رسمي» as an adverb (INCIDENTS #898)', asy
     const t = fs.readFileSync(`content/news/${f}`, 'utf8');
     const body = t.replace(/^---\n[\s\S]*?\n---\n/, '');
     const title = (t.match(/^title:\s*(.*)$/m) || [])[1] || 'عنوان';
+    // Both adverb_without_alef rules need the bare word; the full check over every story took 104 seconds.
+    if (!/رسمي(?![\u0621-\u064A])/.test(`${title}\n${body}`)) continue;
     if (checkArticle(title.replace(/^["']|["']$/g, ''), body).some(i => i.code === 'adverb_without_alef')) bad.push(f);
   }
   assert.deepEqual(bad, []);
