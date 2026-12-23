@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
+  "reason": "المراجعة رفضته: فعل مثنى («سيقودانه») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T15:55:26.453Z",
+  "tries": 8,
+  "lastTry": "2026-12-23T15:55:26.453Z",
+  "checks": "64d20128be"
+ },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -38,14 +46,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T15:49:57.816Z"
- },
- "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
-  "reason": "المراجعة رفضته: فعل مثنى («سيقودانه») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T15:48:11.532Z",
-  "tries": 7,
-  "lastTry": "2026-12-23T15:48:11.532Z",
-  "checks": "64d20128be"
  },
  "https://www.ringsidenews.com/rock-claims-his-father-took-credit-his-wrestling-success": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
