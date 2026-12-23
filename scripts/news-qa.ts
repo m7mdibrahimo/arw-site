@@ -883,6 +883,8 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (hosts.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp/i.test([...hosts][0]) && !body.includes([...hosts][0])) {
     const named = body.replace(/(?<![ء-ي])(و?)(?:في|خلال) (?:مقابلة (?:صحفية|إذاعية)|لقاء (?:صحفي|إذاعي))(?= ?[،.:]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في مقابلة مع ${[...hosts][0]}`);
     if (named !== body) return named;
+    const opened = nameInOpening(body, `في مقابلة مع ${[...hosts][0]}`);
+    if (opened !== body) return opened;
   }
   // «في أحد برامج البودكاست» for "Speaking on the Two Man Power Trip of Wrestling podcast," (INCIDENTS #1821)
   const casts = new Set([...src.matchAll(/\b(?:[Ss]peaking|spoke|[Aa]ppear(?:ed|ance|ing)|guest|interview|talk(?:ed|ing)|episode)\b(?:(?![.!?]\s)[^"“”]){0,40}?\b(?:on|of|with)\s+(?:the |his |her |their )?["“]?((?:[A-Z][\w'’&]*)(?:\s+(?:(?:of|the|and|with|to|in)\s+)?[A-Z][\w'’&]*){0,7})["”]?,?\s+[Pp]odcast\b/g)].map((m) => m[1]));
@@ -909,7 +911,32 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (named !== body) return named;
   const talk = body.replace(/(?<![ء-ي])(و?خلال حديث(?:ه|ها))(?= ?[،.]| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1 في برنامج ${name}`);
   // «تحدث المصارع بول لندن عن مسيرته» opens the story and never says where he spoke (INCIDENTS #1833)
-  return talk !== body ? talk : body.replace(/^(\s*تحدثت?(?: (?!عن |مع |في |إلى |خلال )[ء-ي]+){1,6}) (?=عن )/, `$1 في برنامج ${name} `);
+  if (talk !== body) return talk;
+  const about = body.replace(/^(\s*تحدثت?(?: (?!عن |مع |في |إلى |خلال )[ء-ي]+){1,6}) (?=عن )/, `$1 في برنامج ${name} `);
+  return about !== body ? about : nameInOpening(body, `في برنامج ${name}`);
+}
+
+/** «أكد دايموند دالاس بيج أن…» and «استرجع ذا روك ذكريات طفولته عندما…» with no word on where it was said (INCIDENTS #1834): the
+ *  outlet the source names goes into the opening sentence. Never when the story already speaks of an interview or a programme. */
+function nameInOpening(body: string, where: string): string {
+  if (/(?<![ء-ي])[وفبل]?(?:ال)?(?:مقابلة|حوار|لقاء|حديثه|حديثها|بودكاست|برنامج|تصريحات)(?![ء-ي])/.test(body)) return body;
+  const said = body.replace(/^(\s*(?:أكد|كشف|أوضح|صرح|اعترف|ذكر)ت?(?: (?!عن |مع |في |إلى |خلال |عبر |على |أن )[ء-ي]+){1,8}) (?=أن(?:ه|ها)? )/, `$1 ${where} `);
+  return said !== body ? said : body.replace(/^(\s*(?:استرجع|استعاد)ت?(?: (?!عن |مع |في |خلال |عبر )[ء-ي]+){1,4} ذكريات(?:ه|ها| [ء-ي]+(?:ه|ها))) (?=عندما |حين |مع |عن )/, `$1 ${where} `);
+}
+
+/** «من بين هؤلاء المصارعين كريستيان كيج» for "One of them was not Christian Cage" (ladder matches report, INCIDENTS #1834): the
+ *  source says he is NOT one of them. The denial comes back in every sentence that lists him among them. */
+export function notOneOfThem(text: string, source: string, names: Record<string, string>): string {
+  let out = String(text || "");
+  for (const m of String(source || "").matchAll(/\b(?:one|any|none) of (?:them|those|the (?:\w+ )?wrestlers) (?:(?:was|is)(?: not|n['’]t)) ([A-Z][\w'’.-]*(?: [A-Z][\w'’.-]*){0,3})/gi)) {
+    const words = m[1].split(" ");
+    let ar = "";
+    for (let n = words.length; n && !ar; n--) ar = names[words.slice(0, n).join(" ").replace(/[.]$/, "")] || "";
+    if (!ar) continue;
+    const group = "(?:بين )?(?:هؤلاء(?: (?:المصارعين|النجوم|الثلاثة))?|المصارعين الثلاثة)|بينهم";
+    out = out.replace(new RegExp(`(?<![ء-ي])(أن )?(و?)(من (?:${group}) ${ar})(?![ء-ي])`, "g"), (_m, that, and, rest) => `${that ? "أنه " : ""}${and}ليس ${rest}`);
+  }
+  return out;
 }
 
 /** «جون سينا نجم WWE يؤكد أن…» for "WWE's John Cena Confirms…" (INCIDENTS #1776): the possessive is the site's way to open a
