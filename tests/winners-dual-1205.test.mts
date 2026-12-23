@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { applyCorrections } from "../scripts/news-qa.ts";
 
 test("#1205: «🏆 الفائزان/الفائزتان» become plural, in the winner line and in prose", () => {
-  assert.equal(applyCorrections("🏆 **الفائزان:** سيلاس ماسون وأليكس تايلور"), "🏆 **الفائزون:** سيلاس ماسون وأليكس تايلور");
+  assert.equal(applyCorrections("🏆 **الفائزان:** سايلاس ميسون وأليكس تايلور"), "🏆 **الفائزون:** سايلاس ميسون وأليكس تايلور");
   assert.equal(applyCorrections("🏆 **الفائزتان:** سول روكا وآيو سكاي"), "🏆 **الفائزات:** سول روكا وآيو سكاي");
   assert.equal(applyCorrections("بعد النزال، وضع الفائزان كرسيا حول رقبته"), "بعد النزال، وضع الفائزون كرسيا حول رقبته");
   // whole words only

@@ -14533,6 +14533,10 @@
  {"wrong":"سومبرا دل دراغون","right":"سومبرا ديل دراغون","note":"Sombra del Dragón (INCIDENTS #1835)"},
  {"wrong":"(?<![ء-ي])تقارير صحفية صادرة عن (?<o>قناة|شبكة|صحيفة|مجلة)(?![ء-ي])","right":"$<o>","regex":true,"note":"المصدر سمّى القناة: «أفادت قناة TV Azteca» (INCIDENTS #1835)"},
  {"wrong":"(?<![ء-ي])كواليس تبديل الملابس(?![ء-ي])","right":"غرفة الملابس","regex":true,"note":"locker room (خبر بول لندن، INCIDENTS #1835)"},
- {"wrong":"(?<![ء-ي])برزانة(?: تامة)?(?![ء-ي])","right":"بهدوء","regex":true,"note":"kept a level head؛ كلمة ثقيلة (INCIDENTS #1835)"}
+ {"wrong":"(?<![ء-ي])برزانة(?: تامة)?(?![ء-ي])","right":"بهدوء","regex":true,"note":"kept a level head؛ كلمة ثقيلة (INCIDENTS #1835)"},
+ {"wrong":"(?<![ء-ي])(?<p>[وفبل]?)(?:سيلاس ماسون|سايلاس ماسون|سيلاس ميسون)(?![ء-ي])","right":"$<p>سايلاس ميسون","regex":true,"note":"Silas Mason (INCIDENTS #1836)"},
+ {"wrong":"(?<![ء-ي])(?<p>[وفبل]?)سيراينا فيل(?![ء-ي])","right":"$<p>سيرينا فيل","regex":true,"note":"Sirena Veil (INCIDENTS #1836)"},
+ {"wrong":"(?<![ء-ي])(?<p>[وفبل]?)(?:هواتامو|هويتامو)(?![ء-ي])","right":"$<p>ويتامو","regex":true,"note":"Huetamo (INCIDENTS #1836)"},
+ {"wrong":"(?<![ء-ي])من عرض معرض(?![ء-ي])","right":"من عرض في معرض","regex":true,"note":"working the Expo Fair (INCIDENTS #1836)"}
  ]
 }

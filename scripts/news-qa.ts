@@ -1414,6 +1414,9 @@ export function titleVagueTopic(title: string): string | null {
   // «كواليس تأثير إصابة بانديدو على خطط …» copied «Backstage Update on Whether …» and never said that nothing changed; «كواليس
   // رد فعل WWE تجاه …» hid the reaction the same way (INCIDENTS #1819). A colon or a verb in the present says it.
   if (/^(?:كواليس\s+)?(?:تأثير|مدى\s+تأثير)\s[^:]*$|^كواليس\s+(?:رد|ردود)\s+(?:ال)?(?:فعل|أفعال)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:[وف]?[يت](?!أثير|جاه)[ء-ي]{3,}|قد|لم|لن|لا|سي[ء-ي]{3,})(?![ء-ي])/.test(t)) return t;
+  // «خسارة النجم غونتر للنزالات أقل إزعاجا مقارنة بهذه المشكلة» copied «Less Of A Concern Than This Prospect» and kept the
+  // problem itself for the text (INCIDENTS #1836).
+  if (/(?<![ء-ي])(?:[وف]?(?:ب|ل|من |عن |على |في )?هذ(?:ه|ا) (?:المشكلة|الأزمة|المسألة|الاحتمال|السبب|الأمر|الشيء))\s*$/.test(t)) return t;
   // «ديف ميلتزر يناقش توقيت بدء عرض …» copied «Assesses Start Times Of …» and never said the time he expects (INCIDENTS #1820).
   // A colon, «أن» or a second verb after it says it; «يناقش مع فلان» and «يناقش تفكيك فريق» are news themselves.
   const discussed = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?[^:]*(?<![ء-ي])[يت]ناقش\s+(?:ال)?(?:توقيت|توقيتات|موعد|مواعيد|نهج|استراتيجي(?:ة|ته|تها))(?![ء-ي])([^:]*)$/);
@@ -4421,6 +4424,28 @@ export function fixDecadeFromEnglish(arText: string, enText: string): string {
   const found = [...new Set((en.match(/\b20[012]0s\b/g) || []))];
   if (found.length !== 1) return ar;
   return ar.replace(new RegExp(`(?:ال)?(?:${Object.keys(AR_DECADES).join("|")}) القرن الماضي`, "g"), THIS_CENTURY_DECADES[found[0]]);
+}
+/**
+ * «wrestling into his 50s» written «في عقده الخامس», which is 40 to 49 (Rey Mysterio at 52, INCIDENTS #1836). When the source
+ * names one decade of age, a «عقده الـ…» becomes that decade in plain words.
+ */
+const AGE_DECADES: Record<string, string> = { "20": "العشرينيات", "30": "الثلاثينيات", "40": "الأربعينيات", "50": "الخمسينيات", "60": "الستينيات", "70": "السبعينيات", "80": "الثمانينيات" };
+export function ageDecadeFromSource(body: string, sourceText: string | undefined | null): string {
+  const found = [...new Set([...String(sourceText || "").matchAll(/\b(?:his|her|their|your|my) (?:(?:early|mid|late)[- ])?([2-8]0)['’]?s\b/gi)].map((m) => m[1]))];
+  if (found.length !== 1) return body;
+  return String(body || "").replace(/(?<![ء-ي])في (?:عقد(ه|ها|هم) (?:الثالث|الرابع|الخامس|السادس|السابع|الثامن|التاسع)|العقد (?:الثالث|الرابع|الخامس|السادس|السابع|الثامن|التاسع) من عمر(ه|ها|هم))(?![ء-ي])/g,
+    (_m, a, b) => `في ${AGE_DECADES[found[0]]} من عمر${a || b}`);
+}
+
+/**
+ * «Takeshita is scheduled to face Wardlow» written «كان من المقرر أن يواجه», which reads as called off (Dynamite flu story,
+ * INCIDENTS #1836). Only when the source has the plan in the present and nothing planned in the past or cancelled.
+ */
+export function stillScheduled(body: string, sourceText: string | undefined | null): string {
+  const src = String(sourceText || "");
+  if (!/\b(?:is|are) (?:still |currently )?(?:scheduled|advertised|slated|set) (?:to|for)\b/i.test(src)) return body;
+  if (/\b(?:was|were|been|originally|previously|initially) (?:\w+ )?(?:scheduled|advertised|slated|set|supposed|planned|expected|booked|due)\b|\bcancel|\bpulled from\b|\bno longer\b.{0,40}\b(?:face|wrestle|appear|compete)/i.test(src)) return body;
+  return String(body || "").replace(/(?<![ء-ي])(?:كما كان|و?كان) من المقرر أن(?![ء-ي])/g, (m) => (m.startsWith("كان") ? "من المقرر أن" : "ومن المقرر أن"));
 }
 export function confusableSwappedFromEnglish(arBody: string, enBody: string, glossary: Record<string, string>): string[] {
   const ar = String(arBody || "");

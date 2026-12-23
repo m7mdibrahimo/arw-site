@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { notOneOfThem, fixNotLastShowOfYear, twoOfThreeFalls, keepSeemsSplit, keepNearlyYears, chopIsNotKnockout, mournsNotComments, fixMetEachOther, fixInventedMoreThan, nameCreditedOutlet, lostNotStripped, videoNotPhoto, fixWinnerSurnameFromGlossary, hardcoreIsNotBloody, championCalledRival, liveEventCardOnTv, namePWInsider, fixMyReasonInQuote, dropInlineWinner, dropVpnAdvert, demoteMainEventWhileOn, fixInventedEntrantCount, fixMostOfYearAsWhole, fixArenaColiseo, fixTournamentAsNewTitle, fixDroppedSurnames, weekdayNotInSource, nameTheProgramme, dropPromotionAfterName, careerChangeNotInSource, addressIsNotVenue, returnDateNotAnnounced, fixOfferedHelp, restoreEnglishTitle, fixExAsOpponent, fixCountInEachMatch, mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixPreviousRatingDay, fixSpanAlreadyPassed, fixWeekendAsWeekly, fixGuessedNiece, fixWrongWorldChampion, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, worldTagTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixFormerTntChampion, keepHeadlineDoubt, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, fixGroupStageAsTournamentEnd, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, weaponsMatchNotInSource, shortSourceAllowsShortBody, dropRepeatedEnglishQuote, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { ageDecadeFromSource, stillScheduled, notOneOfThem, fixNotLastShowOfYear, twoOfThreeFalls, keepSeemsSplit, keepNearlyYears, chopIsNotKnockout, mournsNotComments, fixMetEachOther, fixInventedMoreThan, nameCreditedOutlet, lostNotStripped, videoNotPhoto, fixWinnerSurnameFromGlossary, hardcoreIsNotBloody, championCalledRival, liveEventCardOnTv, namePWInsider, fixMyReasonInQuote, dropInlineWinner, dropVpnAdvert, demoteMainEventWhileOn, fixInventedEntrantCount, fixMostOfYearAsWhole, fixArenaColiseo, fixTournamentAsNewTitle, fixDroppedSurnames, weekdayNotInSource, nameTheProgramme, dropPromotionAfterName, careerChangeNotInSource, addressIsNotVenue, returnDateNotAnnounced, fixOfferedHelp, restoreEnglishTitle, fixExAsOpponent, fixCountInEachMatch, mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixPreviousRatingDay, fixSpanAlreadyPassed, fixWeekendAsWeekly, fixGuessedNiece, fixWrongWorldChampion, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, worldTagTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixFormerTntChampion, keepHeadlineDoubt, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, fixGroupStageAsTournamentEnd, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, weaponsMatchNotInSource, shortSourceAllowsShortBody, dropRepeatedEnglishQuote, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, sameDeathStory, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -3065,7 +3065,19 @@ export function duplicateTitleDateSuffix(source: string, body: string, iso: stri
   return `${Number(iso.slice(8, 10))} ${AR_MONTH_NAMES[Number(iso.slice(5, 7)) - 1]}`;
 }
 
-export function alignTitleDateToSource(title: string, source: string, body = ""): string {
+/**
+ * «NWA Powerrr Results (12/19)» names no year and the headline said 2023, in December 2026 (INCIDENTS #1836). With no year in
+ * the source, the show's year is the one that puts its day nearest to the day the source published. Null: keep the title's year.
+ */
+export function yearOfShow(m: number, d: number, source: string, postDate: string): number | null {
+  const posted = Date.parse(postDate);
+  if (!posted || /(?<!\d)20\d{2}(?!\d)|\(\d{1,2}\/\d{1,2}\/\d{2}\)/.test(String(source || ""))) return null;
+  const y = new Date(posted).getUTCFullYear();
+  const away = (year: number) => Math.abs(Date.UTC(year, m, d) - posted);
+  return [y - 1, y, y + 1].sort((a, b) => away(a) - away(b))[0];
+}
+
+export function alignTitleDateToSource(title: string, source: string, body = "", postDate = ""): string {
   const md = sourceShowMonthDay(source);
   if (!md) return title;
   let { m, d } = md;
@@ -3074,7 +3086,7 @@ export function alignTitleDateToSource(title: string, source: string, body = "")
   // that month, one day away, and never the headline's day, the title follows the body.
   const bodyDays = [...String(body || "").matchAll(new RegExp(`(?<!\\d)(\\d{1,2})\\s+${AR_MONTHS[m]}`, "g"))].map(x => +x[1]);
   if (bodyDays.length && !bodyDays.includes(d) && new Set(bodyDays).size === 1 && Math.abs(bodyDays[0] - d) === 1) d = bodyDays[0];
-  return String(title || "").replace(new RegExp(`\\((\\d{1,2}|أول)\\s+(${AR_MONTHS.join("|")})\\s+(\\d{4})\\)`), (_all, _d, _mo, y) => `(${d} ${AR_MONTHS[m!]} ${y})`);
+  return String(title || "").replace(new RegExp(`\\((\\d{1,2}|أول)\\s+(${AR_MONTHS.join("|")})\\s+(\\d{4})\\)`), (_all, _d, _mo, y) => `(${d} ${AR_MONTHS[m!]} ${yearOfShow(m, d, source, postDate) ?? y})`);
 }
 
 export function recentShowNames(hours: number = 24, newsDir: string = NEWS_DIR): string[] {
@@ -5422,7 +5434,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
 
   // The headline's date is put right from the source BEFORE the checks: «(15 ديسمبر 2026)», the UTC day, on the results of
   // 14 December refused the John Cena Classic report again and again, though the line that fixes it was further down (INCIDENTS #1671).
-  draft.title = alignTitleDateToSource(draft.title, `${postUrl} ${rawTitle}`, draft.body);
+  draft.title = alignTitleDateToSource(draft.title, `${postUrl} ${rawTitle}`, draft.body, sourceDate);
   if (!options.manual) draft.title = datedColumnTitle(draft.title, decodeHtmlEntities(rawTitle), postUrl);
   const sourceDay = sourceShowMonthDay(`${postUrl} ${rawTitle}`);
   // the announcement's own tweet still in English under a story that already tells it (INCIDENTS #1769)
@@ -5718,7 +5730,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     draft = { ...draft, title: dropUrgency(draft.title), body: dropUrgency(draft.body) };
   }
   // "Shelved" is a pause, never «يلغي» (INCIDENTS #291).
-  draft = { ...draft, title: dropPromotionAfterName(careerChangeNotInSource(returnDateNotAnnounced(mvpIsWholeRoster(shelvedNotCancelled(draft.title, plainText), plainText), rawTitle), `${rawTitle}\n${plainText}`), rawTitle), body: nameTheProgramme(addressIsNotVenue(mvpIsWholeRoster(forumIsAVenue(shelvedNotCancelled(draft.body, plainText), plainText), plainText)), plainText) };
+  draft = { ...draft, title: dropPromotionAfterName(careerChangeNotInSource(returnDateNotAnnounced(mvpIsWholeRoster(shelvedNotCancelled(draft.title, plainText), plainText), rawTitle), `${rawTitle}\n${plainText}`), rawTitle), body: nameTheProgramme(stillScheduled(ageDecadeFromSource(addressIsNotVenue(mvpIsWholeRoster(forumIsAVenue(shelvedNotCancelled(draft.body, plainText), plainText), plainText)), plainText), plainText), plainText) };
   // «أدائه الحالي في WWE» for "his current work in AEW", and «25 ديسمبر المقبل» in December (INCIDENTS #1685).
   {
     const fix = (t: string) => nextMonthIsThisMonth(currentWorkPromotion(worldTagTitleFromSource(womensTitleFromSource(t, `${rawTitle}\n${plainText}`), `${rawTitle}\n${plainText}`), plainText), new Date());
@@ -5772,7 +5784,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   if (!isShowResultsArticle(rawTitle, plainText)) rewritten.title = tonightInTitle(rewritten.title);
   rewritten.title = dropTimezoneFromTitle(rewritten.title);
   // A results report's title date is the show's (US) date from the source, never today's UTC date
-  rewritten.title = alignTitleDateToSource(rewritten.title, `${postUrl} ${rawTitle}`, draft.body);
+  rewritten.title = alignTitleDateToSource(rewritten.title, `${postUrl} ${rawTitle}`, draft.body, sourceDate);
   // These date steps run after the blocking checks: a title they cut goes back to the checked one (INCIDENTS #1773)
   if (/\s(?:ال|لل)$/.test(rewritten.title)) rewritten.title = draft.title;
   finalBody = draft.body;
