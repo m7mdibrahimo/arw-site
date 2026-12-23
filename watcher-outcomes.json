@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-23T00:23:38.171Z"
+ },
  "https://www.ringsidenews.com/blake-monroe-calls-out-wrestlers-who-use-blood-hardcore-matches-just-get-attention": {
   "reason": "المراجعة رفضته: فعل مثنى («يكرهان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -24,11 +29,6 @@
   "tries": 8,
   "lastTry": "2026-12-23T00:09:54.743Z",
   "checks": "09ce70af5a"
- },
- "https://www.wrestlinginc.com/2353622/wwe-nxt-december-22-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-23T00:04:23.154Z"
  },
  "https://www.fightful.com/wrestling/blake-monroe-feels-some-people-do-blood-for-attention-with-no-story-behind-it": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
