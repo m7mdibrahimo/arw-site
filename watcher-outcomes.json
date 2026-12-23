@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/thekla-reveals-japanese-wrestling-fans-sent-her-death-threats-wanted-her-deported": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T14:08:36.642Z"
+ },
  "https://www.wrestlinginc.com/2351665/raquel-rodriguez-passing-wwe-bronson-reed-jermaine-haley": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -42,6 +47,22 @@
   "retry": false,
   "at": "2026-12-23T14:02:15.037Z"
  },
+ "https://www.ringsidenews.com/mvp-admits-he-no-respect-tony-atlas-bitter-las-vegas-encounter": {
+  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يطيقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T14:01:50.191Z",
+  "tries": 1,
+  "lastTry": "2026-12-23T14:01:50.191Z",
+  "checks": "e865414356"
+ },
+ "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-23T14:00:24.097Z",
+  "tries": 4,
+  "lastTry": "2026-12-23T14:00:24.097Z",
+  "checks": "e865414356"
+ },
  "https://www.fightful.com/wrestling/orange-cassidy-if-someone-says-they-predicted-aews-success-theyre-wrong": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -53,14 +74,6 @@
   "at": "2026-12-23T13:55:36.668Z",
   "tries": 2,
   "lastTry": "2026-12-23T13:55:36.668Z",
-  "checks": "e865414356"
- },
- "https://www.ringsidenews.com/paul-london-accuses-wwe-rewarding-terrible-people-instead-good-employees": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T13:55:27.999Z",
-  "tries": 3,
-  "lastTry": "2026-12-23T13:55:27.999Z",
   "checks": "e865414356"
  },
  "https://www.ringsidenews.com/paul-london-calls-undertaker-mafia-boss-mark-himself": {
@@ -2399,21 +2412,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-17T22:06:17.930Z"
- },
- "https://www.ringsidenews.com/aew-trillertv-reach-agreement-52-million-judgment-unpaid-revenue-lawsuit": {
-  "reason": "المراجعة رفضته: فعل مثنى («يتوصلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-17T22:05:04.007Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T22:05:04.007Z",
-  "checks": "6159651d1f"
- },
- "https://www.ringsidenews.com/shaquille-oneal-teases-ring-appearance-aew-revolution-2027": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T21:57:46.899Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T21:57:46.899Z",
-  "checks": "6159651d1f"
  }
 }
