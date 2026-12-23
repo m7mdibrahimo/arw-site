@@ -116,7 +116,10 @@ eleventyExcludeFromCollections: true
   </url>
   {% endif %}{% endfor %}
   {#- «بث مباشر» (INCIDENTS #1537): the section, each program's standing page, and each show's live page while it is up -#}
+  {#- a show's live page is up before the show starts: its day is never later than the build's own day (INCIDENTS #1830) -#}
+  {%- set today = buildTime | isoDay %}
   {%- set liveNow = liveIndex[0].start.slice(0, 10) if (liveIndex and liveIndex.length) else latestDate %}
+  {%- set liveNow = today if liveNow > today else liveNow %}
   <url>
     <loc>https://arab-wrestling.com/live/</loc>
     <lastmod>{{ liveNow }}</lastmod>
@@ -134,7 +137,7 @@ eleventyExcludeFromCollections: true
   {%- for l in liveIndex %}
   <url>
     <loc>https://arab-wrestling.com/live/{{ l.key }}/</loc>
-    <lastmod>{{ l.start.slice(0, 10) }}</lastmod>
+    <lastmod>{{ today if l.start.slice(0, 10) > today else l.start.slice(0, 10) }}</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.7</priority>{% if l.image %}
     <image:image><image:loc>{{ ("https://arab-wrestling.com" + l.image) if l.image.charAt(0) == "/" else l.image }}</image:loc></image:image>{% endif %}
