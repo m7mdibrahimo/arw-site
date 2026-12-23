@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/undertaker-reacts-aaa-wrestler-centellas-death-following-tragic-car-accident": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-23T02:36:38.625Z"
+ },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,13 +2415,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-17T17:47:41.296Z"
- },
- "https://www.ringsidenews.com/wwe-raw-expected-move-earlier-start-time-final-two-episodes-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-17T17:32:43.657Z",
-  "tries": 8,
-  "lastTry": "2026-12-17T17:32:43.657Z",
-  "checks": "f149566c3f"
  }
 }
