@@ -166,6 +166,6 @@ if (require.main === module) {
   runLiveResultsUpdater({ dryRun: process.argv.includes("--dry-run") })
     .then(n => console.log(`[Live Results] Done: ${n} article(s) rewritten.`))
     // «نزالات العرض» for the show pages, from the settled results stories (INCIDENTS #1784)
-    .then(() => import("./show-cards")).then(m => m.runShowCards()).then(n => console.log(`[Show Cards] Done: ${n} card(s).`))
+    .then(() => import("./show-cards")).then(async m => { const n = await m.runShowCards(); console.log(`[Show Cards] Done: ${n} card(s), ${await m.runOutsideCards()} from English reports.`); })
     .catch(e => { console.error("[Live Results] Fatal:", e); process.exit(0); });
 }
