@@ -889,9 +889,10 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   // «during an interview with "Notsam Wrestling," but…» and Wrestling Inc's closing «please credit "Notsam Wrestling"» (INCIDENTS #1837):
   // the name is in quotes. A nickname («"Stone Cold" Steve Austin») is followed by the rest of the name, so it is never taken.
   const quotedNames = new Map([...src.matchAll(/\binterview(?:ed)? (?:with|on|by|for) (?:the )?["“]([A-Z][^"“”]{2,50}?),?["”](?! [A-Z])/g), ...src.matchAll(/\bplease credit ["“]([A-Za-z\d][^"“”]{2,50}?),?["”](?! (?:and|or|&) ["“])/g)].map((m) => m[1].trim().replace(/[.]$/, "").replace(/^[a-z]/, (c) => c.toUpperCase())).map((n) => [n.toLowerCase().replace(/^the /, ""), n] as const));
-  const outlet = [...quotedNames.values()][0] || "";
+  // «please credit "Sports Illustrated's The Takedown on SI"»: the owner before the programme's own name is dropped (INCIDENTS #1842)
+  const outlet = ([...quotedNames.values()][0] || "").replace(/^[A-Z][\w ]*['’]s (?=The [A-Z])/, "");
   if (quotedNames.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp|\b(?:WWE|AEW|TNA|NXT|ROH|Raw|Smack[Dd]own|Dynamite|Collision)\b/i.test(outlet) && !body.toLowerCase().includes(outlet.replace(/^The /, "").toLowerCase()) && !/(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body)) {
-    const named = body.replace(/(?<![ء-ي])(و?)(?:في|خلال) (?:مقابلة (?:صحفية|إذاعية)(?: (?:جديدة|حديثة|أخيرة))?|تصريحات (?:صحفية|إذاعية))(?= ?[،.:]| عن(?![ء-ي])| [أإ]ن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في مقابلة مع ${outlet}`);
+    const named = body.replace(/(?<![ء-ي])(و?)(?:في|خلال) (?:مقابلة (?:صحفية|إذاعية)(?: (?:جديدة|حديثة|أخيرة))?|(?:لقاء|حوار) (?:صحفي|إذاعي)(?: (?:جديد|حديث|أخير))?|تصريحات (?:صحفية|إذاعية))(?= ?[،.:]| عن(?![ء-ي])| [أإ]ن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في مقابلة مع ${outlet}`);
     return named !== body ? named : nameInOpening(body, `في مقابلة مع ${outlet}`);
   }
   // «في أحد برامج البودكاست» for "Speaking on the Two Man Power Trip of Wrestling podcast," (INCIDENTS #1821)
@@ -904,7 +905,11 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
     .map((m) => m[1].replace(/^the /, "The ")));
   // «في تصريحات صحفية» for "Speaking on Developmentally Speaking, London was asked": a name with no «Show/Podcast/Radio»,
   // taken only when the sentence opens with it and a comma closes it (INCIDENTS #1820)
+  // «Speaking with Muscle Memory at The Big Event, Enzo…» and later «Speaking on Allenownz Wrasslin,» about November (INCIDENTS #1842): the first is
+  // where he said it, a programme named after it is an older appearance
+  const firstTalk = src.search(/(?:^|[.!?]["”]?\s)Speaking (?:to|with) [A-Z]/);
   if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)Speaking (?:(?:to|with) (?:(?:and )?[A-Z][\w'’.-]*,? ){1,8})?on ((?:[A-Z][\w'’&]* (?:(?:and|of|the|to|with|in) )?){0,4}[A-Z][\w'’&]*),/g)) {
+    if (firstTalk >= 0 && m.index! > firstTalk) continue;
     // «Speaking on Coach and Bro, Russo…» (INCIDENTS #1838). «Speaking on Punk and Rollins,» is what he spoke about: those names
     // come back elsewhere in the source, a programme's halves don't. A wrestling show is never the programme.
     if (/\b(?:Raw|RAW|Smack[Dd]own|Dynamite|Collision|Rampage|Impact|iMPACT|Nitro)\b/.test(m[1])) continue;
@@ -917,10 +922,19 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)(?:During|On|In) (?:an?|the)(?: (?:recent|latest|new|newest|most recent))? episode of (?:the |his |her |their )?["“]?((?:[A-Z][\w'’&]*)(?: (?:(?:of|the|and|to|in) )?[A-Z][\w'’&]*){0,5})["”]?(?: with (?:(?:and )?[A-Z][\w'’.-]*,? ?){1,8})?,? ?(?=[A-Z][\w'’.-]* |he |she |the )/g)) {
     if (!/\b(?:Raw|RAW|Smack[Dd]own|Dynamite|Collision|Rampage|Impact|iMPACT|Fusion|Main Event|Evolve|Unreal|Dark Side|Saturday Night|Monday Night|Friday Night|Nitro|Thunder|Netflix)\b/.test(m[1])) found.add(m[1]);
   }
+  // «في لقاء صحفي» for "Speaking with TribSport while promoting…" or "During an interview with OutKick, Austin…" (INCIDENTS #1842): only a story
+  // that already says it was an interview takes the name, so an on-screen talk between two wrestlers is never touched
+  if (!found.size) {
+    const spokenTo = new Set([...src.matchAll(/(?:^|[.!?]["”]?\s)(?:Speaking (?:to|with)|(?:During|In) an? (?:(?:new|recent|exclusive) )?interview with) (?:the )?((?:[A-Z][\w'’&]*)(?: (?:(?:of|the|and) )?[A-Z\d][\w'’&]*){0,4}) ?(?:,|(?:ahead of|while promoting|at|on (?:January|February|March|April|May|June|July|August|September|October|November|December))\b)/g)].map((m) => m[1]));
+    const who = [...spokenTo][0] || "";
+    if (spokenTo.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp|\b(?:WWE|AEW|TNA|NXT|ROH)\b/i.test(who) && !body.includes(who) && !/(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body)) {
+      return body.replace(/(?<![ء-ي])(و?)(?:في|خلال) (?:مقابلة (?:صحفية|إذاعية)(?: (?:جديدة|حديثة|أخيرة))?|(?:لقاء|حوار) (?:صحفي|إذاعي)(?: (?:جديد|حديث|أخير))?)(?= ?[،.:]| عن(?![ء-ي])| [أإ]ن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في مقابلة مع ${who}`);
+    }
+  }
   if (found.size !== 1) return body;
   const name = [...found][0];
   if (/Fightful|Ringside|Wrestling Inc|WrestleTalk|WWE|AEW|TNA|NXT|ROH|Sapp/i.test(name) || /(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body) || body.includes(name.replace(/^The /, ""))) return body;
-  const named = body.replace(/(?<![ء-ي])(و?)في (?:مقابلة|تصريحات) (?:صحفية|إذاعية)(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
+  const named = body.replace(/(?<![ء-ي])(و?)في (?:(?:مقابلة|تصريحات) (?:صحفية|إذاعية)|(?:لقاء|حوار) (?:صحفي|إذاعي))(?= ?[،.]| عن(?![ء-ي])| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
   if (named !== body) return named;
   // «أوضح روسو في تصريحاته أن» (INCIDENTS #1838)
   const remarks = body.replace(/(?<![ء-ي])(و?)في تصريحات(?:ه|ها)(?= ?[،.]| أن(?:ه|ها|هم)?(?![ء-ي]))/, `$1في برنامج ${name}`);
