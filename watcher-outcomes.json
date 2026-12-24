@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/aew-collision-holiday-bash-spoilers-december-26-2026": {
+  "reason": "المراجعة رفضته: في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
+  "retry": true,
+  "at": "2026-12-24T17:45:54.752Z",
+  "tries": 2,
+  "lastTry": "2026-12-24T17:45:54.752Z",
+  "checks": "58462cff3c"
+ },
  "https://www.wrestlinginc.com/2356312/wwe-natalya-seth-rollins-cm-punk-reacts-sharing-kiss-live-event": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يطيقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -38,14 +46,6 @@
   "at": "2026-12-24T17:40:42.340Z",
   "tries": 1,
   "lastTry": "2026-12-24T17:28:40.148Z",
-  "checks": "58462cff3c"
- },
- "https://www.ringsidenews.com/aew-collision-holiday-bash-spoilers-december-26-2026": {
-  "reason": "المراجعة رفضته: في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
-  "retry": true,
-  "at": "2026-12-24T17:24:42.063Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T17:24:42.063Z",
   "checks": "58462cff3c"
  },
  "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
