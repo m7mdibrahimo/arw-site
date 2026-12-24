@@ -252,6 +252,13 @@ export function fixPlainDuals(text: string): string {
   if (!text) return text;
   const noDualAfter = `(?![${AR}])(?!\\s+[${AR}]+(?:ين|ان)(?![${AR}]))`;
   return text
+    // «عرض X وY التمهيديان لعرض Worlds End»، «أقيم العرضان متتاليين»، «حقق العرضان أعلى أرقام لهما»: refused the joint
+    // Dynamite/Collision ratings report in every try for 16 hours (INCIDENTS #1848)
+    .replace(new RegExp(`(?<=[A-Za-z]\\s)(?:(?:التمهيديان|التمهيديين)\\s+لعرض|(?:اللذان|اللذين)\\s+سبقا\\s+عرض)(?![${AR}])`, "g"), "قبل عرض")
+    .replace(new RegExp(`(?<![${AR}])([وف]?)(أقيم|بث)\\s+العرضان\\s+(?:متتاليين|متتاليان)(?![${AR}])`, "g"), "$1$2ت العروض متتالية")
+    .replace(new RegExp(`(?<![${AR}])([وف]?(?:حقق|سجل|شهد|ليحقق|ليسجل|يحقق|يسجل))\\s+العرضان((?:\\s+(?!لهما|لهم)[${AR}]+){0,3}?)\\s+(?:(?:لهما|لهم)|(مستويات|أرقام|نسب)(?:هما|هم))(?![${AR}])`, "g"),
+      (_m, verb: string, mid: string, noun?: string) => `${verb} كل عرض${mid} ${noun ? `${noun}ه` : "له"}`)
+    .replace(new RegExp(`(?<![${AR}])([وف]?(?:حقق|سجل|شهد|ليحقق|ليسجل|يحقق|يسجل))\\s+العرضان${noDualAfter}`, "g"), "$1 كل عرض")
     // «في آخر عرضين لعام 2026», «بتسجيل عرضين في ليلة واحدة» refused the Raw start-time story in every try (INCIDENTS #1748)
     .replace(new RegExp(`(?<![${AR}])([وفبل]?آخر)\\s+(?:(عرضين)|حلقتين)\\s+(?:(?:من|في|ل)\\s*)?(?=(?:عام|سنة)\\s)`, "g"), (_m, pre: string, show?: string) => `${pre} ${show ? "عروض" : "حلقات"} `)
     .replace(new RegExp(`(?<![${AR}])([وفبل]?)(?:ال)(عرض|حلقت)ين\\s+(الأخير|القادم|المقبل)ت?ين(?![${AR}])`, "g"), (_m, pre: string, n: string, adj: string) => `${pre === "ل" ? "لل" : pre + "ال"}${n === "عرض" ? "عروض" : "حلقات"} ${adj}ة`)
