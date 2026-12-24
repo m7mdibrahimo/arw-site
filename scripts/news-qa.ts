@@ -1022,6 +1022,17 @@ export function reviewCrewNamed(body: string, source: string): string {
   return text.replace(/(?<=(?<![ء-ي])(?:رأى|يرى|شعر|يشعر|اعتبر|يعتبر|وجد|أشاد|انتقد|قال|أكد|أوضح) )فريق العمل(?![ء-ي])/, "فريق عمل موقع Wrestling Inc.");
 }
 
+/** «لخوض نزال ثلاثي ضد ميستيكو وماسكارا دورادا ومايك بيلي» for a "trios match" (INCIDENTS #1852): three against three is
+ *  «نزال فرق سداسي»; «نزال ثلاثي» is a Triple Threat. Only when the source names no three-way of any kind. */
+export function triosNotTripleThreat(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\btrios (?:match|bout|action|tag)/i.test(src) || /\b(?:triple[-\s]threat|(?:three|3)[-\s](?:way|corners?))\b/i.test(src)) return text;
+  return String(text || "")
+    .replace(/(?<![ء-ي])([وفبلك]?)النزال الثلاثي(?![ء-ي])/g, "$1نزال الفرق السداسي")
+    .replace(/(?<![ء-ي])للنزال الثلاثي(?![ء-ي])/g, "لنزال الفرق السداسي")
+    .replace(/(?<![ء-ي])([وفبلك]?)نزال(ا?) ثلاثي(ا?)(?![ء-ي])/g, (_m, p, a, b) => `${p}نزال${a} فرق سداسي${b}`.replace("نزالا فرق سداسيا", "نزال فرق سداسيا"));
+}
+
 /** «غياب آيو سكاي عن الحلبات لأسباب مرضية» when the source only says she "is out for the foreseeable future" (INCIDENTS #1843): the
  *  reason is dropped unless the source speaks of health at all. */
 export function healthReasonNotInSource(text: string, source: string): string {
