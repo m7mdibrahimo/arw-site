@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-24T17:14:28.650Z",
+  "tries": 8,
+  "lastTry": "2026-12-24T17:14:28.650Z",
+  "checks": "c2635ae230"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -23,14 +31,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T17:14:08.760Z"
- },
- "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-24T16:57:10.403Z",
-  "tries": 7,
-  "lastTry": "2026-12-24T16:57:10.403Z",
-  "checks": "c2635ae230"
  },
  "https://www.fightful.com/wrestling/athena-hits-1475-days-as-roh-womens-world-champion-passes-hulk-hogans-1474-day-wwf-title-reign": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
