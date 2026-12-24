@@ -14566,6 +14566,7 @@
  {"wrong":"(?<![ء-ي])(?<p>[وف]?)(?<a>بتثبيت|تثبيت) بحركة (?:شاربشوتر|شاربسووتر|شاربسوتر)(?![ء-ي])","right":"$<p>بحركة الإخضاع شاربشوتر","regex":true,"note":"Sharpshooter حركة إخضاع مش تثبيت (INCIDENTS #1846)"},
  {"wrong":"(?<![ء-ي])حركة 450 درجة(?![ء-ي])","right":"حركة 450 سبلاش","regex":true,"note":"450 Splash اسم الحركة (INCIDENTS #1846)"},
  {"wrong":"(?<![ء-ي])(?<n>[وفبل]?(?:تعادلهم|تعادله|تعادلها)) لمدة (?<m>\\d+) دقيقة(?![ء-ي])","right":"$<n> بعد انتهاء وقت النزال المحدد بـ$<m> دقيقة","regex":true,"note":"«20-minute time limit draw» = تعادل بانتهاء الوقت (INCIDENTS #1846)"},
- {"wrong":"(?<![ء-ي])(?<x>ثوان|ثوان[يٍ]) معدودات(?![ء-ي])","right":"$<x> فقط","regex":true,"note":"تعبير ثقيل (INCIDENTS #1846)"}
+ {"wrong":"(?<![ء-ي])(?<x>ثوان|ثوان[يٍ]) معدودات(?![ء-ي])","right":"$<x> فقط","regex":true,"note":"تعبير ثقيل (INCIDENTS #1846)"},
+ {"wrong":"(?<![ء-ي])ضمن عرض (?<x>[A-Z][\\w'’]*(?: [A-Z][\\w'’]*){0,3}) من عرض (?<s>(?:AEW|WWE|TNA|ROH) (?:Dynamite|Collision|Rampage|RAW|SmackDown|NXT|Impact))(?![\\w])","right":"في عرض $<s> $<x>","regex":true,"note":"«AEW Dynamite Holiday Bash» اسم عرض واحد، مش عرض من عرض (INCIDENTS #1847)"}
  ]
 }

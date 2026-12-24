@@ -1007,6 +1007,14 @@ export function heldAfterPublish(text: string, source: string, postDate: string)
   });
 }
 
+/** «رأى فريق العمل أن التوقيت لم يكن مناسبا» in a hated/loved review that never says whose crew it is (INCIDENTS #1847): the first
+ *  mention gets the outlet's name when the source speaks of "the Wrestling Inc. crew". */
+export function reviewCrewNamed(body: string, source: string): string {
+  const text = String(body || "");
+  if (!/\bWrestling Inc\.? (?:crew|staff|team)\b/i.test(String(source || "")) || /Wrestling ?Inc/i.test(text)) return text;
+  return text.replace(/(?<=(?<![ء-ي])(?:رأى|يرى|شعر|يشعر|اعتبر|يعتبر|وجد|أشاد|انتقد|قال|أكد|أوضح) )فريق العمل(?![ء-ي])/, "فريق عمل موقع Wrestling Inc.");
+}
+
 /** «غياب آيو سكاي عن الحلبات لأسباب مرضية» when the source only says she "is out for the foreseeable future" (INCIDENTS #1843): the
  *  reason is dropped unless the source speaks of health at all. */
 export function healthReasonNotInSource(text: string, source: string): string {
