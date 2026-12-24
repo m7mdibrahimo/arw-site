@@ -1,4 +1,27 @@
 {
+ "https://www.ringsidenews.com/gail-kim-says-tna-fumbled-big-time-mustafa-alis-aew-debut": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T13:17:30.998Z"
+ },
+ "https://www.ringsidenews.com/why-wwe-employees-warned-not-nod-while-vince-mcmahon-talking": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T13:16:18.521Z"
+ },
+ "https://www.ringsidenews.com/wwe-nixed-plans-jimmy-fallon-win-championship": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-24T13:14:41.427Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T13:14:41.427Z",
+  "checks": "1ad7bd1e3e"
+ },
+ "https://www.ringsidenews.com/gcw-owner-brett-lauderdale-claims-trillertv-still-charging-subscribers-despite-collapse": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T13:13:57.206Z"
+ },
  "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-24": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2395,28 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T18:50:29.633Z"
- },
- "https://www.ringsidenews.com/tna-wrestlings-2027-touring-schedule-through-june-revealed": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T18:33:20.844Z"
- },
- "https://www.fightful.com/wrestling/wwe-has-discussed-expanding-2027-wwe-royal-rumble-matches-from-30-participants-to-40": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T18:12:29.128Z"
- },
- "https://www.wrestlinginc.com/2350249/wwe-smackdown-viewership-ratings-december-11-2026": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chelsea Green",
-  "retry": true,
-  "at": "2026-12-18T17:40:04.397Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T17:40:04.397Z",
-  "checks": "7b06f4b66e"
- },
- "https://www.ringsidenews.com/kayla-braxton-exposes-fan-telling-her-move-jeffrey-epstein-files": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T17:35:52.848Z"
  }
 }

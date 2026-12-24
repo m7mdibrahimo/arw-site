@@ -1,8 +1,5 @@
 {
   "processedIds": [
-    802277556,
-    802277572,
-    802277603,
     802277593,
     802277608,
     802277620,
@@ -999,9 +996,23 @@
     802287223,
     802287678,
     802287637,
-    802287659
+    802287659,
+    802287646,
+    802287671,
+    802287654
   ],
-  "lastChecked": "2026-12-24T13:09:41.178Z",
+  "lastChecked": "2026-12-24T13:17:31.000Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "WWE Nixed Plans for Jimmy Fallon to Win a Championship",
+      "link": "https://www.ringsidenews.com/wwe-nixed-plans-jimmy-fallon-win-championship/",
+      "guid": "https://www.ringsidenews.com/?p=2287664",
+      "pubDate": "Thu, 24 Dec 2026 13:08:06 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-nixed-plans-for-jimmy-fallon-to-win-a-championship-33.jpg?x57378",
+      "categories": [
+        "WWE News"
+      ]
+    }
+  ]
 }
