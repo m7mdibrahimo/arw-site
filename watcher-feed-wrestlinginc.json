@@ -1,5 +1,15 @@
 [
   {
+    "id": 2298852078,
+    "link": "https://www.wrestlinginc.com/2356071/aew-dynamite-ilja-dragunov-lee-moriarty-defends-national-title/",
+    "date": "Thu, 24 Dec 2026 01:49:57 +0000",
+    "date_gmt": "2026-12-24T01:49:57.000Z",
+    "title": {
+      "rendered": "Ilja Dragunov Defends National Title Against Lee Moriarty On AEW Dynamite"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/ilja-dragunov-defends-national-title-against-lee-moriarty-on-aew-dynamite/l-intro-1798076894.jpg"
+  },
+  {
     "id": 3629950077,
     "link": "https://www.wrestlinginc.com/2356057/aew-tony-khan-will-ospreay-injury-return/",
     "date": "Thu, 24 Dec 2026 00:45:47 +0000",
@@ -35,7 +45,7 @@
     "date": "Wed, 23 Dec 2026 22:00:00 +0000",
     "date_gmt": "2026-12-23T22:00:00.000Z",
     "title": {
-      "rendered": "AEW Dynamite Holiday Bash Results 12/23/26 W/ Live Updates: Ilja Dragunov Defends"
+      "rendered": "AEW Dynamite Holiday Bash Results 12/23/26 W/ Live Updates: Women's Trio Action"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-holiday-bash-results-122326-w-live-updates/l-intro-1797997788.jpg"
   },
@@ -188,15 +198,5 @@
       "rendered": "Kendal Grey Outlasts Thea Hail To Retain WWE NXT Women's Title"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/kendal-grey-outlasts-thea-hail-to-retain-wwe-nxt-womens-title/l-intro-1797992896.jpg"
-  },
-  {
-    "id": 3312656337,
-    "link": "https://www.wrestlinginc.com/2351437/charlotte-flair-sami-zayn-kevin-owens-forever-wwe-rivalry-becky-lynch/",
-    "date": "Wed, 23 Dec 2026 02:00:00 +0000",
-    "date_gmt": "2026-12-23T02:00:00.000Z",
-    "title": {
-      "rendered": "Charlotte Flair Says Sami Zayn & Kevin Owens Remind Her Of 'Forever' WWE Rivalry"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/charlotte-flair-says-sami-zayn-kevin-owens-remind-her-of-forever-wwe-rivalry/l-intro-1797713586.jpg"
   }
 ]
