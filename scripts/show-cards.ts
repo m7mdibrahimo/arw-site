@@ -10,7 +10,7 @@ import crypto from "crypto";
 import matter from "gray-matter";
 import { queryGemini, geminiQuotaExhausted } from "./fightful-watcher";
 const { storyFor, checkCard, programOf, dayOf } = require("../lib/show-cards.cjs");
-const { cardFromPost, reportFor, programFor, namesFrom, goodNames, looksLikeName } = require("../lib/english-results.cjs");
+const { cardFromPost, monthlyPage, episodeOf, reportFor, programFor, namesFrom, goodNames, looksLikeName } = require("../lib/english-results.cjs");
 
 const ROOT = process.cwd();
 const OUT = path.join(ROOT, "editorial", "show-cards");
@@ -143,8 +143,14 @@ export async function runOutsideCards(ask: typeof queryGemini = queryGemini, get
     }
     next[slug] = { tries: (had?.tries || 0) + 1, at: now };
     const found = reportFor(show, lists.get(key), shows, now), full = found && await read(`/${found.id}?_fields=link,content`);
-    if (!full?.content?.rendered) { console.log(`[Show Cards] ${slug}: no English report of that evening yet`); continue; }
-    const post = { link: found.link, html: full.content.rendered };
+    let post = full?.content?.rendered ? { link: found.link, html: full.content.rendered } : null;
+    const monthly = !post && monthlyPage(show);
+    if (monthly) {
+      const r = await get(monthly, { headers: { ...HEADERS, Accept: "text/html" }, signal: AbortSignal.timeout(30_000) }).catch(() => null);
+      const own = r && r.ok ? episodeOf(show, await r.text().catch(() => "")) : null;
+      if (own) post = { link: monthly, html: own };
+    }
+    if (!post) { console.log(`[Show Cards] ${slug}: no English report of that evening yet`); continue; }
     let out = cardFromPost(post, namesFrom(mine, site));
     const unknown = out.unknown.filter(looksLikeName).slice(0, 25);
     const calls = Number(JSON.parse(fs.readFileSync(path.join(ROOT, "watcher-state.json"), "utf8")).apiCallsToday) || 0;
@@ -157,10 +163,10 @@ export async function runOutsideCards(ask: typeof queryGemini = queryGemini, get
         if (again.card) { out = again; Object.assign(mine, good); fs.writeFileSync(NAMES, JSON.stringify(Object.fromEntries(Object.entries(mine).sort(([a], [b]) => (a < b ? -1 : 1))), null, 1) + "\n"); }
       }
     }
-    if (!out.card) { console.warn(`[Show Cards] ⚠️ ${slug}: ${out.error} of ${found.link}`); continue; }
+    if (!out.card) { console.warn(`[Show Cards] ⚠️ ${slug}: ${out.error} of ${post.link}`); continue; }
     fs.writeFileSync(file, JSON.stringify(out.card, null, 1) + "\n");
     delete next[slug]; made++;
-    console.log(`[Show Cards] ✅ ${slug}: ${out.card.matches.length} matches from ${found.link}`);
+    console.log(`[Show Cards] ✅ ${slug}: ${out.card.matches.length} matches from ${post.link}`);
   }
   if (JSON.stringify(next) !== before) fs.writeFileSync(OUTSIDE, JSON.stringify(next, null, 1) + "\n");
   return made;

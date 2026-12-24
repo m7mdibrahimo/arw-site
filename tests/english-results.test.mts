@@ -50,3 +50,17 @@ test("an AI's spelling is taken only when it is a plain Arabic name (INCIDENTS #
   assert.equal(E.looksLikeName("Jacy Jayne due to Fatal Influence interfering"), false);
   for (const ar of Object.values(read("editorial/show-card-names.json")) as string[]) assert.match(ar, /^[\u0621-\u064A ()]+$/, ar);
 });
+
+test("WWE Main Event is read from its own date on the month's page (INCIDENTS #1856)", () => {
+  const show = { program_name: "WWE Main Event", title: "WWE Main Event 17.12.2026", event_date: "2026-12-17", file: "x.md" };
+  assert.equal(E.monthlyPage(show), "https://www.smarkoutmoment.com/2026/12/wwe-main-event-results-december-2026.html");
+  assert.equal(E.monthlyPage({ ...show, program_name: "WWE RAW" }), null);
+  const page = '<h3 style="x">WWE MAIN EVENT RESULTS: DECEMBER 9, 2026</h3><ul><li>Giulia defeated Candice LeRae by pinfall after a face stomp.</li></ul>'
+    + '<h3>WWE MAIN EVENT #742 RESULTS: DECEMBER 17, 2026</h3><ul><li>Big Cass defeated Saquon Shugars.</li><li>Los Americanos (Bravo Americano &amp; Rayo Americano) defeated LWO (Joaquin Wilde &amp; Cruz Del Toro).</li><li>Tama Tonga defeated Axiom by pinfall.&nbsp;</li></ul>'
+    + '<h3>WWE MAIN EVENT #743 RESULTS: DECEMBER 23, 2026</h3><ul><li>TBD</li></ul>';
+  const { card } = E.cardFromPost({ link: "https://x/", html: E.episodeOf(show, page) }, names);
+  assert.equal(card.matches.length, 3);
+  assert.ok(!JSON.stringify(card).includes("جوليا"), "another episode's match");
+  assert.equal(E.episodeOf({ ...show, event_date: "2026-12-23" }, page), null, "not filled in yet");
+  assert.equal(E.episodeOf({ ...show, event_date: "2026-12-30" }, page), null);
+});

@@ -1,0 +1,39 @@
+{
+ "hash": "src-543de1c27baa",
+ "place": "",
+ "source": "https://www.wrestlevoice.com/pws/wwe-main-event-results-december-23-2026",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "تايتوم باكسلي",
+    "نيا جاكس"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بيج كاس",
+    "جو هندري"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "شايلو هيل",
+    "كيت ويلسون"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "فريق باكوساي (شينسوكي ناكامورا وكيوكي)",
+    "فريق فراكسيوم (أكسيوم وناثان فرايزر)"
+   ]
+  }
+ ]
+}

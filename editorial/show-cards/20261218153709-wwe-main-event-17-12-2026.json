@@ -1,0 +1,39 @@
+{
+ "hash": "src-114b432ac5b8",
+ "place": "",
+ "source": "https://www.smarkoutmoment.com/2026/12/wwe-main-event-results-december-2026.html",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بيج كاس",
+    "ساكوان شوجرز"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "جواكين وايلد وكروز ديل تورو",
+    "فريق لوس أمريكانوس (برافو أمريكانو ورايو أمريكانو)"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جو هندري",
+    "ناراكو"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أكسيوم",
+    "تاما تونغا"
+   ]
+  }
+ ]
+}
