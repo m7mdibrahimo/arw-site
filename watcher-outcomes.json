@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-24T16:04:41.845Z",
+  "tries": 6,
+  "lastTry": "2026-12-24T16:04:41.845Z",
+  "checks": "a26b8b7122"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -38,14 +46,6 @@
   "at": "2026-12-24T15:55:46.896Z",
   "tries": 1,
   "lastTry": "2026-12-24T15:55:46.896Z",
-  "checks": "a26b8b7122"
- },
- "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-24T15:52:17.742Z",
-  "tries": 5,
-  "lastTry": "2026-12-24T15:52:17.742Z",
   "checks": "a26b8b7122"
  },
  "https://www.wrestlinginc.com/2356124/wwe-raw-bully-ray-pg-13-chad-gable-ethan-page": {
