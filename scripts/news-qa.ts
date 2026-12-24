@@ -1041,6 +1041,18 @@ export function nicknameNotTitle(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])([وفبلك]?)لقب(ا?) جديد(ا?)(?![ء-ي])/g, "$1اسم شهرة جديد$3");
 }
 
+/** «وأوضح لي أنه كان مترددا» for "Lee admitted that…" (Dragon Lee, INCIDENTS #1861): the surname alone reads as «to me». Outside quotes,
+ *  after a speaking or acting verb, it becomes the full name — only when the story names exactly one person whose surname is «لي». */
+export function fullNameForLee(body: string, names: Record<string, string>): string {
+  const text = String(body || "");
+  const people = [...new Set(Object.values(names))].filter((n) => / لي$/.test(n) && new RegExp(`(?<![ء-ي])[وفبلك]?${n}(?![ء-ي])`).test(text));
+  if (people.length !== 1) return text;
+  const verbs = "أوضح|أشار|قال|أكد|كشف|ذكر|أضاف|صرح|تحدث|اعترف|روى|شرح|تابع|اختتم|واصل|علق|رد|شدد|نفى|لفت|قارن|استعاد|تطرق|أعرب|عبر|استذكر|وصف|رأى|فاز|خسر|واجه|يوضح|يشير|يقول|يؤكد|يكشف|يذكر|يضيف|يصرح|يتحدث|يعترف|يروي|يشرح|يتابع|يختتم|يواصل|يعلق|يرد|يشدد|يرى|يتذكر|يواجه";
+  const lone = new RegExp(`(?<![ء-ي])([وف]?(?:${verbs})) لي(?![ء-ي])`, "g");
+  return text.split("\n").map((line) => /^\s*>/.test(line) ? line
+    : line.split(/(«[^»]*(?:»|$)|"[^"]*(?:"|$)|“[^”]*(?:”|$))/).map((part, i) => i % 2 ? part : part.replace(lone, `$1 ${people[0]}`)).join("")).join("\n");
+}
+
 /** «غياب آيو سكاي عن الحلبات لأسباب مرضية» when the source only says she "is out for the foreseeable future" (INCIDENTS #1843): the
  *  reason is dropped unless the source speaks of health at all. */
 export function healthReasonNotInSource(text: string, source: string): string {
