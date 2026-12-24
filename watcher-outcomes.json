@@ -1,4 +1,49 @@
 {
+ "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:01.359Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:01.269Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:00.896Z"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:00.679Z"
+ },
+ "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:00.538Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:00.430Z"
+ },
+ "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:00.315Z"
+ },
+ "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:00.198Z"
+ },
+ "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T02:19:00.103Z"
+ },
  "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
   "retry": true,
@@ -6,51 +51,6 @@
   "tries": 1,
   "lastTry": "2026-12-24T02:11:42.790Z",
   "checks": "cc9f80413e"
- },
- "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:21.140Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:21.001Z"
- },
- "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:20.412Z"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:20.071Z"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:19.852Z"
- },
- "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:19.681Z"
- },
- "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:19.502Z"
- },
- "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:19.300Z"
- },
- "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:10:19.156Z"
  },
  "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026": {
   "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال فرق ثلاثي — اكتب الفائز زي المصدر وبالماضي",
