@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2356312/wwe-natalya-seth-rollins-cm-punk-reacts-sharing-kiss-live-event": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يطيقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-24T17:48:04.678Z",
+  "tries": 2,
+  "lastTry": "2026-12-24T17:48:04.678Z",
+  "checks": "58462cff3c"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -30,14 +38,6 @@
   "at": "2026-12-24T17:45:54.752Z",
   "tries": 2,
   "lastTry": "2026-12-24T17:45:54.752Z",
-  "checks": "58462cff3c"
- },
- "https://www.wrestlinginc.com/2356312/wwe-natalya-seth-rollins-cm-punk-reacts-sharing-kiss-live-event": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يطيقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-24T17:44:30.348Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T17:44:30.348Z",
   "checks": "58462cff3c"
  },
  "https://www.fightful.com/wrestling/vic-joseph-recalls-beth-phoenix-gifting-him-with-edges-royal-rumble-elbow-pads-before-she-left-wwe": {
