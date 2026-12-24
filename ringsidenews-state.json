@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802277592,
     802277524,
     802277546,
     802277544,
@@ -999,23 +998,10 @@
     802287404,
     802287397,
     802287424,
-    802287419
+    802287419,
+    802287223
   ],
-  "lastChecked": "2026-12-24T03:03:29.715Z",
+  "lastChecked": "2026-12-24T03:24:42.947Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "AEW Dynamite: Holiday Bash Results, Highlights and Key Moments for December 23, 2026",
-      "link": "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026/",
-      "guid": "https://www.ringsidenews.com/?p=2287223",
-      "pubDate": "Thu, 24 Dec 2026 00:31:00 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aew-dynamite-preview-for-december-23-2026-confirmed-matches-start-time-and-how-to-watch-02.jpg?x57378",
-      "categories": [
-        "AEW Dynamite Results",
-        "AEW News",
-        "AEW Results",
-        "AEW Featured"
-      ]
-    }
-  ]
+  "waiting": []
 }

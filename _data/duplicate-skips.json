@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/tony-khan-thinks-2027-aew-revolution-weekend-is-perfect-place-for-roh-supercard-of-honor/": {
-    "matchedFile": "20261202205622-توني-خان-يؤكد-خطط-إقامة-فعاليات-لـ-roh-خلال-أيام-عرض-aew-revolution-2027.md",
-    "reason": "الخبر الجديد يعيد تكرار نفس التصريح والمعلومة الخاصة بنية توني خان إقامة عروض لـ ROH ضمن فعاليات أسبوع AEW Revolution 2027، والتي تم تغطيتها مسبقاً في الخبر رقم 0.",
-    "at": "2026-12-03T18:56:04.970Z"
-  },
   "https://www.fightful.com/wrestling/tony-khan-says-they-learned-about-will-ospreay-injury-hours-before-aew-dynamite/": {
     "matchedFile": "20261203043901-تحديث-من-الكواليس-حول-إصابة-ويل-أوسبراي-الحقيقية-وفشله-في-الحصول-على-التصريح-الطبي-قبل-عرض-aew-dynamite.md",
     "reason": "الخبر الجديد يتناول نفس تصريحات طوني خان حول كواليس اكتشاف إصابة ويل أوسبراي قبل العرض بساعات وتفاصيل التدريب التي تم ذكرها بالفعل في الخبر المنشور مسبقاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261224044957-إيليا-دراغونوف-يدافع-عن-بطولة-aew-الوطنية-ضد-لي-موريارتي-في-عرض-aew-dynamite.md",
     "reason": "الخبر الجديد يغطي نفس نتائج عرض AEW Dynamite Holiday Bash التي تم نشرها بالفعل في الخبر رقم 3، حيث يتضمن الخبران نفس تفاصيل نزال إيليا دراغونوف ولي موريارتي وتحدي برودي كينج.",
     "at": "2026-12-24T02:56:21.003Z"
+  },
+  "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026/": {
+    "matchedFile": "20261224031500-نتائج-عرض-aew-dynamite-holiday-bash-23-ديسمبر-2026-ظهور-ام-جيه-اف-وتحديد-مواجهات-جديدة.md",
+    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
+    "at": "2026-12-24T03:24:42.944Z"
   }
 }
