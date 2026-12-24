@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/d-von-dudley-claims-he-could-still-wrestle-54-despite-retirement": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-24T22:26:45.939Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T22:26:45.939Z",
+  "checks": "24f7a19184"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2413,13 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T00:15:35.069Z"
- },
- "https://www.ringsidenews.com/nikki-bella-says-bryan-danielson-used-send-her-valentines-day-gifts-when-she-single": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T00:13:20.913Z",
-  "tries": 10,
-  "lastTry": "2026-12-18T23:14:53.424Z",
-  "checks": "f0b2edaf5e"
  }
 }
