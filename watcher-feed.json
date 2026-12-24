@@ -1,5 +1,15 @@
 [
   {
+    "id": 345540,
+    "link": "https://www.fightful.com/boxing/jake-paul-knocked-out-by-cedric-doumbe/",
+    "date": "2026-12-24T18:03:22",
+    "date_gmt": "2026-12-24T23:03:22",
+    "title": {
+      "rendered": "Jake Paul Knocked Out By Cédric Doumbé"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24180306/HaVsBcUXoAA-G9W.jpeg"
+  },
+  {
     "id": 345537,
     "link": "https://www.fightful.com/boxing/alistair-overeem-knocks-out-erro-zimmerman-in-boxing-debut/",
     "date": "2026-12-24T16:46:59",
@@ -288,15 +298,5 @@
       "rendered": "MJF: No Matter How High A Wrestler&#8217;s Standing Is In NJPW, If They&#8217;re Not In AEW, They&#8217;re At An Independent Level"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/07070119/HUBdTFKboAEYHZw.jpeg"
-  },
-  {
-    "id": 345432,
-    "link": "https://www.fightful.com/wrestling/renee-paquette-on-kendra-lust-interview-going-viral-wwe-nxt-highlights-more-fight-size/",
-    "date": "2026-12-23T18:00:11",
-    "date_gmt": "2026-12-23T23:00:11",
-    "title": {
-      "rendered": "Renee Paquette On Kendra Lust Interview Going Viral, WWE NXT Highlights, More | Fight Size"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/04/27223404/reneepaquette.jpg"
   }
 ]

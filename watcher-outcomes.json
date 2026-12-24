@@ -1,23 +1,31 @@
 {
+ "https://www.fightful.com/boxing/jake-paul-knocked-out-by-cedric-doumbe": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-24T23:06:04.441Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T23:06:04.441Z",
+  "checks": "1d808613dd"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T22:55:25.545Z"
+  "at": "2026-12-24T23:05:01.482Z"
  },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T22:55:25.312Z"
+  "at": "2026-12-24T23:05:01.141Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T22:55:25.191Z"
+  "at": "2026-12-24T23:05:00.956Z"
  },
  "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T22:55:25.102Z"
+  "at": "2026-12-24T23:05:00.828Z"
  },
  "https://www.ringsidenews.com/d-von-dudley-shuts-down-claims-cm-punk-seth-rollins-kiss-inappropriate": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2416,10 +2424,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T01:44:50.118Z"
- },
- "https://www.fightful.com/wrestling/hikaru-shida-earns-right-to-appear-in-yakuza-game": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T01:08:50.224Z"
  }
 }
