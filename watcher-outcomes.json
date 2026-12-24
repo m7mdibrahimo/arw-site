@@ -1,4 +1,20 @@
 {
+ "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-24T03:42:55.981Z",
+  "tries": 4,
+  "lastTry": "2026-12-24T03:42:55.981Z",
+  "checks": "d2c846c278"
+ },
+ "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-24T03:42:52.396Z",
+  "tries": 21,
+  "lastTry": "2026-12-24T03:42:52.396Z",
+  "checks": "d2c846c278"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -23,14 +39,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T03:41:04.724Z"
- },
- "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-24T03:39:04.461Z",
-  "tries": 3,
-  "lastTry": "2026-12-24T03:39:04.461Z",
-  "checks": "d2c846c278"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز",
@@ -60,14 +68,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T03:23:27.221Z"
- },
- "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-24T02:55:22.885Z",
-  "tries": 20,
-  "lastTry": "2026-12-24T02:55:22.885Z",
-  "checks": "7ae5737fa1"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
