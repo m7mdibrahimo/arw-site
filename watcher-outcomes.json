@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/positive-update-mini-vikingos-recovery-following-elbow-surgery": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T14:59:17.167Z"
+ },
+ "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-24T14:58:35.892Z",
+  "tries": 4,
+  "lastTry": "2026-12-24T14:58:35.892Z",
+  "checks": "4424d2bed3"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -28,14 +41,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T14:58:25.364Z"
- },
- "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-24T14:48:09.172Z",
-  "tries": 3,
-  "lastTry": "2026-12-24T14:48:09.172Z",
-  "checks": "4424d2bed3"
  },
  "https://www.wrestlinginc.com/2356100/aew-revolution-2027-pleased-ticket-sales-35k-goal": {
   "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
@@ -2413,10 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T20:26:25.810Z"
- },
- "https://www.ringsidenews.com/vince-russo-calls-out-rhea-ripley-breaking-character-christmas-videos": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T20:14:30.488Z"
  }
 }
