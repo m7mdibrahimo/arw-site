@@ -3613,13 +3613,25 @@ export function reviewHeadings(plainText: string): string[] {
   return out.length >= 2 ? out : [];
 }
 
+/**
+ * The published report, handed to Gemini when a live results report is updated. Without it the update was written from
+ * scratch, came out shorter than the published one and was refused — Dynamite Holiday Bash stayed without its last two
+ * matches (INCIDENTS #1845).
+ */
+export function publishedReportHint(publishedBody: string): string {
+  const body = String(publishedBody || "").trim();
+  if (!body) return "";
+  return `\n\nالتقرير المنشور حاليا على الموقع بين العلامتين. احتفظ بكل فقراته وتفاصيله (المقدمة، فقرات الكواليس، الخطابات، ما حدث بعد النزالات) وبأسماء المصارعين كما هي، وأضف إليه كل ما زاد في المصدر في مكانه بالترتيب، وصحح فقط ما يخالف المصدر. ممنوع اختصار التقرير أو حذف فقرة منه:\n<<<\n${body}\n>>>`;
+}
+
 async function rewriteWithGemini(
   originalTitle: string,
   plainText: string,
   categories: string[],
   postDate?: string,
   isUpdate: boolean = false,
-  sourceUrl: string = ""
+  sourceUrl: string = "",
+  publishedBody: string = ""
 ): Promise<RewrittenArticle | null> {
   // 100% Bulletproof detection: Differentiates Full Show Results from Single News articles
   const isResultsPost = isShowResultsArticle(originalTitle, plainText);
@@ -3632,7 +3644,7 @@ async function rewriteWithGemini(
   const prompt = isResultsPost
     ? `أنت كبير محرري موقع "عرب راسلنج" (arab-wrestling.com)، متخصص في الصحافة الرياضية وتغطية المصارعة الحرة العالمية وفنون القتال.
 
-المهمة: تحويل تقرير العرض الإنجليزي إلى **تقرير نتائج عرض كامل ومفصل** باللغة العربية بأعلى درجات الاحترافية الصحفية.${tapingResultsRule(originalTitle)}${isUpdate ? `\n\nتنبيه هام جداً (تحديث نتائج وتغطية العرض): هذا المقال يمثل تحديثاً شاملاً ومباشراً لنتائج العرض بعد اكتمال المزيد من النزالات أو انتهاء العرض كاملاً. تأكد من أن التقرير النهائي المحدث يشمل كافة النزالات والأحداث المذكورة من البداية وحتى نهاية النص بشكل مرتب ومفصل دون إغفال أي مباراة أو نتيجة!` : ""}
+المهمة: تحويل تقرير العرض الإنجليزي إلى **تقرير نتائج عرض كامل ومفصل** باللغة العربية بأعلى درجات الاحترافية الصحفية.${tapingResultsRule(originalTitle)}${isUpdate ? `\n\nتنبيه هام جداً (تحديث نتائج وتغطية العرض): هذا المقال يمثل تحديثاً شاملاً ومباشراً لنتائج العرض بعد اكتمال المزيد من النزالات أو انتهاء العرض كاملاً. تأكد من أن التقرير النهائي المحدث يشمل كافة النزالات والأحداث المذكورة من البداية وحتى نهاية النص بشكل مرتب ومفصل دون إغفال أي مباراة أو نتيجة!${publishedReportHint(publishedBody)}` : ""}
 
  القواعد التحريرية والتنسيقية الإلزامية:
 1. **قاعدة أسماء الاتحادات والعروض بالإنجليزية حصراً**:
@@ -5102,7 +5114,11 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
 
   // 2. Rewrite with Gemini AI
   console.log(waiting ? `[Watcher] 📝 Post #${postId} was written by an earlier run — going straight to the copy editor.` : `[Watcher] Calling Gemini for Arabic rewriting & title crafting...`);
-  const rewritten = waiting?.article || await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl);
+  let publishedBody = "";
+  if (options.keepUrl && existingFile && isShowResultsArticle(rawTitle, plainText)) {
+    try { publishedBody = matter(fs.readFileSync(existingFile.filePath, "utf-8")).content; } catch { /* written from the source alone */ }
+  }
+  const rewritten = waiting?.article || await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl, publishedBody);
   if (!rewritten || !rewritten.title || !rewritten.body_markdown) {
     console.error(`[Watcher] Failed to rewrite post #${postId} with Gemini.`);
     noteOutcome(postUrl, NO_GEMINI, true, !geminiQuotaExhausted());

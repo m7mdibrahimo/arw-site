@@ -37,6 +37,21 @@ export interface LiveEntry {
   lastRefusedAt?: number;
 }
 
+/**
+ * What the article was written from. The story's own source_results wins over the saved state when it is higher: a report
+ * completed by hand would otherwise be rewritten from the same source (INCIDENTS #1845).
+ */
+export function liveBaseline(saved: LiveEntry | undefined, sourceResults: number, snap: SourceSnapshot, now: number): LiveEntry {
+  if (saved && saved.generatedResults >= sourceResults) return saved;
+  const same = snap.results === sourceResults;
+  return {
+    lastSeenHash: "", lastChangeAt: now, lastRegenAt: 0, rewrites: 0,
+    generatedResults: sourceResults,
+    generatedHash: same ? snap.hash : "",
+    generatedLength: same ? snap.length : 0,
+  };
+}
+
 export interface SourceSnapshot { hash: string; results: number; length: number }
 
 /** Pure decision: should this article be rewritten from the current source? */
@@ -59,7 +74,7 @@ async function fetchSource(url: string): Promise<{ title?: string; html: string;
   if (/fightful\.com/.test(url)) {
     const id = url.match(/[?&]p=(\d+)/)?.[1];
     const slug = url.replace(/[?#].*$/, "").replace(/\/+$/, "").split("/").pop();
-    const api = id ? `https://www.fightful.com/wp-json/wp/v2/posts/${id}?_embed=1` : `https://www.fightful.com/wp-json/wp/v2/posts?slug=${encodeURIComponent(slug || "")}&_embed=1`;
+    const api = id ? `https://www.fightful.com/wp-json/wp/v2/posts/${id}?_embed=1&_cb=${Date.now()}` : `https://www.fightful.com/wp-json/wp/v2/posts?slug=${encodeURIComponent(slug || "")}&_embed=1&_cb=${Date.now()}`; // _cb: Fightful's CDN keeps an answer 30 minutes, and each server its own copy (INCIDENTS #1845)
     const res = await fetch(api, { signal: AbortSignal.timeout(20000), headers: { "User-Agent": UA } });
     if (!res.ok) return null;
     const data: any = await res.json();
@@ -103,12 +118,7 @@ export async function runLiveResultsUpdater(options: { dryRun?: boolean } = {}):
     if (!src) { if (state[file]) next[file] = state[file]; continue; }
     const snap = snapshotOf(src.html);
     // First sighting: if the source still says what the article was written from, that's the baseline.
-    const base: LiveEntry = state[file] || {
-      lastSeenHash: "", lastChangeAt: now, lastRegenAt: 0, rewrites: 0,
-      generatedResults: Number(data.source_results) || 0,
-      generatedHash: snap.results === Number(data.source_results) ? snap.hash : "",
-      generatedLength: snap.results === Number(data.source_results) ? snap.length : 0,
-    };
+    const base = liveBaseline(state[file], Number(data.source_results) || 0, snap, now);
     const decision = decideLiveUpdate(base, snap, now);
     next[file] = decision.entry;
     console.log(`[Live Results] ${file.slice(0, 70)} — ${snap.results} results (article: ${base.generatedResults}) → ${decision.reason}`);

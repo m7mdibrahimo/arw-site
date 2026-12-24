@@ -14555,6 +14555,10 @@
  {"wrong":"(?<![ء-ي])ل[يت]ضع بذلك نقطة النهاية ل(?<w>مسيرته|مسيرتها)(?![ء-ي])","right":"لتنتهي بذلك $<w>","regex":true,"note":"«This brings an end to his run» = لتنتهي بذلك مسيرته (INCIDENTS #1844)"},
  {"wrong":"(?<![ء-ي])تلقى إشارة (?:بيده|باليد) وعلامة الإعجاب من (?<x>[^،.\\n]{3,40})","right":"لوح له $<x> بيده ورفع إبهامه إعجابا","regex":true,"note":"«I was given a wave and a thumbs up» (خبر جيريكو، INCIDENTS #1844)"},
  {"wrong":"(?:(?<![ء-ي])توب (?:جايز|جاي|غايز|جايس) إنتربرايز(?:س|ز)?(?![ء-ي])|(?<=[ء-ي] )Top Guys? Enterprises\\b)","right":"توب غاي إنتربرايزس","regex":true,"note":"اسم فريق إف تي آر وستوكلي هاثاواي، مكتوب بشكلين في خبرين (INCIDENTS #1844)"},
- {"wrong":"(?<![ء-ي])إكس (?:دييفجن|ديفجن|دفيجن|دييفيجن)(?![ء-ي])","right":"X Division","regex":true,"note":"X-Division = X Division (خبر مصطفى علي، INCIDENTS #1844)"}
+ {"wrong":"(?<![ء-ي])إكس (?:دييفجن|ديفجن|دفيجن|دييفيجن)(?![ء-ي])","right":"X Division","regex":true,"note":"X-Division = X Division (خبر مصطفى علي، INCIDENTS #1844)"},
+ {"wrong":"(?<![ء-ي])(?<v>[يت]حمل|[سف][يت]حمل) علامة (?<n>[A-Z][A-Za-z'’ ]{1,40}?) التجارية(?![ء-ي])","right":"$<v> اسم $<n>","regex":true,"note":"«Grand Slam branding» = يحمل اسم Grand Slam، مش علامة تجارية (خبر عرض لندن، INCIDENTS #1845)"},
+ {"wrong":"(?<![ء-ي])التي يحملها (?:حاليا |الآن )?إما(?![ء-ي])","right":"التي سيحملها وقتها إما","regex":true,"note":"«which will be held by either A or B» = مستقبل، مش «يحملها حاليا إما» (خبر دراغونوف وكينج، INCIDENTS #1845)"},
+ {"wrong":"(?<![ء-ي])نزال ثلاثي لفريق","right":"نزال فرق سداسي لفريق","regex":true,"note":"«trio bout» لفريق = نزال فرق سداسي؛ «نزال ثلاثي» يعني ثلاثة ضد بعض (خبر Collision، INCIDENTS #1845)"},
+ {"wrong":"(?<![ء-ي])في عرض كلامي(?![ء-ي])","right":"في فقرة كلامية","regex":true,"note":"«fans will hear from» = فقرة كلامية، مش عرض (INCIDENTS #1845)"}
  ]
 }
