@@ -1,4 +1,29 @@
 {
+ "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T17:00:50.167Z"
+ },
+ "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T17:00:49.966Z"
+ },
+ "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T17:00:49.823Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T17:00:48.789Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T17:00:48.633Z"
+ },
  "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
   "retry": true,
@@ -6,31 +31,6 @@
   "tries": 7,
   "lastTry": "2026-12-24T16:57:10.403Z",
   "checks": "c2635ae230"
- },
- "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T16:56:45.085Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T16:56:44.958Z"
- },
- "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T16:56:44.865Z"
- },
- "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T16:56:44.212Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T16:56:44.112Z"
  },
  "https://www.fightful.com/wrestling/athena-hits-1475-days-as-roh-womens-world-champion-passes-hulk-hogans-1474-day-wwf-title-reign": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
