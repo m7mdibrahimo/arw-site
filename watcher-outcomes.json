@@ -1,58 +1,58 @@
 {
- "https://www.fightful.com/wrestling/wwe-smackdown-12-18-viewership-drops-remains-over-one-million-viewers": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T01:05:56.008Z"
- },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-24T01:04:48.616Z"
+  "at": "2026-12-24T01:08:53.947Z"
  },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:48.117Z"
+  "at": "2026-12-24T01:08:53.510Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:47.979Z"
+  "at": "2026-12-24T01:08:53.391Z"
  },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:47.400Z"
+  "at": "2026-12-24T01:08:52.896Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:47.059Z"
+  "at": "2026-12-24T01:08:52.608Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:46.844Z"
+  "at": "2026-12-24T01:08:52.419Z"
  },
  "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:46.677Z"
+  "at": "2026-12-24T01:08:52.276Z"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:46.503Z"
+  "at": "2026-12-24T01:08:52.123Z"
  },
  "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:46.328Z"
+  "at": "2026-12-24T01:08:51.968Z"
  },
  "https://www.fightful.com/wrestling/leon-slater-and-xia-brookside-garnering-wwe-interest": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T01:04:46.188Z"
+  "at": "2026-12-24T01:08:51.845Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-12-18-viewership-drops-remains-over-one-million-viewers": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T01:05:56.008Z"
  },
  "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
