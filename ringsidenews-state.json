@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802277577,
     802277583,
     802277587,
     802277592,
@@ -999,9 +998,10 @@
     802287372,
     802287382,
     802287387,
-    802287404
+    802287404,
+    802287397
   ],
-  "lastChecked": "2026-12-24T01:10:18.081Z",
+  "lastChecked": "2026-12-24T01:30:27.441Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1015,17 +1015,6 @@
         "AEW News",
         "AEW Results",
         "AEW Featured"
-      ]
-    },
-    {
-      "title": "WWE Rookie Tayleigh Robertson Says Santa’s Elves Are Trying to Kidnap Her in Wild Bikini Photoshoot",
-      "link": "https://www.ringsidenews.com/wwe-rookie-tayleigh-robertson-says-santas-elves-trying-kidnap-her-wild-bikini-photoshoot/",
-      "guid": "https://www.ringsidenews.com/?p=2287397",
-      "pubDate": "Wed, 23 Dec 2026 23:26:59 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-rookie-tayleigh-robertson-says-santas-elves-are-trying-to-kidnap-her-in-wild-bikini-photoshoot-13.jpg?x57378",
-      "categories": [
-        "WWE News",
-        "WWE Photos"
       ]
     }
   ]
