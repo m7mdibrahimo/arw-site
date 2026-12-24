@@ -243,6 +243,24 @@ async function main() {
     .then(rows => rows.filter((x: any) => x.impressions >= 20).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 40)
       .map((x: any) => ({ query: x.keys[0], page: x.keys[1].replace(ORIGIN, ""), clicks: x.clicks, impressions: x.impressions, position: Number(x.position.toFixed(1)) })));
 
+  // The big show searches, each day on its own: a ten-day average hid the day the home page left the first page of
+  // Google for «عروض المصارعة الحرة» (owner 2026-12-24: «شوف ليه الزوار قلّوا وحلها»). By device too, and what the
+  // home page answers, two weeks beside each other.
+  const BIG = ["عروض المصارعة الحرة", "عروض المصارعة", "عرض الرو الاخير", "عرض سماك داون الاخير", "عرض الرو الاخير مترجم", "عروض المصارعه", "عرب ريسلينج", "مصارعة حرة"];
+  const bigDays: any[] = await Promise.all(BIG.map(q => ask({ dimensions: ["date"], rowLimit: 60, ...qf("query", "equals", q) })
+    .then(rows => ({ query: q, days: Object.fromEntries(rows.map((x: any) => [x.keys[0], [x.clicks, x.impressions, Number(x.position.toFixed(1))]])) }))));
+  const homeOnly = qf("page", "equals", ORIGIN + "/");
+  const span = (a: number, b: number) => ({ startDate: day(a), endDate: day(b) });
+  const [homeNow, homeBefore, devNow, devBefore, ctryNow, ctryBefore] = await Promise.all([
+    ask({ ...span(6, 1), dimensions: ["query"], rowLimit: 500, ...homeOnly }), ask({ ...span(20, 15), dimensions: ["query"], rowLimit: 500, ...homeOnly }),
+    ask({ ...span(6, 1), dimensions: ["device"], rowLimit: 5 }), ask({ ...span(20, 15), dimensions: ["device"], rowLimit: 5 }),
+    ask({ ...span(6, 1), dimensions: ["country"], rowLimit: 40 }), ask({ ...span(20, 15), dimensions: ["country"], rowLimit: 40 })]);
+  const beside = (now: any[], before: any[]) => [...new Set([...before, ...now].map((x: any) => x.keys[0]))].map(k => {
+    const n = now.find((x: any) => x.keys[0] === k), b = before.find((x: any) => x.keys[0] === k);
+    return { key: k, before: b ? [b.clicks, b.impressions, Number(b.position.toFixed(1))] : [0, 0, null], now: n ? [n.clicks, n.impressions, Number(n.position.toFixed(1))] : [0, 0, null] };
+  }).sort((a: any, b: any) => (b.before[0] - b.now[0]) - (a.before[0] - a.now[0]));
+  const homeLoss = { queries: beside(homeNow, homeBefore).slice(0, 40), devices: beside(devNow, devBefore), countries: beside(ctryNow, ctryBefore).slice(0, 12) };
+
   // what the show pages lost: their searches of the last 6 days beside the 6 days before (a page that drops out of
   // a search shows here first), and how each kind of result (video, rich result…) did day by day
   const win = (a: number, b: number) => ({ startDate: day(a), endDate: day(b) });
@@ -312,7 +330,7 @@ async function main() {
   fs.writeFileSync(histFile, JSON.stringify(history, null, 1) + "\n");
   const prevDay = history.length > 1 ? history[history.length - 2] : null;
 
-  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, daily: dayRows, recentShowQ, showLoss, dated, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
+  const report = { generatedAt: new Date().toISOString(), site, range, deadPages, opportunities, daily: dayRows, bigDays, homeLoss, recentShowQ, showLoss, dated, totals: totals[0] || null, totalsPrev: totalsPrev[0] || null, queries, pages, countries, devices, sitemaps, inspections, bestPage, actions, weakPages, gulf, queryPages: queryPages.filter((r: any) => r.impressions >= 15).sort((a: any, b: any) => b.impressions - a.impressions).slice(0, 600).map((r: any) => ({ query: r.keys[0], page: r.keys[1].replace(ORIGIN, ""), clicks: r.clicks, impressions: r.impressions, position: Number(r.position.toFixed(1)) })) };
   const problems = findProblems(report);
   fs.mkdirSync(OUT_DIR, { recursive: true });
   fs.rmSync(path.join(OUT_DIR, "search-console-error.txt"), { force: true });
@@ -331,6 +349,14 @@ async function main() {
     "## يوم بيوم (آخر ٦ أسابيع)",
     "اليوم | نقرات الموقع | ظهور | ترتيب | بحث العروض: نقرات/ظهور/ترتيب | صفحات العروض: نقرات/ظهور/ترتيب | الرئيسية: نقرات/ترتيب",
     ...dayRows.slice().reverse().map((d: any) => `- ${d.date} | ${d.clicks} | ${d.impressions} | ${d.position} | ${d.showSearch ? `${d.showSearch.clicks}/${d.showSearch.impressions}/${d.showSearch.position}` : "—"} | ${d.showPages ? `${d.showPages.clicks}/${d.showPages.impressions}/${d.showPages.position}` : "—"} | ${d.home ? `${d.home.clicks}/${d.home.position}` : "—"}`),
+    "",
+    "## الكلمات الكبيرة يوم بيوم (آخر ٢٠ يوم): نقرات/ظهور/ترتيب",
+    ...bigDays.flatMap((b: any) => [`- «${b.query}»: ${Object.entries(b.days).sort().slice(-20).map(([d, v]: any) => `${d.slice(5)} ${v.join("/")}`).join("، ")}`]),
+    "",
+    "## الرئيسية: آخر ٦ أيام قصاد نفس الأيام قبلها بأسبوعين (الأكتر خسارة فوق) — نقرات/ظهور/ترتيب",
+    ...homeLoss.queries.slice(0, 25).map((x: any) => `- «${x.key}»: ${x.before.join("/")} ← ${x.now.join("/")}`),
+    `- الأجهزة: ${homeLoss.devices.map((x: any) => `${x.key} ${x.before.join("/")} ← ${x.now.join("/")}`).join("، ")}`,
+    `- الدول: ${homeLoss.countries.map((x: any) => `${x.key} ${x.before.join("/")} ← ${x.now.join("/")}`).join("، ")}`,
     "",
     "## بحث العروض في آخر ١٠ أيام",
     ...recentShowQ.map((x: any) => `- «${x.query}» ← ${decodeURI(x.page)} — ترتيب ${x.position}، ${x.impressions} ظهور، ${x.clicks} نقرة`),
