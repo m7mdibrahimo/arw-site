@@ -1,5 +1,15 @@
 [
   {
+    "id": 3630417484,
+    "link": "https://www.wrestlinginc.com/2356077/aew-dynamite-grand-slam-london-february-10-2027/",
+    "date": "Thu, 24 Dec 2026 03:10:02 +0000",
+    "date_gmt": "2026-12-24T03:10:02.000Z",
+    "title": {
+      "rendered": "AEW Announces Grand Slam London For February 2027"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-announces-grand-slam-london-for-february-2027/l-intro-1798081699.jpg"
+  },
+  {
     "id": 2871352573,
     "link": "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title/",
     "date": "Thu, 24 Dec 2026 02:49:31 +0000",
@@ -65,7 +75,7 @@
     "date": "Wed, 23 Dec 2026 22:00:00 +0000",
     "date_gmt": "2026-12-23T22:00:00.000Z",
     "title": {
-      "rendered": "AEW Dynamite Holiday Bash Results 12/23/26 W/ Live Updates: TNT Title Match"
+      "rendered": "AEW Dynamite Holiday Bash Results 12/23/26 W/ Live Updates: Three-Way Main Event"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-holiday-bash-results-122326-w-live-updates/l-intro-1797997788.jpg"
   },
@@ -188,15 +198,5 @@
       "rendered": "Raquel Rodriguez Comments On Passing Of Fellow WWE Star Bronson Reed"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/raquel-rodriguez-comments-on-passing-of-fellow-wwe-star-bronson-reed/l-intro-1797788509.jpg"
-  },
-  {
-    "id": 4060357551,
-    "link": "https://www.wrestlinginc.com/2354973/wwe-nxt-december-22-2026-3-things-hated-loved-opinion-review/",
-    "date": "Wed, 23 Dec 2026 06:22:32 +0000",
-    "date_gmt": "2026-12-23T06:22:32.000Z",
-    "title": {
-      "rendered": "WWE NXT - 12/22/2026: 3 Things We Hated & 3 Things We Loved"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-12222026-3-things-we-hated-3-things-we-loved/l-intro-1798006824.jpg"
   }
 ]
