@@ -1,23 +1,31 @@
 {
+ "https://www.fightful.com/boxing/jake-paul-knocked-out-by-cedric-doumbe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T23:29:41.572Z",
+  "tries": 2,
+  "lastTry": "2026-12-24T23:08:56.424Z",
+  "checks": "1d808613dd"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T23:25:12.518Z"
+  "at": "2026-12-24T23:28:59.101Z"
  },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T23:25:12.245Z"
+  "at": "2026-12-24T23:28:58.750Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T23:25:12.100Z"
+  "at": "2026-12-24T23:28:58.563Z"
  },
  "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T23:25:11.997Z"
+  "at": "2026-12-24T23:28:58.432Z"
  },
  "https://www.ringsidenews.com/d-von-dudley-claims-he-could-still-wrestle-54-despite-retirement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -25,14 +33,6 @@
   "at": "2026-12-24T23:24:19.303Z",
   "tries": 2,
   "lastTry": "2026-12-24T22:46:08.380Z",
-  "checks": "1d808613dd"
- },
- "https://www.fightful.com/boxing/jake-paul-knocked-out-by-cedric-doumbe": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-24T23:08:56.424Z",
-  "tries": 2,
-  "lastTry": "2026-12-24T23:08:56.424Z",
   "checks": "1d808613dd"
  },
  "https://www.ringsidenews.com/d-von-dudley-shuts-down-claims-cm-punk-seth-rollins-kiss-inappropriate": {
