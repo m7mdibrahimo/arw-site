@@ -1,5 +1,25 @@
 [
   {
+    "id": 345449,
+    "link": "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-24/",
+    "date": "2026-12-24T08:00:00",
+    "date_gmt": "2026-12-24T13:00:00",
+    "title": {
+      "rendered": "TNA iMPACT! Preview, Start Time, How To Watch, Location (12/24)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23203944/ee758239135f4ea8f4ba18b9d83d1abe-1-1.jpg"
+  },
+  {
+    "id": 345491,
+    "link": "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout/",
+    "date": "2026-12-24T07:57:56",
+    "date_gmt": "2026-12-24T12:57:56",
+    "title": {
+      "rendered": "KAIRI Returns To STARDOM, Set To Take Part In Natsupoi&#8217;s Retirement Bout"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24073634/HaTO-e3bYAAT9TZ.jpg"
+  },
+  {
     "id": 345489,
     "link": "https://www.fightful.com/wrestling/njpws-oskar-returning-to-wxw-germany-in-2027/",
     "date": "2026-12-24T00:51:41",
@@ -278,25 +298,5 @@
       "rendered": "Sareee Talks Sareee-ISM Chapter XIII, Final Match With Natsupoi, SPARK RUSH, 2027 Goals"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23121510/Sareee.jpeg"
-  },
-  {
-    "id": 345373,
-    "link": "https://www.fightful.com/wrestling/orange-cassidy-says-he-tries-to-stay-away-from-the-insanity-of-aew/",
-    "date": "2026-12-23T12:05:24",
-    "date_gmt": "2026-12-23T17:05:24",
-    "title": {
-      "rendered": "Orange Cassidy Says He Tries To &#8216;Stay Away From The Insanity&#8217; Of AEW"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/08212117/glougvqw0aaxh2y.jpeg"
-  },
-  {
-    "id": 345388,
-    "link": "https://www.fightful.com/wrestling/sombra-del-dragon-passes-away/",
-    "date": "2026-12-23T12:00:11",
-    "date_gmt": "2026-12-23T17:00:11",
-    "title": {
-      "rendered": "Sombra del Dragón Passes Away"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23111038/Sombra-del-Dragon-e1798042274144.jpg"
   }
 ]
