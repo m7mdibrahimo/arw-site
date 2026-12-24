@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/tony-khan-im-very-excited-to-extend-the-invitation-to-all-of-our-tremendous-partners-to-come-be-a-part-of-aew-revolution-week/": {
-    "matchedFile": "20261202205622-توني-خان-يؤكد-خطط-إقامة-فعاليات-لـ-roh-خلال-أيام-عرض-aew-revolution-2027.md",
-    "reason": "الخبر الجديد يعتبر تطويراً وتفاصيل إضافية لنفس التصريحات التي أدلى بها توني خان بشأن دعوة الاتحادات الشريكة (NJPW وSTARDOM وCMLL) للمشاركة في أسبوع عرض AEW Revolution 2027، والتي سبق تغطيتها في الخبر رقم 1.",
-    "at": "2026-12-03T19:47:26.940Z"
-  },
   "https://www.fightful.com/wrestling/dominik-mysterio-widely-expected-to-be-rey-mysterios-final-opponent/": {
     "matchedFile": "20261203214038-تسريبات-محتملة-حول-خصم-ري-ميستيريو-في-نزال-اعتزاله-في-عرض-wwe.md",
     "reason": "الخبر الجديد يتناول نفس الشائعات والتوقعات حول مواجهة ري ميستيريو لابنه دومينيك في نزال الاعتزال المقرر في 12 يونيو في مكسيكو سيتي، وهي نفس التفاصيل الأساسية المذكورة في الخبر المنشور مسبقاً دون وجود أي تطور حقيقي أو جديد.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261224061348-مصطفى-علي-ينضم-رسميا-إلى-اتحاد-aew-ويلتحق-بفريق-top-guy-enterprises.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (ظهور مصطفى علي الأول في AEW وانضمامه لفريق توب غاي إنتربرايزس) الذي تم تغطيته بالفعل في الخبر المنشور رقم 0.",
     "at": "2026-12-24T03:29:49.233Z"
+  },
+  "https://www.wrestlinginc.com/2356087/aew-dynamite-new-years-smash-title-matches-announced/": {
+    "matchedFile": "20261224063012-إيليا-دراغونوف-يواجه-برودي-كينج-ونزال-على-بطولة-tnt-في-عرض-aew-dynamite-new-years-smash.md",
+    "reason": "الخبر الجديد يغطي نفس الإعلان عن نزالات عرض AEW Dynamite New Year's Smash التي تم ذكرها بالفعل في الخبر رقم 0، ولا يحتوي على أي تطورات جديدة جوهرية.",
+    "at": "2026-12-24T04:41:41.014Z"
   }
 }
