@@ -1,5 +1,15 @@
 [
   {
+    "id": 345505,
+    "link": "https://www.fightful.com/?p=345505",
+    "date": "2026-12-24T10:46:03",
+    "date_gmt": "2026-12-24T15:46:03",
+    "title": {
+      "rendered": "GCW For All The Dogs Results (12/20)"
+    },
+    "featured_image": ""
+  },
+  {
     "id": 345500,
     "link": "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted/",
     "date": "2026-12-24T09:22:51",
@@ -288,15 +298,5 @@
       "rendered": "AJ Francis Re-Signs With TNA Wrestling"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23133349/Screenshot-2026-12-23-at-1.30.05-PM.png"
-  },
-  {
-    "id": 345406,
-    "link": "https://www.fightful.com/wrestling/mjf-pays-respect-to-hiroshi-tanahashi/",
-    "date": "2026-12-23T13:12:38",
-    "date_gmt": "2026-12-23T18:12:38",
-    "title": {
-      "rendered": "MJF &#8216;Pays Respect&#8217; To Hiroshi Tanahashi"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23131157/Screenshot-2026-12-23-at-1.10.37-PM.png"
   }
 ]

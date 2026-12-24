@@ -1,28 +1,36 @@
 {
+ "https://www.fightful.com/?p=345505": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال سكرامبل، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فردي، المواجهة الخامسة: نزال هاردكور، المواجهة السادسة: نزال فرق، المواجهة السابعة: نزال فرق، المواجهة الثامنة: نزال فرق، الحدث الرئيسي: نزال هاردكور — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-24T15:47:24.295Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T15:47:24.295Z",
+  "checks": "a26b8b7122"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T15:37:02.048Z"
+  "at": "2026-12-24T15:46:15.666Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T15:37:01.932Z"
+  "at": "2026-12-24T15:46:15.510Z"
  },
  "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T15:37:01.852Z"
+  "at": "2026-12-24T15:46:15.398Z"
  },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T15:37:01.274Z"
+  "at": "2026-12-24T15:46:14.582Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T15:37:01.186Z"
+  "at": "2026-12-24T15:46:14.458Z"
  },
  "https://www.ringsidenews.com/kairi-sane-explains-why-she-returned-stardom-following-wwe-release": {
   "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
@@ -2413,13 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T20:44:37.404Z"
- },
- "https://www.fightful.com/wrestling/the-new-level-give-morning-weather-report-in-los-angeles": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kofi Kingston",
-  "retry": true,
-  "at": "2026-12-18T20:27:46.299Z",
-  "tries": 1,
-  "lastTry": "2026-12-18T20:27:46.299Z",
-  "checks": "0f64d6fa40"
  }
 }
