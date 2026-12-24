@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802277656,
     802277719,
     802277701,
     802277746,
@@ -999,22 +998,10 @@
     802287750,
     802287755,
     802287763,
-    802287769
+    802287769,
+    802287688
   ],
-  "lastChecked": "2026-12-24T21:09:22.066Z",
+  "lastChecked": "2026-12-24T21:28:21.345Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Logan Paul Surprises Homeless Mother of Two With $25,000 for Christmas After Devastating House Fire",
-      "link": "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire/",
-      "guid": "https://www.ringsidenews.com/?p=2287688",
-      "pubDate": "Thu, 24 Dec 2026 14:00:45 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/logan-paul-surprises-homeless-mother-of-two-with-25000-for-christmas-after-devastating-house-fire-05.jpg?x57378",
-      "categories": [
-        "WWE News",
-        "WWE Videos",
-        "Logan Paul"
-      ]
-    }
-  ]
+  "waiting": []
 }

@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T21:28:21.342Z",
+  "tries": 14,
+  "lastTry": "2026-12-24T20:37:22.174Z",
+  "checks": "80667321da"
+ },
  "https://www.fightful.com/wrestling/athena-reacts-to-passing-hulk-hogans-1474-wwf-title-reign": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -28,14 +36,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T20:38:10.351Z"
- },
- "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-24T20:37:22.174Z",
-  "tries": 14,
-  "lastTry": "2026-12-24T20:37:22.174Z",
-  "checks": "80667321da"
  },
  "https://www.wrestlinginc.com/2356312/wwe-natalya-seth-rollins-cm-punk-reacts-sharing-kiss-live-event": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتبادلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
