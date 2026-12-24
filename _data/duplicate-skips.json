@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/wwe-championship-set-to-be-major-focus-for-wwe-wrestlepalooza-card/": {
-    "matchedFile": "20261203213338-فريق-كتابة-wwe-يضغط-من-أجل-تغيير-كبير-في-خطط-بطولة-سامي-زين.md",
-    "reason": "الخبر الجديد يعيد نفس تفاصيل الخبر المنشور رقم [0] حول تصدر سامي زين وبطولة WWE لعرض Wrestlepalooza في بيرث وغياب الدفاع عن اللقب منذ SummerSlam، وهي نفس التفاصيل المتعلقة بالحدث وخطط العرض القادم.",
-    "at": "2026-12-03T19:52:59.009Z"
-  },
   "https://www.fightful.com/wrestling/grayson-waller-was-considered-for-wwe-wrestlepalooza-appearance/": {
     "matchedFile": "20261203214346-wwe-تلغي-خطط-ظهور-غرايسون-والر-خلال-عطلة-wrestlepalooza-في-أستراليا.md",
     "reason": "الخبر الجديد يعيد نفس تفاصيل إلغاء سفر غرايسون والر إلى أستراليا للمشاركة في عرض WrestlePalooza وإبقائه في أمريكا من أجل NXT TLC الموجودة بالفعل في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261224031500-نتائج-عرض-aew-dynamite-holiday-bash-23-ديسمبر-2026-ظهور-ام-جيه-اف-وتحديد-مواجهات-جديدة.md",
     "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
     "at": "2026-12-24T13:39:14.940Z"
+  },
+  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted/": {
+    "matchedFile": "20261224061348-مصطفى-علي-ينضم-رسميا-إلى-اتحاد-aew-ويلتحق-بفريق-top-guy-enterprises.md",
+    "reason": "الخبر الجديد يكرر تفاصيل انظبام مصطفى علي إلى AEW وتصريحاته حول استحقاقه للمكان بعد إعلان الخبر مسبقاً في الخبر رقم 0.",
+    "at": "2026-12-24T14:24:25.773Z"
   }
 }
