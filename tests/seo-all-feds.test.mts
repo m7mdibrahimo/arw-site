@@ -31,6 +31,4 @@ test('the MMA and independents pages say UFC and each federation by name', () =>
   assert.match(f, /<title>يو إف سي بالعربي: عروض UFC مترجمة كاملة/);
   assert.match(f, /<title>مصارعة CMLL وAAA وMLW وGCW وNWA بالعربي/);
   assert.match(f, /"يو اف سي مترجم", "يو إف سي مترجم", "UFC مترجم"/);
-  const h = fs.readFileSync(path.join(root, 'index.njk'), 'utf8');
-  assert.match(h, /"يو اف سي مترجم", "UFC مترجم", "بث مباشر UFC"/);
 });

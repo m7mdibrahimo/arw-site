@@ -2521,9 +2521,9 @@ module.exports = function(eleventyConfig) {
   });
 
   // The head's names, keywords and description say what the page is, not every way it may be searched (lib/plain-head.cjs,
-  // INCIDENTS #1686). After arabicCommentary. The home page keeps its own: it kept its rank.
+  // INCIDENTS #1686). After arabicCommentary. The home page too: left out, it fell ten days after the show pages (#1849).
   eleventyConfig.addTransform("plainHead", function(content, outputPath) {
-    if (!outputPath || !outputPath.endsWith(".html") || /(?:^|[\\/])_site[\\/]index\.html$/.test(outputPath)) return content;
+    if (!outputPath || !outputPath.endsWith(".html")) return content;
     return require("./lib/plain-head.cjs").plainHead(content);
   });
 

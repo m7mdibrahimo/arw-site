@@ -3453,7 +3453,7 @@ test('source-folder addresses of shows, recaps and news redirect to their pages 
   assert.match(fs.readFileSync('index.njk', 'utf-8'), /"Wrestling in Arabic"/);
   assert.match(fs.readFileSync('eleventy.config.js', 'utf-8'), /contentFolderAddresses\(\)/);
   // the searched words lead the home and tag pages
-  assert.match(fs.readFileSync('index.njk', 'utf-8'), /<title>عرب راسلنج \| مصارعة حرة/);
+  assert.match(fs.readFileSync('index.njk', 'utf-8'), /<title>عرب راسلنج \| عروض المصارعة الحرة/);
   const tag = fs.readFileSync('pages/tag.njk', 'utf-8');
   assert.match(tag, /<title>\{\{ tagName \}\}: \{\{ tagHead \}\}/);
   assert.match(tag, /<meta name="description" content="[^\n]*آخر أخبار \{\{ tagName \}\}/);

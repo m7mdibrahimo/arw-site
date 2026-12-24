@@ -144,7 +144,7 @@ test('a built Arabic-commentary show and its program page have no «مترجم»
     assert.match(lib, /<title>عروض الرو بالتعليق العربي \(عرض واحد\) — مشاهدة وتحميل WWE Test 1390 بالصوت العربي \| عرب راسلنج<\/title>/);
     assert.match(lib, /<meta name="description" content="كل عروض الرو بالتعليق العربي[^"]*بالصوت العربي/);
     // the home page names these shows as a whole in its structured data, head only
-    assert.match(fs.readFileSync('_site/index.html', 'utf8'), /"عروض المصارعة بالتعليق العربي"/);
+    assert.ok(!fs.readFileSync('_site/index.html', 'utf8').includes('"مصارعة بالتعليق العربي"')); // no search phrases in the home head (INCIDENTS #1849)
     const libNormal = fs.readFileSync(path.join('_site', LIB_NORMAL), 'utf8');
     assert.ok(!libNormal.includes('arw-commentary'));
     assert.match(libNormal, /<h1 class="hero-title"><bdi>عروض الرو مترجمة<\/bdi>/);

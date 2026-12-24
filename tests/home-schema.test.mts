@@ -20,22 +20,22 @@ test("the owner's four sections under the site name are untouched", () => {
   assert.deepEqual(names, ["عروض المصارعة", "مكتبة العروض", "الأخبار", "نوستالجيا"]);
 });
 
-test("the home page says what the biggest whole-site queries ask, in its head only (INCIDENTS #914)", () => {
-  // «مصارعه حره» (2656 ظهور، ترتيب 7.4)، «مصارعه» (1060، 8.9)، «مصارعة اون لاين» (933، 6.2)،
-  // «المصارعه الحره» (304، 8.3) — Search Console, 2026-10-28. Google reads the spelled-out forms from the
-  // structured data; they never reach the visible page.
-  const keywords = (home.match(/"keywords": \[([\s\S]*?)\],/) || [])[1] || "";
-  for (const q of ["مصارعة حرة", "مصارعه حره", "المصارعة الحرة", "المصارعه الحره", "مصارعة", "مصارعه", "مصارعة اون لاين", "عروض المصارعة الحرة مترجمة"]) {
-    assert.ok(keywords.includes(`"${q}"`), `keywords is missing «${q}»`);
-  }
-  const alt = (home.match(/"alternateName": \[([^\]]*)\],\s*\n\s*"isPartOf"/) || [])[1] || "";
-  assert.ok(alt.includes("موقع المصارعة الحرة"), alt);
-  // Whole-site opportunities of 2026-11-08 (INCIDENTS #1147); the year follows the build, never a fixed one.
-  for (const q of ["المصارعة الحرة اليوم", "عرض الرو الاخير", "عرض سماك داون الاخير", "نتائج عرض الرو الاخير"]) {
-    assert.ok(keywords.includes(`"${q}"`), `keywords is missing «${q}»`);
-  }
-  assert.ok(keywords.includes('"مصارعة حرة {{ buildTime | yearOf }}"') && alt.includes("المصارعة الحرة اليوم"), alt);
-  assert.ok(!/مصارعة حرة 20\d\d/.test((keywords + alt).replace(/\{#[\s\S]*?#\}/g, "")), "a fixed year goes stale");
-  // no JSON-LD comment leaks into the rendered script
-  assert.ok(!/"keywords": \[[^\]]*\/\//.test(home));
+test("the home page's head is a few plain names, never a list of searches (INCIDENTS #1849)", () => {
+  // 65 hidden search phrases stood here (#914, #1147, #1250) when the page fell from place 2 to page two of Google for
+  // «عروض المصارعة الحرة», days after the show pages with the same lists.
+  const page = (home.match(/"@type": "CollectionPage"[\s\S]*?"about":/) || [])[0] || "";
+  const keywords = JSON.parse((page.match(/"keywords": (\[[^\]]*\])/) || [])[1]);
+  assert.ok(keywords.length <= 6 && keywords[0] === "عروض المصارعة الحرة", keywords.join());
+  assert.ok(!page.includes('"alternateName"'));
+  const title = (home.match(/<title>([^<]+)<\/title>/) || [])[1];
+  assert.equal(title, "عرب راسلنج | عروض المصارعة الحرة مترجمة اون لاين");
+  assert.ok(page.includes(`"name": "${title}"`));
+  // the site's own name keeps the ways it is spelled: that is how people look for it
+  assert.match(home, /"@type": "WebSite"[\s\S]{0,160}"alternateName": \["عرب ريسلنج"/);
+  // the finished home page goes through the same cut as every page
+  assert.ok(!/_site\[/.test((fs.readFileSync("eleventy.config.js", "utf-8").match(/addTransform\("plainHead"[\s\S]*?\n  \}\);/) || [])[0]));
+});
+
+test("no page's head carries another site's name (INCIDENTS #1849)", () => {
+  assert.ok(!/واتش ريسلينج \||Watch Wrestling\)|"Watch Wrestling"/.test(fs.readFileSync("pages/shows.njk", "utf-8")));
 });
