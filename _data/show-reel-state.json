@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1798077047961,
+    "lastAttempt": 1798077125119,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -7693,9 +7693,11 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض ان جيه بي دبليو رود تو طوكيو دوم (الليلة الثالثة) 21.12.2026 مترجم",
-    "lastAttempt": 1798077084820,
+    "lastAttempt": 1798077128066,
     "errors": {},
-    "processing": [],
+    "processing": [
+      "instagram_story"
+    ],
     "reviewPlatforms": [],
     "needsReview": false
   },
@@ -7706,7 +7708,7 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض سي ام ال ال مارتيس بوبيولاريس 22.12.2026 مترجم",
-    "lastAttempt": 1798077086091,
+    "lastAttempt": 1798077128967,
     "errors": {
       "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
