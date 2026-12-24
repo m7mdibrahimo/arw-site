@@ -1,5 +1,15 @@
 [
   {
+    "id": 2871352573,
+    "link": "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title/",
+    "date": "Thu, 24 Dec 2026 02:49:31 +0000",
+    "date_gmt": "2026-12-24T02:49:31.000Z",
+    "title": {
+      "rendered": "Darby Allin Earns Narrow Win Over Ricochet To Retain TNT Title On AEW Dynamite"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/darby-allin-earns-narrow-win-over-ricochet-to-retain-tnt-title-on-aew-dynamite/l-intro-1798080498.jpg"
+  },
+  {
     "id": 5126367458,
     "link": "https://www.wrestlinginc.com/2351680/aew-tony-khan-favorite-events-2026/",
     "date": "Thu, 24 Dec 2026 02:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE NXT - 12/22/2026: 3 Things We Hated & 3 Things We Loved"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-12222026-3-things-we-hated-3-things-we-loved/l-intro-1798006824.jpg"
-  },
-  {
-    "id": 4283129915,
-    "link": "https://www.wrestlinginc.com/2354950/vanity-project-set-wwe-nxt-tag-team-title-match/",
-    "date": "Wed, 23 Dec 2026 02:39:07 +0000",
-    "date_gmt": "2026-12-23T02:39:07.000Z",
-    "title": {
-      "rendered": "Vanity Project Set For WWE NXT Tag Team Title Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/vanity-project-set-for-wwe-nxt-tag-team-title-match/l-intro-1797993476.jpg"
   }
 ]

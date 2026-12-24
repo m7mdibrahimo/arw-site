@@ -1,4 +1,20 @@
 {
+ "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-24T02:56:44.045Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T02:56:44.045Z",
+  "checks": "7ae5737fa1"
+ },
+ "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-24T02:55:22.885Z",
+  "tries": 20,
+  "lastTry": "2026-12-24T02:55:22.885Z",
+  "checks": "7ae5737fa1"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -23,14 +39,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T02:52:02.217Z"
- },
- "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-24T02:49:58.262Z",
-  "tries": 19,
-  "lastTry": "2026-12-24T02:49:58.262Z",
-  "checks": "7ae5737fa1"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Kyle Fletcher (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
@@ -2406,14 +2414,6 @@
   "at": "2026-12-18T17:00:58.557Z",
   "tries": 4,
   "lastTry": "2026-12-18T17:00:58.557Z",
-  "checks": "391bcdc356"
- },
- "https://www.wrestlinginc.com/2350224/tony-khan-comments-wwe-running-wrestlemania-aew-revolution-weekend": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T16:28:39.551Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T16:28:39.551Z",
   "checks": "391bcdc356"
  }
 }
