@@ -1,4 +1,29 @@
 {
+ "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T14:05:53.700Z"
+ },
+ "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T14:05:53.611Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T14:05:52.975Z"
+ },
+ "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T14:05:52.876Z"
+ },
+ "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-24T14:05:52.469Z"
+ },
  "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»، فعل مثنى («يفهمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -6,31 +31,6 @@
   "tries": 1,
   "lastTry": "2026-12-24T14:05:33.674Z",
   "checks": "a4e566a4fe"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T14:02:28.733Z"
- },
- "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T14:02:28.620Z"
- },
- "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T14:02:27.786Z"
- },
- "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T14:02:27.658Z"
- },
- "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T14:02:27.144Z"
  },
  "https://www.ringsidenews.com/athena-surpasses-hulk-hogans-historic-wwe-championship-reign": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
