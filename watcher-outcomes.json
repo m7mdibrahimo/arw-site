@@ -1,23 +1,28 @@
 {
+ "https://www.fightful.com/wrestling/athena-reacts-to-passing-hulk-hogans-1474-wwf-title-reign": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T21:23:37.357Z"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T21:11:22.940Z"
+  "at": "2026-12-24T21:22:49.365Z"
  },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T21:11:22.639Z"
+  "at": "2026-12-24T21:22:49.079Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T21:11:22.477Z"
+  "at": "2026-12-24T21:22:48.791Z"
  },
  "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T21:11:22.364Z"
+  "at": "2026-12-24T21:22:48.681Z"
  },
  "https://www.ringsidenews.com/kurt-angle-steals-santa-claus-milk-wild-christmas-post": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2419,13 +2424,5 @@
   "tries": 1,
   "lastTry": "2026-12-18T23:55:18.980Z",
   "checks": "4760a72954"
- },
- "https://www.wrestlinginc.com/2351045/aew-womens-tag-champs-kris-statlander-harley-cameron-toni-storm": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فعل مثنى («تنفيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-18T23:29:33.422Z",
-  "tries": 6,
-  "lastTry": "2026-12-18T23:29:33.422Z",
-  "checks": "f0b2edaf5e"
  }
 }
