@@ -1,28 +1,44 @@
 {
+ "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز",
+  "retry": true,
+  "at": "2026-12-24T03:37:30.278Z",
+  "tries": 6,
+  "lastTry": "2026-12-24T03:37:30.278Z",
+  "checks": "d2c846c278"
+ },
+ "https://www.fightful.com/wrestling/the-rock-recounts-harvey-wippleman-refusing-to-accept-a-house-being-bought-for-him": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T03:32:00.998Z",
+  "tries": 14,
+  "lastTry": "2026-12-24T02:30:19.145Z",
+  "checks": "7ae5737fa1"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T03:25:46.778Z"
+  "at": "2026-12-24T03:30:03.164Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T03:25:46.678Z"
+  "at": "2026-12-24T03:30:03.027Z"
  },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T03:25:46.266Z"
+  "at": "2026-12-24T03:30:02.432Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T03:25:46.017Z"
+  "at": "2026-12-24T03:30:02.088Z"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T03:25:45.853Z"
+  "at": "2026-12-24T03:30:01.858Z"
  },
  "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026": {
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
@@ -45,14 +61,6 @@
   "lastTry": "2026-12-24T03:15:37.326Z",
   "checks": "7ae5737fa1"
  },
- "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-24T03:06:45.796Z",
-  "tries": 5,
-  "lastTry": "2026-12-24T03:06:45.796Z",
-  "checks": "7ae5737fa1"
- },
  "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -72,14 +80,6 @@
   "at": "2026-12-24T02:33:49.764Z",
   "tries": 2,
   "lastTry": "2026-12-24T02:33:49.764Z",
-  "checks": "7ae5737fa1"
- },
- "https://www.fightful.com/wrestling/the-rock-recounts-harvey-wippleman-refusing-to-accept-a-house-being-bought-for-him": {
-  "reason": "المراجعة رفضته: فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم، فعل مثنى («ويبلمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-24T02:30:19.145Z",
-  "tries": 14,
-  "lastTry": "2026-12-24T02:30:19.145Z",
   "checks": "7ae5737fa1"
  },
  "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
