@@ -1,5 +1,15 @@
 [
   {
+    "id": 1368147720,
+    "link": "https://www.wrestlinginc.com/2356105/wwe-raw-main-event-sol-ruca-womens-intercontinental-title-ladder-match/",
+    "date": "Thu, 24 Dec 2026 14:30:00 +0000",
+    "date_gmt": "2026-12-24T14:30:00.000Z",
+    "title": {
+      "rendered": "Sol Ruca Announces Herself For Women's IC Ladder Match On Upcoming WWE Raw"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/sol-ruca-announces-herself-for-womens-ic-ladder-match-on-upcoming-wwe-raw/l-intro-1798094406.jpg"
+  },
+  {
     "id": 1359331413,
     "link": "https://www.wrestlinginc.com/2356100/aew-revolution-2027-pleased-ticket-sales-35k-goal/",
     "date": "Thu, 24 Dec 2026 14:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE NXT Viewership & Ratings Report: 12/15/2026"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-viewership-ratings-report-12152026/l-intro-1798026018.jpg"
-  },
-  {
-    "id": 2749842048,
-    "link": "https://www.wrestlinginc.com/2355026/backstage-report-wrestlers-hesitant-work-ladder-matches-not-worth/",
-    "date": "Wed, 23 Dec 2026 16:00:00 +0000",
-    "date_gmt": "2026-12-23T16:00:00.000Z",
-    "title": {
-      "rendered": "Backstage Report On Wrestlers Hesitant To Work Ladder Matches: 'Not Worth It'"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-wrestlers-hesitant-to-work-ladder-matches-not-worth-it/l-intro-1798022288.jpg"
   }
 ]
