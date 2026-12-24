@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/aew-collision-holiday-bash-spoilers-december-26-2026": {
+  "reason": "المراجعة رفضته: في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
+  "retry": true,
+  "at": "2026-12-24T17:24:42.063Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T17:24:42.063Z",
+  "checks": "58462cff3c"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2422,10 +2430,5 @@
   "tries": 3,
   "lastTry": "2026-12-18T21:46:05.189Z",
   "checks": "ac99215cd0"
- },
- "https://www.fightful.com/wrestling/the-rock-says-he-would-love-a-match-against-roman-reigns-it-requires-a-lot-of-timing": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T21:44:19.233Z"
  }
 }
