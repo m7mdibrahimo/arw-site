@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    4278834211,
     3500648527,
     3892629558,
     2386575433,
@@ -999,16 +998,9 @@
     3128782747,
     2871352573,
     957831694,
-    4121186826
+    4121186826,
+    2759012912
   ],
-  "lastChecked": "2026-12-24T07:16:27.672Z",
-  "waiting": [
-    {
-      "title": "AEW Dynamite & Collision Viewership & Ratings Report, 12/16/2026",
-      "link": "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026/",
-      "guid": "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026/",
-      "pubDate": "Wed, 23 Dec 2026 15:30:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-viewership-ratings-report-12162026/l-intro-1798010410.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-24T07:36:03.611Z",
+  "waiting": []
 }
