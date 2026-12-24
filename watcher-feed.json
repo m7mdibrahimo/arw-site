@@ -1,5 +1,15 @@
 [
   {
+    "id": 345470,
+    "link": "https://www.fightful.com/wrestling/gcw-the-collective-expands-to-four-days-during-aew-revolution-weekend/",
+    "date": "2026-12-23T22:14:33",
+    "date_gmt": "2026-12-24T03:14:33",
+    "title": {
+      "rendered": "GCW The Collective Expands To Four Days During AEW Revolution Weekend"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23221351/Screenshot-2026-12-23-at-10.05.37-PM.png"
+  },
+  {
     "id": 345467,
     "link": "https://www.fightful.com/wrestling/mustafa-ali-is-all-elite-joins-top-guy-enterprises/",
     "date": "2026-12-23T22:13:48",
@@ -288,15 +298,5 @@
       "rendered": "The Rock Pays Tribute To Clint Eastwood"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23100050/Screenshot-2026-12-23-at-10.00.35-AM.png"
-  },
-  {
-    "id": 345370,
-    "link": "https://www.fightful.com/wrestling/shawn-michaels-john-cenas-always-been-a-big-proponent-of-passing-it-on-and-moving-his-business-forward/",
-    "date": "2026-12-23T09:51:11",
-    "date_gmt": "2026-12-23T14:51:11",
-    "title": {
-      "rendered": "Shawn Michaels: John Cena&#8217;s Always Been A Big Proponent Of Passing It On And Moving His Business Forward"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/15093537/John-Cena-Zilla-Kelani.jpg"
   }
 ]
