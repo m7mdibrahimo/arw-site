@@ -1,5 +1,15 @@
 [
   {
+    "id": 5126367458,
+    "link": "https://www.wrestlinginc.com/2351680/aew-tony-khan-favorite-events-2026/",
+    "date": "Thu, 24 Dec 2026 02:00:00 +0000",
+    "date_gmt": "2026-12-24T02:00:00.000Z",
+    "title": {
+      "rendered": "Tony Khan Reveals His Favorite AEW Events From 2026"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tony-khan-reveals-his-favorite-aew-events-from-2026/l-intro-1797792778.jpg"
+  },
+  {
     "id": 2298852078,
     "link": "https://www.wrestlinginc.com/2356071/aew-dynamite-ilja-dragunov-lee-moriarty-defends-national-title/",
     "date": "Thu, 24 Dec 2026 01:49:57 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Vanity Project Set For WWE NXT Tag Team Title Match"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/vanity-project-set-for-wwe-nxt-tag-team-title-match/l-intro-1797993476.jpg"
-  },
-  {
-    "id": 4910551309,
-    "link": "https://www.wrestlinginc.com/2354949/kendal-grey-outlasts-thea-hail-retain-wwe-nxt-womens-title/",
-    "date": "Wed, 23 Dec 2026 02:29:17 +0000",
-    "date_gmt": "2026-12-23T02:29:17.000Z",
-    "title": {
-      "rendered": "Kendal Grey Outlasts Thea Hail To Retain WWE NXT Women's Title"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/kendal-grey-outlasts-thea-hail-to-retain-wwe-nxt-womens-title/l-intro-1797992896.jpg"
   }
 ]
