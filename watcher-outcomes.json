@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Izzi Dame، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال فرق ثلاثي، الحدث الرئيسي: بطولة AEW TNT — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-24T02:44:27.886Z",
+  "tries": 3,
+  "lastTry": "2026-12-24T02:44:27.886Z",
+  "checks": "7ae5737fa1"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -67,14 +75,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T02:19:00.103Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026": {
-  "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال فرق ثلاثي — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-24T02:06:21.866Z",
-  "tries": 2,
-  "lastTry": "2026-12-24T02:06:21.866Z",
-  "checks": "cc9f80413e"
  },
  "https://www.ringsidenews.com/wwe-smackdown-viewership-sees-slight-drop-december-18-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
