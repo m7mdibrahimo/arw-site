@@ -1053,6 +1053,20 @@ export function fullNameForLee(body: string, names: Record<string, string>): str
     : line.split(/(«[^»]*(?:»|$)|"[^"]*(?:"|$)|“[^”]*(?:”|$))/).map((part, i) => i % 2 ? part : part.replace(lone, `$1 ${people[0]}`)).join("")).join("\n");
 }
 
+/** «في أحد عروض WWE Live» in the title of a story about Wrestlepalooza (INCIDENTS #1862): the source's headline said only "WWE Live Event" and its
+ *  text names the big show. The title takes that name — only when the source names one big show as the place, the story names it too, and the
+ *  source's text never speaks of a live event or a house show itself. */
+export function bigShowNotLiveEvent(title: string, body: string, rawTitle: string, source: string): string {
+  const text = String(source || "").split(String(rawTitle || "\0")).join(" ");
+  if (!/\bWWE Live Event\b/i.test(String(rawTitle || "")) || /\b(?:live events?|house shows?)\b/i.test(text)) return title;
+  const shows = "Wrestlepalooza|WrestleMania|SummerSlam|Survivor Series|Royal Rumble|Money in the Bank|Elimination Chamber|Clash in Paris|Crown Jewel|Night of Champions|Backlash|Bad Blood|Evolution|Saturday Night's Main Event";
+  const at = new Set([...text.matchAll(new RegExp(`\\b(?:at|during|after) (?:WWE )?(${shows})\\b`, "gi"))].map((m) => m[1].toLowerCase()));
+  if (at.size !== 1) return title;
+  const name = shows.split("|").find((s) => at.has(s.toLowerCase()))!;
+  if (!String(body || "").toLowerCase().includes(name.toLowerCase())) return title;
+  return String(title || "").replace(/(?:أحد عروض|عرض) WWE Live(?: Event)?(?![A-Za-z])/g, `عرض ${name}`);
+}
+
 /** «غياب آيو سكاي عن الحلبات لأسباب مرضية» when the source only says she "is out for the foreseeable future" (INCIDENTS #1843): the
  *  reason is dropped unless the source speaks of health at all. */
 export function healthReasonNotInSource(text: string, source: string): string {
