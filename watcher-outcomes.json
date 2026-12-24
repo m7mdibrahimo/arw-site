@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/mjf-exposes-men-sliding-his-sisters-dms": {
+  "reason": "المراجعة رفضته: اسم العرض مكرر ورا بعض («خلال عرض AEW Collision في عرض AEW Collision») — اكتبه مرة واحدة",
+  "retry": true,
+  "at": "2026-12-24T18:35:53.463Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T18:35:53.463Z",
+  "checks": "e8f776e7e5"
+ },
+ "https://www.ringsidenews.com/kelly-kelly-addresses-potential-wwe-ring-return-nearly-five-years-away": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T18:35:34.113Z"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2416,19 +2429,6 @@
   "at": "2026-12-18T22:35:50.196Z",
   "tries": 4,
   "lastTry": "2026-12-18T21:43:25.330Z",
-  "checks": "ac99215cd0"
- },
- "https://www.ringsidenews.com/drew-mcintyre-threatens-boot-doctor-doom-avengers-doomsday-premiere": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T22:22:15.690Z"
- },
- "https://www.ringsidenews.com/mercedes-mone-calls-toni-storm-cold-btch-savage-snowwoman-roast-before-aew-worlds-end": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-18T22:17:26.192Z",
-  "tries": 2,
-  "lastTry": "2026-12-18T22:17:26.192Z",
   "checks": "ac99215cd0"
  }
 }
