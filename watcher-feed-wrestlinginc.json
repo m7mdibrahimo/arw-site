@@ -1,5 +1,15 @@
 [
   {
+    "id": 1359331413,
+    "link": "https://www.wrestlinginc.com/2356100/aew-revolution-2027-pleased-ticket-sales-35k-goal/",
+    "date": "Thu, 24 Dec 2026 14:00:00 +0000",
+    "date_gmt": "2026-12-24T14:00:00.000Z",
+    "title": {
+      "rendered": "AEW Reportedly 'Pleased' With Revolution Ticket Sales, Views 35K As Goal"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-reportedly-pleased-with-revolution-ticket-sales-views-35k-as-goal/l-intro-1798092620.jpg"
+  },
+  {
     "id": 2694767281,
     "link": "https://www.wrestlinginc.com/2351710/aew-kyle-fletcher-comments-highly-physical-wrestling-style/",
     "date": "Thu, 24 Dec 2026 13:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Backstage Report On Wrestlers Hesitant To Work Ladder Matches: 'Not Worth It'"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-wrestlers-hesitant-to-work-ladder-matches-not-worth-it/l-intro-1798022288.jpg"
-  },
-  {
-    "id": 2759012912,
-    "link": "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026/",
-    "date": "Wed, 23 Dec 2026 15:30:00 +0000",
-    "date_gmt": "2026-12-23T15:30:00.000Z",
-    "title": {
-      "rendered": "AEW Dynamite & Collision Viewership & Ratings Report, 12/16/2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-collision-viewership-ratings-report-12162026/l-intro-1798010410.jpg"
   }
 ]

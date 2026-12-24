@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2356100/aew-revolution-2027-pleased-ticket-sales-35k-goal": {
+  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-24T14:12:57.839Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T14:12:57.839Z",
+  "checks": "a4e566a4fe"
+ },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,10 +2418,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-18T19:56:31.847Z"
- },
- "https://www.ringsidenews.com/jonathan-coachman-explains-why-mjf-best-talker-business-today": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T19:50:45.026Z"
  }
 }
