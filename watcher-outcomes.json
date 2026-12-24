@@ -7,6 +7,14 @@
   "lastTry": "2026-12-24T18:25:24.850Z",
   "checks": "e8f776e7e5"
  },
+ "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-24T18:25:24.131Z",
+  "tries": 10,
+  "lastTry": "2026-12-24T18:25:24.131Z",
+  "checks": "58462cff3c"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -31,14 +39,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T18:20:50.802Z"
- },
- "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-24T18:05:35.499Z",
-  "tries": 9,
-  "lastTry": "2026-12-24T18:05:35.499Z",
-  "checks": "58462cff3c"
  },
  "https://www.ringsidenews.com/aew-collision-holiday-bash-spoilers-december-26-2026": {
   "reason": "المراجعة رفضته: في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
