@@ -1,23 +1,28 @@
 {
+ "https://www.fightful.com/wrestling/njpws-oskar-returning-to-wxw-germany-in-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T05:59:34.572Z"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T05:50:26.824Z"
+  "at": "2026-12-24T05:54:05.553Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T05:50:26.734Z"
+  "at": "2026-12-24T05:54:05.422Z"
  },
  "https://www.fightful.com/wrestling/the-rock-pays-tribute-to-clint-eastwood": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T05:50:26.354Z"
+  "at": "2026-12-24T05:54:04.877Z"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-preview-start-time-how-to-watch-location-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T05:50:26.127Z"
+  "at": "2026-12-24T05:54:04.550Z"
  },
  "https://www.fightful.com/wrestling/aews-wardlow-scheduled-for-gcw-bloodsport-reborn": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2413,10 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T17:13:33.492Z"
- },
- "https://www.wrestlinginc.com/2350235/natalya-wwe-john-cena-classic-success-backstage-questioning": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T17:12:05.937Z"
  }
 }
