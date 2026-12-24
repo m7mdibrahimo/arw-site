@@ -1,8 +1,11 @@
 {
  "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة",
   "retry": true,
-  "at": "2026-12-24T02:06:39.133Z"
+  "at": "2026-12-24T02:11:42.790Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T02:11:42.790Z",
+  "checks": "cc9f80413e"
  },
  "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026": {
   "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال فرق ثلاثي — اكتب الفائز زي المصدر وبالماضي",
