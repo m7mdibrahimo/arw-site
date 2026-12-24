@@ -1053,6 +1053,17 @@ export function fullNameForLee(body: string, names: Record<string, string>): str
     : line.split(/(«[^»]*(?:»|$)|"[^"]*(?:"|$)|“[^”]*(?:”|$))/).map((part, i) => i % 2 ? part : part.replace(lone, `$1 ${people[0]}`)).join("")).join("\n");
 }
 
+/** «كشف الاستراتيجية القاسية لفينس مكمان…» for "X's Strategy … Revealed" (INCIDENTS #1863): the title hides who revealed it while the story opens
+ *  with «كشف ديفون دادلي…». The name goes first — only when the opening words are a glossary name and the title does not have it yet. */
+export function revealerInTitle(title: string, body: string, names: Record<string, string>): string {
+  const t = String(title || "");
+  const m = t.match(/^(?:كشف|الكشف (?=عن ))\s*(.+)$/);
+  const open = String(body || "").trim().match(/^كشف(ت?) (?:(?:المصارعة?|النجمة?|الأسطورة) )?(.{3,60})/);
+  if (!m || !open) return t;
+  const who = Object.values(names).filter((n) => n.includes(" ") && open[2].startsWith(`${n} `)).sort((a, b) => b.length - a.length)[0];
+  return !who || t.includes(who) ? t : `${who} ${open[1] ? "تكشف" : "يكشف"} ${m[1]}`;
+}
+
 /** «في أحد عروض WWE Live» in the title of a story about Wrestlepalooza (INCIDENTS #1862): the source's headline said only "WWE Live Event" and its
  *  text names the big show. The title takes that name — only when the source names one big show as the place, the story names it too, and the
  *  source's text never speaks of a live event or a house show itself. */
