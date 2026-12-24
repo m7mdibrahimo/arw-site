@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/aew-dynamite-holiday-bash-23-12-2026/",
+    "title": "عرض داينامايت 23.12.2026 مترجم",
+    "subtitle": "AEW Dynamite Holiday Bash 23.12.2026",
+    "image": "/content/images/wjcffsbbsdwdlvk3.jpg?w=800",
+    "federation": "AEW",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-raw-21-12-2026/",
     "title": "عرض الرو 21.12.2026 مترجم",
     "subtitle": "WWE RAW 21.12.2026",
@@ -108,17 +119,6 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض ار او اتش اون اونر كلوب مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/aew-dynamite-and-collision-16-12-2026/",
-    "title": "عرض داينامايت 16.12.2026 مترجم",
-    "subtitle": "AEW Dynamite and Collision 16.12.2026",
-    "image": "/content/images/qdb7o1rp90xkqsji.jpg?w=800",
-    "federation": "AEW",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض داينامايت مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
     "url": "/shows/wwe-worlds-collide-doomsday-2026/",
