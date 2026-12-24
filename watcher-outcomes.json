@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026": {
+  "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال فرق ثلاثي — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-24T02:06:21.866Z",
+  "tries": 2,
+  "lastTry": "2026-12-24T02:06:21.866Z",
+  "checks": "cc9f80413e"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -56,14 +64,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T01:59:29.460Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-holiday-bash-results-highlights-key-moments-december-23-2026": {
-  "reason": "المراجعة رفضته: ضمير مثنى (منهما/لهما/بهما/صعودهما…) ممنوع — قول «منهم/لهم/بهم» أو كرر الاسم، فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الثانية: نزال فرق سداسي",
-  "retry": true,
-  "at": "2026-12-24T01:53:45.972Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T01:53:45.972Z",
-  "checks": "cc9f80413e"
  },
  "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
