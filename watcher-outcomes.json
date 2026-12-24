@@ -1,4 +1,20 @@
 {
+ "https://www.fightful.com/wrestling/athena-hits-1475-days-as-roh-womens-world-champion-passes-hulk-hogans-1474-day-wwf-title-reign": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T16:16:32.075Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T15:59:51.593Z",
+  "checks": "a26b8b7122"
+ },
+ "https://www.fightful.com/wrestling/gcw-for-all-the-dogs-results-12-20": {
+  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال سكرامبل، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فردي، المواجهة الخامسة: نزال هاردكور — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-24T16:15:29.812Z",
+  "tries": 2,
+  "lastTry": "2026-12-24T16:15:29.812Z",
+  "checks": "a26b8b7122"
+ },
  "https://www.wrestlinginc.com/2356175/wwe-aew-tna-matt-hardy-leon-slater-prospects-free-agent": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -7,27 +23,27 @@
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T16:05:26.102Z"
+  "at": "2026-12-24T16:08:58.495Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T16:05:25.973Z"
+  "at": "2026-12-24T16:08:58.309Z"
  },
  "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T16:05:25.884Z"
+  "at": "2026-12-24T16:08:58.179Z"
  },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T16:05:25.220Z"
+  "at": "2026-12-24T16:08:57.230Z"
  },
  "https://www.fightful.com/wrestling/tony-khan-gives-update-on-aew-dynamite-holiday-bash-card-could-be-affected-due-to-injuries-and-flu": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-24T16:05:25.117Z"
+  "at": "2026-12-24T16:08:57.083Z"
  },
  "https://www.ringsidenews.com/logan-paul-surprises-homeless-mother-two-25000-christmas-devastating-house-fire": {
   "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
@@ -35,22 +51,6 @@
   "at": "2026-12-24T16:04:41.845Z",
   "tries": 6,
   "lastTry": "2026-12-24T16:04:41.845Z",
-  "checks": "a26b8b7122"
- },
- "https://www.fightful.com/wrestling/athena-hits-1475-days-as-roh-womens-world-champion-passes-hulk-hogans-1474-day-wwf-title-reign": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Deonna Purrazzo",
-  "retry": true,
-  "at": "2026-12-24T15:59:51.593Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T15:59:51.593Z",
-  "checks": "a26b8b7122"
- },
- "https://www.fightful.com/wrestling/gcw-for-all-the-dogs-results-12-20": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال سكرامبل، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فردي، المواجهة الخامسة: نزال هاردكور، المواجهة السادسة: نزال فرق، المواجهة السابعة: نزال فرق سداسي، المواجهة الثامنة: نزال فرق سداسي، الحدث الرئيسي (Main Event): نزال هاردكور — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-24T15:55:46.896Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T15:55:46.896Z",
   "checks": "a26b8b7122"
  },
  "https://www.wrestlinginc.com/2356124/wwe-raw-bully-ray-pg-13-chad-gable-ethan-page": {
