@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title": {
+  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
+  "retry": true,
+  "at": "2026-12-24T03:15:37.326Z",
+  "tries": 2,
+  "lastTry": "2026-12-24T03:15:37.326Z",
+  "checks": "7ae5737fa1"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -30,14 +38,6 @@
   "at": "2026-12-24T03:06:45.796Z",
   "tries": 5,
   "lastTry": "2026-12-24T03:06:45.796Z",
-  "checks": "7ae5737fa1"
- },
- "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-24T02:56:44.045Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T02:56:44.045Z",
   "checks": "7ae5737fa1"
  },
  "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
