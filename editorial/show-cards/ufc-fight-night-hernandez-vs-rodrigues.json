@@ -1,0 +1,102 @@
+{
+ "hash": "4ddd923659b0",
+ "place": "صالة \"Golden 1 Center\" بمدينة ساكرامنتو بولاية كاليفورنيا الأمريكية",
+ "matches": [
+  {
+   "label": "وزن القشة للسيدات (بطولة السيدات Strawweight)",
+   "main": false,
+   "sides": [
+    "إليز ريد",
+    "شانيل داير"
+   ]
+  },
+  {
+   "label": "الوزن المتوسط (Middleweight)",
+   "main": false,
+   "sides": [
+    "جاكسون ماكفي",
+    "ويس شولتز"
+   ]
+  },
+  {
+   "label": "الوزن الخفيف (Lightweight)",
+   "main": false,
+   "sides": [
+    "ستان دورسينفيل",
+    "غيج يونغ"
+   ]
+  },
+  {
+   "label": "وزن الريشة (Featherweight)",
+   "main": false,
+   "sides": [
+    "ريان كوز",
+    "مارسيو باربوسا"
+   ]
+  },
+  {
+   "label": "الوزن الخفيف (Lightweight)",
+   "main": false,
+   "sides": [
+    "كريس باديلا",
+    "نصرت حقبرست"
+   ]
+  },
+  {
+   "label": "الوزن الثقيل (Heavyweight)",
+   "main": false,
+   "sides": [
+    "شامل غازييف",
+    "كينيدي نزيتشوكو"
+   ]
+  },
+  {
+   "label": "وزن الريشة (Featherweight)",
+   "main": false,
+   "sides": [
+    "جمال إيمرز",
+    "ليريان دوغلاس"
+   ]
+  },
+  {
+   "label": "الوزن الثقيل (Heavyweight)",
+   "main": false,
+   "sides": [
+    "أنتوني وينت",
+    "تيرانس تشاتمان"
+   ]
+  },
+  {
+   "label": "وزن الذبابة للسيدات (بطولة السيدات Flyweight)",
+   "main": false,
+   "sides": [
+    "خيسلا شافيز",
+    "كارلي جوديس"
+   ]
+  },
+  {
+   "label": "وزن خفيف الثقيل (Light Heavyweight)",
+   "main": false,
+   "sides": [
+    "رومان دوليدزه",
+    "رينير دي ريدر"
+   ]
+  },
+  {
+   "label": "الوزن الثقيل (Heavyweight)",
+   "main": false,
+   "sides": [
+    "سيرغي سبيفاك",
+    "فيتور بيترينو"
+   ]
+  },
+  {
+   "label": "قمة الوزن المتوسط (Middleweight)",
+   "main": true,
+   "sides": [
+    "أنتوني هيرنانديز",
+    "غريغوري رودريغيز"
+   ]
+  }
+ ]
+}
