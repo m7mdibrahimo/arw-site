@@ -983,6 +983,37 @@ export function leftWithNotRetained(text: string, source: string): string {
   return text.replace(/(?<![ء-ي])((?:خرج|غادر)ت? (?:من )?(?:ال)?عرض(?: [A-Z][\w'’]*(?: [A-Z\d][\w'’]*){0,4})?) محتفظ(ا|ة) ب(?=(?:بطولة|لقب|حزام)(?![ء-ي]))/g, (_m, left, g) => `${left} ${g === "ة" ? "وهي تحمل" : "وهو يحمل"} `);
 }
 
+/** «في عرض WWE Main Event الذي أقيم يوم 25 ديسمبر» in a story of 24 December, for "Wednesday's episode of WWE Main Event" (INCIDENTS #1843):
+ *  a show already held can't be dated after the story. The day comes from the one weekday the source gives an episode, else it is
+ *  dropped. A day the source itself writes is left alone, and so is a day that has already begun in Japan. */
+export function heldAfterPublish(text: string, source: string, postDate: string): string {
+  const posted = Date.parse(postDate);
+  const src = String(source || "");
+  if (!posted) return text;
+  return String(text || "").replace(new RegExp(`(?<![ء-ي])((?:الذي أقيم|التي أقيمت)(?: مساء| ليلة)?) يوم (?:(?:${AR_WEEKDAYS.join("|")})،? )?(\\d{1,2}) (${AR_MONTHS.join("|")})(?: (20\\d\\d))?(?![ء-ي\\d])`, "g"), (all, held, d, mo, y) => {
+    const m = AR_MONTHS.indexOf(mo);
+    const day = Date.UTC(y ? +y : nearestYear(m, +d, new Date(posted)), m, +d);
+    const away = day - 9 * 3600_000 - posted;
+    if (away <= 0 || away > 60 * 86400_000) return all;
+    const en = new Date(day).toLocaleString("en-US", { month: "long", timeZone: "UTC" });
+    if (new RegExp(`\\b${en.slice(0, 3)}[a-z]*\\.? ${+d}(?!\\d)|(?<!\\d)${m + 1}/${+d}(?!\\d)`, "i").test(src)) return all;
+    const named = [...new Set([...src.matchAll(/(?<!\b(?:next|coming|upcoming) )\b(Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)day(?:['’]s|&#8217;s| night['’]s) (?:[\w-]+ )?(?:episode|edition|show|taping|broadcast)\b/g)].map((x) => `${x[1]}day`.toLowerCase()))];
+    if (named.length !== 1) return held;
+    // the source counts in American days
+    const us = new Date(posted - 5 * 3600_000);
+    const back = (us.getUTCDay() - EN_WEEKDAYS.findIndex((w) => named[0].startsWith(w.toLowerCase())) + 7) % 7;
+    const aired = new Date(us.getTime() - back * 86400_000);
+    return `${held} يوم ${aired.getUTCDate()} ${AR_MONTHS[aired.getUTCMonth()]}`;
+  });
+}
+
+/** «غياب آيو سكاي عن الحلبات لأسباب مرضية» when the source only says she "is out for the foreseeable future" (INCIDENTS #1843): the
+ *  reason is dropped unless the source speaks of health at all. */
+export function healthReasonNotInSource(text: string, source: string): string {
+  if (!source || /\b(?:health\w*|medical\w*|ill|illness\w*|sick\w*|injur\w*|hurt|flu|virus|infection|covid\S*|surger\w*|surgical\w*|hospital\w*|concuss\w*|cleared|clearance|disease|cancer|condition|doctors?|pregnan\w*|recover\w*|rehab\w*|torn|tore|broken?|fractur\w*)\b/i.test(source)) return text;
+  return String(text || "").replace(/ (?:لأسباب|لظروف|بسبب ظروف) (?:مرضية|صحية|طبية)(?![ء-ي])/g, "");
+}
+
 /** «من بين هؤلاء المصارعين كريستيان كيج» for "One of them was not Christian Cage" (ladder matches report, INCIDENTS #1834): the
  *  source says he is NOT one of them. The denial comes back in every sentence that lists him among them. */
 export function notOneOfThem(text: string, source: string, names: Record<string, string>): string {
