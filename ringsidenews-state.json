@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802277608,
     802277620,
     802277621,
     802277631,
@@ -999,22 +998,10 @@
     802287646,
     802287671,
     802287654,
-    802287664
+    802287664,
+    802287684
   ],
-  "lastChecked": "2026-12-24T13:43:12.462Z",
+  "lastChecked": "2026-12-24T13:52:39.194Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Athena Surpasses Hulk Hogan’s Historic WWE Championship Reign",
-      "link": "https://www.ringsidenews.com/athena-surpasses-hulk-hogans-historic-wwe-championship-reign/",
-      "guid": "https://www.ringsidenews.com/?p=2287684",
-      "pubDate": "Thu, 24 Dec 2026 13:27:28 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/athena-surpasses-hulk-hogans-historic-wwe-championship-reign-55.jpg?x57378",
-      "categories": [
-        "AEW News",
-        "Athena",
-        "Hulk Hogan"
-      ]
-    }
-  ]
+  "waiting": []
 }

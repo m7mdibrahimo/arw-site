@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/athena-surpasses-hulk-hogans-historic-wwe-championship-reign": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T13:52:39.190Z"
+ },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,13 +2415,5 @@
   "tries": 3,
   "lastTry": "2026-12-18T18:55:40.659Z",
   "checks": "7b06f4b66e"
- },
- "https://www.fightful.com/wrestling/tony-khan-says-aew-revolution-2027-already-has-one-of-the-biggest-gates-in-aew-history": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-18T19:12:58.308Z",
-  "tries": 2,
-  "lastTry": "2026-12-17T19:23:09.785Z",
-  "checks": "b092cd0d3e"
  }
 }
