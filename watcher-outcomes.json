@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/real-reason-stephanie-vaquer-pulled-wwes-msg-event": {
+  "reason": "المراجعة رفضته: العنوان موضوع عام من غير خبر («مستقبل…»، «آخر المستجدات حول…»، «السبب وراء…») — اكتب اللي حصل أو السبب نفسه أو هيحصل («اتحاد TNA يخطط لتسجيل عروض Xplosion في صالة OVW»)",
+  "retry": true,
+  "at": "2026-12-24T18:39:04.316Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T18:39:04.316Z",
+  "checks": "e8f776e7e5"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2422,13 +2430,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-18T22:49:30.136Z"
- },
- "https://www.ringsidenews.com/kevin-nash-reveals-he-kicked-off-live-tv-making-penis-joke-while-drunk": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T22:35:50.196Z",
-  "tries": 4,
-  "lastTry": "2026-12-18T21:43:25.330Z",
-  "checks": "ac99215cd0"
  }
 }
