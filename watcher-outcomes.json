@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/d-von-dudley-claims-he-could-still-wrestle-54-despite-retirement": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T23:24:19.303Z",
+  "tries": 2,
+  "lastTry": "2026-12-24T22:46:08.380Z",
+  "checks": "1d808613dd"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -31,14 +39,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T22:47:12.634Z"
- },
- "https://www.ringsidenews.com/d-von-dudley-claims-he-could-still-wrestle-54-despite-retirement": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-24T22:46:08.380Z",
-  "tries": 2,
-  "lastTry": "2026-12-24T22:46:08.380Z",
-  "checks": "1d808613dd"
  },
  "https://www.fightful.com/boxing/alistair-overeem-knocks-out-erro-zimmerman-in-boxing-debut": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
