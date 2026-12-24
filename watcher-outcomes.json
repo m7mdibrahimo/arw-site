@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kairi-sane-explains-why-she-returned-stardom-following-wwe-release": {
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
+  "retry": true,
+  "at": "2026-12-24T15:07:23.196Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T15:07:23.196Z",
+  "checks": "4424d2bed3"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2413,10 +2421,5 @@
   "tries": 1,
   "lastTry": "2026-12-18T20:27:46.299Z",
   "checks": "0f64d6fa40"
- },
- "https://www.ringsidenews.com/jim-ross-no-idea-what-aew-planned-one-his-dynamite-returns": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-18T20:26:25.810Z"
  }
 }
