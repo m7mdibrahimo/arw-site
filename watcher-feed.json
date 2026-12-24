@@ -1,5 +1,15 @@
 [
   {
+    "id": 345383,
+    "link": "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set/",
+    "date": "2026-12-23T19:15:00",
+    "date_gmt": "2026-12-24T00:15:00",
+    "title": {
+      "rendered": "AEW Dynamite Holiday Bash Results (12/23/2026): MJF Appears, More Set"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21212431/HaG-0-1W0AEyvN-.jpeg"
+  },
+  {
     "id": 345436,
     "link": "https://www.fightful.com/wrestling/paul-walter-hauser-pays-tribute-to-clint-eastwood/",
     "date": "2026-12-23T18:36:27",
@@ -288,15 +298,5 @@
       "rendered": "GLEAT Announces They Will Suspend Activities At The End Of February 2027"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/22101217/Untitled-Design-17.jpg"
-  },
-  {
-    "id": 345358,
-    "link": "https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-22-2026-sky-team-vs-hechicero-angel-de-oro-two-title-matches-more/",
-    "date": "2026-12-22T23:45:00",
-    "date_gmt": "2026-12-23T04:45:00",
-    "title": {
-      "rendered": "CMLL Martes de Arena Mexico Results (12/22/2026): Sky Team vs. Hechicero &amp; Ángel de Oro, Two Title Matches, More"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/22233314/image-495.png"
   }
 ]
