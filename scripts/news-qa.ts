@@ -1161,6 +1161,26 @@ export function fixWinnerSurnameFromGlossary(body: string, source: string, names
   return out;
 }
 
+/** «شون دين وريتشان إكس أو» for Christyan XO (Collision spoilers, INCIDENTS #1860): inside a team's brackets, a name with a
+ *  glossary wrestler's exact surname and a garbled first name (at most half its letters off) takes the glossary spelling.
+ *  Only when the source names him, the story never writes him, and nobody else the source names has that surname. */
+export function fixTeamListFirstName(body: string, source: string, names: Record<string, string>): string {
+  let out = String(body || "");
+  const src = String(source || "").replace(/[\u2018\u2019\u02BC]/g, "'");
+  const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const inSource = Object.entries(names).filter(([en, ar]) => /^[ء-ي]+(?: [ء-ي]+)+$/.test(ar) && src.includes(en) && new RegExp(`(?<!\\p{L})${esc(en)}(?!\\p{L})`, "u").test(src));
+  const arabic = [...new Set(inSource.map(([, ar]) => ar))];
+  for (const ar of arabic) {
+    if (out.includes(ar)) continue;
+    const [first, ...rest] = ar.split(" ");
+    const last = rest.join(" ");
+    if (first.length < 5 || arabic.some(o => o !== ar && o.endsWith(` ${last}`))) continue;
+    out = out.replace(/\([^()\n]+\)/g, list => list.replace(new RegExp(`(^\\(|[،,]\\s*|\\sو)([ء-ي]{4,}) ${esc(last)}(?=\\)|[،,]|\\sو)`, "g"),
+      (all, pre: string, w: string) => arabic.includes(`${w} ${last}`) || editDistance(normalizeArabic(w), normalizeArabic(first)) > Math.floor(first.length / 2) ? all : `${pre}${first} ${last}`));
+  }
+  return out;
+}
+
 /** «He also posted a video of his badly swollen ankle» written «نشر بانديدو لاحقا صورة لكاحله» (INCIDENTS #1819). Only when
  *  the source posts a video and names no picture at all, and only before a word that needs no agreement («صورة جديدة» stays). */
 export function videoNotPhoto(text: string, source: string): string {

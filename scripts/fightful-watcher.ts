@@ -8,7 +8,7 @@ import matter from "gray-matter";
 import { saveDraft, loadDraft, dropDraft } from "./story-drafts";
 import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
-import { nicknameNotTitle, triosNotTripleThreat, reviewCrewNamed, heldAfterPublish, healthReasonNotInSource, observerRadioNotReport, gorillaNotControlRoom, rallyIsNotTheShow, leftWithNotRetained, ageDecadeFromSource, stillScheduled, notOneOfThem, fixNotLastShowOfYear, twoOfThreeFalls, keepSeemsSplit, keepNearlyYears, chopIsNotKnockout, mournsNotComments, fixMetEachOther, fixInventedMoreThan, nameCreditedOutlet, lostNotStripped, videoNotPhoto, fixWinnerSurnameFromGlossary, hardcoreIsNotBloody, championCalledRival, liveEventCardOnTv, namePWInsider, fixMyReasonInQuote, dropInlineWinner, dropVpnAdvert, demoteMainEventWhileOn, fixInventedEntrantCount, fixMostOfYearAsWhole, fixArenaColiseo, fixTournamentAsNewTitle, fixDroppedSurnames, weekdayNotInSource, nameTheProgramme, dropPromotionAfterName, careerChangeNotInSource, addressIsNotVenue, returnDateNotAnnounced, fixOfferedHelp, restoreEnglishTitle, fixExAsOpponent, fixCountInEachMatch, mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixPreviousRatingDay, fixSpanAlreadyPassed, fixWeekendAsWeekly, fixGuessedNiece, fixWrongWorldChampion, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, worldTagTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixFormerTntChampion, keepHeadlineDoubt, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, fixGroupStageAsTournamentEnd, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, weaponsMatchNotInSource, shortSourceAllowsShortBody, dropRepeatedEnglishQuote, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
+import { fixTeamListFirstName, nicknameNotTitle, triosNotTripleThreat, reviewCrewNamed, heldAfterPublish, healthReasonNotInSource, observerRadioNotReport, gorillaNotControlRoom, rallyIsNotTheShow, leftWithNotRetained, ageDecadeFromSource, stillScheduled, notOneOfThem, fixNotLastShowOfYear, twoOfThreeFalls, keepSeemsSplit, keepNearlyYears, chopIsNotKnockout, mournsNotComments, fixMetEachOther, fixInventedMoreThan, nameCreditedOutlet, lostNotStripped, videoNotPhoto, fixWinnerSurnameFromGlossary, hardcoreIsNotBloody, championCalledRival, liveEventCardOnTv, namePWInsider, fixMyReasonInQuote, dropInlineWinner, dropVpnAdvert, demoteMainEventWhileOn, fixInventedEntrantCount, fixMostOfYearAsWhole, fixArenaColiseo, fixTournamentAsNewTitle, fixDroppedSurnames, weekdayNotInSource, nameTheProgramme, dropPromotionAfterName, careerChangeNotInSource, addressIsNotVenue, returnDateNotAnnounced, fixOfferedHelp, restoreEnglishTitle, fixExAsOpponent, fixCountInEachMatch, mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixPreviousRatingDay, fixSpanAlreadyPassed, fixWeekendAsWeekly, fixGuessedNiece, fixWrongWorldChampion, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, worldTagTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixFormerTntChampion, keepHeadlineDoubt, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, fixGroupStageAsTournamentEnd, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, weaponsMatchNotInSource, shortSourceAllowsShortBody, dropRepeatedEnglishQuote, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, sameDeathStory, isKnownDuplicate, recordDuplicate, logProofEdits,
@@ -2843,6 +2843,30 @@ export function missingResults(sourceText: string, body: string): string[] {
 }
 
 /**
+ * A match the report left out altogether: «Marina Shafir picked up a victory over Laynie Luck.» (Collision spoilers of 26
+ * December, INCIDENTS #1860). missingResults counts «def./defeated» only, and nothing looked again after the copy editor.
+ * A source sentence with one outcome, a glossary wrestler on each side, and not one of its wrestlers anywhere in the report.
+ */
+export function matchesLeftOut(sourceText: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP): string[] {
+  const text = String(body || "");
+  const people = Object.entries(names || {}).filter(([en, ar]) => /^\S+ \S/.test(en.trim()) && /[ء-ي]/.test(ar || "") && !FEDERATION_OR_SHOW_NAME.test(en.trim())
+    && !/\b(?:Championship|Title|Cup|Tournament|Classic|Series|Grand Prix)\b/i.test(en));
+  const onSide = (side: string) => people.filter(([en]) => side.includes(en) && new RegExp(`(?<!\\p{L})${en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?!\\p{L})`, "u").test(side)).map(([, ar]) => ar.trim());
+  // written by one of its names («شافير») counts as written: this only looks for a match that is not there at all
+  const written = (ar: string) => ar.split(/\s+/).some((w) => w.length >= 3 && text.includes(w));
+  const out: string[] = [];
+  for (const raw of String(sourceText || "").replace(/[‘’ʼ]/g, "'").split(/\n+|(?<=[.!?])(?<!\b(?:def|vs|jr|sr|mr|mrs|dr|st)\.)\s+(?=["“'(]*[A-Z])/i)) {
+    const line = raw.replace(/\s+/g, " ").trim();
+    if (line.length > 400 || /\b(?:last (?:week|month|year|night)|earlier|previously|recently|ago|after|since|when|who|will|would|if|could|may)\b/i.test(line)) continue;
+    const hits = [...line.matchAll(/\bdef\.\s|\b(?:defeated|defeats|(?:pick(?:s|ed) up|scor(?:es|ed)|earn(?:s|ed)|gets?|got|secur(?:es|ed)) (?:the|an?|another|his|her|their) (?:[\w-]+ ){0,3}(?:win|victory) (?:over|against))\s/gi)];
+    if (hits.length !== 1) continue;
+    const winners = onSide(line.slice(0, hits[0].index)), losers = onSide(line.slice(hits[0].index! + hits[0][0].length));
+    if (winners.length && losers.length && ![...winners, ...losers].some(written)) out.push(line);
+  }
+  return out;
+}
+
+/**
  * More winners than the source has results = invented winners. NXT 27/10: the source listed «Hank and Tank vs. The Wagner
  * Brothers» with no result yet and the report wrote «فاز فريق هانك وتانك…» (INCIDENTS #910). Counts real «🏆 الفائز:» lines
  * (not «لم يتم الإعلان») against every outcome word in the source; returns how many winners are too many.
@@ -5334,6 +5358,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // Alexander def. Ricky Sosa» (INCIDENTS #221). The copy editor gets the source lines to add.
   const missing = missingResults(plainText, draft.body);
   if (missing.length) preIssues.push({ code: "missing_result", severity: "error", field: "body", message: `تقرير النتائج ناقصه ${missing.length} نتيجة من المصدر — أضفها بنفس الشكل`, excerpt: missing.join(" | ") });
+  const leftOut = isShowResultsArticle(rawTitle, plainText) ? matchesLeftOut(plainText, draft.body) : [];
+  if (leftOut.length) preIssues.push({ code: "missing_result", severity: "error", field: "body", message: `نزال كامل من المصدر مش مكتوب في التقرير — أضفه في مكانه بنفس الشكل (عنوان النزال والجملة وسطر «🏆 الفائز»)`, excerpt: leftOut.join(" | ") });
   // A results report names everyone the source names — a missing one usually means a swapped name.
   const droppedNames = isShowResultsArticle(rawTitle, plainText) ? sourceNamesMissing(plainText, draft.body) : [];
   if (droppedNames.length) preIssues.push({ code: "name_missing", severity: "error", field: "body", message: `أسماء في نتائج المصدر غير موجودة في التقرير — تأكد أن كل نزال بأسماء مصارعيه الصحيحة كما في المصدر ولم يُستبدل اسم بآخر`, excerpt: droppedNames.map(n => `${n} = ${WRESTLER_NAMES_MAP[n]}`).join(" | ") });
@@ -5686,6 +5712,12 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     blocking.push({ code: "results_missing_winners", severity: "error", field: "body", message: "أغلب نزالات التقرير من غير سطر «🏆 الفائز»", excerpt: "" });
     lastPostRetryable = true;
   }
+  // The copy editor was asked to add it and did not: the report waits for a new try instead of going out short (#1860).
+  const stillOut = isShowResultsArticle(rawTitle, plainText) ? matchesLeftOut(plainText, draft.body) : [];
+  if (stillOut.length) {
+    blocking.push({ code: "missing_result", severity: "error", field: "body", message: `نزال كامل من المصدر مش مكتوب في التقرير: ${stillOut.join(" | ")}`, excerpt: stillOut.join(" | ") });
+    lastPostRetryable = true;
+  }
   const dropped = isShowResultsArticle(rawTitle, plainText) ? droppedMatchResults(plainText, draft.body) : [];
   if (dropped.length) {
     blocking.push({ code: "match_result_dropped", severity: "error", field: "body", message: `المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: ${dropped.join("، ")} — اكتب الفائز زي المصدر وبالماضي`, excerpt: dropped.join(" | ") });
@@ -5762,7 +5794,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // «رأى فريق العمل» in a review that never names the site (INCIDENTS #1847).
   draft = { ...draft, body: reviewCrewNamed(draft.body, `${rawTitle}\n${plainText}`) };
   // «ري فيوركس» for Rey Horus, and «نزال دموي» for a Hardcore Match (GCW results, INCIDENTS #1818).
-  draft = { ...draft, title: hardcoreIsNotBloody(draft.title, plainText), body: hardcoreIsNotBloody(fixWinnerSurnameFromGlossary(draft.body, plainText, WRESTLER_NAMES_MAP), plainText) };
+  draft = { ...draft, title: hardcoreIsNotBloody(draft.title, plainText), body: hardcoreIsNotBloody(fixTeamListFirstName(fixWinnerSurnameFromGlossary(draft.body, plainText, WRESTLER_NAMES_MAP), plainText, WRESTLER_NAMES_MAP), plainText) };
   // «نشر بانديدو صورة لكاحله» for «posted a video of his ankle» (INCIDENTS #1819).
   draft = { ...draft, body: videoNotPhoto(draft.body, plainText) };
   // «for seven decades» written «لأكثر من سبعة عقود» (INCIDENTS #1825).
