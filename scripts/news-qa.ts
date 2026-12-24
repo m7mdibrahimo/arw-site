@@ -1033,6 +1033,14 @@ export function triosNotTripleThreat(text: string, source: string): string {
     .replace(/(?<![ء-ي])([وفبلك]?)نزال(ا?) ثلاثي(ا?)(?![ء-ي])/g, (_m, p, a, b) => `${p}نزال${a} فرق سداسي${b}`.replace("نزالا فرق سداسيا", "نزال فرق سداسيا"));
 }
 
+/** «تسعى بايلي لترسيخ لقب جديد لها» for "trying to establish a new nickname" (INCIDENTS #1859): on a wrestling site «لقب» reads as a
+ *  championship. Only when the source speaks of a nickname and of no new title, belt or champion. */
+export function nicknameNotTitle(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\bnew (?:nickname|moniker)\b/i.test(src) || /\bnew (?:[\w'’-]+ ){0,4}(?:titles?|championships?|belts?|champions?)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفبلك]?)لقب(ا?) جديد(ا?)(?![ء-ي])/g, "$1اسم شهرة جديد$3");
+}
+
 /** «غياب آيو سكاي عن الحلبات لأسباب مرضية» when the source only says she "is out for the foreseeable future" (INCIDENTS #1843): the
  *  reason is dropped unless the source speaks of health at all. */
 export function healthReasonNotInSource(text: string, source: string): string {
