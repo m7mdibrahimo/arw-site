@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-nixed-plans-jimmy-fallon-win-championship": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-24T13:43:12.459Z",
+  "tries": 1,
+  "lastTry": "2026-12-24T13:14:41.427Z",
+  "checks": "1ad7bd1e3e"
+ },
  "https://www.fightful.com/wrestling/marina-shafir-challenges-syuri-to-iwgp-womens-championship-bout": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -38,14 +46,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T13:16:18.521Z"
- },
- "https://www.ringsidenews.com/wwe-nixed-plans-jimmy-fallon-win-championship": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-24T13:14:41.427Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T13:14:41.427Z",
-  "checks": "1ad7bd1e3e"
  },
  "https://www.ringsidenews.com/gcw-owner-brett-lauderdale-claims-trillertv-still-charging-subscribers-despite-collapse": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
