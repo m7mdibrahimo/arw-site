@@ -1,0 +1,46 @@
+{
+ "hash": "e1c6eb92ed81",
+ "place": "صالة \"شنغهاي Oriental Sports Center\" بمدينة شنغهاي الصينية",
+ "matches": [
+  {
+   "label": "وزن الديك - Bantamweight",
+   "main": true,
+   "sides": [
+    "سونغ يادونغ",
+    "عمر نورماغوميدوف"
+   ]
+  },
+  {
+   "label": "وزن القشة للسيدات (بطولة السيدات Strawweight)",
+   "main": false,
+   "sides": [
+    "دينيس غوميز",
+    "يان شياونان"
+   ]
+  },
+  {
+   "label": "وزن الديك (Bantamweight)",
+   "main": false,
+   "sides": [
+    "أوريغيلينغ",
+    "كاي أساكورا"
+   ]
+  },
+  {
+   "label": "وزن الذبابة (Flyweight)",
+   "main": false,
+   "sides": [
+    "أليكس بيريز",
+    "سوموديرجي"
+   ]
+  },
+  {
+   "label": "وزن خفيف الثقيل (Light Heavyweight)",
+   "main": false,
+   "sides": [
+    "سي ليو",
+    "ليفي رودريغيز جونيور"
+   ]
+  }
+ ]
+}
