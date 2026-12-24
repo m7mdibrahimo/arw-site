@@ -1,5 +1,15 @@
 [
   {
+    "id": 2746560753,
+    "link": "https://www.wrestlinginc.com/2356112/aew-wwe-roh-austin-creed-tyler-breeze-reacts-arriving/",
+    "date": "Thu, 24 Dec 2026 15:00:00 +0000",
+    "date_gmt": "2026-12-24T15:00:00.000Z",
+    "title": {
+      "rendered": "AEW's Austin Creed Reacts To Former WWE Star Tyler Breeze Arriving In ROH"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-austin-creed-reacts-to-former-wwe-star-tyler-breeze-arriving-in-roh/l-intro-1798096202.jpg"
+  },
+  {
     "id": 1368147720,
     "link": "https://www.wrestlinginc.com/2356105/wwe-raw-main-event-sol-ruca-womens-intercontinental-title-ladder-match/",
     "date": "Thu, 24 Dec 2026 14:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE Raw John Cena Classic Ratings & Viewership Report"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-john-cena-classic-ratings-viewership-report/l-intro-1798043245.jpg"
-  },
-  {
-    "id": 4367056469,
-    "link": "https://www.wrestlinginc.com/2355053/wwe-nxt-viewership-ratings-december-15-2026/",
-    "date": "Wed, 23 Dec 2026 16:30:00 +0000",
-    "date_gmt": "2026-12-23T16:30:00.000Z",
-    "title": {
-      "rendered": "WWE NXT Viewership & Ratings Report: 12/15/2026"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-viewership-ratings-report-12152026/l-intro-1798026018.jpg"
   }
 ]
