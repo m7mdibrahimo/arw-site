@@ -1,0 +1,41 @@
+{
+ "hash": "src-3c9cc03d08f4",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlp-mayhem-results-8-6-adam-copeland-appears/",
+ "matches": [
+  {
+   "label": "نزال رباعي",
+   "main": false,
+   "sides": [
+    "إيفل أونو",
+    "تي جيه بي",
+    "جوناثان غريشام",
+    "جوني تي في"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أليس كرولي",
+    "تايلور رايزينغ"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "لويجي بريمو",
+    "مايكل ألين ريتشارد كلارك"
+   ]
+  },
+  {
+   "label": "بطولة MLP للفرق",
+   "main": false,
+   "sides": [
+    "برنت بانكس وشيلدون جين",
+    "مارك أندروز وفلاش مورغان ويبستر"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "hash": "src-5d899dee58a2",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-main-event-results-8-20-giulia-maxxine-dupri-compete/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جوليا",
+    "ميتشين"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أكيرا توزاوا",
+    "جاسبر تروي"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "ماكسين دوبري",
+    "ويندي تشو"
+   ]
+  }
+ ]
+}

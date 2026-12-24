@@ -1,0 +1,64 @@
+{
+ "hash": "src-e0404de7b406",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/hog-high-intensity-results-8-7-new-champions-crowned/",
+ "matches": [
+  {
+   "label": "بطولة HOG كراون جول",
+   "main": false,
+   "sides": [
+    "أميزينج ريد",
+    "زيلا فاتو"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جايدن فالو",
+    "هوك"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جاي ليون",
+    "ميداس بلاك"
+   ]
+  },
+  {
+   "label": "بطولة HOG للكروزرويت",
+   "main": false,
+   "sides": [
+    "دارون ريتشاردسون",
+    "ليو راش"
+   ]
+  },
+  {
+   "label": "بطولة HOG للسيدات",
+   "main": false,
+   "sides": [
+    "شاينا باسلر",
+    "شوتزي بلاك هارت"
+   ]
+  },
+  {
+   "label": "بطولة HOG للفرق",
+   "main": false,
+   "sides": [
+    "أنجيل جاكيز وإدريس جاكسون",
+    "فريق ذا هارديز (مات هاردي وجيف هاردي)",
+    "كي سي نافارو وريكي سوسا"
+   ]
+  },
+  {
+   "label": "بطولة HOG العالمية",
+   "main": false,
+   "sides": [
+    "إيدي كينغستون",
+    "تشارلز ماسون"
+   ]
+  }
+ ]
+}

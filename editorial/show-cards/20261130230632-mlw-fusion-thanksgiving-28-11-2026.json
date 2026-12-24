@@ -1,0 +1,39 @@
+{
+ "hash": "src-a9e2ac2d7a70",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-11-26-thanksgiving-special/",
+ "matches": [
+  {
+   "label": "بطولة MLW ساوثرن كراون",
+   "main": false,
+   "sides": [
+    "تريفور لي",
+    "جو كوفي"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أوديسي",
+    "بريك سافاج"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "مات ماكو وتريسي ويليامز",
+    "مارك كوفي ووولفغانغ"
+   ]
+  },
+  {
+   "label": "بطولة MLW للوزن الثقيل (نزال آخر رجل يقف)",
+   "main": false,
+   "sides": [
+    "جوش بيشوب",
+    "كيلر كروس"
+   ]
+  }
+ ]
+}

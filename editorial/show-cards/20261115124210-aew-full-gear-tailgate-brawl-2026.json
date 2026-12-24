@@ -1,0 +1,41 @@
+{
+ "hash": "src-845ce25a162e",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/aew-full-gear-results-11-14-2026-will-ospreay-vs-kyle-fletcher-texas-death-anarchy-in-the-arena-mercedes-mone-more/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جاك بيري",
+    "ذا بيست مورتوس"
+   ]
+  },
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "جوردان كروز وجاي مونرو وآر جي وايلد",
+    "كيفن نايت وواردلو وإل كلون"
+   ]
+  },
+  {
+   "label": "نزال فرق ثماني",
+   "main": false,
+   "sides": [
+    "بيج بوم إيه جي وكيو تي مارشال ومات سايدال وداريوس مارتن",
+    "جوش ألكسندر ولانس آرتشر وروكي روميرو وترينت بريتا"
+   ]
+  },
+  {
+   "label": "بطولة TBS",
+   "main": false,
+   "sides": [
+    "بيرسيفوني",
+    "سكاي بلو",
+    "كوين أميناتا",
+    "هايان"
+   ]
+  }
+ ]
+}

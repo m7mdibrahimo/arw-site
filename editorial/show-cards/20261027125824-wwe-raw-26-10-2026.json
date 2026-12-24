@@ -1,0 +1,47 @@
+{
+ "hash": "src-67dd5fa04ac0",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-raw-results-10-26-2026-bayley-vs-lyra-valkyria-in-a-no-disqualification-match-more/",
+ "matches": [
+  {
+   "label": "بطولة WWE الموحدة",
+   "main": false,
+   "sides": [
+    "جيفون إيفانز",
+    "سامي زين"
+   ]
+  },
+  {
+   "label": "نزال بلا قوانين",
+   "main": true,
+   "sides": [
+    "بايلي",
+    "ليرا فالكيريا"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "آيو سكاي",
+    "راكيل رودريغيز"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "بيج كاس وإيثان بايج",
+    "تشاد غيبل ودراغون لي"
+   ]
+  },
+  {
+   "label": "بطولة العالم للسيدات",
+   "main": false,
+   "sides": [
+    "بيكي لينش",
+    "ليف مورغان"
+   ]
+  }
+ ]
+}

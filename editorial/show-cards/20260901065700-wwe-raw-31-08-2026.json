@@ -1,0 +1,39 @@
+{
+ "hash": "src-69ae59d57b54",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-raw-results-8-31-2026-penta-vs-rey-fenix-roman-reigns-appears-more/",
+ "matches": [
+  {
+   "label": "بطولة WWE للقارات للسيدات",
+   "main": false,
+   "sides": [
+    "راكيل رودريغيز",
+    "سول روكا"
+   ]
+  },
+  {
+   "label": "نزال لتحديد المنافس الأول على بطولة القارات",
+   "main": false,
+   "sides": [
+    "إيثان بايج",
+    "دراغون لي"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "جو هندري وجيفون إيفانز",
+    "دومينيك ميستيريو وجي دي ماكدونا"
+   ]
+  },
+  {
+   "label": "نزال لتحديد المنافس الأول على بطولة العالم للوزن الثقيل",
+   "main": false,
+   "sides": [
+    "بينتا",
+    "ري فينيكس"
+   ]
+  }
+ ]
+}

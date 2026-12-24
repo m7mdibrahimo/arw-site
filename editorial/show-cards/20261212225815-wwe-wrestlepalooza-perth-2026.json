@@ -1,0 +1,47 @@
+{
+ "hash": "src-769cd5710bc2",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-wrestlepalooza-results-12-12-kevin-owens-vs-sami-zayn-cm-punk-and-seth-rollins-team/",
+ "matches": [
+  {
+   "label": "بطولة WWE الموحدة",
+   "main": false,
+   "sides": [
+    "سامي زين",
+    "كيفن أوينز"
+   ]
+  },
+  {
+   "label": "بطولة القارات",
+   "main": false,
+   "sides": [
+    "إيثان بايج",
+    "تشاد غيبل"
+   ]
+  },
+  {
+   "label": "نزال بلا قوانين",
+   "main": false,
+   "sides": [
+    "غونتر",
+    "فين بالور"
+   ]
+  },
+  {
+   "label": "بطولة WWE للسيدات",
+   "main": false,
+   "sides": [
+    "تشيلسي غرين",
+    "تيفاني ستراتون"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "سيث رولينز وسي ام بانك",
+    "كروز مونتانا وكارميلو هايز"
+   ]
+  }
+ ]
+}

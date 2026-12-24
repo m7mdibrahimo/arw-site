@@ -1,5 +1,31 @@
 {
  "hash": "0062a9e7c553",
- "tries": 3,
- "error": "not in the story: نيك واين"
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/aew-worlds-end-results-12-19-2026-kyle-fletcher-vs-mjf-in-a-ladder-match-c2-finals-mercedes-mone-vs-starlight-kid-more/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "ثاندر روزا",
+    "ميغان باين"
+   ]
+  },
+  {
+   "label": "بطولة TBS",
+   "main": false,
+   "sides": [
+    "كوين أميناتا",
+    "لينا كروس"
+   ]
+  },
+  {
+   "label": "بطولة AEW الوطنية",
+   "main": false,
+   "sides": [
+    "إيليا دراغونوف",
+    "هيتشيسيرو"
+   ]
+  }
+ ]
 }

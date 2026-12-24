@@ -1,0 +1,56 @@
+{
+ "hash": "src-a35ae579fa83",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-money-in-the-bank-results-10-10-2026-two-mitb-ladder-matches-roman-reigns-vs-la-knight-more/",
+ "matches": [
+  {
+   "label": "بطولة العالم للوزن الثقيل",
+   "main": false,
+   "sides": [
+    "ال ايه نايت",
+    "رومان رينز"
+   ]
+  },
+  {
+   "label": "نزال سلالم حقيبة Money in the Bank للسيدات",
+   "main": false,
+   "sides": [
+    "تيفاني ستراتون",
+    "جايسي جاين",
+    "روكسان بيريز",
+    "سول روكا",
+    "لاش ليجند",
+    "لولا فايس"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أوبا فيمي",
+    "برونسون ريد"
+   ]
+  },
+  {
+   "label": "بطولة العالم للسيدات",
+   "main": false,
+   "sides": [
+    "بيكي لينش",
+    "ستيفاني فاكير",
+    "ليف مورغان"
+   ]
+  },
+  {
+   "label": "نزال سلالم حقيبة Money in the Bank للرجال",
+   "main": false,
+   "sides": [
+    "برون بريكر",
+    "بينتا",
+    "تريك ويليامز",
+    "جيفون إيفانز",
+    "سي ام بانك",
+    "كيفن أوينز"
+   ]
+  }
+ ]
+}

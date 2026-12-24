@@ -1,0 +1,39 @@
+{
+ "hash": "src-49aad9b87260",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-raw-results-12-7-2026-sol-ruca-vs-lyra-valkyria-bayley-stephanie-vaquer-vs-judgment-day-more/",
+ "matches": [
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "روكسان بيريز وراكيل رودريغيز",
+    "ستيفاني فاكير وبايلي"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "سول روكا",
+    "ليرا فالكيريا"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "ال ايه نايت",
+    "دومينيك ميستيريو"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "جيفون إيفانز وري ميستيريو وري فينيكس وإل غراندي أمريكانو وبينتا",
+    "كارميلو هايز ورويس كيز ولوسيان برايس وبرونكو نيما وكروز مونتانا"
+   ]
+  }
+ ]
+}

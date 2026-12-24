@@ -1,0 +1,47 @@
+{
+ "hash": "src-c8a38a1aefc3",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/cmll-dia-de-muertos-results-10-27-2026-calavera-jr-i-advances-to-the-rey-del-inframundo-finals-esfinge-wins-the-mexican-heavyweight-title-more/",
+ "matches": [
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "فريق بيكينيو سكاي تيم (غالاكسي وكاليجوا وبيكينيو ماغيا)",
+    "فريق ديبريدادوريس (بيكينيو فولادور جونيور ومينوس الأول ومينوس الثاني)"
+   ]
+  },
+  {
+   "label": "نزال بنظام 2 من 3 سقطات",
+   "main": false,
+   "sides": [
+    "تاباتا وهيكاتي",
+    "كانديلا وأستوريث"
+   ]
+  },
+  {
+   "label": "نزال خاطف",
+   "main": false,
+   "sides": [
+    "إيخو دي بلو بانثر ودارك بانثر",
+    "تيريبلي وماكينا ليتال"
+   ]
+  },
+  {
+   "label": "نزال بنظام 2 من 3 سقطات",
+   "main": false,
+   "sides": [
+    "برينسيسا سوغيهيت ورينا إيسيس",
+    "هيرا وأوليمبيا"
+   ]
+  },
+  {
+   "label": "بطولة المكسيك الوطنية للوزن الثقيل",
+   "main": false,
+   "sides": [
+    "إسفينخي",
+    "أكوما"
+   ]
+  }
+ ]
+}

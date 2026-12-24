@@ -1,0 +1,31 @@
+{
+ "hash": "src-7a0a516cec9e",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-10-29/",
+ "matches": [
+  {
+   "label": "ربع نهائي كأس أوبرا",
+   "main": false,
+   "sides": [
+    "دييغو هيل",
+    "لابرون كوزون"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بيست مان",
+    "وولفغانغ"
+   ]
+  },
+  {
+   "label": "ربع نهائي كأس أوبرا",
+   "main": false,
+   "sides": [
+    "إيكورو كوون",
+    "مات ريدل"
+   ]
+  }
+ ]
+}

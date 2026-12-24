@@ -1,0 +1,39 @@
+{
+ "hash": "src-157e98128780",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-crown-jewel-results-11-7-2026-roman-reigns-vs-sami-zayn-chelsea-green-vs-liv-morgan-more/",
+ "matches": [
+  {
+   "label": "نزال آخر رجل يقف",
+   "main": false,
+   "sides": [
+    "راندي أورتن",
+    "كودي رودز"
+   ]
+  },
+  {
+   "label": "بطولة العالم للفرق",
+   "main": false,
+   "sides": [
+    "بينتا وجيفون إيفانز",
+    "فريق ذا فيجن (برون بريكر وأوستن ثيوري)"
+   ]
+  },
+  {
+   "label": "بطولة كراون جول للسيدات",
+   "main": false,
+   "sides": [
+    "تشيلسي غرين",
+    "ليف مورغان"
+   ]
+  },
+  {
+   "label": "بطولة كراون جول",
+   "main": true,
+   "sides": [
+    "رومان رينز",
+    "سامي زين"
+   ]
+  }
+ ]
+}

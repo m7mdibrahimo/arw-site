@@ -1,0 +1,39 @@
+{
+ "hash": "src-35777e0bc388",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-12-10-josh-bishop-faces-donovan-dijak/",
+ "matches": [
+  {
+   "label": "بطولة MLW ساوثرن كراون",
+   "main": false,
+   "sides": [
+    "جو كوفي",
+    "سي جي غالوز"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "زامايا",
+    "كورين جوي"
+   ]
+  },
+  {
+   "label": "نزال فرق ثماني",
+   "main": false,
+   "sides": [
+    "تيري ياكي وماني لو وتشيس إيمري وأندرو إيفريت",
+    "فريق كونترا (بيغ دامو وإيكورو كوون وبريك سافاج وأوكومورا)"
+   ]
+  },
+  {
+   "label": "بطولة MLW للوزن الثقيل",
+   "main": false,
+   "sides": [
+    "جوش بيشوب",
+    "دونوفان ديجاك"
+   ]
+  }
+ ]
+}

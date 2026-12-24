@@ -1,0 +1,55 @@
+{
+ "hash": "src-de77d59ff1ac",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-results-12-9-mixed-mayhem-in-mexico-continental-classic/",
+ "matches": [
+  {
+   "label": "نزال في المجموعة الزرقاء لبطولة Continental Classic",
+   "main": false,
+   "sides": [
+    "جاي وايت",
+    "كونوسوكي تاكيشيتا"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أندرادي إل إيدولو",
+    "روكي روميرو"
+   ]
+  },
+  {
+   "label": "نزال في المجموعة الزرقاء لبطولة Continental Classic",
+   "main": false,
+   "sides": [
+    "بانديدو",
+    "برودي كينج"
+   ]
+  },
+  {
+   "label": "نزال في المجموعة الذهبية لبطولة Continental Classic",
+   "main": false,
+   "sides": [
+    "أورانج كاسيدي",
+    "كيفن نايت"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بيرسيفوني",
+    "جوني روبي"
+   ]
+  },
+  {
+   "label": "نزال في المجموعة الزرقاء لبطولة Continental Classic",
+   "main": false,
+   "sides": [
+    "ريكوشيه",
+    "هانغمان بيدج"
+   ]
+  }
+ ]
+}

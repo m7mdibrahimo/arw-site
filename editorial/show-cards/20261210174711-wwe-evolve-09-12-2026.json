@@ -1,0 +1,31 @@
+{
+ "hash": "src-7020d2bc05da",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-evolve-results-12-9/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "فانتا ذا أنون",
+    "ويندي تشو"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "إتس غال",
+    "كيل ديكسون"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "تشارلي ديمبسي",
+    "سي جي فالور"
+   ]
+  }
+ ]
+}

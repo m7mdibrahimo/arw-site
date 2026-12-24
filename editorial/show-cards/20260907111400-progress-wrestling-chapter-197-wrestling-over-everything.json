@@ -1,0 +1,81 @@
+{
+ "hash": "src-171d2ae664bb",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/progress-wrestling-over-everything-results-8-31/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "ترينت سيفن",
+    "لوك جيكوبز"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "أليكسيس فالكون ومايلا غريس",
+    "أنيتا فون وسافاير ريد"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "كوغا",
+    "مارك كوفي"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "فرانكي بي",
+    "نيكي ستورم"
+   ]
+  },
+  {
+   "label": "بطولة PROGRESS للفرق",
+   "main": false,
+   "sides": [
+    "كونور ميلز ونيكو أنجيلو",
+    "مان لايك ديريس ودريلا مولوني"
+   ]
+  },
+  {
+   "label": "بطولة PROGRESS أطلس",
+   "main": false,
+   "sides": [
+    "تومي تانر",
+    "جين موني",
+    "دونوفان ديجاك",
+    "شا صامويلز"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "ريو",
+    "ليو راش"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "سكوتي روك",
+    "لوك مينزيس"
+   ]
+  },
+  {
+   "label": "بطولة PROGRESS للرجال",
+   "main": false,
+   "sides": [
+    "سبايك تريفيت",
+    "كارا نوار"
+   ]
+  }
+ ]
+}

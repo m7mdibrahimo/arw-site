@@ -1,0 +1,39 @@
+{
+ "hash": "src-4584c1efb827",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-10-22/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أندرو إيفريت",
+    "جو كوفي"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جوش بيشوب",
+    "ريتش رويال"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "سايا كاميتاني",
+    "ليدي فروست"
+   ]
+  },
+  {
+   "label": "ربع نهائي كأس أوبرا",
+   "main": false,
+   "sides": [
+    "أوستن آريز",
+    "تريفور لي"
+   ]
+  }
+ ]
+}

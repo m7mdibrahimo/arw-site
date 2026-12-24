@@ -1,0 +1,55 @@
+{
+ "hash": "src-c213f1255e81",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/tna-impact-results-10-29-slaughterhouse-syx-amazing-red-vs-cedric-alexander/",
+ "matches": [
+  {
+   "label": "بطولة TNA للتلفزيون للسيدات",
+   "main": false,
+   "sides": [
+    "إم باي إليغانس",
+    "جادا ستون"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "إيجنت زيرو",
+    "بي دي إي"
+   ]
+  },
+  {
+   "label": "بطولة TNA X-Division",
+   "main": false,
+   "sides": [
+    "أميزينج ريد",
+    "سيدريك ألكسندر"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "إيه جيه فرانسيس",
+    "جون سكايلر"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "إلياس",
+    "رايان نيميث"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "فريق ذا هارديز (مات هاردي وجيف هاردي)",
+    "فريق سيكس (صامويل شو وجوزيف ساير)"
+   ]
+  }
+ ]
+}

@@ -3,30 +3,6 @@
  "place": "صالة Addition Financial Arena بمدينة أورلاندو في ولاية فلوريدا",
  "matches": [
   {
-   "label": "نزال في عرض Saturday Tailgate Brawl",
-   "main": false,
-   "sides": [
-    "فريق ديفاين دومينيون (ميجان باين ولينا كروس)",
-    "فريق Sisters of Sin (سكاي بلو وجوليا هارت)"
-   ]
-  },
-  {
-   "label": "نزال فرق في عرض Saturday Tailgate Brawl",
-   "main": false,
-   "sides": [
-    "الثلاثي (بابي دي وريس مادوك وأليكس بريز)",
-    "فريق The Don Callis Family (جيك سمثينج وواردلو وجوش ألكسندر)"
-   ]
-  },
-  {
-   "label": "نزال فرق في عرض Saturday Tailgate Brawl",
-   "main": false,
-   "sides": [
-    "فريق بانغ بانغ غانغ وكونجلوميريشن",
-    "فريق ديث رايدرز وذا دوجز"
-   ]
-  },
-  {
    "label": "نزال ضمن سلسلة الأفضل من خمسة في عرض Saturday Tailgate Brawl",
    "main": false,
    "sides": [

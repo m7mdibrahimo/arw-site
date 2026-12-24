@@ -1,0 +1,39 @@
+{
+ "hash": "src-dc6e5372e1a0",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-9-12-matt-riddle-competes/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "زامايا",
+    "ليدي غلوري"
+   ]
+  },
+  {
+   "label": "الدور الأول من كأس أوبرا",
+   "main": false,
+   "sides": [
+    "جو كوفي",
+    "لابرون كوزون"
+   ]
+  },
+  {
+   "label": "الدور الأول من كأس أوبرا",
+   "main": false,
+   "sides": [
+    "أنتوني غرين",
+    "دييغو هيل"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بريك سافاج",
+    "مات ريدل"
+   ]
+  }
+ ]
+}

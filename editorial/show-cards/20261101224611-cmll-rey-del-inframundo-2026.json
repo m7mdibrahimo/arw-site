@@ -1,0 +1,59 @@
+{
+ "hash": "src-77e20e303e53",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/cmll-dia-de-muertos-results-10-31-2026-rey-del-inframundo-finals-headlines-hechicero-vs-darby-allin-mina-shirakawa-soberano-jr-more/",
+ "matches": [
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "فيلينو جونيور وإيخو دي ستوكا جونيور وكوباردي",
+    "ماجيا بلانكا وري بيغاسوس وتورنادو"
+   ]
+  },
+  {
+   "label": "نزال ثلاثي",
+   "main": false,
+   "sides": [
+    "أوليمبيا",
+    "بيرسيفوني",
+    "يوفيا"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "إنديا سيوكس",
+    "مينا شيراكاوا"
+   ]
+  },
+  {
+   "label": "نزال ثلاثي للفرق",
+   "main": false,
+   "sides": [
+    "سوبيرانو جونيور وباربارو كافيرناريو",
+    "فريق ديبريدادوريس (فولادور جونيور وفيغاس ديبريدادور)",
+    "فريق غاليون فانتاسما (زاندوكان جونيور وديفونتو)"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "داربي ألين",
+    "هيتشيسيرو"
+   ]
+  },
+  {
+   "label": "نهائي بطولة Rey del Inframundo",
+   "main": false,
+   "sides": [
+    "رافاغا جونيور",
+    "شيلوا",
+    "غيريرو مايا جونيور",
+    "كالافيرا جونيور الأول"
+   ]
+  }
+ ]
+}

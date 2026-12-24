@@ -1,0 +1,65 @@
+{
+ "hash": "src-12b267ef51e4",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/gcw-the-last-frontier-the-sequel-results-10-3/",
+ "matches": [
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "أليك برايس وماركوس ماذرز",
+    "أورون ويست وكي جاكس"
+   ]
+  },
+  {
+   "label": "نزال ثلاثي",
+   "main": false,
+   "sides": [
+    "براندون ستيل",
+    "جيفري جون",
+    "دون فريز"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أناكين ميرفي",
+    "بارو"
+   ]
+  },
+  {
+   "label": "نزال ثلاثي",
+   "main": false,
+   "sides": [
+    "برايسون أكسل",
+    "بن دوسمان",
+    "جيمي لويد"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جوي جانيلا",
+    "نوفا كاي"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "نيك جيج",
+    "ون كولد ماندرز"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أتيكوس كوجار",
+    "فايبرس"
+   ]
+  }
+ ]
+}

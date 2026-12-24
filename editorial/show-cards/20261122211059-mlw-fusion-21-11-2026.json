@@ -1,0 +1,42 @@
+{
+ "hash": "src-1b770de2399a",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-11-19/",
+ "matches": [
+  {
+   "label": "نزال خماسي",
+   "main": false,
+   "sides": [
+    "أوكومورا",
+    "إيكورو كوون",
+    "تمبلاريو",
+    "دييغو هيل",
+    "سوبيرانو جونيور"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بريك سافاج",
+    "تريفور لي"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أنتوني كاتانو",
+    "جوش بيشوب"
+   ]
+  },
+  {
+   "label": "نصف نهائي كأس أوبرا",
+   "main": false,
+   "sides": [
+    "بيغ دامو",
+    "مات ريدل"
+   ]
+  }
+ ]
+}

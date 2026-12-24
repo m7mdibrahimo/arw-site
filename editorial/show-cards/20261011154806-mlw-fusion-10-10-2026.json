@@ -1,0 +1,39 @@
+{
+ "hash": "src-617207467f26",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-10-8-killer-kross-and-matt-riddle-team/",
+ "matches": [
+  {
+   "label": "الدور الأول من كأس أوبرا",
+   "main": false,
+   "sides": [
+    "أندرو إيفريت",
+    "إيكورو كوون"
+   ]
+  },
+  {
+   "label": "الدور الأول من كأس أوبرا",
+   "main": false,
+   "sides": [
+    "بيغ دامو",
+    "وولفغانغ"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جامبو",
+    "ريتش مويا"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "فريق ذا سكاي سكريبرز (دونوفان ديجاك وجوش بيشوب)",
+    "كيلر كروس ومات ريدل"
+   ]
+  }
+ ]
+}

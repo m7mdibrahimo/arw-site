@@ -1,0 +1,24 @@
+{
+ "hash": "src-16c7929c6a5b",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/aaa-heroes-inmortales-week-three-results-11-7/",
+ "matches": [
+  {
+   "label": "نزال ثلاثي",
+   "main": false,
+   "sides": [
+    "برافو أمريكانو",
+    "كروز ديل تورو",
+    "كينتو"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أبيسمو نيجرو جونيور",
+    "إل فيسكال"
+   ]
+  }
+ ]
+}

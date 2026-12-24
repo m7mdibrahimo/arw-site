@@ -1,0 +1,48 @@
+{
+ "hash": "src-83d59eaf3620",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/nxt-heatwave-results-8-30-four-way-nxt-title-bout-kendal-grey-vs-kelani-jordan/",
+ "matches": [
+  {
+   "label": "نزال توحيد بطولتي أمريكا الشمالية والسرعة للسيدات",
+   "main": false,
+   "sides": [
+    "رين سنكلير",
+    "زاريا",
+    "كالي أرمسترونغ"
+   ]
+  },
+  {
+   "label": "بطولة NXT للفرق",
+   "main": false,
+   "sides": [
+    "فريق فانيتي بروجيكت (براد بايلور وريكي سموكس)",
+    "مايلز بورن وتافيون هايتس"
+   ]
+  },
+  {
+   "label": "نزال استسلام",
+   "main": false,
+   "sides": [
+    "جايدا باركر",
+    "ناتاليا"
+   ]
+  },
+  {
+   "label": "بطولة NXT للسيدات",
+   "main": false,
+   "sides": [
+    "كيلاني جوردان",
+    "كيندال غراي"
+   ]
+  },
+  {
+   "label": "بطولة أمريكا الشمالية",
+   "main": false,
+   "sides": [
+    "جاكسون دريك",
+    "مايلز بورن"
+   ]
+  }
+ ]
+}

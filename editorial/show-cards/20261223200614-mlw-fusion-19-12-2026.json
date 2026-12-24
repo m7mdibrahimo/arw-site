@@ -1,0 +1,31 @@
+{
+ "hash": "src-d1a272fee86f",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-12-17/",
+ "matches": [
+  {
+   "label": "بطولة MLW للسيدات",
+   "main": false,
+   "sides": [
+    "شوتزي بلاك هارت",
+    "ماشا سلاموفيتش"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بيست مان",
+    "جامبو"
+   ]
+  },
+  {
+   "label": "بطولة MLW للفرق",
+   "main": false,
+   "sides": [
+    "فريق ذا جود براذرز (دوك غالوز وكارل أندرسون)",
+    "مارك كوفي ووولفغانغ"
+   ]
+  }
+ ]
+}

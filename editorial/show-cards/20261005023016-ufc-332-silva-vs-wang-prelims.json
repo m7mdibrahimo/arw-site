@@ -1,5 +1,39 @@
 {
  "hash": "8efe34e0ee59",
- "tries": 3,
- "error": "no result line for: داميان بيناس / أندري بوليايف"
+ "place": "",
+ "source": "https://en.wikipedia.org/wiki/UFC_332",
+ "matches": [
+  {
+   "label": "الوزن الثقيل",
+   "main": false,
+   "sides": [
+    "أنتوني وينت",
+    "لوكاس أرماند"
+   ]
+  },
+  {
+   "label": "وزن الريشة",
+   "main": false,
+   "sides": [
+    "أنتوني روميرو",
+    "ماركوس ماكغي"
+   ]
+  },
+  {
+   "label": "الوزن المتوسط",
+   "main": false,
+   "sides": [
+    "أندري بوليايف",
+    "داميان بيناس"
+   ]
+  },
+  {
+   "label": "وزن الذباب",
+   "main": false,
+   "sides": [
+    "ألدن كوريا",
+    "إيمانول رودريغيز"
+   ]
+  }
+ ]
 }

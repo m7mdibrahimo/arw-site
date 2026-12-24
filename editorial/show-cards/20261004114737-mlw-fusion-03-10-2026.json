@@ -1,0 +1,31 @@
+{
+ "hash": "src-444907f4fec2",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-10-1-hate-main-event/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "تمبلاريو",
+    "سوبيرانو جونيور"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بيست مان",
+    "مارك كوفي"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "رينا وسايا كاميتاني",
+    "شوتزي بلاك هارت وليدي فروست"
+   ]
+  }
+ ]
+}

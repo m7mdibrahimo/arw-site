@@ -1,0 +1,47 @@
+{
+ "hash": "src-c5649ddff9a1",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-raw-results-11-30-2026-roman-reigns-appears-iyo-sky-vs-sol-ruca-penta-946-chad-gable-more/",
+ "matches": [
+  {
+   "label": "بطولة العالم للفرق",
+   "main": false,
+   "sides": [
+    "جيفون إيفانز وبينتا",
+    "فريق لوس أمريكانوس (برافو أمريكانو ورايو أمريكانو)"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بيج كاس",
+    "تشاد غيبل"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "أوتيس وأكيرا توزاوا",
+    "برونكو نيما ولوسيان برايس"
+   ]
+  },
+  {
+   "label": "بطولة WWE للقارات للسيدات",
+   "main": false,
+   "sides": [
+    "آيو سكاي",
+    "سول روكا"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "دومينيك ميستيريو وجي دي ماكدونا",
+    "سيث رولينز وال ايه نايت"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "hash": "src-6f309c083912",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-8-29-2026-titan-templario-vs-guerreros-laguneros-depredadores-vs-maquina-de-la-destruccion-more/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بيندولو",
+    "ريترو"
+   ]
+  },
+  {
+   "label": "نزال بنظام 2 من 3 سقطات",
+   "main": false,
+   "sides": [
+    "أوكومورا وشوما كاتو",
+    "فيروس وكانسيربيرو"
+   ]
+  },
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "جوني روبي وتاباتا وكيرا",
+    "مايكا ومي سيرا وإيما مايشيما"
+   ]
+  },
+  {
+   "label": "نزال فرق ثماني",
+   "main": false,
+   "sides": [
+    "تيريبلي وإليمنتال وإكسبلوسيفو وماكينا ليتال",
+    "فريق ديبريدادوريس (فولادور جونيور وفيغاس ديبريدادور وكيمبا وتينوتشكا)"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "إسفينخي",
+    "أنخيل دي أورو"
+   ]
+  },
+  {
+   "label": "نزال بنظام 2 من 3 سقطات",
+   "main": false,
+   "sides": [
+    "أولتيمو غيريرو وغران غيريرو",
+    "تيتان وتمبلاريو"
+   ]
+  }
+ ]
+}

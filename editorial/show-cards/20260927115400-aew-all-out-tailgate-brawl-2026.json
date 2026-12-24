@@ -1,0 +1,31 @@
+{
+ "hash": "src-2cc1f527d6dc",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/aew-all-out-results-9-26-2026-will-ospreay-vs-jon-moxley-ladder-match-thekla-persephone-andrade-more/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جاك بيري",
+    "كاتسويوري شيباتا"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "جوليا هارت وسكاي بلو",
+    "مينا شيراكاوا وكوين أميناتا"
+   ]
+  },
+  {
+   "label": "نزال فرق ثماني",
+   "main": false,
+   "sides": [
+    "فريق بانغ بانغ غانغ (إيس أوستن وكولتن غان وأوستن غان وجاي وايت)",
+    "فريق ذا دوجز (ديفيد فينلي وكلارك كونورز) وفريق ديث رايدرز (ويلر يوتا ودانيال غارسيا)"
+   ]
+  }
+ ]
+}

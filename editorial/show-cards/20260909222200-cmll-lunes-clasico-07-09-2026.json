@@ -1,0 +1,55 @@
+{
+ "hash": "src-55f6c64e7e11",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/cmll-lunes-clasico-results-9-7-2026-mistico-star-jr-templario-vs-averno-zandokan-jr-ultimo-guerrero-more/",
+ "matches": [
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "أغيلا إيخيبسيا ورينكور",
+    "ميلينيوم ودريكو"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "أوكومورا وشوما كاتو",
+    "بيندولو وأسترو"
+   ]
+  },
+  {
+   "label": "بطولة أرينا بويبلا للفرق",
+   "main": false,
+   "sides": [
+    "تايغر بوي وماير",
+    "روبن ومالايو"
+   ]
+  },
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "بيرسيفوني ويوفيا وتاباتا",
+    "مايكا ومي سيرا وإيما مايشيما"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "فاليينتي وباربارو كافيرناريو",
+    "ماسكارا دورادا وتيتان"
+   ]
+  },
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "أفيرنو وزاندوكان جونيور وأولتيمو غيريرو",
+    "ميستيكو وستار جونيور وتمبلاريو"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "hash": "src-71103c6c5781",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlp-mayhem-results-9-2/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "إيس أوستن",
+    "جوناثان غريشام"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أليكسيا نيكول",
+    "جودي ثريت"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "زاك غاون",
+    "مايكل ألين ريتشارد كلارك"
+   ]
+  },
+  {
+   "label": "بطولة MLP الكندية",
+   "main": false,
+   "sides": [
+    "جوني تي في",
+    "ستو غرايسون"
+   ]
+  }
+ ]
+}

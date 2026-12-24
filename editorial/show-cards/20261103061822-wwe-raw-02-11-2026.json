@@ -1,0 +1,39 @@
+{
+ "hash": "src-0bd2200914a6",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-raw-results-11-2-2026-solo-sikoa-vs-royce-keys-john-cena-roman-reigns-more/",
+ "matches": [
+  {
+   "label": "بطولة القارات",
+   "main": false,
+   "sides": [
+    "إيثان بايج",
+    "تشاد غيبل"
+   ]
+  },
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "تشيلسي غرين وآيو سكاي وتيفاني ستراتون",
+    "ليف مورغان وراكيل رودريغيز وروكسان بيريز"
+   ]
+  },
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "بينتا وجيفون إيفانز ودراغون لي",
+    "فريق ذا فيجن (برونسون ريد وأوستن ثيوري وبرون بريكر)"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "رويس كيز",
+    "سولو سيكوا"
+   ]
+  }
+ ]
+}

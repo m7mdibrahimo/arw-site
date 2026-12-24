@@ -1,0 +1,47 @@
+{
+ "hash": "src-55995039bb24",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-nxt-results-9-22-2026-dusty-rhodes-classic-begins-la-catalina-kali-armstrong-more/",
+ "matches": [
+  {
+   "label": "الدور الأول من بطولة Dusty Rhodes Tag Team Classic",
+   "main": false,
+   "sides": [
+    "روميو مورينو ونوام دار",
+    "فريق لوس أمريكانوس (رايو أمريكانو وبرافو أمريكانو)"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "سكايلر راي",
+    "كالي أرمسترونغ"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "كيلاني جوردان وزاريا",
+    "لا كاتالينا وثيا هيل"
+   ]
+  },
+  {
+   "label": "الدور الأول من بطولة Dusty Rhodes Tag Team Classic",
+   "main": false,
+   "sides": [
+    "جوليوس كريد وبروتوس كريد",
+    "هارلي ريجينز وجاكس بريسلي"
+   ]
+  },
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "زيلا فاتو وشون ليغاسي وإي كي بروسبر",
+    "فريق بيرثرايت (ستاكس وليكسيس كينغ وأوريا كونورز)"
+   ]
+  }
+ ]
+}

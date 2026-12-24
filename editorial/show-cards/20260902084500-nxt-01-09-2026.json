@@ -1,0 +1,47 @@
+{
+ "hash": "src-55faa958d7b5",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-nxt-results-9-1-grayson-waller-and-kelani-jordan-to-appear/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "شايلو هيل",
+    "ناراكو"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "شون ليغاسي ودوريان فان دوكس",
+    "نوام دار وروميو مورينو"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "ثيا هيل",
+    "نيكيتا ليونز"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "كام هيندريكس",
+    "ميسون روك"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "تريستان أنجيلز",
+    "زيلا فاتو"
+   ]
+  }
+ ]
+}

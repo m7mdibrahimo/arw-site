@@ -1,0 +1,39 @@
+{
+ "hash": "src-8cd39e5ebabb",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-smackdown-results-11-13-2026-john-cena-appears-tiffany-stratton-more/",
+ "matches": [
+  {
+   "label": "بطولة WWE للفرق",
+   "main": false,
+   "sides": [
+    "فريق إم إف تي (تاما تونغا وتونغا لوا)",
+    "فريق باكوساي (كيوكي وشينسوكي ناكامورا)"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أكسيوم",
+    "داميان بريست"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "جايسي جاين",
+    "شارلوت فلير"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "غونتر",
+    "فين بالور"
+   ]
+  }
+ ]
+}

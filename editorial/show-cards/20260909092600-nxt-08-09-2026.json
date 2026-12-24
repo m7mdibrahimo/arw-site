@@ -1,0 +1,39 @@
+{
+ "hash": "src-e9b0d5bd3b07",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-nxt-results-9-8-2026-kelani-jordan-vs-jaida-parker-6-man-tag-match-more/",
+ "matches": [
+  {
+   "label": "بطولة NXT للسيدات",
+   "main": false,
+   "sides": [
+    "جايدا باركر",
+    "كيلاني جوردان"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "جوليوس كريد وبروتوس كريد",
+    "نوام دار وروميو مورينو"
+   ]
+  },
+  {
+   "label": "بطولة أمريكا الشمالية",
+   "main": false,
+   "sides": [
+    "تافيون هايتس",
+    "جاكسون دريك"
+   ]
+  },
+  {
+   "label": "نزال فرق سداسي",
+   "main": false,
+   "sides": [
+    "إي كي بروسبر وكروز مونتانا وكيانو كارفر",
+    "توني دي أنجيلو وميسون روك وساكوان شوجرز"
+   ]
+  }
+ ]
+}

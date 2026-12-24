@@ -1,0 +1,39 @@
+{
+ "hash": "src-d78233564371",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/mlw-fusion-results-10-15-shotzi-defends-title/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "تيارا جيمس",
+    "زامايا"
+   ]
+  },
+  {
+   "label": "نزال خاطف",
+   "main": false,
+   "sides": [
+    "أوكومورا",
+    "لوف دوغ"
+   ]
+  },
+  {
+   "label": "الدور الأول من كأس أوبرا",
+   "main": false,
+   "sides": [
+    "مات ريدل",
+    "مارك كوفي"
+   ]
+  },
+  {
+   "label": "بطولة MLW للسيدات",
+   "main": false,
+   "sides": [
+    "رينا",
+    "شوتزي بلاك هارت"
+   ]
+  }
+ ]
+}

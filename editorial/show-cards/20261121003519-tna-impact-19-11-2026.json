@@ -1,0 +1,39 @@
+{
+ "hash": "src-17d8ab3c990d",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/tna-impact-results-11-19-leon-slater-vs-nic-nemeth/",
+ "matches": [
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "بير برونسون",
+    "كي سي نافارو"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "شينا باسلر وزوي سيرانو وكيرا هوجان وتاشا ستيلز",
+    "غابي فورزا وإندي هارتويل وشوتزي بلاك هارت"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "صوفيا سيفان",
+    "كسيا بروكسايد"
+   ]
+  },
+  {
+   "label": "بطولة TNA العالمية",
+   "main": false,
+   "sides": [
+    "ليون سلاتر",
+    "نيك نيميث"
+   ]
+  }
+ ]
+}

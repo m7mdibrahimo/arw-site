@@ -1,0 +1,47 @@
+{
+ "hash": "src-eeda0906dbb8",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/aew-dynamite-results-9-23-2026-persephone-vs-hyan-swerve-new-level-vs-demand-will-ospreay-more/",
+ "matches": [
+  {
+   "label": "بطولة AEW العالمية للفرق الثلاثية",
+   "main": false,
+   "sides": [
+    "سويرف ستريكلاند وفريق ذا نيو ليفل (كوفي وأوستن كريد)",
+    "فريق ذا ديماند (ريكوشيه وبيشوب كاون وتوا ليونا)"
+   ]
+  },
+  {
+   "label": "نزال تأهيلي على بطولة AEW القارية",
+   "main": false,
+   "sides": [
+    "جون موكسلي",
+    "ديزموند إكزافير"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "توماسو تشامبا",
+    "جيك دويل"
+   ]
+  },
+  {
+   "label": "بطولة TBS",
+   "main": false,
+   "sides": [
+    "بيرسيفوني",
+    "هايان"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "فريق ديث رايدرز (جيب كيد وكلاوديو كاستانيولي)",
+    "فريق يونايتد إمباير (ويل أوسبراي ومايك بيلي)"
+   ]
+  }
+ ]
+}

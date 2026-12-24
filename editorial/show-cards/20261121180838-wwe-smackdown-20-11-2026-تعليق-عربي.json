@@ -1,0 +1,47 @@
+{
+ "hash": "src-eb04be37e296",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-smackdown-results-11-20-2026-charlotte-flair-vs-jade-cargill-trick-williams-bakusai-more/",
+ "matches": [
+  {
+   "label": "نزال لتحديد الأفضلية في WarGames",
+   "main": true,
+   "sides": [
+    "جايد كارغيل",
+    "شارلوت فلير"
+   ]
+  },
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "إريك وإيفار",
+    "فريق باكوساي (شينسوكي ناكامورا وكيوكي)"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "تريك ويليامز",
+    "داميان بريست"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "ري فينيكس",
+    "كيت ويلسون"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "غونتر",
+    "كيفن أوينز"
+   ]
+  }
+ ]
+}

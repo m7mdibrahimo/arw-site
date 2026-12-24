@@ -1,0 +1,27 @@
+{
+ "hash": "src-45f204eed903",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/wwe-evolve-results-9-2/",
+ "matches": [
+  {
+   "label": "نزال لتحديد المنافس الأول على بطولة WWE EVOLVE",
+   "main": false,
+   "sides": [
+    "إتس غال",
+    "سي جي فالور",
+    "كتلر جيمس",
+    "هارلي ريجينز"
+   ]
+  },
+  {
+   "label": "نزال لتحديد المنافسة الأولى على بطولة WWE EVOLVE للسيدات",
+   "main": false,
+   "sides": [
+    "رين سنكلير",
+    "زينا ستيرلينج",
+    "سكايلر راي",
+    "لايني لاك"
+   ]
+  }
+ ]
+}

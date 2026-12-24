@@ -1,0 +1,47 @@
+{
+ "hash": "src-6359d2bc35ce",
+ "place": "",
+ "source": "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-11-2026-mike-bailey-sky-team-vs-soberano-jr-yutani-hermanos-calavera-gran-alternativa-begins-more/",
+ "matches": [
+  {
+   "label": "نزال فرق",
+   "main": false,
+   "sides": [
+    "فريق أتراباسونيوس (إسبيريتو نيغرو وري كوميتا)",
+    "ماكارا وبوسيدون"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أليكسيوس",
+    "إنفارتو"
+   ]
+  },
+  {
+   "label": "نزال فردي",
+   "main": false,
+   "sides": [
+    "أسترال",
+    "سيريبرو نيغرو جونيور"
+   ]
+  },
+  {
+   "label": "نزال بنظام 2 من 3 سقطات",
+   "main": false,
+   "sides": [
+    "أوليمبيا وبيرسيفوني",
+    "كيرا وتيسا بلانشارد"
+   ]
+  },
+  {
+   "label": "نزال فرق ثماني",
+   "main": false,
+   "sides": [
+    "سوبيرانو جونيور ويوتاني وكالافيرا جونيور الأول وكالافيرا جونيور الثاني",
+    "مايك بيلي وفريق سكاي تيم (ماسكارا دورادا وميستيكو ونيون)"
+   ]
+  }
+ ]
+}
