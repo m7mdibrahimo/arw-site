@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/tony-khan-on-recent-wrestling-tragedies-some-things-are-bigger-than-work/": {
-    "matchedFile": "20261202203635-توني-خان-يعلق-باختصار-على-وفاة-برونسون-ريد.md",
-    "reason": "الخبر الجديد يعيد تكرار تصريحات توني خان حول وفاة برونسون ريد والمآسي الأخيرة لعالم المصارعة وتأبينه في AEW والتي نُشرت بالفعل بالتفصيل في الخبر رقم 0 من نفس المقابلة أو السياق.",
-    "at": "2026-12-03T19:08:06.194Z"
-  },
   "https://www.fightful.com/wrestling/tony-khan-im-very-excited-to-extend-the-invitation-to-all-of-our-tremendous-partners-to-come-be-a-part-of-aew-revolution-week/": {
     "matchedFile": "20261202205622-توني-خان-يؤكد-خطط-إقامة-فعاليات-لـ-roh-خلال-أيام-عرض-aew-revolution-2027.md",
     "reason": "الخبر الجديد يعتبر تطويراً وتفاصيل إضافية لنفس التصريحات التي أدلى بها توني خان بشأن دعوة الاتحادات الشريكة (NJPW وSTARDOM وCMLL) للمشاركة في أسبوع عرض AEW Revolution 2027، والتي سبق تغطيتها في الخبر رقم 1.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261224062503-عرض-aew-في-لندن-يوم-10-فبراير-يحمل-علامة-grand-slam-التجارية.md",
     "reason": "الخبر الجديد يعالج نفس الإعلان الخاص بعرض AEW Grand Slam London في 10 فبراير 2027 والذي تم تغطيته بالفعل في الخبر المنشور، والتفاصيل المضافة مثل اسم القاعة أو السياق الزمني لا تعتبر تطوراً حقيقياً.",
     "at": "2026-12-24T03:26:23.850Z"
+  },
+  "https://www.wrestlinginc.com/2356081/aew-dynamite-mustafa-ali-ftr-debuts-surprise-partner/": {
+    "matchedFile": "20261224061348-مصطفى-علي-ينضم-رسميا-إلى-اتحاد-aew-ويلتحق-بفريق-top-guy-enterprises.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث (ظهور مصطفى علي الأول في AEW وانضمامه لفريق توب غاي إنتربرايزس) الذي تم تغطيته بالفعل في الخبر المنشور رقم 0.",
+    "at": "2026-12-24T03:29:49.233Z"
   }
 }
