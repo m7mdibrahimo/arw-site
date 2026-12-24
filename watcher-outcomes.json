@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kairi-sane-explains-why-she-returned-stardom-following-wwe-release": {
+  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
+  "retry": true,
+  "at": "2026-12-24T15:26:14.096Z",
+  "tries": 2,
+  "lastTry": "2026-12-24T15:26:14.096Z",
+  "checks": "a26b8b7122"
+ },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -23,14 +31,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T15:21:40.805Z"
- },
- "https://www.ringsidenews.com/kairi-sane-explains-why-she-returned-stardom-following-wwe-release": {
-  "reason": "المراجعة رفضته: اسم عربي ملزوق فيه 's الإنجليزية («جوش بارنيت's») — اكتب الاسم كله بالإنجليزي («Josh Barnett's») أو أعد الصياغة",
-  "retry": true,
-  "at": "2026-12-24T15:07:23.196Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T15:07:23.196Z",
-  "checks": "4424d2bed3"
  },
  "https://www.ringsidenews.com/positive-update-mini-vikingos-recovery-following-elbow-surgery": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
