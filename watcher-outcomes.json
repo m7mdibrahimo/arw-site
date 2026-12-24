@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-24T01:14:24.546Z"
+ },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -58,11 +63,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T01:05:56.008Z"
- },
- "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-24T00:54:42.952Z"
  },
  "https://www.ringsidenews.com/wwe-rookie-tayleigh-robertson-says-santas-elves-trying-kidnap-her-wild-bikini-photoshoot": {
   "reason": "المراجعة رفضته: صيغة مثنى (تختاران/حافظتا/قطعتين/بطلي فرق) ممنوعة — اجمع الفعل أو كرر الاسم",
