@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-24T03:46:33.663Z",
+  "tries": 22,
+  "lastTry": "2026-12-24T03:46:33.663Z",
+  "checks": "d2c846c278"
+ },
  "https://www.fightful.com/wrestling/details-on-bayley-wwe-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -30,14 +38,6 @@
   "at": "2026-12-24T03:42:55.981Z",
   "tries": 4,
   "lastTry": "2026-12-24T03:42:55.981Z",
-  "checks": "d2c846c278"
- },
- "https://www.wrestlinginc.com/2354980/aew-dynamite-viewership-ratings-report-december-16-2026": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-24T03:42:52.396Z",
-  "tries": 21,
-  "lastTry": "2026-12-24T03:42:52.396Z",
   "checks": "d2c846c278"
  },
  "https://www.fightful.com/wrestling/aew-dynamite-holiday-bash-results-12-23-2026-mjf-appears-more-set": {
