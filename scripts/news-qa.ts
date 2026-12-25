@@ -2071,6 +2071,8 @@ const RULES: Rule[] = [
   // A masculine verb and a feminine «لصالحها» for the same winner — «واستطاع إي كي بروسبر حسم المواجهة لصالحها»،
   // «ونجح الثنائي … لصالحها»، «وتمكن فريق … لصالحها» (INCIDENTS #1150). Same clause only (no comma or full stop between).
   { code: "mixed_verb_gender", severity: "error", re: /(?<![ء-ي])(?:[وف]?(?:استطاع|تمكن|نجح))\s+[^.؟!،\n]{0,80}?(?<![ء-ي])لصالحها(?![ء-ي])|(?<![ء-ي])(?:[وف]?(?:استطاعت|تمكنت|نجحت))\s+[^.؟!،\n]{0,80}?(?<![ء-ي])لصالحه(?![ء-ي])/g, message: "فعل مذكر و«لصالحها» (أو فعل مؤنث و«لصالحه») لنفس الفائز — المصارع «لصالحه»، المصارعة «لصالحها»، الفريق «لصالحه»، المجموعة «لصالحهم»", fields: ["body"] },
+  // An old event glued as the date of today's words — «ومنذ رحيل بانك إلى WWE في عام 2023، أكد كينغستون» for an interview of this week (INCIDENTS #1871)
+  { code: "since_event_said", severity: "error", re: /(?<![ء-ي])و?منذ (?:رحيل|مغادرة|انتقال|خروج|انضمام|عودة)[^،.؟!\n]{2,80}، (?:أكد|أوضح|قال|صرح|أضاف|ذكر)ت?(?![ء-ي])/g, message: "«منذ [حدث قديم]، أكد…» معناها إن الكلام اتقال من وقتها — اكتب الحدث في جملة لوحده، وبعدها كلام الضيف في جملة تانية", fields: ["body"] },
   { code: "double_punct", severity: "warning", re: /[،,]\s*[،,.]|:\s*:|؟\s*؟/g, message: "علامات ترقيم مكررة", fields: ["title", "body"] },
   // A federation written in Arabic letters although the style guide names it in English («اتحاد رينغ أوف هونر»)
   // …and any other federation the glossary used to spell in Arabic letters (Dragon Gate, RevPro, Stardom — round 2026-10-27)
