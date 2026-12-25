@@ -41,11 +41,11 @@ test('percentages are whole and add up to 100; no votes is 0, never a made-up sh
 test('the poll: everyone sees it, only a premium member votes, once, and may change it', async () => {
   const e = env(), v = await member(e, 'visitor_1'), p = await member(e, 'premium_1', 20), q = await member(e, 'premium_2', 20);
   assert.equal((await call(e, '/premium/club')).body.poll, null);
-  assert.equal((await studioPoll(e.ANALYTICS, { action: 'create', options: ['سمرسلام 2002'], days: 7 })).success, false, 'two shows at least');
-  assert.equal((await studioPoll(e.ANALYTICS, { action: 'create', options: ['أ', ' أ '], days: 7 })).success, false, 'the same show twice is one');
-  const made = await studioPoll(e.ANALYTICS, { action: 'create', options: ['رويال رامبل 2001', 'سمرسلام 2002', ''], days: 7 });
+  assert.equal((await studioPoll(e.ANALYTICS, { action: 'create', options: ['سمرسلام 2002'], days: 7 }, undefined, e.PUSH_KV)).success, false, 'two shows at least');
+  assert.equal((await studioPoll(e.ANALYTICS, { action: 'create', options: ['أ', ' أ '], days: 7 }, undefined, e.PUSH_KV)).success, false, 'the same show twice is one');
+  const made = await studioPoll(e.ANALYTICS, { action: 'create', options: ['رويال رامبل 2001', 'سمرسلام 2002', ''], days: 7 }, undefined, e.PUSH_KV);
   assert.equal(made.success, true);
-  assert.equal((await studioPoll(e.ANALYTICS, { action: 'create', options: ['أ', 'ب'], days: 7 })).success, false, 'one at a time');
+  assert.equal((await studioPoll(e.ANALYTICS, { action: 'create', options: ['أ', 'ب'], days: 7 }, undefined, e.PUSH_KV)).success, false, 'one at a time');
   const anon = await call(e, '/premium/club');
   assert.deepEqual([anon.body.poll.options.map((o: any) => o.p), anon.body.poll.none, anon.body.me], [[0, 0], true, undefined]);
   assert.match(anon.cache || '', /public, max-age=60/);
@@ -66,8 +66,8 @@ test('the poll: everyone sees it, only a premium member votes, once, and may cha
   assert.equal((await call(e, '/premium/vote', vote, p.token, Date.now() + 8 * DAY)).status, 409);
   assert.equal((await call(e, '/premium/club', undefined, '', Date.now() + 8 * DAY)).body.poll.closed, true);
   assert.equal((await call(e, '/premium/club', undefined, '', Date.now() + 15 * DAY)).body.poll, null);
-  assert.equal((await studioPoll(e.ANALYTICS, { action: 'close', id: made.id }, Date.now() + 1000)).success, true);
-  assert.equal((await studioPoll(e.ANALYTICS, { action: 'delete', id: made.id })).success, true);
+  assert.equal((await studioPoll(e.ANALYTICS, { action: 'close', id: made.id }, Date.now() + 1000, e.PUSH_KV)).success, true);
+  assert.equal((await studioPoll(e.ANALYTICS, { action: 'delete', id: made.id }, undefined, e.PUSH_KV)).success, true);
   assert.equal((await call(e, '/premium/club')).body.poll, null);
 });
 

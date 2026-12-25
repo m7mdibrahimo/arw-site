@@ -13,6 +13,9 @@
 //   GET  /premium/requests      the member's own requests        POST /premium/requests {kind, text}
 // The panel (worker/src/index.ts): GET /api/studio/premium, POST /api/studio/premium/grant {id, days},
 //   POST /api/studio/premium/request {id, status, reply, link}
+import { schemaOnce } from "./once";
+import { readDb } from "./db";
+import { enqueue, type InvoiceJob, type Job, type Outcome } from "./jobs";
 import { chatRebadge } from "./chat";
 import { memberOf, ensureMembers } from "./members";
 import { readRepoFile } from "./studio";
@@ -21,7 +24,7 @@ import { okHidden, okVideoId } from "./okru";
 import { handleClub, studioPolls } from "./club";
 
 export interface PremiumEnv { ANALYTICS?: D1Database; PUSH_KV: KVNamespace; PREMIUM_AUTO?: string; FAWATERK_API_KEY?: string; FAWATERK_VENDOR_KEY?: string; FAWATERK_CLIENT_ID?: string; FAWATERK_CLIENT_SECRET?: string; RESEND_API_KEY?: string;
-  GITHUB_OWNER?: string; GITHUB_REPO?: string; GITHUB_BRANCH?: string; GITHUB_TOKEN?: string }
+  GITHUB_OWNER?: string; GITHUB_REPO?: string; GITHUB_BRANCH?: string; GITHUB_TOKEN?: string; JOBS?: Queue<Job> }
 
 export const PLANS = { EGP: { price: 75, link: "https://app.fawaterk.com/invoices/item/16781/alaadoy-almmyz-gny-msry" }, USD: { price: 3, link: "https://app.fawaterk.com/invoices/item/16782/alaadoy-almmyz-dolar-amryky" } } as const;
 export const DAYS = 30;
@@ -85,12 +88,9 @@ const SITE = "https://arab-wrestling.com";
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Authorization" };
 const reply = (body: unknown, status = 200) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...CORS } });
 
-// remembered only once it worked (as ensureMembers: a pending one from a request cut off never settles)
-const ready = new WeakSet<D1Database>();
 export async function ensurePremium(db: D1Database): Promise<void> {
-  if (ready.has(db)) return;
   await ensureMembers(db);
-  await db.batch([
+  await schemaOnce(db, "premium", () => db.batch([
     db.prepare(`CREATE TABLE IF NOT EXISTS premium_payments (id INTEGER PRIMARY KEY AUTOINCREMENT, member INTEGER NOT NULL, invoice_id TEXT NOT NULL DEFAULT '',
       invoice_key TEXT NOT NULL DEFAULT '', currency TEXT NOT NULL, amount REAL NOT NULL, status TEXT NOT NULL DEFAULT 'pending', method TEXT NOT NULL DEFAULT '',
       reference TEXT NOT NULL DEFAULT '', created INTEGER NOT NULL, paid_at INTEGER NOT NULL DEFAULT 0, days INTEGER NOT NULL DEFAULT ${DAYS}, granted_by TEXT NOT NULL DEFAULT '')`),
@@ -101,8 +101,11 @@ export async function ensurePremium(db: D1Database): Promise<void> {
     db.prepare("CREATE TABLE IF NOT EXISTS premium_media (k TEXT PRIMARY KEY, servers TEXT NOT NULL DEFAULT '[]', downloads TEXT NOT NULL DEFAULT '[]', updated INTEGER NOT NULL)"),
     db.prepare(`CREATE TABLE IF NOT EXISTS premium_requests (id INTEGER PRIMARY KEY AUTOINCREMENT, member INTEGER NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL,
       status TEXT NOT NULL DEFAULT 'new', reply TEXT NOT NULL DEFAULT '', link TEXT NOT NULL DEFAULT '', created INTEGER NOT NULL, updated INTEGER NOT NULL)`),
-  ]);
-  ready.add(db);
+    // the latest payments (the panel's bell, every visit), and the requests by member and by date (INCIDENTS #1868)
+    db.prepare("CREATE INDEX IF NOT EXISTS premium_payments_paid ON premium_payments (status, paid_at)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS premium_requests_member ON premium_requests (member, id)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS premium_requests_created ON premium_requests (created)"),
+  ]));
 }
 
 /** What turned a member's membership on last, for the panel (owner 2026-10-15: «تجربة 3 ايام … ولا هدية من الموقع …
@@ -209,6 +212,21 @@ async function settle(db: D1Database, pay: any, how: { method?: string; referenc
   catch (e) { await db.prepare("UPDATE premium_payments SET status = 'pending' WHERE id = ?1").bind(pay.id).run().catch(() => {}); throw e; } // counted next time
 }
 
+/** A Fawaterk notice, worked out: the invoice asked about, and its days given once. «none»: nothing to give */
+export async function runInvoice(env: PremiumEnv, job: InvoiceJob, now = Date.now()): Promise<Outcome> {
+  const db = env.ANALYTICS;
+  if (!db || !fawaterkLive(env)) return "none";
+  await ensurePremium(db);
+  const pay: any = await db.prepare("SELECT * FROM premium_payments WHERE invoice_id = ?1 ORDER BY id DESC LIMIT 1").bind(job.invoice).first();
+  if (!pay) return "none";
+  const asked = await invoicePaid(env, pay.invoice_id, pay);
+  if (!asked) return "retry"; // Fawaterk didn't answer
+  if (!asked.paid) return "none"; // a notice of an invoice made, or refused: a payment sends its own
+  await settle(db, pay, { method: asked.method || job.method, reference: asked.reference || job.reference }, now);
+  await chatRebadge(env as any, pay.member).catch(() => {});
+  return "done";
+}
+
 // ── a show for premium members: its own servers, and the whole show before its time ──
 /** A content file's key: «shows/<file>», «recaps/<file>», «nostalgia/<file>» (no folders, no way out) */
 export const contentKey = (k: unknown) => { const v = String(k || ""); return /^(shows|recaps|nostalgia)\/[^/\\]{1,200}$/.test(v) && !v.includes("..") ? v : ""; };
@@ -263,11 +281,10 @@ export async function handlePremium(request: Request, env: PremiumEnv, url: URL,
     // the webhook only says «go and ask»: paid only when Fawaterk, asked by the site with its own key, says this very
     // invoice is paid in full (a webhook's own word, even signed, never turns a membership on: its signature doesn't
     // cover the status). Not answered now: asked again by the member's page and every hour (sweepPending).
-    const asked = await invoicePaid(env, pay.invoice_id, pay);
-    if (!asked?.paid) return reply({ ok: true, paid: false });
-    await settle(db, pay, { method: asked.method || body.payment_method, reference: asked.reference || body.referenceNumber }, now);
-    await chatRebadge(env as any, pay.member).catch(() => {});
-    return reply({ ok: true, paid: true });
+    // With Fawaterk's key on, that goes in the queue (./jobs): Fawaterk is answered at once, and asked until it says.
+    const job: InvoiceJob = { t: "invoice", invoice: id, method: String(body.payment_method || "").slice(0, 40), reference: String(body.referenceNumber || "").slice(0, 60) };
+    if (fawaterkLive(env) && await enqueue(env, job)) return reply({ ok: true, queued: true });
+    return reply({ ok: true, paid: (await runInvoice(env, job, now)) === "done" });
   }
 
   // the build asks which shows have premium links, and how many — never the links: each show page then comes out with
@@ -287,14 +304,14 @@ export async function handlePremium(request: Request, env: PremiumEnv, url: URL,
   const me: any = await memberOf(request, env as any, now);
 
   // «تصويت المشتركين» and «لوحة الشرف» (worker/src/club.ts)
-  const club = await handleClub(path, request, db, me, !!premiumOf(me, now), body, reply, now);
+  const club = await handleClub(path, request, db, me, !!premiumOf(me, now), body, reply, now, env.PUSH_KV);
   if (club) return club;
 
   // a show page asks: how many premium links it has (anyone), and the links themselves (a premium member)
   if (path === "/premium/media" && request.method === "GET") {
     const k = contentKey(url.searchParams.get("k"));
     if (!k) return reply({ ok: false }, 400);
-    const row: any = await db.prepare("SELECT servers, downloads FROM premium_media WHERE k = ?1").bind(k).first();
+    const row: any = await readDb(db).prepare("SELECT servers, downloads FROM premium_media WHERE k = ?1").bind(k).first();
     const sv: string[] = row ? JSON.parse(row.servers) : [], dl: string[] = row ? JSON.parse(row.downloads) : [];
     const out: any = { ok: true, servers: sv.length, downloads: dl.length };
     if (premiumOf(me, now)) { out.links = { servers: sv, downloads: dl }; out.premium = true; }

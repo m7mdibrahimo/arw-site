@@ -23,6 +23,8 @@
 // Published at once, so the guards are here: only from the site's own pages, never from a bot or a form filled in
 // under 2 seconds (or with the hidden field filled), no links, no 5th comment in 10 minutes or 31st in a day from the
 // same visitor, no same comment twice on a page, a picture only from the site's list or a small square image.
+import { schemaOnce } from "./once";
+import { readDb } from "./db";
 import { BOT_UA, cairo, fromSite, pagePath, salt } from "./analytics";
 import { notifyOwner, ownerOf, savePush, validEndpoint, vapidKeys } from "./comment-push";
 import { ensureMembers, memberOf } from "./members";
@@ -36,11 +38,9 @@ const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods
 const reply = (body: unknown, status = 200, extra: Record<string, string> = {}) =>
   new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json; charset=utf-8", ...CORS, ...extra } });
 
-const done = new WeakSet<D1Database>();
 /** The table, made once per worker instance (CREATE … IF NOT EXISTS: nothing happens when it is there) */
 export async function ensureTable(db: D1Database): Promise<void> {
-  // remembered only once it worked (as ensureMembers: a pending one from a request cut off never settles)
-  if (done.has(db)) return;
+  await schemaOnce(db, "comments", async (alter) => {
   await db.batch([
     db.prepare("CREATE TABLE IF NOT EXISTS comments (id INTEGER PRIMARY KEY AUTOINCREMENT, path TEXT NOT NULL, title TEXT NOT NULL DEFAULT '', name TEXT NOT NULL, text TEXT NOT NULL, pic TEXT NOT NULL DEFAULT '', at INTEGER NOT NULL, day TEXT NOT NULL, vhash TEXT NOT NULL DEFAULT '', country TEXT NOT NULL DEFAULT '', deleted INTEGER NOT NULL DEFAULT 0)"),
     db.prepare("CREATE INDEX IF NOT EXISTS comments_path ON comments (path, deleted, at)"),
@@ -49,14 +49,14 @@ export async function ensureTable(db: D1Database): Promise<void> {
   ]);
   // the site's replies (added after the table was first made): an existing column makes ALTER fail, which is fine
   for (const col of ["parent INTEGER NOT NULL DEFAULT 0", "official INTEGER NOT NULL DEFAULT 0", "hearted INTEGER NOT NULL DEFAULT 0", "ip TEXT NOT NULL DEFAULT ''", "reply_to INTEGER NOT NULL DEFAULT 0", "owner TEXT NOT NULL DEFAULT ''", "hearted_at INTEGER NOT NULL DEFAULT 0", "member INTEGER NOT NULL DEFAULT 0"]) {
-    await db.prepare(`ALTER TABLE comments ADD COLUMN ${col}`).run().catch(() => null);
+    await alter(`ALTER TABLE comments ADD COLUMN ${col}`);
   }
   // the answers to a visitor's comments, found fast
   await db.prepare("CREATE INDEX IF NOT EXISTS comments_owner ON comments (owner)").run().catch(() => null);
   await db.prepare("CREATE INDEX IF NOT EXISTS comments_reply ON comments (reply_to, at)").run().catch(() => null);
   // a member's comments (their page in the panel, the members' list's counts)
   await db.prepare("CREATE INDEX IF NOT EXISTS comments_member ON comments (member, deleted)").run().catch(() => null);
-  done.add(db);
+  });
 }
 
 /** The pages comments are under: a show, recap, nostalgia episode or story, Arabic or English */
@@ -164,7 +164,7 @@ export async function handleComments(request: Request, env: CommentsEnv, url: UR
     // a member's comment: their username too, for the «عضو» badge and the link to their page
     await ensureMembers(db);
     // a member's comments show them as they are now: their name and picture as their account has them
-    const rows = await db.prepare(`SELECT c.id, CASE WHEN m.id IS NOT NULL AND c.official = 0 THEN COALESCE(NULLIF(m.display, ''), m.username) ELSE c.name END AS name, c.text,
+    const rows = await readDb(db).prepare(`SELECT c.id, CASE WHEN m.id IS NOT NULL AND c.official = 0 THEN COALESCE(NULLIF(m.display, ''), m.username) ELSE c.name END AS name, c.text,
       CASE WHEN m.id IS NOT NULL AND c.official = 0 THEN m.pic ELSE c.pic END AS pic, c.at, c.parent, c.official, c.hearted, c.reply_to, m.username AS mname, m.badge AS mbadge, m.premium_until AS mprem
       FROM comments c LEFT JOIN members m ON m.id = c.member AND c.member > 0 WHERE c.path = ?1 AND c.deleted = 0 ORDER BY c.at DESC LIMIT 400`).bind(path).all<Row>();
     return reply({ items: (rows.results || []).map(out) }, 200, { "Cache-Control": "no-store" });

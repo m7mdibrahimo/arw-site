@@ -41,12 +41,13 @@ import { runSiteHealthCheck, siteHealth } from "./health";
 import { top10Response } from "./top10";
 import { runLive, liveDataResponse, liveStatus, liveAdmin, saveHealth, loadState as loadLiveState, applyManual as applyLiveManual, announceOf as liveAnnounceOf, type LiveDeps, type Announce } from "./live";
 import { recordView, pruneAnalytics } from "./analytics";
-import { handlePremium, studioPremium, studioPremiumGrant, studioPremiumKind, studioPremiumDays, studioPremiumFind, studioPremiumRequest, studioPremiumMedia, premiumNotifications, runPremiumReminders } from "./premium";
+import { handlePremium, studioPremium, studioPremiumGrant, studioPremiumKind, studioPremiumDays, studioPremiumFind, studioPremiumRequest, studioPremiumMedia, premiumNotifications, runPremiumReminders, runInvoice } from "./premium";
 import { studioPoll } from "./club";
 import { handleFollows, runFollowNotify, runFollowPush } from "./follows";
 import { handleSaved } from "./saved";
 import { handleWatch } from "./watch";
 import { handlePredict, studioPredict, studioPredictPicks, studioPredictSave, studioPredictResult, studioPredictDelete, studioPredictPrize } from "./predict";
+import { runJobs, type Job } from "./jobs";
 import { seedPredictions } from "./predict-seed";
 import { once } from "./once";
 import { UNCERTAIN as UNCERTAIN_SEND, channelHasPost, publicChannelName } from "./telegram-check";
@@ -54,7 +55,7 @@ import { encUploadStudio, encUploadMachine, encUploadSweep } from "./enc-upload"
 import { encInstOf, encHealth, encStuckStep, encBusyText, encMinutes, srtMinutes, ENC_SHORT_MIN, type EncBeat } from "./enc-machine";
 import { handleChat, studioChat, studioChatRoom, studioChatDelete, studioChatClear, studioChatMute, studioChatDismiss, studioChatRooms, studioChatBg, chatKick, chatRebadge, chatExpirySweep } from "./chat";
 export { ChatRoom } from "./chat";
-import { handleMembers, sendMail, studioMembers, studioBanMember, studioMemberDetail, studioOfficialAccount, studioBadgeMember, studioVerifyMember, studioEditMember, resetAutoBadges } from "./members";
+import { handleMembers, sendMail, deliverMail, studioMembers, studioBanMember, studioMemberDetail, studioOfficialAccount, studioBadgeMember, studioVerifyMember, studioEditMember, resetAutoBadges } from "./members";
 import { handleComments, studioComments, studioDeleteComments, studioReplyComment, studioHeartComment, commentNotifications } from "./comments";
 import { buildPushPayload, type PushSubscription } from "@block65/webcrypto-web-push";
 
@@ -124,6 +125,8 @@ export interface Env {
   RESEND_API_KEY?: string;
   /** D1 «arw-analytics»: the site's own statistics, people only (INCIDENTS #457). */
   ANALYTICS?: D1Database;
+  /** The queue «arw-jobs»: mails and invoice notices, done behind the request (worker/src/jobs.ts) */
+  JOBS?: Queue<Job>;
   /** «مجتمع المصارعة»: a Durable Object per chat room (worker/src/chat.ts, wrangler.toml [[durable_objects.bindings]]) */
   CHAT?: DurableObjectNamespace;
   /** «العضوية المميزة» (worker/src/premium.ts): Fawaterk's API key (invoices, and asking whether one was paid) and its
@@ -3700,7 +3703,7 @@ export default {
         }
         if (path === "/api/studio/premium/request" && request.method === "POST") { const r = await studioPremiumRequest(env as any, body); return json(r, r.success ? 200 : 400); }
         if (path === "/api/studio/premium/poll" && request.method === "POST") {
-          const r = await studioPoll((env as any).ANALYTICS, body);
+          const r = await studioPoll((env as any).ANALYTICS, body, undefined, env.PUSH_KV);
           if (who && r.success) await studioAudit(env as any, who.user, "premium.poll", { action: String(body.action || ""), id: Number(body.id || r.id) || 0 }).catch(() => {});
           return json(r, r.success ? 200 : 400);
         }
@@ -4905,6 +4908,11 @@ export default {
     }
   },
 
+  // the queue «arw-jobs» (worker/src/jobs.ts)
+  async queue(batch: MessageBatch<Job>, env: Env): Promise<void> {
+    await runJobs(batch, env, { mail: (j) => deliverMail(env as any, j), invoice: (j) => runInvoice(env as any, j) });
+  },
+
   async scheduled(_controller: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
     const minute = new Date(_controller.scheduledTime).getUTCMinutes();
     ctx.waitUntil(Promise.all([
@@ -4947,7 +4955,7 @@ export default {
         (it: any) => contentFileId(it)),
     ]));
   },
-} satisfies ExportedHandler<Env>;
+} satisfies ExportedHandler<Env, Job>;
 
 /** The owner's rented encoding machine (reports/سيرفر-التفريغ): off (no heartbeat) for 12 hours → deleted, so its
  *  disk (~$0.04/h) isn't paid for on days he doesn't work. Its finished work is on his Drive; «شغّل السيرفر» rents a new

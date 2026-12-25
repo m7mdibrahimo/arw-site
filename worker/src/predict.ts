@@ -12,7 +12,7 @@
 // month of the paid membership. Nothing grants it by itself (owner: «انا ال افعل الاشتراك ب ايديا للناس عشان ممكن
 // الناس تعمل ثغرات»): once the results are out the panel shows the winner, and the owner gives the month with a button,
 // once per show (pred_events.prize_member remembers who got it).
-import { once } from "./once";
+import { schemaOnce } from "./once";
 import { memberOf, type MembersEnv } from "./members";
 import { ensureFollows } from "./follows";
 import { studioPremiumGrant } from "./premium";
@@ -25,7 +25,7 @@ const reply = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...CORS } });
 
 export function ensurePredict(db: D1Database): Promise<void> {
-  return once(db, "predict", async () => {
+  return schemaOnce(db, "predict", async (alter) => {
     await db.batch([
       db.prepare("CREATE TABLE IF NOT EXISTS pred_events (id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT NOT NULL, title_en TEXT NOT NULL DEFAULT '', starts INTEGER NOT NULL, image TEXT NOT NULL DEFAULT '', status TEXT NOT NULL DEFAULT 'draft', created INTEGER NOT NULL, done_at INTEGER NOT NULL DEFAULT 0)"),
       db.prepare("CREATE TABLE IF NOT EXISTS pred_matches (id INTEGER PRIMARY KEY AUTOINCREMENT, event INTEGER NOT NULL, ord INTEGER NOT NULL DEFAULT 0, title TEXT NOT NULL, options TEXT NOT NULL, points INTEGER NOT NULL DEFAULT 1, winner TEXT NOT NULL DEFAULT '')"),
@@ -36,9 +36,9 @@ export function ensurePredict(db: D1Database): Promise<void> {
       db.prepare("CREATE TABLE IF NOT EXISTS pred_seeds (key TEXT PRIMARY KEY, event INTEGER NOT NULL DEFAULT 0, at INTEGER NOT NULL)"),
     ]);
     // each match's own poster, and a line under its name (the title at stake, the stipulation)
-    for (const col of ["image", "note"]) await db.prepare(`ALTER TABLE pred_matches ADD COLUMN ${col} TEXT NOT NULL DEFAULT ''`).run().catch(() => null);
+    for (const col of ["image", "note"]) await alter(`ALTER TABLE pred_matches ADD COLUMN ${col} TEXT NOT NULL DEFAULT ''`);
     // who was given the show's prize, and when (0: not given yet)
-    for (const col of ["prize_member", "prize_at"]) await db.prepare(`ALTER TABLE pred_events ADD COLUMN ${col} INTEGER NOT NULL DEFAULT 0`).run().catch(() => null);
+    for (const col of ["prize_member", "prize_at"]) await alter(`ALTER TABLE pred_events ADD COLUMN ${col} INTEGER NOT NULL DEFAULT 0`);
   });
 }
 

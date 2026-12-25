@@ -9,6 +9,7 @@
 //   every minute (worker/src/index.ts)          a window that ended: the blocks go back into the file, the site rebuilds
 // The page: _includes/post-layout.njk (the lock and its countdown), assets/post-player.js (the links, asked for).
 // Its OK.ru videos are turned friends-only on OK.ru meanwhile, so its profile doesn't give the show away (worker/src/okru.ts).
+import { schemaOnce } from "./once";
 import { okWantHidden, okWantPublic, okHold } from "./okru";
 
 /** Top-level front matter keys that hold watch servers or download links */
@@ -111,11 +112,12 @@ export function timeLeft(ms: number): string {
 export const earlyOpen = (until: number, premium: boolean, now = Date.now()) => premium || !until || until <= now;
 
 // ── D1 ──────────────────────────────────────────────────────────────────────
-const ready = new WeakSet<D1Database>();
 export async function ensureEarly(db: D1Database) {
-  if (ready.has(db)) return;
-  await db.prepare("CREATE TABLE IF NOT EXISTS early_media (k TEXT PRIMARY KEY, until INTEGER NOT NULL, vault TEXT NOT NULL, updated INTEGER NOT NULL)").run();
-  ready.add(db);
+  await schemaOnce(db, "early", () => db.batch([
+    db.prepare("CREATE TABLE IF NOT EXISTS early_media (k TEXT PRIMARY KEY, until INTEGER NOT NULL, vault TEXT NOT NULL, updated INTEGER NOT NULL)"),
+    // whose window ended, asked every minute
+    db.prepare("CREATE INDEX IF NOT EXISTS early_media_until ON early_media (until)"),
+  ]));
 }
 async function row(db: D1Database, k: string): Promise<{ until: number; vault: string } | null> {
   await ensureEarly(db);

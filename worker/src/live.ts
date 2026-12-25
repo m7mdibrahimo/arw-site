@@ -14,6 +14,9 @@
 // and at last a sweep of the same name under other domain endings, checked against the site's own WordPress name.
 // Cost (budget.ts): CPU ~0.3 ms per listing, ~2 ms per page read; no KV writes.
 
+import { schemaOnce } from "./once";
+import { readDb } from "./db";
+
 export interface LiveEnv {
   ANALYTICS?: D1Database;
   MEDIA_SVC?: Fetcher;
@@ -974,11 +977,8 @@ export async function listSource(src: SourceDef, st: SourceState, now: number, t
 }
 
 // ── The minute ─────────────────────────────────────────────────────────────
-let tablesReady = false;
-async function ensureTable(db: D1Database) {
-  if (tablesReady) return;
-  await db.prepare("CREATE TABLE IF NOT EXISTS live_state (k TEXT PRIMARY KEY, v TEXT NOT NULL, at INTEGER NOT NULL)").run();
-  tablesReady = true;
+function ensureTable(db: D1Database): Promise<void> {
+  return schemaOnce(db, "live", () => db.prepare("CREATE TABLE IF NOT EXISTS live_state (k TEXT PRIMARY KEY, v TEXT NOT NULL, at INTEGER NOT NULL)").run());
 }
 export async function loadState(db: D1Database): Promise<LiveState> {
   await ensureTable(db);
@@ -1230,7 +1230,7 @@ export async function liveDataResponse(env: LiveEnv, cors: Record<string, string
     let shows: Record<string, Show> = {}, manual: Manual = { shows: {} }, health: Health = {};
     if (env.ANALYTICS) {
       await ensureTable(env.ANALYTICS);
-      const rows = (await env.ANALYTICS.prepare("SELECT k, v FROM live_state WHERE k IN ('shows', 'manual', 'health')").all<{ k: string; v: string }>()).results || [];
+      const rows = (await readDb(env.ANALYTICS).prepare("SELECT k, v FROM live_state WHERE k IN ('shows', 'manual', 'health')").all<{ k: string; v: string }>()).results || [];
       for (const r of rows) { try { if (r.k === "shows") shows = JSON.parse(r.v); else if (r.k === "health") health = JSON.parse(r.v); else manual = JSON.parse(r.v); } catch {} }
     }
     body = JSON.stringify(publicData(applyManual(shows, manual), now, !!manual.off, health, Array.isArray(manual.order) ? manual.order : []));

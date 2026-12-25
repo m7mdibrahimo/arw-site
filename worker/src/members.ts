@@ -21,10 +21,12 @@
 //
 // Mail goes through Resend when the worker has RESEND_API_KEY (the owner adds it in Cloudflare); without it, sign-up
 // works the same and the recovery code is the way back in.
+import { schemaOnce } from "./once";
+import { enqueue, type Job, type MailJob, type Outcome } from "./jobs";
 import { hashPassword, verifyPassword } from "./studio";
 import { ensureTable as ensureComments, isReservedName, WRESTLER_PIC, OFFICIAL_NAME } from "./comments";
 
-export interface MembersEnv { ANALYTICS?: D1Database; PUSH_KV: KVNamespace; RESEND_API_KEY?: string; MEDIA?: R2Bucket }
+export interface MembersEnv { ANALYTICS?: D1Database; PUSH_KV: KVNamespace; RESEND_API_KEY?: string; MEDIA?: R2Bucket; JOBS?: Queue<Job> }
 
 /** A member's own picture, uploaded from their device (owner 2026-10-15): R2 «members/<id>/<16 hex>.webp» */
 export const MEMBER_PIC = /^https:\/\/arw-site-bot\.m7mdibrahimpc\.workers\.dev\/members\/pic\/(\d+)\/([a-f0-9]{16})\.(webp|jpg|png)$/;
@@ -40,9 +42,8 @@ const SESSION_DAYS = 90;
 // ── tables ──────────────────────────────────────────────────────────────────
 // remembered only once it worked: a promise left pending by a request that was cut off would never settle for the
 // next one, and the panel's «الأعضاء» spun for ever (owner 2026-10-15)
-const ready = new WeakSet<D1Database>();
 export async function ensureMembers(db: D1Database): Promise<void> {
-  if (ready.has(db)) return;
+  await schemaOnce(db, "members", async (alter) => {
   await db.batch([
     db.prepare(`CREATE TABLE IF NOT EXISTS members (id INTEGER PRIMARY KEY AUTOINCREMENT, username TEXT NOT NULL, ukey TEXT NOT NULL UNIQUE,
       email TEXT NOT NULL UNIQUE, salt TEXT NOT NULL, hash TEXT NOT NULL, iterations INTEGER NOT NULL, recovery TEXT NOT NULL DEFAULT '',
@@ -52,20 +53,30 @@ export async function ensureMembers(db: D1Database): Promise<void> {
     db.prepare("CREATE TABLE IF NOT EXISTS member_sessions (token TEXT PRIMARY KEY, member INTEGER NOT NULL, created INTEGER NOT NULL, expires INTEGER NOT NULL, ua TEXT NOT NULL DEFAULT '')"),
     db.prepare("CREATE INDEX IF NOT EXISTS member_sessions_member ON member_sessions (member)"),
     db.prepare("CREATE TABLE IF NOT EXISTS member_tokens (token TEXT PRIMARY KEY, member INTEGER NOT NULL, kind TEXT NOT NULL, expires INTEGER NOT NULL)"),
+    // a member's links (a new one replaces the last)
+    db.prepare("CREATE INDEX IF NOT EXISTS member_tokens_member ON member_tokens (member, kind)"),
   ]);
   // the site's own account (owner 2026-10-14: «اعملي عضوية بتاعتي … موثقة العلامة الذهبي»): added to older tables
-  await db.prepare("ALTER TABLE members ADD COLUMN official INTEGER NOT NULL DEFAULT 0").run().catch(() => null);
+  await alter("ALTER TABLE members ADD COLUMN official INTEGER NOT NULL DEFAULT 0");
   // the blue badge: every member gets it, the owner can take it away or give it back (owner 2026-10-14: «ادي العلامة
   // الزرقاء التوثيق لاي حد او اشيله من عند اي حد»)
-  await db.prepare("ALTER TABLE members ADD COLUMN badge INTEGER NOT NULL DEFAULT 1").run().catch(() => null);
+  await alter("ALTER TABLE members ADD COLUMN badge INTEGER NOT NULL DEFAULT 1");
   // «العضوية المميزة» (worker/src/premium.ts): until when, and since when
-  await db.prepare("ALTER TABLE members ADD COLUMN premium_until INTEGER NOT NULL DEFAULT 0").run().catch(() => null);
-  await db.prepare("ALTER TABLE members ADD COLUMN premium_since INTEGER NOT NULL DEFAULT 0").run().catch(() => null);
+  await alter("ALTER TABLE members ADD COLUMN premium_until INTEGER NOT NULL DEFAULT 0");
+  await alter("ALTER TABLE members ADD COLUMN premium_since INTEGER NOT NULL DEFAULT 0");
   // the member's real name, asked first at sign-up (owner 2026-10-18: «لما حد يسجل بتكتب اسم الاول والاسم الثاني اول حاجة»)
-  await db.prepare("ALTER TABLE members ADD COLUMN first_name TEXT NOT NULL DEFAULT ''").run().catch(() => null);
-  await db.prepare("ALTER TABLE members ADD COLUMN last_name TEXT NOT NULL DEFAULT ''").run().catch(() => null);
+  await alter("ALTER TABLE members ADD COLUMN first_name TEXT NOT NULL DEFAULT ''");
+  await alter("ALTER TABLE members ADD COLUMN last_name TEXT NOT NULL DEFAULT ''");
+  // every column the site looks members up by: whose membership runs or just ended (each hour), who's here lately, who's
+  // new (the panel), the site's own account (INCIDENTS #1868)
+  await db.batch([
+    db.prepare("CREATE INDEX IF NOT EXISTS members_premium ON members (premium_until)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS members_seen ON members (last_seen)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS members_created ON members (created)"),
+    db.prepare("CREATE INDEX IF NOT EXISTS members_official ON members (id) WHERE official = 1"),
+  ]);
+  });
   await ensureEmails(db);
-  ready.add(db);
 }
 
 // ── small helpers ─────────────────────────────────────────────────────────────
@@ -120,9 +131,8 @@ export function emailKey(email: unknown): string {
   if (domain === "gmail.com") local = local.replace(/\./g, "");
   return `${local}@${domain}`;
 }
-const emailsReady = new WeakSet<D1Database>();
-async function ensureEmails(db: D1Database): Promise<void> {
-  if (emailsReady.has(db)) return;
+function ensureEmails(db: D1Database): Promise<void> {
+  return schemaOnce(db, "member-emails", async () => {
   await db.prepare("CREATE TABLE IF NOT EXISTS member_emails (ekey TEXT PRIMARY KEY, member INTEGER NOT NULL, email TEXT NOT NULL, at INTEGER NOT NULL)").run();
   // without it the check below read every kept address once per member: ~100,000 rows a call, ~100 million a day,
   // twenty times the free plan's daily allowance (INCIDENTS #1476); with it, ~640 rows
@@ -130,7 +140,7 @@ async function ensureEmails(db: D1Database): Promise<void> {
   // members whose address isn't kept yet (the accounts made before this, and any added another way)
   const missing = (await db.prepare("SELECT id, email, created FROM members m WHERE NOT EXISTS (SELECT 1 FROM member_emails e WHERE e.member = m.id AND e.email = m.email) ORDER BY id LIMIT 500").all<{ id: number; email: string; created: number }>()).results || [];
   for (let i = 0; i < missing.length; i += 50) await db.batch(missing.slice(i, i + 50).map(m => db.prepare("INSERT OR IGNORE INTO member_emails (ekey, member, email, at) VALUES (?1, ?2, ?3, ?4)").bind(emailKey(m.email), m.id, m.email, Number(m.created) || 0)));
-  emailsReady.add(db);
+  });
 }
 /** The member who had this address (or the same inbox) first, other than `except`; 0 when it's free */
 export async function emailOwner(db: D1Database, email: string, except = 0): Promise<number> {
@@ -245,16 +255,26 @@ export function mailHtml(title: string, lines: string[], button?: { text: string
 <tr><td style="padding:18px 28px 26px;border-top:1px solid #f1ece0;text-align:right;font-size:13px;color:#8a8f9b;line-height:1.8">وصلتك هذه الرسالة لأن عنوان بريدك استخدم في موقع <a href="${SITE}" style="color:#0e9594;text-decoration:none">عرب راسلنج</a>. إن لم تكن أنت، تجاهلها.</td></tr>
 </table></td></tr></table></body></html>`;
 }
+/** A mail to a member: into the queue (./jobs), sent behind the request and tried again when Resend doesn't answer.
+ *  With no queue, sent here and now. */
 export async function sendMail(env: MembersEnv, to: string, subject: string, html: string, f: typeof fetch = fetch): Promise<boolean> {
   if (!env.RESEND_API_KEY) return false;
+  const job: MailJob = { t: "mail", id: crypto.randomUUID(), to, subject, html };
+  if (await enqueue(env, job)) return true;
+  return (await deliverMail(env, job, f)) === "done";
+}
+/** Hands one mail to Resend. Its id goes along: a mail tried twice reaches the member once */
+export async function deliverMail(env: MembersEnv, job: MailJob, f: typeof fetch = fetch): Promise<Outcome> {
+  if (!env.RESEND_API_KEY) return "retry";
   try {
     const r = await f("https://api.resend.com/emails", {
       method: "POST",
-      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
-      body: JSON.stringify({ from: "عرب راسلنج <no-reply@arab-wrestling.com>", to: [to], reply_to: "contact@arab-wrestling.com", subject, html }),
+      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json", "Idempotency-Key": job.id },
+      body: JSON.stringify({ from: "عرب راسلنج <no-reply@arab-wrestling.com>", to: [job.to], reply_to: "contact@arab-wrestling.com", subject: job.subject, html: job.html }),
     });
-    return r.ok;
-  } catch { return false; }
+    // an address Resend will never take: no use trying again
+    return r.ok ? "done" : r.status === 400 || r.status === 422 ? "drop" : "retry";
+  } catch { return "retry"; }
 }
 async function mailToken(db: D1Database, member: number, kind: "verify" | "reset", hours: number, now: number): Promise<string> {
   const t = randomToken();

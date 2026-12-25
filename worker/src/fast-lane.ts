@@ -10,6 +10,8 @@
 //
 // Who may send pages: only this repo's own fast-lane workflow on main, proved by GitHub's signed OIDC token (no secret
 // anywhere: the repo is public, a fork's token names the fork). The commit is the token's own «sha» claim.
+import { schemaOnce } from "./once";
+
 export interface FastEnv {
   ANALYTICS?: D1Database;
   GITHUB_OWNER: string;
@@ -31,8 +33,8 @@ export function allowedUrl(url: string): boolean {
   return /^\/(shows|news)\/[^/?#\s]+\/$/.test(url) && !/^\/(shows|news)\/\d+\/$/.test(url) && url.length < 400;
 }
 
-async function ensure(db: D1Database) {
-  await db.prepare("CREATE TABLE IF NOT EXISTS fast_pages (url TEXT PRIMARY KEY, commit_sha TEXT NOT NULL, commit_time INTEGER NOT NULL, html TEXT NOT NULL, stored INTEGER NOT NULL, input TEXT NOT NULL DEFAULT '')").run();
+function ensure(db: D1Database): Promise<void> {
+  return schemaOnce(db, "fast-pages", () => db.prepare("CREATE TABLE IF NOT EXISTS fast_pages (url TEXT PRIMARY KEY, commit_sha TEXT NOT NULL, commit_time INTEGER NOT NULL, html TEXT NOT NULL, stored INTEGER NOT NULL, input TEXT NOT NULL DEFAULT '')").run());
 }
 
 // ── GitHub's OIDC token ──────────────────────────────────────────────────────

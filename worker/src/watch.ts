@@ -10,7 +10,7 @@
 //   POST /watch {op: "hide", url}           out of «تابع المشاهدة» (still in the history)
 //   POST /watch {op: "remove", url}         out of the history
 //   POST /watch {op: "clear"}               the whole history gone
-import { once } from "./once";
+import { schemaOnce } from "./once";
 import { memberOf, type MembersEnv } from "./members";
 
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Methods": "GET, POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Authorization" };
@@ -45,7 +45,7 @@ export function cleanWatch(x: any) {
 }
 
 function ensureWatch(db: D1Database): Promise<void> {
-  return once(db, "watch", () => db.batch([
+  return schemaOnce(db, "watch", () => db.batch([
     db.prepare("CREATE TABLE IF NOT EXISTS member_watch (member INTEGER NOT NULL, url TEXT NOT NULL, title TEXT NOT NULL DEFAULT '', image TEXT NOT NULL DEFAULT '', kind TEXT NOT NULL DEFAULT 'show', fed TEXT NOT NULL DEFAULT '', duration INTEGER NOT NULL DEFAULT 0, watched INTEGER NOT NULL DEFAULT 0, first INTEGER NOT NULL, last INTEGER NOT NULL, views INTEGER NOT NULL DEFAULT 1, hidden INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (member, url))"),
     db.prepare("CREATE INDEX IF NOT EXISTS member_watch_last ON member_watch (member, last)"),
   ]));

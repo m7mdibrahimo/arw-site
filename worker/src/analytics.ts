@@ -11,6 +11,8 @@
 // (prefetch/prerender) — with every bot left out they still read 5–6 times the real views (one visitor «opened» the
 // same show 15 times in 15 minutes). A day the counter didn't see shows «—», never a number that wasn't measured.
 
+import { readDb } from "./db";
+
 export interface AnalyticsEnv { ANALYTICS?: D1Database; PUSH_KV: KVNamespace }
 
 const SITE_HOST = /^(?:www\.)?arab-wrestling\.com$/;
@@ -96,7 +98,7 @@ const daysBack = (now: number, n: number) => cairo(now - n * 86400_000).day;
 
 /** The panel's statistics: the same shape the Cloudflare version had, now people only. */
 export async function siteAnalytics(env: AnalyticsEnv, days = 30, now = Date.now()) {
-  const db = env.ANALYTICS!;
+  const db = readDb(env.ANALYTICS!);
   const from = daysBack(now, days - 1), from7 = daysBack(now, 6);
   const h24 = cairo(now - 23 * 3600_000).hour;
   const [views, people, hViews, hPeople, countries, pages, start] = await db.batch([
@@ -136,7 +138,7 @@ export async function siteAnalytics(env: AnalyticsEnv, days = 30, now = Date.now
 
 /** Every page's views since the counter has records (for the panel's lists). */
 export async function pageTotals(env: AnalyticsEnv): Promise<{ since: string | null; views: Record<string, number> }> {
-  const db = env.ANALYTICS!;
+  const db = readDb(env.ANALYTICS!);
   const [rows, since] = await db.batch([
     db.prepare("SELECT path, views FROM page_total"),
     db.prepare("SELECT MIN(day) AS d FROM day_views"),
@@ -148,7 +150,7 @@ export async function pageTotals(env: AnalyticsEnv): Promise<{ since: string | n
 
 /** The most viewed show/recap/nostalgia pages of the last `days` days (the home page's «الأكثر مشاهدة»). */
 export async function topWatchPages(env: AnalyticsEnv, days: number, now = Date.now()): Promise<{ path: string; views: number }[]> {
-  const r: any = await env.ANALYTICS!.prepare(
+  const r: any = await readDb(env.ANALYTICS!).prepare(
     "SELECT path, SUM(views) AS v FROM page_daily WHERE day >= ?1 AND (path LIKE '/shows/%' OR path LIKE '/recaps/%' OR path LIKE '/nostalgia/%') GROUP BY path ORDER BY v DESC LIMIT 40",
   ).bind(daysBack(now, days - 1)).all();
   return (r.results || []).map((x: any) => ({ path: x.path, views: x.v }));

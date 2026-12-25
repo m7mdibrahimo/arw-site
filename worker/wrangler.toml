@@ -49,6 +49,19 @@ database_name = "arw-analytics"
 database_id = "53665425-5615-4581-b0dc-0bb697576970"
 migrations_dir = "migrations"
 
+# الطابور (worker/src/jobs.ts، الحادثة #1868): إيميلات الأعضاء وإشعارات الفواتير بتتعمل في الخلفية وبتتعاد لوحدها لو
+# الخدمة ماردّتش. الخطة فيها مليون عملية في الشهر، والرسالة بتاخد 3.
+[[queues.producers]]
+queue = "arw-jobs"
+binding = "JOBS"
+
+[[queues.consumers]]
+queue = "arw-jobs"
+max_batch_size = 5
+max_batch_timeout = 1
+max_retries = 8      # زي MAX_RETRIES في jobs.ts
+max_concurrency = 2  # خدمة الإيميل ليها حد في الثانية
+
 # ─── متغيرات عادية (مش سرية) — تقدر تعدلها هنا مباشرة ───
 [vars]
 INSTAGRAM_AUTO_ENABLED = "true"

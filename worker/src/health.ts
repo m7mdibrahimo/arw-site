@@ -10,6 +10,7 @@
 // problem sends the owner one Telegram message when ADMIN_TELEGRAM_CHAT_ID is set.
 
 import { BUDGET_KEY, budgetProblems } from "./budget";
+import { FAILED_KEY, jobProblems } from "./jobs";
 
 export interface HealthProblem { key: string; code: string; title: string; detail: string; since: number }
 export interface HealthState { checkedAt: number; problems: HealthProblem[]; pages?: Record<string, { status: number; ms: number }>; told?: string[] }
@@ -313,6 +314,8 @@ export async function runSiteHealthCheck(env: HealthEnv, minute: number, keyOf: 
       // the 5-dollar ceiling (worker/src/budget.ts, INCIDENTS #1477)
       const budget = await env.PUSH_KV.get(BUDGET_KEY).then(t => (t ? JSON.parse(t) : null)).catch(() => null);
       problems = mergeProblems(problems, budgetProblems(budget, now), ["budget_high"], now);
+      const lost = await env.PUSH_KV.get(FAILED_KEY).then(t => (t ? JSON.parse(t) : null)).catch(() => null);
+      problems = mergeProblems(problems, jobProblems(lost, now), ["jobs_failed"], now);
       problems = mergeProblems(problems, quiet ? [{ key: "stale", code: "news_stale", title: "مفيش خبر جديد نزل من أكتر من ٦ ساعات", detail: `آخر خبر: ${String(newest?.title || "").slice(0, 100)}` }] : [], ["news_stale"], now);
       const state = await readState().catch(() => null);
       // the owner stopped social posting for now (KV social:paused): nothing is «stuck»; and once it's back, what came out

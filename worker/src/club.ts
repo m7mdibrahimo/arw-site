@@ -6,19 +6,20 @@
 //   POST /api/studio/premium/poll the panel: {action: create | close | delete}
 // Every number is counted from the votes; a name is on the board only by its member's own choice, and only while their
 // membership runs. Nothing here turns a membership on (that stays by hand). The page: assets/club.js.
+import { schemaOnce } from "./once";
+import { readDb } from "./db";
+import { cached, forget } from "./cache";
+
 const DAY = 86_400_000;
 const RESULT_DAYS = 7;
 export const BOARD = 12;
 
-const ready = new WeakSet<D1Database>();
 export async function ensureClub(db: D1Database): Promise<void> {
-  if (ready.has(db)) return;
-  await db.batch([
+  await schemaOnce(db, "club", () => db.batch([
     db.prepare("CREATE TABLE IF NOT EXISTS premium_polls (id INTEGER PRIMARY KEY AUTOINCREMENT, q TEXT NOT NULL, options TEXT NOT NULL, created INTEGER NOT NULL, ends INTEGER NOT NULL)"),
     db.prepare("CREATE TABLE IF NOT EXISTS premium_votes (poll INTEGER NOT NULL, member INTEGER NOT NULL, choice INTEGER NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (poll, member))"),
     db.prepare("CREATE TABLE IF NOT EXISTS premium_honor (member INTEGER PRIMARY KEY, at INTEGER NOT NULL)"),
-  ]);
-  ready.add(db);
+  ]));
 }
 
 /** Whole percentages that add up to 100 (the largest remainders get what rounding down left) */
@@ -38,8 +39,8 @@ async function countsOf(db: D1Database, poll: number, n: number): Promise<number
 }
 
 /** What the page draws. `premium`: the session's membership is on */
-export async function clubState(db: D1Database, me: any, premium: boolean, now = Date.now()) {
-  await ensureClub(db);
+export async function clubState(db: D1Database, me: any, premium: boolean, now = Date.now(), ready = false) {
+  if (!ready) await ensureClub(db);
   const p: any = await db.prepare("SELECT * FROM premium_polls WHERE ends > ?1 ORDER BY id DESC LIMIT 1").bind(now - RESULT_DAYS * DAY).first();
   let poll: any = null;
   if (p) {
@@ -60,9 +61,11 @@ export async function clubState(db: D1Database, me: any, premium: boolean, now =
 }
 
 /** /premium/club, /premium/vote and /premium/honor; null for any other address. `me`: the session's member, or null */
-export async function handleClub(path: string, request: Request, db: D1Database, me: any, premium: boolean, body: any, reply: (b: unknown, s?: number) => Response, now = Date.now()): Promise<Response | null> {
+export async function handleClub(path: string, request: Request, db: D1Database, me: any, premium: boolean, body: any, reply: (b: unknown, s?: number) => Response, now = Date.now(), kv?: KVNamespace): Promise<Response | null> {
   if (path === "/premium/club" && request.method === "GET") {
-    const r = reply(await clubState(db, me, premium, now));
+    // everyone signed out sees the same board and vote: made once a minute for all of them, from a read replica
+    const state = () => ensureClub(db).then(() => clubState(me ? db : readDb(db), me, premium, now, true));
+    const r = reply(me || !kv ? await state() : await cached(kv, "club", 60_000, state, now));
     if (!me) r.headers.set("Cache-Control", "public, max-age=60");
     return r;
   }
@@ -71,9 +74,10 @@ export async function handleClub(path: string, request: Request, db: D1Database,
   if (!me) return reply({ ok: false, signedOut: true, error: "سجل دخولك أولا." }, 401);
   await ensureClub(db);
   if (honor) {
-    if (!body.on) { await db.prepare("DELETE FROM premium_honor WHERE member = ?1").bind(me.id).run(); return reply(await clubState(db, me, premium, now)); }
+    if (!body.on) { await db.prepare("DELETE FROM premium_honor WHERE member = ?1").bind(me.id).run(); await forget(kv, "club"); return reply(await clubState(db, me, premium, now)); }
     if (!premium || me.official) return reply({ ok: false, error: "لوحة الشرف للأعضاء المميزين." }, 403);
     await db.prepare("INSERT INTO premium_honor (member, at) VALUES (?1, ?2) ON CONFLICT(member) DO NOTHING").bind(me.id, now).run();
+    await forget(kv, "club");
     return reply(await clubState(db, me, premium, now));
   }
   if (!premium) return reply({ ok: false, error: "التصويت للأعضاء المميزين." }, 403);
@@ -83,6 +87,7 @@ export async function handleClub(path: string, request: Request, db: D1Database,
   const choice = Number(body.choice);
   if (!Number.isInteger(choice) || choice < 0 || choice >= JSON.parse(p.options).length) return reply({ ok: false, error: "اختر عرضا من القائمة." }, 400);
   await db.prepare("INSERT INTO premium_votes (poll, member, choice, at) VALUES (?1, ?2, ?3, ?4) ON CONFLICT(poll, member) DO UPDATE SET choice = ?3, at = ?4").bind(p.id, me.id, choice, now).run();
+  await forget(kv, "club");
   return reply(await clubState(db, me, premium, now));
 }
 
@@ -95,7 +100,13 @@ export async function studioPolls(db: D1Database, now = Date.now()) {
   return polls;
 }
 const clean = (x: unknown, n: number) => String(x || "").replace(/\s+/g, " ").trim().slice(0, n);
-export async function studioPoll(db: D1Database | undefined, b: any, now = Date.now()): Promise<any> {
+/** The owner's vote: made, closed or deleted; what everyone sees is made again (./cache) */
+export async function studioPoll(db: D1Database | undefined, b: any, now = Date.now(), kv?: KVNamespace): Promise<any> {
+  const r = await pollAction(db, b, now);
+  if (r.success) await forget(kv, "club");
+  return r;
+}
+async function pollAction(db: D1Database | undefined, b: any, now: number): Promise<any> {
   if (!db) return { success: false, error: "مش متاح دلوقتي." };
   await ensureClub(db);
   const id = Number(b.id) || 0;

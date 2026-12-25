@@ -9,6 +9,8 @@
 // OK_APP_SECRET), and the token itself (OK_TOKEN), with the VIDEO_CONTENT and VALUABLE_ACCESS rights. Until they're set
 // nothing is asked and the videos stay as they are (and still play for members: they're public anyway).
 
+import { schemaOnce } from "./once";
+
 export interface OkEnv { OK_APP_KEY?: string; OK_APP_SECRET?: string; OK_SESSION_SECRET?: string; OK_TOKEN?: string }
 export type OkPrivacy = "FRIENDS" | "PUBLIC";
 
@@ -65,14 +67,14 @@ export async function okCall(env: OkEnv, method: string, args: Record<string, st
 }
 
 // ── D1: what each video should be, and what it is ───────────────────────────
-const ready = new WeakSet<D1Database>();
 export async function ensureOk(db: D1Database) {
-  if (ready.has(db)) return;
+  await schemaOnce(db, "early-ok", async (alter) => {
   await db.prepare(`CREATE TABLE IF NOT EXISTS early_ok (vid TEXT PRIMARY KEY, k TEXT NOT NULL, want TEXT NOT NULL, done TEXT NOT NULL DEFAULT '',
     tries INTEGER NOT NULL DEFAULT 0, error TEXT NOT NULL DEFAULT '', updated INTEGER NOT NULL)`).run();
   // its server's lines in the show's file, held out of it while the video is still friends-only after the window
-  await db.prepare("ALTER TABLE early_ok ADD COLUMN item TEXT NOT NULL DEFAULT ''").run().catch(() => {});
-  ready.add(db);
+  await alter("ALTER TABLE early_ok ADD COLUMN item TEXT NOT NULL DEFAULT ''");
+  await db.prepare("CREATE INDEX IF NOT EXISTS early_ok_k ON early_ok (k)").run();
+  });
 }
 /** A show's window began or moved: its OK.ru videos off the profile; any it no longer has, back for everyone */
 export async function okWantHidden(db: D1Database, k: string, servers: string[], now = Date.now()) {
