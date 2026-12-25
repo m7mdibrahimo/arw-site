@@ -39,3 +39,10 @@ test("«A.R. Fox» in the source is «AR Fox» of the glossary: his win is not m
 test("The Lethal Twist is «ذا ليثال تويست» (#1866)", () => {
   assert.equal(applyCorrections("فريق ذا ليثال تيست"), "فريق ذا ليثال تويست");
 });
+
+test("the team MxM TV is not the channel MTV, and Taven and Bennett keep one name (#1866)", () => {
+  assert.equal(applyCorrections("فريق إم إكس إم تي في"), "فريق إم إكس إم تي في");
+  assert.equal(applyCorrections("فريق إم إكس MTV"), "فريق إم إكس إم تي في");
+  assert.equal(applyCorrections("عبر قناة إم تي في"), "عبر قناة MTV");
+  assert.equal(applyCorrections("ماثيو تافين ومايكل بينيت"), "مات تافن ومايك بينيت");
+});

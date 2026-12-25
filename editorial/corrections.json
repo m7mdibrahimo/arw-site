@@ -5258,7 +5258,7 @@
    "note": "اسم برنامج WWE بالإنجليزي زي باقي العروض — مش «تاف إنف» (خبر إيريك بيشوف، (INCIDENTS #1269))"
   },
   {
-   "wrong": "(?:إ|ا)م تي في",
+   "wrong": "(?<!(?:إ|ا)كس )(?:إ|ا)م تي في",
    "right": "MTV",
    "regex": true,
    "note": "اسم القناة بالإنجليزي زي USA Network وTNT (خبر إيريك بيشوف، (INCIDENTS #1269))"
@@ -14584,6 +14584,9 @@
  {"wrong":"نزالا على لقب بطولة العالم للسيدات بين بطلة العالم للسيدات","right":"نزالا على بطولة العالم للسيدات بين حاملة اللقب","note":"نفس اسم البطولة مرتين في جملة واحدة (INCIDENTS #1863)"},
  {"wrong":"(?<![ء-ي])(?<p>[ولبف]?)(?:لييفيسك|لفيسك|ليفسك)(?![ء-ي])","right":"$<p>ليفيسك","regex":true,"note":"Paul Levesque = بول ليفيسك (خبر تريبل إتش، INCIDENTS #1865)"},
  {"wrong":"(?<![ء-ي])(?<v>طلبت?) (?<w>منه|منها) العمل في (?<s>عرض (?:WWE |AEW )?[A-Z])","right":"$<v> $<w> المشاركة في $<s>","regex":true,"note":"«asked to work WrestleMania» = المشاركة في العرض، مش «العمل» فيه (INCIDENTS #1865)"},
- {"wrong":"ليثال تيست","right":"ليثال تويست","note":"The Lethal Twist = ذا ليثال تويست (نتائج ROH TV، INCIDENTS #1866)"}
+ {"wrong":"ليثال تيست","right":"ليثال تويست","note":"The Lethal Twist = ذا ليثال تويست (نتائج ROH TV، INCIDENTS #1866)"},
+ {"wrong":"(?:إ|ا)م (?:إ|ا)كس MTV","right":"إم إكس إم تي في","regex":true,"note":"MxM TV فريق (ميسون مادن ومنصور وجوني تي في)، مش قناة MTV (INCIDENTS #1866)"},
+ {"wrong":"(?<p>[ولبف]?)(?:ماثيو تافي?ن|مات تافين)","right":"$<p>مات تافن","regex":true,"note":"Matthew/Matt Taven اسم واحد (INCIDENTS #1866)"},
+ {"wrong":"(?<p>[ولبف]?)مايكل بينيت","right":"$<p>مايك بينيت","regex":true,"note":"Michael/Mike Bennett اسم واحد (INCIDENTS #1866)"}
  ]
 }
