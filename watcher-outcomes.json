@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jordynne-grace-shows-off-insane-family-christmas-celebration-amid-wwe-absence": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T19:50:48.808Z"
+ },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2401,10 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T13:11:13.303Z"
- },
- "https://www.ringsidenews.com/anna-jay-details-scary-encounter-fan-who-chased-her-airport": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T12:52:02.885Z"
  }
 }
