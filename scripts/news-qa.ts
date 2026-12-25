@@ -2258,8 +2258,12 @@ export function noWinnerLines(body: string): string {
 /** «…للمرة الرابعة في مسيرته. 🏆 الفائز: ام جيه اف. وكشف ماك أفي…»: the copy editor put a results report's winner line in
  *  the middle of a news paragraph (INCIDENTS #1814). A winner line stands on a line of its own; one that follows a finished
  *  sentence on the same line, in a story with no real winner line, only repeats what the sentence said, so it goes. */
+/** In a report with match headings the same line is the result itself: «فاز إيس أوستن على ماندرز. 🏆 الفائز: إيس أوستن» under every
+ *  match lost all seven winners here, and ROH TV of 24 December was refused as «بلا أي نتيجة» (INCIDENTS #1866). There it moves to its own line. */
 export function dropInlineWinner(body: string): string {
   const text = String(body || "");
+  if (/^\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*\*\*[ \t]*$/m.test(text))
+    return text.replace(/(?<=[^\s*-])[ \t]+🏆[ \t]*\*{0,2}[ \t]*(الفائز(?:ة|ان|تان|ون|ات)?)[ \t]*(?::[ \t]*\*{0,2}|\*{2}[ \t]*:)[ \t]*(?=\S)/g, "\n\n🏆 **$1:** ");
   if (/^[ \t]*(?:[*-][ \t]+)?🏆/m.test(text)) return text;
   return text.replace(/(?<=[.!؟»"])[ \t]+🏆[ \t]*\*{0,2}[ \t]*الفائز(?:ة|ان|تان|ون|ات)?[ \t]*:[ \t]*\*{0,2}[ \t]*[^\n.]{2,80}(?:\.|(?=\n|$))/g, "");
 }
