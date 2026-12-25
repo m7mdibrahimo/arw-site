@@ -3008,6 +3008,16 @@ export function restoreWinnerLines(sourceLines: string, body: string, names: Rec
   }).join("");
 }
 
+/** «🏆 الفائزون: كايلي أليكسا وباريس فان ديل»: a winner line that names only women takes the feminine label (INCIDENTS #1875). */
+export function womenWinnerLabel(body: string, women: string[] = womenNames()): string {
+  const byLength = [...women].sort((a, b) => b.length - a.length);
+  return String(body || "").replace(/^(🏆 \*\*)(الفائزون|الفائز)(:\*\* )([^\n]+)$/gm, (all, a, label, b, who) => {
+    let rest = who, found = 0;
+    for (const w of byLength) if (rest.includes(w)) { rest = rest.split(w).join(" "); found++; }
+    return found && !/[A-Za-zء-ي]/.test(rest.replace(/(?<![ء-ي])و(?![ء-ي])/g, " ")) ? `${a}${label === "الفائز" ? "الفائزة" : "الفائزات"}${b}${who}` : all;
+  });
+}
+
 export function droppedMatchResults(sourceText: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP): string[] {
   const src = sourceWinnerLines(sourceText);
   if (!src.length) return [];
@@ -5528,7 +5538,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // «🏆 الفائز» put by the copy editor inside a news paragraph (INCIDENTS #1814)
   draft = { ...draft, body: dropInlineWinner(draft.body) };
   // no «🏆 الفائز» line although the match's sentence and the source both say who won (INCIDENTS #1874)
-  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: restoreWinnerLines(sourceLines, draft.body) };
+  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: womenWinnerLabel(restoreWinnerLines(sourceLines, draft.body)) };
   // again after the copy editor: it wrote «🏆 الفائز: لم يحدد (بسبب الإصابة)» once the first pass was over (INCIDENTS #1734)
   draft = { ...draft, body: noWinnerLines(draft.body) };
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })

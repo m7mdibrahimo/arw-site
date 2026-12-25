@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { droppedMatchResults, extraWinners, restoreWinnerLines, unbackedOrEmptyMatches, winnerlessMatchSections } from "../scripts/fightful-watcher.ts";
+import { droppedMatchResults, extraWinners, restoreWinnerLines, womenWinnerLabel, unbackedOrEmptyMatches, winnerlessMatchSections } from "../scripts/fightful-watcher.ts";
 
 const NAMES = {
   "Jermaine Marbury": "جيرمين ماربري", "Kylie Alexa": "كايلي أليكسا", "Paris Van Dale": "باريس فان ديل", "Anthony Greene": "أنتوني غرين",
@@ -46,5 +46,12 @@ test("no winner is written when the source does not say so (#1874)", () => {
 
 test("the publishing path uses it (#1874)", async () => {
   const { readFileSync } = await import("node:fs");
-  assert.match(readFileSync("scripts/fightful-watcher.ts", "utf-8"), /body: restoreWinnerLines\(sourceLines, draft\.body\)/);
+  assert.match(readFileSync("scripts/fightful-watcher.ts", "utf-8"), /body: womenWinnerLabel\(restoreWinnerLines\(sourceLines, draft\.body\)\)/);
+});
+
+test("a winner line that names only women is feminine (#1875)", () => {
+  const women = ["كايلي أليكسا", "باريس فان ديل"];
+  assert.equal(womenWinnerLabel("🏆 **الفائزون:** كايلي أليكسا وباريس فان ديل", women), "🏆 **الفائزات:** كايلي أليكسا وباريس فان ديل");
+  assert.equal(womenWinnerLabel("🏆 **الفائز:** كايلي أليكسا", women), "🏆 **الفائزة:** كايلي أليكسا");
+  for (const t of ["🏆 **الفائزون:** كايلي أليكسا وداستن والر", "🏆 **الفائز:** داستن والر", "🏆 **الفائزون:** فريق كايلي أليكسا"]) assert.equal(womenWinnerLabel(t, women), t);
 });
