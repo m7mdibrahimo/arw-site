@@ -9,6 +9,16 @@
   "retry": false,
   "at": "2026-12-25T13:27:01.701Z"
  },
+ "https://www.ringsidenews.com/william-regal-allegedly-frustrated-aew-talent-not-listening-him": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T13:24:09.072Z"
+ },
+ "https://www.ringsidenews.com/gail-kim-blames-tommy-dreamer-tnas-downfall-calls-him-mr-insecurity": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T13:21:46.439Z"
+ },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2411,18 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T03:12:19.491Z"
- },
- "https://www.fightful.com/wrestling/matt-riddle-kos-ena-at-misfits-boxing": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T03:08:14.080Z"
- },
- "https://www.wrestlinginc.com/2346786/tony-schiavone-aew-boss-kept-him-dynamite-broadcast-team": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-19T02:56:05.165Z",
-  "tries": 3,
-  "lastTry": "2026-12-19T02:56:05.165Z",
-  "checks": "e4fa8e2b9e"
  }
 }
