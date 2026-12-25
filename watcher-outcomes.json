@@ -1,8 +1,13 @@
 {
+ "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T17:44:49.725Z"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T17:33:33.487Z"
+  "at": "2026-12-25T17:44:49.406Z"
  },
  "https://www.ringsidenews.com/former-tna-star-reveals-mutual-interest-return-13-years": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2404,13 +2409,5 @@
   "tries": 17,
   "lastTry": "2026-12-19T10:32:37.372Z",
   "checks": "5bbf98c2a0"
- },
- "https://www.ringsidenews.com/nikki-bella-reveals-why-her-real-name-made-her-life-difficult": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T07:37:30.688Z",
-  "tries": 19,
-  "lastTry": "2026-12-19T04:58:11.171Z",
-  "checks": "b6e88ab8db"
  }
 }
