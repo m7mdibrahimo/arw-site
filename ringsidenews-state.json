@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802277852,
     802277865,
     802277874,
     802277850,
@@ -999,21 +998,10 @@
     802287870,
     802287875,
     802287879,
-    802287883
+    802287883,
+    802287887
   ],
-  "lastChecked": "2026-12-25T21:34:50.439Z",
+  "lastChecked": "2026-12-25T21:52:56.817Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Best: PAC’s Wife Says ‘It’s Still Hard to Accept’ His Death in Emotional Christmas Tribute",
-      "link": "https://www.ringsidenews.com/best-pacs-wife-says-its-still-hard-accept-his-death-emotional-christmas-tribute/",
-      "guid": "https://www.ringsidenews.com/?p=2287887",
-      "pubDate": "Fri, 25 Dec 2026 21:27:15 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/best-pacs-wife-says-its-still-hard-to-accept-his-death-in-emotional-christmas-tribute-30.jpg?x57378",
-      "categories": [
-        "AEW News",
-        "PAC"
-      ]
-    }
-  ]
+  "waiting": []
 }

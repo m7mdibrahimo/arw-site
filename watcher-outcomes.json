@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/pacs-wife-says-its-still-hard-accept-his-death-emotional-christmas-tribute": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T21:52:56.814Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2401,13 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T13:43:50.075Z"
- },
- "https://www.ringsidenews.com/final-aew-worlds-end-2026-betting-odds-reveal-favorites-championship-matches": {
-  "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
-  "retry": false,
-  "at": "2026-12-19T13:41:44.139Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T13:41:44.139Z",
-  "checks": "4279e32787"
  }
 }
