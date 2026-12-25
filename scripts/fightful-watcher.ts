@@ -2686,7 +2686,9 @@ export function isEmptyResultsStub(plainText: string, modifiedGmt?: string): boo
   // narrates past matches («defeated», «retained»), so allow a few such verbs
   // (Wrestling Inc's All Out page had 4 before the show began — INCIDENTS #65).
   if (resultLines < 3 && /stay tuned|refresh (?:this page|for the latest)|live,? match-by-match|results? (?:will be|are) (?:posted|updated)|check back/i.test(plainText)) return true;
-  if (resultLines < 6 && /live coverage|coming to you live|live blog/i.test(plainText)) return true;
+  // A pre-taped show's page says «coverage of …, coming to you from …» without «live»: SmackDown 25 December was written
+  // and refused again and again, hours before the show aired (INCIDENTS #1876).
+  if (resultLines < 6 && /live coverage|Wrestling Inc\.?['’]s coverage|coming to you (?:live|from)|live blog/i.test(plainText)) return true;
   const modified = modifiedGmt ? new Date(modifiedGmt.endsWith("Z") ? modifiedGmt : modifiedGmt + "Z").getTime() : NaN;
   const stillUpdating = Number.isFinite(modified) && Date.now() - modified < 45 * 60_000;
   return resultLines < 3 && stillUpdating;
