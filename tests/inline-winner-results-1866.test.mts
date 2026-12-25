@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { dropInlineWinner } from "../scripts/news-qa.ts";
-import { droppedMatchResults, winnerlessMatchSections } from "../scripts/fightful-watcher.ts";
+import { applyCorrections, dropInlineWinner } from "../scripts/news-qa.ts";
+import { droppedMatchResults, unbackedOrEmptyMatches, winnerlessMatchSections } from "../scripts/fightful-watcher.ts";
 
 const SOURCE = "Ace Austin def. 1 Called Manders\nIsla Dawn def. Janai Kai\nEmi Sakura def. Xanti Li";
 const report = (w: (label: string, name: string) => string) => [
@@ -25,4 +25,17 @@ test("a report already right, and a report with one inline winner (#1866)", () =
   assert.equal(dropInlineWinner(right), right);
   const mixed = right.replace("ماندرز.\n\n🏆", "ماندرز. 🏆");
   assert.equal(dropInlineWinner(mixed), right);
+});
+
+test("«A.R. Fox» in the source is «AR Fox» of the glossary: his win is not made up (#1866)", () => {
+  const names = { "AR Fox": "إيه آر فوكس", "Darian Bengston": "داريان بينغستون", "Isla Dawn": "آيلا داون", "Janai Kai": "جاناي كاي" };
+  const body = "**المواجهة الأولى: نزال فردي**\n\nفاز إيه آر فوكس على داريان بينغستون.\n\n🏆 **الفائز:** إيه آر فوكس";
+  const short = "Isla Dawn def. Janai Kai A.R. Fox def. Darian Bengston";
+  const long = `${"Ring of Honor aired the latest episode of ROH TV. ".repeat(14)}${short}`;
+  for (const src of [short, long]) assert.deepEqual(unbackedOrEmptyMatches(src, body, names).unbacked, []);
+  assert.equal(unbackedOrEmptyMatches("A.R. Fox vs. Darian Bengston\nIsla Dawn def. Janai Kai", body, names).unbacked.length, 1);
+});
+
+test("The Lethal Twist is «ذا ليثال تويست» (#1866)", () => {
+  assert.equal(applyCorrections("فريق ذا ليثال تيست"), "فريق ذا ليثال تويست");
 });

@@ -2893,7 +2893,7 @@ export function winnerlessMatchSections(body: string): boolean {
  */
 function sourceResultLines(sourceText: string): string[] {
   return String(sourceText || "").replace(/[‘’ʼ]/g, "'").split(/\n+/)
-    .flatMap((l) => l.length <= 600 ? [l] : l.split(/(?<=[.!?]["”')]*)(?<!\b(?:def|vs|jr|sr|mr|mrs|dr|st)\.)\s+(?=["“'(]*[A-Z])/i));
+    .flatMap((l) => l.length <= 600 ? [l] : l.split(/(?<=[.!?]["”')]*)(?<!\b(?:def|vs|jr|sr|mr|mrs|dr|st|[a-z]\.[a-z])\.)\s+(?=["“'(]*[A-Z])/i));
 }
 const RESULT_WORDS = /\b(?:pins?|pinned|pinfall|submits?|submitted|submission|taps? out|tapped out|pass(?:es|ed) out|victory|victorious|count-?out|disqualif\w+|DQ|winners?)\b/i;
 /** The result lines with the sentence on each side: «X hits the finisher. He gets the win.» */
@@ -2949,7 +2949,8 @@ function matchSections(body: string): { head: string; text: string }[] {
 const HANGMAN = ["Hangman Page", "Adam Page", "Hangman Adam Page"];
 const withAliases = (ens: string[]) => (ens.some((en) => HANGMAN.includes(en)) ? [...ens, ...HANGMAN] : ens);
 // «Black Ónix» on the result line is «Black Onix» in the glossary (#1793)
-const plainLatin = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+// and «A.R. Fox» is «AR Fox»: his win was refused as made up (ROH TV 24 December, #1866)
+const plainLatin = (t: string) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/(?<![A-Za-z.])(?:[A-Z]\.){2,}/g, (x) => x.replace(/\./g, ""));
 const inLines = (lines: string[], ens: string[]) => lines.map(plainLatin).some((l) => withAliases(ens).some((en) => new RegExp(`(?<![A-Za-z])${plainLatin(en).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z])`, "i").test(l)));
 
 /** The prose of a results report before its first match heading: the opening and the backstage/promo scenes. */
