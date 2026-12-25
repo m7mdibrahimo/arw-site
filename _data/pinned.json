@@ -1,5 +1,27 @@
 [
   {
+    "url": "/shows/tna-impact-christmas-special-24-12-2026/",
+    "title": "عرض تي ان ايه امباكت 24.12.2026 مترجم",
+    "subtitle": "TNA iMPACT Christmas Special 24.12.2026",
+    "image": "/content/images/52i3hme1u6bytckh.jpg?w=800",
+    "federation": "TNA",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض تي ان ايه امباكت مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
+    "url": "/shows/roh-on-honorclub-24-12-2026/",
+    "title": "عرض ار او اتش اون اونر كلوب 24.12.2026 مترجم",
+    "subtitle": "ROH On HonorClub 24.12.2026",
+    "image": "/content/images/p3jww1h4kmlaicvk.jpg?w=800",
+    "federation": "ROH",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ار او اتش اون اونر كلوب مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/aew-dynamite-holiday-bash-23-12-2026/",
     "title": "عرض داينامايت 23.12.2026 مترجم",
     "subtitle": "AEW Dynamite Holiday Bash 23.12.2026",
@@ -97,49 +119,5 @@
     "kindLabel": "عرض",
     "badge": "حصري بتعليق عربي",
     "description": "عرض سماك داون (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/tna-impact-17-12-2026/",
-    "title": "عرض تي ان ايه امباكت 17.12.2026 مترجم",
-    "subtitle": "TNA iMPACT 17.12.2026",
-    "image": "/content/images/3tme8a6l625am58m.jpg?w=800",
-    "federation": "TNA",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض تي ان ايه امباكت مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/roh-on-honorclub-17-12-2026/",
-    "title": "عرض ار او اتش اون اونر كلوب 17.12.2026 مترجم",
-    "subtitle": "ROH On HonorClub 17.12.2026",
-    "image": "/content/images/4cpo5d4ha00mdldg.jpg?w=800",
-    "federation": "ROH",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ار او اتش اون اونر كلوب مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-worlds-collide-doomsday-2026/",
-    "title": "عرض دبليو دبليو ايه وورلدز كولايد دومزداي 16.12.2026 مترجم",
-    "subtitle": "WWE Worlds Collide Doomsday (2026)",
-    "image": "/content/images/vo6yisy0acgu0ad3.jpg?w=800",
-    "federation": "INDIE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض دبليو دبليو ايه وورلدز كولايد دومزداي مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-main-event-17-12-2026/",
-    "title": "عرض مين ايفنت 17.12.2026 مترجم",
-    "subtitle": "WWE Main Event 17.12.2026",
-    "image": "/content/images/p6su780rw7pjb1z0.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض مين ايفنت مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
