@@ -1,23 +1,23 @@
 {
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
-  "retry": true,
-  "at": "2026-12-25T19:56:50.379Z"
- },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T19:56:49.769Z"
+  "at": "2026-12-25T20:02:23.685Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T19:56:49.678Z"
+  "at": "2026-12-25T20:02:23.608Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T19:56:49.157Z"
+  "at": "2026-12-25T20:02:23.116Z"
+ },
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
+  "retry": true,
+  "at": "2026-12-25T19:56:50.379Z"
  },
  "https://www.ringsidenews.com/jordynne-grace-shows-off-insane-family-christmas-celebration-amid-wwe-absence": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
