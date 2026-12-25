@@ -1607,6 +1607,9 @@ export function titleVagueTopic(title: string): string | null {
   // «تفاصيل حول برنامج واقعي محتمل يجمع بين …» copied «Details On A Potential …» and kept the news (TKO people back it)
   // for the text (INCIDENTS #1828). A colon says it and stays.
   if (/^(?:ال)?تفاصيل\s+(?:حول|عن|بشأن|بخصوص)\s[^:]*$/.test(t)) return t;
+  // «تفاصيل كواليس WWE وردود الفعل على أزمة لاهيدرا وستيفاني فاكير» copied «Backstage Reaction to …» past the reaction rules
+  // below and never said what the reaction was (INCIDENTS #1873). A colon says it and stays.
+  if (/^(?:ال)?تفاصيل\s+(?:(?:من|في)\s+)?(?:ال)?كواليس(?![ء-ي])[^:]*$/.test(t)) return t;
   // «كيلاني جوردان تكشف النصيحة التي تلقتها من جون سينا» copied «Reveals Advice She Got From …» and kept the advice itself
   // for the text (INCIDENTS #1811). A colon or «أن/بعدم» after the advice says it and stays.
   if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s[^:]*(?<![ء-ي])(?:ال)?(?:نصيحة|نصائح)(?![ء-ي])[^:]*$/.test(t) && !/(?:نصيحة|نصائح)[^:]*(?<![ء-ي])(?:ب?أن|ب?ألا|بعدم)(?![ء-ي])/.test(t)) return t;
