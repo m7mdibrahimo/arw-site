@@ -1072,6 +1072,12 @@ export function returnSoonNotInSource(text: string, source: string): string {
   return text.replace(/(?<![ء-ي])((?:و|ف)?(?:سيعود|ستعود|سأعود|سنعود)(?![ء-ي])[^.،؛:!؟\n]{0,45}?) قريبا(?: جدا)?(?![ء-ي])/g, "$1");
 }
 
+/** «وفاة سينتيلا على الفور» when the source only says the crash killed her (INCIDENTS #1870): «على الفور» after a death goes unless the source says so. */
+export function diedInstantlyNotInSource(text: string, source: string): string {
+  if (/\b(?:instant(?:ly|aneously)?|immediate(?:ly)?|on the spot|at the scene|on impact|on site|outright)\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])((?:[وف]?(?:توفي|توفيت|لقي|لقيت|قتل|قتلت)|[وفبل]?(?:وفاة|مصرع|مقتل))(?![ء-ي])[^.؛:!؟\n]{0,80}?)،? (?:على الفور|في الحال)(?![ء-ي])/g, "$1");
+}
+
 /** «نزال الموت» for a "Texas Death Match" (INCIDENTS #1865): the match has a name, so it is written like every other story writes it — only when
  *  the source names that match and no other kind of deathmatch. */
 export function texasDeathNamed(text: string, source: string): string {
