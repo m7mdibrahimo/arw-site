@@ -1,4 +1,24 @@
 {
+ "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T03:33:40.760Z"
+ },
+ "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T03:33:40.525Z"
+ },
+ "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T03:33:40.396Z"
+ },
+ "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T03:33:40.307Z"
+ },
  "https://www.fightful.com/wrestling/roh-tv-results-12-24-roh-six-man-title-bout-headlines": {
   "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الرابعة: نزال فردي",
   "retry": true,
@@ -6,26 +26,6 @@
   "tries": 3,
   "lastTry": "2026-12-25T03:26:01.333Z",
   "checks": "6e918ddd99"
- },
- "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T03:24:56.825Z"
- },
- "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T03:24:56.473Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T03:24:56.283Z"
- },
- "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T03:24:56.150Z"
  },
  "https://www.fightful.com/wrestling/tyler-breeze-makes-roh-debut": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
