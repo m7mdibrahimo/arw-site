@@ -1066,6 +1066,14 @@ export function revealerInTitle(title: string, body: string, names: Record<strin
   return !who || t.includes(who) ? t : `${who} ${open[1] ? "تكشف" : "يكشف"} ${m[1]}`;
 }
 
+/** «نزال الموت» for a "Texas Death Match" (INCIDENTS #1865): the match has a name, so it is written like every other story writes it — only when
+ *  the source names that match and no other kind of deathmatch. */
+export function texasDeathNamed(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\bTexas Death\s?match\b/i.test(src) || /\b(?:barbed[- ]wire|light[- ]tubes?|exploding|no[- ]ropes?|gladiator|glass|cage of death|roman)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وف]?[بلك]?)(نزال) (?:الموت|موت)(?: في تكساس)?(?![ء-ي])/g, "$1$2 Texas Death");
+}
+
 /** «في أحد عروض WWE Live» in the title of a story about Wrestlepalooza (INCIDENTS #1862): the source's headline said only "WWE Live Event" and its
  *  text names the big show. The title takes that name — only when the source names one big show as the place, the story names it too, and the
  *  source's text never speaks of a live event or a house show itself. */
