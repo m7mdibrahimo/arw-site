@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/nick-wayne-reveals-whether-he-punished-dropping-f-bomb-aew-tv": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-25T20:51:56.565Z",
+  "tries": 1,
+  "lastTry": "2026-12-25T20:51:56.565Z",
+  "checks": "6571fe8baf"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2401,10 +2409,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-19T13:40:34.347Z"
- },
- "https://www.ringsidenews.com/aaa-guerra-de-titanes-2026-preview-confirmed-matches-start-time-how-watch": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T13:16:36.092Z"
  }
 }
