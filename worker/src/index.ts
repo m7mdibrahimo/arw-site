@@ -2622,7 +2622,7 @@ export async function runWatcherPoll(env: Env): Promise<void> {
     let liveShows: LiveShowRef[] = [];
     try { const ls = await loadLiveState(env.ANALYTICS as any); liveShows = Object.values(applyLiveManual(ls.shows || {}, ls.manual)); } catch {}
     const due = Object.entries(state.held || {}).filter(([k, h]) => h && !h.releasedAt && !h.dismissedAt
-      && nowMs - h.at < 36 * 3600_000 && ((nowMs >= holdUntil(h) && !waitsForShow(h, items, nowMs, liveShows)) || !stillSpoiler(h, byKey.get(k), recent6)));
+      && nowMs - h.at < 36 * 3600_000 && (holdOver(h, items, nowMs, liveShows) || !stillSpoiler(h, byKey.get(k), recent6)));
     if (due.length) {
       state.released = state.released || {};
       for (const [k, h] of due) {
@@ -2630,7 +2630,9 @@ export async function runWatcherPoll(env: Env): Promise<void> {
         for (const p of ["telegram", "facebook", "instagram", "x"] as const) delete state[p][k];
         for (const d of Object.keys(state.deferrals || {})) if (d.endsWith(`:${k}`)) delete state.deferrals![d];
         h.releasedAt = nowMs;
-        h.by = nowMs >= holdUntil(h) ? (h.reason === "return" ? "تلقائي بعد ١٨ ساعة" : showWords(h, items, nowMs, liveShows).length ? "تلقائي بعد نزول العرض مترجم بأربع ساعات" : "تلقائي بعد ٦ ساعات من نهاية العرض") : "تلقائي: مفيهوش حرق";
+        const up = showUpAt(h, items, nowMs, liveShows);
+        h.by = (up && nowMs - up >= SHOW_UP_WAIT_MS) || (h.reason !== "return" && nowMs >= holdUntil(h) && showWords(h, items, nowMs, liveShows).length) ? "تلقائي بعد نزول العرض مترجم بـ٣ ساعات"
+          : nowMs >= holdUntil(h) ? (h.reason === "return" ? "تلقائي بعد ١٨ ساعة" : "تلقائي بعد ٦ ساعات من نهاية العرض") : "تلقائي: مفيهوش حرق";
       }
       const w = await githubWriteState(env, state, currentSha, `social shield: release ${due.length} held stor${due.length === 1 ? "y" : "ies"} after 18 hours`).catch(() => ({ ok: false }));
       if (!w.ok) return; // someone else wrote first: next minute reads the fresh state
@@ -3127,19 +3129,51 @@ export function showWords(h: { at?: number; title?: string; lead?: string; note?
  *  دي نزلت دي هتحرق اكيد لان انا لسه منزلتش العرض مترجمة … مش عايز المشكلة دي تتكرر تاني»). True while the story names
  *  a show of the last two days and no show page of it was published since. A return keeps its own 18 hours. A hold
  *  that names no show goes by the six hours as before; one whose show never comes is never posted (36 h, stale). */
-const SHOW_UP_WAIT_MS = 4 * 3600_000;
+const SHOW_UP_WAIT_MS = 3 * 3600_000;
 export function waitsForShow(h: { at: number; reason?: string; title?: string; lead?: string; note?: string; endAt?: number }, items: any[], now = Date.now(), live: LiveShowRef[] = []): boolean {
   if (h.reason === "return") return false;
   const words = showWords(h, items, now, live);
   if (!words.length) return false;
   const from = (Number(h.endAt) || h.at) - 12 * 3600_000;
-  // …and four hours more once it is up, so people watch it first (owner 2026-12-12: «انا عايز الاخبار دي تتنشر بعد ما
-  // انزل العرض ب 4 ساعات علي الاقل»)
+  // …and three hours more once it is up, so people watch it first (owner 2026-12-25: «تتنشر بعد ما اضيف العرض ب 3 ساعات
+  // بالكتير»; four before, 2026-12-12)
   return !(items || []).some((it: any) => {
     if (it?.kind !== "show") return false;
     const pub = Math.max(Date.parse(it?.date || "") || 0, Date.parse(it?.published_at || "") || 0);
     return pub >= from && now - pub >= SHOW_UP_WAIT_MS && namesRecentEvent(`${it?.title || ""} ${it?.headline || ""}`, words);
   });
+}
+/** When every show the story names was up on the site, translated: its page's time (the last of them); 0 while one isn't,
+ *  or when it names none. Only a page put up since that very show began counts, never last week's. */
+export function showUpAt(h: { at?: number; title?: string; lead?: string; note?: string }, items: any[], now = Date.now(), live: LiveShowRef[] = []): number {
+  const text = `${h.title || ""} ${h.lead || ""} ${h.note || ""}`, at = Number(h.at) || now;
+  const shows: { words: string[]; since: number }[] = [];
+  for (const it of items || []) {
+    if (!/^نتائج/.test(String(it?.title || ""))) continue;
+    const words = recentEventWords([it], now, 48).filter((w) => !SHOW_GENERIC.has(w));
+    if (words.length && namesRecentEvent(text, words)) shows.push({ words, since: Math.max(Date.parse(it?.date || "") || 0, Date.parse(it?.published_at || "") || 0) - 6 * 3600_000 });
+  }
+  for (const s of live || []) {
+    if (!(s.start <= at + 3_600_000 && now - s.end < 48 * 3_600_000)) continue;
+    const words = (String(s.name || "").toLowerCase().match(/[a-z][a-z'-]{2,}/g) || []).filter((w) => !SHOW_GENERIC.has(w));
+    const arName = String(s.ar || "").replace(/^عرض\s+/, "").replace(/\s+\d{4}$/, "").trim();
+    if (words.length && (namesRecentEvent(text, words) || (arName.length >= 3 && text.includes(arName)))) shows.push({ words, since: s.start });
+  }
+  let up = 0;
+  for (const s of shows) {
+    const pages = (items || []).filter((it: any) => it?.kind === "show" && namesRecentEvent(`${it?.title || ""} ${it?.headline || ""}`, s.words))
+      .map((it: any) => Math.max(Date.parse(it?.date || "") || 0, Date.parse(it?.published_at || "") || 0)).filter((t: number) => t >= s.since && t <= now);
+    if (!pages.length) return 0;
+    up = Math.max(up, Math.min(...pages));
+  }
+  return up;
+}
+/** Is a held story free to go out? Three hours after its show was put up, whatever it was held for and however early
+ *  that is (owner 2026-12-25: «بالكتير»); otherwise once its own time has passed and no show is still to come. */
+export function holdOver(h: { at: number; reason?: string; title?: string; lead?: string; note?: string; endAt?: number }, items: any[], now = Date.now(), live: LiveShowRef[] = []): boolean {
+  const up = showUpAt(h, items, now, live);
+  if (up && now - up >= SHOW_UP_WAIT_MS) return true;
+  return now >= holdUntil(h) && !waitsForShow(h, items, now, live);
 }
 /** When the show a story talks about ended: the newest update of a results report («نتائج عرض …») from the last
  *  12 hours whose show the text names; 0 when it names none. */
@@ -3168,7 +3202,10 @@ async function studioHeld(env: Env) {
     .filter(([, h]) => h && now - (h.releasedAt || h.dismissedAt || h.at) < HELD_WINDOW_MS)
     .map(([key, h]) => {
       const after = (p: string) => (h.releasedAt && Number(state[p]?.[key]) > h.releasedAt ? Number(state[p][key]) : 0);
-      return { ...h, key, until: holdUntil(h), ...(!h.releasedAt && !h.dismissedAt && Array.isArray(recent) && waitsForShow(h, recent, now, liveShows) ? { waitShow: 1 } : {}), sent: h.releasedAt ? { telegram: after("telegram"), facebook: after("facebook"), instagram: after("instagram") } : null };
+      const open = !h.releasedAt && !h.dismissedAt && Array.isArray(recent), up = open ? showUpAt(h, recent, now, liveShows) : 0;
+      // up already: three hours from then (a return: its 18 hours if they end first); not up yet: the panel says it waits for it
+      const until = !up ? holdUntil(h) : h.reason === "return" ? Math.min(holdUntil(h), up + SHOW_UP_WAIT_MS) : up + SHOW_UP_WAIT_MS;
+      return { ...h, key, until, ...(open && !up && showWords(h, recent, now, liveShows).length ? { waitShow: 1 } : {}), sent: h.releasedAt ? { telegram: after("telegram"), facebook: after("facebook"), instagram: after("instagram") } : null };
     })
     .sort((a, b) => (b.at || 0) - (a.at || 0));
   return { success: true, items };
