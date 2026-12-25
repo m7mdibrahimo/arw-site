@@ -1,4 +1,9 @@
 {
+ "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T14:51:38.652Z"
+ },
  "https://www.ringsidenews.com/wwes-backstage-reaction-la-hiedra-stephanie-vaquer-controversy": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
@@ -6,11 +11,6 @@
   "tries": 1,
   "lastTry": "2026-12-25T14:50:13.131Z",
   "checks": "0a1d09ef22"
- },
- "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T14:42:37.763Z"
  },
  "https://www.ringsidenews.com/real-reason-behind-jeff-hardys-tna-world-title-win": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
