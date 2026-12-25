@@ -1,4 +1,29 @@
 {
+ "https://www.fightful.com/wrestling/tyler-breeze-makes-roh-debut": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T02:44:44.992Z"
+ },
+ "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T02:44:15.414Z"
+ },
+ "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T02:44:15.080Z"
+ },
+ "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T02:44:14.900Z"
+ },
+ "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T02:44:14.776Z"
+ },
  "https://www.fightful.com/wrestling/roh-tv-results-12-24-roh-six-man-title-bout-headlines": {
   "reason": "المراجعة رفضته: أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي، المواجهة الثانية: نزال فرق، المواجهة الثالثة: نزال فردي، المواجهة الرابعة: نزال فردي، المواجهة الخامسة: نزال فردي، المواجهة السادسة: نزال فردي — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
@@ -6,26 +31,6 @@
   "tries": 1,
   "lastTry": "2026-12-25T02:40:37.530Z",
   "checks": "6e918ddd99"
- },
- "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T02:38:28.904Z"
- },
- "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T02:38:28.670Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T02:38:28.540Z"
- },
- "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T02:38:28.452Z"
  },
  "https://www.fightful.com/boxing/jake-paul-knocked-out-by-cedric-doumbe": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2422,10 +2427,5 @@
   "tries": 1,
   "lastTry": "2026-12-19T01:55:56.699Z",
   "checks": "8c3b2581bc"
- },
- "https://www.fightful.com/wrestling/shaquille-oneal-comments-on-potential-aew-revolution-appearance": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T02:07:29.812Z"
  }
 }

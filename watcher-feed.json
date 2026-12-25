@@ -1,5 +1,15 @@
 [
   {
+    "id": 345548,
+    "link": "https://www.fightful.com/wrestling/tyler-breeze-makes-roh-debut/",
+    "date": "2026-12-24T21:39:16",
+    "date_gmt": "2026-12-25T02:39:16",
+    "title": {
+      "rendered": "Tyler Breeze Makes ROH Debut"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24213850/Screenshot-2026-12-24-at-9.33.41-PM.png"
+  },
+  {
     "id": 345545,
     "link": "https://www.fightful.com/wrestling/roh-tv-results-12-24-roh-six-man-title-bout-headlines/",
     "date": "2026-12-24T21:33:23",
@@ -288,15 +298,5 @@
       "rendered": "AEW Dynamite Holiday Bash Results (12/23/2026): MJF Appears, More Set"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21212431/HaG-0-1W0AEyvN-.jpeg"
-  },
-  {
-    "id": 345436,
-    "link": "https://www.fightful.com/wrestling/paul-walter-hauser-pays-tribute-to-clint-eastwood/",
-    "date": "2026-12-23T18:36:27",
-    "date_gmt": "2026-12-23T23:36:27",
-    "title": {
-      "rendered": "Paul Walter Hauser Pays Tribute To Clint Eastwood"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23183606/paul-walter-hauser-reacts-to-clint-eastwoods-death-with-stories-from-richard-jewell-30.jpg"
   }
 ]
