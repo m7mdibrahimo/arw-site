@@ -1,4 +1,27 @@
 {
+ "https://www.fightful.com/wrestling/wrestling-open-ri-results-12-21": {
+  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال تسليط الضوء، المواجهة الثانية: نزال فرق، المواجهة الرابعة: نزال فرق، المواجهة الخامسة: نزال فردي، الحدث الرئيسي (Main Event): نزال فرق — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-25T20:55:24.382Z",
+  "tries": 3,
+  "lastTry": "2026-12-25T20:55:24.382Z",
+  "checks": "6571fe8baf"
+ },
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T20:54:22.302Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T20:54:22.202Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T20:54:22.142Z"
+ },
  "https://www.ringsidenews.com/nick-wayne-reveals-whether-he-punished-dropping-f-bomb-aew-tv": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
@@ -7,33 +30,10 @@
   "lastTry": "2026-12-25T20:54:15.396Z",
   "checks": "6571fe8baf"
  },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T20:47:52.747Z"
- },
- "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T20:47:52.648Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T20:47:52.589Z"
- },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-25T20:41:12.671Z"
- },
- "https://www.fightful.com/wrestling/wrestling-open-ri-results-12-21": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال تسليط الضوء، المواجهة الثانية: نزال فرق، المواجهة الرابعة: نزال فرق، المواجهة الخامسة: نزال فردي، المواجهة السادسة: نزال فرق — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-25T20:32:18.787Z",
-  "tries": 2,
-  "lastTry": "2026-12-25T20:32:18.787Z",
-  "checks": "6571fe8baf"
  },
  "https://www.ringsidenews.com/jordynne-grace-shows-off-insane-family-christmas-celebration-amid-wwe-absence": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
