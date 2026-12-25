@@ -14587,6 +14587,7 @@
  {"wrong":"ليثال تيست","right":"ليثال تويست","note":"The Lethal Twist = ذا ليثال تويست (نتائج ROH TV، INCIDENTS #1866)"},
  {"wrong":"(?:إ|ا)م (?:إ|ا)كس MTV","right":"إم إكس إم تي في","regex":true,"note":"MxM TV فريق (ميسون مادن ومنصور وجوني تي في)، مش قناة MTV (INCIDENTS #1866)"},
  {"wrong":"(?<p>[ولبف]?)(?:ماثيو تافي?ن|مات تافين)","right":"$<p>مات تافن","regex":true,"note":"Matthew/Matt Taven اسم واحد (INCIDENTS #1866)"},
- {"wrong":"(?<p>[ولبف]?)مايكل بينيت","right":"$<p>مايك بينيت","regex":true,"note":"Michael/Mike Bennett اسم واحد (INCIDENTS #1866)"}
+ {"wrong":"(?<p>[ولبف]?)مايكل بينيت","right":"$<p>مايك بينيت","regex":true,"note":"Michael/Mike Bennett اسم واحد (INCIDENTS #1866)"},
+ {"wrong":"(?<p>[ولبف]?)عضلة (?:ثلاثية|ثلاثي) الرؤوس","right":"$<p>العضلة ثلاثية الرؤوس","regex":true,"note":"triceps = العضلة ثلاثية الرؤوس بالتعريف (خبر لوغان بول، INCIDENTS #1867)"}
  ]
 }

@@ -1066,6 +1066,12 @@ export function revealerInTitle(title: string, body: string, names: Record<strin
   return !who || t.includes(who) ? t : `${who} ${open[1] ? "تكشف" : "يكشف"} ${m[1]}`;
 }
 
+/** «سيعود إلى الحلبة قريبا» for "I'll be back when I'm back" (Logan Paul, INCIDENTS #1867): the word «قريبا» goes when the source gives no time at all. */
+export function returnSoonNotInSource(text: string, source: string): string {
+  if (/\b(?:soon|sooner|shortly|near(?:ly|ing)?|close|closer|imminent|before long|any (?:day|time|week)|(?:next|coming|few|couple(?: of)?) (?:days?|weeks?|months?)|around the corner|not (?:too )?far|very quickly|days|weeks)\b/i.test(source)) return text;
+  return text.replace(/(?<![ء-ي])((?:و|ف)?(?:سيعود|ستعود|سأعود|سنعود)(?![ء-ي])[^.،؛:!؟\n]{0,45}?) قريبا(?: جدا)?(?![ء-ي])/g, "$1");
+}
+
 /** «نزال الموت» for a "Texas Death Match" (INCIDENTS #1865): the match has a name, so it is written like every other story writes it — only when
  *  the source names that match and no other kind of deathmatch. */
 export function texasDeathNamed(text: string, source: string): string {
