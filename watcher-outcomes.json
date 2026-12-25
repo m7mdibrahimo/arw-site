@@ -1,23 +1,28 @@
 {
+ "https://www.fightful.com/wrestling/stardom-president-hoping-kairi-will-continue-appearing-for-the-promotion": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T07:33:08.383Z"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T07:21:20.618Z"
+  "at": "2026-12-25T07:31:52.455Z"
  },
  "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T07:21:20.316Z"
+  "at": "2026-12-25T07:31:52.105Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T07:21:20.146Z"
+  "at": "2026-12-25T07:31:51.914Z"
  },
  "https://www.fightful.com/wrestling/kairi-returns-to-stardom-set-to-take-part-in-natsupois-retirement-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T07:21:20.032Z"
+  "at": "2026-12-25T07:31:51.782Z"
  },
  "https://www.fightful.com/wrestling/merry-christmas-from-fightful-2": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2419,10 +2424,5 @@
   "tries": 3,
   "lastTry": "2026-12-19T02:56:05.165Z",
   "checks": "e4fa8e2b9e"
- },
- "https://www.fightful.com/wrestling/report-ej-nduka-backstage-at-tna-impact-tapings": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T02:14:50.881Z"
  }
 }
