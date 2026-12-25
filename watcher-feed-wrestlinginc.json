@@ -1,5 +1,15 @@
 [
   {
+    "id": 3443356247,
+    "link": "https://www.wrestlinginc.com/2356401/wwe-smackdown-results-december-25-2026-liveblog/",
+    "date": "Fri, 25 Dec 2026 22:00:00 +0000",
+    "date_gmt": "2026-12-25T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE SmackDown Results 12/25/2026 W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-results-12252026-w-live-updates/l-intro-1798141601.jpg"
+  },
+  {
     "id": 988604956,
     "link": "https://www.wrestlinginc.com/2352587/aew-mvp-details-issues-court-bauer-mlw/",
     "date": "Fri, 25 Dec 2026 13:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW Announces Grand Slam London For February 2027"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-announces-grand-slam-london-for-february-2027/l-intro-1798081699.jpg"
-  },
-  {
-    "id": 2871352573,
-    "link": "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title/",
-    "date": "Thu, 24 Dec 2026 02:49:31 +0000",
-    "date_gmt": "2026-12-24T02:49:31.000Z",
-    "title": {
-      "rendered": "Darby Allin Earns Narrow Win Over Ricochet To Retain TNT Title On AEW Dynamite"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/darby-allin-earns-narrow-win-over-ricochet-to-retain-tnt-title-on-aew-dynamite/l-intro-1798080498.jpg"
   }
 ]
