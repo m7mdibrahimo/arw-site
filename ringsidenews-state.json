@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802277791,
     802277797,
     802277772,
     802277824,
@@ -999,22 +998,10 @@
     802287822,
     802287827,
     802287832,
-    802287842
+    802287842,
+    802287837
   ],
-  "lastChecked": "2026-12-25T15:22:27.240Z",
+  "lastChecked": "2026-12-25T15:44:26.630Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "WWE’s Backstage Reaction to La Hiedra and Stephanie Vaquer Controversy",
-      "link": "https://www.ringsidenews.com/wwes-backstage-reaction-la-hiedra-stephanie-vaquer-controversy/",
-      "guid": "https://www.ringsidenews.com/?p=2287837",
-      "pubDate": "Fri, 25 Dec 2026 14:44:33 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwes-backstage-reaction-to-la-hiedra-and-stephanie-vaquer-controversy-45.jpg?x57378",
-      "categories": [
-        "WWE News",
-        "La Hiedra",
-        "Stephanie Vaquer"
-      ]
-    }
-  ]
+  "waiting": []
 }
