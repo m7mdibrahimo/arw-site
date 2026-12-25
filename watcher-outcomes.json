@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2352587/aew-mvp-details-issues-court-bauer-mlw": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T13:46:00.664Z"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2416,10 +2421,5 @@
   "tries": 2,
   "lastTry": "2026-12-19T03:36:14.611Z",
   "checks": "e4fa8e2b9e"
- },
- "https://www.ringsidenews.com/matt-riddle-knocks-out-former-wwe-star-edris-enofe-misfits-boxing-debut": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T03:12:19.491Z"
  }
 }
