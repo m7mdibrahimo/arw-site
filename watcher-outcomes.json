@@ -1,4 +1,19 @@
 {
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T21:40:37.190Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T21:40:37.081Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T21:40:37.015Z"
+ },
  "https://www.ringsidenews.com/best-pacs-wife-says-its-still-hard-accept-his-death-emotional-christmas-tribute": {
   "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
   "retry": true,
@@ -11,21 +26,6 @@
   "tries": 2,
   "lastTry": "2026-12-25T20:54:15.396Z",
   "checks": "6571fe8baf"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T21:31:22.947Z"
- },
- "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T21:31:22.844Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T21:31:22.781Z"
  },
  "https://www.fightful.com/wrestling/wrestling-open-ri-results-12-21": {
   "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال تسليط الضوء، المواجهة الثانية: نزال فرق، المواجهة الرابعة: نزال فرق، المواجهة الخامسة: نزال فردي، الحدث الرئيسي (Main Event): نزال فرق — اكتب الفائز زي المصدر وبالماضي",
