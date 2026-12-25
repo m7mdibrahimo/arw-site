@@ -2965,6 +2965,49 @@ export function resultsUpdateLostNarrative(oldBody: string, newBody: string): bo
   const after = resultsOpening(newBody).length;
   return before >= 300 && after < before * 0.5;
 }
+/** The winner a match's own sentence names: «فاز X على Y»، «هزم X خصمه Y»، «حقق X الفوز على Y»; no match when it is not plain. */
+const SIDE_NAME = "((?:\\([^)\\n]*\\)|[^\\n.،:()«»]){2,110}?)";
+const WINNER_SENTENCES = [
+  new RegExp(`(?<![ء-ي])و?(فاز|فازت|انتصر|انتصرت|تغلب|تغلبت)\\s+${SIDE_NAME}\\s*(?:،[^،.\\n]*،)?\\s+على\\s`),
+  new RegExp(`(?<![ء-ي])و?(هزم|هزمت)\\s+${SIDE_NAME}\\s+(?:خصمه|خصمها|خصومه|خصومهم|منافسه|منافستها|منافسيهم|كلا\\s+من)\\s`),
+  /(?<![ء-ي])و?(هزم)\s+(فريق\s[^\n.،:()«»]{2,60}\([^)\n]*\))\s+فريق\s/,
+  new RegExp(`(?<![ء-ي])و?(حقق|حققت|تمكن|تمكنت)\\s+${SIDE_NAME}\\s+(?:الفوز\\s+على|من\\s+(?:الفوز\\s+على|هزيمة))\\s`),
+];
+let WOMEN_NAMES: string[] | null = null;
+function womenNames(): string[] {
+  if (!WOMEN_NAMES) {
+    try { WOMEN_NAMES = JSON.parse(fs.readFileSync(path.join(process.cwd(), "editorial", "women-wrestlers.json"), "utf-8")).names || []; } catch { WOMEN_NAMES = []; }
+  }
+  return WOMEN_NAMES!;
+}
+/**
+ * A results report whose matches say who won in their sentence but carry no «🏆 الفائز» line: Wrestling Open RI of 21 December
+ * was refused try after try, though the source is six plain «X def. Y» lines (INCIDENTS #1874). The line is written from
+ * the match's own sentence, only when a source result line has that wrestler on its WINNING side; anything less sure stays refused.
+ */
+export function restoreWinnerLines(sourceLines: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP, women: string[] = womenNames()): string {
+  const wins = String(sourceLines || "").replace(/[‘’ʼ]/g, "'").split(/\n+/)
+    .map((l) => l.split(/\bdef\.\s|\bdefeat(?:s|ed)\s/i)).filter((p) => p.length === 2 && p[0].length <= 200);
+  if (!wins.length) return body;
+  const people = Object.entries(names || {}).filter(([en, ar]) => en && ar && /[ء-ي]/.test(ar) && ar.trim().includes(" "));
+  return String(body || "").split(/^(?=\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*\*\*[ \t]*$)/m).map((part) => {
+    const head = part.match(/^\*\*((?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*)\*\*[ \t]*\n/);
+    if (!head || /🏆|🤝|النتيجة\s*:|الفائز/.test(part)) return part;
+    const first = part.slice(head[0].length).match(/^\s*([^\n]+)/); // the match's sentence; what follows may tell of another match
+    const m = first && WINNER_SENTENCES.map((re) => first[1].match(re)).find(Boolean);
+    if (!first || !m) return part;
+    const who = m[2].trim();
+    const ens = people.filter(([, ar]) => who.includes(ar.trim())).map(([en]) => en);
+    const line = ens.length ? wins.filter(([w]) => inLines([w], ens)) : [];
+    if (line.length !== 1 || inLines([line[0][1]], ens)) return part;
+    const many = /^فريق\s/.test(who) || /&|,|\band\b/.test(line[0][0]);
+    const she = /ت$/.test(m[1]) || /سيدات/.test(head[1]) || women.some((w) => who.includes(w));
+    const label = many ? (she ? "الفائزات" : "الفائزون") : she ? "الفائزة" : "الفائز";
+    const end = head[0].length + first[0].length;
+    return `${part.slice(0, end)}\n\n🏆 **${label}:** ${who}${part.slice(end)}`;
+  }).join("");
+}
+
 export function droppedMatchResults(sourceText: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP): string[] {
   const src = sourceWinnerLines(sourceText);
   if (!src.length) return [];
@@ -5484,6 +5527,8 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   draft = { ...draft, body: dropRepeatedEnglishQuote(draft.body, `${rawTitle}\n${plainText}`) };
   // «🏆 الفائز» put by the copy editor inside a news paragraph (INCIDENTS #1814)
   draft = { ...draft, body: dropInlineWinner(draft.body) };
+  // no «🏆 الفائز» line although the match's sentence and the source both say who won (INCIDENTS #1874)
+  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: restoreWinnerLines(sourceLines, draft.body) };
   // again after the copy editor: it wrote «🏆 الفائز: لم يحدد (بسبب الإصابة)» once the first pass was over (INCIDENTS #1734)
   draft = { ...draft, body: noWinnerLines(draft.body) };
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })
@@ -5721,6 +5766,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
   const dropped = isShowResultsArticle(rawTitle, plainText) ? droppedMatchResults(plainText, draft.body) : [];
   if (dropped.length) {
+    console.log(`[Watcher] 🔎 Report without its winners, as written:\n${draft.body.slice(0, 3000)}`); // so the cause can be read in the run's log (#1874)
     blocking.push({ code: "match_result_dropped", severity: "error", field: "body", message: `المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: ${dropped.join("، ")} — اكتب الفائز زي المصدر وبالماضي`, excerpt: dropped.join(" | ") });
     lastPostRetryable = true;
   }

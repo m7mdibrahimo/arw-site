@@ -1,6 +1,8 @@
 {
  "_note": "Women wrestlers (Arabic, as in scripts/wrestler-names.json). news-qa masc_verb_woman blocks a masculine intransitive verb right before one of these names (INCIDENTS #1345). Add new women here.",
  "names": [
+  "شانون ليفانجي",
+  "كايلي أليكسا",
   "هارلي هدسون",
   "تاشا ستيلز",
   "ماشا سلاموفيتش",
