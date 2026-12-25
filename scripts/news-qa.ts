@@ -1072,6 +1072,13 @@ export function returnSoonNotInSource(text: string, source: string): string {
   return text.replace(/(?<![ء-ي])((?:و|ف)?(?:سيعود|ستعود|سأعود|سنعود)(?![ء-ي])[^.،؛:!؟\n]{0,45}?) قريبا(?: جدا)?(?![ء-ي])/g, "$1");
 }
 
+/** «رسالة صوتية» for a recording (Toni Storm's tape, INCIDENTS #1872): a voicemail only when the source has one. The plural keeps the feminine agreement of the words after it. */
+export function voicemailNotInSource(text: string, source: string): string {
+  const src = String(source || "");
+  if (/\bvoice[- ]?(?:mails?|messages?|notes?|memos?)\b|\baudio messages?\b|\bleft (?:\w+ ){0,3}messages?\b/i.test(src) || !/\b(?:recordings?|tapes?)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفبل]?)رسالة صوتية(?![ء-ي])/g, "$1تسجيلات صوتية");
+}
+
 /** «وفاة سينتيلا على الفور» when the source only says the crash killed her (INCIDENTS #1870): «على الفور» after a death goes unless the source says so. */
 export function diedInstantlyNotInSource(text: string, source: string): string {
   if (/\b(?:instant(?:ly|aneously)?|immediate(?:ly)?|on the spot|at the scene|on impact|on site|outright)\b/i.test(String(source || ""))) return text;
