@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-25T19:01:06.463Z"
+ },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T18:52:47.735Z"
+  "at": "2026-12-25T19:01:06.387Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-25T18:52:47.213Z"
+  "at": "2026-12-25T19:01:05.962Z"
  },
  "https://www.ringsidenews.com/tyra-mae-steele-trashes-pro-wrestling-smut-rewarding-industry-eight-months-wwe-release": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2401,10 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T12:52:02.885Z"
- },
- "https://www.ringsidenews.com/spoiler-new-champion-crowned-during-tna-tv-tapings-el-paso": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T12:49:22.586Z"
  }
 }
