@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/tyra-mae-steele-trashes-pro-wrestling-smut-rewarding-industry-eight-months-wwe-release": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T18:21:22.265Z"
+ },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2401,13 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T12:49:22.586Z"
- },
- "https://www.wrestlinginc.com/2350187/tna-elayna-black-righteous-update-status": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T12:31:17.999Z",
-  "tries": 17,
-  "lastTry": "2026-12-19T10:32:37.372Z",
-  "checks": "5bbf98c2a0"
  }
 }
