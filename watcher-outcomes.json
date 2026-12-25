@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/former-tna-star-reveals-mutual-interest-return-13-years": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-25T16:17:36.526Z"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-challenges-every-woman-regardless-of-where-they-wrestle-to-become-the-best-before-aew-revolution": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2406,14 +2411,6 @@
   "at": "2026-12-19T07:37:30.688Z",
   "tries": 19,
   "lastTry": "2026-12-19T04:58:11.171Z",
-  "checks": "b6e88ab8db"
- },
- "https://www.fightful.com/wrestling/cmll-viernes-espectacular-results-12-18-2026-andrade-el-idolo-vs-mistico-vs-volador-jr-gran-alternativa-more": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الثالثة: نزال من 3 جولات، المواجهة الرابعة: الجولة الأولى من بطولة Gran Alternativa، الحدث الرئيسي (Main Event): نزال ثلاثي — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-19T06:27:56.461Z",
-  "tries": 2,
-  "lastTry": "2026-12-19T06:27:56.461Z",
   "checks": "b6e88ab8db"
  }
 }
