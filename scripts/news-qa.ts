@@ -4317,6 +4317,13 @@ export function capitalMoveNames(text: string): string {
     (_m, pre: string, name: string) => pre + name.replace(/(^|[\s-])([a-z])/g, (_x, b: string, c: string) => b + c.toUpperCase()));
 }
 
+/** «تلقى موجة كبيرة من التعليقات من الجماهير» when the source says the fans turned on him (Ricky Saints story): the headline spoke of
+ *  criticism and the body never did. When the source reports criticism, a wave of «comments» is a wave of criticism (INCIDENTS #1882). */
+export function criticismNotComments(body: string, source: string): string {
+  if (!/\b(?:backlash (?:over|from|for|after|online)|(?:caught|catching|drew|drawing|receiv\w+|taking|took) (?:\w+ ){0,3}(?:heat|backlash|criticism|flak)|(?:fans|people) (?:\w+ ){0,3}(?:criticiz|criticis|slam|blast)\w+)\b/i.test(String(source || ""))) return body;
+  return String(body || "").replace(/((?:موجة|سيل)(?:ا)?(?: (?:كبيرة?|واسعة?|هائلة?|ضخمة?))? من )(?:التعليقات|ردود الفعل|الردود)(?= (?:من )?(?:قبل )?(?:الجماهير|الجمهور|المشجعين|المتابعين))/g, "$1الانتقادات");
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
   text = text.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF\u00AD]/g, "");
