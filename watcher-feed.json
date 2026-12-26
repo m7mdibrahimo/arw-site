@@ -1,5 +1,25 @@
 [
   {
+    "id": 345637,
+    "link": "https://www.fightful.com/wrestling/the-righteous-reflect-on-their-tna-run-call-joining-the-promotion-the-right-move/",
+    "date": "2026-12-26T14:07:18",
+    "date_gmt": "2026-12-26T19:07:18",
+    "title": {
+      "rendered": "The Righteous Reflect On Their TNA Run, Call Joining The Promotion &#8216;The Right Move&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/05223400/Screenshot-589.png"
+  },
+  {
+    "id": 345634,
+    "link": "https://www.fightful.com/wrestling/the-righteous-say-working-with-the-hardys-still-doesnt-even-seem-real/",
+    "date": "2026-12-26T13:58:11",
+    "date_gmt": "2026-12-26T18:58:11",
+    "title": {
+      "rendered": "The Righteous Say Working With The Hardys &#8216;Still Doesn’t Even Seem Real&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/19150712/intro-1780630414.jpg"
+  },
+  {
     "id": 345631,
     "link": "https://www.fightful.com/wrestling/matt-hardy-comments-on-potentially-working-in-tna-creative-i-know-they-are-interested-in-me-doing-that-sometime-soon-down-the-road/",
     "date": "2026-12-26T13:36:52",
@@ -278,25 +298,5 @@
       "rendered": "Tyler Breeze Makes ROH Debut"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24213850/Screenshot-2026-12-24-at-9.33.41-PM.png"
-  },
-  {
-    "id": 345545,
-    "link": "https://www.fightful.com/wrestling/roh-tv-results-12-24-roh-six-man-title-bout-headlines/",
-    "date": "2026-12-24T21:33:23",
-    "date_gmt": "2026-12-25T02:33:23",
-    "title": {
-      "rendered": "ROH TV Results (12/24): ROH Six-Man Title Bout Headlines"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24213258/HaP4kFhXEAAxgw6-2.jpeg"
-  },
-  {
-    "id": 345540,
-    "link": "https://www.fightful.com/boxing/jake-paul-knocked-out-by-cedric-doumbe/",
-    "date": "2026-12-24T18:03:22",
-    "date_gmt": "2026-12-24T23:03:22",
-    "title": {
-      "rendered": "Jake Paul Knocked Out By Cédric Doumbé"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24180306/HaVsBcUXoAA-G9W.jpeg"
   }
 ]

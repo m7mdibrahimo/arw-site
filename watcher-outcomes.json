@@ -1,4 +1,22 @@
 {
+ "https://www.fightful.com/wrestling/the-righteous-reflect-on-their-tna-run-call-joining-the-promotion-the-right-move": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T19:09:23.167Z"
+ },
+ "https://www.fightful.com/wrestling/the-righteous-say-working-with-the-hardys-still-doesnt-even-seem-real": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-26T19:08:19.985Z",
+  "tries": 1,
+  "lastTry": "2026-12-26T19:08:19.985Z",
+  "checks": "3427850733"
+ },
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T19:07:52.889Z"
+ },
  "https://www.wrestlinginc.com/2354975/wwe-jbl-booker-t-batista-backstage-fight": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يتمتعان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -14,11 +32,6 @@
   "tries": 8,
   "lastTry": "2026-12-26T19:04:10.162Z",
   "checks": "3427850733"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T18:56:22.181Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2387,15 +2400,5 @@
   "tries": 5,
   "lastTry": "2026-12-19T22:00:35.969Z",
   "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/former-wwe-executive-will-staeger-lands-major-role-x-games-league": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T22:00:33.993Z"
- },
- "https://www.fightful.com/wrestling/spoilers-tag-team-match-set-for-1-5-wwe-nxt": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T21:48:09.651Z"
  }
 }
