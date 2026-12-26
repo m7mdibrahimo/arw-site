@@ -1,4 +1,25 @@
 {
+ "https://www.ringsidenews.com/paige-reveals-two-ring-names-wwe-almost-gave-her-before-settling-paige": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-26T18:30:40.415Z",
+  "tries": 1,
+  "lastTry": "2026-12-26T18:30:40.415Z",
+  "checks": "3427850733"
+ },
+ "https://www.ringsidenews.com/paige-says-wwe-career-comes-price-requires-selling-your-soul-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T18:28:02.672Z"
+ },
+ "https://www.ringsidenews.com/randy-orton-wife-kim-share-sweet-kiss-santas-sleigh-during-christmas-celebration": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T18:26:57.874Z",
+  "tries": 1,
+  "lastTry": "2026-12-26T18:13:28.002Z",
+  "checks": "a1d4ab5c23"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -8,14 +29,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-26T18:23:54.763Z"
- },
- "https://www.ringsidenews.com/randy-orton-wife-kim-share-sweet-kiss-santas-sleigh-during-christmas-celebration": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتبادلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-26T18:13:28.002Z",
-  "tries": 1,
-  "lastTry": "2026-12-26T18:13:28.002Z",
-  "checks": "a1d4ab5c23"
  },
  "https://www.wrestlinginc.com/2354975/wwe-jbl-booker-t-batista-backstage-fight": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، كلمة عربية مقطوعة من حرفين («فت») — اكتب الكلمة كاملة",
@@ -2386,19 +2399,6 @@
   "at": "2026-12-19T20:27:06.528Z",
   "tries": 1,
   "lastTry": "2026-12-19T20:27:06.528Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/chris-jericho-claims-his-judas-entrance-started-wrestlings-fan-singalong-trend": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T19:53:47.586Z"
- },
- "https://www.ringsidenews.com/identity-medical-staff-involved-chelsea-greens-injury-angle-december-18-wwe-smackdown": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T19:44:39.008Z",
-  "tries": 2,
-  "lastTry": "2026-12-19T19:12:17.695Z",
   "checks": "4279e32787"
  }
 }
