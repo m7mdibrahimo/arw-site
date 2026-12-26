@@ -1,4 +1,24 @@
 {
+ "https://www.fightful.com/wrestling/callum-newman-if-i-see-mjf-backstage-at-the-tokyo-dome-im-going-to-kick-his-teeth-in": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T15:56:02.903Z"
+ },
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T15:54:47.893Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T15:54:47.744Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T15:54:47.655Z"
+ },
  "https://www.wrestlinginc.com/2353559/wwe-jbl-matt-jeff-hardy-believes-end-careers": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، مثنى متصل بضمير (انتصاريه/خسراه/لقبيهم) ممنوع — «فوزه مرتين»، «الذي خسروه/خسرته»، فعل مثنى («سينهيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -6,21 +26,6 @@
   "tries": 2,
   "lastTry": "2026-12-26T15:54:37.291Z",
   "checks": "9bd66ba2cd"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T15:51:11.689Z"
- },
- "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T15:51:11.561Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T15:51:11.482Z"
  },
  "https://www.fightful.com/wrestling/lucha-libre-aaa-guerra-de-titanes-preview-start-time-how-to-watch-location-12-26": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2397,14 +2402,6 @@
   "at": "2026-12-19T17:29:27.340Z",
   "tries": 6,
   "lastTry": "2026-12-19T17:29:27.340Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/alex-shelley-the-talent-pool-in-aew-is-so-goddamn-deep-that-you-will-drown-if-you-arent-keenly-aware-of-the-people-trying-to-take-your-spot": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Matt Jackson",
-  "retry": true,
-  "at": "2026-12-19T17:28:14.367Z",
-  "tries": 3,
-  "lastTry": "2026-12-19T17:28:14.367Z",
   "checks": "4279e32787"
  }
 }
