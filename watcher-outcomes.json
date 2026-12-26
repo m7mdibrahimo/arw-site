@@ -1,18 +1,26 @@
 {
+ "https://www.fightful.com/wrestling/cody-rhodes-vs-baron-corbin-mens-and-womens-us-title-bouts-more-set-for-1-1-wwe-smackdown": {
+  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
+  "retry": true,
+  "at": "2026-12-26T02:31:21.812Z",
+  "tries": 1,
+  "lastTry": "2026-12-26T02:31:21.812Z",
+  "checks": "12706fdb17"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T02:18:15.894Z"
+  "at": "2026-12-26T02:30:20.819Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T02:18:15.765Z"
+  "at": "2026-12-26T02:30:20.686Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T02:18:15.687Z"
+  "at": "2026-12-26T02:30:20.605Z"
  },
  "https://www.wrestlinginc.com/2356401/wwe-smackdown-results-december-25-2026-liveblog": {
   "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)",
@@ -2404,10 +2412,5 @@
   "tries": 2,
   "lastTry": "2026-12-19T14:28:58.653Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/lucha-libre-aaa-guerra-de-titanes-preview-start-time-how-to-watch-location-12-19": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T14:12:34.136Z"
  }
 }
