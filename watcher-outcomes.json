@@ -1,4 +1,19 @@
 {
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T16:22:47.903Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T16:22:47.774Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T16:22:47.696Z"
+ },
  "https://www.ringsidenews.com/aaa-eyeing-more-us-events-television-tapings-strong-ticket-sales": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -8,21 +23,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-26T16:19:43.168Z"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T16:18:24.259Z"
- },
- "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T16:18:24.143Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T16:18:24.073Z"
  },
  "https://www.ringsidenews.com/violent-j-calls-out-internet-wrestling-community-ignoring-jcw-despite-years-national-touring": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
