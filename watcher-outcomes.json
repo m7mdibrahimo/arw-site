@@ -1,23 +1,23 @@
 {
- "https://www.ringsidenews.com/violent-j-calls-out-internet-wrestling-community-ignoring-jcw-despite-years-national-touring": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-26T16:09:58.885Z"
- },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T16:07:35.214Z"
+  "at": "2026-12-26T16:11:15.828Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T16:07:35.111Z"
+  "at": "2026-12-26T16:11:15.681Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T16:07:35.050Z"
+  "at": "2026-12-26T16:11:15.591Z"
+ },
+ "https://www.ringsidenews.com/violent-j-calls-out-internet-wrestling-community-ignoring-jcw-despite-years-national-touring": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T16:09:58.885Z"
  },
  "https://www.fightful.com/wrestling/callum-newman-if-i-see-mjf-backstage-at-the-tokyo-dome-im-going-to-kick-his-teeth-in": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
