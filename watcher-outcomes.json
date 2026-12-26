@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/popular-fitness-influencer-claims-cm-punk-natural-until-recent-wwe-run": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-26T23:55:02.940Z",
+  "tries": 1,
+  "lastTry": "2026-12-26T23:55:02.940Z",
+  "checks": "9f4fa83dad"
+ },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2398,13 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T01:58:22.642Z"
- },
- "https://www.fightful.com/boxing/double-knockdown-brings-an-end-to-wild-fight": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T01:58:03.701Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T01:33:51.379Z",
-  "checks": "4279e32787"
  }
 }
