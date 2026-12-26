@@ -2655,6 +2655,19 @@ export function teaserTitleHidesName(title: string, body: string): string | null
   return null;
 }
 
+let WOMEN_VERB_RE: RegExp | null | undefined;
+/** «تسبب بليك مونرو في تشتيت…، وقام مونرو بمهاجمة» → «تسببت…، وقامت…»: a past verb that takes no object, right before a
+ *  woman's name, is hers (SmackDown report of 25 December, INCIDENTS #1878). «هزم/واجه» stay out: she may be the object. */
+export function feminineVerbBeforeWoman(text: string): string {
+  if (WOMEN_VERB_RE === undefined) {
+    let names: string[] = [];
+    try { names = JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []; } catch {}
+    const esc = names.filter(Boolean).map(n => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).sort((a, b) => b.length - a.length).join("|");
+    WOMEN_VERB_RE = esc ? new RegExp(`(?<![ء-ي])([وف]?(?:انضم|عاد|ظهر|فاز|نجح|انسحب|غاب|قام|تمكن|تحدث|تأهل|شارك|تسبب(?=\\s+(?:${esc})\\s+(?:في|ب[ء-ي]{2,}))))(?=\\s+(?:${esc})(?![ء-ي]))`, "g") : null;
+  }
+  return WOMEN_VERB_RE ? text.replace(WOMEN_VERB_RE, "$1ت") : text;
+}
+
 let WOMEN_RE: RegExp | null | undefined;
 /** The first «<masculine intransitive verb> [إليه|لاحقا…] <woman's name>» in the text, or null (INCIDENTS #1345). */
 export function mascVerbBeforeWoman(text: string): string | null {
@@ -4308,6 +4321,7 @@ export function autoFix(text: string): string {
   if (!text) return text;
   text = text.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF\u00AD]/g, "");
   text = capitalMoveNames(text);
+  text = feminineVerbBeforeWoman(text);
   text = splitGluedBlocks(text);
   text = dropRepeatedListItem(text);
   text = dropFillerOpeners(text);
