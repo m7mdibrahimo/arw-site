@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/titus-oneil-says-he-doesnt-care-who-president": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T22:24:25.903Z"
+ },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2398,10 +2403,5 @@
   "tries": 2,
   "lastTry": "2026-12-20T01:08:36.947Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/keagan-garlands-noah-in-ring-debut-set-for-december-20th": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T01:29:46.679Z"
  }
 }
