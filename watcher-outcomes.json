@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/dion-lennox-gets-engaged": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T17:40:55.200Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T17:36:01.471Z"
+  "at": "2026-12-26T17:40:02.600Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T17:36:01.367Z"
+  "at": "2026-12-26T17:40:02.450Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2395,10 +2400,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T18:25:08.312Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-12-10-viewership-drops-below-175000-viewers": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
-  "retry": false,
-  "at": "2026-12-19T18:22:28.997Z"
  }
 }
