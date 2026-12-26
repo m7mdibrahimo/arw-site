@@ -4324,6 +4324,20 @@ export function criticismNotComments(body: string, source: string): string {
   return String(body || "").replace(/((?:موجة|سيل)(?:ا)?(?: (?:كبيرة?|واسعة?|هائلة?|ضخمة?))? من )(?:التعليقات|ردود الفعل|الردود)(?= (?:من )?(?:قبل )?(?:الجماهير|الجمهور|المشجعين|المتابعين))/g, "$1الانتقادات");
 }
 
+/** «megalomaniacal» is «مهووس بالعظمة»; «مهووس بالسيطرة» is a control freak (Tamyra Mensah Stock story, INCIDENTS #1887). */
+export function megalomaniacNotControlFreak(text: string, source: string): string {
+  const s = String(source || "");
+  if (!/\bmegalomania/i.test(s) || /\bcontrol(?:ling|[- ]freak)/i.test(s)) return text;
+  return String(text || "").replace(/((?<![ء-ي])[وف]?(?:ال)?مهووس(?:ا|ة|ين|ون|ات)?) بالسيطرة(?![ء-ي])/g, "$1 بالعظمة");
+}
+
+/** «Okada is one of the most decorated wrestlers ever» came out as a quote with no subject: «أفضل المصارعين المحترفين على مر
+ *  التاريخ، فهو…». When the source says «one of the …», a quote opening on that bare superlative is «هو من أفضل …» (INCIDENTS #1887). */
+export function oneOfTheBestInQuote(body: string, source: string): string {
+  if (!/\bone of the (?:most|best|greatest|biggest|finest)\b/i.test(String(source || ""))) return body;
+  return String(body || "").replace(/«((?:أفضل|أعظم|أكثر|أشهر) (?:المصارعين|النجوم|الأساطير|الأبطال)(?: ال[ء-ي]+)? على (?:مر التاريخ|الإطلاق)، (?:ف|و)?هو(?![ء-ي]))/g, "«هو من $1");
+}
+
 let WOMEN_PAIR_RE: RegExp | null | undefined;
 /** «تحدثت كل من هارلي كاميرون وكريس ستاتلاندر عن تجربتهم»: dualPronounsToPlural turns «تجربتهما» into «تجربتهم» even when
  *  the two are women. Right after a pair of women that nothing else is listed with, «-هم» is «-هن» (INCIDENTS #1884). */
