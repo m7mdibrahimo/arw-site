@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/wwe-nxt-star-dion-lennox-gets-engaged-longtime-girlfriend": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T11:39:13.219Z"
+ },
+ "https://www.ringsidenews.com/airam-reveals-condition-surviving-crash-that-killed-aaa-wrestler-centella": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T11:36:09.282Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2402,15 +2412,5 @@
   "tries": 2,
   "lastTry": "2026-12-19T15:08:18.052Z",
   "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/krissy-vaine-claims-wwe-didnt-hire-her-until-she-got-breast-implants": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T15:04:58.695Z"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-says-jeff-hardy-capturing-the-wwe-championship-at-armageddon-2008-made-him-fall-head-over-heels-in-love-with-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T14:51:36.703Z"
  }
 }
