@@ -1,18 +1,26 @@
 {
+ "https://www.fightful.com/wrestling/mjf-kazuchika-okada-is-pretty-much-a-wrestling-god": {
+  "reason": "المراجعة رفضته: فعل مثنى («يؤديان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-26T15:01:10.057Z",
+  "tries": 1,
+  "lastTry": "2026-12-26T15:01:10.057Z",
+  "checks": "b2660f4d96"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T14:49:13.314Z"
+  "at": "2026-12-26T14:59:53.887Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T14:49:13.161Z"
+  "at": "2026-12-26T14:59:53.731Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T14:49:13.066Z"
+  "at": "2026-12-26T14:59:53.640Z"
  },
  "https://www.ringsidenews.com/rock-gets-elfed-his-daughters-hilarious-christmas-morning-prank": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2395,10 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T16:37:16.944Z"
- },
- "https://www.ringsidenews.com/real-reason-jerry-lawlers-street-sign-memphis-mysteriously-disappeared": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T16:25:34.405Z"
  }
 }
