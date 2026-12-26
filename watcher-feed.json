@@ -1,5 +1,15 @@
 [
   {
+    "id": 345581,
+    "link": "https://www.fightful.com/wrestling/shiloh-hill-appears-on-wwe-smackdown/",
+    "date": "2026-12-25T21:01:43",
+    "date_gmt": "2026-12-26T02:01:43",
+    "title": {
+      "rendered": "Shiloh Hill Appears On WWE SmackDown"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25210123/HabgysrW4AAg5gN.jpeg"
+  },
+  {
     "id": 345575,
     "link": "https://www.fightful.com/wrestling/wwe-smackdown-results-12-25-very-naughty-very-nice-street-fight/",
     "date": "2026-12-25T19:21:46",
@@ -288,15 +298,5 @@
       "rendered": "Death Riders Trio Bout, The Conglomeration vs. The Dogs, More Set For AEW Collision Holiday Bash"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23223947/HaRfN-EWMAALLRh.png"
-  },
-  {
-    "id": 345447,
-    "link": "https://www.fightful.com/wrestling/ilja-dragunov-vs-brody-king-tnt-title-bout-set-for-aew-dynamite-new-years-smash/",
-    "date": "2026-12-23T22:30:12",
-    "date_gmt": "2026-12-24T03:30:12",
-    "title": {
-      "rendered": "Ilja Dragunov vs. Brody King, TNT Title Bout Set For AEW Dynamite New Year&#8217;s Smash"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23222822/HaRhHOSWwAAX2Kj.jpg"
   }
 ]
