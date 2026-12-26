@@ -3693,6 +3693,15 @@ export function reviewHeadings(plainText: string): string[] {
   return out.length >= 2 ? out : [];
 }
 
+// In the one-line text a heading runs on into its paragraph («Hated: 12 Too Many WWE Tonight's show started with Cody
+// Rhodes…»), so a name from the paragraph counted as the item's subject and refused the review three times. The page's own
+// heading tags give the heading alone; the one-line text is only the fallback (INCIDENTS #1880).
+export function itemHeadings(html: string, plainText: string): string[] {
+  const own = [...String(html || "").matchAll(/<h([2-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)]
+    .map(m => htmlToPlainText(m[2])).filter(h => /^(?:Hated|Loved):\s+\S/.test(h));
+  return own.length >= 2 ? own : reviewHeadings(plainText);
+}
+
 /**
  * The published report, handed to Gemini when a live results report is updated. Without it the update was written from
  * scratch, came out shorter than the published one and was refused — Dynamite Holiday Bash stayed without its last two
@@ -5582,7 +5591,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // The wrestler the source is about, swapped for another one it names (Jacy Jayne written «جايد كارغيل», INCIDENTS #1366).
   for (const en of mainWrestlerMissing(`${draft.title}\n${draft.body}`, `${rawTitle}\n${plainText}`, WRESTLER_NAMES_MAP,
     isShowResultsArticle(rawTitle, plainText) ? sourceLines : undefined,
-    isListOrReviewArticle(rawTitle) ? reviewHeadings(plainText) : undefined)) {
+    isListOrReviewArticle(rawTitle) ? itemHeadings(contentHtml, plainText) : undefined)) {
     blocking.push({ code: "main_wrestler_missing", severity: "error", field: "body", message: `المصدر بيتكلم عن ${en} (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر`, excerpt: en });
     lastPostRetryable = true;
   }
