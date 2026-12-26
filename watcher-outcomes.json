@@ -1,16 +1,16 @@
 {
+ "https://www.ringsidenews.com/danhausens-insane-wwe-undefeated-streak-revealed-2026-comes-close": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-26T23:09:38.070Z",
+  "tries": 3,
+  "lastTry": "2026-12-26T23:09:38.070Z",
+  "checks": "c099ee666a"
+ },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-26T23:06:52.396Z"
- },
- "https://www.ringsidenews.com/danhausens-insane-wwe-undefeated-streak-revealed-2026-comes-close": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-26T22:47:03.016Z",
-  "tries": 2,
-  "lastTry": "2026-12-26T22:47:03.016Z",
-  "checks": "c099ee666a"
  },
  "https://www.ringsidenews.com/paige-collett-accuses-indie-wrestlers-bullying-her-trying-get-her-kill-herself": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
