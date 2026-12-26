@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802277997,
-    802278018,
     802278066,
     802277864,
     802278074,
@@ -999,21 +997,11 @@
     802287899,
     802287941,
     802287946,
-    802287952
+    802287952,
+    802287909,
+    802287955
   ],
-  "lastChecked": "2026-12-26T12:14:48.973Z",
+  "lastChecked": "2026-12-26T12:35:24.078Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Gail Kim Calls Out ‘Deeply Ingrained Misogyny’ After Fan Uses Her Husband’s Wealth to Justify Low TNA Pay",
-      "link": "https://www.ringsidenews.com/gail-kim-calls-out-deeply-ingrained-misogyny-fan-uses-her-husbands-wealth-justify-low-tna-pay/",
-      "guid": "https://www.ringsidenews.com/?p=2287909",
-      "pubDate": "Sat, 26 Dec 2026 11:35:27 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/gail-kim-calls-out-deeply-ingrained-misogyny-after-fan-uses-her-husbands-wealth-to-justify-low-tna-pay-00.jpg?x57378",
-      "categories": [
-        "TNA Wrestling News",
-        "Gail Kim"
-      ]
-    }
-  ]
+  "waiting": []
 }
