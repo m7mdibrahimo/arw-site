@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/drew-kasper-shares-that-he-and-his-wife-recently-welcomed-a-very-healthy-chunky-baby-boy": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T18:01:27.612Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T17:55:41.206Z"
+  "at": "2026-12-26T17:59:12.743Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T17:55:41.094Z"
+  "at": "2026-12-26T17:59:12.612Z"
  },
  "https://www.wrestlinginc.com/2354975/wwe-jbl-booker-t-batista-backstage-fight": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، كلمة عربية مقطوعة من حرفين («فت») — اكتب الكلمة كاملة",
@@ -2395,10 +2400,5 @@
   "tries": 1,
   "lastTry": "2026-12-19T19:29:57.110Z",
   "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/kayla-braxton-walks-back-threat-expose-followers-who-support-donald-trump": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T18:25:08.312Z"
  }
 }
