@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2353559/wwe-jbl-matt-jeff-hardy-believes-end-careers": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-26T20:04:46.899Z",
+  "tries": 10,
+  "lastTry": "2026-12-26T20:04:46.899Z",
+  "checks": "17016de809"
+ },
  "https://www.wrestlinginc.com/2354975/wwe-jbl-booker-t-batista-backstage-fight": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -6,14 +14,6 @@
   "tries": 6,
   "lastTry": "2026-12-26T19:04:16.555Z",
   "checks": "3427850733"
- },
- "https://www.wrestlinginc.com/2353559/wwe-jbl-matt-jeff-hardy-believes-end-careers": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-26T19:55:27.628Z",
-  "tries": 9,
-  "lastTry": "2026-12-26T19:55:27.628Z",
-  "checks": "17016de809"
  },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
