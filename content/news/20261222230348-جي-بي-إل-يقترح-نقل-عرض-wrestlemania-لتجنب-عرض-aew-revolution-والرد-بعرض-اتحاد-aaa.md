@@ -22,7 +22,7 @@ image: /content/images/9sat8ix9nk0xg7oh.jpg
 layout: post-layout.njk
 permalink: "/news/جي-بي-إل-يقترح-نقل-عرض-wrestlemania-لتجنب-عرض-aew-revolution-والرد-بعرض-اتحاد-aaa/index.html"
 ---
-تحدث أسطورة WWE جي بي إل في أحدث حلقة من بودكاست Something To Wrestle عن خطط إقامة عرض WWE WrestleMania في السعودية العام القادم، متطرقا إلى قرار اتحاد AEW بإقامة عرض AEW Revolution في نفس عطلة نهاية الأسبوع على ملعب SoFi Stadium في لوس أنجلوس.
+تحدث أسطورة WWE جي بي إل في حلقة من بودكاست Something To Wrestle عن خطط إقامة عرض WWE WrestleMania في السعودية العام القادم، متطرقا إلى قرار اتحاد AEW بإقامة عرض AEW Revolution في نفس عطلة نهاية الأسبوع على ملعب SoFi Stadium في لوس أنجلوس.
 
 أكد جي بي إل أنه كان سيقوم بتغيير موعد عرض WrestleMania لو كان في موقع إدارة WWE، مشيرا إلى أن إقامة العرض في السعودية تمنح الشركة مرونة كبيرة في اختيار المواعيد، وقال: «في السعودية، يمكنك إقامته وقتما تشاء... وإذا كنت مكان WWE، فاجعل AEW تخسر بعض المال!»
 

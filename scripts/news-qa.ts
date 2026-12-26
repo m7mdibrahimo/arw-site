@@ -4442,6 +4442,26 @@ export function globalHeroNotChampion(body: string, source: string): string {
     .replace(/["«“]?البطل العالمي["»”]?(?![ء-ي])/g, "جو هندري");
 }
 
+/** «في أحدث حلقة من بودكاست Something To Wrestle» while the source only says «during an episode of»: «أحدث» stays only when the
+ *  source calls it the latest one or gives its date (JBL on the Hardys, INCIDENTS #1892). Idempotent. */
+export function latestEpisodeOnlyIfSaid(body: string, source: string): string {
+  const src = String(source || "");
+  if (!src.trim() || /\b(?:latest|newest|most recent|new (?:episode|edition))\b/i.test(src)) return body;
+  if (/\b(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2}\b[^.\n]{0,20}\b(?:episode|edition)\b/i.test(src)) return body;
+  return String(body || "").replace(/(?<![ء-ي])([وف]?(?:في|خلال)) أحدث حلقة من (?=بودكاست|برنامج)/g, "$1 حلقة من ");
+}
+
+/** «miniature tables, ladders and chairs» (WeeLC) came out as «أثاث مصغر», furniture (Hornswoggle and El Torito, INCIDENTS #1892). */
+export function miniatureWeaponsNotFurniture(body: string, source: string): string {
+  if (!/\b(?:mini(?:ature)?|tiny|small)[- ]+tables,? ladders,? (?:and|&) chairs\b/i.test(String(source || ""))) return body;
+  return String(body || "").replace(/(?<![ء-ي])([وبل]?)(?:أثاث|قطع أثاث) (?:مصغرة?|صغيرة?)(?![ء-ي])/g, "$1طاولات وسلالم وكراسي مصغرة");
+}
+
+/** «I am so thrilled» inside a quote lost its «أنا»: «…خلال عام 2026، وسعيد جدا لأنهم…» (Tony Khan, INCIDENTS #1892). Idempotent. */
+export function thrilledNeedsSpeaker(body: string): string {
+  return String(body || "").replace(/«[^«»]*»/g, (quote) => quote.replace(/([،.] )و(سعيدة?) جدا (?=لأن|ب)/g, "$1وأنا $2 جدا "));
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
   text = dropStrayLatinLetter(text);
