@@ -3252,6 +3252,9 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
     const genericVerb = /^(?:يجذب|تجذب|يريد|تريد|يكشف|تكشف|يعلن|تعلن|يتحدث|تتحدث|يواجه|تواجه|يعود|تعود|ينتظر|تنتظر|يرفض|ترفض|يخسر|تخسر|يفوز|تفوز|يستعد|تستعد|يطلب|تطلب|يؤكد|تؤكد|يحسم|تحسم|يخطط|تخطط|يغادر|تغادر|ينضم|تنضم|يوضح|توضح|يهاجم|تهاجم|يرد|ترد|يثير|تثير|يقرر|تقرر|يلمح|تلمح|يحدد|تحدد|يترقب|يتحول|يحضر|يحذر|يحقق|يشارك|يستبعد|يبدأ|يستمر|يفكر|يواصل|يتعرض|يستضيف)$/;
     if (!afterPromo || genericVerb.test(firstWord)) issues.push({ code: "vague_title_subject", severity: "error", field: "title", message: "العنوان من غير اسم الشخص («نجم TNA…») — اكتب اسم المصارع اللي في الخبر", excerpt: t });
   }
+  // «تومي دريمر: نجم WWE RAW هذا يحتاج إلى دفعة قوية» kept the source's «This WWE Raw Star» and hid Joe Hendry (INCIDENTS #1891)
+  if (/(?<![ء-ي])[وبل]?(?:نجم|نجمة|مصارع|مصارعة|بطل|بطلة|أسطورة)\s+(?:[A-Za-z]+\s+){1,3}(?:السابق\s+|السابقة\s+)?(?:هذا|هذه)(?![ء-ي])/.test(t)
+    || /(?<![ء-ي])[وبل]?(?:هذا|هذه)\s+(?:النجم|النجمة|المصارع|المصارعة)(?![ء-ي])/.test(t)) issues.push({ code: "vague_title_subject", severity: "error", field: "title", message: "العنوان بيقول «نجم WWE RAW هذا» من غير اسمه — اكتب اسم المصارع اللي في الخبر («تومي دريمر: جو هندري يحتاج إلى دفعة قوية»)", excerpt: t });
   // «راكيل رودريغيز تتمنى لو أنها حصلت على نهاية واضحة لقصتها مع العضو السابق في فريق ذا جادجمنت داي» copied the
   // source's teaser and hid the one name the story is about (Carlito) — a headline that ends on «the former member of
   // <group>» must name him. Blocking+retryable: the writer retries with the name (INCIDENTS #1271). A name right after
@@ -4408,6 +4411,35 @@ export function teasedByHimselfNotReports(body: string, source: string): string 
       const her = women.includes(who);
       return `${w}ألمح${her ? "ت" : ""} ${who} إلى ${maybe || ""}${her ? "عودتها" : "عودته"}`;
     });
+}
+
+/** The same Arabic quote twice, inside the text and again as a «> "…"» block under it (Tommy Dreamer on Joe Hendry, INCIDENTS #1891):
+ *  the block goes when its whole text already stands in the paragraphs. Idempotent. */
+export function dropRepeatedArabicQuote(body: string): string {
+  const flat = (s: string) => s.replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  const lines = String(body || "").split("\n");
+  const prose = ` ${flat(lines.filter((l) => !/^\s*>/.test(l)).join("\n"))} `;
+  const kept = lines.filter((l) => {
+    if (!/^\s*>/.test(l) || !/[ء-ي]/.test(l)) return true;
+    const quote = flat(l);
+    return quote.length < 30 || !prose.includes(` ${quote} `);
+  });
+  return kept.length === lines.length ? String(body || "") : kept.join("\n").replace(/\n{3,}/g, "\n\n");
+}
+
+/** «JBL Believes Matt & Jeff Hardy Will End Their Careers In WWE» opened with «أكد … سينهون مسيرتهم»: what the source's headline
+ *  gives as a belief about the future is «توقع» in the opening, not «أكد» (INCIDENTS #1891). Idempotent. */
+export function believesNotConfirms(body: string, sourceTitle: string): string {
+  if (!/\b(?:Believes?|Thinks?|Expects?|Predicts?)\b.*\bWill\b/i.test(String(sourceTitle || ""))) return body;
+  return String(body || "").replace(/^(\s*)أكد(ت?)(?= [^.\n]*(?<![ء-ي])أن[^.\n]* س[يت][ء-ي]{3,})/, "$1توقع$2");
+}
+
+/** Joe Hendry's nickname «Global Hero» came out as «البطل العالمي», which reads as a world champion (INCIDENTS #1891). */
+export function globalHeroNotChampion(body: string, source: string): string {
+  if (!/\bGlobal Hero\b/i.test(String(source || ""))) return body;
+  return String(body || "")
+    .replace(/["«“]?البطل العالمي["»”]? (?=جو هندري)/g, "")
+    .replace(/["«“]?البطل العالمي["»”]?(?![ء-ي])/g, "جو هندري");
 }
 
 export function autoFix(text: string): string {
