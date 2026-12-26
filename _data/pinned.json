@@ -1,5 +1,16 @@
 [
   {
+    "url": "/shows/wwe-smackdown-25-12-2026/",
+    "title": "عرض سماك داون 25.12.2026 مترجم",
+    "subtitle": "WWE Smackdown 25.12.2026",
+    "image": "/content/images/yy5w5jk5d5lwln7u.jpg?w=800",
+    "federation": "WWE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض سماك داون مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/tna-impact-christmas-special-24-12-2026/",
     "title": "عرض تي ان ايه امباكت 24.12.2026 مترجم",
     "subtitle": "TNA iMPACT Christmas Special 24.12.2026",
@@ -97,27 +108,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-smackdown-18-12-2026/",
-    "title": "عرض سماك داون 18.12.2026 مترجم",
-    "subtitle": "WWE Smackdown 18.12.2026",
-    "image": "/content/images/8nanam3vo2b5gyds.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض سماك داون مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/wwe-smackdown-18-12-2026-تعليق-عربي/",
-    "title": "عرض سماك داون 18.12.2026 (تعليق عربي)",
-    "subtitle": "WWE Smackdown 18.12.2026 (تعليق عربي)",
-    "image": "/content/images/t20rfd12pquj5ee6.jpg?w=800",
-    "federation": "WWE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري بتعليق عربي",
-    "description": "عرض سماك داون (تعليق عربي) بالكامل مع جميع النزالات والأحداث."
   }
 ]
