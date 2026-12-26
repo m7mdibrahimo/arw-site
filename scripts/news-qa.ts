@@ -4324,6 +4324,28 @@ export function criticismNotComments(body: string, source: string): string {
   return String(body || "").replace(/((?:موجة|سيل)(?:ا)?(?: (?:كبيرة?|واسعة?|هائلة?|ضخمة?))? من )(?:التعليقات|ردود الفعل|الردود)(?= (?:من )?(?:قبل )?(?:الجماهير|الجمهور|المشجعين|المتابعين))/g, "$1الانتقادات");
 }
 
+let WOMEN_PAIR_RE: RegExp | null | undefined;
+/** «تحدثت كل من هارلي كاميرون وكريس ستاتلاندر عن تجربتهم»: dualPronounsToPlural turns «تجربتهما» into «تجربتهم» even when
+ *  the two are women. Right after a pair of women that nothing else is listed with, «-هم» is «-هن» (INCIDENTS #1884). */
+export function feminineTheirsAfterWomen(text: string): string {
+  if (WOMEN_PAIR_RE === undefined) {
+    let names: string[] = [];
+    try { names = JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []; } catch {}
+    const w = names.filter(Boolean).map(n => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).sort((a, b) => b.length - a.length).join("|");
+    WOMEN_PAIR_RE = w ? new RegExp(`((?<![ء-ي])(?:كل من|الثنائي|بين|دفاع|[ء-ي]{2,}ت|ت[ء-ي]{3,})\\s+(?:${w})\\s+و(?:${w})\\s+(?:(?:عن|في|خلال|على|بعد|قبل)\\s+)?(?!ال|لت|لي)[ء-ي]{3,})هم(?![ء-ي])`, "g") : null;
+  }
+  return WOMEN_PAIR_RE ? text.replace(WOMEN_PAIR_RE, "$1هن") : text;
+}
+
+/** «كشف هيل…، مشيرا إلى أنه نال إعجاب الجماهير» when it is the outlet that says «Hill impressed the fanbase»: the writer's own
+ *  remark is told as news, never put in the wrestler's mouth (Shiloh Hill story, INCIDENTS #1884). */
+export function outletPraiseNotHisWords(body: string, source: string): string {
+  const said = String(source || "").split(/(?<=[.!?]["”]?)\s+/).filter(s => /\bimpressed (?:the )?(?:\w+ )?(?:fans|fanbase|crowd|audience)\b/i.test(s));
+  if (!said.length || said.some(s => /["“”]|\b(?:said|says|noted|added|claim(?:s|ed)|stated|believes|feels|felt)\b/i.test(s))) return body;
+  return String(body || "").replace(/،\s*(?:مشيرا|مؤكدا|موضحا|مضيفا) (?:إلى )?أنه نال إعجاب/g, "، ونال إعجاب")
+    .replace(/،\s*(?:مشيرة|مؤكدة|موضحة|مضيفة) (?:إلى )?أنها نالت إعجاب/g, "، ونالت إعجاب");
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
   text = text.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF\u00AD]/g, "");
@@ -4341,6 +4363,7 @@ export function autoFix(text: string): string {
   // «103.7 درجات» — a decimal count takes the singular «درجة» (Alexa Bliss story, INCIDENTS #1279)
   text = text.replace(/(\d+[.,٫]\d+)\s+درجات(?![\u0621-\u064A])/g, "$1 درجة");
   text = dualPronounsToPlural(text);
+  text = feminineTheirsAfterWomen(text);
   text = teamVerbSingular(text);
   text = showRelativeMasculine(text);
   // «مواجهة بين فريق A ضد فريق B» mixes two ways of naming a match; «بين» goes, «A ضد B» stays (INCIDENTS #1247)
