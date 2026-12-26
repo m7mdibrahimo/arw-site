@@ -1,8 +1,8 @@
 {
  "https://www.fightful.com/wrestling/the-righteous-say-working-with-the-hardys-still-doesnt-even-seem-real": {
-  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
-  "retry": true,
-  "at": "2026-12-26T19:34:37.281Z",
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T19:38:46.744Z",
   "tries": 3,
   "lastTry": "2026-12-26T19:34:37.281Z",
   "checks": "17016de809"
@@ -10,7 +10,7 @@
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T19:33:35.276Z"
+  "at": "2026-12-26T19:38:12.878Z"
  },
  "https://www.wrestlinginc.com/2356797/wwe-raw-bully-ray-ethan-page-gollum-lotr": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
