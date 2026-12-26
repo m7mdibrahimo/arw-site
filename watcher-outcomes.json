@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aaa-eyeing-more-us-events-television-tapings-strong-ticket-sales": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T16:21:47.491Z"
+ },
  "https://www.fightful.com/wrestling/callum-newman-believes-he-has-surpassed-other-njpw-gaijins-like-will-ospreay-kenny-omega-aj-styles-and-more": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2395,10 +2400,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T17:50:08.951Z"
- },
- "https://www.fightful.com/wrestling/raj-dhesi-if-wwe-were-to-switch-the-classification-of-its-wrestlers-from-independent-contractors-to-employees-wrestlers-would-make-a-lot-less-money": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T17:46:08.390Z"
  }
 }
