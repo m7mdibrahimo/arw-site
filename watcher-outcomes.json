@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2356797/wwe-raw-bully-ray-ethan-page-gollum-lotr": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T19:22:53.181Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2392,13 +2397,5 @@
   "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
   "at": "2026-12-19T23:53:55.302Z"
- },
- "https://www.fightful.com/wrestling/wrestling-open-results-12-17": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة السادسة: نزال فردي، المواجهة الثامنة: نزال فرق، الحدث الرئيسي (Main Event): نزال Anything Goes — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-19T22:00:35.969Z",
-  "tries": 5,
-  "lastTry": "2026-12-19T22:00:35.969Z",
-  "checks": "4279e32787"
  }
 }
