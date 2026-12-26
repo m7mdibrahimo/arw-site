@@ -14597,6 +14597,7 @@
  {"wrong":"كايلي أليكسسا","right":"كايلي أليكسا","note":"Kylie Alexa (INCIDENTS #1874)"},
  {"wrong":"كايلي أليسا","right":"كايلي أليكسا","note":"Kylie Alexa (INCIDENTS #1874)"},
  {"wrong":"(?<n>نزال|نزالا|مواجهة|مباراة)(?<a> فردية?)? غير (?:مباشرة? )?على اللقب","right":"$<n>$<a> بدون لقب","regex":true,"note":"non-title match = «نزال بدون لقب»، مش «غير على اللقب» ولا «غير مباشر على اللقب» (نتائج SmackDown 25 ديسمبر، INCIDENTS #1877)"},
- {"wrong":"(?<![ء-ي])(?<p>[ولبف]?)باكس بايج(?![ء-ي])","right":"$<p>بايج","regex":true,"note":"Paige = بايج (نتائج SmackDown 25 ديسمبر، INCIDENTS #1877)"}
+ {"wrong":"(?<![ء-ي])(?<p>[ولبف]?)باكس بايج(?![ء-ي])","right":"$<p>بايج","regex":true,"note":"Paige = بايج (نتائج SmackDown 25 ديسمبر، INCIDENTS #1877)"},
+ {"wrong":"(?<![ء-ي])(?<p>[ولبف]?)(?:واره|وور) رايدرز","right":"$<p>وار رايدرز","regex":true,"note":"War Raiders = وار رايدرز (نتائج SmackDown 25 ديسمبر، INCIDENTS #1877)"}
  ]
 }

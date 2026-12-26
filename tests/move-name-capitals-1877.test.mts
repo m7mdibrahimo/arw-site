@@ -20,3 +20,8 @@ test("a non-title match reads «بدون لقب» and Paige is «بايج»", ()
   assert.equal(applyCorrections("المواجهة الثالثة: نزال غير مباشر على اللقب"), "المواجهة الثالثة: نزال بدون لقب");
   assert.equal(applyCorrections("التقت تيفاني ستراتون مع باكس بايج في مواجهة فردية غير على اللقب، وشهدت"), "التقت تيفاني ستراتون مع بايج في مواجهة فردية بدون لقب، وشهدت");
 });
+
+test("War Raiders is always «وار رايدرز»", () => {
+  assert.equal(applyCorrections("وفريق واره رايدرز (إريك وإيفار)"), "وفريق وار رايدرز (إريك وإيفار)");
+  assert.equal(applyCorrections("فوز وور رايدرز ووار رايدرز"), "فوز وار رايدرز ووار رايدرز");
+});

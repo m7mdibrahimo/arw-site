@@ -13838,6 +13838,6 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 - الإصلاح: isEmptyResultsStub بقى يعرف «Wrestling Inc.'s coverage» و«coming to you from» ويستنى النتائج من غير ما يكتب، مع tests/taped-show-page-waits-1876.
 
 ## #1877 — 2026-12-26: تقرير نتائج SmackDown 25 ديسمبر اترفض عشان اسم حركة مكتوب بحروف صغيرة
-- اللي حصل: البوت كتب «حركة rolling senton» والفحص وقّف التقرير كله، وفيه كمان «نزال غير مباشر على اللقب» و«باكس بايج».
+- اللي حصل: البوت كتب «حركة rolling senton» والفحص وقّف التقرير كله، وفيه كمان «نزال غير مباشر على اللقب» و«باكس بايج»، والتقرير اللي نزل بعده كتب «واره رايدرز».
 - السبب: الفحص بيوقف أي إنجليزي بحروف صغيرة، ومفيش تصليح تلقائي لأسماء الحركات قبله.
-- الإصلاح: capitalMoveNames في autoFix بيكبّر أول حرف في اسم الحركة بعد كلمة «حركة»، وتصحيحين تلقائيين، مع tests/move-name-capitals-1877.
+- الإصلاح: capitalMoveNames في autoFix بيكبّر أول حرف في اسم الحركة بعد كلمة «حركة»، و3 تصحيحات تلقائية، وWar Raiders دخلت القاموس، مع tests/move-name-capitals-1877.
