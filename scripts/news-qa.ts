@@ -4388,8 +4388,31 @@ export function reportedBackstage(body: string, source: string): string {
     (_m, who: string, was: string) => `${who} ذكرت تقارير ${who === "التي" ? "أنها" : "أنه"} ${was}`);
 }
 
+/** «وبطل d العالم للفرق», «عام c يخبرونه»: one stray Latin letter left between two Arabic words (INCIDENTS #1890).
+ *  «v» and «x» are left alone: they can stand for «versus» and «times». */
+export function dropStrayLatinLetter(text: string): string {
+  return String(text || "").replace(/(?<=[ء-ي][،:]?) [a-uwyz](?= [ء-ي])/g, "")
+    // «بودكاست My World w/ جيف جاريت»: the source's shorthand for «with»
+    .replace(/(?<=[A-Za-zء-ي] )w\/ ?(?=[ء-ي])/g, "مع ");
+}
+
+/** «Danielson also teased a return to the ring» came out as «لمحت تقارير إلى إمكانية عودة براين دانيلسون إلى الحلبة»: the
+ *  wrestler said it, no report did (New Level story, INCIDENTS #1890). Only when the source names no report at all. */
+export function teasedByHimselfNotReports(body: string, source: string): string {
+  const src = String(source || "");
+  if (!/\bteas(?:ed|es|ing)\b[^.]{0,30}\breturn/i.test(src) || /\b(?:report(?:s|ed|edly|ing)?|rumou?rs?|sources?|speculation)\b/i.test(src)) return body;
+  let women: string[] = [];
+  try { women = JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []; } catch {}
+  return String(body || "").replace(/(?<![ء-ي])([وف]?)[أا]?لمحت (?:بعض )?(?:ال)?تقارير إلى ((?:إمكانية|احتمال|احتمالية) )?عودة ([ء-ي]+(?: [ء-ي]+){0,2}?)(?= (?:إلى|للحلبة|في|خلال)(?![ء-ي]))/g,
+    (_m, w: string, maybe: string | undefined, who: string) => {
+      const her = women.includes(who);
+      return `${w}ألمح${her ? "ت" : ""} ${who} إلى ${maybe || ""}${her ? "عودتها" : "عودته"}`;
+    });
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
+  text = dropStrayLatinLetter(text);
   text = text.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF\u00AD]/g, "");
   text = capitalMoveNames(text);
   text = feminineVerbBeforeWoman(text);
