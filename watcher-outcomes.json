@@ -1,4 +1,9 @@
 {
+ "https://www.fightful.com/wrestling/the-great-khali-explains-who-suggested-he-use-a-chop-to-the-head-and-the-vice-grip-as-finishers": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T14:03:46.873Z"
+ },
  "https://www.ringsidenews.com/matt-hardy-reveals-tna-wrestling-interested-giving-him-creative-role": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -7,17 +12,17 @@
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T13:46:21.482Z"
+  "at": "2026-12-26T13:57:29.986Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T13:46:21.354Z"
+  "at": "2026-12-26T13:57:29.886Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T13:46:21.274Z"
+  "at": "2026-12-26T13:57:29.827Z"
  },
  "https://www.ringsidenews.com/aew-star-hyan-goes-public-new-relationship": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2398,13 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T15:57:19.847Z"
- },
- "https://www.fightful.com/wrestling/speedball-mike-bailey-says-theres-no-better-way-to-get-ready-for-their-tnt-title-match-at-worlds-end-than-competing-in-the-continental-classic": {
-  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
-  "retry": true,
-  "at": "2026-12-19T15:49:25.136Z",
-  "tries": 2,
-  "lastTry": "2026-12-19T15:49:25.136Z",
-  "checks": "4279e32787"
  }
 }
