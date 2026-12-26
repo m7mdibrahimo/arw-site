@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    3148775241,
     3938742747,
     1709447798,
     2064551054,
@@ -999,9 +998,10 @@
     3904729843,
     2806355687,
     4547397094,
-    4367860326
+    4367860326,
+    3257152750
   ],
-  "lastChecked": "2026-12-26T21:06:35.501Z",
+  "lastChecked": "2026-12-26T21:10:38.128Z",
   "waiting": [
     {
       "title": "Big Cass Says This Former WWE Star Drove Him To Rehab, Saved His Life",
@@ -1009,13 +1009,6 @@
       "guid": "https://www.wrestlinginc.com/2355808/big-cass-wwe-shannon-moore-drove-rehab-saved-life/",
       "pubDate": "Sat, 26 Dec 2026 21:00:00 +0000",
       "thumbnail": "https://www.wrestlinginc.com/img/gallery/big-cass-says-this-former-wwe-star-drove-him-to-rehab-saved-his-life/l-intro-1798056046.jpg"
-    },
-    {
-      "title": "JBL Believes Matt & Jeff Hardy Will End Their Careers In WWE",
-      "link": "https://www.wrestlinginc.com/2353559/wwe-jbl-matt-jeff-hardy-believes-end-careers/",
-      "guid": "https://www.wrestlinginc.com/2353559/wwe-jbl-matt-jeff-hardy-believes-end-careers/",
-      "pubDate": "Sat, 26 Dec 2026 15:30:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/jbl-believes-matt-jeff-hardy-will-end-their-careers-in-wwe/l-intro-1797898422.jpg"
     }
   ]
 }
