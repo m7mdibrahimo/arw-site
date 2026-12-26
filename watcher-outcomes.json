@@ -1,4 +1,14 @@
 {
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T18:34:52.750Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T18:34:52.620Z"
+ },
  "https://www.ringsidenews.com/paige-reveals-two-ring-names-wwe-almost-gave-her-before-settling-paige": {
   "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
   "retry": true,
@@ -6,16 +16,6 @@
   "tries": 2,
   "lastTry": "2026-12-26T18:34:35.442Z",
   "checks": "3427850733"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T18:31:49.155Z"
- },
- "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T18:31:49.053Z"
  },
  "https://www.ringsidenews.com/paige-says-wwe-career-comes-price-requires-selling-your-soul-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
