@@ -1,4 +1,24 @@
 {
+ "https://www.fightful.com/wrestling/wwe-smackdown-results-12-25-very-naughty-very-nice-street-fight": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-26T00:35:21.812Z"
+ },
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T00:35:21.729Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T00:35:21.629Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T00:35:21.570Z"
+ },
  "https://www.wrestlinginc.com/2356401/wwe-smackdown-results-december-25-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -6,26 +26,6 @@
   "tries": 3,
   "lastTry": "2026-12-25T23:15:54.144Z",
   "checks": "12706fdb17"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-results-12-25-very-naughty-very-nice-street-fight": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-26T00:24:39.457Z"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T00:24:39.368Z"
- },
- "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T00:24:39.262Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T00:24:39.199Z"
  },
  "https://www.ringsidenews.com/drew-kasper-welcomes-baby-boy-his-wife": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
