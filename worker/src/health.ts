@@ -40,6 +40,12 @@ export async function checkPage(url: string, fetcher: typeof fetch = fetch): Pro
 }
 
 /** Workflows whose latest finished run failed (one line per workflow). */
+/** Too long without a new story. Only important news is published since 2026-11-22, so a quiet night at the sources is
+ *  normal: 17 gaps over 6 hours in five weeks, the longest 10.7 (INCIDENTS #1881). */
+export function newsQuiet(lastAt: number, now: number): boolean {
+  return lastAt > 0 && now - lastAt > 12 * 3600_000;
+}
+
 /** The live site is behind when the commit in /build.json is older than the newest one on main by more than `maxMs`.
  *  The bots push to main every few minutes, so a long gap means Cloudflare builds are failing or stuck (INCIDENTS #368). */
 export function deployLag(buildCommitTimeSec: number, mainHeadMs: number, maxMs = 40 * 60_000): number {
@@ -310,13 +316,13 @@ export async function runSiteHealthCheck(env: HealthEnv, minute: number, keyOf: 
       }
       problems = mergeProblems(problems, lag ? [{ key: "deploy", code: "deploy_stale", title: "الموقع واقف على نسخة قديمة — بناء Cloudflare بيفشل أو متعطل", detail: `آخر نسخة ظاهرة أقدم من آخر تعديل بـ ${Math.round(lag / 60000)} دقيقة` }] : [], ["deploy_stale"], now);
       const lastAt = newest ? Date.parse(newest.published_at || newest.date) || 0 : 0;
-      const quiet = lastAt && now - lastAt > 6 * 3600_000;
+      const quiet = newsQuiet(lastAt, now);
       // the 5-dollar ceiling (worker/src/budget.ts, INCIDENTS #1477)
       const budget = await env.PUSH_KV.get(BUDGET_KEY).then(t => (t ? JSON.parse(t) : null)).catch(() => null);
       problems = mergeProblems(problems, budgetProblems(budget, now), ["budget_high"], now);
       const lost = await env.PUSH_KV.get(FAILED_KEY).then(t => (t ? JSON.parse(t) : null)).catch(() => null);
       problems = mergeProblems(problems, jobProblems(lost, now), ["jobs_failed"], now);
-      problems = mergeProblems(problems, quiet ? [{ key: "stale", code: "news_stale", title: "مفيش خبر جديد نزل من أكتر من ٦ ساعات", detail: `آخر خبر: ${String(newest?.title || "").slice(0, 100)}` }] : [], ["news_stale"], now);
+      problems = mergeProblems(problems, quiet ? [{ key: "stale", code: "news_stale", title: "مفيش خبر جديد نزل من أكتر من ١٢ ساعة", detail: `آخر خبر: ${String(newest?.title || "").slice(0, 100)}` }] : [], ["news_stale"], now);
       const state = await readState().catch(() => null);
       // the owner stopped social posting for now (KV social:paused): nothing is «stuck»; and once it's back, what came out
       // while it was off is not owed to the platforms (KV social:resume-from)
