@@ -1,4 +1,14 @@
 {
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T18:20:52.392Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T18:20:52.243Z"
+ },
  "https://www.ringsidenews.com/randy-orton-wife-kim-share-sweet-kiss-santas-sleigh-during-christmas-celebration": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتبادلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -6,16 +16,6 @@
   "tries": 1,
   "lastTry": "2026-12-26T18:13:28.002Z",
   "checks": "a1d4ab5c23"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T18:10:49.785Z"
- },
- "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T18:10:49.633Z"
  },
  "https://www.wrestlinginc.com/2354975/wwe-jbl-booker-t-batista-backstage-fight": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، كلمة عربية مقطوعة من حرفين («فت») — اكتب الكلمة كاملة",
