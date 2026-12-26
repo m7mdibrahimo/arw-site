@@ -1,23 +1,23 @@
 {
- "https://www.ringsidenews.com/luke-gallows-karl-anderson-eyed-tna-wrestling-return": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-26T12:12:39.615Z"
- },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T12:01:55.072Z"
+  "at": "2026-12-26T12:12:46.755Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T12:01:54.926Z"
+  "at": "2026-12-26T12:12:46.621Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T12:01:54.838Z"
+  "at": "2026-12-26T12:12:46.541Z"
+ },
+ "https://www.ringsidenews.com/luke-gallows-karl-anderson-eyed-tna-wrestling-return": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T12:12:39.615Z"
  },
  "https://www.ringsidenews.com/gail-kim-calls-out-deeply-ingrained-misogyny-fan-uses-her-husbands-wealth-justify-low-tna-pay": {
   "reason": "المراجعة رفضته: اقتباس بالإنجليزي جوه الخبر العربي — لازم يتترجم للعربي",
