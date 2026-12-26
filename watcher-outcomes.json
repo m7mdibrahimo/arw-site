@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-puts-fan-blast-complaining-about-her-butt-sliding-her-dms": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T22:06:27.481Z"
+ },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2398,10 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T01:29:46.679Z"
- },
- "https://www.fightful.com/wrestling/haley-j-gets-into-scuffle-with-sevyn-at-misfits-boxing-event": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T00:43:13.727Z"
  }
 }
