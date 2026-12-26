@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/danhausens-insane-wwe-undefeated-streak-revealed-2026-comes-close": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-26T22:42:54.419Z",
+  "tries": 1,
+  "lastTry": "2026-12-26T22:42:54.419Z",
+  "checks": "c099ee666a"
+ },
+ "https://www.ringsidenews.com/paige-collett-accuses-indie-wrestlers-bullying-her-trying-get-her-kill-herself": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T22:41:48.218Z"
+ },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -2390,18 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T01:49:43.561Z"
- },
- "https://www.fightful.com/wrestling/nxts-romeo-moreno-makes-surprise-appearance-at-triple-w-indie-show": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T01:38:52.434Z"
- },
- "https://www.fightful.com/wrestling/noahs-takashi-sugiura-sidelined-due-to-knee-injury": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T01:33:45.001Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T01:08:36.947Z",
-  "checks": "4279e32787"
  }
 }

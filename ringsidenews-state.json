@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802278360,
     802278377,
     802278376,
     802278383,
@@ -999,9 +998,23 @@
     802288057,
     802288062,
     802288066,
-    802288065
+    802288065,
+    802288084
   ],
-  "lastChecked": "2026-12-26T22:24:25.905Z",
+  "lastChecked": "2026-12-26T22:42:54.421Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "Danhausen’s Insane WWE Undefeated Streak Revealed as 2026 Comes to a Close",
+      "link": "https://www.ringsidenews.com/danhausens-insane-wwe-undefeated-streak-revealed-2026-comes-close/",
+      "guid": "https://www.ringsidenews.com/?p=2288076",
+      "pubDate": "Sat, 26 Dec 2026 22:39:51 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/07/danhausen-debuts-new-finisher-during-720-wwe-raw-38.jpg?x11711",
+      "categories": [
+        "WWE News",
+        "Danhausen",
+        "WWE Featured"
+      ]
+    }
+  ]
 }
