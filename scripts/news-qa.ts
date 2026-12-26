@@ -175,11 +175,12 @@ const PEOPLE_DUAL_VERBS = "فوز|هزم|تغلب|حتفظ|تأهل|واجه|ت�
 // «يذكر أن النجوم اعتزلا المصارعة» (Cena/Tanahashi, INCIDENTS #1704): the noun was made plural and its verb stayed dual.
 const PEOPLE_PAST_DUALS = "اعتزل|اجتمع|التق|فاز|خسر|شارك|ظهر|واجه|تواجه|دخل|خرج|غادر|أعلن|أكد|حقق|قدم|وصل|حصل|انضم|تنافس|تصافح|تحدث|احتفل";
 // Verbs only people do, «مات وجيف هاردي سيبقيان مع TNA» / «سيستمران»: refused one story again and again (INCIDENTS #1713).
-const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف|تصدر|ترأس|ختتم|تبادل";
+const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف|تصدر|ترأس|ختتم|تبادل|تمتع";
 // «سيختتمان مسيرتهم»، «يتبادلان قبلة» — «ختتم|تبادل» refused the Hardys story six times and Rollins/Lynch six (INCIDENTS #1888).
 // «يتعرضان/يتسببان» refused the D-Von Dudley story four times (INCIDENTS #1764).
 const PEOPLE_DUAL_VERBS_STORY = "تعرض|تسبب";
-const PEOPLE_DUAL_VERBS_WEAK = "بق|سع|لتق|كتف";
+// «النجوم يتمتعان بصلابة», «سينهيان مسيرتهم» refused the JBL stories 6 and 8 times (INCIDENTS #1889).
+const PEOPLE_DUAL_VERBS_WEAK = "بق|سع|لتق|كتف|نه";
 // Feminine duals of verbs only people do; «تكشفان/تؤكدان» can have things as their subject and stay with the check.
 // «شارلوت فلير وتايتوم باكسلي ستدافعان عن اللقب» refused the SmackDown title-bout story in every try (INCIDENTS #1730).
 const WOMEN_DUAL_VERBS = "تعامل|سافر|نسق|تحدث|تقاسم|تدرب|تصارع|تنافس|تعاون|ضحك|مزح|صارع|دافع|حتفظ|هزم|تأهل|حتفل|ستعد|تواجه";
@@ -4272,7 +4273,8 @@ const DUAL_PRONOUN_KEEP = /^(?:[وفبلك]?(?:مهما|هما)|[وفبلك]?(?:
 const DUAL_PRONOUN_PREP = /^[وف]?(?:عل|إل|ف|لد)يهما$/;
 export function dualPronounsToPlural(text: string): string {
   if (!text) return text;
-  return text.replace(/(?<![ء-ي])[ء-ي]{2,}هما(?![ء-ي])/g, (w) => {
+  // «أول لقب لهما في WWE»: one letter before «هما», so the general rule below never saw it (INCIDENTS #1889)
+  return text.replace(/(?<![ء-ي])([وف]?ل)هما(?![ء-ي])/g, "$1هم").replace(/(?<![ء-ي])[ء-ي]{2,}هما(?![ء-ي])/g, (w) => {
     if (DUAL_PRONOUN_KEEP.test(w)) return w;
     if (/يهما$/.test(w) && !DUAL_PRONOUN_PREP.test(w)) return w;
     return w.slice(0, -1);
@@ -4371,6 +4373,10 @@ export function pluralVerbAfterTheirs(text: string): string {
       (_m, pre: string, stem: string) => plural(pre, stem))
     // «يعتقد أنهما غرما ماليا» (Batista/Booker T fight, INCIDENTS #1888)
     .replace(/(?<![ء-ي])([وف]?(?:لأنهم|بأنهم|أنهم|إنهم))ا? غرما(?: ماليا)?(?![ء-ي])/g, "$1 دفعوا غرامة مالية")
+    // «بأنهما تعرضا لغرامة مالية», «مثلا مصدر إلهام كبير له وجعلاه يرغب» (JBL and The Righteous stories, INCIDENTS #1889)
+    .replace(new RegExp(`(?<![${AR}])([وف]?(?:لأن|بأن|أن|إن|لكن)هم)ا?(\\s+(?:قد\\s+)?)(${PEOPLE_PAST_DUALS}|تعرض)ا(?![${AR}])`, "g"), "$1$2$3وا")
+    .replace(/(?<![ء-ي])([وف]?)مثلا(?=\s+(?:مصدر|قدوة|نموذجا)(?![ء-ي]))/g, "$1مثلوا")
+    .replace(/(?<![ء-ي])([وف]?)جعلا(ه|ها|هم|ني|نا)(?![ء-ي])/g, "$1جعلو$2")
     .replace(/(?<![ء-ي])([وف]?س?)يؤديان(?=\s+(?:ال)?(?:دور|أدوار|شخصي|شخصيات|عروض|حرك))/g, "$1يؤدون");
 }
 
