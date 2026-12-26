@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/matt-hardy-comments-on-potentially-working-in-tna-creative-i-know-they-are-interested-in-me-doing-that-sometime-soon-down-the-road": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T18:45:54.280Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T18:34:52.750Z"
+  "at": "2026-12-26T18:45:09.342Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T18:34:52.620Z"
+  "at": "2026-12-26T18:45:09.212Z"
  },
  "https://www.ringsidenews.com/paige-reveals-two-ring-names-wwe-almost-gave-her-before-settling-paige": {
   "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
@@ -2392,13 +2397,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-19T21:48:09.651Z"
- },
- "https://www.ringsidenews.com/chris-jericho-admits-he-never-expected-list-jericho-become-popular-wwe": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Gabe Sapolsky",
-  "retry": true,
-  "at": "2026-12-19T20:27:06.528Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T20:27:06.528Z",
-  "checks": "4279e32787"
  }
 }
