@@ -1,4 +1,9 @@
 {
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T19:15:39.589Z"
+ },
  "https://www.fightful.com/wrestling/the-righteous-say-working-with-the-hardys-still-doesnt-even-seem-real": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
@@ -6,11 +11,6 @@
   "tries": 2,
   "lastTry": "2026-12-26T19:12:35.830Z",
   "checks": "3427850733"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T19:12:25.962Z"
  },
  "https://www.fightful.com/wrestling/the-righteous-reflect-on-their-tna-run-call-joining-the-promotion-the-right-move": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
