@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/luke-gallows-karl-anderson-eyed-tna-wrestling-return": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T12:12:39.615Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2404,10 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T15:39:00.622Z"
- },
- "https://www.ringsidenews.com/krissy-vaine-claims-she-blackballed-wrestling-quitting-wwe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T15:32:00.105Z"
  }
 }
