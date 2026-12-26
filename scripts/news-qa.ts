@@ -175,7 +175,8 @@ const PEOPLE_DUAL_VERBS = "فوز|هزم|تغلب|حتفظ|تأهل|واجه|ت�
 // «يذكر أن النجوم اعتزلا المصارعة» (Cena/Tanahashi, INCIDENTS #1704): the noun was made plural and its verb stayed dual.
 const PEOPLE_PAST_DUALS = "اعتزل|اجتمع|التق|فاز|خسر|شارك|ظهر|واجه|تواجه|دخل|خرج|غادر|أعلن|أكد|حقق|قدم|وصل|حصل|انضم|تنافس|تصافح|تحدث|احتفل";
 // Verbs only people do, «مات وجيف هاردي سيبقيان مع TNA» / «سيستمران»: refused one story again and again (INCIDENTS #1713).
-const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف|تصدر|ترأس";
+const PEOPLE_DUAL_VERBS_MORE = "ستمر|واصل|نضم|غادر|رحل|تحدث|تصارع|تقاتل|تدرب|جتمع|نفصل|حضر|عتقد|عتبر|ستحق|متلك|حاول|ساعد|لعب|عمل|وافق|رفض|طالب|قرر|ظهر|عود|عرف|تصدر|ترأس|ختتم|تبادل";
+// «سيختتمان مسيرتهم»، «يتبادلان قبلة» — «ختتم|تبادل» refused the Hardys story six times and Rollins/Lynch six (INCIDENTS #1888).
 // «يتعرضان/يتسببان» refused the D-Von Dudley story four times (INCIDENTS #1764).
 const PEOPLE_DUAL_VERBS_STORY = "تعرض|تسبب";
 const PEOPLE_DUAL_VERBS_WEAK = "بق|سع|لتق|كتف";
@@ -4368,7 +4369,17 @@ export function pluralVerbAfterTheirs(text: string): string {
   return String(text || "")
     .replace(/(?<![ء-ي])([وف]?(?:لكونهم|كونهم|بكونهم|لأنهم|بأنهم|أنهم|إنهم|لكنهم)\s+(?:(?:لا|قد)\s+)?س?)(ي(?!ستهان|ستعان)[ء-ي]{3,6})ان(?![ء-ي])/g,
       (_m, pre: string, stem: string) => plural(pre, stem))
+    // «يعتقد أنهما غرما ماليا» (Batista/Booker T fight, INCIDENTS #1888)
+    .replace(/(?<![ء-ي])([وف]?(?:لأنهم|بأنهم|أنهم|إنهم))ا? غرما(?: ماليا)?(?![ء-ي])/g, "$1 دفعوا غرامة مالية")
     .replace(/(?<![ء-ي])([وف]?س?)يؤديان(?=\s+(?:ال)?(?:دور|أدوار|شخصي|شخصيات|عروض|حرك))/g, "$1يؤدون");
+}
+
+/** «Reports have placed Amore backstage at the Performance Center» came out as a fact: «الذي تواجد مؤخرا في كواليس…»
+ *  (Big Cass story). What the source gives as reports stays a report (INCIDENTS #1888). Idempotent. */
+export function reportedBackstage(body: string, source: string): string {
+  if (!/\breports? (?:have |has |had )?(?:placed|put|had) (?:[\w.'’-]+ ){1,4}backstage\b/i.test(String(source || "")) || /تقارير|تقرير/.test(body || "")) return body;
+  return String(body || "").replace(/(?<![ء-ي])(الذي|التي) (تواجدت?|كانت? (?:متواجد|موجود)(?:ا|ة))(?= (?:مؤخرا )?(?:في|خلف|وراء) (?:ال)?كواليس)/g,
+    (_m, who: string, was: string) => `${who} ذكرت تقارير ${who === "التي" ? "أنها" : "أنه"} ${was}`);
 }
 
 export function autoFix(text: string): string {
