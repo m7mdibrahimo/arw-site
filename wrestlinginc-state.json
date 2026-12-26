@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    5142394706,
     3258052727,
     2078760716,
     961173815,
@@ -999,16 +998,9 @@
     1942069831,
     4467192048,
     3771948232,
-    988604956
+    988604956,
+    3443356247
   ],
-  "lastChecked": "2026-12-26T01:52:47.344Z",
-  "waiting": [
-    {
-      "title": "WWE SmackDown Results 12/25/2026 W/ Live Updates",
-      "link": "https://www.wrestlinginc.com/2356401/wwe-smackdown-results-december-25-2026-liveblog/",
-      "guid": "https://www.wrestlinginc.com/2356401/wwe-smackdown-results-december-25-2026-liveblog/",
-      "pubDate": "Fri, 25 Dec 2026 22:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-results-12252026-w-live-updates/l-intro-1798141601.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-26T02:11:49.080Z",
+  "waiting": []
 }

@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2356401/wwe-smackdown-results-december-25-2026-liveblog": {
+  "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)",
+  "retry": false,
+  "at": "2026-12-26T02:11:49.078Z",
+  "tries": 4,
+  "lastTry": "2026-12-26T02:11:49.078Z",
+  "checks": "12706fdb17"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-results-12-25-very-naughty-very-nice-street-fight": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -18,14 +26,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-26T02:07:41.136Z"
- },
- "https://www.wrestlinginc.com/2356401/wwe-smackdown-results-december-25-2026-liveblog": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-26T01:52:47.335Z",
-  "tries": 3,
-  "lastTry": "2026-12-25T23:15:54.144Z",
-  "checks": "12706fdb17"
  },
  "https://www.ringsidenews.com/drew-kasper-welcomes-baby-boy-his-wife": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
