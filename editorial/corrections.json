@@ -14625,6 +14625,8 @@
  {"wrong":"(?<![A-Za-z])MyWorld(?![A-Za-z])","right":"My World","regex":true,"note":"اسم بودكاست جيف جاريت (INCIDENTS #1890)"},
  {"wrong":"(?<![ء-ي])(?<w>[وفبل]?)بطل (?<t>(?:(?:AEW|WWE) )?العالم للفرق)(?= (?:فريق )?ذا يانغ باكس(?![ء-ي]))","right":"$<w>أبطال $<t>","regex":true,"note":"الفريق «أبطال» مش «بطل» (خبر ذا نيو ليفل، INCIDENTS #1890)"},
  {"wrong":"(?<![ء-ي])(?<w>[وفبل]?)شانون موري(?![ء-ي])","right":"$<w>شانون مور","regex":true,"note":"Shannon Moore = شانون مور (خبر بيج كاس، INCIDENTS #1891)"},
- {"wrong":"Wrestlepalooza: بيرث(?![ء-ي])","right":"Wrestlepalooza: Perth","regex":true,"note":"اسم العرض كله بالإنجليزي (خبر جو هندري، INCIDENTS #1891)"}
+ {"wrong":"Wrestlepalooza: بيرث(?![ء-ي])","right":"Wrestlepalooza: Perth","regex":true,"note":"اسم العرض كله بالإنجليزي (خبر جو هندري، INCIDENTS #1891)"},
+ {"wrong":"(?<![ء-ي])(?<v>تغيير|تغير|غير|غيرت|يغير) نظيرت(?<p>ه|ها|هم)(?= (?:للحياة|للأمور|للمصارعة|إلى الحياة|إلى الأمور)(?![ء-ي]))","right":"$<v> نظرت$<p>","regex":true,"note":"outlook = نظرة، مش «نظيرة» (خبر بيج كاس، INCIDENTS #1893)"},
+ {"wrong":"(?<![ء-ي])(?<w>[وف]?)قام بالذهاب(?![ء-ي])","right":"$<w>ذهب","regex":true,"note":"«قام بـ» ممنوعة (خبر بيج كاس، INCIDENTS #1893)"}
  ]
 }

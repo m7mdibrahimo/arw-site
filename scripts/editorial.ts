@@ -485,6 +485,8 @@ export function newMedicalOutcome(draft: { title: string }, matched: { title: st
   const medical = /جراحة|عملية|المستشفى|إصابة|أزمة\s+صحية|الدماغ|العلاج/;
   const hit = draft.title.match(outcome);
   if (!hit || outcome.test(matched.title)) return null;
+  // «قاده إلى مصحة التعافي» is rehab for addiction, not the outcome of a surgery: Big Cass's one interview went out twice (INCIDENTS #1893)
+  if (/تعاف/.test(hit[0]) && /إدمان|مصحة|تعاطي/.test(`${draft.title}\n${matched.title}\n${matched.body}`)) return null;
   return medical.test(`${matched.title}\n${matched.body}`) ? hit[0] : null;
 }
 

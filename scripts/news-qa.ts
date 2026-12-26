@@ -3255,6 +3255,8 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   // «تومي دريمر: نجم WWE RAW هذا يحتاج إلى دفعة قوية» kept the source's «This WWE Raw Star» and hid Joe Hendry (INCIDENTS #1891)
   if (/(?<![ء-ي])[وبل]?(?:نجم|نجمة|مصارع|مصارعة|بطل|بطلة|أسطورة)\s+(?:[A-Za-z]+\s+){1,3}(?:السابق\s+|السابقة\s+)?(?:هذا|هذه)(?![ء-ي])/.test(t)
     || /(?<![ء-ي])[وبل]?(?:هذا|هذه)\s+(?:النجم|النجمة|المصارع|المصارعة)(?![ء-ي])/.test(t)) issues.push({ code: "vague_title_subject", severity: "error", field: "title", message: "العنوان بيقول «نجم WWE RAW هذا» من غير اسمه — اكتب اسم المصارع اللي في الخبر («تومي دريمر: جو هندري يحتاج إلى دفعة قوية»)", excerpt: t });
+  // «بيج كاس يكشف أن نجم WWE السابق قاده إلى مصحة التعافي» hid Shannon Moore in the middle of the headline (INCIDENTS #1893)
+  if (/(?<![ء-ي])[وف]?(?:أن|إن|لأن)\s+(?:نجم|نجمة|مصارع|مصارعة|بطل|بطلة|أسطورة)\s+(?:WWE|AEW|TNA|NJPW|ROH|MLW|AAA|CMLL|UFC|GCW)(?:\s+(?:RAW|NXT|SmackDown))?(?:\s+(?:السابق|السابقة|الحالي|الحالية|الشهير|الشهيرة|الأسبق|الصاعد|الصاعدة))*\s+(?:(?!جيه)[ء-ي]{3,}(?:ه|ها)|كان|كانت|هو|هي|سيكون|ستكون|يستحق|تستحق|ساعد|ساعدت|أنقذ|أنقذت|رفض|رفضت|طلب|طلبت)(?![ء-ي])/.test(t)) issues.push({ code: "vague_title_subject", severity: "error", field: "title", message: "العنوان بيقول «أن نجم WWE السابق…» من غير اسمه — اكتب اسم المصارع اللي في الخبر («بيج كاس يكشف أن شانون مور قاده إلى مصحة التعافي»)", excerpt: t });
   // «راكيل رودريغيز تتمنى لو أنها حصلت على نهاية واضحة لقصتها مع العضو السابق في فريق ذا جادجمنت داي» copied the
   // source's teaser and hid the one name the story is about (Carlito) — a headline that ends on «the former member of
   // <group>» must name him. Blocking+retryable: the writer retries with the name (INCIDENTS #1271). A name right after
