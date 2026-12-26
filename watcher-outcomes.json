@@ -1,8 +1,8 @@
 {
  "https://www.ringsidenews.com/tiffany-stratton-shady-elnahas-pack-pda-romantic-christmas-post": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-26T20:26:16.646Z",
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T20:50:15.159Z",
   "tries": 2,
   "lastTry": "2026-12-26T20:26:16.646Z",
   "checks": "4038feed5f"
