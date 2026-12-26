@@ -1,5 +1,15 @@
 [
   {
+    "id": 345640,
+    "link": "https://www.fightful.com/wrestling/twe-chattanooga-fools-holiday-results-12-11/",
+    "date": "2026-12-26T14:23:55",
+    "date_gmt": "2026-12-26T19:23:55",
+    "title": {
+      "rendered": "TWE Chattanooga Fools Holiday Results (12/11)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26142326/HaLMRWgXYAAO-vV.jpg.webp"
+  },
+  {
     "id": 345637,
     "link": "https://www.fightful.com/wrestling/the-righteous-reflect-on-their-tna-run-call-joining-the-promotion-the-right-move/",
     "date": "2026-12-26T14:07:18",
@@ -288,15 +298,5 @@
       "rendered": "Merry Christmas From Fightful"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/12/24224325/Screenshot-2025-12-24-at-10.43.09-PM.png"
-  },
-  {
-    "id": 345548,
-    "link": "https://www.fightful.com/wrestling/tyler-breeze-makes-roh-debut/",
-    "date": "2026-12-24T21:39:16",
-    "date_gmt": "2026-12-25T02:39:16",
-    "title": {
-      "rendered": "Tyler Breeze Makes ROH Debut"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/24213850/Screenshot-2026-12-24-at-9.33.41-PM.png"
   }
 ]
