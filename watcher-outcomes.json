@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2356673/wwe-smackdown-december-25-2026-3-things-hated-loved-opinion-review": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T09:14:50.505Z",
+  "tries": 3,
+  "lastTry": "2026-12-26T08:15:00.999Z",
+  "checks": "1a2d9bb6e3"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -13,14 +21,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-26T09:09:00.446Z"
- },
- "https://www.wrestlinginc.com/2356673/wwe-smackdown-december-25-2026-3-things-hated-loved-opinion-review": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Cody Rhodes (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-26T08:15:00.999Z",
-  "tries": 3,
-  "lastTry": "2026-12-26T08:15:00.999Z",
-  "checks": "1a2d9bb6e3"
  },
  "https://www.fightful.com/wrestling/cody-rhodes-vs-baron-corbin-mens-and-womens-us-title-bouts-more-set-for-1-1-wwe-smackdown": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
