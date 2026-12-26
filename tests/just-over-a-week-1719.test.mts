@@ -10,7 +10,7 @@ test("INCIDENTS #1719: «just over a week» is not «one week only»", () => {
 });
 
 test("INCIDENTS #1719: one channel is «قناة», and shows are not people", () => {
-  assert.equal(applyCorrections("على قنوات TBS ومنصة Max"), "على قناة TBS ومنصة Max");
+  assert.equal(applyCorrections("على قنوات TBS ومنصة Max"), "على قناة TBS ومنصة HBO Max");
   assert.equal(applyCorrections("عبر قنوات TNT وTBS"), "عبر قنوات TNT وTBS");
   assert.equal(applyCorrections("العروض المقرر إقامتهم في أمريكا"), "العروض المقرر إقامتها في أمريكا");
 });
