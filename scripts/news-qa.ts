@@ -4297,9 +4297,17 @@ export function fixDoubledWaw(text: string): string {
       words.has(w) && !words.has(`و${w}`) ? `${pre}${w}` : m);
 }
 
+/** «حركة rolling senton وحركة PME»: a move's name copied in small letters stopped the whole SmackDown report of 25 December
+ *  (lowercase_latin_phrase). Straight after «حركة» it is a move's name, so it takes its capitals: «حركة Rolling Senton» (INCIDENTS #1877). */
+export function capitalMoveNames(text: string): string {
+  return String(text || "").replace(/(?<![ء-ي])([وفبل]{0,2}(?:ال)?(?:حركة|حركتي|حركات|لحركة)\s+)([a-z][a-z'’-]+(?:\s+[a-z][a-z'’-]+){0,4})(?![A-Za-z0-9/.])/g,
+    (_m, pre: string, name: string) => pre + name.replace(/(^|[\s-])([a-z])/g, (_x, b: string, c: string) => b + c.toUpperCase()));
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
   text = text.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF\u00AD]/g, "");
+  text = capitalMoveNames(text);
   text = splitGluedBlocks(text);
   text = dropRepeatedListItem(text);
   text = dropFillerOpeners(text);
