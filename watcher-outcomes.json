@@ -1,4 +1,24 @@
 {
+ "https://www.fightful.com/wrestling/lucha-libre-aaa-guerra-de-titanes-preview-start-time-how-to-watch-location-12-26": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T15:37:38.783Z"
+ },
+ "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T15:36:37.795Z"
+ },
+ "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T15:36:37.665Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-26T15:36:37.588Z"
+ },
  "https://www.wrestlinginc.com/2353559/wwe-jbl-matt-jeff-hardy-believes-end-careers": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، مثنى متصل بضمير (انتصاريه/خسراه/لقبيهم) ممنوع — «فوزه مرتين»، «الذي خسروه/خسرته»، فعل مثنى («سينهيان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -14,21 +34,6 @@
   "tries": 4,
   "lastTry": "2026-12-26T15:33:09.649Z",
   "checks": "9bd66ba2cd"
- },
- "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T15:32:57.537Z"
- },
- "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T15:32:57.403Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-26T15:32:57.323Z"
  },
  "https://www.ringsidenews.com/titus-oneil-defends-vince-mcmahon-against-racism-accusations-his-2016-wwe-suspension": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2401,10 +2406,5 @@
   "tries": 3,
   "lastTry": "2026-12-19T17:28:14.367Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-now-teaming-with-la-knight-in-final-madison-square-garden-bout": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-19T17:12:27.207Z"
  }
 }
