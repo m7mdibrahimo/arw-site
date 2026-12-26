@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/violent-j-calls-out-internet-wrestling-community-ignoring-jcw-despite-years-national-touring": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T16:09:58.885Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2395,13 +2400,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T17:33:23.447Z"
- },
- "https://www.ringsidenews.com/tna-impact-spoiler-results-el-paso-texas-december-18-2026": {
-  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: الحدث الرئيسي (Main Event): نزال فردي — اكتب الفائز زي المصدر وبالماضي، التحديث شال فقرات الكواليس وتفاصيل النزالات من التقرير المنشور — اكتب التقرير كامل وزوّد الجديد",
-  "retry": true,
-  "at": "2026-12-19T17:29:27.340Z",
-  "tries": 6,
-  "lastTry": "2026-12-19T17:29:27.340Z",
-  "checks": "4279e32787"
  }
 }
