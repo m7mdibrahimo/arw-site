@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/titus-oneil-defends-vince-mcmahon-against-racism-accusations-his-2016-wwe-suspension": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T15:04:07.666Z"
+ },
  "https://www.fightful.com/wrestling/mjf-kazuchika-okada-is-pretty-much-a-wrestling-god": {
   "reason": "المراجعة رفضته: فعل مثنى («يؤديان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -2398,10 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-19T16:47:16.172Z"
- },
- "https://www.fightful.com/wrestling/spoiler-title-change-at-tna-impact-tapings": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T16:37:16.944Z"
  }
 }
