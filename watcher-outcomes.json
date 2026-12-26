@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/matt-hardy-reveals-tna-wrestling-interested-giving-him-creative-role": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T14:02:00.115Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2400,14 +2405,6 @@
   "at": "2026-12-19T15:49:25.136Z",
   "tries": 2,
   "lastTry": "2026-12-19T15:49:25.136Z",
-  "checks": "4279e32787"
- },
- "https://www.wrestlinginc.com/2347262/jbl-aew-tony-khan-billy-gunn-wwe-world-champion": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، فعل مثنى («يتفوقان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-19T15:44:40.391Z",
-  "tries": 1,
-  "lastTry": "2026-12-19T15:44:40.391Z",
   "checks": "4279e32787"
  }
 }
