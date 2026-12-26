@@ -1,18 +1,23 @@
 {
+ "https://www.fightful.com/wrestling/the-great-khali-says-working-with-the-undertaker-was-his-favorite-matchup-in-wwe-this-make-me-an-overnight-star": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-26T14:11:53.766Z"
+ },
  "https://www.fightful.com/wrestling/watch-the-toni-storm-tapes-episode-5-death": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T14:07:19.926Z"
+  "at": "2026-12-26T14:10:48.290Z"
  },
  "https://www.fightful.com/wrestling/details-on-mustafa-ali-leaving-tna-wrestling": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T14:07:19.789Z"
+  "at": "2026-12-26T14:10:48.183Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-return-john-cena-to-make-special-announcement-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-26T14:07:19.708Z"
+  "at": "2026-12-26T14:10:48.120Z"
  },
  "https://www.fightful.com/wrestling/the-great-khali-explains-who-suggested-he-use-a-chop-to-the-head-and-the-vice-grip-as-finishers": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2398,10 +2403,5 @@
   "tries": 6,
   "lastTry": "2026-12-18T17:59:24.734Z",
   "checks": "7b06f4b66e"
- },
- "https://www.ringsidenews.com/eric-bischoff-says-vince-russo-needs-therapy-admitting-he-regrets-wrestling-career": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-19T15:57:19.847Z"
  }
 }
