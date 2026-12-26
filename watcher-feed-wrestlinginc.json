@@ -1,5 +1,15 @@
 [
   {
+    "id": 2806355687,
+    "link": "https://www.wrestlinginc.com/2354975/wwe-jbl-booker-t-batista-backstage-fight/",
+    "date": "Sat, 26 Dec 2026 17:00:00 +0000",
+    "date_gmt": "2026-12-26T17:00:00.000Z",
+    "title": {
+      "rendered": "WWE HOFer JBL Recalls Backstage Fight Between Batista & Booker T"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-hofer-jbl-recalls-backstage-fight-between-batista-booker-t/l-intro-1798007757.jpg"
+  },
+  {
     "id": 2481758690,
     "link": "https://www.wrestlinginc.com/2354360/aew-kyle-fletcher-will-ospreay-explains-injury-changed-plans/",
     "date": "Sat, 26 Dec 2026 16:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AEW's Austin Creed Reacts To Former WWE Star Tyler Breeze Arriving In ROH"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-austin-creed-reacts-to-former-wwe-star-tyler-breeze-arriving-in-roh/l-intro-1798096202.jpg"
-  },
-  {
-    "id": 1368147720,
-    "link": "https://www.wrestlinginc.com/2356105/wwe-raw-main-event-sol-ruca-womens-intercontinental-title-ladder-match/",
-    "date": "Thu, 24 Dec 2026 14:30:00 +0000",
-    "date_gmt": "2026-12-24T14:30:00.000Z",
-    "title": {
-      "rendered": "Sol Ruca Announces Herself For Women's IC Ladder Match On Upcoming WWE Raw"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/sol-ruca-announces-herself-for-womens-ic-ladder-match-on-upcoming-wwe-raw/l-intro-1798094406.jpg"
   }
 ]
