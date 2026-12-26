@@ -4346,6 +4346,17 @@ export function outletPraiseNotHisWords(body: string, source: string): string {
     .replace(/،\s*(?:مشيرة|مؤكدة|موضحة|مضيفة) (?:إلى )?أنها نالت إعجاب/g, "، ونالت إعجاب");
 }
 
+/** «نظرا لكونهما يؤديان الشخصيات الشريرة»: dualPronounsToPlural makes the pronoun «لكونهم» and its verb stayed dual, so the check
+ *  refused the MJF/Okada story in every try. Right after a plural «-هم» pronoun the verb is plural whatever its root, and «يؤديان دور/شخصية»
+ *  is always people. «يستهان/يستعان بهم» are passive singulars and stay (INCIDENTS #1885). Idempotent. */
+export function pluralVerbAfterTheirs(text: string): string {
+  const plural = (pre: string, stem: string) => `${pre}${stem.replace(/ي$/, "")}ون`;
+  return String(text || "")
+    .replace(/(?<![ء-ي])([وف]?(?:لكونهم|كونهم|بكونهم|لأنهم|بأنهم|أنهم|إنهم|لكنهم)\s+(?:(?:لا|قد)\s+)?س?)(ي(?!ستهان|ستعان)[ء-ي]{3,6})ان(?![ء-ي])/g,
+      (_m, pre: string, stem: string) => plural(pre, stem))
+    .replace(/(?<![ء-ي])([وف]?س?)يؤديان(?=\s+(?:ال)?(?:دور|أدوار|شخصي|شخصيات|عروض|حرك))/g, "$1يؤدون");
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
   text = text.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF\u00AD]/g, "");
@@ -4364,6 +4375,7 @@ export function autoFix(text: string): string {
   text = text.replace(/(\d+[.,٫]\d+)\s+درجات(?![\u0621-\u064A])/g, "$1 درجة");
   text = dualPronounsToPlural(text);
   text = feminineTheirsAfterWomen(text);
+  text = pluralVerbAfterTheirs(text);
   text = teamVerbSingular(text);
   text = showRelativeMasculine(text);
   // «مواجهة بين فريق A ضد فريق B» mixes two ways of naming a match; «بين» goes, «A ضد B» stays (INCIDENTS #1247)
