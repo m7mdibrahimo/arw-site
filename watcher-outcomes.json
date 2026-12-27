@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-27T22:05:09.852Z",
+  "tries": 3,
+  "lastTry": "2026-12-27T22:05:09.852Z",
+  "checks": "d62cc7eded"
+ },
+ "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
+  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-27T22:04:48.869Z",
+  "tries": 9,
+  "lastTry": "2026-12-27T22:04:48.869Z",
+  "checks": "d62cc7eded"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -59,28 +75,12 @@
   "lastTry": "2026-12-27T21:38:41.890Z",
   "checks": "d62cc7eded"
  },
- "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-27T21:33:05.958Z",
-  "tries": 2,
-  "lastTry": "2026-12-27T21:33:05.958Z",
-  "checks": "d62cc7eded"
- },
  "https://www.ringsidenews.com/rob-van-dam-reveals-how-breaking-his-wrist-led-creation-five-star-frog-splash": {
   "reason": "المراجعة رفضته: حرف مكتوب مرتين في أول الكلمة بعد «ال» («الععد»، «الششهيرة») — غلطة كتابة",
   "retry": true,
   "at": "2026-12-27T21:04:24.856Z",
   "tries": 1,
   "lastTry": "2026-12-27T21:04:24.856Z",
-  "checks": "82711d4c1a"
- },
- "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-27T21:03:16.021Z",
-  "tries": 8,
-  "lastTry": "2026-12-27T21:03:16.021Z",
   "checks": "82711d4c1a"
  },
  "https://www.wrestlinginc.com/2355705/wwe-jevon-evans-seth-rollins-cm-punk-suspicious-storyline": {
