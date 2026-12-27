@@ -1270,7 +1270,9 @@ export function sanitizeAIWatermarks(text: string): string {
     // 5. Clean up "---" separators that AI added garbage chars to (e.g. "---ক্ষার")
     .replace(/^---[\s\S]{0,30}$/gm, "---")
     // 6. Remove typical AI-generated robotic fillers
-    .replace(/(?:في\s+الختام|ختاماً|ختاما|في\s+نهاية\s+المطاف|من\s+الجدير\s+بالذكر\s+أن|جدير\s+بالذكر\s+أن|تجدر\s+الإشارة\s+إلى\s+أن|تجدر\s+الإشارة\s+بان|تجدر\s+الاشارة\s+الى\s+ان)\s*[:،,]?\s*/gi, "")
+    //    «ختاما / في الختام» are filler only where a sentence opens: «تستحق ختاما رائعا» lost its noun and went out as «تستحق رائعا» (INCIDENTS #1897)
+    .replace(/(^|[\n.!؟:»"][^\S\n]*)(و?)(?:في[^\S\n]+الختام|ختاماً|ختاما)(?![ء-ي\u064B-\u0652])[^\S\n]*[:،,]?[^\S\n]*/g, "$1$2")
+    .replace(/(?:في\s+نهاية\s+المطاف|من\s+الجدير\s+بالذكر\s+أن|جدير\s+بالذكر\s+أن|تجدر\s+الإشارة\s+إلى\s+أن|تجدر\s+الإشارة\s+بان|تجدر\s+الاشارة\s+الى\s+ان)\s*[:،,]?\s*/gi, "")
     // 7. Clean up multiple horizontal spaces (except newlines)
     .replace(/[^\S\r\n]+/g, " ")
     // 8. Clean up excessive blank lines (max 2 newlines)
