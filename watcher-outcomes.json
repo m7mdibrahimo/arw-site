@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/nikki-bella-admits-shes-still-hoping-find-true-love-confirming-shes-single": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T22:54:12.008Z"
+ },
+ "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T22:53:02.443Z",
+  "tries": 9,
+  "lastTry": "2026-12-27T22:04:48.869Z",
+  "checks": "d62cc7eded"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -57,14 +70,6 @@
   "at": "2026-12-27T22:13:16.967Z",
   "tries": 4,
   "lastTry": "2026-12-27T22:13:16.967Z",
-  "checks": "d62cc7eded"
- },
- "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
-  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-27T22:04:48.869Z",
-  "tries": 9,
-  "lastTry": "2026-12-27T22:04:48.869Z",
   "checks": "d62cc7eded"
  },
  "https://www.ringsidenews.com/jacob-kasper-mourns-loss-his-grandfather-heartbreaking-instagram-post": {
@@ -2407,10 +2412,5 @@
   "tries": 2,
   "lastTry": "2026-12-20T19:44:42.967Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/megan-bayne-defeats-thunder-rosa-at-aew-worlds-end-buy-in": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T20:14:34.185Z"
  }
 }
