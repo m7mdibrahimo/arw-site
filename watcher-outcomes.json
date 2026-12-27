@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-27T21:16:26.606Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T21:16:26.606Z",
+  "checks": "82711d4c1a"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2401,13 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T20:04:09.588Z"
- },
- "https://www.wrestlinginc.com/2349479/aew-tony-schiavone-provides-update-mike-tenay": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T19:58:42.641Z",
-  "tries": 1,
-  "lastTry": "2026-12-20T19:39:01.957Z",
-  "checks": "4279e32787"
  }
 }
