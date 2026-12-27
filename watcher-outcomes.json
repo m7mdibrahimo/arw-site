@@ -43,6 +43,14 @@
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
  },
+ "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
+  "reason": "المراجعة رفضته: نفس العبارة (٣ كلمات أو أكتر) مكتوبة مرتين ورا بعض («في مركز أداء WWE في مركز أداء WWE») — اكتبها مرة واحدة، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
+  "retry": true,
+  "at": "2026-12-27T18:52:09.203Z",
+  "tries": 4,
+  "lastTry": "2026-12-27T18:52:09.203Z",
+  "checks": "7795ca5a4c"
+ },
  "https://www.ringsidenews.com/rob-van-dam-explains-why-hes-become-more-selective-about-wrestling-bookings": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -52,14 +60,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-27T18:45:27.032Z"
- },
- "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-27T18:45:11.553Z",
-  "tries": 3,
-  "lastTry": "2026-12-27T18:45:11.553Z",
-  "checks": "7795ca5a4c"
  },
  "https://www.ringsidenews.com/michael-cole-reveals-real-reason-he-doesnt-script-his-biggest-wwe-commentary-calls": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
