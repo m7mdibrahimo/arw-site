@@ -1319,6 +1319,43 @@ export function fixTeamListFirstName(body: string, source: string, names: Record
   return out;
 }
 
+/** «إم إف تي (تاما تونغا وجاكوب فاتو)» for "The MFTs (Tama Tonga & Talla Tonga)" (Wilkes-Barre results, INCIDENTS #1904): Fatu won
+ *  another match on the same card, so no check missed him. When the source's brackets and the story's share every member but
+ *  one, and the odd one in the story is another glossary wrestler, the source's member takes his place. */
+export function teamListMemberFromSource(body: string, source: string, names: Record<string, string>): string {
+  const lists = [...String(source || "").replace(/&amp;/g, "&").matchAll(/\(([^()\n]{5,120})\)/g)]
+    .map(m => m[1].split(/\s*(?:,|&|\band\b)\s*/).filter(Boolean))
+    .filter(l => l.length >= 2 && l.every(en => /^[ء-ي]+(?: [ء-ي]+)+$/.test(names[en] || "")));
+  if (!lists.length) return body;
+  const spellings = new Map<string, string[]>();
+  for (const [en, ar] of Object.entries(names)) spellings.set(ar, [...(spellings.get(ar) || []), en]);
+  return String(body || "").replace(/\(([^()\n]+)\)/g, (all, inside: string) => {
+    if (lists.some(l => l.every(en => inside.includes(names[en])))) return all;
+    for (const list of lists) {
+      const absent = list.filter(en => !inside.includes(names[en]));
+      if (absent.length !== 1) continue;
+      const rest = list.filter(en => en !== absent[0]).reduce((t, en) => t.replace(names[en], " "), inside).replace(/[،,]/g, " ").replace(/\s+/g, " ").trim()
+        .replace(/ و$/, "").replace(/^و /, "");
+      const odd = [rest, rest.replace(/^و/, "")].find(t => spellings.has(t));
+      if (!odd) continue;
+      // another spelling of the same wrestler shares a word of his English name
+      const words = absent[0].toLowerCase().split(/\s+/);
+      if (spellings.get(odd)!.some(en => en.toLowerCase().split(/\s+/).some(w => words.includes(w)))) continue;
+      return all.replace(odd, names[absent[0]]);
+    }
+    return all;
+  });
+}
+
+/** «ليصطدم رودز بالأرض وجها لوجه» for "landing face first on the mat" (INCIDENTS #1904): «وجها لوجه» is face to face. */
+export function faceFirstNotFaceToFace(text: string, source: string): string {
+  const src = String(source || "");
+  const at = /[^.\n]{0,160}\bface[- ]first\b[^.\n]{0,80}/i.exec(src);
+  if (!at) return text;
+  const face = /\b(?:her|she)\b/i.test(at[0]) && !/\b(?:his|he|him)\b/i.test(at[0]) ? "وجهها" : "وجهه";
+  return String(text || "").replace(/((?<![ء-ي])[ولفي]*(?:صطدم|سقط|هبط|رتطم|وقع|اصطدم|ارتطم|يسقط|تصطدم|تسقط|ترتطم)ت?(?![ء-ي])[^.،\n]{0,60}?) وجها لوجه(?! (?:مع|أمام))/g, `$1 على ${face}`);
+}
+
 /** «He also posted a video of his badly swollen ankle» written «نشر بانديدو لاحقا صورة لكاحله» (INCIDENTS #1819). Only when
  *  the source posts a video and names no picture at all, and only before a word that needs no agreement («صورة جديدة» stays). */
 export function videoNotPhoto(text: string, source: string): string {
