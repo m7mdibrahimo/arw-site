@@ -1,13 +1,21 @@
 {
+ "https://www.fightful.com/wrestling/masked-man-lays-out-pagano-el-carnicero-psycho-circus-shakes-hands-with-psycho-clown-at-aaa-guerra-de-titanes": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-27T02:56:50.532Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T02:56:50.532Z",
+  "checks": "640392262f"
+ },
  "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-two-results-12-26": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-27T02:52:42.040Z"
+  "at": "2026-12-27T02:55:53.663Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T02:52:41.825Z",
+  "at": "2026-12-27T02:55:53.404Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
@@ -2398,13 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T04:50:51.236Z"
- },
- "https://www.fightful.com/wrestling/new-level-young-bucks-confrontation-takes-place-at-aew-worlds-end-match-agreed-upon-for-2027": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-20T04:29:47.245Z",
-  "tries": 1,
-  "lastTry": "2026-12-20T04:29:47.245Z",
-  "checks": "4279e32787"
  }
 }
