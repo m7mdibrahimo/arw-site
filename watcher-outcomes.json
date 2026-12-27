@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/amanda-huber-says-grief-still-feels-just-heavy-six-years-brodie-lees-death": {
+  "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء",
+  "retry": true,
+  "at": "2026-12-27T06:56:51.043Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T06:56:51.043Z",
+  "checks": "2fe9d03afc"
+ },
  "https://www.fightful.com/wrestling/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2397,14 +2405,6 @@
   "at": "2026-12-20T07:53:23.004Z",
   "tries": 5,
   "lastTry": "2026-12-20T07:35:01.505Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-one-results-12-19": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نهائي بطولة تحديد المنافس الأول على بطولة الكروزرويت العالمية، الحدث الرئيسي: نزال حراس الطوق على بطولة AAA ميغا — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-20T07:43:47.812Z",
-  "tries": 9,
-  "lastTry": "2026-12-20T07:43:47.812Z",
   "checks": "4279e32787"
  }
 }
