@@ -39,3 +39,9 @@ test("the home page's head is a few plain names, never a list of searches (INCID
 test("no page's head carries another site's name (INCIDENTS #1849)", () => {
   assert.ok(!/واتش ريسلينج \||Watch Wrestling\)|"Watch Wrestling"/.test(fs.readFileSync("pages/shows.njk", "utf-8")));
 });
+
+test("the home page leaves «الأخير» to each program's newest show page (owner 2026-12-27)", () => {
+  // «عرض الرو الأخير» in its description and structured data asked Google for the searches the show pages are for
+  const head = home.slice(0, home.search(/<\/head>/i));
+  assert.doesNotMatch(head.replace(/\{#[\s\S]*?#\}/g, ""), /عرض الرو الأخير|عرض الرو الاخير|سماك داون الأخير|سماك داون الاخير/);
+});
