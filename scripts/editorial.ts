@@ -381,6 +381,18 @@ export function olderStatementStories(draft: ArticleDraft, news: NewsFile[], now
     && names.filter(name => n.title.includes(name)).length >= 2).sort((a, b) => b.date - a.date).slice(0, 2);
 }
 
+// Tony Khan's pick of Mercedes Moné as the MVP of 2026 (15 December) came back from Wrestling Inc 12 days later, from the same
+// interview (INCIDENTS #1903). A pick of the year is made once: both headlines name the same two people and a «الأفضل».
+const PICK_NEWS = /(?:^|\s)و?[يت](?:ختار|سمي|علن|حدد|رشح|صف)(?=\s)[^.]*(?<![ء-ي])[كب]?(?:ال)?أفضل(?![ء-ي])/;
+export function olderPickStories(draft: ArticleDraft, news: NewsFile[], now = Date.now(), days = 30): NewsFile[] {
+  if (!PICK_NEWS.test(draft.title)) return [];
+  const names = [...new Set(draft.tags)].filter(tag => /[\u0600-\u06FF]/.test(tag) && tag.trim().includes(" ")
+    && !/مصارعة|عروض|أخبار|بطولة|كلاسيك/.test(tag) && draft.title.includes(tag));
+  if (names.length < 2) return [];
+  return news.filter(n => now - n.date > 48 * 3600_000 && now - n.date <= days * 86400_000 && PICK_NEWS.test(n.title)
+    && names.filter(name => n.title.includes(name)).length >= 2).sort((a, b) => b.date - a.date).slice(0, 2);
+}
+
 export function findDuplicateCandidates(draft: ArticleDraft, news: NewsFile[], now = Date.now(), hours = 48): NewsFile[] {
   const t = tokens(draft.title);
   const b = tokens(draft.body.slice(0, 1500));
@@ -403,7 +415,7 @@ export function findDuplicateCandidates(draft: ArticleDraft, news: NewsFile[], n
     .sort((x, y) => y.score - x.score)
     .slice(0, 5)
     .map(x => x.n)
-    .concat([...new Set([...olderContractStories(draft, news, now), ...olderStatementStories(draft, news, now)])]);
+    .concat([...new Set([...olderContractStories(draft, news, now), ...olderStatementStories(draft, news, now), ...olderPickStories(draft, news, now)])]);
 }
 
 export function duplicatePrompt(draft: ArticleDraft, candidates: NewsFile[]): string {

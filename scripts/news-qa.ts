@@ -1161,7 +1161,11 @@ export function careerChangeNotInSource(title: string, source: string): string {
  *  roster (Jon Moxley was the runner-up), and «أفضل مصارعة» says best among the women only. Not the wrestler named MVP. */
 export function mvpIsWholeRoster(text: string, source: string): string {
   if (!/\bmost valuable (?:wrestler|performer|player)\b|['’]s (?:\d{4} )?MVP\b|\bMVP (?:of|for) (?:the year|\d{4}|AEW|WWE|TNA)\b/i.test(source) || /\bwom[ae]n['’]s MVP\b/i.test(source)) return text;
-  return text.replace(/(?<![\u0621-\u064A])ك?أفضل مصارعة في ((?:اتحاد )?[A-Z]{3,4})(?![A-Za-z])/g, "الأفضل بين نجوم $1");
+  // «كأفضل مصارعة لعام 2026», with no promotion after it, went past this (INCIDENTS #1903): the only promotion in the source is the one meant.
+  const promos = new Set(source.match(/\b(?:WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|MLW|NXT)\b/g) || []);
+  const roster = promos.size === 1 ? [...promos][0] : "الاتحاد";
+  return text.replace(/(?<![\u0621-\u064A])ك?أفضل مصارعة في ((?:اتحاد )?[A-Z]{3,4})(?![A-Za-z])/g, "الأفضل بين نجوم $1")
+    .replace(/(?<![\u0621-\u064A])ك?أفضل مصارعة (?:لعام|في عام|خلال عام|في) (?=20\d\d(?!\d))/g, `الأفضل بين نجوم ${roster} لعام `);
 }
 
 /** «أشاد بإيليا دراغونوف على أدائه الحالي في WWE» for "for his current work in AEW" (Tony Khan story, INCIDENTS #1685): the
@@ -4610,6 +4614,19 @@ export function womenPluralForms(text: string): string {
     .replace(/[^.!؟\n]+/g, (sentence) => sentence.search(dual) < 0 ? sentence : sentence
       .replace(dual, (_m, w, p) => w + parts[p])
       .replace(/(?<![ء-ي])([وفبل]?)(بمفرد|وحد|خسارت|هزيمت|فوز|خلف|وراء)هم(?![ء-ي])/g, "$1$2هن"));
+}
+
+/** «يتحدث عن فصل نفسه عن فريق ذا بلودلاين» for "separating himself from The Bloodline" (Zilla Fatu, INCIDENTS #1903): «فصل» reads as a firing. */
+export function separatingIsDistance(text: string, source: string): string {
+  if (!/\bseparat\w+ (?:him|her|them)sel(?:f|ves)\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وبل]?)فصل نفس(ه|ها) عن(?![ء-ي])/g, "$1ابتعاد$2 عن");
+}
+
+/** «المدربين والوكلاء» for a wrestling company's "coaches" and "agents" (Paul London, INCIDENTS #1903): a backstage agent produces the
+ *  matches, and «وكلاء» reads as the wrestlers' business agents. */
+export function backstageAgents(text: string, source: string): string {
+  if (!/\bcoaches\b[^.\n]{0,40}\bagents\b|\bagents\b[^.\n]{0,40}\bcoaches\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وبل]?المدربين) والوكلاء(?![ء-ي])/g, "$1 ومنتجي النزالات");
 }
 
 /** «نزال فرق سباعي» for a seven-on-seven match (AEW Halftime Havoc, INCIDENTS #1899): «سداسي» counts everyone in the match, so
