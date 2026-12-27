@@ -1,44 +1,36 @@
 {
- "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-27T21:33:05.958Z",
-  "tries": 2,
-  "lastTry": "2026-12-27T21:33:05.958Z",
-  "checks": "d62cc7eded"
- },
  "https://www.fightful.com/wrestling/tessa-blanchard-and-esfinge-marry": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-27T21:28:43.700Z",
-  "tries": 5,
-  "lastTry": "2026-12-27T21:28:43.700Z",
+  "at": "2026-12-27T21:38:41.890Z",
+  "tries": 6,
+  "lastTry": "2026-12-27T21:38:41.890Z",
   "checks": "d62cc7eded"
  },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T21:27:38.342Z"
+  "at": "2026-12-27T21:38:29.166Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T21:27:37.953Z"
+  "at": "2026-12-27T21:38:28.814Z"
  },
  "https://www.fightful.com/wrestling/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T21:27:37.725Z"
+  "at": "2026-12-27T21:38:28.602Z"
  },
  "https://www.fightful.com/wrestling/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T21:27:37.558Z"
+  "at": "2026-12-27T21:38:28.444Z"
  },
  "https://www.fightful.com/wrestling/masked-man-lays-out-pagano-el-carnicero-psycho-circus-shakes-hands-with-psycho-clown-at-aaa-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T21:27:37.419Z",
+  "at": "2026-12-27T21:38:28.306Z",
   "tries": 4,
   "lastTry": "2026-12-27T03:32:53.962Z",
   "checks": "640392262f"
@@ -46,7 +38,7 @@
  "https://www.fightful.com/wrestling/rey-mysterio-delivers-post-match-speech-after-final-msg-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T21:27:37.281Z",
+  "at": "2026-12-27T21:38:28.174Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:49:42.998Z",
   "checks": "640392262f"
@@ -54,10 +46,18 @@
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T21:27:36.980Z",
+  "at": "2026-12-27T21:38:27.894Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
+ },
+ "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-27T21:33:05.958Z",
+  "tries": 2,
+  "lastTry": "2026-12-27T21:33:05.958Z",
+  "checks": "d62cc7eded"
  },
  "https://www.ringsidenews.com/rob-van-dam-reveals-how-breaking-his-wrist-led-creation-five-star-frog-splash": {
   "reason": "المراجعة رفضته: حرف مكتوب مرتين في أول الكلمة بعد «ال» («الععد»، «الششهيرة») — غلطة كتابة",
