@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-27T22:13:16.967Z",
+  "tries": 4,
+  "lastTry": "2026-12-27T22:13:16.967Z",
+  "checks": "d62cc7eded"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -42,14 +50,6 @@
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
- },
- "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-27T22:05:09.852Z",
-  "tries": 3,
-  "lastTry": "2026-12-27T22:05:09.852Z",
-  "checks": "d62cc7eded"
  },
  "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
   "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
