@@ -1374,6 +1374,14 @@ export function happyToHaveNotFirstPick(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])ل?كان ([ء-ي]+(?: [ء-ي]+)?) (?:هو )?أول (?:اسم|مصارع|نجم|شخص) (?:سيختاره|يختاره|يتعاقد معه|سيتعاقد معه)(?![ء-ي])/g, "لأسعده أن يكون $1 ضمن نجومه");
 }
 
+/** «بطل WWE كودي رودز» while Sami Zayn holds the title (Gable and Corbin stories, INCIDENTS #1907): the bot remembered an old
+ *  champion. When the source never speaks of a WWE/Undisputed champion or championship, the title is dropped: «نجم WWE». */
+export function championNotInSource(text: string, source: string): string {
+  const src = String(source || "").replace(/&nbsp;|\s+/g, " ");
+  if (/\b(?:WWE|Undisputed)(?:['’]s)? (?:(?:Undisputed|Universal|World|Heavyweight|WWE) )*(?:champ|title|gold|belt)|\bthe (?:(?:reigning|current|new|defending) )?champ(?:ion)?\b|\bchampion (?:Cody|Sami)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])(?<p>[ولبك]?)بطل (?:اتحاد )?WWE(?: بلا منازع)?(?! (?:ال|لل|ل[ء-ي]|في|سابق|السابق|بلا)|[A-Za-z]| [A-Z])/g, "$<p>نجم WWE");
+}
+
 /** «ليصطدم رودز بالأرض وجها لوجه» for "landing face first on the mat" (INCIDENTS #1904): «وجها لوجه» is face to face. */
 export function faceFirstNotFaceToFace(text: string, source: string): string {
   const src = String(source || "");
