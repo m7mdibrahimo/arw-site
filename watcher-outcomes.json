@@ -1,4 +1,9 @@
 {
+ "https://www.fightful.com/wrestling/zack-sabre-jr-ive-never-cared-about-trends-in-pro-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T15:54:45.231Z"
+ },
  "https://www.ringsidenews.com/mjf-calls-aew-television-white-hot-takes-shot-aew-grifters": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -7,22 +12,22 @@
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T15:40:22.741Z"
+  "at": "2026-12-27T15:43:29.103Z"
  },
  "https://www.fightful.com/wrestling/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T15:40:22.452Z"
+  "at": "2026-12-27T15:43:28.832Z"
  },
  "https://www.fightful.com/wrestling/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T15:40:22.255Z"
+  "at": "2026-12-27T15:43:28.633Z"
  },
  "https://www.fightful.com/wrestling/masked-man-lays-out-pagano-el-carnicero-psycho-circus-shakes-hands-with-psycho-clown-at-aaa-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T15:40:22.095Z",
+  "at": "2026-12-27T15:43:28.471Z",
   "tries": 4,
   "lastTry": "2026-12-27T03:32:53.962Z",
   "checks": "640392262f"
@@ -30,7 +35,7 @@
  "https://www.fightful.com/wrestling/rey-mysterio-delivers-post-match-speech-after-final-msg-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T15:40:21.933Z",
+  "at": "2026-12-27T15:43:28.305Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:49:42.998Z",
   "checks": "640392262f"
@@ -38,7 +43,7 @@
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T15:40:21.576Z",
+  "at": "2026-12-27T15:43:27.950Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
@@ -2398,10 +2403,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-20T15:40:09.761Z"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-i-think-that-the-person-you-see-in-the-ring-is-deep-inside-me": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T15:18:14.645Z"
  }
 }
