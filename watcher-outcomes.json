@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-27T20:00:18.084Z",
+  "tries": 6,
+  "lastTry": "2026-12-27T20:00:18.084Z",
+  "checks": "a3c18f1445"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -42,14 +50,6 @@
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
- },
- "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-27T19:47:22.599Z",
-  "tries": 5,
-  "lastTry": "2026-12-27T19:47:22.599Z",
-  "checks": "a3c18f1445"
  },
  "https://www.fightful.com/wrestling/ava-brooks-wins-nwa-into-the-fire-competition-earns-nwa-contract": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
