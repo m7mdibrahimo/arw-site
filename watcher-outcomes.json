@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/michael-cole-reveals-real-reason-he-doesnt-script-his-biggest-wwe-commentary-calls": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T18:40:47.352Z"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2401,10 +2406,5 @@
   "tries": 2,
   "lastTry": "2026-12-20T18:27:51.312Z",
   "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/aew-revolution-ticket-prices-already-slashed-before-general-public-sale": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T18:12:30.832Z"
  }
 }
