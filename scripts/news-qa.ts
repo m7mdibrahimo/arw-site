@@ -1457,6 +1457,35 @@ export function experienceNotSaid(body: string, source: string): string {
   return String(body || "").replace(/،? (?:حيث|كما|وقد) (?:أكد|أوضح|أضاف|قال)ت?(?: [ء-ي]+){0,3} (?:أن|إن) خبرت(?:ه|ها) الطويلة (?:ت|ج)[ء-ي]+[^.\n]*(?=\.)/g, "");
 }
 
+/** «"What Do You Wanna Talk About? with كودي رودز"» (Paul Heyman, INCIDENTS #1912): the host's name inside an English programme title stays
+ *  English, as the source writes it («with Cody Rhodes»). */
+export function hostInEnglishTitle(text: string, source: string, names: Record<string, string>): string {
+  let out = String(text || "");
+  if (!/[A-Za-z?!] with [ء-ي]/i.test(out)) return out;
+  for (const [en, ar] of Object.entries(names || {})) {
+    if (!en || !ar || !/[ء-ي]/.test(ar) || !out.includes(ar.trim())) continue;
+    const esc = (t: string) => t.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    if (!new RegExp(`\\bwith ${esc(en)}(?![A-Za-z])`, "i").test(source || "")) continue;
+    out = out.replace(new RegExp(`(?<=[A-Za-z?!] )(with) ${esc(ar)}(?![ء-ي])`, "gi"), (_m, w: string) => `${w} ${en.trim()}`);
+  }
+  return out;
+}
+
+const RECENT_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+/** «نفذها مؤخرا جيفون إيفانز» for "More recently, … during the November 6, 2024, episode" (RVD, INCIDENTS #1912): two years ago is not
+ *  «مؤخرا». Only when that is the source's one "recently" and the story's one «مؤخرا». */
+export function recentlyIsDated(body: string, source: string, now: Date = new Date()): string {
+  const said = String(source || "").split(/(?<=[.!?])\s+(?=[A-Z“"])|\n+/).filter((x) => /\brecent(?:ly)?\b/i.test(x));
+  if (said.length !== 1 || (String(body || "").match(/(?<![ء-ي])مؤخرا(?![ء-ي])/g) || []).length !== 1) return body;
+  const dates = [...said[0].matchAll(new RegExp(`\\b(${RECENT_EN.join("|")})(?: \\d{1,2}(?:st|nd|rd|th)?)?,? (20\\d\\d)\\b`, "g"))];
+  if (dates.length !== 1) return body;
+  const m = RECENT_EN.indexOf(dates[0][1]), y = Number(dates[0][2]);
+  if ((now.getUTCFullYear() - y) * 12 + now.getUTCMonth() - m < 6) return body;
+  const sentence = String(body).match(/[^.\n]*(?<![ء-ي])مؤخرا(?![ء-ي])[^.\n]*/)![0];
+  if (sentence.includes(String(y))) return body;
+  return body.replace(/(?<![ء-ي])مؤخرا(?![ء-ي])/, `في ${AR_MONTHS[m]} ${y}`);
+}
+
 /** «لكان غيبل أول اسم يختاره» for "he'd be happy to have someone like Gable compete in his promotion" (INCIDENTS #1905). */
 export function happyToHaveNotFirstPick(text: string, source: string): string {
   if (!/\bhappy to have\b/i.test(source || "") || /\bfirst (?:pick|name|choice|guy|person|one|call)\b|\bnumber one\b/i.test(source || "")) return text;
@@ -1838,6 +1867,10 @@ export function titleVagueTopic(title: string): string | null {
   // «WWE SmackDown: تفاصيل نزالات عرض 25 ديسمبر 2026 وكواليسه» copied «Full Match Card and Backstage Notes Revealed» and
   // named not one match (INCIDENTS #1806).
   if (/^(?:[^:]{2,40}:\s*)?(?:ال)?تفاصيل\s+(?:ال)?(?:نزالات|مواجهات|بطاقة|قائمة)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:[وف]?[يت](?!فاصيل)[ء-ي]{2,}|قد|سي[ء-ي]{3,}|ضد)(?![ء-ي])/.test(t)) return t;
+  // «جيفون إيفانز يعبر عن ارتيابه من قصة مستمرة في WWE» copied «Suspicious Of One Ongoing WWE Storyline» and hid the two
+  // stars it is about (Punk and Rollins) (INCIDENTS #1912).
+  const someStory = t.match(/(?<![ء-ي])[بل]?(?:قصة|أحداث|إحدى القصص)\s+(?:مستمرة|جارية|حالية|الحالية|المستمرة|الجارية)(?:\s+(?:في|داخل)\s+(?:اتحاد\s+)?(?:WWE|AEW|TNA))?$/);
+  if (someStory) return someStory[0];
   // «تفاصيل حول برنامج واقعي محتمل يجمع بين …» copied «Details On A Potential …» and kept the news (TKO people back it)
   // for the text (INCIDENTS #1828). A colon says it and stays.
   if (/^(?:ال)?تفاصيل\s+(?:حول|عن|بشأن|بخصوص)\s[^:]*$/.test(t)) return t;
@@ -5409,7 +5442,7 @@ export function fixShortenedFirstNames(text: string, source: string): string {
 // show the source names in English keeps its English name in the Arabic story (editorial/style-guide.md). Returns the
 // names the source gives that the story translated away (the story speaks of «برنامج/بودكاست» but never names it).
 export const KNOWN_PODCASTS = [
-  "Kliq This", "What Do You Want To Talk About?", "Busted Open", "Grilling JR", "83 Weeks", "Something to Wrestle",
+  "Kliq This", "What Do You Want To Talk About?", "What Do You Wanna Talk About?", "Busted Open", "Grilling JR", "83 Weeks", "Something to Wrestle",
   "Talk Is Jericho", "Insight with Chris Van Vliet", "Out of Character", "Marking Out", "The Bump", "Bear Hug",
   "Gabby AF", "The Ringer Wrestling Show", "Wrestling Observer Radio", "Wrestling with Freddie", "Notsam Wrestling",
   "Ariel Helwani Show", "The Kurt Angle Show", "Oh You Didn't Know", "Hey! (EW)", "Partners in Rhyme",
