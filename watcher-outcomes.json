@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/headbangers-go-out-bang-final-wrestling-match-together": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T14:49:13.498Z"
+ },
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2398,10 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T14:09:20.785Z"
- },
- "https://www.fightful.com/wrestling/brian-cage-says-he-is-more-on-point-on-the-road-than-he-is-at-home-when-it-comes-to-maintaining-his-physique": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T14:00:33.699Z"
  }
 }
