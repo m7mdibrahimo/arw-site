@@ -1,4 +1,13 @@
 {
+  "20261227053703-نتائج-عرض-aaa-guerra-de-titanes-الليلة-الثانية-لا-كاتالينا-تدافع-عن-اللقب.md": {
+    "lastSeenHash": "86e55f79e96e10f24d84f31acb3fb6e9161db079",
+    "lastChangeAt": 1798342541627,
+    "lastRegenAt": 0,
+    "rewrites": 0,
+    "generatedResults": 3,
+    "generatedHash": "86e55f79e96e10f24d84f31acb3fb6e9161db079",
+    "generatedLength": 887
+  },
   "20261227032652-نتائج-عرض-wwe-main-event-23-ديسمبر-2026-تايتوم-باكسلي-تواجه-نيا-جاكس-وخطط-لبطولة-القارات-للسيدات.md": {
     "lastSeenHash": "be9010ef7caddd2c0905bdd6570d24404c433179",
     "lastChangeAt": 1798331785682,
@@ -9,13 +18,13 @@
     "generatedLength": 668
   },
   "20261227010000-نتائج-عرض-aew-collision-26-ديسمبر-2026-نزال-يجمع-بين-ذا-دوجز-وذا-كونجلوميريشن-ومشاركة-مارينا-شافير.md": {
-    "lastSeenHash": "2768c54803634b525d28935bc3ac9255778d8cb8",
-    "lastChangeAt": 1798342117188,
+    "lastSeenHash": "315c39b65ea9a86869466536d62430cca7de337a",
+    "lastChangeAt": 1798342541627,
     "lastRegenAt": 1798341430463,
     "rewrites": 1,
     "generatedResults": 8,
     "generatedHash": "85edd93b75c3bdab428f7cbfd3409f029c903cf7",
     "generatedLength": 15897,
-    "lastRefusedAt": 0
+    "lastRefusedAt": 1798342541627
   }
 }
