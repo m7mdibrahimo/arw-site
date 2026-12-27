@@ -1,5 +1,15 @@
 [
   {
+    "id": 345792,
+    "link": "https://www.fightful.com/wrestling/tna-impact-results-12-24/",
+    "date": "2026-12-27T18:46:37",
+    "date_gmt": "2026-12-27T23:46:37",
+    "title": {
+      "rendered": "TNA iMPACT! Results (12/24)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/23203944/ee758239135f4ea8f4ba18b9d83d1abe-1-1.jpg"
+  },
+  {
     "id": 345790,
     "link": "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew/",
     "date": "2026-12-27T18:40:05",
@@ -288,15 +298,5 @@
       "rendered": "AEW TBS Title Match, Mercedes Mone Appearance Added To AEW Dynamite New Year’s Smash"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26215903/Hag3tGya0AAZW8R.jpg"
-  },
-  {
-    "id": 345685,
-    "link": "https://www.fightful.com/wrestling/masked-man-lays-out-pagano-el-carnicero-psycho-circus-shakes-hands-with-psycho-clown-at-aaa-guerra-de-titanes/",
-    "date": "2026-12-26T21:54:55",
-    "date_gmt": "2026-12-27T02:54:55",
-    "title": {
-      "rendered": "Masked Man Lays Out Pagano, El Carnicero &amp; Psycho Circus; Shakes Hands With Psycho Clown At AAA Guerra de Titanes"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26215358/Hagy-EoWAAA1lVJ.jpg"
   }
 ]
