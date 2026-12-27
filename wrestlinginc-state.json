@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    2064551054,
     3991693310,
     2172375981,
     1588496549,
@@ -999,16 +998,9 @@
     4367860326,
     3257152750,
     2562030817,
-    2960394058
+    2960394058,
+    3304854389
   ],
-  "lastChecked": "2026-12-27T02:24:44.486Z",
-  "waiting": [
-    {
-      "title": "AEW Collision Holiday Bash- 12/26/2026 Results W/ Live Updates",
-      "link": "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog/",
-      "guid": "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog/",
-      "pubDate": "Sat, 26 Dec 2026 22:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/aew-collision-holiday-bash-12262026-results-w-live-updates/l-intro-1798257917.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-27T02:44:49.834Z",
+  "waiting": []
 }
