@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-refuses-intimidated-silence-despite-facing-backlash-speaking-out": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T19:14:37.492Z"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2395,10 +2400,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T19:34:58.684Z"
- },
- "https://www.ringsidenews.com/jasmin-st-claire-layla-selling-memorabilia-whatnot": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T18:54:04.337Z"
  }
 }
