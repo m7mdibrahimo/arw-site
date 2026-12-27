@@ -11,6 +11,17 @@
     "description": "عرض كوليجن مترجم بالكامل مع جميع النزالات والأحداث."
   },
   {
+    "url": "/shows/aaa-guerra-de-titanes-26-12-2026/",
+    "title": "عرض ايه ايه ايه 26.12.2026 مترجم",
+    "subtitle": "AAA Guerra de Titanes 26.12.2026",
+    "image": "/content/images/5v14hirbg6uuxhcp.jpg?w=800",
+    "federation": "INDIE",
+    "kind": "show",
+    "kindLabel": "عرض",
+    "badge": "حصري ومترجم",
+    "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
+  },
+  {
     "url": "/shows/wwe-smackdown-25-12-2026/",
     "title": "عرض سماك داون 25.12.2026 مترجم",
     "subtitle": "WWE Smackdown 25.12.2026",
@@ -108,16 +119,5 @@
     "kindLabel": "عرض",
     "badge": "حصري ومترجم",
     "description": "عرض وورلدز اند العرض التمهيدي مترجم بالكامل مع جميع النزالات والأحداث."
-  },
-  {
-    "url": "/shows/aaa-guerra-de-titanes-19-12-2026/",
-    "title": "عرض ايه ايه ايه 19.12.2026 مترجم",
-    "subtitle": "AAA Guerra de Titanes 19.12.2026",
-    "image": "/content/images/dmto2rn5gnjft6w3.jpg?w=800",
-    "federation": "INDIE",
-    "kind": "show",
-    "kindLabel": "عرض",
-    "badge": "حصري ومترجم",
-    "description": "عرض ايه ايه ايه مترجم بالكامل مع جميع النزالات والأحداث."
   }
 ]
