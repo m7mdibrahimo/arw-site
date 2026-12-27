@@ -285,6 +285,17 @@ export function titleDates(t: string): string[] {
   return [...String(t || "").matchAll(new RegExp(`\\d{1,2}\\s+(?:${TITLE_MONTHS})|\\b(?:19|20)\\d{2}\\b|\\d{1,2}[./-]\\d{1,2}[./-]\\d{2,4}`, "g"))].map((m) => m[0].replace(/\s+/g, " "));
 }
 
+/**
+ * The copy editor added «وصولا إلى نزاله الأخير ضد ريكي سينتس في 21 ديسمبر» to a right sentence about the 25 December match: «21» was
+ * somewhere on the source page (another story's headline), so the edit looked grounded (INCIDENTS #1896). A body edit may correct a
+ * date, never add one the story doesn't already carry.
+ */
+export function editAddsADate(find: string, replace: string, story: string): boolean {
+  const days = (t: string) => titleDates(t).filter((d) => !/^\d{4}$/.test(d));
+  const known = new Set(days(story));
+  return days(replace).length > days(find).length && days(replace).some((d) => !known.has(d));
+}
+
 export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourceText = ""): { article: ArticleDraft; applied: ProofEdit[] } {
   const out = { title: article.title, body: article.body, tags: [...article.tags] };
   const applied: ProofEdit[] = [];
@@ -314,6 +325,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     const brokenShow = /(?<![ء-ي])عرض\s+(?:\d{1,2}\s+)?[ء-ي]+\s+من\s+(?:ال)?عرض(?![ء-ي])|(?<![ء-ي])من\s+عرض\s+(?:في|خلال|يوم|عام)(?![ء-ي])/;
     if ((brokenShow.test(replace) && !brokenShow.test(find)) || (/من العرض$/.test(find) && /من عرض$/.test(replace))) continue;
     if (e.field !== "tags" && editBreaksShowSentence(find, replace, out[e.field])) continue;
+    if (e.field === "body" && editAddsADate(find, replace, `${article.title}\n${article.body}`)) continue;
     if (e.field !== "tags" && editDropsTheVerb(find, replace, out[e.field])) continue;
     // "يُذكر أن" (it is worth noting) is not "يتذكر" (remembers) — seen in testing.
     if (/(^|[^\u0621-\u064A])[وف]?يذكر/.test(find) && /يتذكر/.test(replace)) continue;

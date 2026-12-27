@@ -4504,6 +4504,13 @@ export function thrilledNeedsSpeaker(body: string): string {
   return String(body || "").replace(/«[^«»]*»/g, (quote) => quote.replace(/([،.] )و(سعيدة?) جدا (?=لأن|ب)/g, "$1وأنا $2 جدا "));
 }
 
+/** «will be back way sooner than everyone thinks» came out as «سيعود قريبا جدا وبشكل يفوق توقعات الجميع», a grand return, not an early one (Swerve, INCIDENTS #1896). */
+export function soonerThanThought(text: string, source: string): string {
+  const said = String(source || "").match(/\b(?:(way|much|far|a lot) )?sooner than (?:every(?:one|body)|any(?:one|body)|people|you|most|we)\b[^.\n]{0,20}\b(?:think|expect|believe|imagine)/i);
+  if (!said) return text;
+  return String(text || "").replace(/(?<![ء-ي])(?:قريبا(?: جدا)? )?و?(?:بشكل|بسرعة|بصورة) [يت]فوق (?:كل )?(?:توقعات|تصور|تصورات) الجميع(?![ء-ي])/g, `أسرع ${said[1] ? "بكثير " : ""}مما يتوقع الجميع`);
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
   text = dropStrayLatinLetter(text);
