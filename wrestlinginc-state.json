@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    3579654565,
     1606986390,
     1771150228,
     1958641430,
@@ -999,16 +998,9 @@
     2436436596,
     5149810165,
     4714457258,
-    1825261530
+    1825261530,
+    3331421545
   ],
-  "lastChecked": "2026-12-27T17:38:32.428Z",
-  "waiting": [
-    {
-      "title": "Bully Ray Has Lingering Question About WWE's 946 Faction",
-      "link": "https://www.wrestlinginc.com/2357005/wwe-bully-ray-946-carmelo-hayes-cruz-montana-lingering-question/",
-      "guid": "https://www.wrestlinginc.com/2357005/wwe-bully-ray-946-carmelo-hayes-cruz-montana-lingering-question/",
-      "pubDate": "Sun, 27 Dec 2026 17:30:11 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/bully-ray-has-lingering-question-about-wwes-946-faction/l-intro-1798392433.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-27T17:58:33.536Z",
+  "waiting": []
 }
