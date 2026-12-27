@@ -296,6 +296,13 @@ export function fixPlainDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])([وفبل])?(?:انتصارين|فوزين)${noDualAfter}`, "g"), (_m, pre = "") => `${pre}اثنين من الانتصارات`)
     // «ورغم تعرضه لهزيمتين في عروض المصارعة المستقلة» refused the Danhausen streak story five times (INCIDENTS #1894)
     .replace(new RegExp(`(?<![${AR}])([وفب]?)(ل)?هزيمتين${noDualAfter}`, "g"), (_m, pre: string, to?: string) => `${pre}${to ? "للخسارة" : "الخسارة"} مرتين`)
+    // «تاركا خلفه زوجته وابنيهما» refused the Brodie Lee anniversary story in every try (INCIDENTS #1900). «أولاد/إخوة/بنات» keep one
+    // spelling in every case, unlike «أبناؤه/أبناءه/أبنائه»; «ولديه» stays out, it is also «and he has»
+    .replace(new RegExp(`(?<![${AR}])([وف]?[بلك]?)(ابني|طفلي|ابنتي|طفلتي|شقيقي|أخوي|شقيقتي)(هما|هم|ها|ه)${noDualAfter}`, "g"),
+      (_m, pre: string, noun: string, of: string) => pre + (/^(?:ابني|طفلي)$/.test(noun) ? "أولاد" : /^(?:ابنتي|طفلتي)$/.test(noun) ? "بنات" : noun === "شقيقتي" ? "شقيقات" : "إخوت") + (of === "هما" ? "هم" : of))
+    // «بين عامي 1995 و1998», «شهري أكتوبر ونوفمبر» refused the Bischoff story three times (INCIDENTS #1900)
+    .replace(/(?<![\u0621-\u064A])([وفبل]?)عامي\s+(\d{4})\s+و\s*(?=\d{4}(?!\d))/g, "$1عام $2 وعام ")
+    .replace(/(?<![\u0621-\u064A])([وفبل]?)شهري\s+(يناير|فبراير|مارس|أبريل|إبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)\s+و(?=(?:يناير|فبراير|مارس|أبريل|إبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)(?![\u0621-\u064A]))/g, "$1شهر $2 وشهر ")
     .replace(/(?<![\u0621-\u064A])([وفبل])?بطولتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}بطولة ${a} وبطولة ${b}`)
     // «إلى المصارعتين لاهيدرا وفلامر» → «إلى لاهيدرا وفلامر»، and things that «تعكسان» take the singular «تعكس» (INCIDENTS #1708)
     .replace(new RegExp(`(?<![${AR}])([وفبك]?ال|[وف]?لل)(?:مصارعتين|مصارعتان|نجمتين|نجمتان)\\s+(?=(?!ال)[${AR}]+(?:\\s+(?!و)[${AR}]+){0,2}\\s+و(?!ال)[${AR}]{2})`, "g"), (_m, pre: string) => pre.endsWith("لل") ? pre.slice(0, -1) : pre.slice(0, -2))
