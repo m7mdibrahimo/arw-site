@@ -1,13 +1,13 @@
 {
+ "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-27T02:16:27.712Z"
+ },
  "https://www.ringsidenews.com/titus-oneil-details-how-his-mothers-sexual-assault-changed-everything-between-them": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-27T02:16:13.035Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-27T02:13:38.979Z"
  },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
