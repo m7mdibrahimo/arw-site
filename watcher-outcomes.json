@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mjf-calls-aew-television-white-hot-takes-shot-aew-grifters": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T15:51:46.820Z"
+ },
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2398,13 +2403,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-20T15:18:14.645Z"
- },
- "https://www.fightful.com/wrestling/mistico-cancels-9-19-apearance-in-mexico-to-honor-us-date-mexico-event-canceled": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
-  "retry": true,
-  "at": "2026-12-20T14:31:14.328Z",
-  "tries": 12,
-  "lastTry": "2026-12-20T14:31:14.328Z",
-  "checks": "4279e32787"
  }
 }
