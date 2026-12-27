@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/nikki-bella-turned-down-nfl-game-invitation-avoid-watching-philadelphia-eagles-get-crushed": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T23:13:47.238Z"
+ },
+ "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما، فعل مثنى («فيلدمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-27T23:13:27.308Z",
+  "tries": 5,
+  "lastTry": "2026-12-27T23:13:27.308Z",
+  "checks": "1b663b96d4"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -62,14 +75,6 @@
   "at": "2026-12-27T22:34:02.006Z",
   "tries": 6,
   "lastTry": "2026-12-27T21:38:41.890Z",
-  "checks": "d62cc7eded"
- },
- "https://www.ringsidenews.com/vince-mcmahon-secures-trademarks-new-investment-company": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-27T22:13:16.967Z",
-  "tries": 4,
-  "lastTry": "2026-12-27T22:13:16.967Z",
   "checks": "d62cc7eded"
  },
  "https://www.ringsidenews.com/jacob-kasper-mourns-loss-his-grandfather-heartbreaking-instagram-post": {
@@ -2404,13 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T20:24:21.984Z"
- },
- "https://www.ringsidenews.com/mjf-reveals-plans-have-children-wife-alicia-atout": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T20:23:19.826Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T19:44:42.967Z",
-  "checks": "4279e32787"
  }
 }
