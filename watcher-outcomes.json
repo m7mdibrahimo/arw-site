@@ -1,28 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/tessa-blanchard-and-esfinge-marry": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-27T20:34:26.515Z",
+  "tries": 3,
+  "lastTry": "2026-12-27T20:34:26.515Z",
+  "checks": "82711d4c1a"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T20:31:28.699Z"
+  "at": "2026-12-27T20:33:47.134Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T20:31:28.314Z"
+  "at": "2026-12-27T20:33:46.760Z"
  },
  "https://www.fightful.com/wrestling/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T20:31:28.066Z"
+  "at": "2026-12-27T20:33:46.538Z"
  },
  "https://www.fightful.com/wrestling/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T20:31:27.898Z"
+  "at": "2026-12-27T20:33:46.381Z"
  },
  "https://www.fightful.com/wrestling/masked-man-lays-out-pagano-el-carnicero-psycho-circus-shakes-hands-with-psycho-clown-at-aaa-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T20:31:27.762Z",
+  "at": "2026-12-27T20:33:46.190Z",
   "tries": 4,
   "lastTry": "2026-12-27T03:32:53.962Z",
   "checks": "640392262f"
@@ -30,7 +38,7 @@
  "https://www.fightful.com/wrestling/rey-mysterio-delivers-post-match-speech-after-final-msg-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T20:31:27.627Z",
+  "at": "2026-12-27T20:33:46.055Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:49:42.998Z",
   "checks": "640392262f"
@@ -38,18 +46,10 @@
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T20:31:27.335Z",
+  "at": "2026-12-27T20:33:45.775Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
- },
- "https://www.fightful.com/wrestling/tessa-blanchard-and-esfinge-marry": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-27T20:12:09.276Z",
-  "tries": 2,
-  "lastTry": "2026-12-27T20:12:09.276Z",
-  "checks": "a3c18f1445"
  },
  "https://www.wrestlinginc.com/2355705/wwe-jevon-evans-seth-rollins-cm-punk-suspicious-storyline": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتشاجران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
