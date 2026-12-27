@@ -1,33 +1,36 @@
 {
- "https://www.ringsidenews.com/kayla-braxton-refuses-intimidated-silence-despite-facing-backlash-speaking-out": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-27T19:14:37.492Z"
+ "https://www.fightful.com/wrestling/ava-brooks-wins-nwa-into-the-fire-competition-earns-nwa-contract": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Sirena Linton",
+  "retry": true,
+  "at": "2026-12-27T19:19:33.186Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T19:19:33.186Z",
+  "checks": "7795ca5a4c"
  },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T19:14:05.066Z"
+  "at": "2026-12-27T19:18:26.713Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T19:14:04.544Z"
+  "at": "2026-12-27T19:18:26.239Z"
  },
  "https://www.fightful.com/wrestling/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T19:14:04.234Z"
+  "at": "2026-12-27T19:18:25.954Z"
  },
  "https://www.fightful.com/wrestling/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T19:14:04.008Z"
+  "at": "2026-12-27T19:18:25.745Z"
  },
  "https://www.fightful.com/wrestling/masked-man-lays-out-pagano-el-carnicero-psycho-circus-shakes-hands-with-psycho-clown-at-aaa-guerra-de-titanes": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T19:14:03.823Z",
+  "at": "2026-12-27T19:18:25.567Z",
   "tries": 4,
   "lastTry": "2026-12-27T03:32:53.962Z",
   "checks": "640392262f"
@@ -35,7 +38,7 @@
  "https://www.fightful.com/wrestling/rey-mysterio-delivers-post-match-speech-after-final-msg-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T19:14:03.635Z",
+  "at": "2026-12-27T19:18:25.392Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:49:42.998Z",
   "checks": "640392262f"
@@ -43,10 +46,15 @@
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T19:14:03.229Z",
+  "at": "2026-12-27T19:18:25.009Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
+ },
+ "https://www.ringsidenews.com/kayla-braxton-refuses-intimidated-silence-despite-facing-backlash-speaking-out": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T19:14:37.492Z"
  },
  "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
   "reason": "المراجعة رفضته: نفس العبارة (٣ كلمات أو أكتر) مكتوبة مرتين ورا بعض («في مركز أداء WWE في مركز أداء WWE») — اكتبها مرة واحدة، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
@@ -2395,10 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T19:40:48.456Z"
- },
- "https://www.fightful.com/wrestling/jevon-evans-jokes-he-probably-wont-retire-from-wrestling-until-hes-90": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T19:34:58.684Z"
  }
 }
