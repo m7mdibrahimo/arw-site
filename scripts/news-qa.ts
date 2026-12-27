@@ -4584,6 +4584,20 @@ export function cuteIsMockery(text: string, source: string): string {
     .replace(/(?<![ء-ي])(و?)(يصف|وصف)(ها|ه) (?:باللطيفة?|بأنها? لطيفة?)(?![ء-ي])/g, (_m, w, v, it) => `${w}${v === "يصف" ? "يسخر" : "سخر"} من${it}`);
 }
 
+/** «This simply wasn't going to do» means not good enough; it came out as «هذا الأمر لم يكن ليمر ببساطة», and «an attraction that you build to» as
+ *  «عنصر جذب يبنى له الترقب» (Liv Morgan, INCIDENTS #1901). Each is fixed only when the source says the English idiom. */
+export function notGoingToDoAndBuildTo(text: string, source: string): string {
+  const src = String(source || "").replace(/[‘’]/g, "'");
+  let out = String(text || "");
+  if (/\b(?:this|that|it)\b[^.\n]{0,20}\b(?:wasn't|isn't|was not|is not|won't|will not|wouldn't)\b[^.\n]{0,12}\b(?:going to |gonna )?do(?=\s*(?:[.!,"”…]|$))/im.test(src)) {
+    out = out.replace(/(?<![ء-ي])(و?)(?:هذا|ذلك)(?: الأمر)? (?:ببساطة )?(?:لم يكن|لن يكون|ما كان) (?:ليمر|ليحدث)(?: ببساطة)?(?![ء-ي])/g, "$1هذا ببساطة لم يكن كافيا");
+  }
+  if (/\battraction\b[^.\n]{0,30}\bbuild\b/i.test(src)) {
+    out = out.replace(/(?<![ء-ي])عنصر جذب (?:يبنى|يتم بناء) (?:له الترقب|الترقب له)(?![ء-ي])/g, "عامل جذب يحتاج إلى تمهيد طويل");
+  }
+  return out;
+}
+
 /** «نزال فرق سباعي» for a seven-on-seven match (AEW Halftime Havoc, INCIDENTS #1899): «سداسي» counts everyone in the match, so
  *  «سباعي» reads as seven people when there are fourteen. The number on each side is said in words. */
 export function sidesNotTotal(text: string, source: string): string {
