@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/raven-reveals-why-he-walked-away-from-wwe-corporate-job-under-vince-mcmahon": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T17:41:30.037Z"
+ },
+ "https://www.ringsidenews.com/raven-says-his-fathers-constant-insults-destroyed-his-sense-self-worth": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T17:40:19.767Z"
+ },
  "https://www.wrestlinginc.com/2357005/wwe-bully-ray-946-carmelo-hayes-cruz-montana-lingering-question": {
   "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
   "retry": true,
@@ -2396,15 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T17:44:49.307Z"
- },
- "https://www.fightful.com/wrestling/alex-shelley-i-had-a-lot-of-freedom-with-paparazzi-productions": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T17:05:07.083Z"
- },
- "https://www.ringsidenews.com/angelina-love-addresses-potential-tna-return-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T16:40:08.153Z"
  }
 }
