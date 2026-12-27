@@ -1,13 +1,13 @@
 {
+ "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-27T01:14:47.366Z"
+ },
  "https://www.ringsidenews.com/paige-collett-fires-back-claims-shes-liability-professional-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-27T01:14:31.949Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-27T01:11:08.085Z"
  },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
