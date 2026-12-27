@@ -147,6 +147,24 @@ export async function dropGithubOutages<T extends { id: number; attempt: number 
   return kept;
 }
 
+/**
+ * A news bot's run whose download of the repository hangs (normally 2-4 minutes): on 2026-12-27 «Fightful News Auto Watcher»
+ * sat 25 minutes in «Checkout repository» while every newer run waited behind it and was cancelled (INCIDENTS #1898). A run
+ * still downloading after maxMs is cancelled, and the one waiting starts at once. Only the news bots, only that step.
+ */
+export async function cancelHungDownloads(running: any[] | undefined | null, api: (path: string, init?: RequestInit) => Promise<Response>, now: number, maxMs = 9 * 60_000): Promise<number[]> {
+  const cancelled: number[] = [];
+  for (const r of running || []) {
+    if (r?.status !== "in_progress" || !/^(Fightful News|Ringside News|Wrestling Inc) Auto Watcher$/.test(String(r.name)) || !(now - Date.parse(r.run_started_at || r.created_at) > maxMs)) continue;
+    const jobs: any = await api(`/actions/runs/${r.id}/jobs`).then(x => (x.ok ? x.json() : null)).catch(() => null);
+    const step = (jobs?.jobs || []).flatMap((j: any) => j.steps || []).find((s: any) => s?.status === "in_progress");
+    if (!/^Checkout( repository)?$/.test(String(step?.name || "")) || !(now - Date.parse(step.started_at) > maxMs)) continue;
+    const res = await api(`/actions/runs/${r.id}/cancel`, { method: "POST" }).catch(() => null);
+    if (res?.ok) cancelled.push(Number(r.id));
+  }
+  return cancelled;
+}
+
 const PLATFORMS = ["telegram", "facebook", "instagram"] as const;
 const PLATFORM_AR: Record<string, string> = { telegram: "تيليجرام", facebook: "فيسبوك", instagram: "إنستغرام" };
 
@@ -258,6 +276,8 @@ export async function runSiteHealthCheck(env: HealthEnv, minute: number, keyOf: 
         const api = (path: string, init: RequestInit = {}) => fetch(`https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}${path}`, {
           ...init, headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "arw-site-bot" },
         });
+        const running: any = await api("/actions/runs?status=in_progress&per_page=50").then(r => (r.ok ? r.json() : null)).catch(() => null);
+        await cancelHungDownloads(running?.workflow_runs, api, now);
         const failed = (await dropGithubOutages(failedWorkflows(runs.workflow_runs), api)).map(f => ({ key: `ci:${f.name}`, code: "ci_failed", title: `تشغيل «${f.name}» فشل`, detail: f.url }));
         problems = mergeProblems(problems, failed, ["ci_failed"], now);
       }

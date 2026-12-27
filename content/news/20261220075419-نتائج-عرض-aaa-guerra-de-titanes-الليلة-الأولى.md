@@ -1,6 +1,6 @@
 ---
 federation: INDIE
-title: "نتائج عرض AAA Guerra de Titanes (الليلة الأولى)"
+title: "نتائج عرض AAA Guerra de Titanes (الأسبوع الأول)"
 date: 2026-12-20T07:54:19.000+03:00
 published_at: 2026-12-20T08:24:44.752Z
 source_id: 344914
@@ -16,8 +16,9 @@ tags:
   - ري ميستيريو
 image: /content/images/5di2h8u36lzip6ev.jpg
 layout: post-layout.njk
+permalink: "/news/نتائج-عرض-aaa-guerra-de-titanes-الليلة-الأولى/index.html"
 ---
-أقام اتحاد Lucha Libre AAA الليلة الأولى من عرض AAA Guerra de Titanes في صالة أرينا غوادالاخارا بمدينة غوادالاخارا في المكسيك، حيث تم بث الأحداث عبر شبكة FOX Latin America وقناة الاتحاد على منصة يوتيوب.
+أقام اتحاد Lucha Libre AAA الأسبوع الأول من عرض AAA Guerra de Titanes في صالة أرينا غوادالاخارا بمدينة غوادالاخارا في المكسيك، حيث تم بث الأحداث عبر شبكة FOX Latin America وقناة الاتحاد على منصة يوتيوب.
 
 افتتح العرض بتقديم دوريان رولدان أحزمة جلدية للحطابين المتواجدين حول الحلبة تمهيدا للنزال الرئيسي.
 

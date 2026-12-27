@@ -1231,6 +1231,63 @@ export function fixWinnerSurnameFromGlossary(body: string, source: string, names
   return out;
 }
 
+/** «وكسيلافاني جوردان» for Kelani Jordan (Madison Square Garden story, INCIDENTS #1898): letters slipped into the first name, too
+ *  many for fixNearGlossaryNames. Before the exact surname, a word that starts and ends like the first name and holds all its
+ *  letters in order plus one to four more takes the glossary spelling. `names` are the Arabic names of the source's people;
+ *  `known` every glossary name, so another person with the same surname is left alone. */
+export function fixFirstNameWithExtraLetters(text: string, names: string[], known: string[]): string {
+  let out = String(text || "");
+  const all = new Set(known);
+  for (const name of new Set(names)) {
+    const [first, last, ...more] = String(name || "").split(" ");
+    if (more.length || !/^[ء-ي]{5,}$/.test(first) || !/^[ء-ي]{3,}$/.test(last || "")) continue;
+    out = out.replace(new RegExp(`(?<![ء-ي])([ء-ي]{6,}) (?=${last}(?![ء-ي]))`, "g"), (m, w: string) => {
+      if (all.has(`${w} ${last}`)) return m;
+      for (const pre of [...(/^[وفبلك]/.test(w) ? [w[0]] : []), ""]) {
+        const bare = w.slice(pre.length);
+        const extra = bare.length - first.length;
+        if (bare === first || (pre && all.has(`${bare} ${last}`))) return m; // «ببطولة العالم»: only a joined letter
+        if (extra < 1 || extra > 4 || bare[0] !== first[0] || bare.slice(-1) !== first.slice(-1)) continue;
+        let k = 0;
+        for (const c of bare) if (c === first[k]) k++;
+        if (k === first.length) return `${pre}${first} `;
+      }
+      return m;
+    });
+  }
+  return out;
+}
+
+/** «AAA Guerra de Titanes Week Two Results» headlined «(الليلة الثانية)» (INCIDENTS #1898): the parts of a weekly event are weeks.
+ *  Only when the source headline numbers a week and never a night. */
+export function weekNotNight(title: string, sourceTitle: string): string {
+  const src = String(sourceTitle || "");
+  const n = /\bWeek (One|Two|Three|Four|[1-4])\b/i.exec(src)?.[1].toLowerCase();
+  if (!n || /\b(?:Night|Day)\b/i.test(src)) return title;
+  const i = ["one", "two", "three", "four"].indexOf(n) >= 0 ? ["one", "two", "three", "four"].indexOf(n) : Number(n) - 1;
+  const [night, week] = [["الأولى", "الأول"], ["الثانية", "الثاني"], ["الثالثة", "الثالث"], ["الرابعة", "الرابع"]][i];
+  return String(title || "").replace(new RegExp(`(?<![ء-ي])الليلة ${night}(?![ء-ي])`, "g"), `الأسبوع ${week}`);
+}
+
+/** «نزال ثلاثي» for "Psycho Clown vs. El Carnicero & Pagano" (AAA results, INCIDENTS #1898): one against a team of two is a
+ *  handicap match. Only in the section that names the one and a glossary partner, and never when the source speaks of a three-way. */
+export function oneOnTwoNotTripleThreat(body: string, source: string, names: Record<string, string>): string {
+  const src = String(source || "");
+  if (/\b(?:triple[-\s]threat|(?:three|3)[-\s](?:way|corners?))\b/i.test(src)) return body;
+  const word = "\\p{Lu}[\\p{L}'’.-]*";
+  const people = Object.entries(names).filter(([en]) => src.includes(en));
+  const bouts = people.flatMap(([en, ar]) => {
+    const esc = en.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const m = new RegExp(`(?<![&,]\\s|\\band\\s|\\p{L})${esc} vs\\.? (${word}(?: ${word}){0,2} & ${word}(?: ${word}){0,2})`, "u").exec(src);
+    const rivals = m ? people.filter(([o]) => o !== en && m[1].includes(o)).map(([, o]) => o) : [];
+    return rivals.length ? [{ one: ar, rivals }] : [];
+  });
+  if (!bouts.length) return body;
+  return String(body || "").split(/(?=^\*\*)/m).map(sec =>
+    bouts.some(b => sec.includes(b.one) && b.rivals.some(r => sec.includes(r)))
+      ? sec.replace(/^(\*\*[^*\n]*?)نزال ثلاثي(?=[^*\n]*\*\*)/, "$1نزال غير متكافئ") : sec).join("");
+}
+
 /** «شون دين وريتشان إكس أو» for Christyan XO (Collision spoilers, INCIDENTS #1860): inside a team's brackets, a name with a
  *  glossary wrestler's exact surname and a garbled first name (at most half its letters off) takes the glossary spelling.
  *  Only when the source names him, the story never writes him, and nobody else the source names has that surname. */
