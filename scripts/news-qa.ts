@@ -2779,8 +2779,43 @@ export function sourceGivesDay(source: string, day: number, arMonth: string): bo
 }
 
 /** `source`: the source's address and headline, for an article already published (its full text is gone). */
+/** «عادت بنية سي ام عضلة سي ام بانك الجسدية»: a three-word name broken off after two words and written again in full right
+ *  after (CM Punk's physique, INCIDENTS #1895). Two people who share a start («إيه جيه ستايلز ضد إيه جيه لي») are not that. */
+let threeWordNames: { starts: Map<string, Set<string>> } | null = null;
+export function nameStartedTwice(text: string): string | null {
+  if (!threeWordNames) {
+    const starts = new Map<string, Set<string>>();
+    try {
+      const names = JSON.parse(fs.readFileSync(path.join(process.cwd(), "scripts", "wrestler-names.json"), "utf-8")) as Record<string, string>;
+      for (const n of Object.values(names)) {
+        const w = String(n).trim().split(/\s+/);
+        if (w.length < 3 || !w.every((x) => /^[ء-ي]+$/.test(x))) continue;
+        const start = `${w[0]} ${w[1]}`;
+        if (!starts.has(start)) starts.set(start, new Set());
+        starts.get(start)!.add(w[2]);
+      }
+    } catch {}
+    threeWordNames = { starts };
+  }
+  for (const line of String(text || "").split(/[\n.،:؛]/)) {
+    const w = line.trim().split(/\s+/);
+    for (let i = 0; i + 5 < w.length; i++) {
+      const thirds = threeWordNames.starts.get(`${w[i]} ${w[i + 1]}`);
+      if (!thirds || thirds.has(w[i + 2]) || /^و/.test(w[i + 2])) continue;
+      for (const j of [i + 3, i + 4]) {
+        if (w[j] === w[i] && w[j + 1] === w[i + 1] && thirds.has((w[j + 2] || "").replace(/[^ء-ي]/g, ""))) return w.slice(i, j + 3).join(" ");
+      }
+    }
+  }
+  return null;
+}
+
 export function checkArticle(title: string, body: string, tags: string[] = [], opts: { now?: Date; source?: string } = {}): QaIssue[] {
   const issues: QaIssue[] = [];
+  {
+    const hit = nameStartedTwice(`${title || ""}\n${body || ""}`);
+    if (hit) issues.push({ code: "repeated_phrase", severity: "error", field: "body", message: "اسم المصارع اتقطع واتكتب تاني ورا بعض — اكتبه مرة واحدة كامل", excerpt: hit });
+  }
   // «تتويج ثلاثة أبطال جدد» while the results list four title changes (HOG Revelations, 2026-12-12): the model copied the
   // source headline's count («Three New Champions Crowned») instead of counting the results.
   {
