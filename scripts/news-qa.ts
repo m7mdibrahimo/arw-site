@@ -4568,8 +4568,42 @@ export function soonerThanThought(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])(?:قريبا(?: جدا)? )?و?(?:بشكل|بسرعة|بصورة) [يت]فوق (?:كل )?(?:توقعات|تصور|تصورات) الجميع(?![ء-ي])/g, `أسرع ${said[1] ? "بكثير " : ""}مما يتوقع الجميع`);
 }
 
+/** «يصف تعليق ام جيه اف باللطيف» for "those comments were cute" (Bischoff, INCIDENTS #1899): calling a rival's words cute is mockery,
+ *  and «لطيف» reads as praise. Only when the source calls a comment cute. */
+export function cuteIsMockery(text: string, source: string): string {
+  if (!/\b(?:comments?|remarks?|statements?|claims?|words|take)\b[^.\n]{0,60}?(?:\b(?:was|were|is|are|as)\s+)?['‘"“]?\bcute\b/i.test(String(source || ""))) return text;
+  return String(text || "")
+    .replace(/(?<![ء-ي])(و?)(يصف|وصف) ((?:تعليق|تعليقات|تصريح|تصريحات|كلام)(?![ء-ي])[^.\n«»]{1,90}?) (?:بأنها? )?[«"]?(?:باللطيفة?|لطيفة?)[»"]?(?![ء-ي])/g, (_m, w, v, what) => `${w}${v === "يصف" ? "يسخر" : "سخر"} من ${what}`)
+    .replace(/(?<![ء-ي])(و?)(يصف|وصف)(ها|ه) (?:باللطيفة?|بأنها? لطيفة?)(?![ء-ي])/g, (_m, w, v, it) => `${w}${v === "يصف" ? "يسخر" : "سخر"} من${it}`);
+}
+
+/** «نزال فرق سباعي» for a seven-on-seven match (AEW Halftime Havoc, INCIDENTS #1899): «سداسي» counts everyone in the match, so
+ *  «سباعي» reads as seven people when there are fourteen. The number on each side is said in words. */
+export function sidesNotTotal(text: string, source: string): string {
+  const sides: Array<[string, string, string]> = [["four|4", "رباعي", "بأربعة"], ["five|5", "خماسي", "بخمسة"], ["six|6", "سداسي", "بستة"], ["seven|7", "سباعي", "بسبعة"], ["eight|8", "ثماني", "بثمانية"]];
+  let out = String(text || "");
+  for (const [en, ar, count] of sides) {
+    if (!new RegExp(`\\b(${en})[-\\s]on[-\\s](?:${en})\\b`, "i").test(String(source || ""))) continue;
+    out = out.replace(new RegExp(`(?<![ء-ي])(نزال(?:ا)?) (?:فرق|زوجي) ${ar}(?![ء-ي])`, "g"), `$1 فرق ${count} مصارعين في كل جانب`).replace(/نزالا فرق /g, "نزال فرق ");
+  }
+  return out;
+}
+
+/** «لعائلته والراحل والده أوماغا» for "his late father Umaga" (Zilla Fatu, INCIDENTS #1899): the adjective follows the noun. */
+export function lateAfterRelative(text: string): string {
+  return String(text || "").replace(/(?<![ء-ي])(و?)(ل?)(?:ال)?راحل(ة?) ((?:والد|والدت|شقيق|شقيقت|زوج|زوجت|جد|عم|خال)(?:ه|ها|هم))(?![ء-ي])/g,
+    (_m, w, l, f, kin) => `${w}${l}${kin} الراحل${f}`);
+}
+
+/** «قال إن بيشوف عمل بجد، وأن تفوق…» (INCIDENTS #1899): what is joined to «قال إن» is «وإن». Left alone when another «أن» comes between. */
+export function saidThatStaysInna(text: string): string {
+  return String(text || "").replace(/(?<![ء-ي])[وف]?(?:قال|قالت|يقول|تقول) (?:[^.،:\n«»"]{0,45} )?إن(?:ه|ها|هم)? [^.:\n«»"]{5,160}?، وأن(?=(?:ه|ها|هم)? )/g,
+    (m) => /(?<![ء-ي])[ولبكف]?أن/.test(m.slice(0, -4)) ? m : `${m.slice(0, -2)}إن`);
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
+  text = saidThatStaysInna(lateAfterRelative(text)); // #1899
   text = dropStrayLatinLetter(text);
   text = text.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF\u00AD]/g, "");
   text = capitalMoveNames(text);
