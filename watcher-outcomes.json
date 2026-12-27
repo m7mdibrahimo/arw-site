@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/danhausens-insane-wwe-undefeated-streak-revealed-2026-comes-close": {
+  "reason": "المراجعة رفضته: الخبر سمّى نزال «أسلحة مفتوحة» والمصدر مفيهوش نزال أسلحة (Weapons Wild): «بدأت سلسلة الانتصارات مع ظهوره الأول على الحلبة أمام كيت ويلسون في 10 أبريل، واستمرت حتى حلقة عيد الميلاد من عرض WWE SmackDown، حيث فاز على ريكي سينتس في نزال أسلحة مفتوحة» — اكتب نوع النزال زي المصدر: Falls Count Anywhere = «نزال التثبيت في أي مكان»، Ladder = «نزال السلالم»",
+  "retry": true,
+  "at": "2026-12-27T00:35:21.746Z",
+  "tries": 6,
+  "lastTry": "2026-12-27T00:35:21.746Z",
+  "checks": "1d62e2dfe3"
+ },
  "https://www.fightful.com/wrestling/hyo-wins-njpw-concurso-for-second-straight-year": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -15,14 +23,6 @@
   "at": "2026-12-27T00:15:56.814Z",
   "tries": 2,
   "lastTry": "2026-12-27T00:15:56.814Z",
-  "checks": "9f4fa83dad"
- },
- "https://www.ringsidenews.com/danhausens-insane-wwe-undefeated-streak-revealed-2026-comes-close": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-27T00:15:50.487Z",
-  "tries": 5,
-  "lastTry": "2026-12-27T00:15:50.487Z",
   "checks": "9f4fa83dad"
  },
  "https://www.ringsidenews.com/paige-collett-reveals-she-refused-use-stripper-names-early-her-wrestling-career": {
