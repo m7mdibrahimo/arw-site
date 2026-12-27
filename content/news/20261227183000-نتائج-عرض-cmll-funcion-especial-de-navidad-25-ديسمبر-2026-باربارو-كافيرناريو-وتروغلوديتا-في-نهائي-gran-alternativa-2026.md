@@ -1,6 +1,7 @@
 ---
 federation: INDIE
-title: "نتائج عرض CMLL Función Especial de Navidad (25 ديسمبر 2026): باربارو كافيرناريو وتروغلوديتا في نهائي Gran Alternativa 2026"
+title: "نتائج عرض CMLL Función Especial de Navidad (25 ديسمبر 2026): فوز باربارو كافيرناريو وتروغلوديتا ببطولة Gran Alternativa 2026"
+permalink: "/news/نتائج-عرض-cmll-funcion-especial-de-navidad-25-ديسمبر-2026-باربارو-كافيرناريو-وتروغلوديتا-في-نهائي-gran-alternativa-2026/index.html"
 date: 2026-12-27T18:30:00.000+03:00
 published_at: 2026-12-27T15:31:28.317Z
 source_id: 345722
@@ -17,7 +18,7 @@ tags:
 image: /content/images/vmo6zdimss2cu3l1.jpg
 layout: post-layout.njk
 ---
-أقيم عرض CMLL FunciÃ³n Especial de Navidad يوم 25 ديسمبر 2026 في صالة أرينا مكسيكو في مدينة مكسيكو، وبث عبر قناة CMLL على منصة يوتيوب للمشتركين في عضوية القناة. وإليكم النتائج الكاملة للمواجهات:
+أقيم عرض CMLL Función Especial de Navidad يوم 25 ديسمبر 2026 في صالة أرينا مكسيكو في مدينة مكسيكو، وبث عبر قناة CMLL على منصة يوتيوب للمشتركين في عضوية القناة. وإليكم النتائج الكاملة للمواجهات:
 
 **المواجهة الأولى: نزال فرق**
 

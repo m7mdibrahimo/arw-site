@@ -1347,6 +1347,33 @@ export function teamListMemberFromSource(body: string, source: string, names: Re
   });
 }
 
+/** «CMLL FunciÃ³n Especial» for «Función»: the model wrote the accent's UTF-8 bytes as separate Latin letters (INCIDENTS #1905).
+ *  Only a byte pair that decodes to a Latin letter or a typographic mark is touched. */
+export function repairMojibake(text: string): string {
+  return String(text || "")
+    .replace(/â€(™|˜|œ|\u009d|“|”|¦)/g, (_m, c: string) => ({ "™": "’", "˜": "‘", "œ": "“", "\u009d": "”", "“": "–", "”": "—", "¦": "…" } as Record<string, string>)[c])
+    .replace(/[ÃÄÅ][\u0080-\u00BF]/g, m => Buffer.from(m, "latin1").toString("utf-8"))
+    .replace(/Ã([‘’“”•–—˜™š›œžŸŒŽŠ‰‹‚„…†‡ˆƒ€])/g, (m, c: string) => {
+      const byte: Record<string, number> = { "€": 0x80, "‚": 0x82, "ƒ": 0x83, "„": 0x84, "…": 0x85, "†": 0x86, "‡": 0x87, "ˆ": 0x88, "‰": 0x89, "Š": 0x8a, "‹": 0x8b, "Œ": 0x8c, "Ž": 0x8e, "‘": 0x91, "’": 0x92, "“": 0x93, "”": 0x94, "•": 0x95, "–": 0x96, "—": 0x97, "˜": 0x98, "™": 0x99, "š": 0x9a, "›": 0x9b, "œ": 0x9c, "ž": 0x9e, "Ÿ": 0x9f };
+      return byte[c] ? Buffer.from([0xc3, byte[c]]).toString("utf-8") : m;
+    });
+}
+
+/** «باربارو كافيرناريو وتروغلوديتا في نهائي Gran Alternativa 2026» for a source headline that says they «Win Gran Alternativa 2026»
+ *  (INCIDENTS #1905): the headline names the win, as every results headline does. */
+export function tournamentWonNotFinal(title: string, sourceTitle: string): string {
+  const m = /^(نتائج [^\n]*?: )((?!فوز|تتويج|مواجه|صدام|تفاصيل)[^:،,]+?) في نهائي (?:بطولة )?([A-Za-z][A-Za-z0-9 .'’&-]+)$/.exec(String(title || ""));
+  if (!m) return title;
+  const won = [...decodeHtmlEntities(sourceTitle || "").matchAll(/\bwins?\s+(?:the\s+)?([^,;:]+)/gi)].map(x => x[1].toLowerCase());
+  return won.some(x => x.startsWith(m[3].trim().toLowerCase())) ? `${m[1]}فوز ${m[2]} ببطولة ${m[3]}` : title;
+}
+
+/** «لكان غيبل أول اسم يختاره» for "he'd be happy to have someone like Gable compete in his promotion" (INCIDENTS #1905). */
+export function happyToHaveNotFirstPick(text: string, source: string): string {
+  if (!/\bhappy to have\b/i.test(source || "") || /\bfirst (?:pick|name|choice|guy|person|one|call)\b|\bnumber one\b/i.test(source || "")) return text;
+  return String(text || "").replace(/(?<![ء-ي])ل?كان ([ء-ي]+(?: [ء-ي]+)?) (?:هو )?أول (?:اسم|مصارع|نجم|شخص) (?:سيختاره|يختاره|يتعاقد معه|سيتعاقد معه)(?![ء-ي])/g, "لأسعده أن يكون $1 ضمن نجومه");
+}
+
 /** «ليصطدم رودز بالأرض وجها لوجه» for "landing face first on the mat" (INCIDENTS #1904): «وجها لوجه» is face to face. */
 export function faceFirstNotFaceToFace(text: string, source: string): string {
   const src = String(source || "");
@@ -1603,6 +1630,7 @@ export function challengerSwapped(body: string, source: string, glossary: Record
 
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
+  text = repairMojibake(text); // #1905
   let out = fixHangmanPage(fixEraCalledShow(fixMidCardMainEvent(fixHeadlessResults(fixResultAboveHeading(fixBestOfFalls(fixDrawTrophy(fixSubjunctiveDuals(fixCountDuals(fixTimeDuals(fixNumberGender(fixArabicSingleQuotes(decodeHtmlEntities(text)))))))))))));
   for (const c of withLamAlefForms(corrections)) {
     out = out.replace(correctionRegex(c), (m, prefix = "", ...rest) => {
