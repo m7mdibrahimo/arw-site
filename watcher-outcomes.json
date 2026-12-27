@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/rob-van-dam-reveals-how-breaking-his-wrist-led-creation-five-star-frog-splash": {
+  "reason": "المراجعة رفضته: حرف مكتوب مرتين في أول الكلمة بعد «ال» («الععد»، «الششهيرة») — غلطة كتابة",
+  "retry": true,
+  "at": "2026-12-27T21:04:24.856Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T21:04:24.856Z",
+  "checks": "82711d4c1a"
+ },
+ "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-27T21:03:16.021Z",
+  "tries": 8,
+  "lastTry": "2026-12-27T21:03:16.021Z",
+  "checks": "82711d4c1a"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -42,14 +58,6 @@
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
- },
- "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-27T20:50:54.471Z",
-  "tries": 7,
-  "lastTry": "2026-12-27T20:50:54.471Z",
-  "checks": "82711d4c1a"
  },
  "https://www.fightful.com/wrestling/tessa-blanchard-and-esfinge-marry": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
@@ -2401,10 +2409,5 @@
   "tries": 1,
   "lastTry": "2026-12-20T19:39:01.957Z",
   "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/vince-mcmahon-promised-bail-dx-out-jail-during-wcw-invasion": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T19:57:00.480Z"
  }
 }
