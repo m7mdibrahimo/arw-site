@@ -1,13 +1,16 @@
 {
+ "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
+  "reason": "المراجعة رفضته: العنوان فيه «ديث رايدرز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، تقرير نتائج بلا أي نتيجة",
+  "retry": true,
+  "at": "2026-12-27T02:26:12.260Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T02:26:12.260Z",
+  "checks": "640392262f"
+ },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-27T02:24:44.478Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-27T02:16:27.712Z"
  },
  "https://www.ringsidenews.com/titus-oneil-details-how-his-mothers-sexual-assault-changed-everything-between-them": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
