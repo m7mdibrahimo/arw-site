@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-27T00:05:14.698Z"
+ },
  "https://www.ringsidenews.com/popular-fitness-influencer-claims-cm-punk-natural-until-recent-wwe-run": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
@@ -6,11 +11,6 @@
   "tries": 1,
   "lastTry": "2026-12-26T23:55:02.940Z",
   "checks": "9f4fa83dad"
- },
- "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-26T23:45:25.165Z"
  },
  "https://www.ringsidenews.com/paige-collett-reveals-she-refused-use-stripper-names-early-her-wrestling-career": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
