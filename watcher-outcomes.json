@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-27T19:47:22.599Z",
+  "tries": 5,
+  "lastTry": "2026-12-27T19:47:22.599Z",
+  "checks": "a3c18f1445"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -60,14 +68,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-27T19:14:37.492Z"
- },
- "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
-  "reason": "المراجعة رفضته: نفس العبارة (٣ كلمات أو أكتر) مكتوبة مرتين ورا بعض («في مركز أداء WWE في مركز أداء WWE») — اكتبها مرة واحدة، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)، جملة قصيرة مكررة ورا بعض — اكتبها مرة واحدة",
-  "retry": true,
-  "at": "2026-12-27T18:52:09.203Z",
-  "tries": 4,
-  "lastTry": "2026-12-27T18:52:09.203Z",
-  "checks": "7795ca5a4c"
  },
  "https://www.ringsidenews.com/rob-van-dam-explains-why-hes-become-more-selective-about-wrestling-bookings": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
