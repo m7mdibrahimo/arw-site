@@ -1,5 +1,15 @@
 [
   {
+    "id": 345679,
+    "link": "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-two-results-12-26/",
+    "date": "2026-12-26T21:37:03",
+    "date_gmt": "2026-12-27T02:37:03",
+    "title": {
+      "rendered": "AAA Guerra de Titanes Week Two Results (12/26)"
+    },
+    "featured_image": ""
+  },
+  {
     "id": 345673,
     "link": "https://www.fightful.com/wrestling/carlos-cabrera-undergoes-knee-surgery/",
     "date": "2026-12-26T21:28:29",
@@ -288,15 +298,5 @@
       "rendered": "Daryl Makes WWE Debut"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25212411/Habho8SaUAAjLCh.jpeg"
-  },
-  {
-    "id": 345586,
-    "link": "https://www.fightful.com/wrestling/cody-rhodes-vs-baron-corbin-mens-and-womens-us-title-bouts-more-set-for-1-1-wwe-smackdown/",
-    "date": "2026-12-25T21:19:13",
-    "date_gmt": "2026-12-26T02:19:13",
-    "title": {
-      "rendered": "Cody Rhodes vs. Baron Corbin, Men&#8217;s And Women&#8217;s US Title Bouts, More Set For 1/1 WWE SmackDown"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25211841/HabiGioaAAEbu6o.jpeg"
   }
 ]
