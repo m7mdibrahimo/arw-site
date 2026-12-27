@@ -1,5 +1,25 @@
 [
   {
+    "id": 345673,
+    "link": "https://www.fightful.com/wrestling/carlos-cabrera-undergoes-knee-surgery/",
+    "date": "2026-12-26T21:28:29",
+    "date_gmt": "2026-12-27T02:28:29",
+    "title": {
+      "rendered": "Carlos Cabrera Undergoes Knee Surgery"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26212815/d2e77a9c-fe1e-4948-8c30-646577aa8189-scaled.webp"
+  },
+  {
+    "id": 345671,
+    "link": "https://www.fightful.com/wrestling/la-hiedra-attacks-flammer-at-aaa-guerra-de-titanes/",
+    "date": "2026-12-26T21:25:55",
+    "date_gmt": "2026-12-27T02:25:55",
+    "title": {
+      "rendered": "La Hiedra Attacks Flammer At AAA Guerra de Titanes"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26212535/HagwDgUXMAElIA_.jpg"
+  },
+  {
     "id": 345665,
     "link": "https://www.fightful.com/wrestling/watch-aaa-guerra-de-titanes-december-26-2026/",
     "date": "2026-12-26T20:29:26",
@@ -278,25 +298,5 @@
       "rendered": "Cody Rhodes vs. Baron Corbin, Men&#8217;s And Women&#8217;s US Title Bouts, More Set For 1/1 WWE SmackDown"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25211841/HabiGioaAAEbu6o.jpeg"
-  },
-  {
-    "id": 345581,
-    "link": "https://www.fightful.com/wrestling/shiloh-hill-appears-on-wwe-smackdown/",
-    "date": "2026-12-25T21:01:43",
-    "date_gmt": "2026-12-26T02:01:43",
-    "title": {
-      "rendered": "Shiloh Hill Appears On WWE SmackDown"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25210123/HabgysrW4AAg5gN.jpeg"
-  },
-  {
-    "id": 345575,
-    "link": "https://www.fightful.com/wrestling/wwe-smackdown-results-12-25-very-naughty-very-nice-street-fight/",
-    "date": "2026-12-25T19:21:46",
-    "date_gmt": "2026-12-26T00:21:46",
-    "title": {
-      "rendered": "WWE SmackDown Results (12/25): Very Naughty, Very Nice Street Fight"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25192128/20261218_SD_Match_HausenSaintsNaughtyNice_16x9_Tonight-2.jpg"
   }
 ]

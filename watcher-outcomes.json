@@ -1,4 +1,14 @@
 {
+ "https://www.fightful.com/wrestling/carlos-cabrera-undergoes-knee-surgery": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T02:32:54.302Z"
+ },
+ "https://www.fightful.com/wrestling/la-hiedra-attacks-flammer-at-aaa-guerra-de-titanes": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T02:30:04.389Z"
+ },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
   "reason": "المراجعة رفضته: العنوان فيه «ديث رايدرز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، تقرير نتائج بلا أي نتيجة",
   "retry": true,
@@ -2396,15 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T03:33:49.963Z"
- },
- "https://www.fightful.com/wrestling/rey-mysterio-to-face-dorian-roldan-in-cage-match-for-control-of-aaa-on-1-16": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T03:19:18.753Z"
- },
- "https://www.fightful.com/wrestling/damian-priest-wins-us-title-on-12-18-wwe-smackdown": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-20T03:15:26.058Z"
  }
 }
