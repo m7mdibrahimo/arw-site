@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jacob-kasper-mourns-loss-his-grandfather-heartbreaking-instagram-post": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Jack Perry",
+  "retry": true,
+  "at": "2026-12-27T21:45:15.499Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T21:45:15.499Z",
+  "checks": "d62cc7eded"
+ },
  "https://www.fightful.com/wrestling/tessa-blanchard-and-esfinge-marry": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
@@ -2404,10 +2412,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-20T20:14:34.185Z"
- },
- "https://www.ringsidenews.com/billy-gunn-says-wwe-killed-bart-gunns-momentum-butterbean-match-wrestlemania-xv": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T20:04:09.588Z"
  }
 }
