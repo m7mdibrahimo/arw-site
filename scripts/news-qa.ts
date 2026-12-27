@@ -1368,6 +1368,64 @@ export function tournamentWonNotFinal(title: string, sourceTitle: string): strin
   return won.some(x => x.startsWith(m[3].trim().toLowerCase())) ? `${m[1]}فوز ${m[2]} ببطولة ${m[3]}` : title;
 }
 
+/** «نجوم كبار مثل رومان رينز وأندرتيكر وتريبل إتش» where MJF named Reigns, Undertaker and Shawn Michaels (INCIDENTS #1909): Triple H was
+ *  elsewhere in the same interview, so no check missed him. When a «مثل» list of three or more shares all but one name with a stretch of
+ *  the source, and exactly one glossary wrestler of that stretch is nowhere in the story, he takes the odd one's place. */
+export function likeListFromSource(body: string, source: string, names: Record<string, string>): string {
+  const src = decodeHtmlEntities(String(source || "")).replace(/\s+/g, " ");
+  const plain = (ar: string) => ar.replace(/^ذا /, "");
+  const spots: Array<{ ar: string; at: number; end: number }> = [];
+  for (const [en, ar] of Object.entries(names)) {
+    if (!/^[A-Z]/.test(en) || !/^[ء-ي]+(?: [ء-ي]+)*$/.test(ar)) continue;
+    const bare = en.replace(/^The /, "");
+    if (bare.length < 5 || !src.includes(bare)) continue;
+    for (const m of src.matchAll(new RegExp(`(?<![A-Za-z])${bare.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z])`, "g"))) spots.push({ ar: plain(ar), at: m.index!, end: m.index! + bare.length });
+  }
+  const known = new Set(spots.map(s => s.ar));
+  return String(body || "").replace(/(?<![ء-ي])مثل ([ء-ي]+(?: [ء-ي]+){2,14})/g, (all, run: string) => {
+    // the names right after «مثل», joined by «و», each one the source mentions somewhere
+    const list: string[] = [];
+    let rest = run;
+    for (;;) {
+      const hit = [...known].filter(ar => [ar, `ذا ${ar}`].some(t => rest === t || rest.startsWith(`${t} `))).sort((a, b) => b.length - a.length)[0];
+      if (!hit) break;
+      list.push(hit);
+      rest = rest.slice(rest.startsWith("ذا ") && !hit.startsWith("ذا ") ? hit.length + 3 : hit.length);
+      if (!rest.startsWith(" و")) break;
+      rest = rest.slice(2);
+    }
+    if (list.length < 3 || new Set(list).size !== list.length) return all;
+    for (const odd of list) {
+      const others = list.filter(n => n !== odd);
+      for (const first of spots.filter(s => others.includes(s.ar))) {
+        const near = spots.filter(s => s.at >= first.at && s.at - first.at <= 600);
+        if (!others.every(n => near.some(s => s.ar === n))) continue;
+        if (spots.some(s => s.ar === odd && Math.abs(s.at - first.at) <= 700)) continue;
+        const from = first.at, to = Math.max(...near.filter(s => others.includes(s.ar)).map(s => s.at)) + 150;
+        const missing = [...new Set(near.filter(s => s.at >= from && s.at <= to && s.ar.includes(" ") && !body.includes(s.ar)).map(s => s.ar))];
+        if (missing.length === 1) return all.replace(odd, missing[0]);
+      }
+    }
+    return all;
+  });
+}
+
+/** Three quotes of 27 December written loosely (INCIDENTS #1909): "This is my company" as «بيته ومقره الدائم», "an explanation on everybody
+ *  else" as «تفسيرات لكل شيء», "You never know" as «سترى ما سيحدث». Each only when the source has the English. */
+export function looseQuotesToSource(text: string, source: string): string {
+  const src = String(source || "").replace(/[‘’]/g, "'");
+  let out = String(text || "");
+  if (/\bis my company\b/i.test(src) && !/\bhome\b/i.test(src)) out = out.replace(/(?<![ء-ي])(يرى|يعتبر) (الاتحاد|اتحاد AEW|اتحاد WWE|AEW|WWE) بيته(?: (?:ومقره )?الدائم)?(?![ء-ي])/g, "$1 $2 شركته");
+  if (/\bexplanations? (?:on|for|about|of) every(?:body|one) else\b/i.test(src)) out = out.replace(/(?<![ء-ي])(تفسيرات|تفسيرا|توضيحات|توضيحا|شرحا) لكل شيء (?:عدا|ما عدا|باستثناء|إلا)(?![ء-ي])/g, "$1 عن الجميع، لكن ليس عن");
+  if (/\byou never know\b/i.test(src) && !/\b(?:you'll|we'll|you will|we will) see\b/i.test(src)) out = out.replace(/(?<![ء-ي])(?:سترى|سنرى|سترون) ما سيحدث(?![ء-ي])/g, "لا أحد يعرف ما سيحدث");
+  return out;
+}
+
+/** «منافقا مثل فيل بروكس» (MJF, INCIDENTS #1909): the reader knows him as CM Punk. The ring name goes beside the first mention when the story never says it. */
+export function philBrooksIsPunk(body: string): string {
+  return /سي ام بانك/.test(body || "") ? body : String(body || "").replace(/(?<![ء-ي])(ل?فيل بروكس)(?![ء-ي])/, "$1 (سي ام بانك)");
+}
+
 /** «لكان غيبل أول اسم يختاره» for "he'd be happy to have someone like Gable compete in his promotion" (INCIDENTS #1905). */
 export function happyToHaveNotFirstPick(text: string, source: string): string {
   if (!/\bhappy to have\b/i.test(source || "") || /\bfirst (?:pick|name|choice|guy|person|one|call)\b|\bnumber one\b/i.test(source || "")) return text;

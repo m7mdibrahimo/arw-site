@@ -393,6 +393,18 @@ export function olderPickStories(draft: ArticleDraft, news: NewsFile[], now = Da
     && names.filter(name => n.title.includes(name)).length >= 2).sort((a, b) => b.date - a.date).slice(0, 2);
 }
 
+// MJF's «never say never» to WWE from HOT 97 (18 December) came back from Wrestling Inc 9 days later with the same video under it
+// (INCIDENTS #1909). An older story with the same YouTube video and a person of this headline in its own is compared; Gemini still decides.
+const videoIds = (t: string) => [...String(t || "").matchAll(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/|live\/)|youtu\.be\/)([\w-]{11})/g)].map(m => m[1]);
+export function olderSameVideoStories(draft: ArticleDraft, news: NewsFile[], now = Date.now(), days = 30): NewsFile[] {
+  const ids = new Set(videoIds(draft.body));
+  const names = [...new Set(draft.tags)].filter(tag => /[\u0600-\u06FF]/.test(tag) && tag.trim().includes(" ")
+    && !/مصارعة|عروض|أخبار|بطولة|كلاسيك/.test(tag) && draft.title.includes(tag));
+  if (!ids.size || !names.length) return [];
+  return news.filter(n => now - n.date > 48 * 3600_000 && now - n.date <= days * 86400_000 && names.some(name => n.title.includes(name))
+    && videoIds(n.body).some(id => ids.has(id))).sort((a, b) => b.date - a.date).slice(0, 3);
+}
+
 export function findDuplicateCandidates(draft: ArticleDraft, news: NewsFile[], now = Date.now(), hours = 48): NewsFile[] {
   const t = tokens(draft.title);
   const b = tokens(draft.body.slice(0, 1500));
@@ -415,7 +427,7 @@ export function findDuplicateCandidates(draft: ArticleDraft, news: NewsFile[], n
     .sort((x, y) => y.score - x.score)
     .slice(0, 5)
     .map(x => x.n)
-    .concat([...new Set([...olderContractStories(draft, news, now), ...olderStatementStories(draft, news, now), ...olderPickStories(draft, news, now)])]);
+    .concat([...new Set([...olderContractStories(draft, news, now), ...olderStatementStories(draft, news, now), ...olderPickStories(draft, news, now), ...olderSameVideoStories(draft, news, now)])]);
 }
 
 export function duplicatePrompt(draft: ArticleDraft, candidates: NewsFile[]): string {

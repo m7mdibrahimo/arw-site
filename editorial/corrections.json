@@ -14643,6 +14643,7 @@
  {"wrong":"(?<![ء-ي])(?<p>مثل|عند|بسبب) انضم(?= [ء-ي])","right":"$<p> انضمام","regex":true,"note":"بعد «مثل/عند/بسبب» ييجي مصدر مش فعل ماضي (خبر كريس جيريكو، INCIDENTS #1907)"},
  {"wrong":"(?<![ء-ي])(?<v>س?ت(?!صبح|كون|عد |عتبر)[ء-ي]{2,6}(?: فيه| فيها)?) عضوا(?= فريق| ذا )","right":"$<v> عضوات","regex":true,"note":"الكلام عن مصارعات: «عضوات فريق» مش «عضوا فريق» (خبر بطاقة RAW، INCIDENTS #1907)"},
  {"wrong":"(?<![ء-ي])(?<s>س?)ي(?<v>حتضن|ستضيف)(?<o>ه|ها) ملعب (?=(?!Allianz|Red Bull|Veltins|Johan|Strawberry|Friends)[A-Z][A-Za-z.'’&-]*(?: [A-Z][A-Za-z.'’&-]*){0,4} Arena(?![A-Za-z]))","right":"$<s>ت$<v>$<o> صالة ","regex":true,"note":"Arena صالة مغلقة مش ملعب (خبر بطاقة RAW، INCIDENTS #1907)"},
- {"wrong":"(?<![ء-ي])(?<p>في|داخل|من|إلى) ملعب (?=(?!Allianz|Red Bull|Veltins|Johan|Strawberry|Friends)[A-Z][A-Za-z.'’&-]*(?: [A-Z][A-Za-z.'’&-]*){0,4} Arena(?![A-Za-z]))(?![^.\\n]{0,70} الذي)","right":"$<p> صالة ","regex":true,"note":"Arena صالة مغلقة مش ملعب (خبر بطاقة RAW، INCIDENTS #1907)"}
+ {"wrong":"(?<![ء-ي])(?<p>في|داخل|من|إلى) ملعب (?=(?!Allianz|Red Bull|Veltins|Johan|Strawberry|Friends)[A-Z][A-Za-z.'’&-]*(?: [A-Z][A-Za-z.'’&-]*){0,4} Arena(?![A-Za-z]))(?![^.\\n]{0,70} الذي)","right":"$<p> صالة ","regex":true,"note":"Arena صالة مغلقة مش ملعب (خبر بطاقة RAW، INCIDENTS #1907)"},
+ {"wrong":"(?<![ء-ي])(?<p>[وفبك]?ال)طيد(?<e>ة?)(?![ء-ي])","right":"$<p>وطيد$<e>","regex":true,"note":"«علاقته الوطيدة» مش «الطيدة» (خبر ام جيه اف، INCIDENTS #1909)"}
  ]
 }
