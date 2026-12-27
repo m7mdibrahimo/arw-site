@@ -1,26 +1,23 @@
 {
+ "https://www.fightful.com/wrestling/kiana-james-vs-lady-shani-set-for-1-9-aaa-on-fox": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T04:21:55.336Z"
+ },
  "https://www.fightful.com/wrestling/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T03:52:08.326Z"
- },
- "https://www.fightful.com/wrestling/eric-bischoff-calls-mjfs-comment-about-aew-surpassing-wcw-nitro-cute-says-they-havent-even-scratched-the-surface-of-what-nitro-and-wcw-achieved": {
-  "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
-  "retry": true,
-  "at": "2026-12-27T03:52:08.226Z",
-  "tries": 3,
-  "lastTry": "2026-12-27T03:52:08.226Z",
-  "checks": "640392262f"
+  "at": "2026-12-27T04:20:49.848Z"
  },
  "https://www.fightful.com/wrestling/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T03:51:59.841Z"
+  "at": "2026-12-27T04:20:49.518Z"
  },
  "https://www.fightful.com/wrestling/rey-mysterio-delivers-post-match-speech-after-final-msg-bout": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T03:51:59.596Z",
+  "at": "2026-12-27T04:20:49.132Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:49:42.998Z",
   "checks": "640392262f"
@@ -28,9 +25,17 @@
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-27T03:51:59.332Z",
+  "at": "2026-12-27T04:20:48.724Z",
   "tries": 2,
   "lastTry": "2026-12-27T02:37:45.379Z",
+  "checks": "640392262f"
+ },
+ "https://www.fightful.com/wrestling/eric-bischoff-calls-mjfs-comment-about-aew-surpassing-wcw-nitro-cute-says-they-havent-even-scratched-the-surface-of-what-nitro-and-wcw-achieved": {
+  "reason": "المراجعة رفضته: مثنى «عامي 2017 و2023 / شهري أكتوبر ونوفمبر» ممنوع — للمدة اكتب «من 2017 إلى 2023» أو «بين عام 2017 وعام 2023»، وللعامين بعينهما «عام 2017 وعام 2023» أو «شهر أكتوبر وشهر نوفمبر»",
+  "retry": true,
+  "at": "2026-12-27T03:52:08.226Z",
+  "tries": 3,
+  "lastTry": "2026-12-27T03:52:08.226Z",
   "checks": "640392262f"
  },
  "https://www.wrestlinginc.com/2356651/aew-collision-holiday-bash-december-26-2026-liveblog": {
@@ -2401,10 +2406,5 @@
   "tries": 9,
   "lastTry": "2026-12-20T07:43:47.812Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/tony-khan-addresses-report-about-aew-signing-physical-media-distribution-deal-with-mvd-entertainment-group": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T07:12:13.279Z"
  }
 }
