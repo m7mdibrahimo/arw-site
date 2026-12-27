@@ -88,3 +88,9 @@ test("a card named by its main event keeps the matchup in the head title (INCIDE
   const raw = showSeoText({ headline: 'عرض الرو 02.11.2026', title: 'WWE Raw 02.11.2026', programName: 'WWE Raw', eventDate: '2026-11-02', day: '2 نوفمبر 2026', isLatest: false });
   assert.match(raw.title, /— WWE Raw$/);
 });
+
+test('a weekly section leaves «الأخير» and the date to its newest show\'s own page (2026-12-27)', () => {
+  const h = headMaker()({ name: 'WWE SmackDown', arName: 'عرض سماك داون', arLibTitle: 'عروض سماك داون مترجمة', count: 21, latest: { eventDate: '2026-12-25', url: '/shows/wwe-smackdown-25-12-2026/' }, aliases: [] });
+  assert.equal(h.title, 'عروض سماك داون المترجمة (21 عرض) — أرشيف WWE SmackDown');
+  assert.doesNotMatch(h.title + h.desc, /الأخير|الاخير|ديسمبر|مشاهدة|تحميل/);
+});

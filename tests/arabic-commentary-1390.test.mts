@@ -141,7 +141,7 @@ test('a built Arabic-commentary show and its program page have no «مترجم»
     assert.match(lib, /<p>شاهد أحدث عروض الرو بتعليق عربي، وتصفّح أرشيف/);
     assert.match(lib, /<h2 style="color:var\(--gold\);">عرض الرو الأخير بتعليق عربي<\/h2>/);
     // its head (INCIDENTS #1393): «… بالتعليق العربي … بالصوت العربي», the search forms in its keywords
-    assert.match(lib, /<title>عروض الرو بالتعليق العربي \(عرض واحد\) — مشاهدة وتحميل WWE Test 1390 بالصوت العربي \| عرب راسلنج<\/title>/);
+    assert.match(lib, /<title>عروض الرو بالتعليق العربي \(عرض واحد\) — أرشيف WWE Test 1390 بالصوت العربي \| عرب راسلنج<\/title>/);
     assert.match(lib, /<meta name="description" content="كل عروض الرو بالتعليق العربي[^"]*بالصوت العربي/);
     // the home page names these shows as a whole in its structured data, head only
     assert.ok(!fs.readFileSync('_site/index.html', 'utf8').includes('"مصارعة بالتعليق العربي"')); // no search phrases in the home head (INCIDENTS #1849)

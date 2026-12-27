@@ -15,5 +15,5 @@ test("a yearly section whose newest show has a page keeps only the program's nam
 
 test("the library template applies it to the keywords and the TVSeries names", () => {
   const src = readFileSync(new URL("../pages/library-program.njk", import.meta.url), "utf8");
-  assert.equal((src.match(/\| leaveIntentToShow\(lp\.prog\.count < 4 and lp\.prog\.latest\.url\)/g) || []).length, 2);
+  assert.equal((src.match(/\| leaveIntentToShow\(lp\.prog\.latest\.url\)/g) || []).length, 2);
 });

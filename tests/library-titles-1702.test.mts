@@ -14,7 +14,7 @@ test('a program that stopped has an archive head, not «الأخير» (#1702)',
   assert.equal(isStopped(lib, tag), false);
   assert.equal(isStopped(lib, { newest: null }), false);
   const njk = fs.readFileSync('pages/library-program.njk', 'utf8');
-  assert.equal(njk.split('(lp.prog.count < 4 or lp.prog.stopped)').length - 1, 2);
+  assert.equal(njk.split('(lp.prog.count < 4 or lp.prog.stopped or lp.prog.latest.url)').length - 1, 2);
 });
 
 test('a section is named by its program, not by one of its shows (#1702)', () => {
