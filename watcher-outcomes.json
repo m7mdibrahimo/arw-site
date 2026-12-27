@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2357005/wwe-bully-ray-946-carmelo-hayes-cruz-montana-lingering-question": {
+  "reason": "المراجعة رفضته: صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-27T17:38:32.421Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T17:38:32.421Z",
+  "checks": "a7d7c21959"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2398,10 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T16:40:08.153Z"
- },
- "https://www.fightful.com/wrestling/jevon-evans-forgot-his-wrestling-shoes-for-the-john-cena-classic-borrowed-somebody-elses-for-his-match": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T16:37:15.310Z"
  }
 }
