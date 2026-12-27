@@ -43,18 +43,18 @@
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
  },
+ "https://www.ringsidenews.com/dralistico-hints-wwe-move-aew-contract-expires": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Dave Meltzer",
+  "retry": true,
+  "at": "2026-12-27T16:49:44.582Z",
+  "tries": 2,
+  "lastTry": "2026-12-27T16:49:44.582Z",
+  "checks": "4c1e0b54db"
+ },
  "https://www.fightful.com/wrestling/sammy-guevara-reflects-on-his-2026-says-that-2027-is-going-to-be-his-year": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-27T16:46:56.311Z"
- },
- "https://www.ringsidenews.com/dralistico-hints-wwe-move-aew-contract-expires": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Dave Meltzer",
-  "retry": true,
-  "at": "2026-12-27T16:36:49.012Z",
-  "tries": 1,
-  "lastTry": "2026-12-27T16:36:49.012Z",
-  "checks": "4c1e0b54db"
  },
  "https://www.fightful.com/wrestling/cmll-sabado-de-coliseo-results-12-26-2026-gran-guerrero-hermanos-calavera-vs-titan-templario-flip-gordon-more": {
   "reason": "المراجعة رفضته: أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فرق، المواجهة الرابعة: نزال من ثلاث جولات، المواجهة الخامسة: نزال من ثلاث جولات — اكتب الفائز زي المصدر وبالماضي",
