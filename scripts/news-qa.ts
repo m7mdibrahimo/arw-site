@@ -1426,6 +1426,26 @@ export function philBrooksIsPunk(body: string): string {
   return /سي ام بانك/.test(body || "") ? body : String(body || "").replace(/(?<![ء-ي])(ل?فيل بروكس)(?![ء-ي])/, "$1 (سي ام بانك)");
 }
 
+/** The headline said «80 إلى 90 بالمئة من أفضل تعليقاتي» and the story only «أغلب تعليقاته» (Michael Cole, INCIDENTS #1910): the source's
+ *  figure takes the place of the story's single «أغلب/معظم». */
+export function headlinePercentInBody(title: string, body: string, source: string): string {
+  const m = String(title || "").match(/(?<!\d)(\d{1,3})(?: إلى (\d{1,3}))? بالمئة/);
+  if (!m || /بالمئة|%/.test(body || "")) return body;
+  const said = m[2] ? `\\b${m[1]}\\s*%?\\s*(?:-|–|to|and)\\s*${m[2]}\\s*(?:%|per\\s?cent)` : `\\b${m[1]}\\s*(?:%|per\\s?cent)`;
+  if (!new RegExp(said, "i").test(source || "")) return body;
+  // only when it counts the headline's own noun: «تعليقاته» for «تعليقاتي», never «أغلب الجماهير» under a figure about wrestlers
+  const most = [...String(body || "").matchAll(/(?<![ء-ي])(و?)(?:أغلب|معظم) ((?:ال)?([ء-ي]{5})[ء-ي]*)/g)];
+  return most.length === 1 && title.includes(most[0][3]) ? body.replace(most[0][0], () => `${most[0][1]}${m[0]} من ${most[0][2]}`) : body;
+}
+
+/** «حيث أكد كول أن خبرته الطويلة تجعله لا يتردد في…» was the source writer's closing line, not Cole's (INCIDENTS #1910). The clause goes
+ *  when the source never speaks of experience. */
+export function experienceNotSaid(body: string, source: string): string {
+  // the site's own author box («over 15 years of experience in media») is not the guest speaking
+  if (/\bexperience(?!\s+in\s+(?:media|journalism|wrestling journalism))/i.test(source || "")) return body;
+  return String(body || "").replace(/،? (?:حيث|كما|وقد) (?:أكد|أوضح|أضاف|قال)ت?(?: [ء-ي]+){0,3} (?:أن|إن) خبرت(?:ه|ها) الطويلة (?:ت|ج)[ء-ي]+[^.\n]*(?=\.)/g, "");
+}
+
 /** «لكان غيبل أول اسم يختاره» for "he'd be happy to have someone like Gable compete in his promotion" (INCIDENTS #1905). */
 export function happyToHaveNotFirstPick(text: string, source: string): string {
   if (!/\bhappy to have\b/i.test(source || "") || /\bfirst (?:pick|name|choice|guy|person|one|call)\b|\bnumber one\b/i.test(source || "")) return text;
