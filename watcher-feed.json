@@ -1,5 +1,15 @@
 [
   {
+    "id": 345745,
+    "link": "https://www.fightful.com/wrestling/aaa-live-results-12-26-la-parka-kiana-james-mr-iguana-in-action/",
+    "date": "2026-12-27T10:43:38",
+    "date_gmt": "2026-12-27T15:43:38",
+    "title": {
+      "rendered": "AAA Live Results (12/26): La Parka, Kiana James, Mr Iguana In Action"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/10124551/Screenshot-2026-11-10-at-12.24.01-PM.png"
+  },
+  {
     "id": 345741,
     "link": "https://www.fightful.com/wrestling/zack-sabre-jr-ive-never-cared-about-trends-in-pro-wrestling/",
     "date": "2026-12-27T10:42:04",
@@ -288,15 +298,5 @@
       "rendered": "Raj Dhesi Comments On Celebrity Involvement In WWE: &#8216;I Think Business-Wise, It&#8217;s A Great Move. It&#8217;s Not Going To Stop&#8217;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/21141529/HXG8iTYWEAEf3Md-1.webp"
-  },
-  {
-    "id": 345640,
-    "link": "https://www.fightful.com/wrestling/twe-chattanooga-fools-holiday-results-12-11/",
-    "date": "2026-12-26T14:23:55",
-    "date_gmt": "2026-12-26T19:23:55",
-    "title": {
-      "rendered": "TWE Chattanooga Fools Holiday Results (12/11)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26142326/HaLMRWgXYAAO-vV.jpg.webp"
   }
 ]
