@@ -1,8 +1,24 @@
 {
+ "https://www.fightful.com/wrestling/the-good-brothers-departing-mlw-returning-to-tna": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (يساعدان/ضيفين/وهما…) ممنوعة — اكتب فعل جمع (يساعدون، وهم) أو «ضيوفا» أو أعد صياغة الجملة، فعل مثنى («يحملان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-27T02:45:58.176Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T02:45:58.176Z",
+  "checks": "640392262f"
+ },
+ "https://www.fightful.com/wrestling/rey-mysterio-delivers-post-match-speech-after-final-msg-bout": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-27T02:45:46.005Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T02:45:46.005Z",
+  "checks": "640392262f"
+ },
  "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-two-results-12-26": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-27T02:40:51.860Z"
+  "at": "2026-12-27T02:44:24.865Z"
  },
  "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
   "reason": "المراجعة رفضته: العنوان فيه «ديث رايدرز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، تقرير نتائج بلا أي نتيجة",
@@ -2389,22 +2405,6 @@
   "at": "2026-12-20T04:29:47.245Z",
   "tries": 1,
   "lastTry": "2026-12-20T04:29:47.245Z",
-  "checks": "4279e32787"
- },
- "https://www.wrestlinginc.com/2351324/aew-worlds-end-december-19-2026": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: BirthRight",
-  "retry": true,
-  "at": "2026-12-20T04:12:23.578Z",
-  "tries": 11,
-  "lastTry": "2026-12-20T04:12:23.578Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/rusev-attacks-el-grande-americano-aaa-guerra-de-titanes": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T04:06:32.487Z",
-  "tries": 1,
-  "lastTry": "2026-12-20T03:47:12.063Z",
   "checks": "4279e32787"
  }
 }
