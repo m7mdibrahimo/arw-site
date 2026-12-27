@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802278473,
-    802278506,
     802278521,
     802278511,
     802278532,
@@ -999,20 +997,11 @@
     802288169,
     802288175,
     802288180,
-    802288145
+    802288145,
+    802288196,
+    802288203
   ],
-  "lastChecked": "2026-12-27T15:24:31.982Z",
+  "lastChecked": "2026-12-27T15:47:39.047Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "AAA Pays Tribute to Centella During Live Event Following Her Tragic Death",
-      "link": "https://www.ringsidenews.com/aaa-pays-tribute-centella-during-live-event-following-her-tragic-death/",
-      "guid": "https://www.ringsidenews.com/?p=2288196",
-      "pubDate": "Sun, 27 Dec 2026 15:12:37 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aaa-pays-tribute-to-centella-during-live-event-following-her-tragic-death-34.jpg?x67158",
-      "categories": [
-        "AAA News"
-      ]
-    }
-  ]
+  "waiting": []
 }
