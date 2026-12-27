@@ -4598,6 +4598,20 @@ export function notGoingToDoAndBuildTo(text: string, source: string): string {
   return out;
 }
 
+/** «ليف مورغان وراكيل رودريغيز يتخلن عن…» in a headline, «تخلى عنها زميلاتها», and «متوجهتين … بمفردهم بعد خسارتهم … تاركتين … خلفهم» for
+ *  women (INCIDENTS #1902): the women's plural of a verb ending in «ى» keeps its «ي», and a sentence with a women's dual participle speaks
+ *  about women all through. */
+export function womenPluralForms(text: string): string {
+  const parts: Record<string, string> = { "متوجهتين": "متوجهات", "تاركتين": "تاركات" };
+  const dual = /(?<![ء-ي])(و?)(متوجهتين|تاركتين)(?![ء-ي])/g;
+  return String(text || "")
+    .replace(/(?<![ء-ي])([وف]?س?ي)(تخل|تول|لتق|سع)ن(?![ء-ي])/g, "$1$2ين")
+    .replace(/(?<![ء-ي])([وف]?)تخلى (عنها|عنه|عنهن|عنهم) (زميلات|شريكات|صديقات)/g, "$1تخلت $2 $3")
+    .replace(/[^.!؟\n]+/g, (sentence) => sentence.search(dual) < 0 ? sentence : sentence
+      .replace(dual, (_m, w, p) => w + parts[p])
+      .replace(/(?<![ء-ي])([وفبل]?)(بمفرد|وحد|خسارت|هزيمت|فوز|خلف|وراء)هم(?![ء-ي])/g, "$1$2هن"));
+}
+
 /** «نزال فرق سباعي» for a seven-on-seven match (AEW Halftime Havoc, INCIDENTS #1899): «سداسي» counts everyone in the match, so
  *  «سباعي» reads as seven people when there are fourteen. The number on each side is said in words. */
 export function sidesNotTotal(text: string, source: string): string {
