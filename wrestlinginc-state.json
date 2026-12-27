@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    1958641430,
     4737123644,
     5055862633,
     4458584734,
@@ -999,16 +998,9 @@
     1825261530,
     3331421545,
     4127417353,
-    962088807
+    962088807,
+    1064475336
   ],
-  "lastChecked": "2026-12-27T20:09:47.624Z",
-  "waiting": [
-    {
-      "title": "Je'Von Evans Says He Is 'Suspicious' Of One Ongoing WWE Storyline",
-      "link": "https://www.wrestlinginc.com/2355705/wwe-jevon-evans-seth-rollins-cm-punk-suspicious-storyline/",
-      "guid": "https://www.wrestlinginc.com/2355705/wwe-jevon-evans-seth-rollins-cm-punk-suspicious-storyline/",
-      "pubDate": "Sun, 27 Dec 2026 20:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/jevon-evans-says-he-is-suspicious-of-one-ongoing-wwe-storyline/l-intro-1798052348.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-27T20:29:13.656Z",
+  "waiting": []
 }
