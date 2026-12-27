@@ -1,5 +1,15 @@
 [
   {
+    "id": 345790,
+    "link": "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew/",
+    "date": "2026-12-27T18:40:05",
+    "date_gmt": "2026-12-27T23:40:05",
+    "title": {
+      "rendered": "Sami Callihan Working Backstage At AEW"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2022/03/28001448/sami-callihan-2.jpg"
+  },
+  {
     "id": 345784,
     "link": "https://www.fightful.com/wrestling/tessa-blanchard-and-esfinge-marry/",
     "date": "2026-12-27T15:07:02",
@@ -288,15 +298,5 @@
       "rendered": "Masked Man Lays Out Pagano, El Carnicero &amp; Psycho Circus; Shakes Hands With Psycho Clown At AAA Guerra de Titanes"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26215358/Hagy-EoWAAA1lVJ.jpg"
-  },
-  {
-    "id": 345681,
-    "link": "https://www.fightful.com/wrestling/the-good-brothers-departing-mlw-returning-to-tna/",
-    "date": "2026-12-26T21:44:00",
-    "date_gmt": "2026-12-27T02:44:00",
-    "title": {
-      "rendered": "The Good Brothers Departing MLW, Returning To TNA"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/15190549/Screenshot-2026-08-15-at-7.04.28-PM.png"
   }
 ]
