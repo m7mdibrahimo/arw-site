@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802278565,
     802278525,
     802278330,
     802278681,
@@ -999,21 +998,10 @@
     802288210,
     802288214,
     802288218,
-    802288230
+    802288230,
+    802288223
   ],
-  "lastChecked": "2026-12-27T17:07:23.698Z",
+  "lastChecked": "2026-12-27T17:29:41.137Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Dralistico Hints at WWE Move After AEW Contract Expires",
-      "link": "https://www.ringsidenews.com/dralistico-hints-wwe-move-aew-contract-expires/",
-      "guid": "https://www.ringsidenews.com/?p=2288223",
-      "pubDate": "Sun, 27 Dec 2026 16:30:57 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/dralistico-hints-at-wwe-move-after-aew-contract-expires-15.jpg?x67158",
-      "categories": [
-        "AEW News",
-        "Dralistico"
-      ]
-    }
-  ]
+  "waiting": []
 }
