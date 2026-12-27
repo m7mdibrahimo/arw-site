@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/tessa-blanchard-announces-marriage-cmll-star-esfinge-private-las-vegas-wedding": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T19:30:58.653Z"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2398,10 +2403,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-20T19:45:58.950Z"
- },
- "https://www.fightful.com/wrestling/jevon-evans-i-just-love-trolling-kevin-owens-he-doesnt-like-it-but-i-just-dont-care": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T19:40:48.456Z"
  }
 }
