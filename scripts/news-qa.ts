@@ -294,6 +294,8 @@ export function fixPlainDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])([وفبل])?نزالين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}اثنين من النزالات`)
     // «ليصبح سجله في الملاكمة انتصارين دون أي هزيمة» refused the Jake Paul knockout story (INCIDENTS #1864)
     .replace(new RegExp(`(?<![${AR}])([وفبل])?(?:انتصارين|فوزين)${noDualAfter}`, "g"), (_m, pre = "") => `${pre}اثنين من الانتصارات`)
+    // «ورغم تعرضه لهزيمتين في عروض المصارعة المستقلة» refused the Danhausen streak story five times (INCIDENTS #1894)
+    .replace(new RegExp(`(?<![${AR}])([وفب]?)(ل)?هزيمتين${noDualAfter}`, "g"), (_m, pre: string, to?: string) => `${pre}${to ? "للخسارة" : "الخسارة"} مرتين`)
     .replace(/(?<![\u0621-\u064A])([وفبل])?بطولتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}بطولة ${a} وبطولة ${b}`)
     // «إلى المصارعتين لاهيدرا وفلامر» → «إلى لاهيدرا وفلامر»، and things that «تعكسان» take the singular «تعكس» (INCIDENTS #1708)
     .replace(new RegExp(`(?<![${AR}])([وفبك]?ال|[وف]?لل)(?:مصارعتين|مصارعتان|نجمتين|نجمتان)\\s+(?=(?!ال)[${AR}]+(?:\\s+(?!و)[${AR}]+){0,2}\\s+و(?!ال)[${AR}]{2})`, "g"), (_m, pre: string) => pre.endsWith("لل") ? pre.slice(0, -1) : pre.slice(0, -2))
@@ -4376,6 +4378,9 @@ export function pluralVerbAfterTheirs(text: string): string {
   return String(text || "")
     .replace(/(?<![ء-ي])([وف]?(?:لكونهم|كونهم|بكونهم|لأنهم|بأنهم|أنهم|إنهم|لكنهم)\s+(?:(?:لا|قد)\s+)?س?)(ي(?!ستهان|ستعان)[ء-ي]{3,6})ان(?![ء-ي])/g,
       (_m, pre: string, stem: string) => plural(pre, stem))
+    // «أن التقدم في العمر وعالم التمثيل في هوليوود قد دفعاه لتحقيق»: two things, not two people, take the feminine singular; people take the plural (CM Punk story, INCIDENTS #1894)
+    .replace(/([^.!؟\n]{0,120})(?<![ء-ي])([وف]?)دفعا(ه|ها|هم)(?![ء-ي])/g, (_m, before: string, pre: string, obj: string) =>
+      `${before}${pre}${/(?<![ء-ي])[وفبل]?(?:ال)?(?:عالم|تمثيل|هوليوود|ضغط|ضغوط|عمر|رغبة|طموح|شهرة|إصابة|إصابات|غضب|حماس|خوف|ظروف|عودة|مظهر|عمل)(?![ء-ي])/.test(before) ? "دفعت" : "دفعو"}${obj}`)
     // «يعتقد أنهما غرما ماليا» (Batista/Booker T fight, INCIDENTS #1888)
     .replace(/(?<![ء-ي])([وف]?(?:لأنهم|بأنهم|أنهم|إنهم))ا? غرما(?: ماليا)?(?![ء-ي])/g, "$1 دفعوا غرامة مالية")
     // «بأنهما تعرضا لغرامة مالية», «مثلا مصدر إلهام كبير له وجعلاه يرغب» (JBL and The Righteous stories, INCIDENTS #1889)
