@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/rob-van-dam-explains-why-hes-become-more-selective-about-wrestling-bookings": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T18:48:27.748Z"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -43,6 +48,19 @@
   "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
  },
+ "https://www.ringsidenews.com/rob-van-dam-reveals-wwe-wanted-him-ditch-his-colorful-wrestling-gear": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-27T18:45:27.032Z"
+ },
+ "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-27T18:45:11.553Z",
+  "tries": 3,
+  "lastTry": "2026-12-27T18:45:11.553Z",
+  "checks": "7795ca5a4c"
+ },
  "https://www.ringsidenews.com/michael-cole-reveals-real-reason-he-doesnt-script-his-biggest-wwe-commentary-calls": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -57,14 +75,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-27T18:14:48.946Z"
- },
- "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
-  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-27T18:11:33.200Z",
-  "tries": 2,
-  "lastTry": "2026-12-27T18:11:33.200Z",
-  "checks": "a7d7c21959"
  },
  "https://www.ringsidenews.com/raven-reveals-why-he-walked-away-from-wwe-corporate-job-under-vince-mcmahon": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2390,21 +2400,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T18:54:04.337Z"
- },
- "https://www.wrestlinginc.com/2348507/wwe-jbl-loved-wrestling-holidays-thanksgiving-christmas": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T18:45:29.199Z",
-  "tries": 5,
-  "lastTry": "2026-12-20T18:27:40.171Z",
-  "checks": "4279e32787"
- },
- "https://www.wrestlinginc.com/2349253/wwe-cody-rhodes-paul-heyman-three-keys-wrestling-promos": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما، فعل مثنى («تتمثلان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-20T18:27:51.312Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T18:27:51.312Z",
-  "checks": "4279e32787"
  }
 }
