@@ -1,23 +1,23 @@
 {
+ "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-two-results-12-26": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-27T03:04:46.922Z"
+ },
+ "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-27T03:04:46.659Z",
+  "tries": 2,
+  "lastTry": "2026-12-27T02:37:45.379Z",
+  "checks": "640392262f"
+ },
  "https://www.fightful.com/wrestling/masked-man-lays-out-pagano-el-carnicero-psycho-circus-shakes-hands-with-psycho-clown-at-aaa-guerra-de-titanes": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
   "at": "2026-12-27T03:00:37.123Z",
   "tries": 2,
   "lastTry": "2026-12-27T03:00:37.123Z",
-  "checks": "640392262f"
- },
- "https://www.fightful.com/wrestling/aaa-guerra-de-titanes-week-two-results-12-26": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-27T03:00:26.927Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-results-12-26-death-riders-vs-the-cut": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-27T03:00:26.625Z",
-  "tries": 2,
-  "lastTry": "2026-12-27T02:37:45.379Z",
   "checks": "640392262f"
  },
  "https://www.fightful.com/wrestling/the-good-brothers-departing-mlw-returning-to-tna": {
