@@ -286,7 +286,7 @@ export function fixPlainDuals(text: string): string {
     .replace(/(?<![\u0621-\u064A])([وفبل])?منصتي\s+([A-Z][A-Za-z0-9+.]*(?:\s+[A-Z][A-Za-z0-9+.]*){0,2})\s+و\s*([A-Z])/g, (_m, pre = "", a: string, b: string) => `${pre}منصة ${a} ومنصة ${b}`)
     .replace(new RegExp(`(?<![${AR}])(و)?(?:في|خلال|عبر|طوال|طيلة|لمدة|على مدار|على مدى|على امتداد)\\s+ليلتين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}على مدار أكثر من ليلة`)
     // «تسجيل علامتين تجاريتين جديدتين», «إضافة مواجهتين على الألقاب» refused their stories in every try (INCIDENTS #1724)
-    .replace(new RegExp(`(?<![${AR}])([وفبل])?علامتين\\s+تجاريتين(\\s+جديدتين)?${noDualAfter}`, "g"), (_m, pre = "", fresh = "") => `${pre}علامات تجارية${fresh ? " جديدة" : ""}`)
+    .replace(new RegExp(`(?<![${AR}])([وفبل])?علامتين\\s+تجاريتين(?:(\\s+(?:جديد|فيدرالي|اتحادي|رسمي|مسجل|أمريكي|مختلف|منفصل))تين)?${noDualAfter}`, "g"), (_m, pre = "", kind = "") => `${pre}علامات تجارية${kind ? `${kind}ة` : ""}`)
     .replace(new RegExp(`(?<![${AR}])([وفبل])?مواجهتين${noDualAfter}`, "g"), (_m, pre = "") => `${pre}أكثر من مواجهة`)
     .replace(new RegExp(`(?<![${AR}])([وفبك]?ال|[وف]?لل)عرضين${noDualAfter}`, "g"), "$1عروض")
     .replace(new RegExp(`(?<=(?<![${AR}])تطأ\\s)قدما(ه|ها)(?![${AR}])`, "g"), "قدم$1")
@@ -329,6 +329,9 @@ export function fixPlainDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])([وف]?)تبلغا\\s+بالزواج(?![${AR}])`, "g"), "$1تزوجوا")
     .replace(new RegExp(`(?<![${AR}])(أن\\s+)يتقاطعا(?![${AR}])`, "g"), "$1يتقاطعوا")
     .replace(new RegExp(`(?<![${AR}])مبني(?:ين|ان)\\s+(?:منفصل|مختلف)(?:ين|ان)(?![${AR}])`, "g"), "أكثر من مبنى")
+    // «الأستوديو والمكتب كانا أكثر من مبنى» (the repair above after «كانا») and «مبنى لWWE» (INCIDENTS #1914)
+    .replace(new RegExp(`(?<![${AR}])(?:كانا|كانوا)\\s+(?=أكثر من مبنى(?![${AR}]))`, "g"), "في ")
+    .replace(new RegExp(`(?<![${AR}])(و?)ل(?=(?:WWE|AEW|TNA|NXT|ROH|CMLL|AAA|NJPW|UFC|NWA|MLW)(?![A-Za-z]))`, "g"), "$1لـ ")
     .replace(new RegExp(`(?<![${AR}])([وفب]?أحد\\s+)المبنيين(?![${AR}])`, "g"), "$1المباني")
     .replace(new RegExp(`(?<![${AR}])كلا\\s+المكانين(?![${AR}])`, "g"), "المكان الأول والثاني");
 }
@@ -2631,6 +2634,10 @@ export function presentDualVerb(text: string): string | null {
   for (const m of String(text || "").matchAll(re)) {
     const w = m[0];
     if (skip.has(w) || skip.has(w.replace(/^[وفل]/, "")) || skip.has(w.replace(/^[وفل]?س?/, ""))) continue;
+    // a surname the glossary does not have, right after one person's first name: «المؤسس ديفيد فيلدمان» refused the
+    // McMahon trademarks story five times (INCIDENTS #1914). After «و» it can be two people («بانك وكودي يخطفان»).
+    const before = String(text).slice(0, m.index).match(/([ء-ي]+)[ \t]+([ء-ي]+)[ \t]+$/);
+    if (before && nameFirsts().has(before[2]) && !/^و/.test(before[1])) continue;
     return w;
   }
   return null;
