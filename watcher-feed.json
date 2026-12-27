@@ -1,5 +1,15 @@
 [
   {
+    "id": 345733,
+    "link": "https://www.fightful.com/wrestling/wwe-holiday-tour-results-from-wilkes-barre-pa-12-26-cody-rhodes-vs-baron-corbin-in-a-steel-cage/",
+    "date": "2026-12-27T08:57:34",
+    "date_gmt": "2026-12-27T13:57:34",
+    "title": {
+      "rendered": "WWE Holiday Tour Results From Wilkes-Barre, PA (12/26): Cody Rhodes vs Baron Corbin In A Steel Cage"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/27084303/Wilkes-Barre-WWE-live.jpg"
+  },
+  {
     "id": 345731,
     "link": "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden/",
     "date": "2026-12-27T08:31:28",
@@ -288,15 +298,5 @@
       "rendered": "Drew Kasper Shares That He And His Wife Recently Welcomed A ‘Very Healthy Chunky Baby Boy&#8217;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/26125302/907183985_1220675627164557_6712013135229446491_n.jpg"
-  },
-  {
-    "id": 345621,
-    "link": "https://www.fightful.com/wrestling/dion-lennox-gets-engaged/",
-    "date": "2026-12-26T12:36:44",
-    "date_gmt": "2026-12-26T17:36:44",
-    "title": {
-      "rendered": "Dion Lennox Gets Engaged"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/04205416/HFGkMfObcAAriI4.jpg"
   }
 ]
