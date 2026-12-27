@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2355705/wwe-jevon-evans-seth-rollins-cm-punk-suspicious-storyline": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، فعل مثنى («يتشاجران») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-27T20:09:47.618Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T20:09:47.618Z",
+  "checks": "a3c18f1445"
+ },
  "https://www.fightful.com/wrestling/tessa-blanchard-and-esfinge-marry": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
@@ -2398,13 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T19:57:00.480Z"
- },
- "https://www.ringsidenews.com/damian-priest-lola-vice-spotted-together-new-york-giants-game": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T19:55:55.174Z",
-  "tries": 2,
-  "lastTry": "2026-12-20T19:33:54.178Z",
-  "checks": "4279e32787"
  }
 }
