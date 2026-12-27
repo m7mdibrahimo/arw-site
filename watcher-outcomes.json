@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/raven-admits-he-tricked-wwe-employees-avoid-showing-work": {
+  "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
+  "retry": true,
+  "at": "2026-12-27T17:52:53.534Z",
+  "tries": 1,
+  "lastTry": "2026-12-27T17:52:53.534Z",
+  "checks": "a7d7c21959"
+ },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2401,10 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-20T17:51:56.180Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-viewership-sees-slight-increase-december-16-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-20T17:44:49.307Z"
  }
 }
