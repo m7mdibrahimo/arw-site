@@ -556,6 +556,8 @@ export function namePWInsider(text: string, sourceText: string): string {
 export function nameCreditedOutlet(text: string, sourceText: string): string {
   const src = String(sourceText || "");
   const outlets: [string, RegExp][] = [["WrestleVotes", /\bWrestleVotes\b/], ["Super Luchas", /\bS[uú]per ?Luchas\b/i]];
+  // «According to Fightful Select's Sean Ross Sapp» (Sami Callihan, INCIDENTS #1913). WrestleVotes speaks on Fightful Select: it stays the one credited.
+  if (!/\bWrestleVotes\b/.test(src)) outlets.push(["Fightful Select", /\bFightful\s+Select\b/]);
   // «WrestleVotes on Fightful Select reports, “…”» credits it just as well (INCIDENTS #1828).
   const credited = outlets.filter(([, re]) => new RegExp(`\\b(?:according\\s+to|per)\\s+(?:${re.source})|(?:${re.source})(?:\\s+(?:on|of|via)\\s+Fightful\\s+Select)?\\s+(?:reports|reported|is\\s+reporting|has\\s+reported)\\b`, "i").test(src));
   if (!text || credited.length !== 1 || credited[0][1].test(text)) return text;
@@ -1484,6 +1486,24 @@ export function recentlyIsDated(body: string, source: string, now: Date = new Da
   const sentence = String(body).match(/[^.\n]*(?<![ء-ي])مؤخرا(?![ء-ي])[^.\n]*/)![0];
   if (sentence.includes(String(y))) return body;
   return body.replace(/(?<![ء-ي])مؤخرا(?![ء-ي])/, `في ${AR_MONTHS[m]} ${y}`);
+}
+
+/** «مسيرة جده القتالية والمهنية» for "a U.S. Air Force veteran, electrician" (Jacob Kasper, INCIDENTS #1913): military service is not a fighting career. */
+export function veteranNotFighter(body: string, source: string): string {
+  const src = String(source || "");
+  if (!/\b(?:Air Force|Army|Navy|Marines?|Marine Corps|military)\b[^.\n]{0,30}\bveteran\b/i.test(src) || /\b(?:MMA|mixed martial|UFC|boxer|boxing|combat)\b/i.test(src)) return body;
+  return String(body || "")
+    .replace(/(?<![ء-ي])(مسيرت(?:ه|ها)|مسيرة [ء-ي]+) القتالية والمهنية(?![ء-ي])/g, "$1 العسكرية والمهنية")
+    .replace(/(?<![ء-ي])(مسيرت(?:ه|ها)|مسيرة [ء-ي]+) القتالية(?![ء-ي])/g, "$1 العسكرية");
+}
+
+/** «شكك في حكمة إقامة العروض … في ظل الأوضاع الراهنة» for "questioned the safety of airing shows … with the wars currently going on"
+ *  (MJF, INCIDENTS #1913). */
+export function safetyNotWisdom(body: string, source: string): string {
+  const said = String(source || "").match(/\bquestion(?:ed|s|ing)?\s+the\s+safety\b[^.\n]*/i);
+  if (!said) return body;
+  return String(body || "").replace(/(?<![ء-ي])([وف]?(?:شكك|يشكك|مشككا)) في (?:حكمة|جدوى|صواب)(?![ء-ي])([^.\n]*)/g, (_m, v: string, rest: string) =>
+    `${v} في سلامة${/\bwars?\b/i.test(said[0]) ? rest.replace(/(?:الأوضاع|الظروف) (?:الراهنة|الحالية)/, "الحروب الدائرة هناك") : rest}`);
 }
 
 /** «لكان غيبل أول اسم يختاره» for "he'd be happy to have someone like Gable compete in his promotion" (INCIDENTS #1905). */
