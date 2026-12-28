@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/tna-producer-shoots-down-report-company-caught-off-guard-mustafa-alis-aew-debut": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T21:26:30.950Z",
+  "tries": 1,
+  "lastTry": "2026-12-28T21:07:10.318Z",
+  "checks": "061a042fa5"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -30,14 +38,6 @@
   "at": "2026-12-28T21:19:58.224Z",
   "tries": 4,
   "lastTry": "2026-12-28T21:19:58.224Z",
-  "checks": "061a042fa5"
- },
- "https://www.ringsidenews.com/tna-producer-shoots-down-report-company-caught-off-guard-mustafa-alis-aew-debut": {
-  "reason": "المراجعة رفضته: حرف مكتوب مرتين في أول الكلمة («ععداوة») — غلطة كتابة",
-  "retry": true,
-  "at": "2026-12-28T21:07:10.318Z",
-  "tries": 1,
-  "lastTry": "2026-12-28T21:07:10.318Z",
   "checks": "061a042fa5"
  },
  "https://www.fightful.com/wrestling/fallon-henley-says-it-would-have-been-a-lot-more-intimidating-being-called-up-to-the-main-roster-without-fatal-influence": {
