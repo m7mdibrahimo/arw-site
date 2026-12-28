@@ -4904,6 +4904,18 @@ export function womenSubjunctiveDuals(text: string): string {
     .replace(/(?<![ء-ي])([وفبل]?)عمل الاثنتين(?![ء-ي])/g, "$1عملهن"));
 }
 
+/** «وفي مقابلة صحفية» for "Speaking with Fightful" (Matt Riddle, INCIDENTS #1924): the reader is told where he said it. Only when the
+ *  source names one known outlet as the interviewer. Idempotent. */
+export function interviewOutletNamed(text: string, source: string): string {
+  const outlets: [string, string, RegExp][] = [
+    ["موقع", "Fightful", /Fightful(?!\s+Select)/], ["موقع", "The Sporting Tribune", /The Sporting Tribune/], ["موقع", "Sports Illustrated", /Sports Illustrated/],
+    ["موقع", "TMZ Sports", /TMZ Sports/], ["شبكة", "ESPN", /ESPN/], ["مجلة", "Forbes", /Forbes/], ["مجلة", "Variety", /Variety/],
+  ];
+  const named = outlets.filter(([, , re]) => new RegExp(`\\b(?:[Ss]peaking (?:with|to)|[Ss]poke (?:with|to)|[Ii]nterview with) (?:${re.source})\\b`).test(String(source || "")));
+  if (named.length !== 1 || String(text || "").includes(named[0][1])) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفل]?)مقابلة صحفية(?: (?:حديثة|جديدة|أخيرة))?(?! (?:مع|عبر|على|لصالح)(?![ء-ي]))(?![ء-ي])/, `$1مقابلة مع ${named[0][0]} ${named[0][1]}`);
+}
+
 /** «تدخلت بليك مونرو وكلفته النزال» about Chelsea Green: the source says «cost her the match» (INCIDENTS #1923). Only when every
  *  «cost <someone>» in the source is a woman's. Idempotent. */
 export function costHerMatch(text: string, source: string): string {
