@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/andrade-reveals-his-secret-attracting-women": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T20:45:19.953Z"
+ },
+ "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T20:44:56.908Z",
+  "tries": 6,
+  "lastTry": "2026-12-28T19:51:18.308Z",
+  "checks": "18cb619ff0"
+ },
  "https://www.fightful.com/wrestling/aew-teams-with-the-onion-to-bring-the-elite-observer-shirts-to-shopaew": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، العنوان فيه «ذا إيليت» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
   "retry": true,
@@ -38,14 +51,6 @@
   "at": "2026-12-28T20:18:48.335Z",
   "tries": 5,
   "lastTry": "2026-12-28T20:14:50.648Z",
-  "checks": "18cb619ff0"
- },
- "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
-  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-28T19:51:18.308Z",
-  "tries": 6,
-  "lastTry": "2026-12-28T19:51:18.308Z",
   "checks": "18cb619ff0"
  },
  "https://www.fightful.com/wrestling/fallon-henley-says-it-would-have-been-a-lot-more-intimidating-being-called-up-to-the-main-roster-without-fatal-influence": {
@@ -2404,13 +2409,5 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-10)",
   "retry": false,
   "at": "2026-12-21T15:39:28.661Z"
- },
- "https://www.ringsidenews.com/enzo-amore-explains-why-he-rejected-multiple-offers-join-tna": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-21T15:07:52.049Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T15:07:52.049Z",
-  "checks": "4279e32787"
  }
 }
