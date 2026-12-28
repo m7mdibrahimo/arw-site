@@ -14706,6 +14706,10 @@
  {"wrong":"Dynamite:Holiday Bash","right":"Dynamite: Holiday Bash","note":"مسافة بعد النقطتين (INCIDENTS #1932)"},
  {"wrong":"كيزونا تانكا","right":"كيزونا تاناكا","note":"اسم في نتائج عرض Sareee-ISM (INCIDENTS #1932)"},
  {"wrong":"كوروشيو توكيو جابان","right":"كوروشيو طوكيو جابان","note":"اسم في نتائج عرض Sareee-ISM (INCIDENTS #1932)"},
- {"wrong":"كوراوكين هول","right":"صالة كوراكوين","note":"اسم في نتائج عرض Sareee-ISM (INCIDENTS #1932)"}
+ {"wrong":"كوراوكين هول","right":"صالة كوراكوين","note":"اسم في نتائج عرض Sareee-ISM (INCIDENTS #1932)"},
+ {"wrong":"إبينيراليس","right":"إنفرناليس","note":"فريق Infernales في نتائج CMLL (INCIDENTS #1933)"},
+ {"wrong":"وورديل كاين","right":"وكورديل كاين","note":"Cordell Cain في نتائج Glory Pro (INCIDENTS #1933)"},
+ {"wrong":"مدينة مكسيكو، العاصمة الفيدرالية للمكسيك","right":"مدينة مكسيكو","note":"Mexico City, Distrito Federal: تكرار لاسم المدينة (INCIDENTS #1933)"},
+ {"wrong":"زميلتيها","right":"زميلاتها","note":"ممنوع المثنى (INCIDENTS #1933)"}
  ]
 }

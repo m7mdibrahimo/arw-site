@@ -1632,7 +1632,44 @@ export function twoOfThreeFalls(text: string, source: string): string {
   if (!/(?<!\w)(?:2|two)\s*(?:\/|[-\s]out[-\s]of[-\s])\s*(?:3|three)[-\s]+falls?\b/i.test(src) || /\b(?:3|three)[-\s]+rounds?\b/i.test(src)) return text;
   return String(text || "")
     .replace(/(?<=(?<![ء-ي])نزال(?: فرق| سداسي| ثلاثي)? )(?:بنظام )?(?:(?:ال)?أفضل )?من (?:ثلاث|3) (?:جولات|سقطات)(?![ء-ي])/g, "بنظام 2 من 3 سقطات")
-    .replace(/(?<!\d)2 من 3 جولات(?![ء-ي])/g, "2 من 3 سقطات");
+    .replace(/(?<!\d)2 من 3 جولات(?![ء-ي])/g, "2 من 3 سقطات")
+    .replace(/(?<![ء-ي])من نوع 2 من 3 سقطات(?![ء-ي])/g, "بنظام 2 من 3 سقطات");
+}
+
+/** The CMLL report put «2 من 3 سقطات» on the main event too, because the four matches before it had it (INCIDENTS #1933). The n-th
+ *  match heading is the n-th result line of the source, only when the counts agree; a heading whose line has no falls loses them. */
+export function dropUnsourcedFalls(body: string, source: string): string {
+  const lines = String(source || "").split(/\n+/).filter((l) => /\bdef(?:\.|eats?\b|eated\b)/i.test(l));
+  const head = /^\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*\*\*[ \t]*$/gm;
+  if (!lines.length || (String(body || "").match(head) || []).length !== lines.length) return body;
+  let i = 0;
+  return body.replace(head, (h) => /falls?\b/i.test(lines[i++]) ? h : h.replace(/\s+(?:بنظام|من نوع)?\s*\(?2 من 3 سقطات\)?/g, ""));
+}
+
+/** «حافظت ماغي لي (البطل) على لقبها»: the "(c)" mark after a woman's name is «(البطلة)» — told by the feminine verb that opens the
+ *  sentence or by the list of women (INCIDENTS #1933). A team's mark, after a bracket, stays. Idempotent. */
+export function womanChampionMark(body: string, women: string[]): string {
+  return String(body || "")
+    .replace(/(?<![ء-ي])((?:دافعت|حافظت|احتفظت|نجحت|فازت|خسرت|هزمت|تغلبت) [ء-ي]+(?: [ء-ي]+){0,2}) \(البطل\)/g,
+      (all, who: string) => /\s(?:على|ضد|أمام|في|عن|من|فريق|خصمها)(?:\s|$)/.test(who) ? all : `${who} (البطلة)`)
+    .replace(/([ء-ي]+(?: [ء-ي]+){0,3}) \(البطل\)/g, (all, before: string) =>
+      women.some((w) => before === w || before.endsWith(` ${w}`) || before.endsWith(` و${w}`)) ? `${before} (البطلة)` : all);
+}
+
+/** "a lot more intimidating" is awe, not horror: «كان سيكون مرعبا جدا» (Fallon Henley, INCIDENTS #1933). Only when the source says
+ *  intimidating and nothing scary. Idempotent. */
+export function intimidatingNotScary(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\bintimidating\b/i.test(src) || /\b(?:scar(?:y|ier|ed)|terrif\w+|horr\w+|frighten\w*)\b/i.test(src)) return text;
+  const out = String(text || "").replace(/(?<![ء-ي])ورعبا(?![ء-ي])/g, "ورهبة").replace(/(?<![ء-ي])أكثر رعبا(?![ء-ي])/g, "أكثر رهبة");
+  return /\bmore intimidating\b/i.test(src) ? out.replace(/(?<![ء-ي])(?:أكثر )?مرعبا(?: (?:جدا|للغاية|بكثير|حقا))?(?![ء-ي])/g, "أكثر رهبة بكثير") : out;
+}
+
+/** «كشفت تقارير صحفية عن …» when the source names the one who reported it — "According to Viper Reports" (INCIDENTS #1933). */
+export function reportNamed(body: string, source: string): string {
+  const named = String(source || "").match(/\b[Aa]ccording to ([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)? Reports)\b/)?.[1];
+  if (!named || String(body || "").includes(named)) return body;
+  return String(body || "").replace(/(?<![ء-ي])([وف]?)كشفت تقارير صحفية(?![ء-ي])/, `$1كشف تقرير من ${named}`);
 }
 
 /** «The Rock Reacts to Clint Eastwood's Death» with a source that says he is mourning: «ينعى …», not «يعلق على وفاة …», which
