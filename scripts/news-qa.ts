@@ -4717,11 +4717,13 @@ export function feminineTheirsAfterWomen(text: string): string {
 
 let WOMEN_NAMES: Set<string> | undefined;
 let ALL_NAMES_RE: RegExp | undefined;
+/** The words whose «-هم» is made «-هن»; «تاريخهم معا وفوزهم» (Paige and AJ Lee) was not among them (INCIDENTS #1922). */
+const WOMEN_THEIRS_RE = /(?<![ء-ي])([وف]?[بل]?(?:بين|مسيرت|علاقت|مواجهت|نزال|نزالات|منافست|تاريخ|فوز|شراكت|صداقت|تعاون|قصت|خلاف|عودت|تحالف))هم(?![ء-ي])/;
 /** «لا تمانع بايج العودة لمواجهة مرسيدس موني، مؤكدة وجود قصة جاهزة بينهم نظرا لما حدث خلال مسيرتهم»: the two women are not side by side, so
  *  the pair rule above never saw them (INCIDENTS #1921). Only when every name in the sentence is a woman's, two or more of them, and no
  *  other group of people is mentioned. */
 export function womenOnlyTheirs(text: string): string {
-  if (!/(?<![ء-ي])[وف]?(?:بينهم|مسيرتهم|علاقتهم|مواجهتهم|نزالهم|منافستهم)(?![ء-ي])/.test(String(text || ""))) return text;
+  if (!WOMEN_THEIRS_RE.test(String(text || ""))) return text;
   if (!WOMEN_NAMES) {
     noWawRe(); // fills ALL_AR_NAMES
     try { WOMEN_NAMES = new Set(JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []); } catch { WOMEN_NAMES = new Set(); }
@@ -4731,11 +4733,11 @@ export function womenOnlyTheirs(text: string): string {
   // «بايج» alone is Paige unless the story is about Ethan or Michael Page, so she can't be in the shared list
   const woman = (n: string) => WOMEN_NAMES!.has(n) || (n === "بايج" && !/(?:إيثان|مايكل|فينوم) (?:فينوم )?بايج/.test(text));
   return text.replace(/[^.!؟\n]+/g, (sentence) => {
-    if (!/(?:بينهم|مسيرتهم|علاقتهم|مواجهتهم|نزالهم|منافستهم)(?![ء-ي])/.test(sentence)) return sentence;
+    if (!WOMEN_THEIRS_RE.test(sentence)) return sentence;
     if (/(?<![ء-ي])[وفبل]?(?:ال)?(?:مصارعين|رجال|نجوم|جماهير|جمهور|مشجعين|مسؤولين|لاعبين|أعضاء|فريق|زوج|زوجها|والدها|مدرب|مدربها)(?![ء-ي])/.test(sentence)) return sentence;
     const named = new Set([...sentence.matchAll(ALL_NAMES_RE!)].map(m => m[1]));
     if (named.size < 2 || [...named].some(n => !woman(n))) return sentence;
-    return sentence.replace(/(?<![ء-ي])([وف]?(?:بين|مسيرت|علاقت|مواجهت|نزال|منافست))هم(?![ء-ي])/g, "$1هن");
+    return sentence.replace(new RegExp(WOMEN_THEIRS_RE.source, "g"), "$1هن");
   });
 }
 
