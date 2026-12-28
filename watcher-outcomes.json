@@ -1,8 +1,8 @@
 {
  "https://www.fightful.com/wrestling/zack-sabre-jr-says-working-overseas-is-one-of-the-many-reasons-he-stays-with-new-japan-pro-wrestling": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-28T20:14:50.648Z",
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T20:18:48.335Z",
   "tries": 5,
   "lastTry": "2026-12-28T20:14:50.648Z",
   "checks": "18cb619ff0"
@@ -10,27 +10,27 @@
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:14:02.063Z"
+  "at": "2026-12-28T20:18:36.248Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:14:01.629Z"
+  "at": "2026-12-28T20:18:35.701Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:14:01.498Z"
+  "at": "2026-12-28T20:18:35.540Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:14:01.140Z"
+  "at": "2026-12-28T20:18:35.084Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:14:00.557Z"
+  "at": "2026-12-28T20:18:34.344Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
   "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
