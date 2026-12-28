@@ -1924,7 +1924,8 @@ export function titleVagueTopic(title: string): string | null {
   if (someStory) return someStory[0];
   // «تفاصيل حول برنامج واقعي محتمل يجمع بين …» copied «Details On A Potential …» and kept the news (TKO people back it)
   // for the text (INCIDENTS #1828). A colon says it and stays.
-  if (/^(?:ال)?تفاصيل\s+(?:حول|عن|بشأن|بخصوص)\s[^:]*$/.test(t)) return t;
+  // «تفاصيل جديدة حول انسحاب ويل أوسبراي …» copied «Additional Details On …» past it with an adjective (INCIDENTS #1931).
+  if (/^(?:ال)?(?:تفاصيل|معلومات)\s+(?:(?:جديدة|إضافية|أخرى|حصرية|أكثر)\s+)?(?:حول|عن|بشأن|بخصوص)\s[^:]*$/.test(t)) return t;
   // «تفاصيل كواليس WWE وردود الفعل على أزمة لاهيدرا وستيفاني فاكير» copied «Backstage Reaction to …» past the reaction rules
   // below and never said what the reaction was (INCIDENTS #1873). A colon says it and stays.
   if (/^(?:ال)?تفاصيل\s+(?:(?:من|في)\s+)?(?:ال)?كواليس(?![ء-ي])[^:]*$/.test(t)) return t;
