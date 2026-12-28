@@ -1,4 +1,25 @@
 {
+ "https://www.fightful.com/wrestling/zack-sabre-jr-says-working-overseas-is-one-of-the-many-reasons-he-stays-with-new-japan-pro-wrestling": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-28T18:46:46.362Z",
+  "tries": 1,
+  "lastTry": "2026-12-28T18:46:46.362Z",
+  "checks": "82d4d3973a"
+ },
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T18:46:20.791Z"
+ },
+ "https://www.fightful.com/wrestling/fallon-henley-says-it-would-have-been-a-lot-more-intimidating-being-called-up-to-the-main-roster-without-fatal-influence": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-28T18:46:20.669Z",
+  "tries": 3,
+  "lastTry": "2026-12-28T18:46:20.669Z",
+  "checks": "82d4d3973a"
+ },
  "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
   "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
   "retry": true,
@@ -7,38 +28,25 @@
   "lastTry": "2026-12-28T18:45:40.853Z",
   "checks": "82d4d3973a"
  },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T18:41:20.278Z"
- },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T18:41:19.918Z"
+  "at": "2026-12-28T18:44:17.087Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T18:41:19.814Z"
+  "at": "2026-12-28T18:44:16.699Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T18:41:19.522Z"
+  "at": "2026-12-28T18:44:16.345Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T18:41:19.041Z"
- },
- "https://www.fightful.com/wrestling/fallon-henley-says-it-would-have-been-a-lot-more-intimidating-being-called-up-to-the-main-roster-without-fatal-influence": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-28T18:22:36.943Z",
-  "tries": 2,
-  "lastTry": "2026-12-28T18:22:36.943Z",
-  "checks": "82d4d3973a"
+  "at": "2026-12-28T18:44:15.766Z"
  },
  "https://www.fightful.com/wrestling/four-championship-matches-announced-for-tjpw-new-year-princess-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2416,10 +2424,5 @@
   "tries": 2,
   "lastTry": "2026-12-21T13:50:10.426Z",
   "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/tyrus-claims-wwe-treats-him-he-committed-murder-fox-news-career": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T13:47:41.571Z"
  }
 }
