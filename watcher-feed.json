@@ -1,5 +1,15 @@
 [
   {
+    "id": 345901,
+    "link": "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more/",
+    "date": "2026-12-28T18:15:00",
+    "date_gmt": "2026-12-28T23:15:00",
+    "title": {
+      "rendered": "WWE Raw Results (12/28/2026): Bayley vs. Roxanne Perez, Tag Title Match, More"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/28155105/image-498.png"
+  },
+  {
     "id": 345922,
     "link": "https://www.fightful.com/wrestling/kenny-omega-x-persona-4-shirt-announced-michael-cole-on-wwe-break-it-down-more-fight-size/",
     "date": "2026-12-28T18:00:00",
@@ -288,15 +298,5 @@
       "rendered": "WWE Raw Preview, Start Time, How To Watch, Location (12/28)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/21210004/HaG5c3XXAAAjfqc.jpg"
-  },
-  {
-    "id": 345842,
-    "link": "https://www.fightful.com/wrestling/mick-foley-says-his-hardcore-match-with-adam-copeland-at-wrestlemania-22-was-almost-a-steel-cage-match/",
-    "date": "2026-12-28T07:51:55",
-    "date_gmt": "2026-12-28T12:51:55",
-    "title": {
-      "rendered": "Mick Foley Says His Hardcore Match With Adam Copeland At WrestleMania 22 Was Almost A Steel Cage Match"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/28075158/hqdefault-1.jpg"
   }
 ]

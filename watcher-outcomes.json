@@ -1,33 +1,38 @@
 {
- "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-28T23:16:21.008Z"
+  "at": "2026-12-28T23:16:31.210Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:10:20.686Z"
+  "at": "2026-12-28T23:16:30.794Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:10:20.398Z"
+  "at": "2026-12-28T23:16:30.528Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:10:20.291Z"
+  "at": "2026-12-28T23:16:30.431Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:10:19.998Z"
+  "at": "2026-12-28T23:16:30.151Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:10:19.513Z"
+  "at": "2026-12-28T23:16:29.704Z"
+ },
+ "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-28T23:16:21.008Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-x-persona-4-shirt-announced-michael-cole-on-wwe-break-it-down-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2404,10 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T16:53:25.501Z"
- },
- "https://www.wrestlinginc.com/2352531/spoiler-ej-nduka-aew-wwe-nxt-tna-wrestling-debut": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T16:41:22.407Z"
  }
 }
