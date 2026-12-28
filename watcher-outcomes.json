@@ -1,4 +1,42 @@
 {
+ "https://www.fightful.com/wrestling/names-pitched-to-face-callum-newman-at-njpw-wrestle-kingdom-21": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T19:25:25.638Z"
+ },
+ "https://www.fightful.com/wrestling/zack-sabre-jr-says-working-overseas-is-one-of-the-many-reasons-he-stays-with-new-japan-pro-wrestling": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-28T19:19:52.540Z",
+  "tries": 3,
+  "lastTry": "2026-12-28T19:19:52.540Z",
+  "checks": "6b6d8c98e8"
+ },
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:19:07.508Z"
+ },
+ "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:19:07.168Z"
+ },
+ "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:19:07.067Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:19:06.793Z"
+ },
+ "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:19:06.339Z"
+ },
  "https://www.fightful.com/wrestling/bayley-says-she-lobbies-to-be-on-international-tours-doesnt-care-if-shes-on-tv-or-just-doing-live-shows": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -8,39 +46,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-28T19:13:50.045Z"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:09:31.517Z"
- },
- "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:09:31.074Z"
- },
- "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:09:30.943Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:09:30.574Z"
- },
- "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:09:29.981Z"
- },
- "https://www.fightful.com/wrestling/zack-sabre-jr-says-working-overseas-is-one-of-the-many-reasons-he-stays-with-new-japan-pro-wrestling": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-28T18:51:26.788Z",
-  "tries": 2,
-  "lastTry": "2026-12-28T18:51:26.788Z",
-  "checks": "82d4d3973a"
  },
  "https://www.fightful.com/wrestling/fallon-henley-says-it-would-have-been-a-lot-more-intimidating-being-called-up-to-the-main-roster-without-fatal-influence": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2409,14 +2414,6 @@
   "at": "2026-12-21T14:46:22.733Z",
   "tries": 2,
   "lastTry": "2026-12-21T14:46:22.733Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/nick-lopiccolo-targeted-again-harassment-escalates-tracking-aew-revolution-ticket-sales": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T14:34:23.896Z",
-  "tries": 8,
-  "lastTry": "2026-12-21T08:31:53.840Z",
   "checks": "4279e32787"
  }
 }
