@@ -1,4 +1,24 @@
 {
+ "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T15:28:58.354Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T15:28:57.954Z"
+ },
+ "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T15:28:57.282Z"
+ },
+ "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T15:28:56.794Z"
+ },
  "https://www.ringsidenews.com/real-reason-earl-hebners-aew-run-short": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -13,21 +33,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-28T15:15:10.214Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T15:13:02.715Z"
- },
- "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T15:13:02.268Z"
- },
- "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T15:13:01.943Z"
  },
  "https://www.ringsidenews.com/kevin-nash-questions-moon-landing-again-while-ripping-nasas-plans-lunar-housing": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2413,10 +2418,5 @@
   "tries": 2,
   "lastTry": "2026-12-20T07:43:52.120Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/tna-impact-spoilers-taped-on-12-18": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T06:21:01.130Z"
  }
 }
