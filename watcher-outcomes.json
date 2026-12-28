@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/another-wwe-fan-comes-forward-arena-security-tried-confiscate-her-bayley-sign": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T19:13:50.045Z"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2415,14 +2420,6 @@
   "at": "2026-12-21T14:00:10.531Z",
   "tries": 1,
   "lastTry": "2026-12-21T14:00:10.531Z",
-  "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/why-kane-decided-pursue-career-politics": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
-  "retry": true,
-  "at": "2026-12-21T13:50:10.426Z",
-  "tries": 2,
-  "lastTry": "2026-12-21T13:50:10.426Z",
   "checks": "4279e32787"
  }
 }
