@@ -1,4 +1,19 @@
 {
+ "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T04:47:06.970Z"
+ },
+ "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T04:47:06.550Z"
+ },
+ "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T04:47:06.096Z"
+ },
  "https://www.ringsidenews.com/paige-reveals-how-triple-h-changed-wwe-nxt-return-plans-last-minute": {
   "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
   "retry": true,
@@ -6,21 +21,6 @@
   "tries": 1,
   "lastTry": "2026-12-28T04:46:39.550Z",
   "checks": "5b282729c5"
- },
- "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T04:44:11.176Z"
- },
- "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T04:44:10.818Z"
- },
- "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T04:44:10.431Z"
  },
  "https://www.fightful.com/wrestling/mosh-comments-after-wrestling-his-final-match-as-the-headbangers": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
