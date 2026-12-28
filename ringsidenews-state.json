@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802278833,
     802278817,
     802278841,
     802278840,
@@ -999,22 +998,10 @@
     802288366,
     802288371,
     802288382,
-    802288388
+    802288388,
+    802288370
   ],
-  "lastChecked": "2026-12-28T06:26:51.227Z",
+  "lastChecked": "2026-12-28T06:47:01.575Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Paige Wants WWE Tag Team Reunion With AJ Lee",
-      "link": "https://www.ringsidenews.com/paige-wants-wwe-tag-team-reunion-aj-lee/",
-      "guid": "https://www.ringsidenews.com/?p=2288370",
-      "pubDate": "Mon, 28 Dec 2026 04:46:37 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/paige-wants-wwe-tag-team-reunion-with-aj-lee-17.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "AJ Lee",
-        "Paige"
-      ]
-    }
-  ]
+  "waiting": []
 }
