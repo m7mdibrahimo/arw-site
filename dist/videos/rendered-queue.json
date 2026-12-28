@@ -30384,16 +30384,16 @@
     "renderedAt": 1798486877004
   },
   {
-    "videoUrl": "/videos/reel-20261228223904-cmll-martes-de-glamour-22-12-2.mp4",
-    "filename": "reel-20261228223904-cmll-martes-de-glamour-22-12-2.mp4",
-    "title": "عرض سي ام ال ال مارتيس دي غلامور 22.12.2026 مترجم",
-    "secondaryTitle": "CMLL Martes De Glamour 22.12.2026",
-    "description": "عرض سي ام ال ال مارتيس دي غلامور مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261228223904-cmll-martes-de-glamour-22-12-2",
+    "videoUrl": "/videos/reel-20261228224820-nwa-powerrr-26-12-2026.mp4",
+    "filename": "reel-20261228224820-nwa-powerrr-26-12-2026.mp4",
+    "title": "عرض ان دبليو ايه باور 26.12.2026 مترجم",
+    "secondaryTitle": "NWA Powerrr 26.12.2026",
+    "description": "عرض ان دبليو ايه باور مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261228224820-nwa-powerrr-26-12-2026",
     "kind": "show",
-    "slug": "20261228223904-cmll-martes-de-glamour-22-12-2",
-    "image": "/content/images/b2c8ypbo46ig69f6.jpg",
-    "renderedAt": 1798490714810
+    "slug": "20261228224820-nwa-powerrr-26-12-2026",
+    "image": "/content/images/g2isivq5lfr52c5z.jpg",
+    "renderedAt": 1798491358456
   },
   {
     "videoUrl": "/videos/reel-20261213024809-wwe-wrestlepalooza-perth-2026-.mp4",
@@ -30405,7 +30405,7 @@
     "kind": "show",
     "slug": "20261213024809-wwe-wrestlepalooza-perth-2026-",
     "image": "/content/images/aynvowgl54rd3duq.jpg",
-    "renderedAt": 1798490823921
+    "renderedAt": 1798491439199
   },
   {
     "videoUrl": "/videos/reel-20261219131931-wwe-smackdown-18-12-2026-تعليق.mp4",
@@ -30417,7 +30417,7 @@
     "kind": "show",
     "slug": "20261219131931-wwe-smackdown-18-12-2026-تعليق",
     "image": "/content/images/t20rfd12pquj5ee6.jpg",
-    "renderedAt": 1798490930038
+    "renderedAt": 1798491517135
   },
   {
     "videoUrl": "/videos/reel-20261222140648-wwe-raw-21-12-2026.mp4",
@@ -30429,6 +30429,30 @@
     "kind": "show",
     "slug": "20261222140648-wwe-raw-21-12-2026",
     "image": "/content/images/08k5c0q5b1c19i48.jpg",
-    "renderedAt": 1798491034730
+    "renderedAt": 1798491593488
+  },
+  {
+    "videoUrl": "/videos/reel-20261228223904-cmll-martes-de-glamour-22-12-2.mp4",
+    "filename": "reel-20261228223904-cmll-martes-de-glamour-22-12-2.mp4",
+    "title": "عرض سي ام ال ال مارتيس دي غلامور 22.12.2026 مترجم",
+    "secondaryTitle": "CMLL Martes De Glamour 22.12.2026",
+    "description": "عرض سي ام ال ال مارتيس دي غلامور مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261228223904-cmll-martes-de-glamour-22-12-2",
+    "kind": "show",
+    "slug": "20261228223904-cmll-martes-de-glamour-22-12-2",
+    "image": "/content/images/b2c8ypbo46ig69f6.jpg",
+    "renderedAt": 1798491674803
+  },
+  {
+    "videoUrl": "/videos/reel-20261228224259-mlw-fusion-26-12-2026.mp4",
+    "filename": "reel-20261228224259-mlw-fusion-26-12-2026.mp4",
+    "title": "عرض ام ال دبليو فيوجن 26.12.2026 مترجم",
+    "secondaryTitle": "MLW Fusion 26.12.2026",
+    "description": "عرض ام ال دبليو فيوجن مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261228224259-mlw-fusion-26-12-2026",
+    "kind": "show",
+    "slug": "20261228224259-mlw-fusion-26-12-2026",
+    "image": "/content/images/bj36z4xwfnxt06ec.jpg",
+    "renderedAt": 1798491755783
   }
 ]
