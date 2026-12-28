@@ -1,8 +1,5 @@
 {
   "processedIds": [
-    802278794,
-    802278806,
-    802278822,
     802278833,
     802278817,
     802278841,
@@ -999,35 +996,14 @@
     802288350,
     802288349,
     802288359,
-    802288366
+    802288366,
+    802288371,
+    802288382,
+    802288388
   ],
-  "lastChecked": "2026-12-28T05:13:44.154Z",
+  "lastChecked": "2026-12-28T05:31:48.462Z",
   "feedFailures": 0,
   "waiting": [
-    {
-      "title": "Paige Wants Another Match With Mercedes Moné",
-      "link": "https://www.ringsidenews.com/paige-wants-another-match-mercedes-mone/",
-      "guid": "https://www.ringsidenews.com/?p=2288388",
-      "pubDate": "Mon, 28 Dec 2026 05:03:31 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2024/05/mercedes-mone-open-to-showdown-with-saraya-in-aew-09.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "Mercedes Moné",
-        "Paige"
-      ]
-    },
-    {
-      "title": "Paige Reveals Four-Word Career Advice The Rock Personally Gave Her",
-      "link": "https://www.ringsidenews.com/paige-reveals-four-word-career-advice-rock-personally-gave-her/",
-      "guid": "https://www.ringsidenews.com/?p=2288382",
-      "pubDate": "Mon, 28 Dec 2026 04:49:28 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/paige-reveals-four-word-career-advice-the-rock-personally-gave-her-39.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "Paige",
-        "The Rock"
-      ]
-    },
     {
       "title": "Paige Wants WWE Tag Team Reunion With AJ Lee",
       "link": "https://www.ringsidenews.com/paige-wants-wwe-tag-team-reunion-aj-lee/",
@@ -1038,18 +1014,6 @@
         "WWE News",
         "AJ Lee",
         "Paige"
-      ]
-    },
-    {
-      "title": "Paige Reveals How Triple H Changed WWE NXT Return Plans Last Minute",
-      "link": "https://www.ringsidenews.com/paige-reveals-how-triple-h-changed-wwe-nxt-return-plans-last-minute/",
-      "guid": "https://www.ringsidenews.com/?p=2288371",
-      "pubDate": "Mon, 28 Dec 2026 04:43:40 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/paige-reveals-how-triple-h-changed-wwe-nxt-return-plans-last-minute-41.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "Paige",
-        "Triple H"
       ]
     }
   ]
