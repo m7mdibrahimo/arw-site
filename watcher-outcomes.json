@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
+  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-28T18:37:27.270Z",
+  "tries": 3,
+  "lastTry": "2026-12-28T18:37:27.270Z",
+  "checks": "82d4d3973a"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -36,14 +44,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-28T18:19:46.169Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
-  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-28T18:13:47.992Z",
-  "tries": 2,
-  "lastTry": "2026-12-28T18:13:47.992Z",
-  "checks": "82d4d3973a"
  },
  "https://www.wrestlinginc.com/2357861/wwe-nba-jb-bickerstaff-omos-distracted-pre-game-press-conference": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
