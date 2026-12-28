@@ -1,5 +1,15 @@
 [
   {
+    "id": 345863,
+    "link": "https://www.fightful.com/wrestling/ftr-tops-2026-pwi-tag-team-150/",
+    "date": "2026-12-28T12:28:14",
+    "date_gmt": "2026-12-28T17:28:14",
+    "title": {
+      "rendered": "FTR Tops 2026 PWI Tag Team 150"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/12215554/HFv-R8cWYAA44Sr.jpg"
+  },
+  {
     "id": 345865,
     "link": "https://www.fightful.com/wrestling/goldberg-i-wouldnt-have-minded-to-try-to-jackhammer-andre-the-giant-because-i-know-i-could-have-done-it/",
     "date": "2026-12-28T12:02:24",
@@ -288,15 +298,5 @@
       "rendered": "Michael Cole Says 80-90% Of His Best Calls Have Been Ones That Come Off The Top Of His Head"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/27140635/michael-cole-wwe-raw-netflix.webp"
-  },
-  {
-    "id": 345767,
-    "link": "https://www.fightful.com/wrestling/girl-fight-pajamas-and-piledrivers-results-11-25/",
-    "date": "2026-12-27T13:37:45",
-    "date_gmt": "2026-12-27T18:37:45",
-    "title": {
-      "rendered": "Girl Fight Pajamas And Piledrivers Results (11/25)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/27133713/HaPUUgGXwAA49Wd.jpg.webp"
   }
 ]
