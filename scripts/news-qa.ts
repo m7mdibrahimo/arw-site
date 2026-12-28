@@ -4916,6 +4916,24 @@ export function interviewOutletNamed(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])([وفل]?)مقابلة صحفية(?: (?:حديثة|جديدة|أخيرة))?(?! (?:مع|عبر|على|لصالح)(?![ء-ي]))(?![ء-ي])/, `$1مقابلة مع ${named[0][0]} ${named[0][1]}`);
 }
 
+/** «خدمتها المجتمعية» for "my ministry": it is a religious one (Rosa Mendes, INCIDENTS #1926). Idempotent. */
+export function ministryIsReligious(text: string, source: string): string {
+  if (!/\b(?:my|her|his|their) (?:\w+ )?ministry\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفبل]?خدمت(?:ها|ه|هم)) المجتمعية(?![ء-ي])/g, "$1 الدينية");
+}
+
+/** A tweet the source itself calls private or deleted shows as an empty box: its link leaves the story when X answers that it is
+ *  gone (the Bayley fan's locked account, INCIDENTS #1926). `status` gives X's HTTP answer for a tweet; any doubt keeps the link. */
+export async function dropGoneTweets(body: string, source: string, status: (url: string) => Promise<number>): Promise<string> {
+  if (!/\b(?:account|twitter|profile|goes|went|gone)\b[^.\n]{0,40}\bprivate\b|\bdelet\w+ (?:\w+ ){0,3}(?:tweet|post)s?\b|\b(?:tweet|post)s? (?:\w+ ){0,3}deleted\b/i.test(String(source || ""))) return body;
+  let out = String(body || "");
+  for (const url of new Set(out.match(/^https:\/\/x\.com\/\w+\/status\/\d+$/gm) || [])) {
+    const code = await status(url).catch(() => 0);
+    if (code === 403 || code === 404) out = out.split("\n").filter((l) => l !== url).join("\n").replace(/\n{3,}/g, "\n\n").trimEnd();
+  }
+  return out;
+}
+
 /** «نجمة WWE ريا ريبلي» when the source never ties her to WWE → «المصارعة ريا ريبلي»: the label is dropped instead of refusing the
  *  story (Mick Foley's dream opponents, INCIDENTS #1925). Same test as promotionLabelNotInSource. Idempotent. */
 export function dropUnsupportedPromotion(text: string, source: string, glossary: Record<string, string>): string {
