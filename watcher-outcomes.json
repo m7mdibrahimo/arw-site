@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-accused-waiting-until-wrestlers-die-save-hall-fame-expenses": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T15:19:13.528Z"
+ },
  "https://www.wrestlinginc.com/2357127/former-wwe-star-matt-riddle-clarifies-mlw-status": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2416,10 +2421,5 @@
   "tries": 4,
   "lastTry": "2026-12-20T07:07:04.678Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/mjf-becomes-four-time-aew-world-champion-at-worlds-end-2026": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T05:36:01.150Z"
  }
 }
