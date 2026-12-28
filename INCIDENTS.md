@@ -14075,3 +14075,8 @@ Let me check git status to enumerate uncommitted changes.</think><tool_call>shel
 - اللي حصل: غلطات لغة وجمل ناقصة في أخبار فولي وريدل وفاكير وكاسبر وبايلي، وخبر ريدل خبّى إن المقابلة مع Fightful وخلط كلام قديم بالجديد.
 - السبب: صياغة من الموديل ما كانش ليها تصحيح، وفحص المصدر ما كانش بيشوف صيغة «Speaking with».
 - الإصلاح: interviewOutletNamed وتمن تصحيحات تلقائية قبل النشر، مع tests/interview-outlet-and-foley-1924؛ والأخبار اتصلحت بنفس الرابط.
+
+## #1925 — 2026-12-28: خبر خصوم ميك فولي اترفض بسبب «نجمة WWE ريا ريبلي»، و«تنفيذه» بدل «تلقيه» عن ام جيه اف، و«مرتين في تاريخه» من غير مصدر
+- اللي حصل: خبر فولي ما نزلش، و3 أخبار (كيفن ناش، Royal Rumble 2027، نتائج سيراكيوز) نزلت بمعلومة غلط لكل واحد.
+- السبب: صياغة من الموديل، واسم الاتحاد الزيادة كان بيرفض الخبر بدل ما يتشال.
+- الإصلاح: dropUnsupportedPromotion وmoveTakenNotPerformed وwithIsAccompanied وnoInventedTwice قبل النشر، مع tests/taken-move-and-dropped-promotion-1925؛ والأخبار اتصلحت بنفس الرابط.

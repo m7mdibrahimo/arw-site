@@ -4916,6 +4916,46 @@ export function interviewOutletNamed(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])([وفل]?)مقابلة صحفية(?: (?:حديثة|جديدة|أخيرة))?(?! (?:مع|عبر|على|لصالح)(?![ء-ي]))(?![ء-ي])/, `$1مقابلة مع ${named[0][0]} ${named[0][1]}`);
 }
 
+/** «نجمة WWE ريا ريبلي» when the source never ties her to WWE → «المصارعة ريا ريبلي»: the label is dropped instead of refusing the
+ *  story (Mick Foley's dream opponents, INCIDENTS #1925). Same test as promotionLabelNotInSource. Idempotent. */
+export function dropUnsupportedPromotion(text: string, source: string, glossary: Record<string, string>): string {
+  let out = String(text || "");
+  for (const label of promotionLabelNotInSource(out, source, glossary)) {
+    const cut = label.indexOf(" ");
+    const promo = label.slice(0, cut), name = label.slice(cut + 1);
+    out = out.replace(new RegExp(`(?<![ء-ي])(?:ال)?(?:مصارع|نجم)(ة?)\\s+(?:اتحاد\\s+)?${promo}\\s+(?=${name}(?![ء-ي]))`, "g"), "المصارع$1 ");
+  }
+  return out;
+}
+
+const MOVES_TAKEN: [string, string][] = [
+  ["برين باستر", "brainbuster"], ["بايل درايفر", "piledriver"], ["باور بومب", "powerbomb"], ["سوبلكس", "suplex"], ["تشوك سلام", "chokeslam"], ["دي دي تي", "DDT"],
+];
+/** «بسبب تنفيذه حركة برين باستر» for "for taking a brainbuster": he received it (Kevin Nash on MJF, INCIDENTS #1925). Only when the
+ *  source has nobody performing that same move. Idempotent. */
+export function moveTakenNotPerformed(text: string, source: string): string {
+  const src = String(source || "");
+  let out = String(text || "");
+  for (const [ar, en] of MOVES_TAKEN) {
+    if (!new RegExp(`\\btaking (?:[\\w'’-]+ ){1,4}${en}`, "i").test(src)) continue;
+    if (new RegExp(`\\b(?:deliver|hit|perform|execut|giv|land|nail|plant)\\w* (?:[\\w'’-]+ ){0,6}${en}`, "i").test(src)) continue;
+    out = out.replace(new RegExp(`(?<![ء-ي])([وفبل]?)تنفيذ(ه|ها) (?:حركة|لحركة) (?=(?:ال)?${ar})`, "g"), "$1تلقي$2 حركة ");
+  }
+  return out;
+}
+
+/** «(بمساعدة جايدا باركر)» for "(w/ Jaida Parker)": she was at ringside, no help is told (INCIDENTS #1925). Idempotent. */
+export function withIsAccompanied(text: string, source: string): string {
+  if (!/\(\s*w\//i.test(String(source || ""))) return text;
+  return String(text || "").replace(/\(بمساعدة (?=[ء-ي])/g, "(برفقة ");
+}
+
+/** «مرتين في تاريخه، أبرزها نسخة عام 2011» when the source tells of 2011 alone (Royal Rumble format, INCIDENTS #1925). Idempotent. */
+export function noInventedTwice(text: string, source: string): string {
+  if (/\b(?:twice|two|second|both|2)\s*(?:times|time|occasions|editions|instances)?\b[^.]{0,60}\b(?:history|before|previously|past)\b|\btwice\b|\btwo (?:times|occasions|editions)\b|\bsecond time\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])مرتين في تاريخ(?:ه|ها)، (?:أبرزها|أبرزهما|آخرها|أشهرها) (?:في )?نسخة عام (?=\d{4})/g, "في نسخة عام ");
+}
+
 /** «تدخلت بليك مونرو وكلفته النزال» about Chelsea Green: the source says «cost her the match» (INCIDENTS #1923). Only when every
  *  «cost <someone>» in the source is a woman's. Idempotent. */
 export function costHerMatch(text: string, source: string): string {
