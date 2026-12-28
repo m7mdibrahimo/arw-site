@@ -1,4 +1,19 @@
 {
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T14:41:25.031Z"
+ },
+ "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T14:41:24.303Z"
+ },
+ "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T14:41:23.765Z"
+ },
  "https://www.ringsidenews.com/real-reason-bayley-fans-sign-confiscated-wwe-live-event-syracuse": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -8,21 +23,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-28T14:37:43.892Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T14:34:43.911Z"
- },
- "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T14:34:43.342Z"
- },
- "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T14:34:42.919Z"
  },
  "https://www.fightful.com/wrestling/henare-discusses-replacing-will-ospreay-in-match-at-njpw-wrestle-kingdom-21": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
