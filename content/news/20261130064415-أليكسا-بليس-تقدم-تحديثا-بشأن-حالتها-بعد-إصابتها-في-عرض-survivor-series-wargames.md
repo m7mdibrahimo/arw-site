@@ -1,6 +1,7 @@
 ---
 federation: WWE
-title: "أليكسا بليس تقدم تحديثا بشأن حالتها بعد إصابتها في عرض Survivor Series: WarGames"
+title: "أليكسا بليس تطمئن الجماهير على حالتها بعد إصابتها في عرض Survivor Series: WarGames"
+permalink: "/news/أليكسا-بليس-تقدم-تحديثا-بشأن-حالتها-بعد-إصابتها-في-عرض-survivor-series-wargames/index.html"
 date: 2026-11-30T06:44:15.000+03:00
 published_at: 2026-11-30T03:53:18.483Z
 source_id: 341498

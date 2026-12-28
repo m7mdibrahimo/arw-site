@@ -1931,6 +1931,10 @@ export function titleVagueTopic(title: string): string | null {
   // «كيلاني جوردان تكشف النصيحة التي تلقتها من جون سينا» copied «Reveals Advice She Got From …» and kept the advice itself
   // for the text (INCIDENTS #1811). A colon or «أن/بعدم» after the advice says it and stays.
   if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s[^:]*(?<![ء-ي])(?:ال)?(?:نصيحة|نصائح)(?![ء-ي])[^:]*$/.test(t) && !/(?:نصيحة|نصائح)[^:]*(?<![ء-ي])(?:ب?أن|ب?ألا|بعدم)(?![ء-ي])/.test(t)) return t;
+  // «تحديث حول مبيعات تذاكر عرض AEW Revolution 2027» / «يقدم تحديثا حول وضع عقده» copied «Update On …» and kept the update
+  // itself (18,021 tickets) for the text (INCIDENTS #1930). A colon or an adjective («تحديثا مقلقا») says it and stays.
+  if (/^(?:ال)?تحديث(?:ات)?\s+(?:(?:جديد|جديدة|من\s+(?:ال)?كواليس|(?:ال)?كواليس)\s+)?(?:حول|بشأن|بخصوص|عن|مستقبل|وضع|حالة)(?![ء-ي])[^:]*$/.test(t)
+    || /(?<![ء-ي])[يت]قدم\s+(?:تحديثا|تحديثات)\s+(?:جديدا\s+|جديدة\s+)?(?:حول|بشأن|بخصوص|عن)(?![ء-ي])[^:]*$/.test(t)) return t;
   // «بات ماك أفي يشيد باتحاد AEW …، والأخير يرد» copied «…, MJF Responds» and never said the answer (INCIDENTS #1814).
   if (/(?<![ء-ي])و?(?:الأخير|الأخيرة)\s+(?:[يت]رد|[يت]علق|[يت]جيب)(?:\s+علي(?:ه|ها|هم))?\s*$/.test(t)) return t;
   // «كواليس تفاعل WWE الداخلي مع أداء فريق ذا 946» copied «WWE's Internal Reaction to …» past the rule above: «كواليس» came
@@ -5011,6 +5015,20 @@ export function adviceInTitle(title: string, body: string): string {
     .map(m => (m[1].match(/قال لي: *(.+)$/)?.[1] || m[1]).replace(/[.،]+$/, "").trim())
     .find(s => /^(?:ابق|كن|لا ت|حافظ|اعمل|استمر|تعلم)/.test(s) && s.split(/\s+/).length <= 7);
   return said ? `${head[1]} ${head[2]} نصيحة ${giver} ${head[2].startsWith("ت") ? "لها" : "له"}: ${said}` : title;
+}
+
+/** «… بعد 17 يوما فقط من أزمتها مع أوبا فيمي»: the source's own headline said «Oba Femi Controversy» and its text never named him, so
+ *  the name-in-the-headline check refused the story six times (INCIDENTS #1930). The closing clause goes when the name is in neither
+ *  the story nor the source's text; when the source does tell it, the check still asks for it in the story. */
+export function dropHeadlineOnlyFeud(title: string, body: string, sourceText: string): string {
+  const t = String(title || "");
+  const source = String(sourceText || "").toLowerCase();
+  for (const name of titleNamesMissingFromBody(t, String(body || ""))) {
+    if ([name, ...(TITLE_NAMES?.get(name) || [])].some((n) => source.includes(n.toLowerCase()))) continue;
+    const cut = t.replace(new RegExp("\\s+(?:من|بعد|وسط|عقب|إثر)\\s+(?:ال)?(?:أزمة|أزمتها|أزمته|جدل|جدلها|جدله|خلاف|خلافها|خلافه|واقعة|قضية)\\s+(?:(?:مع|حول|بشأن)\\s+)?" + name + "\\s*$"), "");
+    if (cut !== t && cut.split(/\s+/).length >= 5) return cut;
+  }
+  return title;
 }
 
 /** Paige's Comic Con stories (INCIDENTS #1920): «بكينا بدموعنا» for "I cried my eyes out", and «اللعب إلى جانبها» for "tag with her". */
