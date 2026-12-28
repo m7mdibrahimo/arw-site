@@ -1,18 +1,23 @@
 {
+ "https://www.fightful.com/wrestling/barry-windham-says-him-joining-the-four-horsemen-was-discussed-for-about-a-year-before-he-joined": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T14:37:43.892Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T14:31:48.442Z"
+  "at": "2026-12-28T14:34:43.911Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T14:31:47.817Z"
+  "at": "2026-12-28T14:34:43.342Z"
  },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T14:31:47.359Z"
+  "at": "2026-12-28T14:34:42.919Z"
  },
  "https://www.fightful.com/wrestling/henare-discusses-replacing-will-ospreay-in-match-at-njpw-wrestle-kingdom-21": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2416,10 +2421,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T04:17:40.814Z"
- },
- "https://www.fightful.com/wrestling/dangerous-new-level-bests-don-callis-family-to-retain-aew-world-trios-titles-at-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T03:40:44.680Z"
  }
 }
