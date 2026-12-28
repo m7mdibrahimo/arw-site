@@ -1,4 +1,19 @@
 {
+ "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T05:32:22.595Z"
+ },
+ "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T05:32:22.213Z"
+ },
+ "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T05:32:21.805Z"
+ },
  "https://www.ringsidenews.com/paige-reveals-four-word-career-advice-rock-personally-gave-her": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -6,21 +21,6 @@
   "tries": 2,
   "lastTry": "2026-12-28T05:07:59.017Z",
   "checks": "5b282729c5"
- },
- "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T05:30:00.137Z"
- },
- "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T05:29:59.711Z"
- },
- "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T05:29:59.251Z"
  },
  "https://www.ringsidenews.com/paige-wants-wwe-tag-team-reunion-aj-lee": {
   "reason": "المراجعة رفضته: مثنى (فريقيهما/لقبيهما/الزميلان) ممنوع — قول «فريقهم/لقبهم/الزملاء» أو كرر الأسماء، فعل مثنى («تملكان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
