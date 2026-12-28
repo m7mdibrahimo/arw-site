@@ -1001,7 +1001,21 @@
     802288652,
     802288659
   ],
-  "lastChecked": "2026-12-28T23:30:55.766Z",
+  "lastChecked": "2026-12-28T23:34:29.975Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "WWE RAW Results, Highlights and Key Moments for December 28, 2026",
+      "link": "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-28-2026/",
+      "guid": "https://www.ringsidenews.com/?p=2288428",
+      "pubDate": "Mon, 28 Dec 2026 23:31:00 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/wwe-raw-preview-for-december-28-2026-confirmed-matches-start-time-and-how-to-watch-40.jpg?x90124",
+      "categories": [
+        "WWE News",
+        "WWE RAW Results",
+        "WWE Results",
+        "WWE Featured"
+      ]
+    }
+  ]
 }
