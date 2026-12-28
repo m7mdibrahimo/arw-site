@@ -4904,6 +4904,14 @@ export function womenSubjunctiveDuals(text: string): string {
     .replace(/(?<![ء-ي])([وفبل]?)عمل الاثنتين(?![ء-ي])/g, "$1عملهن"));
 }
 
+/** «تدخلت بليك مونرو وكلفته النزال» about Chelsea Green: the source says «cost her the match» (INCIDENTS #1923). Only when every
+ *  «cost <someone>» in the source is a woman's. Idempotent. */
+export function costHerMatch(text: string, source: string): string {
+  const s = String(source || "");
+  if (!/\bcost(?:s|ing)? her\b/i.test(s) || /\bcost(?:s|ing)? (?:him|them|[A-Z][a-z]+)\b/.test(s)) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وف]?(?:كلف|كلفت|يكلف|تكلف))ه(?= (?:ال)?(?:نزال|مباراة|لقب|بطولة|فوز|خسارة)(?![ء-ي]))/g, "$1ها");
+}
+
 /** The source itself dates the show to that day: Paige's NXT return «يوم 4 نوفمبر 2026» was a Wednesday special, and the weekday check
  *  refused the story as an invented date (INCIDENTS #1920). `excerpt` is what showOnWrongWeekday returned. */
 export function sourceDatesShow(excerpt: string, source: string): boolean {
