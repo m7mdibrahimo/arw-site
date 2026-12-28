@@ -1,36 +1,41 @@
 {
- "https://www.fightful.com/wrestling/four-championship-matches-announced-for-tjpw-new-year-princess-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
   "retry": false,
-  "at": "2026-12-28T18:19:46.169Z"
+  "at": "2026-12-28T18:22:37.081Z"
  },
  "https://www.fightful.com/wrestling/fallon-henley-says-it-would-have-been-a-lot-more-intimidating-being-called-up-to-the-main-roster-without-fatal-influence": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
-  "at": "2026-12-28T18:19:30.500Z",
-  "tries": 1,
-  "lastTry": "2026-12-28T18:19:30.500Z",
+  "at": "2026-12-28T18:22:36.943Z",
+  "tries": 2,
+  "lastTry": "2026-12-28T18:22:36.943Z",
   "checks": "82d4d3973a"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T18:14:39.823Z"
+  "at": "2026-12-28T18:22:20.558Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T18:14:39.696Z"
+  "at": "2026-12-28T18:22:20.453Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T18:14:39.341Z"
+  "at": "2026-12-28T18:22:20.158Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T18:14:38.762Z"
+  "at": "2026-12-28T18:22:19.690Z"
+ },
+ "https://www.fightful.com/wrestling/four-championship-matches-announced-for-tjpw-new-year-princess-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T18:19:46.169Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
   "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
@@ -2416,10 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T13:47:41.571Z"
- },
- "https://www.ringsidenews.com/busta-rhymes-son-reveals-he-still-beef-kurt-angle-2002-wwe-incident": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T13:41:52.401Z"
  }
 }

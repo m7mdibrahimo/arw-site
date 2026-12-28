@@ -1,5 +1,15 @@
 [
   {
+    "id": 345884,
+    "link": "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27/",
+    "date": "2026-12-28T13:17:44",
+    "date_gmt": "2026-12-28T18:17:44",
+    "title": {
+      "rendered": "WWE Holiday Live Tour Results From Hampton, VA (12/27)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/04065310/HYq3lMFW8AAl-UT.png"
+  },
+  {
     "id": 345876,
     "link": "https://www.fightful.com/wrestling/four-championship-matches-announced-for-tjpw-new-year-princess-2027/",
     "date": "2026-12-28T13:12:52",
@@ -288,15 +298,5 @@
       "rendered": "Sami Callihan Working Backstage At AEW"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2022/03/28001448/sami-callihan-2.jpg"
-  },
-  {
-    "id": 345784,
-    "link": "https://www.fightful.com/wrestling/tessa-blanchard-and-esfinge-marry/",
-    "date": "2026-12-27T15:07:02",
-    "date_gmt": "2026-12-27T20:07:02",
-    "title": {
-      "rendered": "Tessa Blanchard And Esfinge Marry"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/27150638/Screenshot-2026-12-27-at-3.06.29-PM.png"
   }
 ]
