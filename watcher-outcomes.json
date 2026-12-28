@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
+  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-28T18:13:47.992Z",
+  "tries": 2,
+  "lastTry": "2026-12-28T18:13:47.992Z",
+  "checks": "82d4d3973a"
+ },
  "https://www.wrestlinginc.com/2357861/wwe-nba-jb-bickerstaff-omos-distracted-pre-game-press-conference": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -23,14 +31,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-28T18:00:08.793Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
-  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-28T17:54:49.075Z",
-  "tries": 1,
-  "lastTry": "2026-12-28T17:54:49.075Z",
-  "checks": "82d4d3973a"
  },
  "https://www.fightful.com/wrestling/fallon-henley-shares-how-living-down-the-street-from-jeff-daniels-helped-encourage-her-to-chase-her-wrestling-dream": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
