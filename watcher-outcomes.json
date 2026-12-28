@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
+  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-28T19:32:40.329Z",
+  "tries": 5,
+  "lastTry": "2026-12-28T19:32:40.329Z",
+  "checks": "18cb619ff0"
+ },
  "https://www.fightful.com/wrestling/zack-sabre-jr-says-working-overseas-is-one-of-the-many-reasons-he-stays-with-new-japan-pro-wrestling": {
   "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
   "retry": true,
@@ -58,14 +66,6 @@
   "at": "2026-12-28T18:50:51.218Z",
   "tries": 4,
   "lastTry": "2026-12-28T18:50:51.218Z",
-  "checks": "82d4d3973a"
- },
- "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
-  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-28T18:45:40.853Z",
-  "tries": 4,
-  "lastTry": "2026-12-28T18:45:40.853Z",
   "checks": "82d4d3973a"
  },
  "https://www.fightful.com/wrestling/four-championship-matches-announced-for-tjpw-new-year-princess-2027": {
