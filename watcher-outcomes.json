@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2357110/wwe-smackdown-viewership-ratings-december-18-2026": {
+  "reason": "تقرير مشاهدة لعرض قديم (2026-12-18)",
+  "retry": false,
+  "at": "2026-12-28T14:10:37.513Z"
+ },
  "https://www.ringsidenews.com/mick-foley-refuses-name-his-least-favorite-wrestling-opponents-because-theyre-dead": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2416,13 +2421,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T03:20:33.934Z"
- },
- "https://www.fightful.com/wrestling/chris-jericho-says-judas-started-the-trend-of-people-singing-wrestlers-songs": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T03:13:34.602Z",
-  "tries": 2,
-  "lastTry": "2026-12-21T02:49:13.087Z",
-  "checks": "4279e32787"
  }
 }
