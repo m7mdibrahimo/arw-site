@@ -1,31 +1,31 @@
 {
+ "https://www.fightful.com/wrestling/big-cass-on-w-morrissey-name-in-tna-nothing-was-decided-on-until-hours-before-the-pay-per-view": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T04:00:28.352Z",
+  "tries": 4,
+  "lastTry": "2026-12-28T03:12:53.035Z",
+  "checks": "ced93ab6eb"
+ },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T03:57:01.728Z"
+  "at": "2026-12-28T03:59:20.163Z"
  },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T03:57:01.297Z"
+  "at": "2026-12-28T03:59:19.833Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T03:57:00.834Z"
+  "at": "2026-12-28T03:59:19.475Z"
  },
  "https://www.fightful.com/wrestling/the-rock-shares-that-jumanji-open-world-had-the-biggest-christmas-day-opening-in-movie-history": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-28T03:27:41.152Z"
- },
- "https://www.fightful.com/wrestling/big-cass-on-w-morrissey-name-in-tna-nothing-was-decided-on-until-hours-before-the-pay-per-view": {
-  "reason": "المراجعة رفضته: العنوان بيقول إن النتيجة لسه ما اتعلنتش («فوز ولم يتم الإعلان…») — العنوان يذكر أطراف المواجهة بس",
-  "retry": true,
-  "at": "2026-12-28T03:12:53.035Z",
-  "tries": 4,
-  "lastTry": "2026-12-28T03:12:53.035Z",
-  "checks": "ced93ab6eb"
  },
  "https://www.fightful.com/wrestling/chad-gable-shares-story-about-el-generico-selling-him-a-shirt-that-didnt-fit-him-jokes-that-he-owes-some-payback-to-him": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
