@@ -1,18 +1,23 @@
 {
+ "https://www.fightful.com/wrestling/mick-foley-explains-why-mankind-was-his-favorite-character-to-portray-across-his-wrestling-career": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T13:39:55.130Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T13:34:15.502Z"
+  "at": "2026-12-28T13:38:02.140Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T13:34:14.847Z"
+  "at": "2026-12-28T13:38:01.460Z"
  },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T13:34:14.361Z"
+  "at": "2026-12-28T13:38:00.959Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2422,13 +2427,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T02:22:45.071Z"
- },
- "https://www.ringsidenews.com/tony-khan-claims-aew-revolution-2027-already-broken-companys-us-gate-record": {
-  "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
-  "retry": false,
-  "at": "2026-12-21T02:19:03.293Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T02:19:03.293Z",
-  "checks": "4279e32787"
  }
 }
