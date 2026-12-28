@@ -1,28 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/zack-sabre-jr-says-working-overseas-is-one-of-the-many-reasons-he-stays-with-new-japan-pro-wrestling": {
+  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
+  "retry": true,
+  "at": "2026-12-28T20:14:50.648Z",
+  "tries": 5,
+  "lastTry": "2026-12-28T20:14:50.648Z",
+  "checks": "18cb619ff0"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:10:49.107Z"
+  "at": "2026-12-28T20:14:02.063Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:10:48.680Z"
+  "at": "2026-12-28T20:14:01.629Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:10:48.554Z"
+  "at": "2026-12-28T20:14:01.498Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:10:48.202Z"
+  "at": "2026-12-28T20:14:01.140Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:10:47.628Z"
+  "at": "2026-12-28T20:14:00.557Z"
  },
  "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
   "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
@@ -39,14 +47,6 @@
   "tries": 6,
   "lastTry": "2026-12-28T19:42:34.697Z",
   "checks": "18cb619ff0"
- },
- "https://www.fightful.com/wrestling/zack-sabre-jr-says-working-overseas-is-one-of-the-many-reasons-he-stays-with-new-japan-pro-wrestling": {
-  "reason": "المراجعة رفضته: مثنى (سببين/أمرين/خيارين/عائقين/تمثلا) ممنوع — اكتب «لأكثر من سبب: أولها…»، «أكثر من خيار»، «مشكلة مزدوجة: …» أو اذكر الشيئين باسميهما",
-  "retry": true,
-  "at": "2026-12-28T19:28:59.310Z",
-  "tries": 4,
-  "lastTry": "2026-12-28T19:28:59.310Z",
-  "checks": "6b6d8c98e8"
  },
  "https://www.wrestlinginc.com/2358039/wwe-aew-tna-luke-gallows-karl-anderson-set-return-tag-team": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
