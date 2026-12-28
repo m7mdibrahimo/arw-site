@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-28T12:12:37.443Z",
+ "checkedAt": "2026-12-28T19:11:59.256Z",
  "links": {
   "https://ok.ru/videoembed/17533505243744": {
    "page": "https://arab-wrestling.com/shows/wwe-raw-05-10-2026/",
@@ -16910,90 +16910,128 @@
    "status": "ok",
    "reason": "the video plays",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z",
-   "lastOk": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
   },
   "https://vidtube.one/embed-pkszu0yf5r32.html": {
    "page": "https://arab-wrestling.com/shows/aew-collision-holiday-bash-26-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z"
   },
   "https://vidmoly.org/embed-yw8hagrd2gdy.html": {
    "page": "https://arab-wrestling.com/shows/aew-collision-holiday-bash-26-12-2026/",
    "status": "ok",
-   "reason": "the stream arrives",
+   "reason": "the stream comes back when fetched directly (the browser check missed it)",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z",
-   "lastOk": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
   },
   "https://ok.ru/videoembed/18768892988000": {
    "page": "https://arab-wrestling.com/shows/aew-collision-holiday-bash-26-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z"
   },
   "https://fembed.co/embed/5C-f_IuCVfcaW": {
    "page": "https://arab-wrestling.com/shows/aaa-guerra-de-titanes-26-12-2026/",
    "status": "ok",
-   "reason": "the video plays",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z",
-   "lastOk": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
   },
   "https://vidmoly.org/embed-snn0og22jlue.html": {
    "page": "https://arab-wrestling.com/shows/aaa-guerra-de-titanes-26-12-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z",
-   "lastOk": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
   },
   "https://vidtube.one/embed-m1pbbvr8qxp8.html": {
    "page": "https://arab-wrestling.com/shows/aaa-guerra-de-titanes-26-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z"
   },
   "https://ok.ru/videoembed/18769188883040": {
    "page": "https://arab-wrestling.com/shows/aaa-guerra-de-titanes-26-12-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z"
   },
   "https://fembed.co/embed/Y-tmP1TuJ_UoP": {
    "page": "https://arab-wrestling.com/shows/cmll-funcion-especial-de-navidad-2026/",
    "status": "ok",
-   "reason": "the video plays",
+   "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z",
-   "lastOk": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
   },
   "https://ok.ru/videoembed/18769189079648": {
    "page": "https://arab-wrestling.com/shows/cmll-funcion-especial-de-navidad-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z"
   },
   "https://vidmoly.org/embed-w24py4ychey8.html": {
    "page": "https://arab-wrestling.com/shows/cmll-funcion-especial-de-navidad-2026/",
    "status": "ok",
    "reason": "the stream arrives",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z",
-   "lastOk": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
   },
   "https://vidtube.one/embed-u1hpdotoatyf.html": {
    "page": "https://arab-wrestling.com/shows/cmll-funcion-especial-de-navidad-2026/",
    "status": "unknown",
    "reason": "no stream seen",
    "strikes": 0,
-   "checked": "2026-12-28T12:12:37.443Z"
+   "checked": "2026-12-28T19:11:59.256Z"
+  },
+  "https://vidtube.one/embed-yx6pdu1j8wkd.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-22-12-2026-تعليق-عربي/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-28T19:11:59.256Z"
+  },
+  "https://hgcloud.to/e/or9m66d54jl0": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-22-12-2026-تعليق-عربي/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
+  },
+  "https://vidmoly.org/embed-ijln9oxuz890.html": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-22-12-2026-تعليق-عربي/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
+  },
+  "https://ok.ru/videoembed/18793699871328": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-22-12-2026-تعليق-عربي/",
+   "status": "unknown",
+   "reason": "no stream seen",
+   "strikes": 0,
+   "checked": "2026-12-28T19:11:59.256Z"
+  },
+  "https://fembed.co/embed/rWh2J-KIC_r43": {
+   "page": "https://arab-wrestling.com/shows/wwe-nxt-22-12-2026-تعليق-عربي/",
+   "status": "ok",
+   "reason": "the stream arrives",
+   "strikes": 0,
+   "checked": "2026-12-28T19:11:59.256Z",
+   "lastOk": "2026-12-28T19:11:59.256Z"
   }
  },
  "broken": [
