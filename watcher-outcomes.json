@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2358307/aew-revolution-2027-swerve-strickland-dave-meltzer-bryan-alvarez-talk-status-injury": {
+  "reason": "المراجعة رفضته: العنوان فيه «برايان ألفاريز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-28T21:29:09.204Z",
+  "tries": 1,
+  "lastTry": "2026-12-28T21:29:09.204Z",
+  "checks": "061a042fa5"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2403,14 +2411,6 @@
   "at": "2026-12-21T16:19:13.201Z",
   "tries": 1,
   "lastTry": "2026-12-21T16:19:13.201Z",
-  "checks": "4279e32787"
- },
- "https://www.wrestlinginc.com/2352442/aew-njpw-mjf-surprises-crowd-hours-winning-world-title": {
-  "reason": "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-21T16:13:17.173Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T16:13:17.173Z",
   "checks": "4279e32787"
  }
 }
