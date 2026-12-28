@@ -4712,7 +4712,31 @@ export function feminineTheirsAfterWomen(text: string): string {
     const w = names.filter(Boolean).map(n => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).sort((a, b) => b.length - a.length).join("|");
     WOMEN_PAIR_RE = w ? new RegExp(`((?<![ء-ي])(?:كل من|الثنائي|بين|دفاع|[ء-ي]{2,}ت|ت[ء-ي]{3,})\\s+(?:${w})\\s+و(?:${w})\\s+(?:(?:عن|في|خلال|على|بعد|قبل)\\s+)?(?!ال|لت|لي)[ء-ي]{3,})هم(?![ء-ي])`, "g") : null;
   }
-  return WOMEN_PAIR_RE ? text.replace(WOMEN_PAIR_RE, "$1هن") : text;
+  return womenOnlyTheirs(WOMEN_PAIR_RE ? text.replace(WOMEN_PAIR_RE, "$1هن") : text);
+}
+
+let WOMEN_NAMES: Set<string> | undefined;
+let ALL_NAMES_RE: RegExp | undefined;
+/** «لا تمانع بايج العودة لمواجهة مرسيدس موني، مؤكدة وجود قصة جاهزة بينهم نظرا لما حدث خلال مسيرتهم»: the two women are not side by side, so
+ *  the pair rule above never saw them (INCIDENTS #1921). Only when every name in the sentence is a woman's, two or more of them, and no
+ *  other group of people is mentioned. */
+export function womenOnlyTheirs(text: string): string {
+  if (!/(?<![ء-ي])[وف]?(?:بينهم|مسيرتهم|علاقتهم|مواجهتهم|نزالهم|منافستهم)(?![ء-ي])/.test(String(text || ""))) return text;
+  if (!WOMEN_NAMES) {
+    noWawRe(); // fills ALL_AR_NAMES
+    try { WOMEN_NAMES = new Set(JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []); } catch { WOMEN_NAMES = new Set(); }
+    const all = [...new Set([...ALL_AR_NAMES, ...WOMEN_NAMES])].filter(n => n && n.length > 2 && !/[A-Za-z]/.test(n)).sort((a, b) => b.length - a.length);
+    ALL_NAMES_RE = new RegExp(`(?<![ء-ي])[وفبل]?(${all.map(n => n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?![ء-ي])`, "g");
+  }
+  // «بايج» alone is Paige unless the story is about Ethan or Michael Page, so she can't be in the shared list
+  const woman = (n: string) => WOMEN_NAMES!.has(n) || (n === "بايج" && !/(?:إيثان|مايكل|فينوم) (?:فينوم )?بايج/.test(text));
+  return text.replace(/[^.!؟\n]+/g, (sentence) => {
+    if (!/(?:بينهم|مسيرتهم|علاقتهم|مواجهتهم|نزالهم|منافستهم)(?![ء-ي])/.test(sentence)) return sentence;
+    if (/(?<![ء-ي])[وفبل]?(?:ال)?(?:مصارعين|رجال|نجوم|جماهير|جمهور|مشجعين|مسؤولين|لاعبين|أعضاء|فريق|زوج|زوجها|والدها|مدرب|مدربها)(?![ء-ي])/.test(sentence)) return sentence;
+    const named = new Set([...sentence.matchAll(ALL_NAMES_RE!)].map(m => m[1]));
+    if (named.size < 2 || [...named].some(n => !woman(n))) return sentence;
+    return sentence.replace(/(?<![ء-ي])([وف]?(?:بين|مسيرت|علاقت|مواجهت|نزال|منافست))هم(?![ء-ي])/g, "$1هن");
+  });
 }
 
 /** «كشف هيل…، مشيرا إلى أنه نال إعجاب الجماهير» when it is the outlet that says «Hill impressed the fanbase»: the writer's own
