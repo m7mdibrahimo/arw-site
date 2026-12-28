@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    2020641047,
     4518786343,
     2691307151,
     1261553858,
@@ -999,9 +998,10 @@
     2315160861,
     1042645316,
     3935291248,
-    3510539610
+    3510539610,
+    4766024480
   ],
-  "lastChecked": "2026-12-28T22:00:09.725Z",
+  "lastChecked": "2026-12-28T22:19:41.446Z",
   "waiting": [
     {
       "title": "WWE Raw 12/28/2026 Results w/Live Updates",
@@ -1009,13 +1009,6 @@
       "guid": "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog/",
       "pubDate": "Mon, 28 Dec 2026 21:30:00 +0000",
       "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-raw-12282026-results-wlive-updates/l-intro-1798481890.jpg"
-    },
-    {
-      "title": "Dave Meltzer & Bryan Alvarez Talk Swerve Strickland's Status For AEW Revolution",
-      "link": "https://www.wrestlinginc.com/2358307/aew-revolution-2027-swerve-strickland-dave-meltzer-bryan-alvarez-talk-status-injury/",
-      "guid": "https://www.wrestlinginc.com/2358307/aew-revolution-2027-swerve-strickland-dave-meltzer-bryan-alvarez-talk-status-injury/",
-      "pubDate": "Mon, 28 Dec 2026 21:22:03 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-bryan-alvarez-talk-swerve-stricklands-status-for-aew-revolution/l-intro-1798489258.jpg"
     }
   ]
 }
