@@ -14659,6 +14659,8 @@
  {"wrong":"(?<p>[وفبل]?)جيم ستورم","right":"$<p>جيمس ستورم","regex":true,"note":"James Storm (نتائج TNA iMPACT، INCIDENTS #1916)"},
  {"wrong":"(?<p>[وفبل]?)(?:هايزر|هيذر) ريكلس","right":"$<p>هيذر ريكليس","regex":true,"note":"Heather Reckless (نتائج TNA iMPACT، INCIDENTS #1916)"},
  {"wrong":"(?<p>[وفبل]?)دوتش","right":"$<p>داتش","regex":true,"note":"Dutch (نتائج TNA iMPACT، INCIDENTS #1916)"},
- {"wrong":"حلقة خاصة بأجواء","right":"عرض خاص بأجواء","note":"«حلقة خاصة» ممنوعة — عرض خاص (عنوان نتائج TNA iMPACT، INCIDENTS #1916)"}
+ {"wrong":"حلقة خاصة بأجواء","right":"عرض خاص بأجواء","note":"«حلقة خاصة» ممنوعة — عرض خاص (عنوان نتائج TNA iMPACT، INCIDENTS #1916)"},
+ {"wrong":"(?<![ء-ي])(?<v>[وف]?(?:فرض|فرضت|يفرض|تفرض) علي(?:هم|ه|ها)) تظاهر(?:هم|ه|ها)(?![ء-ي])","right":"$<v> التظاهر","regex":true,"note":"«فرضت عليهم تظاهرهم» ركيكة (خبر ذا روك وسيارات الكاديلاك، INCIDENTS #1917)"},
+ {"wrong":"\\bHavoc Havoc\\b","right":"Halftime Havoc","regex":true,"note":"غلطة في المصدر: اسم العرض Halftime Havoc (خبر AEW وThe Onion، INCIDENTS #1917)"}
  ]
 }

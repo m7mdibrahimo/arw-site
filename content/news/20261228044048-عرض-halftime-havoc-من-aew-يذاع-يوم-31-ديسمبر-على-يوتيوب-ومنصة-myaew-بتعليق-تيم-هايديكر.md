@@ -20,7 +20,7 @@ tags:
 image: /content/images/7xafxkj95yov2ms9.jpg
 layout: post-layout.njk
 ---
-أعلن اتحاد AEW عن تفاصيل بث عرض Halftime Havoc، حيث يقدم الاتحاد بالتعاون مع صحيفة The Onion عرض Holiday Bash: Havoc Havoc يوم 28 ديسمبر.
+أعلن اتحاد AEW عن تفاصيل بث عرض Halftime Havoc، حيث يقدم الاتحاد بالتعاون مع صحيفة The Onion عرض Holiday Bash: Halftime Havoc يوم 28 ديسمبر.
 
 يشهد العرض نزال فرق من أربعة عشر مصارعا بنظام سبعة ضد سبعة، يجمع بين فريق شين تايلور بروموشنز وفريق ذا كات ضد فريق ديث رايدرز وفريق ذا كونجلوميريشن.
 
