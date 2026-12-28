@@ -1665,9 +1665,21 @@ export function intimidatingNotScary(text: string, source: string): string {
   return /\bmore intimidating\b/i.test(src) ? out.replace(/(?<![ء-ي])(?:أكثر )?مرعبا(?: (?:جدا|للغاية|بكثير|حقا))?(?![ء-ي])/g, "أكثر رهبة بكثير") : out;
 }
 
+/** «Swerve doesn't look likely for that show» is «غير مرجح», not «غير مؤكد», which turns a likely absence into a coin toss (INCIDENTS
+ *  #1934). Only when the source never calls anything uncertain. Idempotent. */
+export function unlikelyNotUnsure(text: string, source: string): string {
+  const src = String(source || "").replace(/’/g, "'");
+  if (!/\b(?:doesn't|does not|isn't|not) (?:look(?:ing)? )?likely\b|\bunlikely\b/i.test(src) || /\b(?:uncertain\w*|unsure|unconfirmed|not (?:been )?confirmed|not certain|unclear|up in the air|in doubt|questionable)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])غير مؤكد(ة)?(?![ء-ي])/g, "غير مرجح$1");
+}
+
 /** «كشفت تقارير صحفية عن …» when the source names the one who reported it — "According to Viper Reports" (INCIDENTS #1933). */
 export function reportNamed(body: string, source: string): string {
-  const named = String(source || "").match(/\b[Aa]ccording to ([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)? Reports)\b/)?.[1];
+  const src = String(source || "");
+  // «WrestleVotes was asked about Orton's status …» told as «كشفت تقارير صحفية» (INCIDENTS #1934); only when no other reporter is in it.
+  const votes = /\b[Aa]ccording to WrestleVotes\b|\bWrestleVotes(?: Radio)? (?:was asked|reported|reports|revealed|reveals|said|says|noted|claims|claimed)\b/.test(src)
+    && !/\b(?:Meltzer|Fightful|PWInsider|Alvarez|BodySlam|Sapp)\b/.test(src) ? "WrestleVotes" : undefined;
+  const named = src.match(/\b[Aa]ccording to ([A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)? Reports)\b/)?.[1] || votes;
   if (!named || String(body || "").includes(named)) return body;
   return String(body || "").replace(/(?<![ء-ي])([وف]?)كشفت تقارير صحفية(?![ء-ي])/, `$1كشف تقرير من ${named}`);
 }
@@ -1993,6 +2005,13 @@ export function titleVagueTopic(title: string): string | null {
   // «كيلاني جوردان تكشف النصيحة التي تلقتها من جون سينا» copied «Reveals Advice She Got From …» and kept the advice itself
   // for the text (INCIDENTS #1811). A colon or «أن/بعدم» after the advice says it and stays.
   if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s[^:]*(?<![ء-ي])(?:ال)?(?:نصيحة|نصائح)(?![ء-ي])[^:]*$/.test(t) && !/(?:نصيحة|نصائح)[^:]*(?<![ء-ي])(?:ب?أن|ب?ألا|بعدم)(?![ء-ي])/.test(t)) return t;
+  // «الموعد المتوقع لعودة راندي أورتن …» copied «Current Return Timeline» and kept the date (Royal Rumble) for the text; «موقف
+  // سويرف ستريكلاند من المشاركة في …» copied «Status For …» and never said he is unlikely to be there (INCIDENTS #1934).
+  // A colon, a day/month or a verb in the present says it and stays.
+  if (/^(?:(?:ال)?كشف\s+عن\s+)?(?:ال)?(?:موعد|توقيت|جدول)\s+(?:ال)?(?:متوقع|مرتقب|محتمل)\s+ل(?:عودة|رجوع|ظهور)(?![ء-ي])[^:]*$/.test(t)
+    && !/(?<![ء-ي])(?:يوم|يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر|هو|[وف]?سي[ء-ي]{3,})(?![ء-ي])/.test(t)) return t;
+  if (/^(?:[^:]*(?<![ء-ي])[يت]ناقش(?:ون|ن)?\s+|(?:ال)?كشف\s+عن\s+)?موقف\s[^:]*(?<![ء-ي])من\s+(?:ال)?مشاركة(?![ء-ي])[^:]*$/.test(t)
+    && !/(?<![ء-ي])(?:يظل|يبقى|لا|لن|لم|غير|قد|سي[ء-ي]{3,})(?![ء-ي])/.test(t)) return t;
   // «تحديث حول مبيعات تذاكر عرض AEW Revolution 2027» / «يقدم تحديثا حول وضع عقده» copied «Update On …» and kept the update
   // itself (18,021 tickets) for the text (INCIDENTS #1930). A colon or an adjective («تحديثا مقلقا») says it and stays.
   if (/^(?:ال)?تحديث(?:ات)?\s+(?:(?:جديد|جديدة|من\s+(?:ال)?كواليس|(?:ال)?كواليس)\s+)?(?:حول|بشأن|بخصوص|عن|مستقبل|وضع|حالة)(?![ء-ي])[^:]*$/.test(t)

@@ -14710,6 +14710,9 @@
  {"wrong":"إبينيراليس","right":"إنفرناليس","note":"فريق Infernales في نتائج CMLL (INCIDENTS #1933)"},
  {"wrong":"وورديل كاين","right":"وكورديل كاين","note":"Cordell Cain في نتائج Glory Pro (INCIDENTS #1933)"},
  {"wrong":"مدينة مكسيكو، العاصمة الفيدرالية للمكسيك","right":"مدينة مكسيكو","note":"Mexico City, Distrito Federal: تكرار لاسم المدينة (INCIDENTS #1933)"},
- {"wrong":"زميلتيها","right":"زميلاتها","note":"ممنوع المثنى (INCIDENTS #1933)"}
+ {"wrong":"زميلتيها","right":"زميلاتها","note":"ممنوع المثنى (INCIDENTS #1933)"},
+ {"wrong":"لإصابة دموية قوية","right":"لهجوم عنيف","note":"left him a bloody mess (INCIDENTS #1934)"},
+ {"wrong":"اقتربت من نهايتها قريبا","right":"اقتربت من نهايتها","note":"تكرار للمعنى (INCIDENTS #1934)"},
+ {"wrong":"خططات","right":"خطط","note":"جمع خطة (INCIDENTS #1934)"}
  ]
 }
