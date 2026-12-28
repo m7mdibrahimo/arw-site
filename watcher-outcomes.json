@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/mick-foley-names-three-aew-stars-he-would-wrestle": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: WWE ريا ريبلي — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-28T14:16:09.429Z",
+  "tries": 3,
+  "lastTry": "2026-12-28T14:16:09.429Z",
+  "checks": "164d61b6b9"
+ },
  "https://www.wrestlinginc.com/2357110/wwe-smackdown-viewership-ratings-december-18-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-18)",
   "retry": false,
@@ -23,14 +31,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-28T14:07:04.365Z"
- },
- "https://www.ringsidenews.com/mick-foley-names-three-aew-stars-he-would-wrestle": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-28T13:52:57.144Z",
-  "tries": 2,
-  "lastTry": "2026-12-28T13:52:57.144Z",
-  "checks": "164d61b6b9"
  },
  "https://www.wrestlinginc.com/2356517/wwe-stephanie-mcmahon-lita-womens-title-reign-losing": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
