@@ -1,4 +1,19 @@
 {
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T14:26:00.577Z"
+ },
+ "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T14:26:00.079Z"
+ },
+ "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T14:25:59.723Z"
+ },
  "https://www.fightful.com/wrestling/henare-discusses-replacing-will-ospreay-in-match-at-njpw-wrestle-kingdom-21": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -11,21 +26,6 @@
   "tries": 3,
   "lastTry": "2026-12-28T14:16:09.429Z",
   "checks": "164d61b6b9"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T14:15:57.488Z"
- },
- "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T14:15:57.034Z"
- },
- "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T14:15:56.699Z"
  },
  "https://www.wrestlinginc.com/2357110/wwe-smackdown-viewership-ratings-december-18-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-18)",
