@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/ex-wwe-star-open-royal-rumble-return-nearly-10-years-away": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T12:58:37.402Z"
+ },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2428,10 +2433,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T00:48:37.433Z"
- },
- "https://www.ringsidenews.com/mickie-james-nearly-quit-wwe-frustrations-diva-search-direction": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T00:14:24.804Z"
  }
 }
