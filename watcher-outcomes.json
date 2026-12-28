@@ -1,28 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/aew-teams-with-the-onion-to-bring-the-elite-observer-shirts-to-shopaew": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، العنوان فيه «ذا إيليت» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-28T20:40:29.811Z",
+  "tries": 1,
+  "lastTry": "2026-12-28T20:40:29.811Z",
+  "checks": "18cb619ff0"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:32:30.786Z"
+  "at": "2026-12-28T20:39:17.983Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:32:30.359Z"
+  "at": "2026-12-28T20:39:17.427Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:32:30.233Z"
+  "at": "2026-12-28T20:39:17.290Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:32:29.882Z"
+  "at": "2026-12-28T20:39:16.930Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T20:32:29.310Z"
+  "at": "2026-12-28T20:39:16.340Z"
  },
  "https://www.fightful.com/wrestling/zack-sabre-jr-says-working-overseas-is-one-of-the-many-reasons-he-stays-with-new-japan-pro-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2403,14 +2411,6 @@
   "at": "2026-12-21T15:07:52.049Z",
   "tries": 1,
   "lastTry": "2026-12-21T15:07:52.049Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/charlotte-flair-ive-always-been-becky-lynchs-best-bad-guy": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Kevin Owens، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Sami Zayn",
-  "retry": true,
-  "at": "2026-12-21T14:48:42.656Z",
-  "tries": 2,
-  "lastTry": "2026-12-21T14:48:42.656Z",
   "checks": "4279e32787"
  }
 }
