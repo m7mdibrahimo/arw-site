@@ -1,4 +1,9 @@
 {
+ "https://www.fightful.com/wrestling/mick-foley-says-his-hardcore-match-with-adam-copeland-at-wrestlemania-22-was-almost-a-steel-cage-match": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T12:59:33.765Z"
+ },
  "https://www.ringsidenews.com/ex-wwe-star-open-royal-rumble-return-nearly-10-years-away": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -7,17 +12,17 @@
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T12:48:53.652Z"
+  "at": "2026-12-28T12:58:31.950Z"
  },
  "https://www.fightful.com/wrestling/two-womens-bouts-added-to-12-28-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T12:48:53.156Z"
+  "at": "2026-12-28T12:58:31.612Z"
  },
  "https://www.fightful.com/wrestling/liv-morgan-reacts-to-wwe-womens-world-title-match-with-bayley-being-changed-to-a-six-woman-tag-at-madison-square-garden": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T12:48:52.618Z"
+  "at": "2026-12-28T12:58:31.249Z"
  },
  "https://www.ringsidenews.com/fan-claims-arena-security-confiscated-bayley-sign-wwe-live-event-syracuse": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2428,10 +2433,5 @@
   "tries": 10,
   "lastTry": "2026-12-20T14:31:21.173Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/andrade-el-idolo-vs-kyle-fletcher-was-discussed-at-one-point-for-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T00:48:37.433Z"
  }
 }
