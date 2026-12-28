@@ -333,7 +333,9 @@ export function fixPlainDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])(?:كانا|كانوا)\\s+(?=أكثر من مبنى(?![${AR}]))`, "g"), "في ")
     .replace(new RegExp(`(?<![${AR}])(و?)ل(?=(?:WWE|AEW|TNA|NXT|ROH|CMLL|AAA|NJPW|UFC|NWA|MLW)(?![A-Za-z]))`, "g"), "$1لـ ")
     .replace(new RegExp(`(?<![${AR}])([وفب]?أحد\\s+)المبنيين(?![${AR}])`, "g"), "$1المباني")
-    .replace(new RegExp(`(?<![${AR}])كلا\\s+المكانين(?![${AR}])`, "g"), "المكان الأول والثاني");
+    .replace(new RegExp(`(?<![${AR}])كلا\\s+المكانين(?![${AR}])`, "g"), "المكان الأول والثاني")
+    // «يبقى العائق عمل بايج ومرسيدس في اتحادين متنافسين»: refused the Paige/Moné story (INCIDENTS #1920)
+    .replace(new RegExp(`(?<![${AR}])([وف]?(?:في|لدى|بين|مع))\\s+(?:اتحادين\\s+متنافسين|شركتين\\s+متنافستين)(?![${AR}])`, "g"), "$1 اتحادات متنافسة");
 }
 
 /**
@@ -1820,7 +1822,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     // a rule that deletes a phrase leaves a double space behind
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
-  return fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(out)))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(womenSubjunctiveDuals(out))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
@@ -4863,6 +4865,57 @@ export function womenPluralForms(text: string): string {
     .replace(/[^.!؟\n]+/g, (sentence) => sentence.search(dual) < 0 ? sentence : sentence
       .replace(dual, (_m, w, p) => w + parts[p])
       .replace(/(?<![ء-ي])([وفبل]?)(بمفرد|وحد|خسارت|هزيمت|فوز|خلف|وراء)هم(?![ء-ي])/g, "$1$2هن"));
+}
+
+/** Two women as the subject of a feminine dual: «قبل أن تتحالفا لاحقا وتفوزا على نيكي وبري بيلا» and «إلا أنهما لم تتواجها» refused
+ *  Paige's stories (INCIDENTS #1920). Only verbs people do, and never in a sentence about companies («الشركتان»): those keep the block. */
+export function womenSubjunctiveDuals(text: string): string {
+  if (!/(?<![ء-ي])(?:[ولف]{0,2}ت[ء-ي]+ا|الاثنتين)(?![ء-ي])/.test(String(text || ""))) return text;
+  return String(text).replace(/[^.!؟\n]+/g, (sentence) => /شركت|اتحاد(?:ا|ي|ين|ان)(?![ء-ي])(?! متنافس)|شبكت|منصت/.test(sentence) ? sentence : sentence
+    .replace(/(?<![ء-ي])([وف]?)(?:أنهما|(إلا )أنهما)(?= لم تت?واجها(?![ء-ي]))/g, (_m, pre: string, but = "") => `${pre}${but}أنهن`)
+    .replace(/(?<![ء-ي])([وف]?)ت(تحالف|تعاون|تصالح|تواجه|تغلب|هزم)ا(?![ء-ي])/g, "$1ي$2ن")
+    .replace(/(?<![ء-ي])([وف]?)تفوزا(?![ء-ي])/g, "$1يفزن")
+    .replace(/(?<![ء-ي])([وفبل]?)عمل الاثنتين(?![ء-ي])/g, "$1عملهن"));
+}
+
+/** The source itself dates the show to that day: Paige's NXT return «يوم 4 نوفمبر 2026» was a Wednesday special, and the weekday check
+ *  refused the story as an invented date (INCIDENTS #1920). `excerpt` is what showOnWrongWeekday returned. */
+export function sourceDatesShow(excerpt: string, source: string): boolean {
+  const show = String(excerpt || "").match(/RAW|NXT|Dynamite|iMPACT|SmackDown|Collision/i);
+  const when = String(excerpt || "").match(new RegExp(`(\\d{1,2}|ال[\\u0600-\\u06FF]+(?: و?[\\u0600-\\u06FF]+)?) (?:من )?(${AR_MONTHS.join("|")})(?: (20\\d\\d))?$`));
+  const day = when && arabicDay(when[1]);
+  if (!show || !when || !day) return false;
+  const month = RECENT_EN[AR_MONTHS.indexOf(when[2])];
+  const date = new RegExp(`\\b${month} ${day}(?:st|nd|rd|th)?\\b(?:,? (20\\d\\d))?`, "i");
+  return String(source || "").split(/(?<=[.!?])\s+|\n/).some((s) => {
+    const said = s.match(date);
+    return !!said && new RegExp(`\\b${show[0]}\\b`, "i").test(s) && !(said[1] && when[3] && said[1] !== when[3]);
+  });
+}
+
+/** «بايج تكشف عن نصيحة ذا روك المهنية التي قدمها لها» hides the advice the story quotes, so the vague-headline check refused it in every
+ *  try (INCIDENTS #1920): the headline takes the quote, «بايج تكشف نصيحة ذا روك لها: ابق متواضعا وشغوفا». */
+export function adviceInTitle(title: string, body: string): string {
+  const t = String(title || "").trim();
+  if (/[:«"]/.test(t)) return title;
+  const head = t.match(/^(\S+(?: \S+){0,2}?) ([يت]كشف)(?: عن)? (?:ال)?نصيحة(?![ء-ي])(.*)$/);
+  if (!head) return title;
+  const giver = head[3].match(/قدمها (?:لها|له) (.+?)(?: شخصيا)?$/)?.[1]
+    || head[3].match(/^ (.+?)(?: (?:المهنية|الشخصية|الذهبية))? التي قدمها (?:لها|له)$/)?.[1];
+  if (!giver || giver.split(" ").length > 3) return title;
+  const said = [...String(body || "").matchAll(/[«"]([^«»"\n]+)[»"]/g)]
+    .map(m => (m[1].match(/قال لي: *(.+)$/)?.[1] || m[1]).replace(/[.،]+$/, "").trim())
+    .find(s => /^(?:ابق|كن|لا ت|حافظ|اعمل|استمر|تعلم)/.test(s) && s.split(/\s+/).length <= 7);
+  return said ? `${head[1]} ${head[2]} نصيحة ${giver} ${head[2].startsWith("ت") ? "لها" : "له"}: ${said}` : title;
+}
+
+/** Paige's Comic Con stories (INCIDENTS #1920): «بكينا بدموعنا» for "I cried my eyes out", and «اللعب إلى جانبها» for "tag with her". */
+export function criedAndTagged(text: string, source: string): string {
+  let out = String(text || "");
+  const src = String(source || "");
+  if (/\bI cried\b/i.test(src) && !/\bwe (?:all |both )?cried\b/i.test(src)) out = out.replace(/(?<![ء-ي])بكينا(?: بدموعنا| بدموع غزيرة)?(?![ء-ي])/g, "بكيت بشدة");
+  if (/\btag(?:ging)? with\b/i.test(src)) out = out.replace(/(?<![ء-ي])اللعب (?:إلى جانب|بجانب|بجوار)(ها|ه)(?![ء-ي])/g, "التعاون مع$1");
+  return out;
 }
 
 /** «يتحدث عن فصل نفسه عن فريق ذا بلودلاين» for "separating himself from The Bloodline" (Zilla Fatu, INCIDENTS #1903): «فصل» reads as a firing. */
