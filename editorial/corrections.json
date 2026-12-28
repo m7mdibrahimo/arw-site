@@ -14700,6 +14700,12 @@
  {"wrong":"(?<=(?<![ء-ي])(?:و?مع|و?معك|و?معه|و?معها|و?معي|و?بوجود|و?وجود) )(?:شخصين|شخصان)","right":"أشخاص","regex":true,"note":"«ومعك شخصين بجانبك» — المثنى ممنوع وكان بيرفض الخبر (خبر فالون هينلي، INCIDENTS #1930)"},
  {"wrong":"داخل وخارج الاتحاد","right":"داخل الاتحاد وخارجه","note":"مضافين لمضاف إليه واحد — خبر تذاكر AEW Revolution (INCIDENTS #1930)"},
  {"wrong":"داخل وخارج الحلبة","right":"داخل الحلبة وخارجها","note":"نفس الصيغة (INCIDENTS #1930)"},
- {"wrong":"أدى هذا القرار غير المقصود إلى","right":"أدى هذا القرار دون قصد إلى","note":"«that decision would inadvertently lead to» — النتيجة هي اللي من غير قصد مش القرار (خبر ويل أوسبراي، INCIDENTS #1931)"}
+ {"wrong":"أدى هذا القرار غير المقصود إلى","right":"أدى هذا القرار دون قصد إلى","note":"«that decision would inadvertently lead to» — النتيجة هي اللي من غير قصد مش القرار (خبر ويل أوسبراي، INCIDENTS #1931)"},
+ {"wrong":"ذا إيليت Observer","right":"The Elite Observer","note":"اسم إصدار ساخر من AEW وThe Onion، مش فريق ذا إيليت — القاموس عرّب نصه والخبر اترفض (INCIDENTS #1932)"},
+ {"wrong":"وهو علم مسبقا بأنها","right":"وهو يعلم مسبقا أنها","note":"خبر مصطفى علي وTNA (INCIDENTS #1932)"},
+ {"wrong":"Dynamite:Holiday Bash","right":"Dynamite: Holiday Bash","note":"مسافة بعد النقطتين (INCIDENTS #1932)"},
+ {"wrong":"كيزونا تانكا","right":"كيزونا تاناكا","note":"اسم في نتائج عرض Sareee-ISM (INCIDENTS #1932)"},
+ {"wrong":"كوروشيو توكيو جابان","right":"كوروشيو طوكيو جابان","note":"اسم في نتائج عرض Sareee-ISM (INCIDENTS #1932)"},
+ {"wrong":"كوراوكين هول","right":"صالة كوراكوين","note":"اسم في نتائج عرض Sareee-ISM (INCIDENTS #1932)"}
  ]
 }

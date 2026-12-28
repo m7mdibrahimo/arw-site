@@ -1805,6 +1805,26 @@ export function challengerSwapped(body: string, source: string, glossary: Record
   return "";
 }
 
+/** «ظظهوره» → «ظهوره», «ععداوة» → «عداوة»: the letters doubled_first_letter refuses (#1238, #1396, #1799) are never a real word, so
+ *  the slip is put right instead of refusing the whole story (Mustafa Ali story, INCIDENTS #1932). Idempotent. */
+export function fixDoubledFirstLetter(text: string): string {
+  return String(text || "")
+    .replace(/(?<![ء-ي])([وفبكل]?ال)([ثجحخدذرزسشصضطظعغفقك])\2+(?=[ء-ي])/g, "$1$2")
+    .replace(/(?<![ء-ي])([وبل]?)([ثجحخذرزسشصضطظعغق])\2+(?=[ء-ي])/g, "$1$2")
+    .replace(/(?<![ء-ي])([وفبلك]?)أأ(?=[ء-ي])/g, "$1أ");
+}
+
+/** "work ethic" is how hard she works, not her morals: «سوء أخلاقها في العمل» accused Tyra Mae Steel of bad manners
+ *  (INCIDENTS #1932). Only when the source says it. Idempotent. */
+export function workEthicNotMorals(text: string, source: string): string {
+  if (!/\bwork ethic\b/i.test(String(source || ""))) return text;
+  return String(text || "")
+    .replace(/(?<![ء-ي])([وبل]?)سوء أخلاق(?:يات)?(ه|ها|هم) في العمل(?![ء-ي])/g, "$1قلة جديت$2 في العمل")
+    .replace(/(?<![ء-ي])([وبل]?)أخلاق(?:يات)?(ه|ها|هم) في العمل(?![ء-ي])/g, "$1جديت$2 في العمل")
+    .replace(/(?<![ء-ي])([وبل]?)أخلاق(?:يات)? عمل(ه|ها|هم)(?![ء-ي])/g, "$1جديت$2 في العمل")
+    .replace(/(?<![ء-ي])([وبل]?)أخلاق(?:يات)? العمل(?![ء-ي])(?!\s+ال)/g, (_m, p: string) => `${p === "ل" ? "لل" : `${p}ال`}جدية في العمل`);
+}
+
 export function applyCorrections(text: string, corrections = loadCorrections()): string {
   if (!text) return text;
   text = repairMojibake(text); // #1905
@@ -1822,7 +1842,8 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     // a rule that deletes a phrase leaves a double space behind
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
-  return fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(womenSubjunctiveDuals(out))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  // the doubled letter after corrections.json: «سسترز أوف سين» has its own rule there (INCIDENTS #1932)
+  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(womenSubjunctiveDuals(out)))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
@@ -1906,6 +1927,9 @@ export function titleVagueTopic(title: string): string | null {
   // «السبب وراء فوز داميان بريست ببطولة …» copied «Reason Behind …» and kept the reason itself for the text (INCIDENTS
   // #1802). A headline that gives it («سبب غياب … يعود إلى إصابة») or a colon stays.
   if (/^(?:(?:تقارير|تقرير)\s*:\s*)?(?:ال)?(?:سبب|أسباب)\s+[^:]*$/.test(t) && !/(?<![ء-ي])(?:هو|هي|كان|كانت|جاء|[يت]عود|[يت]كمن|[يت]رتبط|[يت]تعلق)(?![ء-ي])/.test(t)) return t;
+  // «ديف ميلتزر يكشف السبب الحقيقي وراء استغناء WWE عن تايرا مي ستيل» copied «Real Reason WWE Released …» past the rule
+  // above with a name in front, and kept the reason for the text (INCIDENTS #1932). A colon says it and stays.
+  if (/^[^:]*(?<![ء-ي])[يت]?(?:كشفت?|وضحت?)\s+(?:عن\s+)?السبب\s+(?:الحقيقي|الفعلي)(?![ء-ي])[^:]*$/.test(t)) return t;
   // «خطط WWE الأصلية لفترة احتفاظ آيو سكاي ببطولة …» copied «WWE's Original Plans for …» and kept the plan itself for the
   // text (INCIDENTS #1803). A verb («… انهارت في اللحظة الأخيرة») or a colon gives the news and stays.
   const namedPlans = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?((?:ال)?خطط\s[^:]*)$/);
