@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-28T23:36:51.101Z"
+ },
  "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-28-2026": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -33,11 +38,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-28T23:21:12.493Z"
- },
- "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-28T23:16:21.008Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-x-persona-4-shirt-announced-michael-cole-on-wwe-break-it-down-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
