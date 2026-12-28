@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2357127/former-wwe-star-matt-riddle-clarifies-mlw-status": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T15:15:10.214Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2416,10 +2421,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T05:36:01.150Z"
- },
- "https://www.wrestlinginc.com/2348972/chelsea-green-wwe-pretty-deadly-kit-wilson-secret-hervice-pitched": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T05:06:35.593Z"
  }
 }
