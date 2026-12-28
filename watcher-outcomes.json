@@ -1,4 +1,29 @@
 {
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:33:19.786Z"
+ },
+ "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:33:19.348Z"
+ },
+ "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:33:19.221Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:33:18.860Z"
+ },
+ "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-28T19:33:18.280Z"
+ },
  "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
   "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
   "retry": true,
@@ -14,31 +39,6 @@
   "tries": 4,
   "lastTry": "2026-12-28T19:28:59.310Z",
   "checks": "6b6d8c98e8"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:28:50.515Z"
- },
- "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:28:50.165Z"
- },
- "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:28:50.062Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:28:49.773Z"
- },
- "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-28T19:28:49.300Z"
  },
  "https://www.wrestlinginc.com/2358039/wwe-aew-tna-luke-gallows-karl-anderson-set-return-tag-team": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
