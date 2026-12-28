@@ -1509,6 +1509,15 @@ export function safetyNotWisdom(body: string, source: string): string {
     `${v} في سلامة${/\bwars?\b/i.test(said[0]) ? rest.replace(/(?:الأوضاع|الظروف) (?:الراهنة|الحالية)/, "الحروب الدائرة هناك") : rest}`);
 }
 
+/** «أبرز نزالات علق عليها» for a commentator's "greatest calls of his career" (Michael Cole, INCIDENTS #1918): a call is what he said, not the match. */
+export function callsAreCommentary(text: string, source: string): string {
+  if (!/\b(?:greatest|best|favou?rite|standout|top|biggest)\s+calls?\s+(?:of|in|from)\s+(?:his|her|my)\s+career\b/i.test(String(source || ""))) return text;
+  return String(text || "")
+    .replace(/(?<![ء-ي])(أبرز|أفضل|أعظم|أهم) (?:اثنين من )?(?:ال)?نزالات (?:التي )?علق عليها(?![ء-ي])/g, "$1 تعليقاته")
+    .replace(/(?<![ء-ي])(أبرز|أفضل|أعظم|أهم) (?:اثنين من )?(?:ال)?نزالات (?=(?:في|خلال|طوال) مسيرت(?:ي|ه|ها)(?![ء-ي]))/g, "$1 التعليقات ")
+    .replace(/(?<![ء-ي])(أبرز|أفضل|أعظم|أهم) (?:اثنين من )?النزالات (?=(?:التي )?عل?قت? في ذهن(?:ه|ها)(?![ء-ي]))/g, "$1 التعليقات ");
+}
+
 /** «لكان غيبل أول اسم يختاره» for "he'd be happy to have someone like Gable compete in his promotion" (INCIDENTS #1905). */
 export function happyToHaveNotFirstPick(text: string, source: string): string {
   if (!/\bhappy to have\b/i.test(source || "") || /\bfirst (?:pick|name|choice|guy|person|one|call)\b|\bnumber one\b/i.test(source || "")) return text;
@@ -2230,7 +2239,8 @@ const RULES: Rule[] = [
   { code: "title_repeated_verb", severity: "error", re: /(?<![ء-ي])[يت](ؤكد|كشف|علن|صرح|شيد|نتقد|عترف|وضح|لمح|تحدث|علق)(?![ء-ي])[^\n]{3,90}(?<![ء-ي])[وف]?[يت]\1(?![ء-ي])/g, message: "نفس الفعل («يؤكد … ويؤكد») مكرر في العنوان — اكتبه مرة واحدة واستعمل فعلا تانيا أو اشطب التكرار", fields: ["title"] },
   // «تقارير تؤكد قرب عودة ام جيه اف إلى عروض AEW قريبا» — «قرب» and «قريبا» say the same thing twice (INCIDENTS #1258)
   { code: "redundant_soon", severity: "error", re: /(?<![ء-ي])(?:[وب]?قرب|[وب]?اقتراب|وشك|اقترب|يقترب|تقترب)(?![ء-ي])[^\n]{0,80}(?<![ء-ي])قريب(?:ا|ًا)(?![ء-ي])/g, message: "العنوان بيقول «قرب» و«قريبا» مع بعض — نفس المعنى مرتين، اكتبه مرة واحدة", fields: ["title"] },
-  { code: "title_no_result", severity: "error", re: /(?:لم|ولم)\s+(?:يتم\s+(?:الإعلان|إعلان|حسم|تحديد)|يُ?علن|تُ?علن|يحسم|تحسم)|فوز\s+ولم|نتيجة\s+(?:غير\s+(?:معروفة|محددة|معلنة)|مجهولة)/g, message: "العنوان بيقول إن النتيجة لسه ما اتعلنتش («فوز ولم يتم الإعلان…») — العنوان يذكر أطراف المواجهة بس", fields: ["title"] },
+  // «لم يحسم شيء إلا قبل ساعات من العرض» is a guest talking about a name or a plan, not a missing result (Big Cass, INCIDENTS #1918)
+  { code: "title_no_result", severity: "error", re: /(?:لم|ولم)\s+(?:يتم\s+(?:الإعلان|إعلان|حسم|تحديد)|يُ?علن|تُ?علن|يحسم|تحسم)(?![ء-ي])(?!\s+(?:عن\s+)?(?:أي\s+)?(?:شيء|شيئا|أمر|قرار|اسم|اسمه|اسمها|مستقبل|مستقبله|مستقبلها|موقفه|موقفها)(?![ء-ي]))|فوز\s+ولم|نتيجة\s+(?:غير\s+(?:معروفة|محددة|معلنة)|مجهولة)/g, message: "العنوان بيقول إن النتيجة لسه ما اتعلنتش («فوز ولم يتم الإعلان…») — العنوان يذكر أطراف المواجهة بس", fields: ["title"] },
   { code: "vague_result", severity: "error", re: /الفائز(?:ة|ان|تان|ون|ين|ات)?:\*{0,2}\s*(?:و\s*)?(?:تم\s+حسم|تحديد|حسم\s+النتيجة|غير\s+معروف|لم\s+يتم|لم\s+يحسم|قيد\s+الانتظار|بانتظار|سيتم|يحدد\s+لاحقا|انتهى\s+الحدث|انتهت\s+الأحداث|[^\n]{0,25}وسط\s+أجواء)[^\n]*/g, message: "سطر «الفائز» بلا اسم — نتيجة مخترعة أو ناقصة (حصل: «تم حسم النتيجة وتحديد الفائز في أجواء تنافسية»)", fields: ["body"] },
   // Filler that stands in for a missing fact — «حيث تخوض داكوتا كاي خطواتها القادمة» when the source said «last wrestled in April» (INCIDENTS #293)
   { code: "vague_filler", severity: "error", re: /بمناسبات\s+خاصة|(?:شهدت|تشهد)\s+(?:الأحداث|العروض|الساحة)\s+تفاصيل\s+متنوعة|تفاصيل\s+متنوعة\s+عبر\s+(?:عروض|منافسات)/g, message: "جملة حشو مبهمة مكان واقعة — اكتب اللي قاله المصدر بالظبط (حصل: «تحتفل الأسماء البارزة بمناسبات خاصة وشهدت الأحداث تفاصيل متنوعة» والمصدر: كريس جيريكو وأليكس ويندسور احتفلوا بعيد ميلادهم، INCIDENTS #1188)", fields: ["title", "body"] },
