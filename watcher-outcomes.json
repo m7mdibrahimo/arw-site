@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kevin-nash-questions-moon-landing-again-while-ripping-nasas-plans-lunar-housing": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T15:11:00.491Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -14,6 +19,14 @@
   "retry": false,
   "at": "2026-12-28T15:10:02.650Z"
  },
+ "https://www.ringsidenews.com/mick-foley-names-three-aew-stars-he-would-wrestle": {
+  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: WWE ريا ريبلي — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
+  "retry": true,
+  "at": "2026-12-28T15:06:44.930Z",
+  "tries": 4,
+  "lastTry": "2026-12-28T15:06:44.930Z",
+  "checks": "c06220d7c6"
+ },
  "https://www.ringsidenews.com/real-reason-bayley-fans-sign-confiscated-wwe-live-event-syracuse": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -28,14 +41,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-28T14:23:27.723Z"
- },
- "https://www.ringsidenews.com/mick-foley-names-three-aew-stars-he-would-wrestle": {
-  "reason": "المراجعة رفضته: المصدر مابيربطش المصارع بالاتحاد ده: WWE ريا ريبلي — اكتب «المصارع <الاسم>» من غير اسم اتحاد",
-  "retry": true,
-  "at": "2026-12-28T14:16:09.429Z",
-  "tries": 3,
-  "lastTry": "2026-12-28T14:16:09.429Z",
-  "checks": "164d61b6b9"
  },
  "https://www.wrestlinginc.com/2357110/wwe-smackdown-viewership-ratings-december-18-2026": {
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-18)",
@@ -2416,10 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T05:06:35.593Z"
- },
- "https://www.fightful.com/wrestling/jon-moxley-defeats-hangman-adam-page-to-win-2026-continental-classic-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T04:53:21.903Z"
  }
 }
