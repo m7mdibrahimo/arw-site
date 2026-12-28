@@ -1001,7 +1001,20 @@
     802288611,
     802288618
   ],
-  "lastChecked": "2026-12-28T21:00:21.984Z",
+  "lastChecked": "2026-12-28T21:07:10.326Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "TNA Producer Shoots Down Report Company Was Caught Off Guard by Mustafa Ali’s AEW Debut",
+      "link": "https://www.ringsidenews.com/tna-producer-shoots-down-report-company-caught-off-guard-mustafa-alis-aew-debut/",
+      "guid": "https://www.ringsidenews.com/?p=2288626",
+      "pubDate": "Mon, 28 Dec 2026 21:02:55 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/tna-producer-shoots-down-report-company-was-caught-off-guard-by-mustafa-alis-aew-debut-12.jpg?x90124",
+      "categories": [
+        "AEW News",
+        "TNA Wrestling News",
+        "TNA Featured"
+      ]
+    }
+  ]
 }
