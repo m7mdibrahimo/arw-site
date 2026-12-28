@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
+  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-28T17:54:49.075Z",
+  "tries": 1,
+  "lastTry": "2026-12-28T17:54:49.075Z",
+  "checks": "82d4d3973a"
+ },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,10 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T13:22:02.874Z"
- },
- "https://www.fightful.com/wrestling/ring-announcer-and-personality-jeff-kavanaugh-passes-away": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T13:20:52.540Z"
  }
 }
