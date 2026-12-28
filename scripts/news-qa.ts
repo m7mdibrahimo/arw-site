@@ -1476,6 +1476,23 @@ export function hostInEnglishTitle(text: string, source: string, names: Record<s
   return out;
 }
 
+/** «جي بي إل & Cole Show» for "The JBL & Cole Show" (INCIDENTS #1919): the glossary put the first name of an English programme title in
+ *  Arabic. A title the source writes as «name & English words» stays whole in English. */
+export function ampersandTitleInEnglish(text: string, source: string, names: Record<string, string>): string {
+  let out = String(text || "");
+  if (!/[ء-ي] &(?:amp;)? [A-Z]/.test(out)) return out;
+  const src = String(source || "").replace(/&amp;/g, "&").replace(/&nbsp;|\s+/g, " ");
+  const esc = (t: string) => t.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  for (const [en, ar] of Object.entries(names || {})) {
+    if (!en || !ar || !/[ء-ي]/.test(ar) || !out.includes(`${ar.trim()} &`)) continue;
+    out = out.replace(new RegExp(`(?<![ء-ي])${esc(ar)} &(?:amp;)? ([A-Z][A-Za-z']*(?: [A-Z][A-Za-z']*)*)`, "g"), (m, rest: string) => {
+      const said = src.match(new RegExp(`(?:\\bThe )?(?<![A-Za-z])${esc(en)} & ${esc(rest)}(?![A-Za-z])`));
+      return said ? said[0] : m;
+    });
+  }
+  return out;
+}
+
 const RECENT_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 /** «نفذها مؤخرا جيفون إيفانز» for "More recently, … during the November 6, 2024, episode" (RVD, INCIDENTS #1912): two years ago is not
  *  «مؤخرا». Only when that is the source's one "recently" and the story's one «مؤخرا». */
