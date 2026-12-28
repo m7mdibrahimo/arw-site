@@ -30249,7 +30249,7 @@
     "kind": "show",
     "slug": "20261212225815-wwe-wrestlepalooza-perth-2026",
     "image": "/content/images/1hgw0b18y5h1fsg9.jpg",
-    "renderedAt": 1798484748081
+    "renderedAt": 1798485913441
   },
   {
     "videoUrl": "/videos/reel-20261213030637-tyson-fury-vs-anthony-joshua-2.mp4",
@@ -30261,7 +30261,7 @@
     "kind": "show",
     "slug": "20261213030637-tyson-fury-vs-anthony-joshua-2",
     "image": "/content/images/ityo82u7ddssq4uj.jpg",
-    "renderedAt": 1798484832968
+    "renderedAt": 1798485999203
   },
   {
     "videoUrl": "/videos/reel-20261216044731-gcw-deck-the-halls-with-light-.mp4",
@@ -30273,7 +30273,7 @@
     "kind": "show",
     "slug": "20261216044731-gcw-deck-the-halls-with-light-",
     "image": "/content/images/b2h3pdr7cc0751h5.jpg",
-    "renderedAt": 1798484917055
+    "renderedAt": 1798486087336
   },
   {
     "videoUrl": "/videos/reel-20261216045019-njpw-world-tag-league-night-16.mp4",
@@ -30285,7 +30285,7 @@
     "kind": "show",
     "slug": "20261216045019-njpw-world-tag-league-night-16",
     "image": "/content/images/ejg1kzmibkjfun2w.jpg",
-    "renderedAt": 1798485002888
+    "renderedAt": 1798486175177
   },
   {
     "videoUrl": "/videos/reel-20261216054948-wwe-nxt-15-12-2026.mp4",
@@ -30297,7 +30297,7 @@
     "kind": "show",
     "slug": "20261216054948-wwe-nxt-15-12-2026",
     "image": "/content/images/opppb570jj8rv4q8.jpg",
-    "renderedAt": 1798485087722
+    "renderedAt": 1798486261957
   },
   {
     "videoUrl": "/videos/reel-20261219010918-the-toni-storm-tapes-episode-1.mp4",
@@ -30309,7 +30309,7 @@
     "kind": "show",
     "slug": "20261219010918-the-toni-storm-tapes-episode-1",
     "image": "/content/images/a7q11gjjqpq2sizm.jpg",
-    "renderedAt": 1798485168821
+    "renderedAt": 1798486350053
   },
   {
     "videoUrl": "/videos/reel-20261219013102-the-toni-storm-tapes-episode-2.mp4",
@@ -30321,7 +30321,7 @@
     "kind": "show",
     "slug": "20261219013102-the-toni-storm-tapes-episode-2",
     "image": "/content/images/a5do2c9g7wf1j0lh.jpg",
-    "renderedAt": 1798485251131
+    "renderedAt": 1798486437361
   },
   {
     "videoUrl": "/videos/reel-20261219123334-wwe-smackdown-18-12-2026.mp4",
@@ -30333,7 +30333,7 @@
     "kind": "show",
     "slug": "20261219123334-wwe-smackdown-18-12-2026",
     "image": "/content/images/8nanam3vo2b5gyds.jpg",
-    "renderedAt": 1798485334545
+    "renderedAt": 1798486524791
   },
   {
     "videoUrl": "/videos/reel-20261225155247-roh-on-honorclub-24-12-2026.mp4",
@@ -30345,7 +30345,7 @@
     "kind": "show",
     "slug": "20261225155247-roh-on-honorclub-24-12-2026",
     "image": "/content/images/p3jww1h4kmlaicvk.jpg",
-    "renderedAt": 1798485419136
+    "renderedAt": 1798486611993
   },
   {
     "videoUrl": "/videos/reel-20261225155812-tna-impact-christmas-special-2.mp4",
@@ -30357,7 +30357,7 @@
     "kind": "show",
     "slug": "20261225155812-tna-impact-christmas-special-2",
     "image": "/content/images/52i3hme1u6bytckh.jpg",
-    "renderedAt": 1798485501941
+    "renderedAt": 1798486698756
   },
   {
     "videoUrl": "/videos/reel-20261228210015-wwe-nxt-22-12-2026-تعليق-عربي.mp4",
@@ -30369,6 +30369,18 @@
     "kind": "show",
     "slug": "20261228210015-wwe-nxt-22-12-2026-تعليق-عربي",
     "image": "/content/images/ercljs7ikb5bcefr.jpg",
-    "renderedAt": 1798485585195
+    "renderedAt": 1798486787591
+  },
+  {
+    "videoUrl": "/videos/reel-20261228210543-wwe-smackdown-25-12-2026-تعليق.mp4",
+    "filename": "reel-20261228210543-wwe-smackdown-25-12-2026-تعليق.mp4",
+    "title": "عرض سماك داون 25.12.2026 (تعليق عربي)",
+    "secondaryTitle": "WWE Smackdown 25.12.2026 (تعليق عربي)",
+    "description": "عرض سماك داون (تعليق عربي) بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261228210543-wwe-smackdown-25-12-2026-تعليق",
+    "kind": "show",
+    "slug": "20261228210543-wwe-smackdown-25-12-2026-تعليق",
+    "image": "/content/images/fkh47j7t8twj884x.jpg",
+    "renderedAt": 1798486877004
   }
 ]
