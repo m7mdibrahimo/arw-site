@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802278949,
     802278939,
     802278944,
     802278926,
@@ -999,21 +998,10 @@
     802288505,
     802288516,
     802288514,
-    802288532
+    802288532,
+    802288468
   ],
-  "lastChecked": "2026-12-28T15:52:23.191Z",
+  "lastChecked": "2026-12-28T16:11:40.989Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Mick Foley Names Three AEW Stars He Would Like to Wrestle",
-      "link": "https://www.ringsidenews.com/mick-foley-names-three-aew-stars-he-would-wrestle/",
-      "guid": "https://www.ringsidenews.com/?p=2288468",
-      "pubDate": "Mon, 28 Dec 2026 13:46:33 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/mick-foley-names-three-aew-stars-he-would-like-to-wrestle-07.jpg?x90124",
-      "categories": [
-        "AEW News",
-        "Mick Foley"
-      ]
-    }
-  ]
+  "waiting": []
 }
