@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2356517/wwe-stephanie-mcmahon-lita-womens-title-reign-losing": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T13:49:02.310Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2422,10 +2427,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T02:52:36.460Z"
- },
- "https://www.fightful.com/wrestling/brawling-birds-win-aew-womens-world-tag-team-titles-at-aew-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T02:22:45.071Z"
  }
 }
