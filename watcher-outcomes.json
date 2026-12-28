@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
+  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-28T18:45:40.853Z",
+  "tries": 4,
+  "lastTry": "2026-12-28T18:45:40.853Z",
+  "checks": "82d4d3973a"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -23,14 +31,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-28T18:41:19.041Z"
- },
- "https://www.ringsidenews.com/kayla-braxton-returns-twitter-just-17-days-oba-femi-controversy": {
-  "reason": "المراجعة رفضته: العنوان فيه «أوبا فيمي» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-28T18:37:27.270Z",
-  "tries": 3,
-  "lastTry": "2026-12-28T18:37:27.270Z",
-  "checks": "82d4d3973a"
  },
  "https://www.fightful.com/wrestling/fallon-henley-says-it-would-have-been-a-lot-more-intimidating-being-called-up-to-the-main-roster-without-fatal-influence": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
