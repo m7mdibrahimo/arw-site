@@ -1,33 +1,33 @@
 {
- "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-28T22:19:41.444Z"
- },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T22:18:00.886Z"
+  "at": "2026-12-28T22:21:51.126Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T22:18:00.477Z"
+  "at": "2026-12-28T22:21:50.730Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T22:18:00.330Z"
+  "at": "2026-12-28T22:21:50.585Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T22:17:59.910Z"
+  "at": "2026-12-28T22:21:50.174Z"
  },
  "https://www.fightful.com/wrestling/sami-callihan-working-backstage-at-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T22:17:59.234Z"
+  "at": "2026-12-28T22:21:49.498Z"
+ },
+ "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-28T22:19:41.444Z"
  },
  "https://www.fightful.com/wrestling/aew-teams-with-the-onion-to-bring-the-elite-observer-shirts-to-shopaew": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
