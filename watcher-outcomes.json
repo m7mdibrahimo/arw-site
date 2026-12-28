@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/john-laurinaitis-allegedly-targeted-wwe-employees-out-jealousy": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T15:52:23.188Z"
+ },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,10 +2415,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T12:58:21.420Z"
- },
- "https://www.fightful.com/wrestling/mistico-chooses-mascara-dorada-as-wrestle-kingdom-21-tag-team-partner": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T12:17:11.323Z"
  }
 }
