@@ -1,4 +1,17 @@
 {
+ "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-28T21:42:42.580Z"
+ },
+ "https://www.wrestlinginc.com/2358307/aew-revolution-2027-swerve-strickland-dave-meltzer-bryan-alvarez-talk-status-injury": {
+  "reason": "المراجعة رفضته: العنوان فيه «برايان ألفاريز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-28T21:42:42.430Z",
+  "tries": 2,
+  "lastTry": "2026-12-28T21:42:42.430Z",
+  "checks": "ed0cfab9fe"
+ },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -23,14 +36,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-28T21:40:26.709Z"
- },
- "https://www.wrestlinginc.com/2358307/aew-revolution-2027-swerve-strickland-dave-meltzer-bryan-alvarez-talk-status-injury": {
-  "reason": "المراجعة رفضته: العنوان فيه «برايان ألفاريز» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
-  "retry": true,
-  "at": "2026-12-28T21:29:09.204Z",
-  "tries": 1,
-  "lastTry": "2026-12-28T21:29:09.204Z",
-  "checks": "061a042fa5"
  },
  "https://www.ringsidenews.com/tna-producer-shoots-down-report-company-caught-off-guard-mustafa-alis-aew-debut": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2404,13 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T16:21:28.313Z"
- },
- "https://www.ringsidenews.com/enzo-amore-defends-wwes-booking-big-cass-against-burial-accusations": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-21T16:19:13.201Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T16:19:13.201Z",
-  "checks": "4279e32787"
  }
 }
