@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/mick-foley-names-three-aew-stars-he-would-wrestle": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
+  "retry": true,
+  "at": "2026-12-28T13:49:51.259Z",
+  "tries": 1,
+  "lastTry": "2026-12-28T13:49:51.259Z",
+  "checks": "164d61b6b9"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -18,6 +26,11 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-28T13:49:02.310Z"
+ },
+ "https://www.ringsidenews.com/mick-foley-reveals-why-he-no-longer-watches-wwe": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-28T13:48:57.953Z"
  },
  "https://www.fightful.com/wrestling/mick-foley-explains-why-mankind-was-his-favorite-character-to-portray-across-his-wrestling-career": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2414,18 +2427,5 @@
   "tries": 4,
   "lastTry": "2026-12-21T03:01:20.496Z",
   "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/wxw-26th-anniversary-results-12-19": {
-  "reason": "المراجعة رفضته: أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال فردي، المواجهة الثالثة: نزال فردي — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-21T02:58:35.504Z",
-  "tries": 8,
-  "lastTry": "2026-12-21T02:58:35.504Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/the-young-bucks-def-motor-city-machine-guns-to-retain-aew-world-tag-team-titles-at-worlds-end": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-21T02:52:36.460Z"
  }
 }
