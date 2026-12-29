@@ -1777,6 +1777,21 @@ export function sappNamed(text: string, source: string): string {
     (_m, w, v, next) => `${w}${verbs[v]} شون روس ساب من موقع Fightful ${next}`);
 }
 
+/** «Speaking on Wrestling Observer Live, Bryan Alvarez revealed» written «كشفت تقارير صحفية أن»: the one who said it is named
+ *  (INCIDENTS #1960). Only when he is the source's one reporter and the story doesn't name him or his outlet. */
+export function observerReporterNamed(text: string, source: string): string {
+  const src = String(source || "");
+  const said = (name: string) => new RegExp(`\\b${name}\\s+(?:has\\s+)?(?:revealed|reported|reports|noted|said|confirmed|stated|explained)\\b`, "i").test(src);
+  const alvarez = said("Alvarez");
+  const meltzer = said("Meltzer");
+  if (alvarez === meltzer || /ألفاريز|ميلتزر|Alvarez|Meltzer|Observer/.test(text)) return text;
+  if ((alvarez ? /Meltzer/i : /Alvarez/i).test(src)) return text;
+  if (/WrestleVotes|PW\s?Insider|Body\s?Slam|Self\s+Made\s+Pro|Fightful|\bSapp\b|\bother\s+(?:reports|outlets)\b/i.test(src)) return text;
+  const verbs: Record<string, string> = { "كشفت": "كشف", "أفادت": "أفاد", "أكدت": "أكد", "ذكرت": "ذكر", "أوضحت": "أوضح", "أشارت": "أشار" };
+  return String(text || "").replace(/(?<![ء-ي])([وف]?)(كشفت|أفادت|أكدت|ذكرت|أوضحت|أشارت)\s+تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?\s+(ب?أن|عن|إلى)(?=[ء-ي\s])/,
+    (_m, w, v, next) => `${w}${verbs[v]} الصحفي ${alvarez ? "برايان ألفاريز" : "ديف ميلتزر"} ${next}`);
+}
+
 /** «Title Change On 1/1 WWE SmackDown» copied as the topic «تغيير في لقب بطولة …»: the headline says the title has a new champion,
  *  still without the name, which a taped show keeps for the text (INCIDENTS #1941). */
 export function titleChangeSaid(title: string): string {
