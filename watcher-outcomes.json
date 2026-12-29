@@ -1,28 +1,33 @@
 {
+ "https://www.fightful.com/wrestling/kevin-owens-reprises-role-as-officer-kenny-primeau-in-bonne-nuit-chuck": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T00:05:48.719Z"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-28T23:58:49.005Z"
+  "at": "2026-12-29T00:04:35.552Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:58:48.559Z"
+  "at": "2026-12-29T00:04:35.072Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:58:48.268Z"
+  "at": "2026-12-29T00:04:34.762Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:58:48.153Z"
+  "at": "2026-12-29T00:04:34.643Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-28T23:58:47.850Z"
+  "at": "2026-12-29T00:04:34.312Z"
  },
  "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -2404,10 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T17:04:29.494Z"
- },
- "https://www.fightful.com/wrestling/alex-shelley-says-he-picked-chris-sabin-from-a-list-of-30-potential-partners-in-2006": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T17:02:31.893Z"
  }
 }
