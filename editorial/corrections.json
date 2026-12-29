@@ -14354,7 +14354,7 @@
  {"wrong":"(?<a>مشاجرة|مشادة|مواجهة) كواليس","right":"$<a> في كواليس","regex":true,"note":"«backstage confrontation» = مواجهة في الكواليس (خبر ألقاب السيدات، INCIDENTS #1732)"},
  {"wrong":"(?<v>(?:ست|ت)دافع (?!فرقة|مجموعة|عصابة|جماعة)(?:[ء-ي]+ ){1,3}و[ء-ي]+(?: [ء-ي]+){0,2} عن )لقبهم","right":"$<v>لقبهن","regex":true,"note":"«ستدافع شارلوت فلير وتايتوم باكسلي عن لقبهم» — سيدات = لقبهن (INCIDENTS #1732)"},
  {"wrong":"سلة تسلق","right":"سلما","note":"«grabbed a ladder» = أحضر سلما (خبر فليتشر وام جيه اف، INCIDENTS #1735)"},
- {"wrong":"(?<p>و|ب|ل)?منطقة (?:الميقاتي|حارس الوقت|حافظ الوقت)","right":"$<p>منطقة ضابط الوقت","regex":true,"note":"timekeeper's area (خبر واردلو، INCIDENTS #1735)"},
+ {"wrong":"(?<p>و|ب|ل)?منطقة (?:الميقاتي|حارس الوقت|حافظ الوقت|الحاصلين على الوقت)","right":"$<p>منطقة ضابط الوقت","regex":true,"note":"timekeeper's area (خبر واردلو، INCIDENTS #1735)"},
  {"wrong":"نزال (?:ال)?قواعد (?:ال)?متطرفة","right":"نزال Extreme Rules","regex":true,"note":"اسم النزال بيفضل إنجليزي (نتائج EVOLVE 16 ديسمبر، INCIDENTS #1735)"},
  {"wrong":"عروض الثورة هنا","right":"الثورة وصلت","note":"«THE REVOLUTION IS HERE» (خبر فعالية Revolution، INCIDENTS #1735)"},
  {"wrong":"ليديبرد","right":"Ladybird","note":"لقب سيرينا ثورن (INCIDENTS #1735)"},
@@ -14714,6 +14714,11 @@
  {"wrong":"لإصابة دموية قوية","right":"لهجوم عنيف","note":"left him a bloody mess (INCIDENTS #1934)"},
  {"wrong":"اقتربت من نهايتها قريبا","right":"اقتربت من نهايتها","note":"تكرار للمعنى (INCIDENTS #1934)"},
  {"wrong":"خططات","right":"خطط","note":"جمع خطة (INCIDENTS #1934)"},
- {"wrong":"أسئلة وأبحاث","right":"أسئلة وأجوبة","note":"Q&A session (INCIDENTS #1935)"}
+ {"wrong":"أسئلة وأبحاث","right":"أسئلة وأجوبة","note":"Q&A session (INCIDENTS #1935)"},
+ {"wrong":"ويعد هذا اللقب هو البطولات الأولى","right":"وهذا هو اللقب الأول","note":"first championship win (INCIDENTS #1937)"},
+ {"wrong":"لحظات الحزم","right":"لحظات الحسم","note":"closing moments (INCIDENTS #1937)"},
+ {"wrong":"اسم حلباتها القديم","right":"اسمها القديم في الحلبة","note":"former wrestling name (INCIDENTS #1937)"},
+ {"wrong":"اسم حلباته القديم","right":"اسمه القديم في الحلبة","note":"former wrestling name (INCIDENTS #1937)"},
+ {"wrong":"خلال (?<s>عرض (?:WWE|AEW|TNA) [A-Za-z]+) الافتتاحي للحدث","right":"في افتتاح $<s>","regex":true,"note":"kicked off the show (INCIDENTS #1937)"}
  ]
 }

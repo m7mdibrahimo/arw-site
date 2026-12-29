@@ -5511,6 +5511,7 @@ if (require.main === module) cli();
 // it; the paired English can: the Arabic names a stable the English doesn't while the English names one the Arabic doesn't
 // (INCIDENTS #1228). Real stables only: «The Man»/«The World» are ordinary English.
 export const STABLE_NAMES = ["The 946", "DarkState", "BirthRight", "Los Perros del Mal", "The Vision", "The Bloodline", "The Usos", "The Young Bucks", "The Elite", "The Hurt Syndicate", "The Hardys", "The Hardy Boyz", "The Wyatt Sicks", "The Acclaimed", "The Skyscrapers", "The Good Brothers", "The Opps", "Death Riders", "Vanity Project", "The Dropouts", "The Conglomeration", "FTR", "Motor City Machine Guns", "The Rascalz", "The System", "Fatal Influence"];
+const RELATED_STABLES = [["The Bloodline", "The Usos"], ["The Elite", "The Young Bucks"], ["The Hardys", "The Hardy Boyz"]];
 export function stableSwappedFromEnglish(arBody: string, enBody: string, glossary: Record<string, string>): { arabicOnly: string[]; englishOnly: string[] } | null {
   const ar = String(arBody || "");
   const en = String(enBody || "");
@@ -5526,7 +5527,12 @@ export function stableSwappedFromEnglish(arBody: string, enBody: string, glossar
     if (inArabic && !inEnglish) arabicOnly.push(name);
     if (inEnglish && !inArabic) englishOnly.push(name);
   }
-  return arabicOnly.length && englishOnly.length ? { arabicOnly, englishOnly } : null;
+  // The Usos are half of The Bloodline: the RAW 28 Dec source named both, the Arabic said one and the English the other, and the
+  // whole results report was refused (INCIDENTS #1937). A team and the stable it belongs to are not a swap.
+  const related = (a: string, b: string) => RELATED_STABLES.some(g => g.includes(a) && g.includes(b));
+  const ao = arabicOnly.filter(a => !englishOnly.some(e => related(a, e)));
+  const eo = englishOnly.filter(e => !arabicOnly.some(a => related(a, e)));
+  return ao.length && eo.length ? { arabicOnly: ao, englishOnly: eo } : null;
 }
 
 // Look-alike names swapped against the English written in the same request: the TNA Personal Concierge story listed

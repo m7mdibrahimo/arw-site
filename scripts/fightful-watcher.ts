@@ -4548,6 +4548,24 @@ function sameTeam(pa: Set<string>, pb: Set<string>): boolean {
   return Object.entries(teamRostersCache!).some(([team, members]) =>
     (a.has(team) && (b.has(team) || members.some(m => b.has(m)))) || (b.has(team) && members.some(m => a.has(m))));
 }
+/** One belt won on one night, told by the winners in one headline and by the losers in the other: «The 946 (Cruz Montana & Carmelo
+ *  Hayes) Win WWE World Tag Titles» and «946 Defeat Je'Von Evans & Penta, Capture World Tag Titles» share no wrestler, so the
+ *  same win went up twice (INCIDENTS #1937). Both must say the belt was won, and name the same belt. */
+export function sameTitleWin(a: string, b: string): boolean {
+  const belt = (x: string): { belt: string; promotions: string[]; day: string } | null => {
+    const t = (x || "").toLowerCase().replace(/&#8217;|[’‘]/g, "'").replace(/(\d)\/(\d)/g, "$1~$2").replace(/[-_]/g, " ");
+    if (/\b(?:retains?|qualif\w*|contenders?|could|will|wants?|reacts?|comments?|after|since|before)\b/.test(t)) return null;
+    const m = t.match(/\b(?:wins?|won|captures?|captured|claims?|claimed)\b((?:\s+[a-z'.]+){0,6}?)\s+(?:titles?|championships?)\b/);
+    if (!m) return null;
+    const kind = (m[1].match(/\b(?:world|women's|tag|trios|intercontinental|united states|us|north american|speed|tnt|tbs|international|continental|national|x division|knockouts|television|heritage)\b/g) || []).sort().join(" ");
+    if (!kind) return null;
+    return { belt: kind, promotions: t.match(/\b(?:wwe|nxt|aew|tna|roh|njpw|cmll|aaa|mlw|nwa|gcw)\b/g) || [], day: (t.match(/\b\d{1,2}~\d{1,2}\b/) || [""])[0] };
+  };
+  const x = belt(a), y = belt(b);
+  if (!x || !y || x.belt !== y.belt) return false;
+  if (x.day && y.day && x.day !== y.day) return false;
+  return !x.promotions.length || !y.promotions.length || x.promotions.some(p => y.promotions.includes(p));
+}
 /** Different kinds of article, or clearly different people («CM Punk qualifies…» vs
  *  «Lash Legend qualifies…»), or men's vs women's: never the same story. */
 export function clearlyDifferentStories(a: string, b: string): boolean {
@@ -4564,7 +4582,7 @@ export function clearlyDifferentStories(a: string, b: string): boolean {
   const announced = (x: string) => /\b(?:made official|official for|set for|added to|announced for|confirmed for|booked for|to face|to defend)\b/.test(x.toLowerCase().replace(/[-_]/g, " "));
   if (full(a) && !full(b) && announced(b)) return true;
   const pa = peopleIn(a), pb = peopleIn(b);
-  if (pa.size && pb.size && ![...pa].some(n => pb.has(n)) && !sameTeam(pa, pb)) return true;
+  if (pa.size && pb.size && ![...pa].some(n => pb.has(n)) && !sameTeam(pa, pb) && !sameTitleWin(a, b)) return true;
   const norm = (x: string) => x.replace(/[-_]/g, " ").replace(/[’‘]/g, "'");
   const women = (x: string) => /\bwomen'?s\b/i.test(norm(x)), men = (x: string) => /\bmen'?s\b/i.test(norm(x));
   if ((women(a) && men(b)) || (men(a) && women(b))) return true;
