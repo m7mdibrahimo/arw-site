@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802279516,
     802279522,
     802279539,
     802279557,
@@ -999,22 +998,10 @@
     802289156,
     802289173,
     802289185,
-    802289192
+    802289192,
+    802289069
   ],
-  "lastChecked": "2026-12-29T20:27:37.791Z",
+  "lastChecked": "2026-12-29T20:47:42.803Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Shawn Spears Fuels Retirement Speculation With Cryptic Social Media Post",
-      "link": "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post/",
-      "guid": "https://www.ringsidenews.com/?p=2289069",
-      "pubDate": "Tue, 29 Dec 2026 16:46:29 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/shawn-spears-fuels-retirement-speculation-with-cryptic-social-media-post-50.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "Shawn Spears",
-        "WWE Featured"
-      ]
-    }
-  ]
+  "waiting": []
 }
