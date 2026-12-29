@@ -1,43 +1,48 @@
 {
+ "https://www.fightful.com/wrestling/lance-storm-knew-mustafa-ali-was-leaving-tna-before-el-paso-tapings-its-not-like-he-told-everybody-he-was-staying-then-surprised-us-all": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T23:25:07.173Z"
+ },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T23:21:26.915Z"
+  "at": "2026-12-29T23:24:46.490Z"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T23:21:26.615Z"
+  "at": "2026-12-29T23:24:46.264Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T23:21:26.433Z"
+  "at": "2026-12-29T23:24:46.128Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T23:21:26.252Z"
+  "at": "2026-12-29T23:24:45.992Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T23:21:25.597Z"
+  "at": "2026-12-29T23:24:45.491Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T23:21:25.258Z"
+  "at": "2026-12-29T23:24:45.230Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T23:21:24.936Z"
+  "at": "2026-12-29T23:24:44.983Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T23:21:24.792Z"
+  "at": "2026-12-29T23:24:44.873Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2398,13 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T15:12:57.742Z"
- },
- "https://www.ringsidenews.com/wwe-accidentally-aired-bloodline-946-rehearsal-segment-december-21-raw": {
-  "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
-  "retry": true,
-  "at": "2026-12-22T14:52:48.682Z",
-  "tries": 2,
-  "lastTry": "2026-12-22T14:52:48.682Z",
-  "checks": "8efd382b10"
  }
 }
