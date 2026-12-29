@@ -1,5 +1,15 @@
 [
   {
+    "id": 345989,
+    "link": "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew/",
+    "date": "2026-12-29T09:41:37",
+    "date_gmt": "2026-12-29T14:41:37",
+    "title": {
+      "rendered": "Ric Flair Says He No Longer Works For AEW"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2023/11/27213240/ric_flair_aew_1.jpg"
+  },
+  {
     "id": 345980,
     "link": "https://www.fightful.com/wrestling/mjf-yota-tsuji-doesnt-have-a-fking-prayer-against-kenny-omega/",
     "date": "2026-12-29T09:01:02",
@@ -288,15 +298,5 @@
       "rendered": "Names Pitched To Face Callum Newman At NJPW Wrestle Kingdom 21"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14231519/Untitled-Design-15.jpg"
-  },
-  {
-    "id": 345893,
-    "link": "https://www.fightful.com/wrestling/bayley-says-she-lobbies-to-be-on-international-tours-doesnt-care-if-shes-on-tv-or-just-doing-live-shows/",
-    "date": "2026-12-28T14:07:44",
-    "date_gmt": "2026-12-28T19:07:44",
-    "title": {
-      "rendered": "Bayley Says She Lobbies To Be On International Tours, Doesn&#8217;t Care If She&#8217;s On TV Or Just Doing Live Shows"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/14203415/011_RAW_12142026GD_88338.jpg"
   }
 ]
