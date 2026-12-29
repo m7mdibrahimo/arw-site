@@ -32,6 +32,19 @@
   "retry": false,
   "at": "2026-12-29T00:51:29.251Z"
  },
+ "https://www.ringsidenews.com/ricky-morton-hospitalized-experiencing-shortness-breath-dizziness": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-29T00:49:59.636Z",
+  "tries": 4,
+  "lastTry": "2026-12-29T00:49:59.636Z",
+  "checks": "999eeed8fb"
+ },
+ "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-28-2026": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-29T00:49:48.906Z"
+ },
  "https://www.ringsidenews.com/carmelo-hayes-cruz-montana-win-wwe-world-tag-team-titles-during-december-28-raw": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Bloodline",
   "retry": true,
@@ -39,19 +52,6 @@
   "tries": 1,
   "lastTry": "2026-12-29T00:39:31.230Z",
   "checks": "999eeed8fb"
- },
- "https://www.ringsidenews.com/ricky-morton-hospitalized-experiencing-shortness-breath-dizziness": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-29T00:39:12.196Z",
-  "tries": 3,
-  "lastTry": "2026-12-29T00:39:12.196Z",
-  "checks": "999eeed8fb"
- },
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-28-2026": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-29T00:37:59.817Z"
  },
  "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",

@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/aew-collision-results-highlights-key-moments-december-5-2026/": {
-    "matchedFile": "20261206034000-نتائج-عرض-aew-collision-5-ديسمبر-2026-فوز-نيك-واين-في-الحدث-الرئيسي.md",
-    "reason": "تقرير نتائج لنفس العرض منشور بالفعل",
-    "at": "2026-12-06T08:47:05.933Z"
-  },
   "https://www.wrestlinginc.com/2337298/tommaso-ciampa-injured-out-aew-continental-classic/": {
     "matchedFile": "20261206042303-توماسو-تشامبا-يغيب-عن-بطولة-aew-continental-classic-بسبب-الإصابة.md",
     "reason": "الخبر الجديد يتناول نفس الحدث تماماً (غياب توماسو تشامبا عن بطولة AEW Continental Classic بسبب إصابة بكسر في الأنف أمام جون موكسلي) وهو نفس الخبر المنشور مسبقاً.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261229002819-بينتا-وجيفون-إيفانز-يواجهون-فريق-ذا-946-في-افتتاح-عرض-wwe-raw-الليلة.md",
     "reason": "الخبر الجديد عبارة عن تسريب لبطاقة نزالات عرض WWE RAW بتاريخ 28 ديسمبر 2026 من نفس المصدر (Viper Reports)، ويتطابق بشكل أساسي مع تفاصيل النزالات والفقرات المذكورة بالفعل في الخبر المنشور.",
     "at": "2026-12-28T23:54:38.044Z"
+  },
+  "https://www.ringsidenews.com/carmelo-hayes-cruz-montana-win-wwe-world-tag-team-titles-during-december-28-raw/": {
+    "matchedFile": "20261229034542-فريق-ذا-946-يفوز-ببطولة-العالم-للفرق-في-عرض-wwe-raw.md",
+    "reason": "الخبر الجديد يعرض نفس نتيجة النزال وتتويج فريق ذا 946 ببطولة العالم للفرق في عرض WWE RAW وهو مطبق تماماً للخبر المنشور من مصدر آخر.",
+    "at": "2026-12-29T00:53:22.781Z"
   }
 }
