@@ -1,38 +1,46 @@
 {
+ "https://www.fightful.com/wrestling/spoiler-title-change-on-1-1-wwe-smackdown": {
+  "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي",
+  "retry": true,
+  "at": "2026-12-29T03:49:46.874Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T03:49:46.874Z",
+  "checks": "00cf9b79d0"
+ },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T03:46:58.207Z"
+  "at": "2026-12-29T03:49:21.079Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T03:46:58.057Z"
+  "at": "2026-12-29T03:49:20.976Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T03:46:57.680Z"
+  "at": "2026-12-29T03:49:20.723Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T03:46:57.048Z"
+  "at": "2026-12-29T03:49:20.293Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T03:46:56.644Z"
+  "at": "2026-12-29T03:49:20.014Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T03:46:56.492Z"
+  "at": "2026-12-29T03:49:19.911Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T03:46:56.072Z"
+  "at": "2026-12-29T03:49:19.624Z"
  },
  "https://www.fightful.com/wrestling/dragon-lee-vs-carmelo-hayes-added-to-1-4-wwe-raw": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
@@ -2410,13 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T19:12:19.768Z"
- },
- "https://www.fightful.com/wrestling/aleah-james-rachel-ley-featured-in-benefit-cosmetics-canada-commercial": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T18:52:24.322Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T18:34:57.027Z",
-  "checks": "4279e32787"
  }
 }
