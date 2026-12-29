@@ -1,28 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/ricky-morton-provides-update-following-hospitalization": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T00:53:02.905Z",
+  "tries": 2,
+  "lastTry": "2026-12-29T00:28:16.182Z",
+  "checks": "2179079dc7"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-29T00:46:42.805Z"
+  "at": "2026-12-29T00:51:30.272Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:46:42.376Z"
+  "at": "2026-12-29T00:51:29.876Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:46:42.085Z"
+  "at": "2026-12-29T00:51:29.619Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:46:41.979Z"
+  "at": "2026-12-29T00:51:29.518Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:46:41.682Z"
+  "at": "2026-12-29T00:51:29.251Z"
  },
  "https://www.ringsidenews.com/carmelo-hayes-cruz-montana-win-wwe-world-tag-team-titles-during-december-28-raw": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين، اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Bloodline",
@@ -54,14 +62,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-29T00:30:24.318Z"
- },
- "https://www.fightful.com/wrestling/ricky-morton-provides-update-following-hospitalization": {
-  "reason": "المراجعة رفضته: العنوان موضوع عام من غير خبر («مستقبل…»، «آخر المستجدات حول…»، «السبب وراء…») — اكتب اللي حصل أو السبب نفسه أو هيحصل («اتحاد TNA يخطط لتسجيل عروض Xplosion في صالة OVW»)، كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
-  "retry": true,
-  "at": "2026-12-29T00:28:16.182Z",
-  "tries": 2,
-  "lastTry": "2026-12-29T00:28:16.182Z",
-  "checks": "2179079dc7"
  },
  "https://www.fightful.com/wrestling/kevin-owens-reprises-role-as-officer-kenny-primeau-in-bonne-nuit-chuck": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
