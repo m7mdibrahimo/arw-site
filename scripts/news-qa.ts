@@ -3280,6 +3280,18 @@ export function repeatedFactSentence(body: string): string | null {
   return null;
 }
 
+/** The body gives the day in digits («4 يناير») or in words («الرابع من يناير»): a right headline was refused because
+ *  its story wrote the same day in words (INCIDENTS #1943). */
+export function bodyGivesDay(body: string, day: number, arMonth: string): boolean {
+  if (new RegExp(`(?<!\\d)${day}\\s+(?:من\\s+)?(?:شهر\\s+)?${arMonth}`).test(body)) return true;
+  const words = new RegExp(`((?:[ء-ي]+\\s+)?[ء-ي]+)\\s+(?:من\\s+)?(?:شهر\\s+)?${arMonth}(?![ء-ي])`, "g");
+  for (const m of body.matchAll(words)) {
+    const said = m[1].replace(/\s+/g, " ");
+    // «الرابع والعشرين» is 24, never 20; «يوم الرابع» is 4
+    if ((arabicDay(said) ?? arabicDay(said.split(" ").pop()!)) === day) return true;
+  }
+  return false;
+}
 /** Does the source's address or headline give this day («…-december-18-2026-…», «12/18/2026»)? (INCIDENTS #1797) */
 export function sourceGivesDay(source: string, day: number, arMonth: string): boolean {
   const m = AR_MONTHS.indexOf(arMonth);
@@ -3838,7 +3850,7 @@ export function checkArticle(title: string, body: string, tags: string[] = [], o
   // «تقرير نسب المشاهدة والتقييمات لعرض WWE NXT 2026» — says nothing about which night (INCIDENTS #299)
   // A date in the headline that the story never gives: «…WWE Royal Rumble (26 أكتوبر)» on a story about an old show — Gemini used the publish day (INCIDENTS #850)
   for (const dm of t.matchAll(/(?<!\d)(\d{1,2})\s+(يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)/g)) {
-    if (!new RegExp(`(?<!\\d)${dm[1]}\\s+(?:من\\s+)?(?:شهر\\s+)?${dm[2]}`).test(body || "") && !sourceGivesDay(opts.source || "", +dm[1], dm[2])) issues.push({ code: "title_date_not_in_body", severity: "error", field: "title", message: "تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر", excerpt: dm[0] });
+    if (!bodyGivesDay(body || "", +dm[1], dm[2]) && !sourceGivesDay(opts.source || "", +dm[1], dm[2])) issues.push({ code: "title_date_not_in_body", severity: "error", field: "title", message: "تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر", excerpt: dm[0] });
   }
   if (/^تقرير (?:أرقام|نسب)/.test(t) && !/\d{1,2} (?:يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)|الليلة|الماضي|الأخير/.test(t)) issues.push({ code: "ratings_title_no_date", severity: "error", field: "title", message: "عنوان تقرير المشاهدة من غير تاريخ العرض — اكتب اليوم والشهر (مثل: بتاريخ 29 سبتمبر)", excerpt: t });
 
