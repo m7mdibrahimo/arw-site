@@ -98,6 +98,9 @@ export function agreed(raw: string | null, edits: Finding[]): Finding[] {
   } catch { return []; }
 }
 
+/** One line per correction that was not made, so a wrong refusal can be seen in the run's log (INCIDENTS #1949). */
+export const notMade = (list: Finding[], why: string): string => list.map(e => `\n    ${why}: «${e.find}» → «${e.replace}» (${e.reason || e.kind || ""})`).join("");
+
 const enWords = (t: string) => t.trim().split(/\s+/).filter(Boolean);
 /** What is worth remembering: a phrase that is really in the source, with everyday words in it (never just a name). */
 export function lessonOf(e: Finding, sourceText: string): { en: string; wrong: string; right: string } | null {
@@ -134,18 +137,18 @@ export async function secondLook(tools: Tools, opts: { files?: string[]; limit?:
     total.read++;
     const candidates = found.filter(e => e.field !== "tags" && e.find.trim() && (e.field === "title" ? p.title : p.body).includes(e.find.trim())).slice(0, 10);
     const sure = candidates.length ? agreed(await tools.ask(judgePrompt(candidates, src)), candidates) : [];
-    if (!sure.length) { console.log(`[SecondLook] ${file}: ${candidates.length ? `${candidates.length} doubt(s), none confirmed` : "clean"}.`); done(); continue; }
+    if (!sure.length) { console.log(`[SecondLook] ${file}: ${candidates.length ? `${candidates.length} doubt(s), none confirmed` : "clean"}.${notMade(candidates, "not confirmed")}`); done(); continue; }
     const before = { title: p.title, body: p.body, tags: p.tags };
     const errors = (d: typeof before) => checkArticle(d.title, d.body, d.tags, { source: p.source }).filter(i => i.severity === "error").length;
-    let draft = before; const applied: Finding[] = [];
+    let draft = before; const applied: Finding[] = [], held: Finding[] = [];
     // one at a time: a correction the checks don't like is left out without losing the others
     for (const e of sure) {
       const next = applyProofEdits(draft, [e], text, e.kind !== "name" && e.kind !== "spelling");
-      if (!next.applied.length || errors(deterministic(next.article)) > errors(deterministic(draft))) continue;
+      if (!next.applied.length || errors(deterministic(next.article)) > errors(deterministic(draft))) { held.push(e); continue; }
       draft = next.article; applied.push({ ...e, ...next.applied[0] });
     }
     const lessons = sure.map(e => lessonOf(e, text)).filter((l): l is NonNullable<typeof l> => !!l);
-    console.log(`[SecondLook] ${file}: ${applied.length}/${candidates.length} corrected, ${lessons.length} lesson(s)${applied.length ? `\n    ${applied.map(e => `«${e.find}» → «${e.replace}» (${e.reason || e.kind})`).join("\n    ")}` : ""}`);
+    console.log(`[SecondLook] ${file}: ${applied.length}/${candidates.length} corrected, ${lessons.length} lesson(s)${applied.length ? `\n    ${applied.map(e => `«${e.find}» → «${e.replace}» (${e.reason || e.kind})`).join("\n    ")}` : ""}${notMade(held, "confirmed but held by the checks")}${notMade(candidates.filter(e => !sure.includes(e)), "not confirmed")}`);
     if (!opts.dryRun) {
       if (applied.length) {
         const next = render(p, deterministic(draft));

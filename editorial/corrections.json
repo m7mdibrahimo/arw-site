@@ -14741,6 +14741,7 @@
  },
  {"wrong":"(?<![ء-ي])(?<p>[وف]?)متساءل(?<s>ة|ا|ين|ون|ات)?(?![ء-ي])","right":"$<p>متسائل$<s>","regex":true,"note":"اسم الفاعل بهمزة على نبرة (INCIDENTS #1944)"},
  {"wrong":"ليعنا الله","right":"كان الله في عوننا","note":"God help us all (INCIDENTS #1944)"},
- {"wrong":"توابع الكراهية","right":"تعليقات الكراهية","note":"hateful comments (INCIDENTS #1944)"}
+ {"wrong":"توابع الكراهية","right":"تعليقات الكراهية","note":"hateful comments (INCIDENTS #1944)"},
+ {"wrong":"كازويوكي أوكادا","right":"كازوتشيكا أوكادا","note":"Kazuchika Okada، وكازويوكي هو فوجيتا (INCIDENTS #1949)"}
  ]
 }
