@@ -14751,6 +14751,12 @@
  {"wrong":"(?<![ء-ي])عرض حقيقي أقيم(?= )","right":"عرض مباشر غير متلفز أقيم","regex":true,"note":"live event ≠ real event (INCIDENTS #1951)"},
  {"wrong":"وأشار التلفزيون والتقارير الصحفية إلى","right":"وأشارت تقارير صحفية إلى","note":"مفيش تلفزيون في المصدر (INCIDENTS #1951)"},
  {"wrong":"إثبات نقطة مفادها أن","right":"إثبات أن","note":"prove a point that (INCIDENTS #1951)"},
- {"wrong":"إلى ل(?<b>(?:ت(?!وانيا)|إ)[ء-ي]{3,})","right":"إلى $<b>","regex":true,"note":"«يهدف إلى لتطوير» بقايا تعديل المراجع الآلي (INCIDENTS #1951)"}
- ]
+ {"wrong":"إلى ل(?<b>(?:ت(?!وانيا)|إ)[ء-ي]{3,})","right":"إلى $<b>","regex":true,"note":"«يهدف إلى لتطوير» بقايا تعديل المراجع الآلي (INCIDENTS #1951)"},
+ {"wrong":"غودز أيه","right":"God's Eye","note":"اسم الفريق بالإنجليزي زي المصدر (INCIDENTS #1953)"},
+ {"wrong":"إتش.أي.تي.إي","right":"H.A.T.E.","note":"اسم الفريق بالإنجليزي زي المصدر (INCIDENTS #1953)"},
+ {"wrong":"مي فيدا لوكا","right":"Mi Vida Loca","note":"اسم الفريق بالإنجليزي زي المصدر (INCIDENTS #1953)"},
+ {"wrong":"شينيا أواكي","right":"شينيا أوكي","note":"Shinya Aoki (INCIDENTS #1953)"},
+ {"wrong":"خارج القاعات التلفزيونية","right":"غير المتلفزة","note":"live events / house shows (INCIDENTS #1953)"},
+ {"wrong":"مطالبات كواليسية","right":"مطالبات خلف الكواليس","note":"backstage (INCIDENTS #1953)"}
+]
 }

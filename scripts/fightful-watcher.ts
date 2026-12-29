@@ -3082,6 +3082,16 @@ export function womenWinnerLabel(body: string, women: string[] = womenNames()): 
   });
 }
 
+/**
+ * Every wrestler of a women's promotion is a woman: Stardom Dream Queendom said «🏆 الفائزون: بي بريستلي وفوكيجين ديث»
+ * because neither name was in the women's list (INCIDENTS #1953). A joint show with a men's promotion is left alone.
+ */
+export function womenPromotionLabels(title: string, body: string): string {
+  const t = String(title || "");
+  if (!/\b(?:Stardom|Marigold|TJPW|Tokyo Joshi|Sendai Girls|Ice Ribbon|SHIMMER|Girl Fight)\b/i.test(t) || /\b(?:NJPW|New Japan|AEW|WWE|TNA|ROH|CMLL|AAA|NOAH|DDT)\b/i.test(t)) return body;
+  return String(body || "").replace(/^(🏆 \*\*)(الفائزون|الفائز)(?=:\*\* )/gm, (_m, a, label) => `${a}${label === "الفائز" ? "الفائزة" : "الفائزات"}`);
+}
+
 export function droppedMatchResults(sourceText: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP): string[] {
   const src = sourceWinnerLines(sourceText);
   if (!src.length) return [];
@@ -5645,6 +5655,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // «way sooner than everyone thinks» told as a grand return (INCIDENTS #1896)
   draft = { ...draft, title: soonerThanThought(draft.title, `${rawTitle}\n${plainText}`), body: soonerThanThought(draft.body, `${rawTitle}\n${plainText}`) };
   if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: womenWinnerLabel(restoreWinnerLines(sourceLines, draft.body)) };
+  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: womenPromotionLabels(decodeHtmlEntities(rawTitle), draft.body) };
   draft = { ...draft, body: womanChampionMark(draft.body, womenNames()) }; // «ماغي لي (البطل)» (INCIDENTS #1933)
   // a promotion the source never gave the wrestler, a move taken told as performed, "w/" told as help, an invented «مرتين» (INCIDENTS #1925)
   {
