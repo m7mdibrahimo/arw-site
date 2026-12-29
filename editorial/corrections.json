@@ -14757,6 +14757,9 @@
  {"wrong":"مي فيدا لوكا","right":"Mi Vida Loca","note":"اسم الفريق بالإنجليزي زي المصدر (INCIDENTS #1953)"},
  {"wrong":"شينيا أواكي","right":"شينيا أوكي","note":"Shinya Aoki (INCIDENTS #1953)"},
  {"wrong":"خارج القاعات التلفزيونية","right":"غير المتلفزة","note":"live events / house shows (INCIDENTS #1953)"},
- {"wrong":"مطالبات كواليسية","right":"مطالبات خلف الكواليس","note":"backstage (INCIDENTS #1953)"}
+ {"wrong":"مطالبات كواليسية","right":"مطالبات خلف الكواليس","note":"backstage (INCIDENTS #1953)"},
+ {"wrong":"(?<a>أن|لن|لا|لم) (?<p>[أيتن])فقر(?= (?:ذلك|تلك|هذا|هذه|ال|شغف|حماس|ثقت|لقب))","right":"$<a> $<p>فقد","regex":true,"note":"lose = يفقد، و«أفقر» يعني جعله فقيرا (خبر داربي ألين، INCIDENTS #1954)"},
+ {"wrong":"المخاطر(?<m>(?: ال[ء-ي]+)?) التي (?<p>[يت])قدمها","right":"المخاطر$<m> التي $<p>خوضها","regex":true,"note":"risks he takes = يخوضها (INCIDENTS #1954)"},
+ {"wrong":"تقديم (?<d>(?:تلك |هذه )?)المخاطر","right":"خوض $<d>المخاطر","regex":true,"note":"taking risks (INCIDENTS #1954)"}
 ]
 }
