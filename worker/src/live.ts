@@ -103,7 +103,8 @@ export function titleDate(title: string): string | null {
     // the year the title writes in full beats a mistyped short one: «WWE Raw John Cena Classic 2026 Live Adfree 12/14/16»
     const full = (t.match(/\b(20\d\d)\b/) || [])[1];
     if (full && Number(full) !== y) y = Number(full);
-    return iso(y, Number(m[1]), Number(m[2]));
+    // the day before the month: «WWE NxT Live 29/12/26» was month 29, so that night's NXT never came to the section (INCIDENTS #1948)
+    return Number(m[1]) > 12 ? iso(y, Number(m[2]), Number(m[1])) : iso(y, Number(m[1]), Number(m[2]));
   }
   m = t.match(/\b(20\d\d)[ .-](\d{2})[ .-](\d{2})\b/);
   if (m) return iso(Number(m[1]), Number(m[2]), Number(m[3]));
@@ -114,12 +115,23 @@ function iso(y: number, mo: number, d: number): string | null {
   return `${y}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
 }
 
+/** «WWE NxT Live 05/01/27» on 4 January is 5 January, not 1 May: a short date months away from today is read the other way
+ *  round when that is a day within two weeks, and the program's own weekday (INCIDENTS #1948). Any other date stays as written */
+function dayFirst(title: string, date: string, dow: number | undefined, now: number): string {
+  const m = title.match(/\b(\d{1,2})\/(\d{1,2})\/(\d{2,4})\b/);
+  const [y, mo, d] = date.split("-").map(Number);
+  if (!m || Number(m[1]) !== mo || Number(m[2]) !== d || Math.abs(Date.parse(date) - now) < 25 * 86_400_000) return date;
+  const other = iso(y, d, mo);
+  if (!other || Math.abs(Date.parse(other) - now) > 14 * 86_400_000) return date;
+  return dow == null || new Date(Date.parse(other)).getUTCDay() === dow ? other : date;
+}
+
 export interface ShowId { key: string; date: string; program: Program; name: string; extra?: string[] }
 /** Which show a post is about, or null when it isn't a wrestling show (UFC, highlights, a results story…) */
-export function identify(title: string): ShowId | null {
+export function identify(title: string, now = Date.now()): ShowId | null {
   const t = decodeEntities(title);
   if (NOT_WRESTLING.test(t) || NOT_LIVE_POST.test(t)) return null;
-  const date = titleDate(t);
+  let date = titleDate(t);
   if (!date) return null;
   let program: Program | null = null, weekly: RegExp | null = null;
   for (const [re, key, fed, ar] of PLE) if (re.test(t)) { program = { key, fed, ar, dur: 240, ple: true }; break; }
@@ -138,6 +150,7 @@ export function identify(title: string): ShowId | null {
     const f = fed.toUpperCase() === "IMPACT" ? "TNA" : fed.toUpperCase();
     program = { key: words.join("-"), fed: f, ar: FED_AR[f] || "", dur: 180 };
   }
+  date = dayFirst(t, date, program.dow, now);
   // the show's own name: what comes before its date («AEW Dynamite Live 11/25/26 November 25th 2026» → «AEW Dynamite»);
   // a title that starts with its date («November 27th 2026 – NJPW World Tag League 2026») is named by what follows it
   // (owner 2026-11-27: «وشيل November 27th 2026 كمان»)
