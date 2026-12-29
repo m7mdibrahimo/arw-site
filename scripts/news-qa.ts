@@ -1735,6 +1735,42 @@ export function yearsToComeNotSoon(text: string, source: string): string {
   return String(text || "").replace(/في المستقبل القريب(?![ء-ي])/g, "في السنوات المقبلة");
 }
 
+/** «WWE NXT Preview, Start Time, How To Watch, Location (12/29)» went live as «مواعيد وقنوات وكتيب العرض لتقديم عرض WWE NXT الليلة»
+ *  (INCIDENTS #1950): the headline of a viewing guide is always the same sentence, so it is built here, never by the model. A guide
+ *  whose date isn't today's (US) keeps the date. Anything that isn't exactly such a guide is left alone. */
+export function viewingGuideTitle(title: string, sourceTitle: string, now = Date.now()): string {
+  const src = String(sourceTitle || "").trim();
+  const m = src.match(/^((?:WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|MLW|GCW|NWA)\b[A-Za-z0-9 :'’&.!-]*?)\s+Preview\b.*\bStart Time\b.*\bHow To Watch\b/i);
+  if (!m) return title;
+  const show = m[1].replace(/\s+20\d{2}$/, "").trim();
+  const months = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
+  const en = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+  const num = src.match(/\((\d{1,2})\/(\d{1,2})(?:\/\d{2,4})?\)/);
+  const word = src.match(new RegExp(`\\b(${en.join("|")})\\s+(\\d{1,2})\\b`, "i"));
+  const month = num ? Number(num[1]) : word ? en.indexOf(word[1].toLowerCase()) + 1 : 0;
+  const day = num ? Number(num[2]) : word ? Number(word[2]) : 0;
+  if (month < 1 || month > 12 || day < 1 || day > 31) return title;
+  const today = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "numeric", day: "numeric" }).format(new Date(now));
+  return `دليل مشاهدة عرض ${show} ${today === `${month}/${day}` ? "الليلة" : `يوم ${day} ${months[month - 1]}`}: الموعد والقنوات الناقلة`;
+}
+
+/** The weekly WWE NXT written «WWE NXT Live», the name of its untelevised tour (INCIDENTS #1950). Only when the source has no live event. */
+export function weeklyNxtNotTour(text: string, source: string): string {
+  if (/\bNXT\s+Live\b|\blive\s+(?:event|tour)s?\b|\bhouse\s+shows?\b|\bLive\s+Tour\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/\bNXT Live\b/g, "NXT");
+}
+
+/** «Speaking on Fightful's post-RAW show, Sean Ross Sapp revealed» written «كشفت تقارير صحفية أن»: the one who said it is named
+ *  (INCIDENTS #1950). Only when he is the source's one reporter and the story doesn't name him or Fightful. */
+export function sappNamed(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\bSean Ross Sapp\s+(?:has\s+)?(?:revealed|reported|reports|noted|said|confirmed|stated)\b/i.test(src) || /ساب(?![ء-ي])|Sapp|Fightful/.test(text)) return text;
+  if (/WrestleVotes|PW\s?Insider|Body\s?Slam|Self\s+Made\s+Pro|Wrestling\s+Observer|Meltzer|Alvarez|\bother\s+(?:reports|outlets)\b/i.test(src)) return text;
+  const verbs: Record<string, string> = { "كشفت": "كشف", "أفادت": "أفاد", "أكدت": "أكد", "ذكرت": "ذكر", "أوضحت": "أوضح", "أشارت": "أشار" };
+  return String(text || "").replace(/(?<![ء-ي])([وف]?)(كشفت|أفادت|أكدت|ذكرت|أوضحت|أشارت)\s+تقارير\s+صحفية(?:\s+(?:مطلعة|حديثة))?\s+(ب?أن|عن|إلى)(?=[ء-ي\s])/,
+    (_m, w, v, next) => `${w}${verbs[v]} شون روس ساب من موقع Fightful ${next}`);
+}
+
 /** «Title Change On 1/1 WWE SmackDown» copied as the topic «تغيير في لقب بطولة …»: the headline says the title has a new champion,
  *  still without the name, which a taped show keeps for the text (INCIDENTS #1941). */
 export function titleChangeSaid(title: string): string {
@@ -2089,6 +2125,9 @@ export function titleVagueTopic(title: string): string | null {
   // «ديف ميلتزر يكشف السبب الحقيقي وراء استغناء WWE عن تايرا مي ستيل» copied «Real Reason WWE Released …» past the rule
   // above with a name in front, and kept the reason for the text (INCIDENTS #1932). A colon says it and stays.
   if (/^[^:]*(?<![ء-ي])[يت]?(?:كشفت?|وضحت?)\s+(?:عن\s+)?السبب\s+(?:الحقيقي|الفعلي)(?![ء-ي])[^:]*$/.test(t)) return t;
+  // «بايج تكشف عما أرعبها أكثر من …» / «ما يقال في الكواليس حول إصابة …» copied «Reveals What …» / «What's Being Said …» and
+  // kept the answer for the text (INCIDENTS #1950). A colon says it and stays.
+  if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s+(?:عما|عن\s+ما)(?![ء-ي])[^:]*$/.test(t) || /^ما\s+(?:يقال|قيل|يدور|يتردد)(?![ء-ي])[^:]*$/.test(t)) return t;
   // «خطط WWE الأصلية لفترة احتفاظ آيو سكاي ببطولة …» copied «WWE's Original Plans for …» and kept the plan itself for the
   // text (INCIDENTS #1803). A verb («… انهارت في اللحظة الأخيرة») or a colon gives the news and stays.
   const namedPlans = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?((?:ال)?خطط\s[^:]*)$/);

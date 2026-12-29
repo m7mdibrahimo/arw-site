@@ -111,6 +111,9 @@ export function lessonOf(e: Finding, sourceText: string): { en: string; wrong: s
   const flat = (t: string) => t.toLowerCase().replace(/[‘’ʼ]/g, "'").replace(/\s+/g, " ");
   if (!flat(sourceText).includes(flat(en))) return null;
   if (editDeniesADeath(wrong, right, sourceText, en)) return null;
+  // the right wording may not say more than the phrase itself: it is shown to every later story that has the phrase (INCIDENTS #1950)
+  if ((right.match(/[A-Za-z][A-Za-z0-9]+/g) || []).some(w => !flat(en).includes(w.toLowerCase()))) return null;
+  if (/للسيدات|النسائي/.test(right) && !/wom[ae]n|female|ladies|girl/i.test(en)) return null;
   // a lesson that breaks the site's own rules would teach the mistake the checks refuse
   if (!wordingIsClean(right)) return null;
   return { en, wrong, right };
@@ -135,7 +138,7 @@ export async function secondLook(tools: Tools, opts: { files?: string[]; limit?:
     const found = parseProofEdits(answer) as Finding[] | null;
     if (!found) { console.log(`[SecondLook] ${file}: no readable answer — next run.`); break; }
     total.read++;
-    const candidates = found.filter(e => e.field !== "tags" && e.find.trim() && (e.field === "title" ? p.title : p.body).includes(e.find.trim())).slice(0, 10);
+    const candidates = found.filter(e => e.field !== "tags" && e.find.trim() && e.find.trim() !== e.replace.trim() && !/^https?:\S+$/.test(e.find.trim()) && (e.field === "title" ? p.title : p.body).includes(e.find.trim())).slice(0, 10);
     const sure = candidates.length ? agreed(await tools.ask(judgePrompt(candidates, src)), candidates) : [];
     if (!sure.length) { console.log(`[SecondLook] ${file}: ${candidates.length ? `${candidates.length} doubt(s), none confirmed` : "clean"}.${notMade(candidates, "not confirmed")}`); done(); continue; }
     const before = { title: p.title, body: p.body, tags: p.tags };
@@ -147,7 +150,8 @@ export async function secondLook(tools: Tools, opts: { files?: string[]; limit?:
       if (!next.applied.length || errors(deterministic(next.article)) > errors(deterministic(draft))) { held.push(e); continue; }
       draft = next.article; applied.push({ ...e, ...next.applied[0] });
     }
-    const lessons = sure.map(e => lessonOf(e, text)).filter((l): l is NonNullable<typeof l> => !!l);
+    // only from a correction that was really made: one the checks held back taught «tag team championships» = a women's title (INCIDENTS #1950)
+    const lessons = applied.map(e => lessonOf(e, text)).filter((l): l is NonNullable<typeof l> => !!l);
     console.log(`[SecondLook] ${file}: ${applied.length}/${candidates.length} corrected, ${lessons.length} lesson(s)${applied.length ? `\n    ${applied.map(e => `«${e.find}» → «${e.replace}» (${e.reason || e.kind})`).join("\n    ")}` : ""}${notMade(held, "confirmed but held by the checks")}${notMade(candidates.filter(e => !sure.includes(e)), "not confirmed")}`);
     if (!opts.dryRun) {
       if (applied.length) {
