@@ -1,5 +1,15 @@
 [
   {
+    "id": 346031,
+    "link": "https://www.fightful.com/wrestling/tna-victory-road-announced-as-live-special-on-amc/",
+    "date": "2026-12-29T14:28:12",
+    "date_gmt": "2026-12-29T19:28:12",
+    "title": {
+      "rendered": "TNA Victory Road Announced As Live Special On AMC"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/29142715/fe72932b1b7cf43acd271da20a1e9a6d-1.jpg"
+  },
+  {
     "id": 346028,
     "link": "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley/",
     "date": "2026-12-29T14:09:21",
@@ -288,15 +298,5 @@
       "rendered": "Dragon Lee vs. Carmelo Hayes Added To 1/4 WWE Raw"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/28205102/Haq8MUjXUAAscDT.jpg"
-  },
-  {
-    "id": 345950,
-    "link": "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw/",
-    "date": "2026-12-28T20:33:04",
-    "date_gmt": "2026-12-29T01:33:04",
-    "title": {
-      "rendered": "Oba Femi vs. Big Cass, Intercontinental Title Bout, More Added To 1/11 WWE Raw"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/28203205/Haq3KoTbsAA9cG2.jpg"
   }
 ]
