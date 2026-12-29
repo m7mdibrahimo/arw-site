@@ -104,10 +104,14 @@ export const notMade = (list: Finding[], why: string): string => list.map(e => `
 const enWords = (t: string) => t.trim().split(/\s+/).filter(Boolean);
 /** What is worth remembering: a phrase that is really in the source, with everyday words in it (never just a name). */
 export function lessonOf(e: Finding, sourceText: string): { en: string; wrong: string; right: string } | null {
-  const en = String(e.en || "").trim().replace(/^["'“”]+|["'“”.,]+$/g, ""), wrong = String(e.wrong || "").trim(), right = String(e.right || "").trim();
+  const en = String(e.en || "").trim().replace(/^["'“”]+|["'“”.,]+$/g, ""), wrong = String(e.wrong || "").trim();
+  // «عرض غير متلفز (Live Event)»: the English in brackets is an explanation, not wording for a story (INCIDENTS #1951)
+  const right = String(e.right || "").replace(/\s*\([^()ء-ي]*[A-Za-z][^()ء-ي]*\)/g, "").trim();
   const n = enWords(en).length;
   if (e.kind !== "meaning" || n < 2 || n > 8 || !wrong || !right || wrong === right || wrong.length > 90 || right.length > 90) return null;
   if (!/[ء-ي]/.test(right) || !/[ء-ي]/.test(wrong) || enWords(en).filter(w => /^[a-z]/.test(w)).length < 2) return null;
+  // «WWE's lack of focus on Hendry»: a phrase with a person's name only fits the story it came from (INCIDENTS #1951)
+  if (enWords(en).slice(1).some(w => /^[A-Z][a-z]/.test(w))) return null;
   const flat = (t: string) => t.toLowerCase().replace(/[‘’ʼ]/g, "'").replace(/\s+/g, " ");
   if (!flat(sourceText).includes(flat(en))) return null;
   if (editDeniesADeath(wrong, right, sourceText, en)) return null;

@@ -41,7 +41,8 @@ export function saveLessons(found: { en: string; wrong: string; right: string }[
 }
 export function lessonsForSource(sourceText: string, max = 25): string {
   if (!sourceText) return "";
-  const src = enKey(sourceText);
+  // a "live event" lesson (an untelevised show) is not about a "premium live event" (INCIDENTS #1951)
+  const src = enKey(sourceText).replace(/premium live event/g, "premium-live-show");
   const hits = loadLessons().filter(l => enIn(l.en, src)).slice(0, max);
   return hits.length ? `\n## جمل في المصدر ده اتترجمت غلط قبل كده (لا تكرر الغلط)\n${hits.map(l => `- "${l.en}" ← ✅ ${l.right} (❌ ${l.wrong})`).join("\n")}\n` : "";
 }
