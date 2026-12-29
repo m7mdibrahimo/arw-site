@@ -1,5 +1,15 @@
 [
   {
+    "id": 4039489408,
+    "link": "https://www.wrestlinginc.com/2359248/wwe-royal-rumble-2027-randy-orton-absent-planned-return/",
+    "date": "Tue, 29 Dec 2026 18:58:58 +0000",
+    "date_gmt": "2026-12-29T18:58:58.000Z",
+    "title": {
+      "rendered": "Absent WWE Star Reportedly Planned For Royal Rumble Return"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/absent-wwe-star-reportedly-planned-for-royal-rumble-return/l-intro-1798570580.jpg"
+  },
+  {
     "id": 3046062951,
     "link": "https://www.wrestlinginc.com/2359110/wwe-smackdown-spoiler-report-january-1-2027/",
     "date": "Tue, 29 Dec 2026 17:49:30 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Update On AEW Revolution 2027 Ticket Sales"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/update-on-aew-revolution-2027-ticket-sales/l-intro-1798485000.jpg"
-  },
-  {
-    "id": 4436601170,
-    "link": "https://www.wrestlinginc.com/2358039/wwe-aew-tna-luke-gallows-karl-anderson-set-return-tag-team/",
-    "date": "Mon, 28 Dec 2026 19:18:46 +0000",
-    "date_gmt": "2026-12-28T19:18:46.000Z",
-    "title": {
-      "rendered": "Former WWE & AEW Tag Team Set For TNA Return"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-aew-tag-team-set-for-tna-return/l-intro-1798485366.jpg"
   }
 ]
