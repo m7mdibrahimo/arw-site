@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/willie-mack-reveals-frustrating-update-his-aew-contract-status": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-29T17:37:44.483Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T17:37:44.483Z",
+  "checks": "715647b2ec"
+ },
+ "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post": {
+  "reason": "المراجعة رفضته: فعل مثنى («تشيرمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-29T17:35:32.163Z",
+  "tries": 4,
+  "lastTry": "2026-12-29T17:35:32.163Z",
+  "checks": "715647b2ec"
+ },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -28,14 +44,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-29T17:35:29.422Z"
- },
- "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post": {
-  "reason": "المراجعة رفضته: فعل مثنى («تشيرمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-29T17:23:28.438Z",
-  "tries": 3,
-  "lastTry": "2026-12-29T17:23:28.438Z",
-  "checks": "b15a582812"
  },
  "https://www.fightful.com/wrestling/darby-allin-i-think-its-very-crucial-that-you-stop-and-smell-the-roses-life-is-not-a-checklist": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2410,13 +2418,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T02:17:38.915Z"
- },
- "https://www.wrestlinginc.com/2351114/wwe-tna-cedric-alexander-hurt-business-learned-partners": {
-  "reason": "المراجعة رفضته: حرف عربي ملزوق بكلمة إنجليزية (مثل: AEW Liveة، بWWE — اكتب «في WWE» أو «لـ WWE»)",
-  "retry": false,
-  "at": "2026-12-22T02:16:21.970Z",
-  "tries": 1,
-  "lastTry": "2026-12-22T02:16:21.970Z",
-  "checks": "02fd579429"
  }
 }
