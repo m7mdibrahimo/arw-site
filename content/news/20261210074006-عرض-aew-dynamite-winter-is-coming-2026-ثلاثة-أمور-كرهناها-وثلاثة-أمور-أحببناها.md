@@ -26,7 +26,7 @@ gallery:
   - /content/images/9ebhmvhxg0fcbqwy.webp
 layout: post-layout.njk
 ---
-ركز عرض AEW Dynamite Winter Is Coming بشكل كبير على منافسات بطولة Continental Classic مع اقتراب عرض Worlds End. ورغم الأداء القوي داخل الحلبة، شهد العرض مجموعة من النقاط الإيجابية والسلبية التي ركزت بشكل خاص على ام جيه اف.
+ركز عرض AEW Dynamite Winter Is Coming بشكل كبير على منافسات بطولة Continental Classic مع اقتراب عرض Worlds End. ورغم الأداء القوي داخل الحلبة، شهد العرض مجموعة من النقاط الإيجابية والسلبية التي ركزت بشكل خاص على ام جيه اف. وهذه الآراء لفريق عمل موقع Wrestling Inc.
 
 **ما لم يعجبنا**
 

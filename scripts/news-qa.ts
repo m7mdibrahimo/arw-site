@@ -1050,10 +1050,47 @@ export function heldAfterPublish(text: string, source: string, postDate: string)
   });
 }
 
+/** «شهد عرض WWE SmackDown الذي أقيم مساء الأول من يناير 2027» on 29 December, for a show taped after RAW (INCIDENTS #1942): a taped show
+ *  whose day on air is still to come was recorded, and airs that day. */
+export function tapedNotHeld(text: string, sourceTitle: string, postDate: string): string {
+  const posted = Date.parse(postDate);
+  if (!posted || !/\bspoilers?\b|\btap(?:ing|ings|ed)\b/i.test(sourceTitle || "")) return text;
+  const re = new RegExp(`(?<![ء-ي])(الذي أقيم|التي أقيمت)(?: مساء| ليلة)?(?: يوم)?(?: (?:${AR_WEEKDAYS.join("|")})،?)? (?:(\\d{1,2})|(الأول) من) (${AR_MONTHS.join("|")})(?: (20\\d\\d))?(?![ء-ي\\d])`, "g");
+  return String(text || "").replace(re, (all, held, d, _first, mo, y) => {
+    const m = AR_MONTHS.indexOf(mo);
+    const day = d ? +d : 1;
+    if (Date.UTC(y ? +y : nearestYear(m, day, new Date(posted)), m, day) - 9 * 3600_000 <= posted) return all;
+    return `${held === "الذي أقيم" ? "المسجل الذي يذاع" : "المسجلة التي تذاع"} يوم ${day} ${mo}${y ? ` ${y}` : ""}`;
+  });
+}
+
+/** «ماكنزي مورغان وليفيا … بعد فوزهم» above «🏆 **الفائزات:**» (NWA Powerrr, INCIDENTS #1942): the winners are women, so are their pronouns. */
+export function womenWinnersPronouns(body: string): string {
+  return String(body || "").replace(/(^\*\*[^\n]*\*\*[ \t]*\n+)((?:(?!\*\*|🏆)[^\n]*\n+)+)(?=🏆 \*\*الفائزات:)/gm, (_m, head: string, prose: string) =>
+    head + prose.replace(/(?<![ء-ي])([وفبل]?)(فوز|تغلب|تفوق|لقب|ألقاب)هم(?![ء-ي])/g, "$1$2هن"));
+}
+
+/** «سعيد برؤية ابنتي شارلوت فلير» in a quote that says "The Queen" (INCIDENTS #1942): a quote carries his words, not our knowledge. */
+export function queenNotDaughter(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\bThe Queen\b/.test(src) || /\bmy (?:\w+ )?daughter\b/i.test(src)) return text;
+  return String(text || "").replace(/«[^»]*»/g, (q) => q.replace(/(?<![ء-ي])ابنتي (?=شارلوت)/g, "الملكة "));
+}
+
 /** «رأى فريق العمل أن التوقيت لم يكن مناسبا» in a hated/loved review that never says whose crew it is (INCIDENTS #1847): the first
  *  mention gets the outlet's name when the source speaks of "the Wrestling Inc. crew". */
 export function reviewCrewNamed(body: string, source: string): string {
   const text = String(body || "");
+  const src = String(source || "");
+  // «إليكم أبرز ما تميز به العرض» with nothing about whose opinion it is, 11 reviews (INCIDENTS #1942): the opening says it
+  if (/\bthings we (?:hated|loved)\b/i.test(src) && /\bWrestling Inc\b|\bWINC\b/.test(src) && !/Wrestling ?Inc|فريق العمل/i.test(text)) {
+    const paras = text.split(/\n{2,}/);
+    const first = paras.findIndex((x) => /^\s*(?:[-*#]|\d+[.)]|[^\n]{1,40}(?:\n|$))/.test(x));
+    const at = (first < 0 ? paras.length : first) - 1;
+    if (at < 0 || !/[.!؟]\s*$/.test(paras[at])) return text;
+    paras[at] = `${paras[at].trimEnd()} وهذه الآراء لفريق عمل موقع Wrestling Inc.`;
+    return paras.join("\n\n");
+  }
   if (!/\bWrestling Inc\.? (?:crew|staff|team)\b/i.test(String(source || "")) || /Wrestling ?Inc/i.test(text)) return text;
   return text.replace(/(?<=(?<![ء-ي])(?:رأى|يرى|شعر|يشعر|اعتبر|يعتبر|وجد|أشاد|انتقد|قال|أكد|أوضح) )فريق العمل(?![ء-ي])/, "فريق عمل موقع Wrestling Inc.");
 }
@@ -3944,6 +3981,8 @@ const FEM_PLURALS = "مواجهات|بطولات|لحظات|مفاجآت|نقا�
  * results reports, whose title is show + date.
  */
 export function tonightInTitle(title: string, now = Date.now()): string {
+  // a review of the show is read in the days after it: its title keeps the show's date (INCIDENTS #1942)
+  if (/(?<![ء-ي])(?:كرهناها|أحببناها)(?![ء-ي])/.test(title)) return title;
   const months = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
   const us = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", month: "numeric", day: "numeric" }).formatToParts(new Date(now));
   const m = Number(us.find(p => p.type === "month")?.value) - 1, d = Number(us.find(p => p.type === "day")?.value);

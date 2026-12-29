@@ -27,7 +27,7 @@ gallery:
   - /content/images/7gfywy6zoctlr1l4.webp
 layout: post-layout.njk
 ---
-انتهت مرحلة المجموعات في بطولة Continental Classic لعام 2026 في عرض مزدوج طويل جمع بين AEW Dynamite وAEW Collision، قبل أيام من عرض AEW Worlds End.
+انتهت مرحلة المجموعات في بطولة Continental Classic لعام 2026 في عرض مزدوج طويل جمع بين AEW Dynamite وAEW Collision، قبل أيام من عرض AEW Worlds End. وهذه الآراء لفريق عمل موقع Wrestling Inc.
 
 ### ما لم يعجبنا
 
