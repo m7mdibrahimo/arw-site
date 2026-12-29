@@ -201,7 +201,7 @@ export function zoned(y: number, mo: number, d: number, h: number, mi: number, z
   return ts;
 }
 
-export interface StartGuess { at: number; how: "countdown" | "text" | "usual" }
+export interface StartGuess { at: number; how: "countdown" | "text" | "usual" | "title" | "listed" }
 /** When a show starts, from its page: the countdown the sources embed (habman / timeanddate), or «8PM ET» in its text */
 /** The show itself, not the pre-show: «# KickOff Live @5AM ET. # Maincard Live @7AM ET.» — a page that gives both is the
  *  main card's (INCIDENTS 2026-12-12: Wrestlepalooza began at 7 AM ET and the page said it began at 5, the KickOff's
@@ -257,7 +257,57 @@ export function titleStart(title: string, date: string | null): StartGuess | nul
   if (h12 < 1 || h12 > 12 || mi > 59) return null;
   const hh = (h12 % 12) + (m[3].toLowerCase() === "p" ? 12 : 0);
   const [y, mo, d] = date.split("-").map(Number);
-  return { at: zoned(y, mo, d, hh, mi, TZ[(m[4] || "et").toLowerCase()] || "America/New_York"), how: "text" };
+  return { at: zoned(y, mo, d, hh, mi, TZ[(m[4] || "et").toLowerCase()] || "America/New_York"), how: "title" };
+}
+
+// ── The announced times ────────────────────────────────────────────────────
+/** Fightful's «Preview, Start Time, How To Watch» post of each show day, its time read beside the source's (INCIDENTS #1936:
+ *  Raw of 28 December began at 7 PM ET, 2 in Cairo; 1max's page kept its usual «8PM ET» and the section said 3 — the owner:
+ *  «عرض الرو بادئ من الساعة 2 ليه لسه بادئ حالا في الايف 3»). */
+const LISTED_URL = "https://www.fightful.com/wp-json/wp/v2/posts?search=start+time+how+to+watch&per_page=20&_fields=date_gmt,title,content";
+export interface ListedTimes { at?: number; t?: Record<string, number> }
+/** A post before the show itself, with its own hour: «AEW Full Gear Tailgate Brawl Preview, Start Time» */
+const LISTED_PRE = /tailgate|buy[\s-]*in|kick\s*-?\s*off|pre\s*-?\s*show|zero hour|countdown to/i;
+/** Which shows such a post is about and when they begin, by show key; {} when it says neither clearly */
+export function listedTimes(post: { date_gmt?: string; title?: string; content?: string }): Record<string, number> {
+  const title = decodeEntities(String(post.title || ""));
+  if (!/start time/i.test(title) || LISTED_PRE.test(title)) return {};
+  const md = title.match(/\((\d{1,2})\/(\d{1,2})\)/);
+  const posted = Date.parse(String(post.date_gmt || "") + "Z");
+  if (!md || !Number.isFinite(posted)) return {};
+  // the title has no year: the post's own, or the next one's for a January show posted in December
+  let y = new Date(posted).getUTCFullYear();
+  if (Date.UTC(y, Number(md[1]) - 1, Number(md[2])) < posted - 30 * 86_400_000) y++;
+  const date = iso(y, Number(md[1]), Number(md[2]));
+  if (!date || Math.abs(Date.parse(date) - posted) > 4 * 86_400_000) return {};
+  // «Time: 7 pm ET», «Time: 8 pm ET, Buy In at 6:30 PM ET» (the show's first), «Time: 8 pm ET (US), 6 am ET (International)»
+  // (the live broadcast, the one the streams carry)
+  const line = (stripTags(String(post.content || "")).match(/\bTime:\s*(.{0,120})/i) || [])[1] || "";
+  const T = "(\\d{1,2})(?::(\\d{2}))?\\s*([ap])\\.?m\\.?\\s*(?:ET|EST|EDT|Eastern)\\b";
+  const m = line.match(new RegExp("^[^()]*(?:\\([^)]*\\)[^()]*)*?" + T + "\\s*\\(International\\)", "i")) || line.match(new RegExp("^" + T, "i"));
+  if (!m) return {};
+  const h12 = Number(m[1]), mi = Number(m[2] || 0);
+  if (h12 < 1 || h12 > 12 || mi > 59) return {};
+  const [yy, mo, d] = date.split("-").map(Number);
+  const at = zoned(yy, mo, d, (h12 % 12) + (m[3].toLowerCase() === "p" ? 12 : 0), mi, "America/New_York");
+  const name = title.split(/,?\s*(?:preview|start time)/i)[0];
+  const id = identify(`${name} ${mo}/${d}/${yy}`);
+  const out: Record<string, number> = {};
+  if (id) out[id.key] = at;
+  return out;
+}
+/** Read every half hour while a show is within a day; a failed or empty answer keeps what was known */
+async function refreshListed(old: ListedTimes, shows: Record<string, Show>, now: number): Promise<ListedTimes> {
+  if (old.at && now - old.at < 30 * 60_000) return old;
+  if (!Object.values(shows).some((s) => s.srcs.length && now < s.end && s.start - now < 26 * 3_600_000)) return old;
+  const r = await get(LISTED_URL, 10000);
+  const data: any = r && r.ok ? await r.json().catch(() => null) : null;
+  if (!Array.isArray(data)) return { ...old, at: now };
+  const t: Record<string, number> = {};
+  for (const [k, v] of Object.entries(old.t || {})) if (v > now - ENDED_KEEP) t[k] = v;
+  for (const p of data.reverse()) Object.assign(t, listedTimes({ date_gmt: p?.date_gmt, title: p?.title?.rendered, content: p?.content?.rendered }));
+  for (const [k, v] of Object.entries(t)) if (v <= now - ENDED_KEEP) delete t[k];
+  return { at: now, t };
 }
 /** The usual start of a weekly US show (8 PM Eastern on its date) when no page says it */
 export function usualStart(p: Program, date: string): StartGuess | null {
@@ -358,7 +408,7 @@ export interface Show {
   /** the source picture `img` was made from: another one now means the show's picture is to be made again */
   imgSrc?: string; moved?: 1;
 }
-export interface LiveState { sources: Record<string, SourceState>; posts: Record<string, PostState>; shows: Record<string, Show>; manual: Manual; health?: Health; fights?: FightState }
+export interface LiveState { sources: Record<string, SourceState>; posts: Record<string, PostState>; shows: Record<string, Show>; manual: Manual; health?: Health; fights?: FightState; listed?: ListedTimes }
 /** Each server as the check found it (.github/workflows/live-check.yml opens it like a visitor, every ten minutes around
  *  a show): playing or not, how long until the picture came, and the picture's real height */
 export type Health = Record<string, { ok: 0 | 1; ms: number; h?: number; at: number }>;
@@ -376,7 +426,7 @@ export function keepPost(p: { date: string }, show: { end: number; page?: string
   return !!show && (now < show.end + ENDED_KEEP || show.page === "done");
 }
 /** The posts of each show merged into one show: the most trusted start, every link of every source, deduplicated */
-export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: number): Record<string, Show> {
+export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: number, listed: Record<string, number> = {}): Record<string, Show> {
   const by = new Map<string, PostState[]>();
   for (const p of posts) { if (!by.has(p.key)) by.set(p.key, []); by.get(p.key)!.push(p); }
   const out: Record<string, Show> = {};
@@ -387,9 +437,11 @@ export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: 
     const old = prev[key];
     const rankOf = (src: string) => (SOURCES.find((s) => s.id === src) || { rank: 9 }).rank;
     ps.sort((a, b) => rankOf(a.src) - rankOf(b.src));
-    // start: a countdown beats a «8 PM ET» in the text beats the usual time; among equals, what most sources say
-    const weight = { countdown: 3, text: 2, usual: 1 } as const;
-    const starts = ps.map((p) => p.start).filter(Boolean) as StartGuess[];
+    // start: the hour in the source's own title, then the announced one, then its countdown, then a «8 PM ET» in its text
+    // (written the same every week), then the usual time; among equals, what most sources say
+    const weight = { title: 5, listed: 4, countdown: 3, text: 2, usual: 1 } as const;
+    const starts = ps.map((p) => titleStart(p.title, id.date) || p.start).filter(Boolean) as StartGuess[];
+    if (listed[key]) starts.push({ at: listed[key], how: "listed" });
     const fallback = usualStart(id.program, id.date);
     if (fallback) starts.push(fallback);
     if (!starts.length) continue;
@@ -985,7 +1037,7 @@ export async function loadState(db: D1Database): Promise<LiveState> {
   const rows = (await db.prepare("SELECT k, v FROM live_state").all<{ k: string; v: string }>()).results || [];
   const get = (k: string) => { const r = rows.find((x) => x.k === k); try { return r ? JSON.parse(r.v) : {}; } catch { return {}; } };
   const manual = get("manual");
-  return { sources: get("sources"), posts: get("posts"), shows: get("shows"), manual: { shows: manual.shows || {}, ...(manual.off ? { off: 1 as const } : {}), ...(Array.isArray(manual.order) && manual.order.length ? { order: manual.order.map(String) } : {}) }, health: get("health"), fights: get("fights") };
+  return { sources: get("sources"), posts: get("posts"), shows: get("shows"), manual: { shows: manual.shows || {}, ...(manual.off ? { off: 1 as const } : {}), ...(Array.isArray(manual.order) && manual.order.length ? { order: manual.order.map(String) } : {}) }, health: get("health"), fights: get("fights"), listed: get("listed") };
 }
 async function saveParts(db: D1Database, parts: [string, unknown][], now: number) {
   if (!parts.length) return;
@@ -1027,7 +1079,7 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
   const db = env.ANALYTICS;
   if (!db) return { changed: false, shows: 0 };
   const state = await loadState(db);
-  const before = { sources: JSON.stringify(state.sources), posts: JSON.stringify(state.posts), shows: JSON.stringify(state.shows), fights: JSON.stringify(state.fights || {}) };
+  const before = { sources: JSON.stringify(state.sources), posts: JSON.stringify(state.posts), shows: JSON.stringify(state.shows), fights: JSON.stringify(state.fights || {}), listed: JSON.stringify(state.listed || {}) };
   for (const s of SOURCES) if (!state.sources[s.id]) state.sources[s.id] = { id: s.id, host: s.host };
   for (const id of Object.keys(state.sources)) if (!SOURCES.some((d) => d.id === id)) delete state.sources[id];
   const taken = new Set(Object.values(state.sources).map((s) => s.host));
@@ -1091,7 +1143,8 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
 
   // the fight cards (UFC, PFL): ESPN's times, realfight's channels — beside the wrestling shows, never in place of one
   state.fights = await refreshFights(state.fights || {}, now, state.sources["1max"]?.host || "1max.top", lists.find((l) => l.src.id === "1max")?.posts || []).catch((e) => { console.log("[live] fights:", e?.message || e); return state.fights || {}; });
-  state.shows = { ...mergeShows(Object.values(state.posts), state.shows, now), ...fightShows(state.fights.ev || [], state.shows, now) };
+  state.listed = await refreshListed(state.listed || {}, state.shows, now).catch(() => state.listed || {});
+  state.shows = { ...mergeShows(Object.values(state.posts), state.shows, now, state.listed.t || {}), ...fightShows(state.fights.ev || [], state.shows, now) };
   const marks = await pages(withFightImages(applyManual(state.shows, state.manual), state.fights), now, deps).catch((e) => { console.log("[live] pages:", e?.message || e); return [] as PageMark[]; });
   for (const mk of marks) if (state.shows[mk.key]) Object.assign(state.shows[mk.key], mk.set);
   const manualMarks = marks.filter((mk) => !state.shows[mk.key]);
@@ -1107,6 +1160,7 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
   if (JSON.stringify(state.sources) !== before.sources) parts.push(["sources", state.sources]);
   if (JSON.stringify(state.posts) !== before.posts) parts.push(["posts", state.posts]);
   if (JSON.stringify(state.fights || {}) !== before.fights) parts.push(["fights", state.fights]);
+  if (JSON.stringify(state.listed || {}) !== before.listed) parts.push(["listed", state.listed]);
   const showsChanged = JSON.stringify(state.shows) !== before.shows;
   if (showsChanged) parts.push(["shows", state.shows]);
   await saveParts(db, parts, now);
