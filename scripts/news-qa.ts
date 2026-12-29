@@ -2154,6 +2154,10 @@ export function titleVagueTopic(title: string): string | null {
   // for the text (INCIDENTS #1828). A colon says it and stays.
   // «تفاصيل جديدة حول انسحاب ويل أوسبراي …» copied «Additional Details On …» past it with an adjective (INCIDENTS #1931).
   if (/^(?:ال)?(?:تفاصيل|معلومات)\s+(?:(?:جديدة|إضافية|أخرى|حصرية|أكثر)\s+)?(?:حول|عن|بشأن|بخصوص)\s[^:]*$/.test(t)) return t;
+  // «ويلي ماك يكشف تفاصيل جديدة ومحبطة عن وضع عقده» copied «Reveals Frustrating Update on …» with a name in front, «توني خان يكشف
+  // مستجدات عودة …», «مستجدات وضع عقد بايلي»: the news (paid per appearance only) stayed in the text (INCIDENTS #1956). A colon says it and stays.
+  if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s+(?:عن\s+)?(?:تفاصيل|معلومات)\s+(?:جديدة|إضافية|أخرى|حصرية)(?:\s+و?[ء-ي]+ة)?\s+(?:عن|حول|بشأن|بخصوص)(?![ء-ي])[^:]*$/.test(t)
+    || /^(?:[^:]*(?<![ء-ي])[يت]?كشفت?\s+(?:عن\s+)?)?(?:آخر\s+)?(?:ال)?مستجدات(?![ء-ي])(?!\s+(?:مقلقة|مطمئنة|سارة|إيجابية|سلبية|محبطة|صادمة)(?![ء-ي]))[^:]*$/.test(t)) return t;
   // «تفاصيل كواليس WWE وردود الفعل على أزمة لاهيدرا وستيفاني فاكير» copied «Backstage Reaction to …» past the reaction rules
   // below and never said what the reaction was (INCIDENTS #1873). A colon says it and stays.
   if (/^(?:ال)?تفاصيل\s+(?:(?:من|في)\s+)?(?:ال)?كواليس(?![ء-ي])[^:]*$/.test(t)) return t;
@@ -5228,7 +5232,13 @@ export function moveTakenNotPerformed(text: string, source: string): string {
 /** «(بمساعدة جايدا باركر)» for "(w/ Jaida Parker)": she was at ringside, no help is told (INCIDENTS #1925). Idempotent. */
 export function withIsAccompanied(text: string, source: string): string {
   if (!/\(\s*w\//i.test(String(source || ""))) return text;
-  return String(text || "").replace(/\(بمساعدة (?=[ء-ي])/g, "(برفقة ");
+  let out = String(text || "").replace(/\(بمساعدة (?=[ء-ي])/g, "(برفقة ");
+  // «فاز جوسلين على جيرمين ماربري بمساعدة Benny» for "def. Jermaine Marbury (w/ Benny …)": the loser's companion became the winner's
+  // helper (INCIDENTS #1956). Only when the source tells of no help at all.
+  if (/\b(?:help|assist|aid|interfer|distract)/i.test(source)) return out;
+  const losers = /\bdef\.[^\n]*\(\s*w\//i.test(source) && !/\(\s*w\/[^\n]*\bdef\./i.test(source);
+  if (losers) out = out.replace(/((?<![ء-ي])فازت? [^.\n]*? على [^.\n()]+?) بمساعدة ([^.\n()،]+)(?=\.)/g, "$1 (برفقة $2)");
+  return out;
 }
 
 /** «مرتين في تاريخه، أبرزها نسخة عام 2011» when the source tells of 2011 alone (Royal Rumble format, INCIDENTS #1925). Idempotent. */

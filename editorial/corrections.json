@@ -14761,6 +14761,10 @@
  {"wrong":"(?<a>أن|لن|لا|لم) (?<p>[أيتن])فقر(?= (?:ذلك|تلك|هذا|هذه|ال|شغف|حماس|ثقت|لقب))","right":"$<a> $<p>فقد","regex":true,"note":"lose = يفقد، و«أفقر» يعني جعله فقيرا (خبر داربي ألين، INCIDENTS #1954)"},
  {"wrong":"المخاطر(?<m>(?: ال[ء-ي]+)?) التي (?<p>[يت])قدمها","right":"المخاطر$<m> التي $<p>خوضها","regex":true,"note":"risks he takes = يخوضها (INCIDENTS #1954)"},
  {"wrong":"تقديم (?<d>(?:تلك |هذه )?)المخاطر","right":"خوض $<d>المخاطر","regex":true,"note":"taking risks (INCIDENTS #1954)"},
- {"wrong":"(?<p>[وفبل]?)(?<k>كلبته|كلبتها) المرضعة","right":"$<p>$<k> المريضة","regex":true,"note":"care for his sick dog، مش «مرضعة» (خبر رايباك، INCIDENTS #1955)"}
+ {"wrong":"(?<p>[وفبل]?)(?<k>كلبته|كلبتها) المرضعة","right":"$<p>$<k> المريضة","regex":true,"note":"care for his sick dog، مش «مرضعة» (خبر رايباك، INCIDENTS #1955)"},
+ {"wrong":"(?<![ء-ي])(?<p>[وفبلك]?(?:ال)?)احباط(?<s>ات)?(?<e>ه|ها|هم)?(?![ء-ي])","right":"$<p>إحباط$<s>$<e>","regex":true,"note":"إحباط بهمزة (خبر ويلي ماك، INCIDENTS #1956)"},
+ {"wrong":"طالما أن الأموال صحيحة","right":"طالما أن المقابل المالي مناسب","note":"as long as the money is right (INCIDENTS #1956)"},
+ {"wrong":"(?<a>ما زلت|ما زال|ما زالت|لا يزال|لا تزال|لا أزال) (?<b>هنا|هناك) تقنيا","right":"$<a> $<b> رسميا","regex":true,"note":"technically still there (INCIDENTS #1956)"},
+ {"wrong":"مقارنة (?<w>حبه|حبها|حبهم) بالمصارعة","right":"مقارنة $<w> للمصارعة","regex":true,"note":"حب للشيء (INCIDENTS #1956)"}
 ]
 }

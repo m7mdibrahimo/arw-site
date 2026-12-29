@@ -344,6 +344,19 @@ export function editDeniesADeath(find: string, replace: string, sourceText: stri
   return DEATH_EN.test(sourceText);
 }
 
+/** The English name an edit writes in Arabic: «فريق بوبي أورلاندو وRyan O'Neill على …» → «… ورايان أونيل على …» gives [Ryan O'Neill, رايان أونيل]. */
+export function nameMadeArabic(find: string, replace: string): [string, string] | null {
+  const latin = find.match(/[A-Z][A-Za-z.'’-]*(?: [A-Z][A-Za-z.'’-]*)+/g) || [];
+  for (const en of latin) {
+    const at = find.indexOf(en);
+    const before = find.slice(0, at), after = find.slice(at + en.length);
+    if (!replace.startsWith(before) || !replace.endsWith(after) || replace.length <= before.length + after.length) continue;
+    const ar = replace.slice(before.length, replace.length - after.length);
+    if (/^[ء-ي]+(?: [ء-ي]+){0,3}$/.test(ar)) return [en, ar];
+  }
+  return null;
+}
+
 /** `judged`: a second question compared this very edit with the source and agreed, so «ليعنا الله» may become «كان الله في عوننا». */
 export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourceText = "", judged = false): { article: ArticleDraft; applied: ProofEdit[] } {
   const out = { title: article.title, body: article.body, tags: [...article.tags] };
@@ -398,6 +411,13 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
       // A name fixed in the title/body is fixed in the tags too (seen: body
       // «جايدن كول» after the fix, tag still «ايدن كول»).
       if (replace) out.tags = out.tags.map(t => t.replace(new RegExp(whole.source, "gu"), () => replace));
+      // … and in the rest of the story: the match's sentence got «رايان أونيل», its winner line kept «وRyan O'Neill» (INCIDENTS #1956).
+      const name = e.field === "body" ? nameMadeArabic(find, replace) : null;
+      if (name) {
+        const en = new RegExp(`(?<![A-Za-z0-9])${name[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z0-9])`, "g");
+        out.body = out.body.replace(en, () => name[1]);
+        out.tags = out.tags.map(t => (t === name[0] ? name[1] : t));
+      }
     }
     applied.push({ ...e, find, replace });
   }
