@@ -1,33 +1,38 @@
 {
+ "https://www.fightful.com/wrestling/matt-jackson-ive-heard-good-things-about-those-knockout-brothers": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T15:42:04.909Z"
+ },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T15:30:32.103Z"
+  "at": "2026-12-29T15:33:52.434Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T15:30:31.829Z"
+  "at": "2026-12-29T15:33:52.177Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T15:30:31.564Z"
+  "at": "2026-12-29T15:33:51.927Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T15:30:31.455Z"
+  "at": "2026-12-29T15:33:51.819Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T15:30:31.175Z"
+  "at": "2026-12-29T15:33:51.556Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T15:30:30.715Z"
+  "at": "2026-12-29T15:33:51.126Z"
  },
  "https://www.fightful.com/wrestling/stardom-dream-queendom-results-12-29-26-rina-captures-world-of-stardom-title": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Will Ospreay، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الرابعة: نزال على بطولة High Speed، المواجهة التاسعة: نزال على بطولة Goddesses of Stardom — اكتب الفائز زي المصدر وبالماضي",
@@ -2416,13 +2421,5 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-21T22:37:55.295Z"
- },
- "https://www.fightful.com/wrestling/matt-hardy-wants-michael-hayes-to-induct-the-hardys-into-the-hall-of-fame": {
-  "reason": "المراجعة رفضته: علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها",
-  "retry": true,
-  "at": "2026-12-21T22:26:45.610Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T22:26:45.610Z",
-  "checks": "c4f3a98260"
  }
 }
