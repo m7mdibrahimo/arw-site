@@ -348,6 +348,8 @@ export function announced(l: ListedTimes | undefined): Record<string, number> {
   for (const [k, v] of Object.entries(l?.wwe || {})) out[k] = l?.t?.[k] ? Math.min(l.t[k], v) : v;
   return out;
 }
+/** Fightful now and then takes 20 seconds to answer, and the next try a quarter of one (INCIDENTS #1939): ask a second time */
+export const readTwice = async (read: () => Promise<string>): Promise<string> => (await read()) || (await read());
 /** Read every half hour while a show is within a day; a site that doesn't answer keeps what it said before */
 async function refreshListed(old: ListedTimes, shows: Record<string, Show>, now: number): Promise<ListedTimes> {
   if (old.at && old.seen && now - old.at < 30 * 60_000) return old;
@@ -356,7 +358,7 @@ async function refreshListed(old: ListedTimes, shows: Record<string, Show>, now:
   const seen = { ...(old.seen || {}) };
   const keep = (a: Record<string, number> | undefined, b: Record<string, number>) => Object.fromEntries(Object.entries({ ...(a || {}), ...b }).filter(([, v]) => v > now - ENDED_KEEP));
   const page = async (name: string, url: string) => {
-    const r = await get(url, 10000), text = r && r.ok ? await r.text().catch(() => "") : "";
+    const text = await readTwice(async () => { const r = await get(url, 10000); return r && r.ok ? r.text().catch(() => "") : ""; });
     if (text) seen[name] = now;
     return text;
   };

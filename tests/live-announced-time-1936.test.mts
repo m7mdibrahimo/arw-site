@@ -79,3 +79,12 @@ test("#1938: of two announced times the live broadcast's wins; AEW's arena hour 
   assert.equal(announced({ t: { a: 2 }, site: { a: 1, b: 3 } }).b, 3);
   assert.deepEqual(announced(undefined), {});
 });
+
+test("#1939: a federation or Fightful page that does not answer is asked a second time", async () => {
+  const { readTwice } = await import("../worker/src/live.ts");
+  let n = 0;
+  assert.equal(await readTwice(async () => (++n === 1 ? "" : "page")), "page");
+  assert.equal(n, 2);
+  assert.equal(await readTwice(async () => { n++; return "ok"; }), "ok");
+  assert.equal(n, 3, "an answer is not asked for again");
+});

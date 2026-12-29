@@ -103,6 +103,11 @@ export function fixTimeDuals(text: string): string {
   // «had surgery a couple of days ago» became «قبل ثماني وأربعين ساعة», an exact hour count nobody gave (INCIDENTS #1684).
   // With «فقط» or «من كذا» after it the two days are the news, so the exact form stays.
   text = text.replace(new RegExp(`(?<![${AR}])قبل (?:(?:نحو|حوالي) )?يومين(?=\\s*(?:[.،؛!؟\\n]|$))`, "g"), "قبل أيام قليلة");
+  // «ليومين أو ثلاثة» became «لثماني وأربعين ساعة أو ثلاثة» (Ricky Morton, INCIDENTS #1939): a rough count of days stays rough.
+  const span = "(?:يوم(?:ين|ان)|ثماني(?:ة)?\\s+وأربعين\\s+ساعة)";
+  text = text
+    .replace(new RegExp(`(?<![${AR}])(و|ف)?(ل|ب)?(?:(?:نحو|حوالي)\\s+)?${span}\\s+أو\\s+ثلاثة(?:\\s+أيام)?(?![${AR}])`, "g"), (_m, w = "", p = "") => `${w}${p}أيام قليلة`)
+    .replace(new RegExp(`(?<![${AR}])((?:و|ف)?(?:ل|ب)?)(يوم|ليلة)\\s+أو\\s+(?:يوم|ليلت)(?:ين|ان)(?![${AR}])`, "g"), "$1$2 أو أكثر");
   const adj = Object.keys(DUAL_SPAN_ADJ).join("|");
   // group 1: «لل» / «وال» / «بال»… (definite) or a bare joined letter; group 2: the unit; group 3: an adjective
   const re = new RegExp(`(?<![${AR}])((?:و|ف)?لل|(?:و|ف|ب|ك|وب|فب)?ال|(?:و|ف|ب|ل|ك|وب|ول|فب|فل)?)(شهر|أسبوع|يوم|سنت|(?<!مدير(?:ين|ون)?\\s+(?:ال)?)عام)(?:ين|ان)(?![${AR}])(?!\\s+(?:ونصف|\\d))(?:\\s+(${adj})(?![${AR}]))?`, "g");
@@ -564,7 +569,7 @@ export function nameCreditedOutlet(text: string, sourceText: string): string {
   // «According to Fightful Select's Sean Ross Sapp» (Sami Callihan, INCIDENTS #1913). WrestleVotes speaks on Fightful Select: it stays the one credited.
   if (!/\bWrestleVotes\b/.test(src)) outlets.push(["Fightful Select", /\bFightful\s+Select\b/]);
   // «WrestleVotes on Fightful Select reports, “…”» credits it just as well (INCIDENTS #1828).
-  const credited = outlets.filter(([, re]) => new RegExp(`\\b(?:according\\s+to|per)\\s+(?:${re.source})|(?:${re.source})(?:\\s+(?:on|of|via)\\s+Fightful\\s+Select)?\\s+(?:reports|reported|is\\s+reporting|has\\s+reported)\\b`, "i").test(src));
+  const credited = outlets.filter(([, re]) => new RegExp(`\\b(?:according\\s+to|per|courtesy\\s+of)\\s+(?:${re.source})|(?:${re.source})(?:\\s+(?:on|of|via)\\s+Fightful\\s+Select)?\\s+(?:reports|reported|is\\s+reporting|has\\s+reported)\\b`, "i").test(src));
   if (!text || credited.length !== 1 || credited[0][1].test(text)) return text;
   if (/PW\s?Insider|Body\s?Slam|Self\s+Made\s+Pro|Wrestling\s+Observer|Meltzer|Alvarez|\bother\s+(?:reports|outlets)\b/i.test(src)) return text;
   const site = `موقع ${credited[0][0]}`;
@@ -1665,6 +1670,13 @@ export function intimidatingNotScary(text: string, source: string): string {
   return /\bmore intimidating\b/i.test(src) ? out.replace(/(?<![ء-ي])(?:أكثر )?مرعبا(?: (?:جدا|للغاية|بكثير|حقا))?(?![ء-ي])/g, "أكثر رهبة بكثير") : out;
 }
 
+/** «attacking Rhodes using a 2x4» is a plank, «لوح خشبي», not a stick, «عصا خشبية», which reads as a kendo stick (INCIDENTS #1939). */
+export function plankNotStick(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\b2\s?(?:x|×|&#215;|by)\s?4\b/i.test(src) || /\b(?:kendo|singapore cane|baton|nightstick)\b/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفبل]?)عصا خشبية(?![ء-ي])/g, "$1لوح خشبي").replace(/(?<![ء-ي])([وفب]?)العصا الخشبية(?![ء-ي])/g, "$1اللوح الخشبي");
+}
+
 /** «Swerve doesn't look likely for that show» is «غير مرجح», not «غير مؤكد», which turns a likely absence into a coin toss (INCIDENTS
  *  #1934). Only when the source never calls anything uncertain. Idempotent. */
 export function unlikelyNotUnsure(text: string, source: string): string {
@@ -2042,6 +2054,10 @@ export function titleVagueTopic(title: string): string | null {
     && !/(?<![ء-ي])(?:يوم|يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر|هو|[وف]?سي[ء-ي]{3,})(?![ء-ي])/.test(t)) return t;
   if (/^(?:[^:]*(?<![ء-ي])[يت]ناقش(?:ون|ن)?\s+|(?:ال)?كشف\s+عن\s+)?موقف\s[^:]*(?<![ء-ي])من\s+(?:ال)?مشاركة(?![ء-ي])[^:]*$/.test(t)
     && !/(?<![ء-ي])(?:يظل|يبقى|لا|لن|لم|غير|قد|سي[ء-ي]{3,})(?![ء-ي])/.test(t)) return t;
+  // «الكشف عن موعد ظهور شايلو هيل الأول داخل الحلبة …» copied «In-Ring Debut Revealed» and kept the date itself for the text
+  // (INCIDENTS #1939). A colon or a day with its month says it and stays.
+  if (/^(?:ال)?كشف\s+عن\s+(?:ال)?(?:موعد|تاريخ|توقيت|مكان)(?![ء-ي])[^:]*$/.test(t)
+    && !/\d{1,2}\s+(?:يناير|فبراير|مارس|أبريل|مايو|يونيو|يوليو|أغسطس|سبتمبر|أكتوبر|نوفمبر|ديسمبر)(?![ء-ي])/.test(t)) return t;
   // «تحديث حول مبيعات تذاكر عرض AEW Revolution 2027» / «يقدم تحديثا حول وضع عقده» copied «Update On …» and kept the update
   // itself (18,021 tickets) for the text (INCIDENTS #1930). A colon or an adjective («تحديثا مقلقا») says it and stays.
   if (/^(?:ال)?تحديث(?:ات)?\s+(?:(?:جديد|جديدة|من\s+(?:ال)?كواليس|(?:ال)?كواليس)\s+)?(?:حول|بشأن|بخصوص|عن|مستقبل|وضع|حالة)(?![ء-ي])[^:]*$/.test(t)

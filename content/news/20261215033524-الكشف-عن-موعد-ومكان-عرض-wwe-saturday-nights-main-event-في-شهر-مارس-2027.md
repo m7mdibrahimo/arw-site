@@ -1,6 +1,6 @@
 ---
 federation: WWE
-title: "الكشف عن موعد ومكان عرض WWE Saturday Night's Main Event في شهر مارس 2027"
+title: "عرض WWE Saturday Night's Main Event يقام في أورلاندو يوم 6 مارس 2027"
 date: 2026-12-15T03:35:24.000+03:00
 published_at: 2026-12-15T00:51:05.085Z
 source_id: 802283034
@@ -16,6 +16,7 @@ tags:
   - أورلاندو
   - WWE NXT
 image: /content/images/a8s071y7pvubvc6m.jpg
+permalink: "/news/الكشف-عن-موعد-ومكان-عرض-wwe-saturday-nights-main-event-في-شهر-مارس-2027/index.html"
 layout: post-layout.njk
 ---
 كشفت تقارير صحفية عن تحديد موعد ومكان إقامة عرض WWE Saturday Night's Main Event المقرر في أوائل عام 2027.
