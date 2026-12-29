@@ -1,38 +1,51 @@
 {
+ "https://www.fightful.com/wrestling/matt-jackson-says-wrestling-the-motor-city-machine-guns-at-aew-worlds-end-was-just-about-as-close-as-the-young-bucks-will-get-to-wrestling-themselves": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-29T14:47:29.915Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T14:47:29.915Z",
+  "checks": "8d1f5c1d07"
+ },
+ "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T14:46:21.145Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:41:48.520Z"
+  "at": "2026-12-29T14:46:20.798Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:41:48.300Z"
+  "at": "2026-12-29T14:46:20.464Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:41:48.206Z"
+  "at": "2026-12-29T14:46:20.321Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:41:47.974Z"
+  "at": "2026-12-29T14:46:19.962Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:41:47.590Z"
+  "at": "2026-12-29T14:46:19.383Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:41:47.346Z"
+  "at": "2026-12-29T14:46:19.003Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:41:47.250Z"
+  "at": "2026-12-29T14:46:18.852Z"
  },
  "https://www.fightful.com/wrestling/mjf-yota-tsuji-doesnt-have-a-fking-prayer-against-kenny-omega": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2408,18 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T21:56:28.397Z"
- },
- "https://www.fightful.com/wrestling/cmll-domingo-familiar-results-12-20-2026-mascara-dorada-titan-vs-volador-jr-barbaro-cavernario-more": {
-  "reason": "المراجعة رفضته: كلمة مكسورة: حروف إنجليزي صغيرة ملزوقة في كلمة عربي",
-  "retry": false,
-  "at": "2026-12-21T21:39:51.631Z",
-  "tries": 1,
-  "lastTry": "2026-12-21T21:39:51.631Z",
-  "checks": "c4f3a98260"
- },
- "https://www.ringsidenews.com/wwe-catering-serves-lattes-featuring-cm-punk-seth-rollins-kiss": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T21:15:20.818Z"
  }
 }
