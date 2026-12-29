@@ -14760,6 +14760,7 @@
  {"wrong":"مطالبات كواليسية","right":"مطالبات خلف الكواليس","note":"backstage (INCIDENTS #1953)"},
  {"wrong":"(?<a>أن|لن|لا|لم) (?<p>[أيتن])فقر(?= (?:ذلك|تلك|هذا|هذه|ال|شغف|حماس|ثقت|لقب))","right":"$<a> $<p>فقد","regex":true,"note":"lose = يفقد، و«أفقر» يعني جعله فقيرا (خبر داربي ألين، INCIDENTS #1954)"},
  {"wrong":"المخاطر(?<m>(?: ال[ء-ي]+)?) التي (?<p>[يت])قدمها","right":"المخاطر$<m> التي $<p>خوضها","regex":true,"note":"risks he takes = يخوضها (INCIDENTS #1954)"},
- {"wrong":"تقديم (?<d>(?:تلك |هذه )?)المخاطر","right":"خوض $<d>المخاطر","regex":true,"note":"taking risks (INCIDENTS #1954)"}
+ {"wrong":"تقديم (?<d>(?:تلك |هذه )?)المخاطر","right":"خوض $<d>المخاطر","regex":true,"note":"taking risks (INCIDENTS #1954)"},
+ {"wrong":"(?<p>[وفبل]?)(?<k>كلبته|كلبتها) المرضعة","right":"$<p>$<k> المريضة","regex":true,"note":"care for his sick dog، مش «مرضعة» (خبر رايباك، INCIDENTS #1955)"}
 ]
 }
