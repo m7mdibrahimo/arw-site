@@ -1,5 +1,15 @@
 [
   {
+    "id": 802288899,
+    "link": "https://www.ringsidenews.com/spoiler-wwe-title-change-planned-january-1-smackdown/",
+    "date": "Tue, 29 Dec 2026 02:00:41 +0000",
+    "date_gmt": "2026-12-29T02:00:41.000Z",
+    "title": {
+      "rendered": "Spoiler: WWE Title Change Planned for January 1 SmackDown"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/spoiler-wwe-stars-return-after-five-month-absence-during-december-11-smackdown-16.jpg?x90124"
+  },
+  {
     "id": 802288856,
     "link": "https://www.ringsidenews.com/spoiler-shiloh-hills-wwe-smackdown-ring-debut-revealed/",
     "date": "Tue, 29 Dec 2026 01:37:32 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Spoiler: Opening Match for December 28 WWE RAW Revealed"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/06/spoiler-closing-match-for-june-8-wwe-raw-revealed-43.jpg?x90124"
-  },
-  {
-    "id": 802288626,
-    "link": "https://www.ringsidenews.com/tna-producer-shoots-down-report-company-caught-off-guard-mustafa-alis-aew-debut/",
-    "date": "Mon, 28 Dec 2026 21:02:55 +0000",
-    "date_gmt": "2026-12-28T21:02:55.000Z",
-    "title": {
-      "rendered": "TNA Producer Shoots Down Report Company Was Caught Off Guard by Mustafa Ali’s AEW Debut"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/tna-producer-shoots-down-report-company-was-caught-off-guard-by-mustafa-alis-aew-debut-12.jpg?x90124"
   }
 ]
