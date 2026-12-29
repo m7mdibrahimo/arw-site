@@ -1001,7 +1001,22 @@
     802288899,
     802288428
   ],
-  "lastChecked": "2026-12-29T02:07:35.236Z",
+  "lastChecked": "2026-12-29T02:19:38.545Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "Jacob Fatu Returns on WWE RAW and Attacks Seth Rollins",
+      "link": "https://www.ringsidenews.com/jacob-fatu-returns-wwe-raw-attacks-seth-rollins/",
+      "guid": "https://www.ringsidenews.com/?p=2288810",
+      "pubDate": "Tue, 29 Dec 2026 02:14:57 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/jacob-fatu-returns-on-wwe-raw-and-attacks-seth-rollins-30.jpg?x90124",
+      "categories": [
+        "WWE News",
+        "WWE Videos",
+        "Jacob Fatu",
+        "Seth Rollins",
+        "WWE Featured"
+      ]
+    }
+  ]
 }

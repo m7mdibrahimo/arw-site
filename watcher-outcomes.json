@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/jacob-fatu-returns-wwe-raw-attacks-seth-rollins": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Cruz Montana (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-29T02:19:38.536Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T02:19:38.536Z",
+  "checks": "dd4697ce97"
+ },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,10 +2418,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T18:07:46.784Z"
- },
- "https://www.wrestlinginc.com/2352769/aew-triller-tv-agree-financial-settlement-lawsuit": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T17:59:47.330Z"
  }
 }
