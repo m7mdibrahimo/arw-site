@@ -11,13 +11,13 @@ source_results: 10
 tags:
   - New Wave Wrestling
   - كونور ميلز
-  - Josh Holly
-  - Kyri
+  - جوش هولي
+  - كيري
   - RevPro
 image: /content/images/y6r5ys4uxc1hvlla.jpg
 layout: post-layout.njk
 ---
-أقيم عرض New Wave Wrestling: Brendan White's Birthday Bash يوم 28 ديسمبر في مسرح كارديف Theatre Café بمدينة كارديف في ويلز. وإليكم النتائج الكاملة للمواجهات:
+أقيم عرض New Wave Wrestling: Brendan White's Birthday Bash يوم 28 ديسمبر في Cardiff Theatre Café بمدينة كارديف في ويلز. وإليكم النتائج الكاملة للمواجهات:
 
 **المواجهة الأولى: نزال على بطولة RevPro البريطانية للوزن الثقيل بلا منازع**
 
@@ -51,9 +51,9 @@ layout: post-layout.njk
 
 **المواجهة السادسة: نزال على بطولة NWW للفرق**
 
-فاز فريق Midday Motion (شيكاغو ديسايلي وRJ) (الأبطال) على فريق Soul Train (أوليفر سادن ورايان سانت).
+فاز فريق Midday Motion (شيكاغو ديسايلي وآر جي دبليو) (الأبطال) على فريق Soul Train (أوليفر سادن ورايان سانت).
 
-🏆 **الفائزون:** فريق Midday Motion (شيكاغو ديسايلي وراجيو) (الأبطال)
+🏆 **الفائزون:** فريق Midday Motion (شيكاغو ديسايلي وآر جي دبليو) (الأبطال)
 
 **المواجهة السابعة: نزال على بطولة NWW للسيدات**
 

@@ -9,7 +9,7 @@
 // exists, a Gemini same-story check (duplicatePrompt) before it may be published.
 import fs from "fs";
 import path from "path";
-import { loadCorrections, applyCorrections, checkArticle, tokens, jaccard, type NewsFile, type QaIssue } from "./news-qa";
+import { loadCorrections, applyCorrections, checkArticle, tokens, jaccard, initialsInTeams, type NewsFile, type QaIssue } from "./news-qa";
 
 const EDITORIAL_DIR = path.join(process.cwd(), "editorial");
 
@@ -344,6 +344,20 @@ export function editDeniesADeath(find: string, replace: string, sourceText: stri
   return DEATH_EN.test(sourceText);
 }
 
+/** «وRJW» → «وراجيو»: the copy editor made up a name for a wrestler the source names by initials alone (INCIDENTS #1957). Such initials
+ *  stay as they are or take the glossary's spelling, nothing else. */
+export function editRenamesInitials(find: string, replace: string, sourceText: string): boolean {
+  return initialsInTeams(sourceText).some(name => {
+    const whole = new RegExp(`(?<![A-Za-z0-9])${name}(?![A-Za-z0-9])`);
+    if (!whole.test(find) || whole.test(replace)) return false;
+    const ar = glossarySpelling(name);
+    return !ar || !replace.includes(ar);
+  });
+}
+function glossarySpelling(name: string): string {
+  try { return JSON.parse(fs.readFileSync(path.join(process.cwd(), "scripts", "wrestler-names.json"), "utf-8"))[name] || ""; } catch { return ""; }
+}
+
 /** The English name an edit writes in Arabic: «فريق بوبي أورلاندو وRyan O'Neill على …» → «… ورايان أونيل على …» gives [Ryan O'Neill, رايان أونيل]. */
 export function nameMadeArabic(find: string, replace: string): [string, string] | null {
   const latin = find.match(/[A-Z][A-Za-z.'’-]*(?: [A-Z][A-Za-z.'’-]*)+/g) || [];
@@ -378,6 +392,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if (!find || find === replace || find.length > 400 || replace.length > find.length * 2 + 40) continue;
     if (!editIsGrounded(find, replace, sourceText)) continue;
     if (editDeniesADeath(find, replace, sourceText, e.en)) continue;
+    if (editRenamesInitials(find, replace, sourceText)) continue;
     if (!sourceText && !editStaysClose(find, replace)) continue;
     if (!sourceText && editBorrowsAName(find, replace, `${article.title}\n${article.body}`)) continue;
     // The owner's rule: Paige is «بايج» and Saraya is «سارايا», each exactly as the source says.

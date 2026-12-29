@@ -2158,6 +2158,9 @@ export function titleVagueTopic(title: string): string | null {
   // مستجدات عودة …», «مستجدات وضع عقد بايلي»: the news (paid per appearance only) stayed in the text (INCIDENTS #1956). A colon says it and stays.
   if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s+(?:عن\s+)?(?:تفاصيل|معلومات)\s+(?:جديدة|إضافية|أخرى|حصرية)(?:\s+و?[ء-ي]+ة)?\s+(?:عن|حول|بشأن|بخصوص)(?![ء-ي])[^:]*$/.test(t)
     || /^(?:[^:]*(?<![ء-ي])[يت]?كشفت?\s+(?:عن\s+)?)?(?:آخر\s+)?(?:ال)?مستجدات(?![ء-ي])(?!\s+(?:مقلقة|مطمئنة|سارة|إيجابية|سلبية|محبطة|صادمة)(?![ء-ي]))[^:]*$/.test(t)) return t;
+  // «غونتر يكشف عن المدة المتبقية في عقده مع WWE» copied «Reveals How Much Time Is Left on …» and kept the four years for the
+  // text (INCIDENTS #1957). A colon or a number of years says it and stays.
+  if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s+(?:عن\s+)?(?:ال)?(?:مدة|فترة)\s+(?:ال)?(?:متبقية|باقية)(?![ء-ي])[^:]*$/.test(t) && !/(?<![ء-ي])(?:سنوات|سنة|سنتين|عامين|أعوام|أشهر|شهرين|أسابيع)(?![ء-ي])/.test(t)) return t;
   // «تفاصيل كواليس WWE وردود الفعل على أزمة لاهيدرا وستيفاني فاكير» copied «Backstage Reaction to …» past the reaction rules
   // below and never said what the reaction was (INCIDENTS #1873). A colon says it and stays.
   if (/^(?:ال)?تفاصيل\s+(?:(?:من|في)\s+)?(?:ال)?كواليس(?![ء-ي])[^:]*$/.test(t)) return t;
@@ -5238,6 +5241,26 @@ export function withIsAccompanied(text: string, source: string): string {
   if (/\b(?:help|assist|aid|interfer|distract)/i.test(source)) return out;
   const losers = /\bdef\.[^\n]*\(\s*w\//i.test(source) && !/\(\s*w\/[^\n]*\bdef\./i.test(source);
   if (losers) out = out.replace(/((?<![ء-ي])فازت? [^.\n]*? على [^.\n()]+?) بمساعدة ([^.\n()،]+)(?=\.)/g, "$1 (برفقة $2)");
+  return out;
+}
+
+/** The wrestlers a results source names by initials alone, as a member of a team: «Midday Motion (Chicago Desailly & RJW)» → RJW. */
+export function initialsInTeams(source: string): string[] {
+  const out = new Set<string>();
+  for (const [, list] of String(source || "").matchAll(/\(([^()\n]*(?:&|, | and )[^()\n]*)\)/g))
+    for (const name of list.split(/\s*(?:&|,|\band\b)\s*/)) if (/^[A-Z]{3,4}$/.test(name.trim())) out.add(name.trim());
+  return [...out];
+}
+
+/** «(شيكاغو ديسايلي وRJ)» for "(Chicago Desailly & RJW)": a letter of the initials was dropped (INCIDENTS #1957). The whole initials
+ *  come back, in Arabic when the glossary has them. Idempotent. */
+export function teamInitialsWhole(text: string, source: string, glossary: Record<string, string> = {}): string {
+  let out = String(text || "");
+  for (const name of initialsInTeams(source)) {
+    const short = name.slice(0, -1);
+    if (!new RegExp(`(?<![A-Za-z0-9])${short}(?![A-Za-z0-9])`).test(source)) out = out.replace(new RegExp(`(?<=[(،و]\\s?)${short}(?=\\s*[)،&]| و)`, "g"), name);
+    if (glossary[name]) out = out.replace(new RegExp(`(?<=[(،و]\\s?)${name}(?=\\s*[)،&]| و)`, "g"), glossary[name]);
+  }
   return out;
 }
 
