@@ -1,8 +1,24 @@
 {
+ "https://www.ringsidenews.com/tna-victory-road-2027-date-location-revealed-along-return-historic-ecw-arena": {
+  "reason": "المراجعة رفضته: العنوان موضوع عام من غير خبر («مستقبل…»، «آخر المستجدات حول…»، «السبب وراء…») — اكتب اللي حصل أو السبب نفسه أو هيحصل («اتحاد TNA يخطط لتسجيل عروض Xplosion في صالة OVW»)",
+  "retry": true,
+  "at": "2026-12-29T19:32:47.268Z",
+  "tries": 2,
+  "lastTry": "2026-12-29T19:32:47.268Z",
+  "checks": "c7e0995838"
+ },
  "https://www.fightful.com/wrestling/tna-victory-road-announced-as-live-special-on-amc": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-29T19:32:46.675Z"
+ },
+ "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post": {
+  "reason": "المراجعة رفضته: فعل مثنى («تشيرمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-29T19:31:48.141Z",
+  "tries": 7,
+  "lastTry": "2026-12-29T19:31:48.141Z",
+  "checks": "c7e0995838"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -39,26 +55,10 @@
   "retry": false,
   "at": "2026-12-29T19:31:18.925Z"
  },
- "https://www.ringsidenews.com/tna-victory-road-2027-date-location-revealed-along-return-historic-ecw-arena": {
-  "reason": "المراجعة رفضته: العنوان موضوع عام من غير خبر («مستقبل…»، «آخر المستجدات حول…»، «السبب وراء…») — اكتب اللي حصل أو السبب نفسه أو هيحصل («اتحاد TNA يخطط لتسجيل عروض Xplosion في صالة OVW»)",
-  "retry": true,
-  "at": "2026-12-29T19:20:37.767Z",
-  "tries": 1,
-  "lastTry": "2026-12-29T19:20:37.767Z",
-  "checks": "04fcbba88d"
- },
  "https://www.ringsidenews.com/abyss-allegedly-tried-potty-train-his-cats-use-human-toilet": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-29T19:04:12.982Z"
- },
- "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post": {
-  "reason": "المراجعة رفضته: فعل مثنى («تشيرمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-29T18:45:39.757Z",
-  "tries": 6,
-  "lastTry": "2026-12-29T18:45:39.757Z",
-  "checks": "04fcbba88d"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
