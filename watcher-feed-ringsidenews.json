@@ -1,5 +1,15 @@
 [
   {
+    "id": 802288943,
+    "link": "https://www.ringsidenews.com/ric-flair-shows-backstage-final-wwe-raw-2026/",
+    "date": "Tue, 29 Dec 2026 04:31:00 +0000",
+    "date_gmt": "2026-12-29T04:31:00.000Z",
+    "title": {
+      "rendered": "Ric Flair Shows Up Backstage at Final WWE RAW of 2026"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/ric-flair-shows-up-backstage-at-final-wwe-raw-of-2026-04.jpg?x90124"
+  },
+  {
     "id": 802288940,
     "link": "https://www.ringsidenews.com/wwe-smackdown-spoiler-results-january-1-2027/",
     "date": "Tue, 29 Dec 2026 04:20:59 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Spoiler: Current Frontrunner to Win WWE Women’s Intercontinental Title Ladder Match"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/spoiler-current-frontrunner-to-win-wwe-womens-intercontinental-title-ladder-match-40.jpg?x90124"
-  },
-  {
-    "id": 802288652,
-    "link": "https://www.ringsidenews.com/randy-ortons-current-wwe-return-timeline-amid-tv-absence/",
-    "date": "Mon, 28 Dec 2026 22:21:20 +0000",
-    "date_gmt": "2026-12-28T22:21:20.000Z",
-    "title": {
-      "rendered": "Randy Orton’s Current WWE Return Timeline Amid TV Absence"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/randy-ortons-current-wwe-return-timeline-amid-tv-absence-29.jpg?x90124"
   }
 ]
