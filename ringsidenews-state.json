@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802279165,
-    802279164,
     802279129,
     802279162,
     802279188,
@@ -999,22 +997,11 @@
     802288943,
     802288554,
     802288573,
-    802288985
+    802288985,
+    802288956,
+    802288964
   ],
-  "lastChecked": "2026-12-29T12:43:46.707Z",
+  "lastChecked": "2026-12-29T12:51:51.202Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Bayley Sparks WWE Exit Speculation With Cryptic Video After December 28 RAW",
-      "link": "https://www.ringsidenews.com/bayley-sparks-wwe-exit-speculation-cryptic-video-december-28-raw/",
-      "guid": "https://www.ringsidenews.com/?p=2288956",
-      "pubDate": "Tue, 29 Dec 2026 12:31:57 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/bayley-sparks-wwe-exit-speculation-with-cryptic-video-after-december-28-raw-19.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "WWE Videos",
-        "Bayley"
-      ]
-    }
-  ]
+  "waiting": []
 }
