@@ -1,4 +1,44 @@
 {
+ "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T20:16:16.347Z"
+ },
+ "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T20:16:16.176Z"
+ },
+ "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T20:16:16.008Z"
+ },
+ "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T20:16:15.382Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T20:16:15.039Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T20:16:14.662Z"
+ },
+ "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T20:16:14.470Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T20:16:14.144Z"
+ },
  "https://www.ringsidenews.com/wwe-raw-ranks-7-globally-netflix-december-21-2026": {
   "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
   "retry": false,
@@ -6,46 +46,6 @@
   "tries": 1,
   "lastTry": "2026-12-29T20:12:45.566Z",
   "checks": "c7e0995838"
- },
- "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T20:12:16.183Z"
- },
- "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T20:12:16.050Z"
- },
- "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T20:12:15.915Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T20:12:15.416Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T20:12:15.164Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T20:12:14.917Z"
- },
- "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T20:12:14.810Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T20:12:14.552Z"
  },
  "https://www.ringsidenews.com/tna-victory-road-2027-date-location-revealed-along-return-historic-ecw-arena": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
