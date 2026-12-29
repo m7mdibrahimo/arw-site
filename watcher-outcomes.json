@@ -1,28 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/ricky-morton-provides-update-following-hospitalization": {
+  "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-29T00:23:38.372Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T00:23:38.372Z",
+  "checks": "2179079dc7"
+ },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-29T00:19:23.845Z"
+  "at": "2026-12-29T00:23:11.479Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:19:23.319Z"
+  "at": "2026-12-29T00:23:10.857Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:19:22.978Z"
+  "at": "2026-12-29T00:23:10.452Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:19:22.850Z"
+  "at": "2026-12-29T00:23:10.300Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:19:22.489Z"
+  "at": "2026-12-29T00:23:09.878Z"
  },
  "https://www.ringsidenews.com/ricky-morton-hospitalized-experiencing-shortness-breath-dizziness": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2407,10 +2415,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T17:20:50.968Z"
- },
- "https://www.ringsidenews.com/leon-slater-expected-leave-tna-wrestling-contract-expiration-approaches": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T17:13:39.730Z"
  }
 }
