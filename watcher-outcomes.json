@@ -1,4 +1,39 @@
 {
+ "https://www.fightful.com/wrestling/andrade-el-idolo-offers-advice-on-how-to-connect-with-women": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T18:09:39.306Z"
+ },
+ "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T18:09:02.956Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T18:09:02.575Z"
+ },
+ "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T18:09:02.203Z"
+ },
+ "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T18:09:02.046Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T18:09:01.651Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-29T18:09:01.006Z"
+ },
  "https://www.ringsidenews.com/willie-mack-dishes-cody-rhodes-eating-steak-half-naked-ripping-fart": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -8,36 +43,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-29T18:05:13.139Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T18:04:10.476Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T18:04:10.084Z"
- },
- "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T18:04:09.713Z"
- },
- "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T18:04:09.555Z"
- },
- "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T18:04:09.163Z"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-29T18:04:08.518Z"
  },
  "https://www.ringsidenews.com/willie-mack-reveals-real-reason-behind-wwe-release-shuts-down-marijuana-rumors": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2407,13 +2412,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T03:50:58.014Z"
- },
- "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-21-2026": {
-  "reason": "المراجعة رفضته: الفائز مش مذكور في وصف نزاله (1) — اكتب النزال من المصدر بأسماء الطرفين",
-  "retry": true,
-  "at": "2026-12-22T03:20:06.006Z",
-  "tries": 9,
-  "lastTry": "2026-12-22T03:20:06.006Z",
-  "checks": "7d3038bf1c"
  }
 }
