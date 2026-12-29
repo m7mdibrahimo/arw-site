@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post": {
+  "reason": "المراجعة رفضته: فعل مثنى («تشيرمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-29T16:56:19.897Z",
+  "tries": 2,
+  "lastTry": "2026-12-29T16:56:19.897Z",
+  "checks": "b15a582812"
+ },
  "https://www.fightful.com/wrestling/darby-allin-i-think-its-very-crucial-that-you-stop-and-smell-the-roses-life-is-not-a-checklist": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -38,14 +46,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-29T16:52:10.584Z"
- },
- "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post": {
-  "reason": "المراجعة رفضته: فعل مثنى («تشيرمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-29T16:51:33.822Z",
-  "tries": 1,
-  "lastTry": "2026-12-29T16:51:33.822Z",
-  "checks": "b15a582812"
  },
  "https://www.fightful.com/wrestling/yuki-kamifuku-confirms-she-suffered-elbow-dislocation-in-final-match": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
