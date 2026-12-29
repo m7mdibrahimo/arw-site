@@ -1,36 +1,41 @@
 {
+ "https://www.fightful.com/wrestling/onion-ceo-says-holiday-bowl-was-supposed-to-be-the-sickos-bowl": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T00:30:24.318Z"
+ },
  "https://www.fightful.com/wrestling/ricky-morton-provides-update-following-hospitalization": {
-  "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "reason": "المراجعة رفضته: العنوان موضوع عام من غير خبر («مستقبل…»، «آخر المستجدات حول…»، «السبب وراء…») — اكتب اللي حصل أو السبب نفسه أو هيحصل («اتحاد TNA يخطط لتسجيل عروض Xplosion في صالة OVW»)، كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
   "retry": true,
-  "at": "2026-12-29T00:23:38.372Z",
-  "tries": 1,
-  "lastTry": "2026-12-29T00:23:38.372Z",
+  "at": "2026-12-29T00:28:16.182Z",
+  "tries": 2,
+  "lastTry": "2026-12-29T00:28:16.182Z",
   "checks": "2179079dc7"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2026-12-29T00:23:11.479Z"
+  "at": "2026-12-29T00:27:54.800Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:23:10.857Z"
+  "at": "2026-12-29T00:27:54.267Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:23:10.452Z"
+  "at": "2026-12-29T00:27:53.921Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:23:10.300Z"
+  "at": "2026-12-29T00:27:53.781Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T00:23:09.878Z"
+  "at": "2026-12-29T00:27:53.418Z"
  },
  "https://www.ringsidenews.com/ricky-morton-hospitalized-experiencing-shortness-breath-dizziness": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2410,10 +2415,5 @@
   "tries": 38,
   "lastTry": "2026-12-21T08:30:12.506Z",
   "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/tna-wrestling-couldnt-afford-lose-hardys-due-massive-ticket-merchandise-revenue": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T17:20:50.968Z"
  }
 }
