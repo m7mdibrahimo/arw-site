@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/mina-shirakawa-reveals-how-she-unintentionally-ruined-wedding": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T16:53:02.835Z"
+ },
+ "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post": {
+  "reason": "المراجعة رفضته: فعل مثنى («تشيرمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-29T16:51:33.822Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T16:51:33.822Z",
+  "checks": "b15a582812"
+ },
  "https://www.fightful.com/wrestling/yuki-kamifuku-confirms-she-suffered-elbow-dislocation-in-final-match": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2408,15 +2421,5 @@
   "tries": 1,
   "lastTry": "2026-12-22T02:07:42.882Z",
   "checks": "02fd579429"
- },
- "https://www.wrestlinginc.com/2352588/wwe-raw-december-21-2026-results": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
-  "retry": false,
-  "at": "2026-12-22T01:53:36.116Z"
- },
- "https://www.fightful.com/wrestling/peter-avalon-returns-to-in-ring-action-after-two-years": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T23:42:04.239Z"
  }
 }
