@@ -1,46 +1,54 @@
 {
+ "https://www.fightful.com/wrestling/nwa-powerrr-results-12-26": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-29T04:32:18.604Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T04:32:18.604Z",
+  "checks": "84a3b63f84"
+ },
  "https://www.fightful.com/wrestling/dragon-lee-vs-carmelo-hayes-added-to-1-4-wwe-raw": {
   "reason": "المراجعة رفضته: تاريخ في العنوان مش مذكور في نص الخبر — احذفه أو اكتب التاريخ الصحيح من المصدر",
   "retry": true,
-  "at": "2026-12-29T04:26:21.085Z",
-  "tries": 7,
-  "lastTry": "2026-12-29T04:26:21.085Z",
+  "at": "2026-12-29T04:30:34.895Z",
+  "tries": 8,
+  "lastTry": "2026-12-29T04:30:34.895Z",
   "checks": "84a3b63f84"
  },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T04:25:47.289Z"
+  "at": "2026-12-29T04:30:19.673Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T04:25:47.185Z"
+  "at": "2026-12-29T04:30:19.528Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T04:25:46.934Z"
+  "at": "2026-12-29T04:30:19.162Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T04:25:46.515Z"
+  "at": "2026-12-29T04:30:18.555Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T04:25:46.242Z"
+  "at": "2026-12-29T04:30:18.163Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T04:25:46.137Z"
+  "at": "2026-12-29T04:30:18.011Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T04:25:45.851Z"
+  "at": "2026-12-29T04:30:17.595Z"
  },
  "https://www.fightful.com/wrestling/spoiler-title-change-on-1-1-wwe-smackdown": {
   "reason": "المراجعة رفضته: حروف عربي ملزوقة في حروف إنجليزي جوه نفس الاسم (حصل: «يOH»، «نagai») — اكتب الاسم كله إنجليزي أو كله عربي",
@@ -2413,10 +2421,5 @@
   "tries": 12,
   "lastTry": "2026-12-21T14:25:06.029Z",
   "checks": "4279e32787"
- },
- "https://www.ringsidenews.com/real-reason-hardys-re-signed-tna": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T19:12:19.768Z"
  }
 }

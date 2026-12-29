@@ -1,5 +1,15 @@
 [
   {
+    "id": 345944,
+    "link": "https://www.fightful.com/wrestling/nwa-powerrr-results-12-26/",
+    "date": "2026-12-28T23:30:00",
+    "date_gmt": "2026-12-29T04:30:00",
+    "title": {
+      "rendered": "NWA Powerrr Results (12/26)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/07223643/Screenshot-2026-05-07-at-10.36.28-PM.png"
+  },
+  {
     "id": 345972,
     "link": "https://www.fightful.com/wrestling/spoiler-title-change-on-1-1-wwe-smackdown/",
     "date": "2026-12-28T22:48:11",
@@ -288,15 +298,5 @@
       "rendered": "Fallon Henley Shares How Living Down The Street From Jeff Daniels Helped Encourage Her To Chase Her Wrestling Dream"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/07/01203950/HMKBL-yWUAAyU_A.jpeg"
-  },
-  {
-    "id": 345863,
-    "link": "https://www.fightful.com/wrestling/ftr-tops-2026-pwi-tag-team-150/",
-    "date": "2026-12-28T12:28:14",
-    "date_gmt": "2026-12-28T17:28:14",
-    "title": {
-      "rendered": "FTR Tops 2026 PWI Tag Team 150"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/12215554/HFv-R8cWYAA44Sr.jpg"
   }
 ]
