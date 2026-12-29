@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802279061,
     802279060,
     802279070,
     802279064,
@@ -999,11 +998,22 @@
     802288645,
     802288652,
     802288659,
-    802288637
+    802288637,
+    802288675
   ],
-  "lastChecked": "2026-12-28T23:54:38.047Z",
+  "lastChecked": "2026-12-29T00:13:04.338Z",
   "feedFailures": 0,
   "waiting": [
+    {
+      "title": "Ricky Morton Hospitalized After Experiencing Shortness of Breath and Dizziness",
+      "link": "https://www.ringsidenews.com/ricky-morton-hospitalized-experiencing-shortness-breath-dizziness/",
+      "guid": "https://www.ringsidenews.com/?p=2288685",
+      "pubDate": "Tue, 29 Dec 2026 00:07:47 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/ricky-morton-hospitalized-after-experiencing-shortness-of-breath-and-dizziness-06.jpg?x90124",
+      "categories": [
+        "Indy Wrestling News"
+      ]
+    },
     {
       "title": "WWE RAW Results, Highlights and Key Moments for December 28, 2026",
       "link": "https://www.ringsidenews.com/wwe-raw-results-highlights-key-moments-december-28-2026/",
