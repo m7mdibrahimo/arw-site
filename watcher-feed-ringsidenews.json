@@ -1,5 +1,15 @@
 [
   {
+    "id": 802288940,
+    "link": "https://www.ringsidenews.com/wwe-smackdown-spoiler-results-january-1-2027/",
+    "date": "Tue, 29 Dec 2026 04:20:59 +0000",
+    "date_gmt": "2026-12-29T04:20:59.000Z",
+    "title": {
+      "rendered": "WWE SmackDown Spoiler Results for January 1, 2027"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/spoiler-wwe-stars-return-after-five-month-absence-during-december-11-smackdown-16.jpg?x90124"
+  },
+  {
     "id": 802288810,
     "link": "https://www.ringsidenews.com/jacob-fatu-returns-wwe-raw-attacks-seth-rollins/",
     "date": "Tue, 29 Dec 2026 02:14:57 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Randy Orton’s Current WWE Return Timeline Amid TV Absence"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/randy-ortons-current-wwe-return-timeline-amid-tv-absence-29.jpg?x90124"
-  },
-  {
-    "id": 802288645,
-    "link": "https://www.ringsidenews.com/possible-spoiler-world-tag-team-title-match-december-28-wwe-raw/",
-    "date": "Mon, 28 Dec 2026 22:01:51 +0000",
-    "date_gmt": "2026-12-28T22:01:51.000Z",
-    "title": {
-      "rendered": "Possible Spoiler on World Tag Team Title Match for December 28 WWE RAW"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/possible-spoiler-on-world-tag-team-title-match-for-december-28-wwe-raw-48.jpg?x90124"
   }
 ]
