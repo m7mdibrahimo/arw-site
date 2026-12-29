@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-may-have-made-last-minute-decision-air-rey-mysterios-retirement-match": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-29T13:41:36.175Z",
+  "tries": 2,
+  "lastTry": "2026-12-29T13:41:36.175Z",
+  "checks": "09cef4a6b6"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -33,14 +41,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-29T13:38:24.390Z"
- },
- "https://www.ringsidenews.com/wwe-may-have-made-last-minute-decision-air-rey-mysterios-retirement-match": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-29T13:36:25.033Z",
-  "tries": 1,
-  "lastTry": "2026-12-29T13:36:25.033Z",
-  "checks": "09cef4a6b6"
  },
  "https://www.ringsidenews.com/tna-wrestling-star-confirms-departure-turning-down-new-contract": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
