@@ -66,7 +66,7 @@ test('a story refused for its wording is repaired by the copy editor once, not w
   const second = await run(); // straight away: no waiting, no new writing
   assert.match(second.out, /going straight to the copy editor/);
   assert.doesNotMatch(second.out, /Calling Gemini for Arabic rewriting|next try in/);
-  assert.match(second.prompts.at(-1)!, /مشاكل رصدها الفحص الآلي[^]*لقبين/);
+  assert.match(second.prompts.find((p) => p.includes("المدقق اللغوي ورئيس التحرير"))!, /مشاكل رصدها الفحص الآلي[^]*لقبين/);
   assert.equal(fs.readdirSync('editorial/drafts').length, 0, 'one repair only');
   const third = await run();
   assert.match(third.out, /next try in/);

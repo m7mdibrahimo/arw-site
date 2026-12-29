@@ -1,0 +1,168 @@
+// ── A second look at every published story (INCIDENTS #1945) ──────────────────
+// The owner (2026-12-29): «عايزه هو يفهم من نفسه». Until then a paid assistant read each new story against its source every
+// hour, repaired it and wrote down what to avoid. This does that work inside the news bot itself, with the same free model:
+//   1. two stories a run, newest first, each once, half an hour after it went up: the source page is read again and Gemini
+//      looks only for real mistakes (meaning, names, numbers, spelling, sentences that say nothing);
+//   2. a separate question judges each correction against the source; only the ones it agrees with are applied, through the
+//      same guards as the copy editor, and never if a check likes the story less afterwards;
+//   3. the English phrase that was misread goes to editorial/lessons.json (shown to the model whenever a new source has it),
+//      and a plain misspelling becomes a permanent correction (learn-corrections.ts).
+// Same address, same date, no second social post. Run by hand: npx tsx scripts/second-look.ts --files a.md [--dry-run]
+import fs from "fs";
+import path from "path";
+import { parse, render, deterministic } from "./fix-articles";
+import { applyProofEdits, parseProofEdits, logProofEdits, saveLessons, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
+import { checkArticle } from "./news-qa";
+import { learnCorrections } from "./learn-corrections";
+
+export interface Finding extends ProofEdit { kind?: string; en?: string; wrong?: string; right?: string }
+export interface Tools {
+  ask: (prompt: string) => Promise<string | null>;
+  source: (url: string) => Promise<{ title: string; text: string } | null>;
+  names?: (text: string) => string;
+}
+const NEWS = () => path.join(process.cwd(), "content", "news");
+const DONE = () => path.join(process.cwd(), "editorial", "second-look.json");
+const loadDone = (): Record<string, string> => { try { return JSON.parse(fs.readFileSync(DONE(), "utf-8")).seen || {}; } catch { return {}; } };
+function saveDone(seen: Record<string, string>) {
+  const kept = Object.entries(seen).sort((a, b) => b[1].localeCompare(a[1])).slice(0, 800);
+  fs.mkdirSync(path.dirname(DONE()), { recursive: true });
+  fs.writeFileSync(DONE(), JSON.stringify({ _comment: "الأخبار اللي المراجع الآلي قراها تاني بعد النشر (scripts/second-look.ts)", seen: Object.fromEntries(kept) }, null, 1) + "\n", "utf-8");
+}
+
+/** Published 30 minutes to 36 hours ago and not read again yet, newest first. A results report is rewritten while its show is on
+ *  (live-results-updater.ts, 8 hours), so it is read once that is over. */
+export function waitingStories(now = Date.now()): string[] {
+  const seen = loadDone();
+  const out: { f: string; at: number }[] = [];
+  for (const f of fs.existsSync(NEWS()) ? fs.readdirSync(NEWS()) : []) {
+    if (!f.endsWith(".md") || seen[f]) continue;
+    const head = fs.readFileSync(path.join(NEWS(), f), "utf-8").slice(0, 3000);
+    const at = Date.parse((head.match(/^published_at:\s*"?([^"\n]+)/m) || [])[1] || "");
+    if (Number.isFinite(at) && now - at >= (/^title:.*نتائج/m.test(head) ? 9 * 60 : 30) * 60_000 && now - at <= 36 * 3_600_000 && /^source_url:\s*"?https?:/m.test(head)) out.push({ f, at });
+  }
+  return out.sort((a, b) => b.at - a.at).map(x => x.f);
+}
+
+export function reviewPrompt(title: string, body: string, src: { title: string; text: string }, names: string): string {
+  return `أنت مراجع مستقل في موقع مصارعة عربي. الخبر العربي ده منشور فعلا، ومطلوب منك تقارنه بالمصدر الإنجليزي جملة جملة وتطلع الأخطاء الحقيقية بس.
+
+دور على:
+1. meaning: جملة معناها مختلف عن المصدر (فعل أو صفة أو مدة أو تعبير إنجليزي اتترجم حرفي أو غلط، كلام منسوب لغير صاحبه، حاجة متوقعة اتكتبت كأنها حصلت، معلومة مش في المصدر).
+2. name: اسم مصارع أو عرض أو بطولة غلط أو مكتوب بشكلين.
+3. number: رقم أو تاريخ أو مدة مخالفة للمصدر.
+4. spelling: كلمة فيها غلطة إملائية أو حرف ناقص أو زايد.
+5. grammar: تذكير وتأنيث، أو جملة ناقصة، أو جملة مش مفهومة.
+6. headline: العنوان مبهم أو مخبي الخبر نفسه أو بيقول حاجة النص مابيقولهاش.
+
+القواعد:
+- لو الخبر سليم رجّع قايمة فاضية. ممنوع تعدل جملة صحيحة أو تستبدل كلمة صح بمرادف: التعديل اللي مش بيصلح غلطة حقيقية ضرر.
+- "find" منسوخ حرفيا من الخبر، أقصر جزء فيه الغلطة (أقل من 300 حرف). "replace" نفس الجزء بعد الإصلاح، بفصحى بسيطة، من غير تشكيل، ومن غير صيغة المثنى نهائيا.
+- لأخطاء meaning بس: "en" = الجملة أو التعبير الإنجليزي من المصدر بالحرف (من كلمتين لـ8 كلمات، من غير أسماء أشخاص)، و"wrong" = ترجمته الغلط في الخبر، و"right" = ترجمته الصح. لو الغلطة مالهاش تعبير إنجليزي محدد سيب التلاتة فاضيين.
+
+${editorialGuideForPrompt(`${src.title}\n${src.text}`)}
+${names}
+=== المصدر الإنجليزي ===
+${src.title}
+${src.text.slice(0, 9000)}
+
+=== الخبر المنشور ===
+العنوان: ${title}
+المتن:
+${body}
+
+أعد JSON فقط: {"edits":[{"field":"title|body","kind":"meaning|name|number|spelling|grammar|headline","find":"","replace":"","en":"","wrong":"","right":"","reason":"سبب مختصر"}]}`;
+}
+
+export function judgePrompt(edits: Finding[], src: { title: string; text: string }): string {
+  return `أمامك مصدر إنجليزي وتعديلات مقترحة على ترجمته العربية المنشورة. احكم على كل تعديل لوحده بصرامة.
+"yes" بس لو الشرطين موجودين: النص القديم فيه غلطة حقيقية (معنى مخالف للمصدر، أو إملاء، أو نحو، أو جملة مش مفهومة)، والنص الجديد صحيح ومطابق للمصدر ومن غير أي معلومة زيادة. لو القديم صحيح أو التعديل مجرد مرادف أو انت مش متأكد: "no".
+
+=== المصدر ===
+${src.title}
+${src.text.slice(0, 9000)}
+
+=== التعديلات ===
+${edits.map((e, i) => `[${i}] القديم: ${e.find}\n    الجديد: ${e.replace}`).join("\n")}
+
+أعد JSON فقط: {"verdicts":[{"id":0,"ok":"yes|no"}]}`;
+}
+export function agreed(raw: string | null, edits: Finding[]): Finding[] {
+  if (!raw) return [];
+  try {
+    const j = JSON.parse(raw.trim().replace(/^```(?:json)?\s*|\s*```$/g, ""));
+    const list: any[] = Array.isArray(j) ? j : j?.verdicts || [];
+    return edits.filter((_, i) => list.some(v => Number(v?.id) === i && String(v?.ok).toLowerCase() === "yes"));
+  } catch { return []; }
+}
+
+const enWords = (t: string) => t.trim().split(/\s+/).filter(Boolean);
+/** What is worth remembering: a phrase that is really in the source, with everyday words in it (never just a name). */
+export function lessonOf(e: Finding, sourceText: string): { en: string; wrong: string; right: string } | null {
+  const en = String(e.en || "").trim().replace(/^["'“”]+|["'“”.,]+$/g, ""), wrong = String(e.wrong || "").trim(), right = String(e.right || "").trim();
+  const n = enWords(en).length;
+  if (e.kind !== "meaning" || n < 2 || n > 8 || !wrong || !right || wrong === right || wrong.length > 90 || right.length > 90) return null;
+  if (!/[ء-ي]/.test(right) || !/[ء-ي]/.test(wrong) || enWords(en).filter(w => /^[a-z]/.test(w)).length < 2) return null;
+  const flat = (t: string) => t.toLowerCase().replace(/[‘’ʼ]/g, "'").replace(/\s+/g, " ");
+  if (!flat(sourceText).includes(flat(en))) return null;
+  // a lesson that breaks the site's own rules would teach the mistake the checks refuse
+  if (!wordingIsClean(right)) return null;
+  return { en, wrong, right };
+}
+
+export async function secondLook(tools: Tools, opts: { files?: string[]; limit?: number; dryRun?: boolean; now?: number } = {}): Promise<{ read: number; fixed: number; lessons: number }> {
+  const files = opts.files || waitingStories(opts.now).slice(0, opts.limit ?? 2);
+  const seen = loadDone();
+  const total = { read: 0, fixed: 0, lessons: 0 };
+  for (const file of files) {
+    const at = path.join(NEWS(), file);
+    const raw = fs.existsSync(at) ? fs.readFileSync(at, "utf-8") : "";
+    const p = raw ? parse(raw) : null;
+    const url = (raw.match(/^source_url:\s*"?([^"\n]+)/m) || [])[1];
+    const done = () => { if (!opts.dryRun) { seen[file] = new Date(opts.now ?? Date.now()).toISOString(); saveDone(seen); } };
+    if (!p || !url) { done(); continue; }
+    const src = await tools.source(url).catch(() => null);
+    // no page, or a page that isn't the story: nothing to compare with — never judged from memory
+    if (!src || src.text.length < 200) { console.log(`[SecondLook] ${file}: the source page didn't answer.`); if (Date.now() - p.date > 20 * 3_600_000) done(); continue; }
+    const text = `${src.title}\n${src.text}`;
+    const answer = await tools.ask(reviewPrompt(p.title, p.body, src, tools.names?.(text) || ""));
+    const found = parseProofEdits(answer) as Finding[] | null;
+    if (!found) { console.log(`[SecondLook] ${file}: no readable answer — next run.`); break; }
+    total.read++;
+    const candidates = found.filter(e => e.field !== "tags" && e.find.trim() && (e.field === "title" ? p.title : p.body).includes(e.find.trim())).slice(0, 10);
+    const sure = candidates.length ? agreed(await tools.ask(judgePrompt(candidates, src)), candidates) : [];
+    if (!sure.length) { console.log(`[SecondLook] ${file}: ${candidates.length ? `${candidates.length} doubt(s), none confirmed` : "clean"}.`); done(); continue; }
+    const before = { title: p.title, body: p.body, tags: p.tags };
+    const errors = (d: typeof before) => checkArticle(d.title, d.body, d.tags, { source: p.source }).filter(i => i.severity === "error").length;
+    let draft = before; const applied: Finding[] = [];
+    // one at a time: a correction the checks don't like is left out without losing the others
+    for (const e of sure) {
+      const next = applyProofEdits(draft, [e], text, e.kind !== "name" && e.kind !== "spelling");
+      if (!next.applied.length || errors(deterministic(next.article)) > errors(deterministic(draft))) continue;
+      draft = next.article; applied.push({ ...e, ...next.applied[0] });
+    }
+    const lessons = sure.map(e => lessonOf(e, text)).filter((l): l is NonNullable<typeof l> => !!l);
+    console.log(`[SecondLook] ${file}: ${applied.length}/${candidates.length} corrected, ${lessons.length} lesson(s)${applied.length ? `\n    ${applied.map(e => `«${e.find}» → «${e.replace}» (${e.reason || e.kind})`).join("\n    ")}` : ""}`);
+    if (!opts.dryRun) {
+      if (applied.length) {
+        const next = render(p, deterministic(draft));
+        const check = parse(next);
+        if (check && check.title && check.body.length > p.body.length * 0.6) { fs.writeFileSync(at, next, "utf-8"); total.fixed++; }
+        logProofEdits(file, applied.map(({ field, find, replace, reason, kind }) => ({ field, find, replace, reason, ...(kind === "spelling" ? { confirmed: "spelling" as const } : {}) })));
+        for (const l of learnCorrections()) console.log(`[SecondLook] learned for good: ${l.wrong} → ${l.right}`);
+      }
+      if (lessons.length) { saveLessons(lessons); total.lessons += lessons.length; }
+    }
+    done();
+  }
+  return total;
+}
+
+if (require.main === module) {
+  const args = process.argv.slice(2), at = args.indexOf("--files");
+  import("./fightful-watcher").then(async (m) => {
+    const r = await secondLook({ ask: (p) => m.queryGemini(p, true, 0.1, 4000), source: m.sourcePage, names: m.buildNamesGlossaryHint },
+      { files: at === -1 ? undefined : args[at + 1].split(","), dryRun: args.includes("--dry-run") });
+    console.log(r);
+  }).catch(e => { console.error(e); process.exit(1); });
+}

@@ -13,7 +13,40 @@ import { loadCorrections, applyCorrections, checkArticle, tokens, jaccard, type 
 
 const EDITORIAL_DIR = path.join(process.cwd(), "editorial");
 
-export function editorialGuideForPrompt(): string {
+// ── Lessons the bots teach themselves (INCIDENTS #1945) ──────────────────────
+// The owner (2026-12-29): «مش عايزه يفضل معتمد عليك عايزه هو يفهم من نفسه». scripts/second-look.ts reads every published
+// story against its source again; what an English phrase was wrongly turned into is kept here with the right wording, and
+// shown to Gemini only when a new source has that same phrase — so one mistake is enough to learn from.
+export interface Lesson { en: string; wrong: string; right: string; times: number; at: string }
+const lessonsFile = () => path.join(process.cwd(), "editorial", "lessons.json");
+export const MAX_LESSONS = 1500;
+export function loadLessons(): Lesson[] {
+  try { return JSON.parse(fs.readFileSync(lessonsFile(), "utf-8")).lessons || []; } catch { return []; }
+}
+const enKey = (t: string) => t.toLowerCase().replace(/[\u2018\u2019\u02BC]/g, "'").replace(/\s+/g, " ").trim();
+const enIn = (phrase: string, source: string) => new RegExp(`(?<![a-z0-9])${enKey(phrase).replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![a-z0-9])`).test(source);
+export function saveLessons(found: { en: string; wrong: string; right: string }[], now = new Date()): number {
+  const all = loadLessons();
+  let added = 0;
+  for (const f of found) {
+    const old = all.find(l => enKey(l.en) === enKey(f.en));
+    if (old) { old.times++; old.at = now.toISOString(); if (old.wrong !== f.wrong) { old.wrong = f.wrong; old.right = f.right; } }
+    else { all.push({ en: f.en.trim(), wrong: f.wrong, right: f.right, times: 1, at: now.toISOString() }); added++; }
+  }
+  // the most repeated and the newest stay
+  all.sort((a, b) => b.times - a.times || b.at.localeCompare(a.at));
+  fs.mkdirSync(path.dirname(lessonsFile()), { recursive: true });
+  fs.writeFileSync(lessonsFile(), JSON.stringify({ _comment: "ترجمات غلط لقاها المراجع الآلي بعد النشر، وبتتعرض على الموديل لما نفس الجملة الإنجليزية تيجي تاني (scripts/second-look.ts)", lessons: all.slice(0, MAX_LESSONS) }, null, 1) + "\n", "utf-8");
+  return added;
+}
+export function lessonsForSource(sourceText: string, max = 25): string {
+  if (!sourceText) return "";
+  const src = enKey(sourceText);
+  const hits = loadLessons().filter(l => enIn(l.en, src)).slice(0, max);
+  return hits.length ? `\n## جمل في المصدر ده اتترجمت غلط قبل كده (لا تكرر الغلط)\n${hits.map(l => `- "${l.en}" ← ✅ ${l.right} (❌ ${l.wrong})`).join("\n")}\n` : "";
+}
+
+export function editorialGuideForPrompt(sourceText = ""): string {
   let guide = "";
   try {
     guide = fs.readFileSync(path.join(EDITORIAL_DIR, "style-guide.md"), "utf-8");
@@ -23,11 +56,11 @@ export function editorialGuideForPrompt(): string {
   // Pattern rules (mostly show/federation names) are applied automatically after
   // writing, but Gemini should also learn the approved form itself.
   const approved = [...new Set(corrections.filter(c => c.regex && c.right && (/[A-Za-z]/.test(c.right) || c.right.includes(" "))).map(c => c.right))];
-  return `${guide}\n\n## صيغ ممنوعة وتصحيحها (أخطاء وصلت للموقع من قبل — لا تكررها أبداً)\n${never.join("\n")}\n\n## أسماء تُكتب دائماً بهذه الصيغة بالضبط (لا تعرّبها ولا تغيّرها)\n${approved.join("، ")}\n`;
+  return `${guide}\n\n## صيغ ممنوعة وتصحيحها (أخطاء وصلت للموقع من قبل — لا تكررها أبداً)\n${never.join("\n")}\n\n## أسماء تُكتب دائماً بهذه الصيغة بالضبط (لا تعرّبها ولا تغيّرها)\n${approved.join("، ")}\n${lessonsForSource(sourceText)}`;
 }
 
 export interface ArticleDraft { title: string; body: string; tags: string[] }
-export interface ProofEdit { field: "title" | "body" | "tags"; find: string; replace: string; reason?: string }
+export interface ProofEdit { field: "title" | "body" | "tags"; find: string; replace: string; reason?: string; confirmed?: "spelling" }
 
 export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sourceText: string, namesHint: string, issues: QaIssue[]): string {
   const issueLines = issues.map(i => `- [${i.field}] ${i.message}: «${i.excerpt}»`).join("\n");
@@ -62,7 +95,7 @@ export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sour
 - للوسوم: "find" هو الوسم كاملاً كما هو، و"replace" هو الوسم المصحح.
 - إذا كان الخبر سليماً تماماً أعد قائمة فارغة.
 
-${editorialGuideForPrompt()}
+${editorialGuideForPrompt(`${sourceTitle}\n${sourceText}`)}
 ${namesHint ? `\n${namesHint}\n` : ""}
 ${issueLines ? `\nمشاكل رصدها الفحص الآلي ويجب إصلاحها:\n${issueLines}\n` : ""}
 === المصدر الإنجليزي ===
@@ -227,7 +260,7 @@ export function editBorrowsAName(find: string, replace: string, text: string): b
   });
 }
 
-export function editIsAnImprovement(find: string, replace: string): boolean {
+export function editIsAnImprovement(find: string, replace: string, judged = false): boolean {
   if (find.replace(DIACRITICS, "") === replace.replace(DIACRITICS, "")) return false;
   // «الراحل» before a known deceased legend is correct — never remove it (seen:
   // «الأسطورة الراحل إيدي غيريرو» → «الأسطورة إيدي غيريرو»).
@@ -242,7 +275,7 @@ export function editIsAnImprovement(find: string, replace: string): boolean {
   if (applyCorrections(replace) !== replace) return false; // introduces a known-wrong form
   // A transliterated name → its approved English form («كراون جويل» → «Crown Jewel») is a real fix.
   const toApprovedLatin = !/[A-Za-z]/.test(find) && isApprovedLatin(replace);
-  if (!toApprovedLatin && !isMinimalFix(find, replace)) return false;
+  if (!toApprovedLatin && !judged && !isMinimalFix(find, replace)) return false;
   // Never undo an approved spelling (seen: "ذا يانغ باكس" → "يانغ باكس").
   if (approvedNames().some(n => find.includes(n) && !replace.includes(n))) return false;
   const codes = (t: string) => new Set(checkArticle("عنوان عربي للفحص فقط", t + QA_PROBE_PAD, []).filter(i => i.severity === "error").map(i => i.code));
@@ -296,7 +329,8 @@ export function editAddsADate(find: string, replace: string, story: string): boo
   return days(replace).length > days(find).length && days(replace).some((d) => !known.has(d));
 }
 
-export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourceText = ""): { article: ArticleDraft; applied: ProofEdit[] } {
+/** `judged`: a second question compared this very edit with the source and agreed, so «ليعنا الله» may become «كان الله في عوننا». */
+export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourceText = "", judged = false): { article: ArticleDraft; applied: ProofEdit[] } {
   const out = { title: article.title, body: article.body, tags: [...article.tags] };
   const applied: ProofEdit[] = [];
   // The same text proposed with two different replacements is ambiguous (seen
@@ -319,7 +353,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if (!sourceText && editBorrowsAName(find, replace, `${article.title}\n${article.body}`)) continue;
     // The owner's rule: Paige is «بايج» and Saraya is «سارايا», each exactly as the source says.
     if ((/بايج/.test(find) && !/بايج/.test(replace) && /سارايا/.test(replace)) || (/سارايا/.test(find) && !/سارايا/.test(replace) && /بايج/.test(replace))) continue;
-    if (!editIsAnImprovement(find, replace)) continue;
+    if (!editIsAnImprovement(find, replace, judged)) continue;
     // «آخر حلقة من العرض في عام 2026» → «آخر حلقة من عرض في عام 2026», «حلقة 29 ديسمبر من عرض WWE NXT» → «عرض 29 ديسمبر من
     // عرض WWE NXT»: the word rule broke two right sentences of a live story (INCIDENTS #1753).
     const brokenShow = /(?<![ء-ي])عرض\s+(?:\d{1,2}\s+)?[ء-ي]+\s+من\s+(?:ال)?عرض(?![ء-ي])|(?<![ء-ي])من\s+عرض\s+(?:في|خلال|يوم|عام)(?![ء-ي])/;
@@ -576,6 +610,86 @@ export function recordDuplicate(sourceUrl: string, matchedFile: string, reason: 
 
 const LOG_FILE = path.join(EDITORIAL_DIR, "proofread-log.jsonl");
 /** Every correction the AI copy editor made — recurring ones belong in corrections.json. */
+// ── Repairing one sentence instead of losing the story (INCIDENTS #1945) ─────
+const PROBE_TITLE = "عنوان عربي للفحص فقط";
+/** Checks about the whole text («too short») say nothing about one sentence: whatever a clean sentence also gets is left out. */
+let wholeText: Set<string> | null = null;
+const wordingErrors = (t: string, codes?: string[]) => {
+  const errors = (x: string) => checkArticle(PROBE_TITLE, x + QA_PROBE_PAD, []).filter(i => i.severity === "error" && i.field === "body");
+  wholeText ||= new Set(errors("تحدث كودي رودز عن العرض الأخير.").map(i => i.code));
+  return errors(t).filter(i => (!codes || codes.includes(i.code)) && !wholeText!.has(i.code));
+};
+/** No dual, no broken word…: a phrase the site itself would accept. */
+export const wordingIsClean = (t: string): boolean => !wordingErrors(t).length;
+export interface BrokenPiece { field: "title" | "body"; text: string; problems: string[] }
+/** The very sentences a blocking check refuses, each with what is wrong with it. */
+export function brokenPieces(article: ArticleDraft, codes: string[]): BrokenPiece[] {
+  const out: BrokenPiece[] = [];
+  const title = checkArticle(article.title, article.body, article.tags).filter(i => i.severity === "error" && i.field === "title" && codes.includes(i.code));
+  if (title.length) out.push({ field: "title", text: article.title, problems: title.map(i => `${i.message} «${i.excerpt}»`) });
+  const seen = new Set<string>();
+  for (const line of article.body.split("\n")) {
+    if (!line.trim() || /^(https?:|<|!\[|#)/.test(line.trim()) || !wordingErrors(line, codes).length) continue;
+    const parts = line.split(/(?<=[.؟!])\s+/).filter(p => wordingErrors(p, codes).length);
+    for (const text of parts.length ? parts : [line]) {
+      if (seen.has(text)) continue;
+      seen.add(text);
+      out.push({ field: "body", text, problems: wordingErrors(text, codes).map(i => `${i.message} «${i.excerpt}»`) });
+    }
+  }
+  return out.slice(0, 12);
+}
+/** A rewritten sentence is taken only when it says the same: every number, English word and known name still there, nothing new. */
+export function repairIsSafe(before: string, after: string, codes: string[], sourceText: string): boolean {
+  const text = after.trim();
+  if (!text || text === before.trim() || text.includes("\n") || text.length < before.trim().length * 0.5 || text.length > before.trim().length * 1.7 + 20) return false;
+  if (DIACRITICS.test(text)) { DIACRITICS.lastIndex = 0; return false; }
+  const has = new Set([...latinWords(text), ...numbers(text)]);
+  if (![...latinWords(before), ...numbers(before)].every(t => has.has(t))) return false;
+  if (!editIsGrounded(`${before} 2`, text, sourceText)) return false; // «نزالين» → «نزالات (2)»
+  if (approvedNames().some(n => before.includes(n) && !text.includes(n))) return false;
+  if ((before.match(/[«»]/g) || []).length !== (text.match(/[«»]/g) || []).length) return false;
+  return true;
+}
+/**
+ * About 70 stories in eight days were refused by a wording check (a dual verb in one sentence, mostly) and many never went out:
+ * asking for the whole text again brought new duals in other places. Only the refused sentences are sent, with the reason.
+ */
+export async function repairWording(article: ArticleDraft, codes: string[], sourceText: string, ask: (prompt: string) => Promise<string | null>, rounds = 2): Promise<{ article: ArticleDraft; repaired: ProofEdit[] }> {
+  const out = { ...article, tags: [...article.tags] };
+  const repaired: ProofEdit[] = [];
+  for (let round = 0; round < rounds; round++) {
+    const pieces = brokenPieces(out, codes);
+    if (!pieces.length) break;
+    const answer = await ask(`أنت محرر لغوي في موقع مصارعة عربي. الجمل دي اترفضت من الفحص الآلي، وكل جملة مكتوب معاها السبب. أعد كتابة كل جملة بفصحى بسيطة بحيث يختفي السبب ويفضل المعنى نفسه بالظبط.
+
+القواعد:
+- نفس المعلومات: كل اسم ورقم وتاريخ وكلمة إنجليزية في الجملة يفضلوا زي ما هم، ومن غير أي معلومة جديدة.
+- ممنوع صيغة المثنى نهائيا (اسم أو فعل أو ضمير). شخصان = جمع («أعلن فلان وفلان أنهم سيشاركون») أو كرر الاسم. «نزالين» = «نزالات» أو اذكر النزالات بأسمائها. «عامين» = «سنتي» ممنوعة، اكتب «24 شهرا» أو اذكر السنين.
+- من غير تشكيل، ومن غير شرح، ونفس علامات «» لو موجودة.
+
+${pieces.map((p, i) => `[${i}] ${p.field === "title" ? "(عنوان الخبر) " : ""}${p.text}\n    سبب الرفض: ${p.problems.join(" / ")}`).join("\n")}
+
+المصدر الإنجليزي للرجوع إليه:
+${sourceText.slice(0, 4000)}
+
+أعد JSON فقط: {"fixed":[{"id":0,"text":"الجملة بعد الإصلاح"}]}`);
+    let fixed: any[] = [];
+    try { const j = JSON.parse(String(answer || "").trim().replace(/^```(?:json)?\s*|\s*```$/g, "")); fixed = Array.isArray(j) ? j : j?.fixed || []; } catch { /* unreadable: nothing changes */ }
+    if (!answer) break;
+    for (const f of fixed) {
+      const p = pieces[Number(f?.id)];
+      const text = applyCorrections(String(f?.text || "").trim());
+      if (!p || !repairIsSafe(p.text, text, codes, sourceText)) continue;
+      const next = p.field === "title" ? { ...out, title: text } : { ...out, body: out.body.split(p.text).join(text) };
+      if (brokenPieces(next, codes).length >= brokenPieces(out, codes).length && round === rounds - 1) continue;
+      out.title = next.title; out.body = next.body;
+      repaired.push({ field: p.field, find: p.text, replace: text, reason: "جملة اترفضت من الفحص واتصلحت لوحدها" });
+    }
+  }
+  return { article: out, repaired };
+}
+
 export function logProofEdits(file: string, applied: ProofEdit[]) {
   if (!applied.length) return;
   fs.mkdirSync(EDITORIAL_DIR, { recursive: true });

@@ -10,7 +10,7 @@ import { runTimeUp, RUN_MINUTES } from "./waiting-stories";
 import { repairTanweenFa } from "../lib/tanween-fa.cjs";
 import { sourceGivesDay, tapedNotHeld, womenWinnersPronouns, underTwoWeeksNotFewWeeks, queenNotDaughter, longestReignIsRecord, titleChangeSaid, yearsToComeNotSoon, plankNotStick, runSheetIsPlanned, scheduleListDropped, unlikelyNotUnsure, dropUnsourcedFalls, womanChampionMark, intimidatingNotScary, reportNamed, workEthicNotMorals, dropHeadlineOnlyFeud, ministryIsReligious, dropGoneTweets, dropUnsupportedPromotion, moveTakenNotPerformed, withIsAccompanied, noInventedTwice, interviewOutletNamed, costHerMatch, sourceDatesShow, adviceInTitle, criedAndTagged, ampersandTitleInEnglish, callsAreCommentary, veteranNotFighter, safetyNotWisdom, hostInEnglishTitle, recentlyIsDated, headlinePercentInBody, experienceNotSaid, likeListFromSource, looseQuotesToSource, philBrooksIsPunk, tournamentWonNotFinal, happyToHaveNotFirstPick, championNotInSource, teamListMemberFromSource, faceFirstNotFaceToFace, separatingIsDistance, backstageAgents, womenPluralForms, notGoingToDoAndBuildTo, cuteIsMockery, sidesNotTotal, fixFirstNameWithExtraLetters, weekNotNight, oneOnTwoNotTripleThreat, soonerThanThought, latestEpisodeOnlyIfSaid, miniatureWeaponsNotFurniture, thrilledNeedsSpeaker, dropRepeatedArabicQuote, believesNotConfirms, globalHeroNotChampion, reportedBackstage, teasedByHimselfNotReports, voicemailNotInSource, diedInstantlyNotInSource, returnSoonNotInSource, texasDeathNamed, revealerInTitle, bigShowNotLiveEvent, fullNameForLee, fixTeamListFirstName, nicknameNotTitle, triosNotTripleThreat, reviewCrewNamed, heldAfterPublish, healthReasonNotInSource, observerRadioNotReport, gorillaNotControlRoom, rallyIsNotTheShow, leftWithNotRetained, ageDecadeFromSource, stillScheduled, notOneOfThem, fixNotLastShowOfYear, twoOfThreeFalls, keepSeemsSplit, keepNearlyYears, chopIsNotKnockout, mournsNotComments, fixMetEachOther, fixInventedMoreThan, nameCreditedOutlet, lostNotStripped, videoNotPhoto, fixWinnerSurnameFromGlossary, hardcoreIsNotBloody, championCalledRival, liveEventCardOnTv, namePWInsider, fixMyReasonInQuote, dropInlineWinner, dropVpnAdvert, demoteMainEventWhileOn, fixInventedEntrantCount, fixMostOfYearAsWhole, fixArenaColiseo, fixTournamentAsNewTitle, fixDroppedSurnames, weekdayNotInSource, nameTheProgramme, dropPromotionAfterName, careerChangeNotInSource, addressIsNotVenue, returnDateNotAnnounced, fixOfferedHelp, restoreEnglishTitle, fixExAsOpponent, fixCountInEachMatch, mentionsDeath, dropUnsourcedNoComment, dropUnsourcedMainEvent, fixMultiTimeAsFormer, fixJustOverAWeek, fixPreviousRatingDay, fixSpanAlreadyPassed, fixWeekendAsWeekly, fixGuessedNiece, fixWrongWorldChampion, dropDanglingSpeaker, fixTwoNamesSingularVerb, tapingResultsTitle, inventedMatchGloss, independentNotInSource, challengerSwapped, closedWrittenAsOpened, conditionLeftVague, fixBlendedSurnames, ccoNotOperations, shotsTakenWrittenAsGiven, earlierStatementAsClosing, womensTitleFromSource, worldTagTitleFromSource, splitGluedTags, currentWorkPromotion, nextMonthIsThisMonth, quoteSpeakerMissing, speakerCalledSource, behindWrittenAsAhead, stableSwappedFromEnglish, confusableSwappedFromEnglish, fixDecadeFromEnglish, tonyKhanTweetMisattributed, BLOCKING_QA_CODES, RETRYABLE_QA_CODES, resultsTitleOutcome, liveEventInResults, fixTitleSubjectGender, numberWordsInTitle, applyCorrections, decodeHtmlEntities, autoFix, criticismNotComments, megalomaniacNotControlFreak, oneOfTheBestInQuote, outletPraiseNotHisWords, spelledAgesToDigits, spelledMoneyToDigits, checkArticle, noWinnerLines, NO_WINNER_VALUE, isHeadlineTag, isJunkTag, loadNews, tonightInTitle, dropTimezoneFromTitle, shelvedNotCancelled, forumIsAVenue, mvpIsWholeRoster, walkedAwayNotQuit, vinceIsRusso, cleanSpoilerNote, ageNotInSource, agoSpanNotInSource, careerStartNotInSource, claimNotInSource, promotionLabelNotInSource, showEventFromBrandLabel, titleSegmentAsMatch, titleCauseNotInSource, quotedTitleNotInSource, upcomingTitleAsDone, wrestlerNotInSource, mainWrestlerMissing, fixNearGlossaryNames, fixSwappedSurnames, threeWayAsCount, snapTagsToStoryNames, fixShortenedFirstNames, fixEnforcerAsReferee, fixJoinedListedNames, fixLetterDigitHandles, timeLimitWinAsDraw, podcastNameTranslated, fixYouWereQuote, fixElijahAsIlya, fixUnsourcedSurgerySuccess, fixEventCalledMovie, fixDivasChampion, fixFormerTntChampion, keepHeadlineDoubt, fixWelterweightAsLightweight, seriesTitleTranslated, demoteUnplayedMainEvent, fixEasternTimeAsLocal, fixGroupStageAsTournamentEnd, mainEventNotLastResult, champDqLossAsDefense, dqWinAsTitleChange, weaponsMatchNotInSource, shortSourceAllowsShortBody, dropRepeatedEnglishQuote, tweetDateAsShowDate, titleChangeWrittenAsDefense, endProseParagraphs, type NewsFile } from "./news-qa";
 import {
-  editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, findDuplicateCandidates,
+  editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, repairWording, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, sameDeathStory, isKnownDuplicate, recordDuplicate, logProofEdits,
   type ArticleDraft, type ProofEdit,
 } from "./editorial";
@@ -145,6 +145,8 @@ export function storyRank(title: string): number {
  * while Zilla Fatu's John Cena Classic win and the show's own results waited until morning (INCIDENTS #1667).
  */
 const REFUSED = "المراجعة رفضته:";
+// a date is judged against the source further down, never by rewriting its sentence
+const REPAIRABLE_CODES = BLOCKING_QA_CODES.filter((c) => !["show_wrong_day", "title_date_not_in_body", "body_too_short"].includes(c));
 const NO_GEMINI = "خدمة الكتابة بالذكاء الاصطناعي مردتش، هيتحاول تاني";
 export function writingOrder<T>(oldestFirst: T[], title: (x: T) => string, link: (x: T) => string, note = outcomeOf): T[] {
   const starved = oldestFirst.some((x) => { const n = note(link(x) || ""); return n?.retry && n.reason === NO_GEMINI; });
@@ -2102,6 +2104,32 @@ const GEMINI_MODEL = process.env.GEMINI_MODEL || "gemini-3.5-flash-lite";
 const GEMINI_FALLBACK_MODELS = (process.env.GEMINI_FALLBACK_MODELS || "gemini-3.6-flash,gemini-flash-latest,gemini-3.1-flash-lite,gemini-3.8-flash")
   .split(",").map(s => s.trim()).filter(m => m && m !== GEMINI_MODEL);
 const DAILY_CALLS_PER_KEY = 480;
+// Google retires its models every few months. The main one answering 404 was asked three times on every key and the fallbacks
+// were never tried, so the day it goes no news at all would be written — and nobody is there to change the name (INCIDENTS
+// #1945). Now a retired model is left for the run and, when every model written above is gone, Google's own list says which to use.
+const goneModels = new Set<string>();
+const isModelGone = (status: number, body: string) => status === 404 || (status === 400 && /model/i.test(body) && /not found|not supported|deprecated|no longer|retired|shut ?down/i.test(body));
+const isKeyRefused = (status: number, body: string) => status === 401 || status === 403 || (status === 400 && !/INVALID_ARGUMENT/.test(body)) || /API[_ ]?key/i.test(body);
+/** Newest first, the light ones (biggest free quota) before the others; previews, picture and voice models never. */
+export function usableModels(list: { name?: string; supportedGenerationMethods?: string[] }[]): string[] {
+  return (list || [])
+    .filter(m => (m.supportedGenerationMethods || []).includes("generateContent"))
+    .map(m => String(m.name || "").replace(/^models\//, "").match(/^gemini-(\d+(?:\.\d+)?)-flash(-lite)?$/))
+    .filter((m): m is RegExpMatchArray => !!m)
+    .sort((a, b) => Number(!!b[2]) - Number(!!a[2]) || Number(b[1]) - Number(a[1]))
+    .map(m => m[0]);
+}
+let listedModels: string[] | null = null;
+async function modelsFromGoogle(apiKey: string): Promise<string[]> {
+  if (listedModels) return listedModels;
+  try {
+    const res = await fetch("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", { headers: { "x-goog-api-key": apiKey } });
+    if (!res.ok) return [];
+    listedModels = usableModels(((await res.json()) as any).models).slice(0, 4);
+    console.warn(`[Watcher] 🔎 The models written in the code are gone; Google's list says: ${listedModels.join(", ") || "none"}`);
+    return listedModels;
+  } catch { return []; }
+}
 const exhaustedKeys = new Set<string>(); // out of the MAIN model's daily quota (the fallbacks have their own)
 const invalidKeys = new Set<string>(); // rejected (400/401/403): no model gets it again this run
 const fallbackOut = new Set<string>(); // «key|model» pairs out of that fallback's quota
@@ -2130,15 +2158,19 @@ export async function englishCatchUp(outlets: string[] = ["Fightful", ""], limit
   if (!ENGLISH_EDITION) return 0;
   try { dedupeEnglishEditions(); pruneDuplicateOrphanEnglish(); syncEnglishFromArabic(); } catch (e: any) { console.warn("[English] sync skipped:", e?.message || e); } // no request: always
   if (geminiQuotaExhausted() || newsBotsPaused()) return 0;
-  return catchUpEnglishEditions(queryGemini, async (url) => {
+  return catchUpEnglishEditions(queryGemini, sourcePage, limit, outlets).catch((e) => { console.warn("[English] catch-up skipped:", e?.message || e); return 0; });
+}
+/** The source page of a published story, read again as text. */
+export async function sourcePage(url: string): Promise<{ title: string; text: string } | null> {
     const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (compatible; ArabWrestlingBot/1.0)" }, signal: AbortSignal.timeout(20000) }).catch(() => null);
     if (!res || !res.ok) return null;
     const html = await res.text();
     const title = (html.match(/<meta[^>]+property="og:title"[^>]+content="([^"]+)"/i) || html.match(/<title>([^<]+)<\/title>/i) || [])[1] || "";
     const main = (html.match(/<article[\s\S]*?<\/article>/i) || html.match(/<div[^>]+class="[^"]*(?:entry-content|article-content|post-content)[^"]*"[\s\S]*?<\/div>\s*<\/div>/i) || [html])[0];
     return { title: title.replace(/&amp;/g, "&").replace(/&#8217;|&#039;/g, "'"), text: htmlToPlainText(main) };
-  }, limit, outlets).catch((e) => { console.warn("[English] catch-up skipped:", e?.message || e); return 0; });
 }
+/** How much of the day's Gemini requests is already used, 0–1. */
+export function geminiDayUsed(): number { return (loadState().apiCallsToday || 0) / (DAILY_CALLS_PER_KEY * Math.max(1, API_KEYS.length)); }
 
 export function geminiQuotaExhausted(): boolean {
   return geminiBlocked || (API_KEYS.length > 0 && API_KEYS.every(k => exhaustedKeys.has(k)));
@@ -2175,7 +2207,7 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
     let overloaded = false;
     // A key out of the main model's daily quota still has each fallback's own quota: it skips
     // straight to them (2026-09-28: two of four keys ran out and half the writing power sat idle).
-    for (let attempt = 0; attempt < 3 && !exhaustedKeys.has(apiKey); attempt++) {
+    for (let attempt = 0; attempt < 3 && !exhaustedKeys.has(apiKey) && !goneModels.has(GEMINI_MODEL); attempt++) {
       try {
         const url = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent`;
         const res = await fetch(url, {
@@ -2206,7 +2238,8 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
         if (!res.ok) {
           const errText = await res.text();
           console.warn(`[Watcher] ${GEMINI_MODEL} returned ${res.status} on key #${index + 1}:`, errText.slice(0, 160));
-          if (res.status === 400 || res.status === 401 || res.status === 403) {
+          if (isModelGone(res.status, errText)) { goneModels.add(GEMINI_MODEL); break; }
+          if ((res.status === 400 || res.status === 401 || res.status === 403) && isKeyRefused(res.status, errText)) {
             exhaustedKeys.add(apiKey); // invalid/revoked key: never retry it this run
             invalidKeys.add(apiKey);
             break;
@@ -2231,8 +2264,14 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
       }
     }
     // The main model is overloaded, or this key is out of its quota: same request, other models, this key.
-    if ((overloaded || exhaustedKeys.has(apiKey)) && !invalidKeys.has(apiKey)) {
-      for (const model of GEMINI_FALLBACK_MODELS) {
+    if ((overloaded || exhaustedKeys.has(apiKey) || goneModels.has(GEMINI_MODEL)) && !invalidKeys.has(apiKey)) {
+      const tried = new Set<string>();
+      const others = async () => {
+        const left = GEMINI_FALLBACK_MODELS.filter(m => !goneModels.has(m));
+        return left.length || !goneModels.has(GEMINI_MODEL) ? left : (await modelsFromGoogle(apiKey)).filter(m => !goneModels.has(m));
+      };
+      for (let list = await others(), model = list[0]; model; list = await others(), model = list.find(m => !tried.has(m))!) {
+        tried.add(model);
         if (fallbackOut.has(`${apiKey}|${model}`)) continue;
         try {
           const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
@@ -2242,14 +2281,15 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
               contents: [{ parts: [{ text: prompt }] }],
               generationConfig: {
                 temperature,
-                maxOutputTokens,
-                thinkingConfig: { thinkingBudget: 0 },
+                // a model from Google's own list may not take this switch, so it gets room to think instead
+                ...(listedModels?.includes(model) ? { maxOutputTokens: maxOutputTokens * 3 } : { maxOutputTokens, thinkingConfig: { thinkingBudget: 0 } }),
                 ...(jsonMode ? { responseMimeType: "application/json" } : {}),
               },
             }),
           });
           if (!res.ok) {
-            const body = res.status === 429 ? await res.text().catch(() => "") : "";
+            const body = await res.text().catch(() => "");
+            if (isModelGone(res.status, body)) goneModels.add(model);
             console.warn(`[Watcher] Fallback ${model} returned ${res.status} on key #${index + 1}.${body ? ` [${quotaIds(body)}]` : ""}`);
             if (res.status === 429) {
               if (isDailyQuotaError(body)) fallbackOut.add(`${apiKey}|${model}`);
@@ -2260,7 +2300,7 @@ export async function queryGemini(prompt: string, jsonMode: boolean = true, temp
           const data: any = await res.json();
           const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
           if (text) {
-            console.log(`[Watcher] ⚡ ${GEMINI_MODEL} ${exhaustedKeys.has(apiKey) ? `is out of quota on key #${index + 1}` : "is overloaded"} — written with ${model} instead.`);
+            console.log(`[Watcher] ⚡ ${GEMINI_MODEL} ${goneModels.has(GEMINI_MODEL) ? "is retired" : exhaustedKeys.has(apiKey) ? `is out of quota on key #${index + 1}` : "is overloaded"} — written with ${model} instead.`);
             state.apiCallsToday = (state.apiCallsToday || 0) + 1;
             saveState(state);
             return text;
@@ -2511,7 +2551,7 @@ ${timing.isTonight || (timing.isPreview && !timing.isFuture) ? `     - 🚨 هذ
 
 القواعد الصارمة الملزمة لجميع العناوين:
 ${specificTitleRules}
-${editorialGuideForPrompt()}
+${editorialGuideForPrompt(`${originalTitle}\n${articleSummary}`)}
 ملخص ومحتوى المقال:
 ${articleSummary.slice(0, 3000)}
 
@@ -3742,7 +3782,8 @@ async function rewriteWithGemini(
   postDate?: string,
   isUpdate: boolean = false,
   sourceUrl: string = "",
-  publishedBody: string = ""
+  publishedBody: string = "",
+  refusedBefore: string = ""
 ): Promise<RewrittenArticle | null> {
   // 100% Bulletproof detection: Differentiates Full Show Results from Single News articles
   const isResultsPost = isShowResultsArticle(originalTitle, plainText);
@@ -3818,8 +3859,8 @@ async function rewriteWithGemini(
    - أول وسمين إلزاميين: اسم الاتحاد واسم العرض (مثل "WWE", "WWE RAW" أو "AEW", "AEW Dynamite").
    - باقي الوسوم تكون بالعربية حصراً: أسماء أبرز النجوم المشاركين، اسم الحدث الرئيسي، أو نوع البطولة.
    - ممنوع وضع كلمات إنجليزية في الوسوم غير اسم الاتحاد واسم العرض!
-${editorialGuideForPrompt()}
-${namesGlossaryHint}
+${editorialGuideForPrompt(`${originalTitle}\n${plainText}`)}
+${refusedBefore ? `\nمحاولة سابقة لكتابة نفس الخبر اترفضت للأسباب دي، فتجنبها تماما: ${refusedBefore}\n` : ""}${namesGlossaryHint}
 تاريخ الحدث: ${arabicDate}
 بيانات المقال الأصلي:
 العنوان: ${originalTitle}
@@ -4010,8 +4051,8 @@ ${isListOrReviewArticle(originalTitle) ? `   - **مقال قائمة/تقييم 
 6. **الاتحاد (federation)**: حدد الاتحاد حصراً من: ["WWE", "AEW", "NJPW", "TNA", "ROH", "MMA", "INDIE"].
 7. **حظر ذكر Fightful نهائياً وحظر عبارة 'مصادرنا الخاصة' قطيعاً**: ممنوع منعاً باتاً ومطلقاً استخدام عبارات مثل "أفادت مصادرنا الخاصة" أو "كشفت مصادرنا الخاصة" أو "مصادرنا" أو الادعاء بوجود مصادر خاصة لعرب راسلنج. ادخل في صلب الخبر مباشرة واذكر التفاصيل بأسلوب صحفي محايد ومباشر (مثل: "كشفت تقارير صحفية"، "أكدت التطورات الأخيرة"، أو البدء بالحدث مباشرة: "يستعد المصارع..." أو "أعلن اتحاد WWE رسمياً..."). ممنوع بتاتاً ذكر Fightful أو محرريها.
 8. **الوسوم (tags)**: بين 5 إلى 7 وسوم دقيقة (تتضمن اسم الاتحاد بالإنجليزية مثل WWE أو AEW، واسم العرض بالإنجليزية مثل WWE RAW، وباقي الوسوم وأسماء المصارعين بالعربية).
-${editorialGuideForPrompt()}
-${namesGlossaryHint}
+${editorialGuideForPrompt(`${originalTitle}\n${plainText}`)}
+${refusedBefore ? `\nمحاولة سابقة لكتابة نفس الخبر اترفضت للأسباب دي، فتجنبها تماما: ${refusedBefore}\n` : ""}${namesGlossaryHint}
 الخبر الأصلي:
 العنوان: ${originalTitle}
 التصنيفات: ${categories.join(", ")}
@@ -5247,7 +5288,9 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   if (options.keepUrl && existingFile && isShowResultsArticle(rawTitle, plainText)) {
     try { publishedBody = matter(fs.readFileSync(existingFile.filePath, "utf-8")).content; } catch { /* written from the source alone */ }
   }
-  const rewritten = waiting?.article || await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl, publishedBody);
+  const before = outcomeOf(postUrl)?.reason || "";
+  const refusedReason = before.startsWith(REFUSED) ? before.slice(REFUSED.length).trim().slice(0, 900) : "";
+  const rewritten = waiting?.article || await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl, publishedBody, refusedReason);
   if (!rewritten || !rewritten.title || !rewritten.body_markdown) {
     console.error(`[Watcher] Failed to rewrite post #${postId} with Gemini.`);
     noteOutcome(postUrl, NO_GEMINI, true, !geminiQuotaExhausted());
@@ -5468,6 +5511,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   // A results report names everyone the source names — a missing one usually means a swapped name.
   const droppedNames = isShowResultsArticle(rawTitle, plainText) ? sourceNamesMissing(plainText, draft.body) : [];
   if (droppedNames.length) preIssues.push({ code: "name_missing", severity: "error", field: "body", message: `أسماء في نتائج المصدر غير موجودة في التقرير — تأكد أن كل نزال بأسماء مصارعيه الصحيحة كما في المصدر ولم يُستبدل اسم بآخر`, excerpt: droppedNames.map(n => `${n} = ${WRESTLER_NAMES_MAP[n]}`).join(" | ") });
+  if (refusedReason) preIssues.push({ code: "refused_before", severity: "error", field: "body", message: "محاولة سابقة لنفس الخبر اترفضت للأسباب دي — لو لسه موجودة صلحها", excerpt: refusedReason });
   // The copy editor is part of publishing, not optional: an unreviewed article
   // went out with 5 obvious mistakes when one call failed (2026-09-26). Retry
   // once; if it still doesn't answer, wait for the next run (manual publishes
@@ -5613,6 +5657,15 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   draft = { ...draft, title: adviceInTitle(criedAndTagged(draft.title, `${rawTitle}\n${plainText}`), draft.body), body: criedAndTagged(draft.body, `${rawTitle}\n${plainText}`) };
   // a feud only the source's own headline names (INCIDENTS #1930)
   draft = { ...draft, title: dropHeadlineOnlyFeud(draft.title, draft.body, plainText) };
+  // Only the refused sentences go back to Gemini, now, instead of the story waiting for a whole new text (INCIDENTS #1945)
+  {
+    const fix = await repairWording(draft, REPAIRABLE_CODES, `${rawTitle}\n${plainText}`, (p) => queryGemini(p, true, 0.2, 3000));
+    if (fix.repaired.length) {
+      draft = { ...fix.article, body: fixText(fix.article.body), title: fixText(fix.article.title) };
+      proofEdits.push(...fix.repaired);
+      console.log(`[Watcher] 🩹 ${fix.repaired.length} refused sentence(s) rewritten: ${fix.repaired.map(r => `«${r.find.slice(0, 90)}» → «${r.replace.slice(0, 90)}»`).join(" | ")}`);
+    }
+  }
   // again after the copy editor: it wrote «🏆 الفائز: لم يحدد (بسبب الإصابة)» once the first pass was over (INCIDENTS #1734)
   draft = { ...draft, body: noWinnerLines(draft.body) };
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })
@@ -6331,6 +6384,11 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
     // Post-execution deduplication guarantee
     deduplicateNewsFiles();
     await englishCatchUp(); // English editions an earlier run could not write (INCIDENTS #354)
+    // Every published story is read against its source once more, and its mistakes become lessons (INCIDENTS #1945)
+    if (!options.forceLatest && !runTimeUp() && !geminiQuotaExhausted() && geminiDayUsed() < 0.7) {
+      try { const { secondLook } = await import("./second-look"); await secondLook({ ask: (p) => queryGemini(p, true, 0.1, 4000), source: sourcePage, names: buildNamesGlossaryHint }); }
+      catch (e: any) { console.warn("[SecondLook] skipped:", e?.message || e); }
+    }
 
     console.log(`[Watcher] Check completed. New posts published: ${processedCount}`);
   } catch (e) {

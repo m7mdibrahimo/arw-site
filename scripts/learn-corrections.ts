@@ -70,6 +70,10 @@ export function learnCorrections(minArticles = 3, dryRun = false): { wrong: stri
     const key = `${find}\u0000${replace}`;
     if (!seen.has(key)) seen.set(key, new Set());
     seen.get(key)!.add(String(e.file));
+    // The second look (scripts/second-look.ts) found it, a separate question agreed, and the wrong word is written nowhere on the
+    // site while the right one is: a misspelling, learned from its first time (INCIDENTS #1945).
+    if (e.confirmed === "spelling" && !find.includes(" ") && !replace.includes(" ") && find.length >= 5 && usesInPublishedNews(find) === 0 && usesInPublishedNews(replace) >= 3)
+      for (let k = 0; k < minArticles; k++) seen.get(key)!.add(`second-look:${k}`);
     if (!targets.has(find)) targets.set(find, new Set());
     targets.get(find)!.add(replace);
   }

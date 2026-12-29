@@ -36,8 +36,8 @@ function saveProgress(done: Set<string>) {
   fs.writeFileSync(PROGRESS_FILE, JSON.stringify({ _comment: "Articles already reviewed by the AI copy editor (scripts/fix-articles.ts --backlog).", reviewed: [...done].sort() }, null, 1) + "\n");
 }
 
-interface Parsed { header: string; body: string; title: string; tags: string[]; date: number; source: string }
-function parse(raw: string): Parsed | null {
+export interface Parsed { header: string; body: string; title: string; tags: string[]; date: number; source: string }
+export function parse(raw: string): Parsed | null {
   const m = raw.match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
   if (!m) return null;
   const header = m[1];
@@ -50,7 +50,7 @@ function parse(raw: string): Parsed | null {
   return { header, body: m[2], title, tags, date, source: `${data.source_url || ""} ${data.source_headline || ""}` };
 }
 
-function render(p: Parsed, next: ArticleDraft): string {
+export function render(p: Parsed, next: ArticleDraft): string {
   let header = p.header;
   if (next.title !== p.title) {
     // Replace the whole title node, including any folded continuation lines.
@@ -69,7 +69,7 @@ function render(p: Parsed, next: ArticleDraft): string {
 // Corrections first (they resolve multi-word transliterations like "دبليو دبليو إي"
 // that autoFix's repeated-word rule must never see), then autoFix, then again.
 const fixText = (t: string) => applyCorrections(autoFix(applyCorrections(t)));
-const deterministic = (d: ArticleDraft): ArticleDraft => ({
+export const deterministic = (d: ArticleDraft): ArticleDraft => ({
   title: numberWordsInTitle(resultsTitleOutcome(fixTitleSubjectGender(fixText(d.title), d.body), d.body)),
   body: fixText(d.body),
   tags: [...new Set(d.tags.map(fixText))],
@@ -169,4 +169,4 @@ async function main() {
   console.log(`\n${dryRun ? "[dry-run] " : ""}${changed} article(s) ${learnOnly ? "with findings (nothing edited)" : "changed"}.`);
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+if (require.main === module) main().catch(e => { console.error(e); process.exit(1); });
