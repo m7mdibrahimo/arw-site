@@ -2,50 +2,50 @@
  "https://www.fightful.com/wrestling/matt-jackson-says-wrestling-the-motor-city-machine-guns-at-aew-worlds-end-was-just-about-as-close-as-the-young-bucks-will-get-to-wrestling-themselves": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
-  "at": "2026-12-29T14:47:29.915Z",
-  "tries": 1,
-  "lastTry": "2026-12-29T14:47:29.915Z",
+  "at": "2026-12-29T14:51:13.704Z",
+  "tries": 2,
+  "lastTry": "2026-12-29T14:51:13.704Z",
   "checks": "8d1f5c1d07"
  },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:46:21.145Z"
+  "at": "2026-12-29T14:50:52.693Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:46:20.798Z"
+  "at": "2026-12-29T14:50:52.448Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:46:20.464Z"
+  "at": "2026-12-29T14:50:52.209Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:46:20.321Z"
+  "at": "2026-12-29T14:50:52.107Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:46:19.962Z"
+  "at": "2026-12-29T14:50:51.852Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-hampton-va-12-27": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:46:19.383Z"
+  "at": "2026-12-29T14:50:51.437Z"
  },
  "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:46:19.003Z"
+  "at": "2026-12-29T14:50:51.170Z"
  },
  "https://www.fightful.com/wrestling/bayley-says-she-felt-like-seth-rollins-and-cm-punk-were-always-meant-for-each-other": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T14:46:18.852Z"
+  "at": "2026-12-29T14:50:51.067Z"
  },
  "https://www.fightful.com/wrestling/mjf-yota-tsuji-doesnt-have-a-fking-prayer-against-kenny-omega": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
