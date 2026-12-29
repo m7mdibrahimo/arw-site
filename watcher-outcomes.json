@@ -1,48 +1,53 @@
 {
+ "https://www.fightful.com/uncategorized/ricky-morton-now-at-home-resting-after-brief-hospitalization": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T21:52:33.126Z"
+ },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:17.322Z"
+  "at": "2026-12-29T21:51:26.995Z"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:17.038Z"
+  "at": "2026-12-29T21:51:26.786Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:16.867Z"
+  "at": "2026-12-29T21:51:26.660Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:16.700Z"
+  "at": "2026-12-29T21:51:26.534Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:16.079Z"
+  "at": "2026-12-29T21:51:26.071Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:15.761Z"
+  "at": "2026-12-29T21:51:25.828Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:15.458Z"
+  "at": "2026-12-29T21:51:25.597Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:15.325Z"
+  "at": "2026-12-29T21:51:25.496Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T21:48:15.002Z"
+  "at": "2026-12-29T21:51:25.248Z"
  },
  "https://www.ringsidenews.com/penta-jevon-evans-never-supposed-win-wwe-tag-team-titles": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Dave Meltzer",
@@ -2404,10 +2409,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T13:53:01.653Z"
- },
- "https://www.ringsidenews.com/vince-russo-says-wrestling-isnt-hot-enough-ready-rumble-remake": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T13:44:25.786Z"
  }
 }
