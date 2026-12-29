@@ -1792,6 +1792,21 @@ export function observerReporterNamed(text: string, source: string): string {
     (_m, w, v, next) => `${w}${verbs[v]} الصحفي ${alvarez ? "برايان ألفاريز" : "ديف ميلتزر"} ${next}`);
 }
 
+/** Two lines of a «Fight Size» digest given an owner they don't have (INCIDENTS #1961): «Top 10 Raw moments», a clip WWE posted, told as
+ *  something that happened on the show, and Fightful's own «Happy birthday, X!» told as a celebration by the wrestling world. */
+export function digestLinesOwner(text: string, source: string): string {
+  const src = String(source || "");
+  let out = String(text || "");
+  if (/\btop\s+(?:10|ten)\b/i.test(src)) {
+    out = out.replace(/(?<![ء-ي])شهد (?:العرض الأخير من|عرض) ((?:WWE|AEW|TNA) [A-Za-z]+)(?: الأخير)? (?:إطلاق|نشر|إصدار) قائمة (?:اتحاد )?(WWE|AEW|TNA) ل(أفضل|أبرز) 10 لحظات(?: (?:في|من) عرض (\d{1,2} [ء-ي]+(?: \d{4})?))?/g,
+      (_m, show: string, fed: string, best: string, day?: string) => `نشر اتحاد ${fed} مقطعا ل${best} 10 لحظات من عرض ${show}${day ? ` الذي أقيم يوم ${day}` : ""}`);
+  }
+  if (/\bhappy\s+birthday\b/i.test(src) && /\bfight(?:ful|\s+size)\b/i.test(src) && !/\bcelebrat/i.test(src)) {
+    out = out.replace(/(?<![ء-ي])([وف]?)(?:احتفل|يحتفل) (?:الوسط(?: (?:الرياضي|المصارع))?|(?:عالم|مجتمع|وسط|عشاق|جمهور) المصارعة) ب(?:ذكرى|عيد) ميلاد(?= )/g, "$1نشر موقع Fightful تهنئة بعيد ميلاد");
+  }
+  return out;
+}
+
 /** «Title Change On 1/1 WWE SmackDown» copied as the topic «تغيير في لقب بطولة …»: the headline says the title has a new champion,
  *  still without the name, which a taped show keeps for the text (INCIDENTS #1941). */
 export function titleChangeSaid(title: string): string {
