@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802279089,
     802279118,
     802279122,
     802279143,
@@ -999,24 +998,10 @@
     802288685,
     802288856,
     802288899,
-    802288428
+    802288428,
+    802288810
   ],
-  "lastChecked": "2026-12-29T02:22:55.165Z",
+  "lastChecked": "2026-12-29T02:39:02.519Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Jacob Fatu Returns on WWE RAW and Attacks Seth Rollins",
-      "link": "https://www.ringsidenews.com/jacob-fatu-returns-wwe-raw-attacks-seth-rollins/",
-      "guid": "https://www.ringsidenews.com/?p=2288810",
-      "pubDate": "Tue, 29 Dec 2026 02:14:57 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/jacob-fatu-returns-on-wwe-raw-and-attacks-seth-rollins-30.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "WWE Videos",
-        "Jacob Fatu",
-        "Seth Rollins",
-        "WWE Featured"
-      ]
-    }
-  ]
+  "waiting": []
 }
