@@ -1,5 +1,15 @@
 [
   {
+    "id": 345959,
+    "link": "https://www.fightful.com/wrestling/jacob-fatu-returns-attacks-seth-rollins-on-12-28-wwe-raw/",
+    "date": "2026-12-28T21:20:15",
+    "date_gmt": "2026-12-29T02:20:15",
+    "title": {
+      "rendered": "Jacob Fatu Returns, Attacks Seth Rollins On 12/28 WWE Raw"
+    },
+    "featured_image": ""
+  },
+  {
     "id": 345955,
     "link": "https://www.fightful.com/wrestling/dragon-lee-vs-carmelo-hayes-added-to-1-4-wwe-raw/",
     "date": "2026-12-28T20:55:17",
@@ -288,15 +298,5 @@
       "rendered": "Rosa Mendes Open To Returning For A Royal Rumble Match, Would Donate Her Pay From Appearance"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2022/10/27232202/rosa_mendes.jpg"
-  },
-  {
-    "id": 345855,
-    "link": "https://www.fightful.com/wrestling/chelsea-green-shares-extensive-details-of-procedures-for-ankle-surgery/",
-    "date": "2026-12-28T10:22:51",
-    "date_gmt": "2026-12-28T15:22:51",
-    "title": {
-      "rendered": "Chelsea Green Shares Extensive Details Of Procedures For Ankle Surgery"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/11/07150950/HWjCigqXoAAJWQJ.jpg"
   }
 ]
