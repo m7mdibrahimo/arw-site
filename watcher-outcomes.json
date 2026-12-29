@@ -1,43 +1,48 @@
 {
+ "https://www.fightful.com/wrestling/willie-mack-recalls-short-stint-with-wwe-in-2014-comments-on-possible-return": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T20:05:39.607Z"
+ },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T20:01:22.298Z"
+  "at": "2026-12-29T20:04:13.269Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T20:01:22.132Z"
+  "at": "2026-12-29T20:04:13.146Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T20:01:21.966Z"
+  "at": "2026-12-29T20:04:13.023Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T20:01:21.348Z"
+  "at": "2026-12-29T20:04:12.575Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T20:01:21.028Z"
+  "at": "2026-12-29T20:04:12.343Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T20:01:20.718Z"
+  "at": "2026-12-29T20:04:12.116Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T20:01:20.587Z"
+  "at": "2026-12-29T20:04:12.018Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T20:01:20.260Z"
+  "at": "2026-12-29T20:04:11.780Z"
  },
  "https://www.ringsidenews.com/shawn-spears-fuels-retirement-speculation-cryptic-social-media-post": {
   "reason": "المراجعة رفضته: فعل مثنى («تشيرمان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
@@ -2401,10 +2406,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T12:53:36.001Z"
- },
- "https://www.fightful.com/wrestling/kelani-jordan-i-might-be-better-at-walking-on-my-hands-than-walking-on-my-feet": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T12:40:51.171Z"
  }
 }
