@@ -60,7 +60,8 @@ const PLE: [RegExp, string, string, string][] = [
   [/final battle/i, "final-battle", "ROH", "فاينال باتل"], [/supercard of honor/i, "supercard-of-honor", "ROH", "سوبركارد أوف أونر"], [/death before dishonor/i, "death-before-dishonor", "ROH", "ديث بيفور ديشونر"],
 ];
 const WEEKLY: [RegExp, Program][] = [
-  [/smack\s*down/i, { key: "smackdown", fed: "WWE", ar: "سماك داون", dur: 150, dow: 5 }],
+  // three hours again from 1 January 2027 (USA Network); at two and a half the section would close on its main event
+  [/smack\s*down/i, { key: "smackdown", fed: "WWE", ar: "سماك داون", dur: 180, dow: 5 }],
   [/\braw\b/i, { key: "raw", fed: "WWE", ar: "الرو", dur: 180, dow: 1 }],
   [/\bnxt\b/i, { key: "nxt", fed: "NXT", ar: "ان اكس تي", dur: 120, dow: 2 }],
   [/dynamite/i, { key: "dynamite", fed: "AEW", ar: "داينامايت", dur: 120, dow: 3 }],
@@ -201,7 +202,7 @@ export function zoned(y: number, mo: number, d: number, h: number, mi: number, z
   return ts;
 }
 
-export interface StartGuess { at: number; how: "countdown" | "text" | "usual" | "title" | "listed" }
+export interface StartGuess { at: number; how: "countdown" | "text" | "usual" | "title" | "listed" | "fixed" }
 /** When a show starts, from its page: the countdown the sources embed (habman / timeanddate), or «8PM ET» in its text */
 /** The show itself, not the pre-show: «# KickOff Live @5AM ET. # Maincard Live @7AM ET.» — a page that gives both is the
  *  main card's (INCIDENTS 2026-12-12: Wrestlepalooza began at 7 AM ET and the page said it began at 5, the KickOff's
@@ -265,9 +266,16 @@ export function titleStart(title: string, date: string | null): StartGuess | nul
  *  Raw of 28 December began at 7 PM ET, 2 in Cairo; 1max's page kept its usual «8PM ET» and the section said 3 — the owner:
  *  «عرض الرو بادئ من الساعة 2 ليه لسه بادئ حالا في الايف 3»). */
 const LISTED_URL = "https://www.fightful.com/wp-json/wp/v2/posts?search=start+time+how+to+watch&per_page=20&_fields=date_gmt,title,content";
-export interface ListedTimes { at?: number; t?: Record<string, number> }
+/** t: Fightful's; wwe: the federation's own pages; site: AEW's and TNA's own, used where Fightful says nothing; seen: when each last answered */
+export interface ListedTimes { at?: number; t?: Record<string, number>; wwe?: Record<string, number>; site?: Record<string, number>; seen?: Record<string, number> }
 /** A post before the show itself, with its own hour: «AEW Full Gear Tailgate Brawl Preview, Start Time» */
 const LISTED_PRE = /tailgate|buy[\s-]*in|kick\s*-?\s*off|pre\s*-?\s*show|zero hour|countdown to/i;
+/** A start that the source and Fightful both have wrong or don't have, corrected here by the hourly round after two other sources
+ *  agree: show key → UTC start, e.g. "raw-2026-12-28": "2026-12-29T00:00:00Z" (INCIDENTS #1938). Only the owner's panel wins over it. */
+export const FIXED_TIMES: Record<string, string> = {
+  // New Year's Smash, on a Friday afternoon: 3:45 PM ET (Fightful's card story and F4W's start times; AEW's own page has the arena at 3:30)
+  "dynamite-2027-01-01": "2027-01-01T20:45:00Z",
+};
 /** Which shows such a post is about and when they begin, by show key; {} when it says neither clearly */
 export function listedTimes(post: { date_gmt?: string; title?: string; content?: string }): Record<string, number> {
   const title = decodeEntities(String(post.title || ""));
@@ -296,18 +304,77 @@ export function listedTimes(post: { date_gmt?: string; title?: string; content?:
   if (id) out[id.key] = at;
   return out;
 }
-/** Read every half hour while a show is within a day; a failed or empty answer keeps what was known */
+// The federations' own sites (owner 2026-12-29: «انت ممكن تعرف المواعيد من الموقع نفسه» — wwe.com, allelitewrestling.com,
+// tnawrestling.com). myaew.com says no hour to a visitor who isn't signed in.
+const WWE_PAGE: Record<string, string> = { raw: "raw", smackdown: "smackdown", nxt: "wwenxt" };
+/** «<a href="/shows/raw/2026-12-28">Raw Preview for <time datetime="2026-12-29T00:00:00+00:00">» on wwe.com/shows/raw */
+export function wweTimes(html: string): Record<string, number> {
+  const out: Record<string, number> = {};
+  for (const m of String(html).matchAll(/href="\/shows\/(raw|smackdown|wwenxt)\/(\d{4}-\d{2}-\d{2})"[^>]*>\s*[^<>]{0,60}\b(?:Preview|Results)\s+for\s*<time datetime="([^"]+)"/gi)) {
+    const at = Date.parse(m[3]);
+    if (Number.isFinite(at) && at >= Date.parse(m[2]) - 86_400_000 && at < Date.parse(m[2]) + 36 * 3_600_000) out[`${m[1] === "wwenxt" ? "nxt" : m[1].toLowerCase()}-${m[2]}`] = at;
+  }
+  return out;
+}
+const ARENA_ZONE: Record<string, string> = { et: "America/New_York", ct: "America/Chicago", mt: "America/Denver", mst: "America/Phoenix", pt: "America/Los_Angeles" };
+/** «January 6, 2027 6:30pm CT AEW Dynamite: Cedar Park» on AEW's events page: the arena's hour, half an hour before the
+ *  broadcast. Close, not exact (3:30 for a 3:45 broadcast on 1 January 2027), so only where nothing says the broadcast's own */
+export function aewTimes(html: string): Record<string, number> {
+  const text = stripTags(String(html).replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, " "));
+  const out: Record<string, number> = {};
+  for (const m of text.matchAll(new RegExp(`\\b(${MONTHS.join("|")}) (\\d{1,2}), (20\\d\\d) (\\d{1,2}):(\\d{2})\\s*([ap])m (ET|CT|MT|MST|PT) AEW (Dynamite|Collision)\\b`, "gi"))) {
+    const y = Number(m[3]), mo = MONTHS.indexOf(m[1].toLowerCase()) + 1, d = Number(m[2]), date = iso(y, mo, d);
+    if (!date) continue;
+    const at = zoned(y, mo, d, (Number(m[4]) % 12) + (m[6].toLowerCase() === "p" ? 12 : 0), Number(m[5]), ARENA_ZONE[m[7].toLowerCase()]) + 30 * 60_000;
+    out[`${m[8].toLowerCase()}-${date}`] = at;
+  }
+  return out;
+}
+/** «NEW EPISODES OF iMPACT! USA Thursdays 9pm ET» on TNA's home page, for the given show dates */
+export function tnaTimes(html: string, dates: string[]): Record<string, number> {
+  const m = stripTags(html).match(/new episodes of impact!?\s*USA\s+(\w+day)s\s+(\d{1,2})(?::(\d{2}))?\s*([ap])m\s*ET\b/i);
+  const out: Record<string, number> = {};
+  if (m) for (const date of dates) {
+    const [y, mo, d] = date.split("-").map(Number);
+    if (new Date(Date.UTC(y, mo - 1, d)).toLocaleDateString("en-US", { weekday: "long", timeZone: "UTC" }).toLowerCase() !== m[1].toLowerCase()) continue;
+    out[`tna-${date}`] = zoned(y, mo, d, (Number(m[2]) % 12) + (m[4].toLowerCase() === "p" ? 12 : 0), Number(m[3] || 0), "America/New_York");
+  }
+  return out;
+}
+/** One announced time per show. Where Fightful and wwe.com differ the earlier one is the live broadcast: both times it happened
+ *  the show came from Australia, and one of them gave the American evening replay (SmackDown 12-11, Raw 12-14) */
+export function announced(l: ListedTimes | undefined): Record<string, number> {
+  const out: Record<string, number> = { ...(l?.site || {}), ...(l?.t || {}) };
+  for (const [k, v] of Object.entries(l?.wwe || {})) out[k] = l?.t?.[k] ? Math.min(l.t[k], v) : v;
+  return out;
+}
+/** Read every half hour while a show is within a day; a site that doesn't answer keeps what it said before */
 async function refreshListed(old: ListedTimes, shows: Record<string, Show>, now: number): Promise<ListedTimes> {
-  if (old.at && now - old.at < 30 * 60_000) return old;
-  if (!Object.values(shows).some((s) => s.srcs.length && now < s.end && s.start - now < 26 * 3_600_000)) return old;
-  const r = await get(LISTED_URL, 10000);
-  const data: any = r && r.ok ? await r.json().catch(() => null) : null;
-  if (!Array.isArray(data)) return { ...old, at: now };
+  if (old.at && old.seen && now - old.at < 30 * 60_000) return old;
+  const near = Object.values(shows).filter((s) => s.srcs.length && now < s.end && s.start - now < 26 * 3_600_000);
+  if (!near.length) return old;
+  const seen = { ...(old.seen || {}) };
+  const keep = (a: Record<string, number> | undefined, b: Record<string, number>) => Object.fromEntries(Object.entries({ ...(a || {}), ...b }).filter(([, v]) => v > now - ENDED_KEEP));
+  const page = async (name: string, url: string) => {
+    const r = await get(url, 10000), text = r && r.ok ? await r.text().catch(() => "") : "";
+    if (text) seen[name] = now;
+    return text;
+  };
+  const progs = new Set(near.map((s) => s.prog));
+  const [ff, aew, tna, ...wwe] = await Promise.all([
+    page("fightful", LISTED_URL),
+    progs.has("dynamite") || progs.has("collision") ? page("aew", "https://www.allelitewrestling.com/events") : "",
+    progs.has("tna") ? page("tna", "https://tnawrestling.com/") : "",
+    ...[...progs].filter((p) => WWE_PAGE[p]).map((p) => page("wwe", `https://www.wwe.com/shows/${WWE_PAGE[p]}`)),
+  ]);
+  let posts: any = null;
+  try { posts = JSON.parse(ff); } catch {}
   const t: Record<string, number> = {};
-  for (const [k, v] of Object.entries(old.t || {})) if (v > now - ENDED_KEEP) t[k] = v;
-  for (const p of data.reverse()) Object.assign(t, listedTimes({ date_gmt: p?.date_gmt, title: p?.title?.rendered, content: p?.content?.rendered }));
-  for (const [k, v] of Object.entries(t)) if (v <= now - ENDED_KEEP) delete t[k];
-  return { at: now, t };
+  if (Array.isArray(posts)) for (const p of posts.reverse()) Object.assign(t, listedTimes({ date_gmt: p?.date_gmt, title: p?.title?.rendered, content: p?.content?.rendered }));
+  return {
+    at: now, t: keep(old.t, t), wwe: keep(old.wwe, Object.assign({}, ...wwe.map(wweTimes))),
+    site: keep(old.site, { ...aewTimes(aew), ...tnaTimes(tna, near.filter((s) => s.prog === "tna").map((s) => s.date)) }), seen,
+  };
 }
 /** The usual start of a weekly US show (8 PM Eastern on its date) when no page says it */
 export function usualStart(p: Program, date: string): StartGuess | null {
@@ -426,7 +493,7 @@ export function keepPost(p: { date: string }, show: { end: number; page?: string
   return !!show && (now < show.end + ENDED_KEEP || show.page === "done");
 }
 /** The posts of each show merged into one show: the most trusted start, every link of every source, deduplicated */
-export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: number, listed: Record<string, number> = {}): Record<string, Show> {
+export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: number, listed: Record<string, number> = {}, fixed: Record<string, string> = FIXED_TIMES): Record<string, Show> {
   const by = new Map<string, PostState[]>();
   for (const p of posts) { if (!by.has(p.key)) by.set(p.key, []); by.get(p.key)!.push(p); }
   const out: Record<string, Show> = {};
@@ -439,9 +506,10 @@ export function mergeShows(posts: PostState[], prev: Record<string, Show>, now: 
     ps.sort((a, b) => rankOf(a.src) - rankOf(b.src));
     // start: the hour in the source's own title, then the announced one, then its countdown, then a «8 PM ET» in its text
     // (written the same every week), then the usual time; among equals, what most sources say
-    const weight = { title: 5, listed: 4, countdown: 3, text: 2, usual: 1 } as const;
+    const weight = { fixed: 6, title: 5, listed: 4, countdown: 3, text: 2, usual: 1 } as const;
     const starts = ps.map((p) => titleStart(p.title, id.date) || p.start).filter(Boolean) as StartGuess[];
     if (listed[key]) starts.push({ at: listed[key], how: "listed" });
+    if (Date.parse(fixed[key] || "")) starts.push({ at: Date.parse(fixed[key]), how: "fixed" });
     const fallback = usualStart(id.program, id.date);
     if (fallback) starts.push(fallback);
     if (!starts.length) continue;
@@ -1144,7 +1212,7 @@ export async function runLive(env: LiveEnv, now: number, deps: LiveDeps = {}): P
   // the fight cards (UFC, PFL): ESPN's times, realfight's channels — beside the wrestling shows, never in place of one
   state.fights = await refreshFights(state.fights || {}, now, state.sources["1max"]?.host || "1max.top", lists.find((l) => l.src.id === "1max")?.posts || []).catch((e) => { console.log("[live] fights:", e?.message || e); return state.fights || {}; });
   state.listed = await refreshListed(state.listed || {}, state.shows, now).catch(() => state.listed || {});
-  state.shows = { ...mergeShows(Object.values(state.posts), state.shows, now, state.listed.t || {}), ...fightShows(state.fights.ev || [], state.shows, now) };
+  state.shows = { ...mergeShows(Object.values(state.posts), state.shows, now, announced(state.listed)), ...fightShows(state.fights.ev || [], state.shows, now) };
   const marks = await pages(withFightImages(applyManual(state.shows, state.manual), state.fights), now, deps).catch((e) => { console.log("[live] pages:", e?.message || e); return [] as PageMark[]; });
   for (const mk of marks) if (state.shows[mk.key]) Object.assign(state.shows[mk.key], mk.set);
   const manualMarks = marks.filter((mk) => !state.shows[mk.key]);
@@ -1323,6 +1391,7 @@ export async function liveStatus(env: LiveEnv): Promise<unknown> {
   const st = await loadState(env.ANALYTICS);
   return {
     sources: Object.fromEntries(Object.values(st.sources).map((s) => [s.id, { host: s.host, okAt: s.okAt, fails: s.fails || 0, err: s.err, movedFrom: s.movedFrom, movedAt: s.movedAt }])),
+    times: { seen: st.listed?.seen || {}, fightful: st.listed?.t || {}, wwe: st.listed?.wwe || {}, site: st.listed?.site || {} },
     shows: Object.values(st.shows).map((s) => ({ key: s.key, slug: s.slug, start: s.start, end: s.end, how: s.how, srcs: s.srcs, links: s.links.length, page: s.page })),
   };
 }
