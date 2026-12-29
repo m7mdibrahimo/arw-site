@@ -7,55 +7,55 @@
   "lastTry": "2026-12-29T22:37:22.642Z",
   "checks": "623d65528c"
  },
- "https://www.fightful.com/wrestling/kairi-responds-to-taro-okada-wanting-her-to-stick-around-after-stardom-new-year-dream-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-29T22:28:51.030Z"
- },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:37.610Z"
+  "at": "2026-12-29T22:37:04.106Z"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:37.309Z"
+  "at": "2026-12-29T22:37:03.818Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:37.125Z"
+  "at": "2026-12-29T22:37:03.646Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:36.946Z"
+  "at": "2026-12-29T22:37:03.475Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:36.287Z"
+  "at": "2026-12-29T22:37:02.840Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:35.940Z"
+  "at": "2026-12-29T22:37:02.516Z"
  },
  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:35.615Z"
+  "at": "2026-12-29T22:37:02.204Z"
  },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:35.474Z"
+  "at": "2026-12-29T22:37:02.070Z"
  },
  "https://www.fightful.com/wrestling/wwe-raw-results-12-28-2026-bayley-vs-roxanne-perez-tag-title-match-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-29T22:27:35.123Z"
+  "at": "2026-12-29T22:37:01.737Z"
+ },
+ "https://www.fightful.com/wrestling/kairi-responds-to-taro-okada-wanting-her-to-stick-around-after-stardom-new-year-dream-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T22:28:51.030Z"
  },
  "https://www.fightful.com/wrestling/twe-chattanooga-announces-upcoming-closure-of-the-bud-higdon-arena": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
