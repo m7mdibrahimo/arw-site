@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    1261553858,
     1424678854,
     1888062514,
     4624046244,
@@ -999,16 +998,9 @@
     3510539610,
     4766024480,
     3937842623,
-    3426076577
+    3426076577,
+    2221088531
   ],
-  "lastChecked": "2026-12-29T02:16:52.268Z",
-  "waiting": [
-    {
-      "title": "WWE Raw 12/28/2026 Results w/Live Updates: The Usos & Solo Sikoa Vs. 946",
-      "link": "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog/",
-      "guid": "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog/",
-      "pubDate": "Mon, 28 Dec 2026 21:30:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-raw-12282026-results-wlive-updates/l-intro-1798500691.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-29T02:34:24.730Z",
+  "waiting": []
 }
