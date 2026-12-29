@@ -2,6 +2,27 @@
  "_comment": "ترجمات غلط لقاها المراجع الآلي بعد النشر، وبتتعرض على الموديل لما نفس الجملة الإنجليزية تيجي تاني (scripts/second-look.ts)",
  "lessons": [
   {
+   "en": "live event",
+   "wrong": "عرض حقيقي",
+   "right": "عرض غير متلفز (Live Event)",
+   "times": 1,
+   "at": "2026-12-29T14:24:07.271Z"
+  },
+  {
+   "en": "WWE's lack of focus on Hendry",
+   "wrong": "تراجع تركيز فريق الكتابة",
+   "right": "تراجع تركيز WWE",
+   "times": 1,
+   "at": "2026-12-29T14:24:07.271Z"
+  },
+  {
+   "en": "the match was more about advancing",
+   "wrong": "التركيز الإداري والسيناريو كان موجها",
+   "right": "النزال كان يهدف إلى",
+   "times": 1,
+   "at": "2026-12-29T14:24:07.271Z"
+  },
+  {
    "en": "walking down a flight of stairs",
    "wrong": "خروجها من المدرجات",
    "right": "نزولها على الدرج",
