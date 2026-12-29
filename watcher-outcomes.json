@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2358559/wwe-mosh-headbangers-retirement-match-comments": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T14:12:18.373Z"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2416,10 +2421,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-21T21:14:17.607Z"
- },
- "https://www.wrestlinginc.com/2353283/tna-leon-slater-update-contract-expected-expire": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-21T21:14:17.339Z"
  }
 }
