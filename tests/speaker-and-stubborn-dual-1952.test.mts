@@ -1,7 +1,7 @@
 // INCIDENTS #1952 — the Matt Jackson story refused over «أصبحا» after both repair rounds, «كان ملهم», a text that never says who spoke.
 import test from "node:test";
 import assert from "node:assert/strict";
-import { checkArticle, dualPronounsToPlural, speakerlessAppearance, titleVagueTopic, BLOCKING_QA_CODES } from "../scripts/news-qa";
+import { applyCorrections, checkArticle, dualPronounsToPlural, speakerlessAppearance, titleVagueTopic, BLOCKING_QA_CODES } from "../scripts/news-qa";
 import { brokenPieces, dualVerbsToPlural, repairWording } from "../scripts/editorial";
 
 const quote = "وقال مات جاكسون عن أليكس شيلي وكريس سابين: «فهما لم يفقدا أي جزء من مستواهم، بل أصبحا أكثر ذكاء وحسابا للأمور».";
@@ -32,4 +32,9 @@ test("a statement needs its speaker, a headline its reason", () => {
   assert.ok(titleVagueTopic("تفاصيل عدم رغبة اتحاد AEW في التوقيع مع المصارعة جوليا"));
   assert.ok(titleVagueTopic("تفاصيل توقيت عودة إيه جيه لي المرتقبة إلى WWE"));
   assert.equal(titleVagueTopic("تقارير: اتحاد AEW لم يهتم بالتعاقد مع جوليا لأنه لا يراها مصارعة مميزة"), null);
+});
+test("Shelley is شيلي, and a feminine plural takes a feminine adjective", () => {
+  assert.equal(applyCorrections("الوقوف أمام شيلين وسابين"), "الوقوف أمام شيلي وسابين");
+  assert.equal(applyCorrections("بعد الأحداث والتفاعلات الأخير بين الفرق"), "بعد الأحداث والتفاعلات الأخيرة بين الفرق");
+  assert.equal(applyCorrections("في العرض الأخير بعد التفاعلات الأخيرة"), "في العرض الأخير بعد التفاعلات الأخيرة");
 });
