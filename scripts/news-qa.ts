@@ -2919,6 +2919,8 @@ export function presentDualVerb(text: string): string | null {
     if (skip.has(w) || skip.has(w.replace(/^[وفل]/, "")) || skip.has(w.replace(/^[وفل]?س?/, ""))) continue;
     // a surname the glossary does not have, right after one person's first name: «المؤسس ديفيد فيلدمان» refused the
     // McMahon trademarks story five times (INCIDENTS #1914). After «و» it can be two people («بانك وكودي يخطفان»).
+    // «بشخصية ذا تشيرمان»: after «ذا» (The) it is a ring name; it refused the Shawn Spears story twice (INCIDENTS #1958)
+    if (/(?<![ء-ي])ذا[ \t]+$/.test(String(text).slice(0, m.index))) continue;
     const before = String(text).slice(0, m.index).match(/([ء-ي]+)[ \t]+([ء-ي]+)[ \t]+$/);
     if (before && nameFirsts().has(before[2]) && !/^و/.test(before[1])) continue;
     return w;
@@ -4659,8 +4661,22 @@ export function careerStartNotInSource(text: string, source: string): string {
     /(بدأ(?:ت)?\s+(?:[\u0621-\u064A]+(?:[\s\u00A0]+[\u0621-\u064A]+){0,3}\s+)?(?:مسيرته|مسيرتها|مشواره|مشوارها)(?:\s+الطويلة)?(?:\s+في\s+(?:عالم\s+)?المصارعة)?)\s+عام\s+((?:19|20)\d{2})/g,
     (whole, head: string, year: string) => backed(year) ? whole : head);
 }
+// «مليونين ومئة ألف مشاهد»، «مليونا وثمانمئة ألف مشاهد»: only the last part became digits, «ومئة 1000 مشاهد», and the check refused the
+// Raw-on-Netflix story (INCIDENTS #1958). The whole number is written at once: «2.1 مليون مشاهد»، «1.8 مليون مشاهد».
+const HUNDRED_WORD = "(?:(?:ثلاث|أربع|خمس|ست|سبع|ثماني?|تسع)?(?:مائة|مئة)|(?:مائت|مئت)(?:ي|ين|ا|ان))";
+const hundredOf = (w: string): number => {
+  if (/^(?:مائت|مئت)/.test(w)) return 200;
+  const i = ["ثلاث", "أربع", "خمس", "ست", "سبع", "ثمان", "تسع"].findIndex((p) => w.startsWith(p));
+  return i === -1 ? 100 : (i + 3) * 100;
+};
+function spelledMillions(text: string): string {
+  const units: Record<string, number> = { ثلاثة: 3, أربعة: 4, خمسة: 5, ستة: 6, سبعة: 7, ثمانية: 8, تسعة: 9 };
+  return text.replace(new RegExp(`(?<![ء-ي\\d])(?<!\\d[\\s\\u00A0])([وف]?)([بل]?)(?:(مليونين|مليونان|مليوني)|(مليونا|مليون)|(${Object.keys(units).join("|")})\\s+ملايين)\\s+و(${HUNDRED_WORD})\\s+(?:ألفا?|1000)(?![ء-ي\\d])`, "g"),
+    (_m, and: string, pre: string, two: string | undefined, one: string | undefined, few: string | undefined, h: string) =>
+      `${and}${pre ? pre + "ـ" : ""}${(two ? 2 : one ? 1 : units[few!]) + hundredOf(h) / 1000} مليون`);
+}
 export function spelledAgesToDigits(body: string): string {
-  return String(body || "").replace(/(?<![\u0600-\u06FF])(?:(واحدا|ثلاثا|أربعا|خمسا|ستا|سبعا|ثمانيا|تسعا|واحد|اثنين|ثلاثة|أربعة|خمسة|ستة|سبعة|ثمانية|تسعة)\s+و)?(?:ال)?(عشرين|ثلاثين|أربعين|خمسين|ستين|سبعين|ثمانين|تسعين)\s+(عاما|عامًا|عام|سنة)(?![\u0600-\u06FF])/g,
+  return spelledMillions(String(body || "")).replace(/(?<![\u0600-\u06FF])(?:(واحدا|ثلاثا|أربعا|خمسا|ستا|سبعا|ثمانيا|تسعا|واحد|اثنين|ثلاثة|أربعة|خمسة|ستة|سبعة|ثمانية|تسعة)\s+و)?(?:ال)?(عشرين|ثلاثين|أربعين|خمسين|ستين|سبعين|ثمانين|تسعين)\s+(عاما|عامًا|عام|سنة)(?![\u0600-\u06FF])/g,
     (_m, u: string | undefined, t: string, w: string) => `${(u ? AGE_UNITS[u] : 0) + AGE_TENS[t]} ${w}`)
     // Round hundreds before a unit: «مسافة لا تقل عن خمسمائة قدم» ← «500 قدم» (INCIDENTS #225)
     .replace(/(?<![\u0600-\u06FF\d])(?<![\d][\s\u00A0])(مائة|مئة|مائتي|مائتين|ثلاثمائة|أربعمائة|خمسمائة|ستمائة|سبعمائة|ثمانمائة|تسعمائة)\s+(قدم|أقدام|متر|أمتار|ميل|كيلومتر|دولار|رطل|كيلوغرام|مشجع|متفرج)(?![\u0600-\u06FF])/g,
@@ -4674,8 +4690,8 @@ export function spelledAgesToDigits(body: string): string {
     // Tens and hundreds of thousands first: «أكثر من ثمانين ألف متفرج» became «ثمانين 1000 متفرج» and refused the story (INCIDENTS #1764)
     .replace(/(?<![\u0600-\u06FF])(?:(واحد|اثنين|ثلاثة|أربعة|خمسة|ستة|سبعة|ثمانية|تسعة)\s+و)?(عشرين|ثلاثين|أربعين|خمسين|ستين|سبعين|ثمانين|تسعين)\s+(?:ألفا?|1000)(?=\s+[\u0621-\u064A])/g,
       (_m, u: string | undefined, t: string) => `${(u ? AGE_UNITS[u] : 0) + AGE_TENS[t]} ألف`)
-    .replace(/(?<![\u0600-\u06FF\d])(مائة|مئة|مائتي|مئتي|ثلاثمائة|أربعمائة|خمسمائة|ستمائة|سبعمائة|ثمانمائة|تسعمائة)\s+(?:ألف|1000)(?=\s+(?:تذكرة|مشجع|متفرج|مشاهد|دولار|قدم|متر|ميل)(?![\u0600-\u06FF]))/g,
-      (_m, h: string) => `${h === "مئتي" ? 200 : HUNDREDS[h]} ألف`)
+    .replace(/(?<![\u0600-\u06FF\d])(مائة|مئة|مائتي|مئتي|(?:ثلاث|أربع|خمس|ست|سبع|ثماني?|تسع)(?:مائة|مئة))\s+(?:ألف|1000)(?=\s+(?:تذكرة|مشجع|متفرج|مشاهد|دولار|قدم|متر|ميل)(?![\u0600-\u06FF]))/g,
+      (_m, h: string) => `${hundredOf(h)} ألف`)
     // …and round thousands: «أكثر من ألفي تذكرة» ← «2000 تذكرة» (INCIDENTS #238)
     // Never after a number: «899 ألف مشاهد» became «899 1000 مشاهد» (INCIDENTS #244)
     .replace(/(?<![\u0600-\u06FF\d])(?<![\d][\s\u00A0])(ألف|ألفي|ألفين|ألفا)\s+(تذكرة|مشجع|متفرج|مشاهد|دولار|قدم|متر|ميل)(?![\u0600-\u06FF])/g,

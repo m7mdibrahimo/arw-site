@@ -371,6 +371,42 @@ export function nameMadeArabic(find: string, replace: string): [string, string] 
   return null;
 }
 
+/**
+ * «عن غياب المساءلة الإدارية، منتقدا غياب المساءلة ومشيرا إلى…»: the second look mended a meaning and said the same thing twice in one
+ * sentence (INCIDENTS #1958). True when an edit makes a sentence repeat two words it had once. Names and title words may come twice.
+ */
+const MAY_REPEAT = /^(?:بطول|لقب|العالم|الوزن|الثقيل|المتوسط|الخفيف|عرض|عروض|اتحاد|فريق|نزال|المصارع|للفرق|الزوجي|للسيدات|الولايات|المتحدة|مليون|بتوقيت)/;
+export function editRepeatsWords(find: string, replace: string, text: string): boolean {
+  const at = text.indexOf(find);
+  if (at === -1 || !replace) return false;
+  const from = Math.max(...[".", "!", "؟", "\n"].map(c => text.lastIndexOf(c, at - 1))) + 1;
+  const end = text.slice(at + find.length).search(/[.!؟\n]/);
+  const head = text.slice(from, at), tail = end === -1 ? text.slice(at + find.length) : text.slice(at + find.length, at + find.length + end);
+  const pairs = (whole: string) => {
+    const n = new Map<string, number>();
+    for (const sentence of whole.split(/[.!؟\n]/)) {
+      const here = new Map<string, number>();
+      // pairs never cross a comma or a quotation mark
+      for (const part of sentence.split(/[،؛:,«»"()]/)) {
+        const w = part.trim().split(/\s+/).map(x => x.replace(/^[وف](?=[ء-ي]{4})/, ""));
+        for (let i = 0; i + 1 < w.length; i++) {
+          if (![w[i], w[i + 1]].every(x => /^[ء-ي]{4,}$/.test(x) && !MAY_REPEAT.test(x))) continue;
+          const k = `${w[i]} ${w[i + 1]}`;
+          here.set(k, (here.get(k) || 0) + 1);
+        }
+      }
+      for (const [k, c] of here) n.set(k, Math.max(n.get(k) || 0, c));
+    }
+    return n;
+  };
+  const before = pairs(head + find + tail);
+  const fresh = [...pairs(head + replace + tail)].filter(([k, c]) => c > 1 && (before.get(k) || 0) < c).map(([k]) => k);
+  // only words the edit brought itself: mending «ببيكنكي وردي» next to another «ببيكيني وردي» repeats nothing new
+  const words = (t: string) => t.split(/[^ء-ي]+/).map(x => x.replace(/^[وف](?=[ء-ي]{4})/, ""));
+  const had = new Set(words(find)), brought = new Set(words(replace)), names = new Set(approvedNames().flatMap(n => n.split(/\s+/)));
+  return fresh.some(k => k.split(" ").every(w => brought.has(w) && !had.has(w)) && !k.split(" ").every(w => names.has(w)));
+}
+
 /** `judged`: a second question compared this very edit with the source and agreed, so «ليعنا الله» may become «كان الله في عوننا». */
 export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourceText = "", judged = false): { article: ArticleDraft; applied: ProofEdit[] } {
   const out = { title: article.title, body: article.body, tags: [...article.tags] };
@@ -403,6 +439,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     const brokenShow = /(?<![ء-ي])عرض\s+(?:\d{1,2}\s+)?[ء-ي]+\s+من\s+(?:ال)?عرض(?![ء-ي])|(?<![ء-ي])من\s+عرض\s+(?:في|خلال|يوم|عام)(?![ء-ي])/;
     if ((brokenShow.test(replace) && !brokenShow.test(find)) || (/من العرض$/.test(find) && /من عرض$/.test(replace))) continue;
     if (e.field !== "tags" && editBreaksShowSentence(find, replace, out[e.field])) continue;
+    if (e.field !== "tags" && editRepeatsWords(find, replace, out[e.field])) continue;
     if (e.field === "body" && editAddsADate(find, replace, `${article.title}\n${article.body}`)) continue;
     if (e.field !== "tags" && editDropsTheVerb(find, replace, out[e.field])) continue;
     // "يُذكر أن" (it is worth noting) is not "يتذكر" (remembers) — seen in testing.

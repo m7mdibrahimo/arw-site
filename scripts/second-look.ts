@@ -11,7 +11,7 @@
 import fs from "fs";
 import path from "path";
 import { parse, render, deterministic } from "./fix-articles";
-import { applyProofEdits, editDeniesADeath, parseProofEdits, logProofEdits, saveLessons, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
+import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
 import { checkArticle } from "./news-qa";
 import { learnCorrections } from "./learn-corrections";
 
@@ -59,6 +59,7 @@ export function reviewPrompt(title: string, body: string, src: { title: string; 
 - لو الخبر سليم رجّع قايمة فاضية. ممنوع تعدل جملة صحيحة أو تستبدل كلمة صح بمرادف: التعديل اللي مش بيصلح غلطة حقيقية ضرر.
 - المصدر أحدث من معلوماتك: النهارده ${new Date().toISOString().slice(0, 10)}. لو المصدر قال إن حد توفي أو اعتزل أو انتقل أو بقى بطل فده صح حتى لو انت مش عارفه. ممنوع تصحح أي معلومة من ذاكرتك، والدليل الوحيد هو كلام المصدر.
 - "find" منسوخ حرفيا من الخبر، أقصر جزء فيه الغلطة (أقل من 300 حرف). "replace" نفس الجزء بعد الإصلاح، بفصحى بسيطة، من غير تشكيل، ومن غير صيغة المثنى نهائيا.
+- اقرأ الجملة كلها بعد التعديل: ممنوع "replace" يكرر كلام موجود قبله أو بعده في نفس الجملة («عن غياب المساءلة، منتقدا غياب المساءلة»).
 - لأخطاء meaning بس: "en" = الجملة أو التعبير الإنجليزي من المصدر بالحرف (من كلمتين لـ8 كلمات، من غير أسماء أشخاص)، و"wrong" = ترجمته الغلط في الخبر، و"right" = ترجمته الصح. لو الغلطة مالهاش تعبير إنجليزي محدد سيب التلاتة فاضيين.
 
 ${editorialGuideForPrompt(`${src.title}\n${src.text}`)}
@@ -96,6 +97,25 @@ export function agreed(raw: string | null, edits: Finding[]): Finding[] {
     const list: any[] = Array.isArray(j) ? j : j?.verdicts || [];
     return edits.filter((_, i) => list.some(v => Number(v?.id) === i && String(v?.ok).toLowerCase() === "yes"));
   } catch { return []; }
+}
+
+/** The mistake is real but its correction says something the sentence already says: it is asked for once more, without the repetition
+ *  (INCIDENTS #1958), and judged again against the source. */
+export async function withoutRepetition(edits: Finding[], draft: { title: string; body: string }, src: { title: string; text: string }, ask: Tools["ask"]): Promise<Finding[]> {
+  const textOf = (e: Finding) => (e.field === "title" ? draft.title : draft.body);
+  const bad = edits.filter(e => editRepeatsWords(e.find.trim(), e.replace.trim(), textOf(e)));
+  if (!bad.length) return edits;
+  const answer = await ask(`أنت محرر لغوي في موقع مصارعة عربي. كل تعديل من دول صحيح في المعنى، لكن الجملة بعده بقت بتقول نفس الكلام مرتين. اكتب "الجديد" تاني من غير الكلام المكرر، بنفس المعنى، ومن غير أي معلومة جديدة، وبحيث يفضل راكب مكان "القديم" في الجملة. فصحى بسيطة، من غير تشكيل، ومن غير صيغة المثنى.
+
+${bad.map((e, i) => `[${i}] القديم: ${e.find}\n    الجديد: ${e.replace}\n    الجملة بعد التعديل: ${textOf(e).split(/\n+/).map(p => p.trim()).find(p => p.includes(e.find.trim()))?.replace(e.find.trim(), () => e.replace.trim()) || e.replace}`).join("\n")}
+
+أعد JSON فقط: {"fixed":[{"id":0,"text":"الجديد من غير تكرار"}]}`);
+  let fixed: any[] = [];
+  try { const j = JSON.parse(String(answer || "").trim().replace(/^```(?:json)?\s*|\s*```$/g, "")); fixed = Array.isArray(j) ? j : j?.fixed || []; } catch { /* unreadable: the edits stay as they are and the guard holds them */ }
+  const again = bad.map((e, i) => ({ ...e, replace: String(fixed.find(f => Number(f?.id) === i)?.text || "").trim() }))
+    .filter(e => e.replace && !editRepeatsWords(e.find.trim(), e.replace, textOf(e)));
+  const good = again.length ? agreed(await ask(judgePrompt(again, src)), again) : [];
+  return edits.map(e => good.find(g => g.field === e.field && g.find === e.find) || e);
 }
 
 /** One line per correction that was not made, so a wrong refusal can be seen in the run's log (INCIDENTS #1949). */
@@ -143,7 +163,8 @@ export async function secondLook(tools: Tools, opts: { files?: string[]; limit?:
     if (!found) { console.log(`[SecondLook] ${file}: no readable answer — next run.`); break; }
     total.read++;
     const candidates = found.filter(e => e.field !== "tags" && e.find.trim() && e.find.trim() !== e.replace.trim() && !/^https?:\S+$/.test(e.find.trim()) && (e.field === "title" ? p.title : p.body).includes(e.find.trim())).slice(0, 10);
-    const sure = candidates.length ? agreed(await tools.ask(judgePrompt(candidates, src)), candidates) : [];
+    const confirmed = candidates.length ? agreed(await tools.ask(judgePrompt(candidates, src)), candidates) : [];
+    const sure = confirmed.length ? await withoutRepetition(confirmed, p, src, tools.ask) : [];
     if (!sure.length) { console.log(`[SecondLook] ${file}: ${candidates.length ? `${candidates.length} doubt(s), none confirmed` : "clean"}.${notMade(candidates, "not confirmed")}`); done(); continue; }
     const before = { title: p.title, body: p.body, tags: p.tags };
     const errors = (d: typeof before) => checkArticle(d.title, d.body, d.tags, { source: p.source }).filter(i => i.severity === "error").length;
@@ -156,7 +177,7 @@ export async function secondLook(tools: Tools, opts: { files?: string[]; limit?:
     }
     // only from a correction that was really made: one the checks held back taught «tag team championships» = a women's title (INCIDENTS #1950)
     const lessons = applied.map(e => lessonOf(e, text)).filter((l): l is NonNullable<typeof l> => !!l);
-    console.log(`[SecondLook] ${file}: ${applied.length}/${candidates.length} corrected, ${lessons.length} lesson(s)${applied.length ? `\n    ${applied.map(e => `«${e.find}» → «${e.replace}» (${e.reason || e.kind})`).join("\n    ")}` : ""}${notMade(held, "confirmed but held by the checks")}${notMade(candidates.filter(e => !sure.includes(e)), "not confirmed")}`);
+    console.log(`[SecondLook] ${file}: ${applied.length}/${candidates.length} corrected, ${lessons.length} lesson(s)${applied.length ? `\n    ${applied.map(e => `«${e.find}» → «${e.replace}» (${e.reason || e.kind})`).join("\n    ")}` : ""}${notMade(held, "confirmed but held by the checks")}${notMade(candidates.filter(e => !confirmed.includes(e)), "not confirmed")}`);
     if (!opts.dryRun) {
       if (applied.length) {
         const next = render(p, deterministic(draft));
