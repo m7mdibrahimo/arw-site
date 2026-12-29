@@ -60,7 +60,7 @@ export function editorialGuideForPrompt(sourceText = ""): string {
 }
 
 export interface ArticleDraft { title: string; body: string; tags: string[] }
-export interface ProofEdit { field: "title" | "body" | "tags"; find: string; replace: string; reason?: string; confirmed?: "spelling" }
+export interface ProofEdit { field: "title" | "body" | "tags"; find: string; replace: string; reason?: string; confirmed?: "spelling"; en?: string }
 
 export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sourceText: string, namesHint: string, issues: QaIssue[]): string {
   const issueLines = issues.map(i => `- [${i.field}] ${i.message}: «${i.excerpt}»`).join("\n");
@@ -91,6 +91,7 @@ export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sour
 قواعد التعديل:
 - لا تعيد كتابة الخبر؛ أصلح الخطأ فقط، واستبدل الكلمة الثقيلة أو الجملة غير الواضحة بأبسط صياغة لنفس المعنى.
 - لا تضف معلومات غير موجودة في المصدر.
+- المصدر أحدث من معلوماتك: لو قال إن شخصا توفي أو اعتزل أو انتقل أو فاز بلقب فهو صحيح حتى لو لم تعرف به؛ ممنوع تعديل معلومة اعتمادا على ذاكرتك.
 - "find" يجب أن يكون نصاً منسوخاً حرفياً من الخبر كما هو (يكفي جزء الجملة الذي فيه الخطأ)، و"replace" هو نفس الجزء بعد التصحيح. "replace" نص الخبر فقط كما سيقرؤه القارئ — ممنوع تكتب فيه سبب التعديل أو اسم القاعدة (مثل «تكرار الاسم» أو «حسب قواعد جمع المؤنث والمثنى»)؛ السبب مكانه "reason" بس.
 - للوسوم: "find" هو الوسم كاملاً كما هو، و"replace" هو الوسم المصحح.
 - إذا كان الخبر سليماً تماماً أعد قائمة فارغة.
@@ -329,6 +330,19 @@ export function editAddsADate(find: string, replace: string, story: string): boo
   return days(replace).length > days(find).length && days(replace).some((d) => !known.has(d));
 }
 
+const DEATH_AR = /(?<![ء-ي])[وفبلك]?(?:ال|لل)?(?:وفاة|وفاته|وفاتها|وفاتهم|توفي|توفيت|متوفى|متوف|متوفي|متوفاة|راحل|راحلة|راحلين|رحيل|رحيله|رحيلها|مات|ماتت|موت|موته|موتها|مصرع|مصرعه|مصرعها|مقتل|مقتله|مقتلها|فقدان|جثمان|جنازة)(?![ء-ي])/;
+const DEATH_EN = /\b(?:deaths?|died|dies|dead|dying|passed away|passing|deceased|killed|funeral|the late|untimely loss)\b(?!\s+match)/i;
+/**
+ * «عقب وفاة برونسون ريد» → «عقب غياب برونسون ريد»: the source said «following the death of Bronson Reed», but the model's own memory
+ * is older than the news, and both the review and the judge took him for alive (INCIDENTS #1947). An edit never takes a death out of
+ * a story whose source tells of one, unless it quotes the source's own words for that spot and they say something else.
+ */
+export function editDeniesADeath(find: string, replace: string, sourceText: string, en = ""): boolean {
+  if (!DEATH_AR.test(find) || DEATH_AR.test(replace)) return false;
+  if (en.trim() && enKey(sourceText).includes(enKey(en))) return DEATH_EN.test(en);
+  return DEATH_EN.test(sourceText);
+}
+
 /** `judged`: a second question compared this very edit with the source and agreed, so «ليعنا الله» may become «كان الله في عوننا». */
 export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourceText = "", judged = false): { article: ArticleDraft; applied: ProofEdit[] } {
   const out = { title: article.title, body: article.body, tags: [...article.tags] };
@@ -349,6 +363,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     DIACRITICS.lastIndex = 0;
     if (!find || find === replace || find.length > 400 || replace.length > find.length * 2 + 40) continue;
     if (!editIsGrounded(find, replace, sourceText)) continue;
+    if (editDeniesADeath(find, replace, sourceText, e.en)) continue;
     if (!sourceText && !editStaysClose(find, replace)) continue;
     if (!sourceText && editBorrowsAName(find, replace, `${article.title}\n${article.body}`)) continue;
     // The owner's rule: Paige is «بايج» and Saraya is «سارايا», each exactly as the source says.

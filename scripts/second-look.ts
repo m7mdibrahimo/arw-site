@@ -11,7 +11,7 @@
 import fs from "fs";
 import path from "path";
 import { parse, render, deterministic } from "./fix-articles";
-import { applyProofEdits, parseProofEdits, logProofEdits, saveLessons, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
+import { applyProofEdits, editDeniesADeath, parseProofEdits, logProofEdits, saveLessons, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
 import { checkArticle } from "./news-qa";
 import { learnCorrections } from "./learn-corrections";
 
@@ -57,6 +57,7 @@ export function reviewPrompt(title: string, body: string, src: { title: string; 
 
 القواعد:
 - لو الخبر سليم رجّع قايمة فاضية. ممنوع تعدل جملة صحيحة أو تستبدل كلمة صح بمرادف: التعديل اللي مش بيصلح غلطة حقيقية ضرر.
+- المصدر أحدث من معلوماتك: النهارده ${new Date().toISOString().slice(0, 10)}. لو المصدر قال إن حد توفي أو اعتزل أو انتقل أو بقى بطل فده صح حتى لو انت مش عارفه. ممنوع تصحح أي معلومة من ذاكرتك، والدليل الوحيد هو كلام المصدر.
 - "find" منسوخ حرفيا من الخبر، أقصر جزء فيه الغلطة (أقل من 300 حرف). "replace" نفس الجزء بعد الإصلاح، بفصحى بسيطة، من غير تشكيل، ومن غير صيغة المثنى نهائيا.
 - لأخطاء meaning بس: "en" = الجملة أو التعبير الإنجليزي من المصدر بالحرف (من كلمتين لـ8 كلمات، من غير أسماء أشخاص)، و"wrong" = ترجمته الغلط في الخبر، و"right" = ترجمته الصح. لو الغلطة مالهاش تعبير إنجليزي محدد سيب التلاتة فاضيين.
 
@@ -77,13 +78,14 @@ ${body}
 export function judgePrompt(edits: Finding[], src: { title: string; text: string }): string {
   return `أمامك مصدر إنجليزي وتعديلات مقترحة على ترجمته العربية المنشورة. احكم على كل تعديل لوحده بصرامة.
 "yes" بس لو الشرطين موجودين: النص القديم فيه غلطة حقيقية (معنى مخالف للمصدر، أو إملاء، أو نحو، أو جملة مش مفهومة)، والنص الجديد صحيح ومطابق للمصدر ومن غير أي معلومة زيادة. لو القديم صحيح أو التعديل مجرد مرادف أو انت مش متأكد: "no".
+المصدر أحدث من معلوماتك: دور على الجملة نفسها في المصدر واحكم بيها هي بس. لو القديم مطابق لكلام المصدر (وفاة، اعتزال، انتقال، لقب) فالإجابة "no" حتى لو ذاكرتك بتقول غير كده.
 
 === المصدر ===
 ${src.title}
 ${src.text.slice(0, 9000)}
 
 === التعديلات ===
-${edits.map((e, i) => `[${i}] القديم: ${e.find}\n    الجديد: ${e.replace}`).join("\n")}
+${edits.map((e, i) => `[${i}] القديم: ${e.find}\n    الجديد: ${e.replace}${e.en ? `\n    الجملة في المصدر: ${e.en}` : ""}`).join("\n")}
 
 أعد JSON فقط: {"verdicts":[{"id":0,"ok":"yes|no"}]}`;
 }
@@ -105,6 +107,7 @@ export function lessonOf(e: Finding, sourceText: string): { en: string; wrong: s
   if (!/[ء-ي]/.test(right) || !/[ء-ي]/.test(wrong) || enWords(en).filter(w => /^[a-z]/.test(w)).length < 2) return null;
   const flat = (t: string) => t.toLowerCase().replace(/[‘’ʼ]/g, "'").replace(/\s+/g, " ");
   if (!flat(sourceText).includes(flat(en))) return null;
+  if (editDeniesADeath(wrong, right, sourceText, en)) return null;
   // a lesson that breaks the site's own rules would teach the mistake the checks refuse
   if (!wordingIsClean(right)) return null;
   return { en, wrong, right };
