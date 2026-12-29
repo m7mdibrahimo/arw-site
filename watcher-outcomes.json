@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/rybacks-hall-shame-death-remarks-fake-out-retirements-failed-aew-teases-taco-bell-meltdown": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Vince McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kevin Owens (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Paul Heyman (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-29T22:37:22.642Z",
+  "tries": 2,
+  "lastTry": "2026-12-29T22:37:22.642Z",
+  "checks": "623d65528c"
+ },
  "https://www.fightful.com/wrestling/kairi-responds-to-taro-okada-wanting-her-to-stick-around-after-stardom-new-year-dream-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -53,14 +61,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-29T22:23:54.270Z"
- },
- "https://www.ringsidenews.com/rybacks-hall-shame-death-remarks-fake-out-retirements-failed-aew-teases-taco-bell-meltdown": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Vince McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kevin Owens (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Paul Heyman (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-29T22:17:11.360Z",
-  "tries": 1,
-  "lastTry": "2026-12-29T22:17:11.360Z",
-  "checks": "91958662bc"
  },
  "https://www.fightful.com/uncategorized/ricky-morton-now-at-home-resting-after-brief-hospitalization": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
