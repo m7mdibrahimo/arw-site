@@ -1684,6 +1684,36 @@ export function reportNamed(body: string, source: string): string {
   return String(body || "").replace(/(?<![ء-ي])([وف]?)كشفت تقارير صحفية(?![ء-ي])/, `$1كشف تقرير من ${named}`);
 }
 
+/** "According to the run sheet, … will be announced tonight" told as «تم الإعلان عن …» before the show was on the air, and
+ *  "a match between the two" told with the women's plural «نزال بينهن» (INCIDENTS #1935). */
+export function runSheetIsPlanned(body: string, source: string): string {
+  const src = String(source || "");
+  let out = String(body || "");
+  if (/\brun ?sheet\b/i.test(src) && /\b(?:will be|set to be) (?:announced|added|revealed)\b/i.test(src)) {
+    out = out.replace(/(?<![ء-ي])تم الإعلان عن(?= [^.\n]{0,80}خلال عرض)/g, "من المقرر الإعلان عن")
+      .replace(/(?<![ء-ي])كشفت التطورات الأخيرة(?![ء-ي])/g, "كشف جدول فقرات العرض");
+  }
+  if (/\b(?:match|bout) between the two\b/i.test(src)) out = out.replace(/(?<![ء-ي])نزال بينهن(?![ء-ي])/g, "نزال بينهما");
+  return out;
+}
+
+/** "AEW TV Schedule Announced For January" with eleven dated shows, and a story that gives one of them (INCIDENTS #1935):
+ *  a schedule story lists its dates. Returns how many dates the source has and the story has, or null. */
+export function scheduleListDropped(title: string, body: string, source: string): { source: number; body: number } | null {
+  if (!/(?<![ء-ي])جدول(?![ء-ي])/.test(String(title || ""))) return null;
+  const src = String(source || "");
+  if (!/\b(?:schedule|line-?up)\b/i.test(src)) return null;
+  const months: Record<string, string> = { january: "يناير", february: "فبراير", march: "مارس", april: "أبريل", may: "مايو", june: "يونيو", july: "يوليو", august: "أغسطس", september: "سبتمبر", october: "أكتوبر", november: "نوفمبر", december: "ديسمبر" };
+  const days: Record<string, Set<string>> = {};
+  for (const m of src.matchAll(/\b(January|February|March|April|May|June|July|August|September|October|November|December) (\d{1,2})(?!\d)/g)) (days[m[1].toLowerCase()] ??= new Set()).add(m[2]);
+  for (const [month, set] of Object.entries(days)) {
+    if (set.size < 5) continue;
+    const told = (String(body || "").match(new RegExp(`(?<![ء-ي])${months[month]}(?![ء-ي])`, "g")) || []).length;
+    if (told < set.size / 2) return { source: set.size, body: told };
+  }
+  return null;
+}
+
 /** «The Rock Reacts to Clint Eastwood's Death» with a source that says he is mourning: «ينعى …», not «يعلق على وفاة …», which
  *  hides what he said (INCIDENTS #1826). Only when the source calls it mourning or a tribute. */
 export function mournsNotComments(title: string, source: string): string {

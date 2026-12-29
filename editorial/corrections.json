@@ -14713,6 +14713,7 @@
  {"wrong":"زميلتيها","right":"زميلاتها","note":"ممنوع المثنى (INCIDENTS #1933)"},
  {"wrong":"لإصابة دموية قوية","right":"لهجوم عنيف","note":"left him a bloody mess (INCIDENTS #1934)"},
  {"wrong":"اقتربت من نهايتها قريبا","right":"اقتربت من نهايتها","note":"تكرار للمعنى (INCIDENTS #1934)"},
- {"wrong":"خططات","right":"خطط","note":"جمع خطة (INCIDENTS #1934)"}
+ {"wrong":"خططات","right":"خطط","note":"جمع خطة (INCIDENTS #1934)"},
+ {"wrong":"أسئلة وأبحاث","right":"أسئلة وأجوبة","note":"Q&A session (INCIDENTS #1935)"}
  ]
 }
