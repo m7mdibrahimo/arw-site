@@ -655,6 +655,28 @@ export function brokenPieces(article: ArticleDraft, codes: string[]): BrokenPiec
   }
   return out.slice(0, 12);
 }
+/**
+ * «شيلي وسابين … لم يفقدا أي جزء من مستواهما، بل أصبحا أكثر ذكاء» stayed refused after both rounds and the Matt Jackson story
+ * did not go out (INCIDENTS #1952). The last resort needs no model: a refused dual verb of named men becomes the plural.
+ * Taken only when the sentence then passes every check; women, weak verbs («بقيا») and nouns («عرضا») are left alone.
+ */
+export function dualVerbsToPlural(text: string, women: string[] = womenOnFile()): string {
+  const count = (t: string) => wordingErrors(t, ["dual_form"]).length;
+  if (!count(text) || !approvedNames().some(n => text.includes(n)) || women.some(n => text.includes(n)) || /(?<![ء-ي])[وفبل]*(?:ال)?(?:نجمات|مصارعات|بطلات|سيدات|لاعبات)(?![ء-ي])/.test(text)) return text;
+  let out = text;
+  for (const w of new Set(text.match(/(?<![ء-ي])[ء-ي]{4,}(?:ا|ان)(?![ء-ي])/g) || [])) {
+    if (/(?:[تيوهن]ا|[يو]ان)$/.test(w) && !/^[وف]?(?:أعلنا|تعاونا)$/.test(w) || /^[وفل]*عرضا$/.test(w) || (/ان$/.test(w) && !/^[وفلس]*ي/.test(w))) continue;
+    const plural = w.replace(/ان$/, "ون").replace(/ا$/, "وا");
+    const next = out.replace(new RegExp(`(?<![ء-ي])${w}(?![ء-ي])`, "g"), plural);
+    // one check reports one word at a time, so the word itself is what is asked about
+    if (count(`تحدث النجوم ${w} في العرض.`) || count(next) < count(out)) out = next;
+  }
+  if (out === text) return text;
+  out = out.replace(/(?<![ء-ي])([وف]?(?:لم|لن|أن)\s+ي[ء-ي]{2,}[^اويى\s])ا(?![ء-ي])/g, "$1وا")
+    .replace(/(?<![ء-ي])([وف]?(?:أن|إن|لأن|لكن)?|[وف]?(?:مستوا|بين|من|ل|ب|مع|عن))هما(?![ء-ي])/g, "$1هم");
+  return wordingErrors(out).length ? text : out;
+}
+const womenOnFile = (): string[] => { try { return JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []; } catch { return []; } };
 /** A rewritten sentence is taken only when it says the same: every number, English word and known name still there, nothing new. */
 export function repairIsSafe(before: string, after: string, codes: string[], sourceText: string): boolean {
   const text = after.trim();
@@ -702,6 +724,12 @@ ${sourceText.slice(0, 4000)}
       out.title = next.title; out.body = next.body;
       repaired.push({ field: p.field, find: p.text, replace: text, reason: "جملة اترفضت من الفحص واتصلحت لوحدها" });
     }
+  }
+  for (const p of brokenPieces(out, codes)) {
+    const text = p.field === "body" ? dualVerbsToPlural(p.text) : p.text;
+    if (text === p.text) continue;
+    out.body = out.body.split(p.text).join(text);
+    repaired.push({ field: "body", find: p.text, replace: text, reason: "فعل مثنى فضل مرفوض فاتجمع من غير الموديل" });
   }
   return { article: out, repaired };
 }
