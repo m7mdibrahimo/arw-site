@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/bayley-sparks-wwe-exit-speculation-cryptic-video-december-28-raw": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Deonna Purrazzo",
+  "retry": true,
+  "at": "2026-12-29T12:35:28.462Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T12:35:28.462Z",
+  "checks": "76a2c307ab"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2410,13 +2418,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-21T20:07:19.655Z"
- },
- "https://www.wrestlinginc.com/2353093/aew-full-gear-2026-mjf-will-ospreay-report-nearly-took-place": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-21T19:56:41.705Z",
-  "tries": 2,
-  "lastTry": "2026-12-21T19:56:41.705Z",
-  "checks": "dd01884e6a"
  }
 }
