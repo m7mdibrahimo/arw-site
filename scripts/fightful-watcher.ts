@@ -2863,6 +2863,14 @@ export function matchesLeftOut(sourceText: string, body: string, names: Record<s
   const out: string[] = [];
   for (const raw of String(sourceText || "").replace(/[‘’ʼ]/g, "'").split(/\n+|(?<=[.!?])(?<!\b(?:def|vs|jr|sr|mr|mrs|dr|st)\.)\s+(?=["“'(]*[A-Z])/i)) {
     const line = raw.replace(/\s+/g, " ").trim();
+    // Ringside announces each finish as «The winners of the 6-Man Tag Team Match due to a disqualification, The Bloodline (…)!»
+    // and never writes «A def. B»: the main event of RAW 28 December was left out and nothing noticed (INCIDENTS #1940).
+    const announced = line.match(/\bThe winners? (?:of (?:the|this) [^!]{0,120}?\bMatch\b|and (?:new|still) [^!]{0,80}?\bChampions?\b)[^,!]{0,60},\s*([^!]{3,300})!?$/i);
+    if (announced) {
+      const winners = onSide(announced[1]);
+      if (winners.length && !winners.some(written)) out.push(line);
+      continue;
+    }
     if (line.length > 400 || /\b(?:last (?:week|month|year|night)|earlier|previously|recently|ago|after|since|when|who|will|would|if|could|may)\b/i.test(line)) continue;
     const hits = [...line.matchAll(/\bdef\.\s|\b(?:defeated|defeats|(?:pick(?:s|ed) up|scor(?:es|ed)|earn(?:s|ed)|gets?|got|secur(?:es|ed)) (?:the|an?|another|his|her|their) (?:[\w-]+ ){0,3}(?:win|victory) (?:over|against))\s/gi)];
     if (hits.length !== 1) continue;
