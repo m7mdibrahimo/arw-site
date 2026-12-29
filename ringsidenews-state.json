@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802279206,
     802279212,
     802279203,
     802279219,
@@ -999,9 +998,23 @@
     802288974,
     802288991,
     802289026,
-    802289025
+    802289025,
+    802289037
   ],
-  "lastChecked": "2026-12-29T13:31:31.900Z",
+  "lastChecked": "2026-12-29T13:38:19.819Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "WWE May Have Made Last-Minute Decision to Air Rey Mysterio’s Retirement Match",
+      "link": "https://www.ringsidenews.com/wwe-may-have-made-last-minute-decision-air-rey-mysterios-retirement-match/",
+      "guid": "https://www.ringsidenews.com/?p=2289033",
+      "pubDate": "Tue, 29 Dec 2026 13:22:43 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/rey-mysterios-opponents-revealed-for-final-wwe-match-at-madison-square-garden-08.jpg?x90124",
+      "categories": [
+        "WWE News",
+        "Rey Mysterio",
+        "WWE Featured"
+      ]
+    }
+  ]
 }

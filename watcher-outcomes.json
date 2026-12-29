@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-may-have-made-last-minute-decision-air-rey-mysterios-retirement-match": {
+  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
+  "retry": true,
+  "at": "2026-12-29T13:36:25.033Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T13:36:25.033Z",
+  "checks": "09cef4a6b6"
+ },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2413,10 +2421,5 @@
   "tries": 3,
   "lastTry": "2026-12-21T20:32:16.341Z",
   "checks": "2c8f4d51bf"
- },
- "https://www.wrestlinginc.com/2353199/aew-collision-winter-is-coming-viewership-ratings-december-12-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-12-12)",
-  "retry": false,
-  "at": "2026-12-21T20:27:10.533Z"
  }
 }
