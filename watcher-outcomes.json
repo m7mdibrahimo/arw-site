@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-29T01:34:48.719Z"
+ },
  "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -36,11 +41,6 @@
   "tries": 2,
   "lastTry": "2026-12-29T01:30:28.476Z",
   "checks": "999eeed8fb"
- },
- "https://www.wrestlinginc.com/2357934/wwe-raw-december-28-2026-results-liveblog": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-29T01:18:13.818Z"
  },
  "https://www.fightful.com/wrestling/ricky-morton-provides-update-following-hospitalization": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
