@@ -1,5 +1,25 @@
 [
   {
+    "id": 3046062951,
+    "link": "https://www.wrestlinginc.com/2359110/wwe-smackdown-spoiler-report-january-1-2027/",
+    "date": "Tue, 29 Dec 2026 17:49:30 +0000",
+    "date_gmt": "2026-12-29T17:49:30.000Z",
+    "title": {
+      "rendered": "Spoiler Report For WWE SmackDown: 1/1/2027"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/spoiler-report-for-wwe-smackdown-112027/l-intro-1798566388.jpg"
+  },
+  {
+    "id": 1938923225,
+    "link": "https://www.wrestlinginc.com/2359094/aew-ric-flair-dont-work/",
+    "date": "Tue, 29 Dec 2026 17:42:05 +0000",
+    "date_gmt": "2026-12-29T17:42:05.000Z",
+    "title": {
+      "rendered": "Ric Flair: 'I Don't Work For AEW'"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/ric-flair-i-dont-work-for-aew/l-intro-1798565997.jpg"
+  },
+  {
     "id": 3201751486,
     "link": "https://www.wrestlinginc.com/2358960/wwe-ricky-morton-robert-gibson-hospitalized/",
     "date": "Tue, 29 Dec 2026 16:47:10 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Former WWE & AEW Tag Team Set For TNA Return"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-aew-tag-team-set-for-tna-return/l-intro-1798485366.jpg"
-  },
-  {
-    "id": 4556141976,
-    "link": "https://www.wrestlinginc.com/2357902/wwe-bayley-contract-negotiations-latest-update/",
-    "date": "Mon, 28 Dec 2026 17:58:21 +0000",
-    "date_gmt": "2026-12-28T17:58:21.000Z",
-    "title": {
-      "rendered": "Latest Update On Bayley's WWE Contract Negotiations"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/latest-update-on-bayleys-wwe-contract-negotiations/l-intro-1798480608.jpg"
-  },
-  {
-    "id": 2909211188,
-    "link": "https://www.wrestlinginc.com/2357861/wwe-nba-jb-bickerstaff-omos-distracted-pre-game-press-conference/",
-    "date": "Mon, 28 Dec 2026 17:40:54 +0000",
-    "date_gmt": "2026-12-28T17:40:54.000Z",
-    "title": {
-      "rendered": "NBA Coach J.B. Bickerstaff Distracted By WWE's Omos During Pre-Game Press Conference"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/nba-coach-j-b-bickerstaff-distracted-by-wwes-omos-during-pre-game-press-conference/l-intro-1798479440.jpg"
   }
 ]
