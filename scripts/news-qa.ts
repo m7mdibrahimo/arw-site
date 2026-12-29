@@ -1070,6 +1070,14 @@ export function womenWinnersPronouns(body: string): string {
     head + prose.replace(/(?<![ء-ي])([وفبل]?)(فوز|تغلب|تفوق|لقب|ألقاب)هم(?![ء-ي])/g, "$1$2هن"));
 }
 
+/** «بعد أسابيع قليلة من الجدل» for "less than two weeks later" (Kayla Braxton, INCIDENTS #1944): nine days are «أيام» (no dual «أسبوعين», the site never writes one).
+ *  Only when the source speaks of no longer span in weeks. */
+export function underTwoWeeksNotFewWeeks(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\b(?:less than|under|not even) two weeks\b/i.test(src) || /\b(?:few|several|couple of|many|three|four|five|six|[3-9]) weeks\b|\bweeks (?:ago|after|later|before)\b/i.test(src.replace(/\b(?:less than|under|not even) two weeks\b/gi, ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])(بعد|قبل) (?:أسابيع قليلة|بضعة أسابيع|عدة أسابيع)(?![ء-ي])/g, "$1 أيام");
+}
+
 /** «سعيد برؤية ابنتي شارلوت فلير» in a quote that says "The Queen" (INCIDENTS #1942): a quote carries his words, not our knowledge. */
 export function queenNotDaughter(text: string, source: string): string {
   const src = String(source || "");
