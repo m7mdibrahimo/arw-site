@@ -1,5 +1,25 @@
 [
   {
+    "id": 346057,
+    "link": "https://www.fightful.com/wrestling/wwe-raw-12-21-records-2-1m-global-views-on-netflix/",
+    "date": "2026-12-29T16:01:18",
+    "date_gmt": "2026-12-29T21:01:18",
+    "title": {
+      "rendered": "WWE Raw (12/21) Records 2.1M Global Views On Netflix"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/29160121/maxresdefault-163.jpg"
+  },
+  {
+    "id": 346043,
+    "link": "https://www.fightful.com/wrestling/tjpw-collaborates-with-the-beekeeper-2-movie/",
+    "date": "2026-12-29T16:01:02",
+    "date_gmt": "2026-12-29T21:01:02",
+    "title": {
+      "rendered": "TJPW Collaborates With The Beekeeper 2 Movie"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/29155031/HatEdIba0AAF85p-e1798577664871.jpg"
+  },
+  {
     "id": 346059,
     "link": "https://www.fightful.com/wrestling/mlw-to-make-greensboro-debut-in-march-2027/",
     "date": "2026-12-29T16:00:11",
@@ -278,25 +298,5 @@
       "rendered": "NWA Powerrr Results (12/26)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/07223643/Screenshot-2026-05-07-at-10.36.28-PM.png"
-  },
-  {
-    "id": 345972,
-    "link": "https://www.fightful.com/wrestling/spoiler-title-change-on-1-1-wwe-smackdown/",
-    "date": "2026-12-28T22:48:11",
-    "date_gmt": "2026-12-29T03:48:11",
-    "title": {
-      "rendered": "Spoiler: Title Change On 1/1 WWE SmackDown"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08195538/WWE-SmackDown-logo-new-2024-e1726613767434.jpg"
-  },
-  {
-    "id": 345968,
-    "link": "https://www.fightful.com/wrestling/mike-bailey-mustafa-ali-was-never-going-to-reach-his-full-potential-until-he-came-to-aew/",
-    "date": "2026-12-28T22:26:30",
-    "date_gmt": "2026-12-29T03:26:30",
-    "title": {
-      "rendered": "Mike Bailey: Mustafa Ali Was Never Going To Reach His Full Potential Until He Came To AEW"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/28222542/IMG_7936.jpeg"
   }
 ]
