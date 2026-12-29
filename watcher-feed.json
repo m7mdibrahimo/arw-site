@@ -1,5 +1,15 @@
 [
   {
+    "id": 345950,
+    "link": "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw/",
+    "date": "2026-12-28T20:33:04",
+    "date_gmt": "2026-12-29T01:33:04",
+    "title": {
+      "rendered": "Oba Femi vs. Big Cass, Intercontinental Title Bout Added To 1/11 WWE Raw"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/28203205/Haq3KoTbsAA9cG2.jpg"
+  },
+  {
     "id": 345948,
     "link": "https://www.fightful.com/wrestling/jaida-parker-added-to-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw/",
     "date": "2026-12-28T20:23:39",
@@ -288,15 +298,5 @@
       "rendered": "Bayley Says She Felt Like Seth Rollins And CM Punk Were &#8216;Always Meant For Each Other&#8217;"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/12103922/Screenshot-2026-12-12-at-10.37.58-AM.png"
-  },
-  {
-    "id": 345860,
-    "link": "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-syracuse-ny-12-27/",
-    "date": "2026-12-28T09:52:46",
-    "date_gmt": "2026-12-28T14:52:46",
-    "title": {
-      "rendered": "WWE Holiday Live Tour Results From Syracuse, NY (12/27)"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/28095219/CS-070690_Rey-Mysterio_Holiday-Tour_Syracuse_1920x1080.jpg"
   }
 ]

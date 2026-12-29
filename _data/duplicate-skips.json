@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/la-knight-says-he-understands-the-thought-process-behind-wwe-unreal-feels-it-can-be-detrimental-to-recent-storylines/": {
-    "matchedFile": "20261206161543-ال-ايه-نايت-يحذر-wwe-من-أن-مسلسل-unreal-قد-يضر-بقصص-العروض.md",
-    "reason": "الخبر الجديد يعيد نفس تصريحات LA Knight عن مسلسل WWE: Unreal وشبيهه بعرض السحر والحفاظ على الغموض، وهو نفس المحتوى المذكور تماماً في الخبر المنشور.",
-    "at": "2026-12-06T16:27:13.905Z"
-  },
   "https://www.fightful.com/wrestling/practicing-trial-attorney-explains-how-wwe-could-face-a-significant-lawsuit-over-death-of-bronson-reed/": {
     "matchedFile": "20261206180433-ما-الذي-قد-تواجهه-wwe-إذا-أدت-وفاة-برونسون-ريد-إلى-دعوى-قضائية.md",
     "reason": "الخبر الجديد يتناول نفس القضية القانونية واحتمالية مقاضاة WWE بسبب وفاة برونسون ريد ورأي محامية trial attorney Amber Wilson، وهو ما يغطي نفس الحدث والتفاصيل التي تناولها الخبر المنشور بالفعل.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261229030937-الكشف-عن-أربع-مصارعات-إضافيات-في-نزال-السلالم-على-بطولة-القارات-للسيدات.md",
     "reason": "الخبر الجديد يكرر تفاصيل الإعلان عن انضمام جايدا باركر لنزال السلالم في عرض RAW والمقرر في 11 يناير 2027، وهي نفس المعلومة الأساسية الواردة في الخبر المنشور رقم [0].",
     "at": "2026-12-29T01:28:29.914Z"
+  },
+  "https://www.fightful.com/wrestling/oba-femi-vs-big-cass-intercontinental-title-bout-added-to-1-11-wwe-raw/": {
+    "matchedFile": "20261229032429-أوبا-فيمي-يواجه-بيج-كاس-في-نزال-عودته-إلى-عرض-wwe-raw.md",
+    "reason": "الخبر الجديد يتناول نفس الإعلان الرسمي الخاص بعرض RAW يوم 11 يناير ومواجهة أوبا فيمي ضد بيج كاس التي تم نشر تفاصيلها بالفعل في الخبر رقم [0]، وما أضيف هو فقط تفصيل نزال تشاد غيبل وإيثان بايج.",
+    "at": "2026-12-29T01:35:41.960Z"
   }
 }
