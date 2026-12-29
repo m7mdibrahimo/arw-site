@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-raw-ranks-7-globally-netflix-december-21-2026": {
+  "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
+  "retry": false,
+  "at": "2026-12-29T20:12:45.566Z",
+  "tries": 1,
+  "lastTry": "2026-12-29T20:12:45.566Z",
+  "checks": "c7e0995838"
+ },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -39,6 +47,14 @@
   "retry": false,
   "at": "2026-12-29T20:12:14.552Z"
  },
+ "https://www.ringsidenews.com/tna-victory-road-2027-date-location-revealed-along-return-historic-ecw-arena": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T20:10:44.322Z",
+  "tries": 2,
+  "lastTry": "2026-12-29T19:32:47.268Z",
+  "checks": "c7e0995838"
+ },
  "https://www.fightful.com/wrestling/willie-mack-recalls-short-stint-with-wwe-in-2014-comments-on-possible-return": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -50,14 +66,6 @@
   "at": "2026-12-29T19:49:56.192Z",
   "tries": 8,
   "lastTry": "2026-12-29T19:49:56.192Z",
-  "checks": "c7e0995838"
- },
- "https://www.ringsidenews.com/tna-victory-road-2027-date-location-revealed-along-return-historic-ecw-arena": {
-  "reason": "المراجعة رفضته: العنوان موضوع عام من غير خبر («مستقبل…»، «آخر المستجدات حول…»، «السبب وراء…») — اكتب اللي حصل أو السبب نفسه أو هيحصل («اتحاد TNA يخطط لتسجيل عروض Xplosion في صالة OVW»)",
-  "retry": true,
-  "at": "2026-12-29T19:32:47.268Z",
-  "tries": 2,
-  "lastTry": "2026-12-29T19:32:47.268Z",
   "checks": "c7e0995838"
  },
  "https://www.fightful.com/wrestling/tna-victory-road-announced-as-live-special-on-amc": {
@@ -2401,10 +2409,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T12:57:01.325Z"
- },
- "https://www.fightful.com/wrestling/njpw-road-to-tokyo-dome-results-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T12:53:36.001Z"
  }
 }
