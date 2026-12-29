@@ -14722,6 +14722,7 @@
  {"wrong":"خلال (?<s>عرض (?:WWE|AEW|TNA) [A-Za-z]+) الافتتاحي للحدث","right":"في افتتاح $<s>","regex":true,"note":"kicked off the show (INCIDENTS #1937)"},
  {"wrong":"بيكسلاي","right":"باكوساي","note":"BAKUSAI زي القاموس (INCIDENTS #1939)"},
  {"wrong":"خطاب كلامي","right":"كلمة للجماهير","note":"opening promo (INCIDENTS #1939)"},
- {"wrong":"يلعب (?!فريق|منتخب|نادي|دور)(?<a>[ء-ي]+(?: [ء-ي]+)?) ضد (?<b>[ء-ي]+)","right":"يواجه $<a> $<b>","regex":true,"note":"Axiom vs. Gunther: المصارع يواجه خصمه، مش بيلعب ضده (INCIDENTS #1939)"}
+ {"wrong":"يلعب (?!فريق|منتخب|نادي|دور)(?<a>[ء-ي]+(?: [ء-ي]+)?) ضد (?<b>[ء-ي]+)","right":"يواجه $<a> $<b>","regex":true,"note":"Axiom vs. Gunther: المصارع يواجه خصمه، مش بيلعب ضده (INCIDENTS #1939)"},
+ {"wrong":"بطولة (?:WWE )?(?:Women[’']s )?United States(?: Championship)?(?![A-Za-z ]*[A-Za-z])","right":"بطولة الولايات المتحدة","regex":true,"note":"اسم اللقب بالعربي زي باقي الأخبار (INCIDENTS #1941)"}
  ]
 }

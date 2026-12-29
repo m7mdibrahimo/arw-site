@@ -1677,6 +1677,29 @@ export function plankNotStick(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])([وفبل]?)عصا خشبية(?![ء-ي])/g, "$1لوح خشبي").replace(/(?<![ء-ي])([وفب]?)العصا الخشبية(?![ء-ي])/g, "$1اللوح الخشبي");
 }
 
+/** «She became the longest-reigning Women's US Champion» is the record of the title, not «أطول فترة احتفاظ … خلال مسيرتها في العرض» (INCIDENTS #1941). */
+export function longestReignIsRecord(text: string, source: string): string {
+  if (!/\blongest[- ]reigning\b/i.test(String(source || "")) || /\blongest (?:title )?reign of (?:his|her|their) career\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/((?:ال)?أطول (?:فترة )?احتفاظا?(?: [^\s.،\n]+){1,8}?) (?:خلال|في) مسيرته(?:ا|م)?(?: (?:في|داخل) (?:هذا )?العرض)?(?![ء-ي])/g, "$1 في تاريخ اللقب");
+}
+
+/** «hundreds of times in the years to come» told as «في المستقبل القريب» (INCIDENTS #1941). Only when the source says nothing is near. */
+export function yearsToComeNotSoon(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\b(?:in|for|over) (?:the )?(?:many )?years to come\b/i.test(src) || /\b(?:near future|soon|before long|coming (?:weeks|months))\b/i.test(src)) return text;
+  return String(text || "").replace(/في المستقبل القريب(?![ء-ي])/g, "في السنوات المقبلة");
+}
+
+/** «Title Change On 1/1 WWE SmackDown» copied as the topic «تغيير في لقب بطولة …»: the headline says the title has a new champion,
+ *  still without the name, which a taped show keeps for the text (INCIDENTS #1941). */
+export function titleChangeSaid(title: string): string {
+  return String(title || "").replace(/^(?:حدوث )?تغيير (?:في )?(?:لقب )?(بطولة [^:]+?) (في|خلال) ((?:تسجيلات )?(?:عرض|حلقة) )/, (_m, belt: string, prep: string, show: string) => {
+    const women = /للسيدات/.test(belt);
+    const teams = /للفرق|الزوجي/.test(belt);
+    return `${belt} تنتقل إلى ${teams ? (women ? "بطلات جديدات" : "أبطال جدد") : women ? "بطلة جديدة" : "بطل جديد"} ${prep} ${show}`;
+  });
+}
+
 /** «Swerve doesn't look likely for that show» is «غير مرجح», not «غير مؤكد», which turns a likely absence into a coin toss (INCIDENTS
  *  #1934). Only when the source never calls anything uncertain. Idempotent. */
 export function unlikelyNotUnsure(text: string, source: string): string {
