@@ -39,6 +39,11 @@
   "retry": false,
   "at": "2026-12-29T20:57:11.831Z"
  },
+ "https://www.ringsidenews.com/jonathan-coachman-claims-aew-pr-told-him-growing-companys-audience-isnt-priority": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-29T20:55:19.256Z"
+ },
  "https://www.ringsidenews.com/wwe-raw-ranks-7-globally-netflix-december-21-2026": {
   "reason": "المراجعة رفضته: كلمة رقم عربية قدام رقم بالأرقام (مثل: أحد عشر 1000) — اكتب الرقم مرة واحدة",
   "retry": false,
@@ -2404,10 +2409,5 @@
   "tries": 3,
   "lastTry": "2026-12-22T13:19:44.450Z",
   "checks": "6c1086a382"
- },
- "https://www.fightful.com/wrestling/wwe-raw-preview-start-time-how-to-watch-location-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T12:57:01.325Z"
  }
 }
