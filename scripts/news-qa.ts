@@ -2948,12 +2948,26 @@ function dualSkip(): Set<string> {
   } catch { /* the glossary is optional here */ }
   return DUAL_SKIP;
 }
+/**
+ * A name nobody put in the glossary yet and that ends in «ان» looks like a dual verb: «إل ليندامان» (El Lindaman) refused the GLEAT
+ * results run after run (INCIDENTS #1978), as «فيلدمان» and «تشيرمان» did before it. The story's own source answers it: the word is a
+ * name when a capitalised source word ending in -an/-en/-on/-un has the same consonants (four or more).
+ */
+let sourceNameSkeletons = new Set<string>();
+const latinSkeleton = (w: string) => w.toLowerCase().normalize("NFD").replace(/[^a-z]/g, "").replace(/ch/g, "ts").replace(/sh/g, "s").replace(/ph/g, "f").replace(/th/g, "t")
+  .replace(/x/g, "ks").replace(/[cq]/g, "k").replace(/z/g, "s").replace(/v/g, "f").replace(/p/g, "b").replace(/j/g, "g").replace(/[aeiouywh]/g, "").replace(/(.)\1+/g, "$1");
+const AR_LATIN: Record<string, string> = { ب: "b", ت: "t", ط: "t", ث: "t", ج: "g", غ: "g", خ: "k", ك: "k", ق: "k", د: "d", ض: "d", ذ: "d", ر: "r", ز: "s", س: "s", ص: "s", ش: "s", ف: "f", ل: "l", م: "m", ن: "n" };
+const arabicSkeleton = (w: string) => [...w].map((c) => AR_LATIN[c] || "").join("").replace(/(.)\1+/g, "$1");
+export function noteSourceNames(source: string): void {
+  sourceNameSkeletons = new Set((String(source || "").match(/(?<!\p{L})\p{Lu}[\p{L}]*(?:an|en|on|un|AN|EN|ON|UN)n?(?!\p{L})/gu) || []).map(latinSkeleton).filter((s) => s.length >= 4));
+}
+const isSourceName = (w: string) => sourceNameSkeletons.size > 0 && [w, w.replace(/^[وفل]/, "")].some((x) => sourceNameSkeletons.has(arabicSkeleton(x)));
 export function presentDualVerb(text: string): string | null {
   const re = /(?<![ء-ي])[وفل]?س?(?:ي|ت(?![اويرث]))[ء-ي]{3,6}[اآ]ن(?:ه|ها|هم|ني|نا)?(?![ء-ي])/g;
   const skip = dualSkip();
   for (const m of String(text || "").matchAll(re)) {
     const w = m[0];
-    if (skip.has(w) || skip.has(w.replace(/^[وفل]/, "")) || skip.has(w.replace(/^[وفل]?س?/, ""))) continue;
+    if (skip.has(w) || skip.has(w.replace(/^[وفل]/, "")) || skip.has(w.replace(/^[وفل]?س?/, "")) || isSourceName(w)) continue;
     // a surname the glossary does not have, right after one person's first name: «المؤسس ديفيد فيلدمان» refused the
     // McMahon trademarks story five times (INCIDENTS #1914). After «و» it can be two people («بانك وكودي يخطفان»).
     // «بشخصية ذا تشيرمان»: after «ذا» (The) it is a ring name; it refused the Shawn Spears story twice (INCIDENTS #1958)
@@ -6140,6 +6154,15 @@ export function humblingIsNotModest(text: string, source: string): string {
     .replace(/(?<![ء-ي])([وفبل]?تجربة)\s+متواضعة(?:\s+(?:كبيرة|جدا|للغاية))?(?![ء-ي])/g, "$1 تعلم التواضع");
 }
 
+// «Marigold Wrestlers Featured» came out «ونجمات Stardom» in a headline (INCIDENTS #1978). A women's promotion the source never
+// names takes the name of the only one it does.
+const JOSHI_PROMOTIONS = ["Stardom", "Marigold", "TJPW", "Sendai Girls", "Ice Ribbon", "Marvelous", "SEAdLINNNG"];
+export function joshiPromotionFromSource(text: string, source: string): string {
+  const inSource = JOSHI_PROMOTIONS.filter((p) => new RegExp(`\\b${p}\\b`, p === "Marvelous" ? "" : "i").test(source));
+  if (inSource.length !== 1) return String(text || "");
+  return JOSHI_PROMOTIONS.filter((p) => p !== inSource[0]).reduce((t, p) => t.replace(new RegExp(`(?<![A-Za-z])${p}(?![A-Za-z])`, "g"), inSource[0]), String(text || ""));
+}
+
 // «has made multiple wrestling appearances while sidelined» came out «ظهر في مناسبات قليلة»: the opposite (INCIDENTS #1976).
 export function multipleIsNotFew(text: string, source: string): string {
   if (!/\b(?:multiple|several|numerous|many)\s+(?:[a-z-]+\s+)?(?:appearances|occasions|times)\b/i.test(source)) return String(text || "");
@@ -6374,7 +6397,8 @@ export function fixLetterDigitHandles(text: string, source: string): string {
 export function snapTagsToStoryNames(tags: string[], title: string, body: string, glossary: Record<string, string>): string[] {
   const text = `${title}\n${body}`;
   const used = [...new Set(Object.values(glossary))].filter(v => /^[\u0621-\u064A]+( [\u0621-\u064A]+)+$/.test(v) && text.includes(v));
-  return [...new Set(tags.map(tag => {
+  // «تakanori Ito»: a word half Arabic, half Latin is no tag (INCIDENTS #1978). «وWWE» is a joined «و», not a mix.
+  return [...new Set(tags.filter(tag => !/[\u0621-\u064A][a-z]|[A-Za-z][\u0621-\u064A]/.test(String(tag || ""))).map(tag => {
     const t = String(tag || "").trim();
     if (!/^[\u0621-\u064A]+( [\u0621-\u064A]+)+$/.test(t) || text.includes(t) || used.includes(t) || Object.values(glossary).includes(t)) return t;
     const flat = normalizeArabic(t).replace(/ /g, "");
@@ -6392,6 +6416,9 @@ export function fixNearGlossaryNames(text: string, names: string[]): string {
   let out = String(text || "");
   for (const name of names) {
     const words = String(name || "").split(" ").filter(Boolean);
+    // Belts and awards are not people: «بعد خسارته بطولة يونيفرسال» became «خسارته بطل يونيفرسال» because the source also
+    // said «Universal Champion», two letters away (Kevin Owens story, INCIDENTS #1979).
+    if (/^(?:ال)?(?:بطل|بطلة|بطولة|لقب|جائزة|حقيبة|نزال|مباراة)$/.test(words[0] || "")) continue;
     // A one-word name of 5+ letters written with one letter swapped (\u00AB\u0641\u064A\u0631\u0648\u0633\u00BB for Feroz \u00AB\u0641\u064A\u0631\u0648\u0632\u00BB, INCIDENTS #1156):
     // only a whole word of the same length (or with a leading \u00AB\u0648\u00BB), exactly one letter different, takes the glossary spelling.
     if (words.length === 1 && /^[\u0621-\u064A]{5,}$/.test(name) && !out.includes(name)) {
