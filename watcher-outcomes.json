@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/2027-wwe-hall-fame-headliner-betting-odds-revealed": {
+  "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
+  "retry": false,
+  "at": "2026-12-30T20:53:58.571Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T20:53:58.571Z",
+  "checks": "4b99dd9a33"
+ },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2422,10 +2430,5 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-23T01:50:03.475Z"
- },
- "https://www.ringsidenews.com/mjf-roasts-womans-profile-picture-she-claims-he-looks-40": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T01:16:28.036Z"
  }
 }
