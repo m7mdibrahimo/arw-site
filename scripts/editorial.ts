@@ -407,6 +407,19 @@ export function editRepeatsWords(find: string, replace: string, text: string): b
   return fresh.some(k => k.split(" ").every(w => brought.has(w) && !had.has(w)) && !k.split(" ").every(w => names.has(w)));
 }
 
+/**
+ * «دافع الثنائي مايكا وهاناكو عن لقبهن» → «عن لقبهم»: the second look turned a right feminine plural masculine in a live Stardom report
+ * (INCIDENTS #1962). True when an edit does that in a story that speaks of women; «الأطفال هن» → «الأطفال هم» stays allowed.
+ */
+export function editMakesWomenMasculine(find: string, replace: string, text: string): boolean {
+  const words = (t: string): string[] => t.match(/[ء-ي]+/g) || [];
+  const now = words(replace);
+  const turned = words(find).some(w => /^[ء-ي]{2,}هن$/.test(w) && !now.includes(w) && now.includes(w.replace(/هن$/, "هم")));
+  if (!turned) return false;
+  return /(?<![ء-ي])[وفبلك]?(?:ال|لل)?(?:فائزات|مصارعات|بطلات|نجمات|سيدات|نسائي|نسائية)(?![ء-ي])/.test(text)
+    || womenOnFile().some(n => new RegExp(`(?<![ء-ي])[وفبل]?${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![ء-ي])`).test(text));
+}
+
 /** `judged`: a second question compared this very edit with the source and agreed, so «ليعنا الله» may become «كان الله في عوننا». */
 export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourceText = "", judged = false): { article: ArticleDraft; applied: ProofEdit[] } {
   const out = { title: article.title, body: article.body, tags: [...article.tags] };
@@ -440,6 +453,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if ((brokenShow.test(replace) && !brokenShow.test(find)) || (/من العرض$/.test(find) && /من عرض$/.test(replace))) continue;
     if (e.field !== "tags" && editBreaksShowSentence(find, replace, out[e.field])) continue;
     if (e.field !== "tags" && editRepeatsWords(find, replace, out[e.field])) continue;
+    if (editMakesWomenMasculine(find, replace, `${article.title}\n${article.body}`)) continue;
     if (e.field === "body" && editAddsADate(find, replace, `${article.title}\n${article.body}`)) continue;
     if (e.field !== "tags" && editDropsTheVerb(find, replace, out[e.field])) continue;
     // "يُذكر أن" (it is worth noting) is not "يتذكر" (remembers) — seen in testing.
