@@ -6193,6 +6193,27 @@ export function nationalTvNotBigScreen(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])([وفبل]?)(?:الشاشات\s+(?:الكبرى|الكبيرة)|الشاشة\s+الكبيرة)(?![ء-ي])/g, "$1شاشات التلفزيون");
 }
 
+// A rock festival is no wrestling show: «مهرجان» is a banned word, so «Three Matches At Rock Festival» came out «في عرض روك فيستيفال»
+// and «ضمن عرض Rock Festival» (INCIDENTS #1984). It is «حفل روك».
+export function rockFestivalIsNotAShow(text: string, source: string): string {
+  if (!/\b(?:rock|music)\s+festival\b/i.test(source)) return String(text || "");
+  return String(text || "")
+    .replace(/(?<![ء-ي])([وفبل]?)(?:ال)?(?:عرض|مهرجان)\s+(?:روك\s+(?:فيستيفال|فستيفال)|Rock\s+Festival)\s+السنوي(?![ء-ي])/gi, "$1حفل الروك السنوي")
+    .replace(/(?<![ء-ي])([وفبل]?)(?:ال)?(?:عرض|مهرجان)\s+(?:(?:روك|الروك)(?:\s+(?:فيستيفال|فستيفال))?|(?:موسيقى|موسيقي)\s+(?:ال)?روك|Rock\s+Festival)(?![ء-يA-Za-z])/gi, (m, p) => `${p}حفل ${/الروك/.test(m) ? "الروك" : "روك"}`);
+}
+
+// «a rather casual response» came out «رد باستهتار تام», an insult the source never makes (INCIDENTS #1984).
+export function casualIsNotReckless(text: string, source: string): string {
+  if (!/\b(?:casual(?:ly)?|nonchalant(?:ly)?|laid[- ]back)\b/i.test(source) || /\b(?:reckless|careless|irresponsib|disrespect|dismissive)/i.test(source)) return String(text || "");
+  return String(text || "").replace(/(?<![ء-ي])باستهتار(?:\s+(?:تام|كامل|شديد|كبير|واضح))?(?![ء-ي])/g, "بهدوء");
+}
+
+// «He's a first ballot» (Hall of Famer) came out «من الدفعة الأولى» (INCIDENTS #1984).
+export function firstBallotIsFirstNomination(text: string, source: string): string {
+  if (!/\bfirst[- ]ballot\b/i.test(source) || /\b(?:first|inaugural)\s+class\b/i.test(source)) return String(text || "");
+  return String(text || "").replace(/(?<![ء-ي])(?:من|في)\s+(?:الدفعة|الاقتراع|الجولة)\s+(?:الأولى|الأول)(?![ء-ي])/g, "من أول ترشيح");
+}
+
 // «It was claimed that Briscoe required and got knee surgery» came out «خضع لعملية جراحية ناجحة» (INCIDENTS #1495):
 // the source never said the surgery went well. When the source has no word of success, «ناجحة» after a surgery goes.
 export function fixUnsourcedSurgerySuccess(text: string, source: string): string {
