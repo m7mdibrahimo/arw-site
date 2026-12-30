@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802279639,
-    802279630,
     802279642,
     802279657,
     802279656,
@@ -999,22 +997,11 @@
     802289255,
     802289260,
     802289272,
-    802289277
+    802289277,
+    802289245,
+    802289282
   ],
-  "lastChecked": "2026-12-30T14:42:19.168Z",
+  "lastChecked": "2026-12-30T14:52:11.211Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Karmen Petrovic Stuns in Red Bikini During Cancun Getaway",
-      "link": "https://www.ringsidenews.com/karmen-petrovic-stuns-red-bikini-during-cancun-getaway/",
-      "guid": "https://www.ringsidenews.com/?p=2289245",
-      "pubDate": "Wed, 30 Dec 2026 13:15:04 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/karmen-petrovic-stuns-in-red-bikini-during-cancun-getaway-51.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "WWE Photos",
-        "Karmen Petrovic"
-      ]
-    }
-  ]
+  "waiting": []
 }
