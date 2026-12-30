@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    3838982201,
     2242381166,
     2111213740,
     4017490980,
@@ -999,16 +998,9 @@
     4623444531,
     1303802828,
     4000097169,
-    2753436591
+    2753436591,
+    2415405329
   ],
-  "lastChecked": "2026-12-30T18:30:35.713Z",
-  "waiting": [
-    {
-      "title": "Wrestling Inc.'s Best Of 2026 Awards",
-      "link": "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards/",
-      "guid": "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards/",
-      "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wrestling-inc-s-best-of-2026-awards/l-intro-1798522606.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-30T18:52:07.125Z",
+  "waiting": []
 }
