@@ -4988,7 +4988,7 @@ export function titleNamesAsTags(title: string, tags: string[], names: Record<st
   const out = [...tags];
   const has = (n: string) => out.some(t => t === n);
   const cand = [...new Set(Object.values(names))]
-    .filter(v => /^[\u0600-\u06FF]+(?: [\u0600-\u06FF]+){0,2}$/.test(v) && v.length >= 4 && !/(?:بطولة|عرض|اتحاد|نزال|فريق|لقب|حزام)/.test(v))
+    .filter(v => /^[\u0600-\u06FF]+(?: [\u0600-\u06FF]+){0,2}$/.test(v) && v.length >= 4 && v !== "الرجل" && !/(?:بطولة|عرض|اتحاد|نزال|فريق|لقب|حزام)/.test(v)) // «الرجل» (The Man) is in every «الرجل الأخير الصامد» headline (INCIDENTS #1965)
     .sort((a, b) => b.length - a.length);
   let covered = title;
   for (const name of cand) {
