@@ -1,5 +1,15 @@
 [
   {
+    "id": 3892243791,
+    "link": "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results/",
+    "date": "Wed, 30 Dec 2026 01:16:49 +0000",
+    "date_gmt": "2026-12-30T01:16:49.000Z",
+    "title": {
+      "rendered": "WWE NXT Results 12/29/26 W/ Live Updates: WWE NXT Year-End Awards"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-122926-w-live-updates/l-intro-1798593305.jpg"
+  },
+  {
     "id": 3122031137,
     "link": "https://www.wrestlinginc.com/2359577/tna-bde-talks-deciding-not-sign-new-contract/",
     "date": "Tue, 29 Dec 2026 23:03:28 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Jacob Fatu Returns After Month-Long Absence, Rejoins War Against 946 On WWE Raw"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/jacob-fatu-returns-after-month-long-absence-rejoins-war-against-946-on-wwe-raw/l-intro-1798511540.jpg"
-  },
-  {
-    "id": 3426076577,
-    "link": "https://www.wrestlinginc.com/2356652/big-cass-2018-wwe-release-vince-mcmahon-door-open-return/",
-    "date": "Tue, 29 Dec 2026 02:00:00 +0000",
-    "date_gmt": "2026-12-29T02:00:00.000Z",
-    "title": {
-      "rendered": "Big Cass Reflects On 2018 WWE Release, Says Vince McMahon Left Door Open For Return"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/big-cass-reflects-on-2018-wwe-release-says-vince-mcmahon-left-door-open-for-return/l-intro-1798258689.jpg"
   }
 ]
