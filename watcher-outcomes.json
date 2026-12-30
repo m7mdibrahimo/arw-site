@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/kayla-braxton-frustrated-raya-matches-who-dont-respond-only-want-friends": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T18:40:12.499Z"
+ },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2413,13 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T22:56:48.575Z"
- },
- "https://www.ringsidenews.com/hulk-hogan-allegedly-walked-away-wwe-vince-mcmahon-refused-give-him-win-brock-lesnar": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T22:55:41.002Z",
-  "tries": 1,
-  "lastTry": "2026-12-22T22:52:43.109Z",
-  "checks": "78e07391dc"
  }
 }
