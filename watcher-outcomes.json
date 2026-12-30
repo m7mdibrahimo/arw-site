@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
+  "retry": true,
+  "at": "2026-12-30T13:37:12.484Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T13:37:12.484Z",
+  "checks": "b26ad1e86d"
+ },
  "https://www.fightful.com/wrestling/nattie-says-she-would-like-jessie-buckley-to-play-her-in-a-movie": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2404,13 +2412,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-22T17:27:46.793Z"
- },
- "https://www.fightful.com/wrestling/blake-monroe-i-think-everything-about-tatum-paxley-is-so-exciting-i-definitely-want-to-wrestle-her-again": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T16:59:33.267Z",
-  "tries": 2,
-  "lastTry": "2026-12-22T16:37:14.526Z",
-  "checks": "5f180ab14a"
  }
 }
