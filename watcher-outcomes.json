@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T15:14:27.017Z",
+  "tries": 3,
+  "lastTry": "2026-12-30T14:25:14.531Z",
+  "checks": "b26ad1e86d"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-states-that-njpw-was-initially-unsure-about-him-wrestling-gabe-kidd-theyre-like-why-gabe-kidd": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -62,14 +70,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-30T14:39:10.919Z"
- },
- "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
-  "retry": true,
-  "at": "2026-12-30T14:25:14.531Z",
-  "tries": 3,
-  "lastTry": "2026-12-30T14:25:14.531Z",
-  "checks": "b26ad1e86d"
  },
  "https://www.ringsidenews.com/avery-styles-shuts-down-arik-cannons-claim-he-refused-pay-his-dues-gcw-event": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",

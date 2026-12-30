@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    4549815411,
     1256594195,
     976910959,
     3838982201,
@@ -999,9 +998,10 @@
     3892243791,
     4802257808,
     2779578919,
-    4623444531
+    4623444531,
+    1303802828
   ],
-  "lastChecked": "2026-12-30T14:56:23.868Z",
+  "lastChecked": "2026-12-30T15:14:27.198Z",
   "waiting": [
     {
       "title": "Wrestling Inc.'s Best Of 2026 Awards",
@@ -1009,13 +1009,6 @@
       "guid": "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards/",
       "pubDate": "Wed, 30 Dec 2026 14:00:00 +0000",
       "thumbnail": "https://www.wrestlinginc.com/img/gallery/wrestling-inc-s-best-of-2026-awards/l-intro-1798522606.jpg"
-    },
-    {
-      "title": "WWE's Stephanie McMahon Recalls Childhood Memory Of Meeting Andre The Giant",
-      "link": "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting/",
-      "guid": "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting/",
-      "pubDate": "Wed, 30 Dec 2026 13:30:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwes-stephanie-mcmahon-recalls-childhood-memory-of-meeting-andre-the-giant/l-intro-1798398976.jpg"
     }
   ]
 }
