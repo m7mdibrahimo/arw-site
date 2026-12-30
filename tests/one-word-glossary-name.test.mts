@@ -16,6 +16,10 @@ test('other words are left alone', () => {
   assert.equal(fixNearGlossaryNames('نيوب ضد نيون', ['نيون']), 'نيوب ضد نيون');
 });
 
+test('the real Virus, named in the source, keeps his name', () => {
+  assert.equal(fixNearGlossaryNames('فريق أوكومورا وفيروس وشوما كاتو.', ['فيروس']), 'فريق أوكومورا وفيروس وشوما كاتو.');
+});
+
 test('Feroz is in the glossary and no published CMLL story spells him «فيروس»', () => {
   const names = JSON.parse(fs.readFileSync('scripts/wrestler-names.json', 'utf8'));
   assert.equal(names['Feroz'], 'فيروز');
@@ -27,6 +31,9 @@ test('Feroz is in the glossary and no published CMLL story spells him «فيرو
     .filter((t) => /\bVirus\b/.test(t)).map((t) => (t.match(/^source_id:\s*(\S+)/m) || [])[1])]);
   const bad = fs.readdirSync(dir).filter((f) => /cmll/i.test(f)).filter((f) => {
     const t = fs.readFileSync(path.join(dir, f), 'utf8');
+    // Since 2026-11-14 both names are in the glossary and the bot takes the one the source has (the tests above), so a later «فيروس» is the
+    // real Virus: he wrestles for CMLL every week and each report needed its own exception here (INCIDENTS #1966).
+    if (Date.parse((t.match(/^published_at:\s*"?([^"\n]+)/m) || [])[1] || '') >= Date.parse('2026-11-15T00:00:00Z')) return false;
     // Virus teams with Cancerbero in Los Cancerberos del Infierno: named beside him, he is the real Virus (INCIDENTS #1796).
     if (/كانسيربيرو وفيروس(?![ء-ي])/.test(t)) return false;
     return /(?<![ء-ي])و?فيروس(?![ء-ي])/.test(t) && !enVirus.has((t.match(/^source_id:\s*(\S+)/m) || [])[1]);
