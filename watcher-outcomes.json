@@ -1,4 +1,12 @@
 {
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
+  "retry": true,
+  "at": "2026-12-30T20:17:57.535Z",
+  "tries": 6,
+  "lastTry": "2026-12-30T20:17:57.535Z",
+  "checks": "670226b090"
+ },
  "https://www.ringsidenews.com/brock-lesnar-wwe-comeback-betting-odds-revealed-following-retirement": {
   "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
   "retry": false,
@@ -15,17 +23,17 @@
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T20:12:39.487Z"
+  "at": "2026-12-30T20:16:43.546Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T20:12:38.469Z"
+  "at": "2026-12-30T20:16:42.791Z"
  },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T20:12:37.210Z"
+  "at": "2026-12-30T20:16:41.889Z"
  },
  "https://www.ringsidenews.com/rocks-wwe-retirement-becomes-subject-wrestlemania-43-betting-odds": {
   "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
@@ -33,14 +41,6 @@
   "at": "2026-12-30T20:12:23.183Z",
   "tries": 1,
   "lastTry": "2026-12-30T20:12:23.183Z",
-  "checks": "670226b090"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
-  "retry": true,
-  "at": "2026-12-30T19:53:20.731Z",
-  "tries": 5,
-  "lastTry": "2026-12-30T19:53:20.731Z",
   "checks": "670226b090"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
