@@ -9,7 +9,7 @@
 // exists, a Gemini same-story check (duplicatePrompt) before it may be published.
 import fs from "fs";
 import path from "path";
-import { loadCorrections, applyCorrections, checkArticle, tokens, jaccard, initialsInTeams, type NewsFile, type QaIssue } from "./news-qa";
+import { loadCorrections, applyCorrections, nounAfterPreposition, checkArticle, tokens, jaccard, initialsInTeams, type NewsFile, type QaIssue } from "./news-qa";
 
 const EDITORIAL_DIR = path.join(process.cwd(), "editorial");
 
@@ -194,6 +194,15 @@ const QA_PROBE_PAD = " ".repeat(260) + "نص عربي للفحص فقط";
  * "AEW World Trios Championships", "حلقة العرض" → "عرض العرض"), and must not churn
  * text with diacritic-only edits ("رسميا" → "رسمياً") that aren't the site's style.
  */
+let glossarySpellings: string[] | null = null;
+function glossaryNames(): string[] {
+  if (!glossarySpellings) {
+    let all: string[] = [];
+    try { all = Object.values(JSON.parse(fs.readFileSync(path.join(process.cwd(), "scripts", "wrestler-names.json"), "utf-8"))) as string[]; } catch {}
+    glossarySpellings = [...new Set(all)].filter(n => /[\u0621-\u064A]/.test(n) && n.includes(" ") && n.length >= 6);
+  }
+  return glossarySpellings;
+}
 let approvedSpellings: string[] | null = null;
 function approvedNames(): string[] {
   if (!approvedSpellings) {
@@ -312,7 +321,9 @@ export function editIsAnImprovement(find: string, replace: string, judged = fals
   const toApprovedLatin = !/[A-Za-z]/.test(find) && isApprovedLatin(replace);
   if (!toApprovedLatin && !judged && !isMinimalFix(find, replace)) return false;
   // Never undo an approved spelling (seen: "ذا يانغ باكس" → "يانغ باكس").
-  if (approvedNames().some(n => find.includes(n) && !replace.includes(n))) return false;
+  // Everyday phrases of corrections.json («تقارير صحفية») are not names: they held back a correction confirmed against the source,
+  // «كشفت تقارير صحفية» → «كشف موقع Fightful Select» (INCIDENTS #1989). A judged edit is held to the names glossary only.
+  if ((judged ? glossaryNames() : approvedNames()).some(n => find.includes(n) && !replace.includes(n))) return false;
   const codes = (t: string) => new Set(checkArticle("عنوان عربي للفحص فقط", t + QA_PROBE_PAD, []).filter(i => i.severity === "error").map(i => i.code));
   const before = codes(find);
   return [...codes(replace)].every(c => before.has(c));
@@ -532,7 +543,8 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
       const whole = new RegExp(`(?<![\\p{L}\\p{N}])${find.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\p{L}\\p{N}])`, "gu");
       if (!whole.test(out[e.field])) continue;
       whole.lastIndex = 0;
-      out[e.field] = out[e.field].replace(whole, () => replace);
+      // «إلى جانب نشر اتحاد WWE» → «إلى جانب نشرت WWE»: right alone, broken after its preposition (INCIDENTS #1989)
+      out[e.field] = nounAfterPreposition(out[e.field].replace(whole, () => replace));
       // A name fixed in the title/body is fixed in the tags too (seen: body
       // «جايدن كول» after the fix, tag still «ايدن كول»).
       if (replace) out.tags = out.tags.map(t => t.replace(new RegExp(whole.source, "gu"), () => replace));

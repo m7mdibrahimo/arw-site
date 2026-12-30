@@ -177,6 +177,13 @@ export function predicateOfAnna(text: string): string {
   return String(text || "").replace(new RegExp(`(?<![${AR}])([وف]?[لبك]?[أإ]ن(?:(?:ه|ها|هم|ني|نا)|\\s+(?:(?:اتحاد|شركة|فريق|عرض)\\s+)?[A-Z][A-Za-z]+(?:\\s+[A-Z][A-Za-z]+)?)\\s+(?:غير\\s+)?)(قادر|مستعد|جاهز|واثق|سعيد|مهتم|متحمس|ملتزم)ا(?![${AR}])`, "g"), "$1$2");
 }
 
+/** «إلى جانب نشرت WWE قائمة» → «إلى جانب نشر WWE قائمة»: a preposition takes the noun, never the past verb. «فيما بعد نشرت» and
+ *  «من قبل أعلنت» are adverbs and stay (INCIDENTS #1989). Idempotent. */
+const VERB_NOUNS: Record<string, string> = { "نشرت": "نشر", "أعلنت": "إعلان", "كشفت": "كشف", "أكدت": "تأكيد", "قدمت": "تقديم" };
+export function nounAfterPreposition(text: string): string {
+  return String(text || "").replace(new RegExp(`(?<![${AR}])(?<!(?:فيما|من|ما)\\s)([وف]?(?:إلى\\s+جانب|بعد|عقب|قبل|رغم|بسبب)\\s+)(${Object.keys(VERB_NOUNS).join("|")})(?=\\s+(?:(?:اتحاد|شركة)\\s+)?[A-Z])`, "g"), (_m, pre: string, verb: string) => pre + VERB_NOUNS[verb]);
+}
+
 /** The repair of a dual verb wrote both names a second time: «وذهب أوينز وأوستن إلى دالاس قبل العرض واتفق أوينز وأوستن على…» →
  *  «واتفقوا على…» (INCIDENTS #1987). Only the same pair, in the same sentence, after a verb people do. Idempotent. */
 export function repeatedPairToPlural(text: string): string {
@@ -2100,7 +2107,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
   // the doubled letter after corrections.json: «سسترز أوف سين» has its own rule there (INCIDENTS #1932)
-  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(repeatedPairToPlural(predicateOfAnna(out))))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(repeatedPairToPlural(predicateOfAnna(nounAfterPreposition(out)))))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
@@ -6218,6 +6225,13 @@ export function casualIsNotReckless(text: string, source: string): string {
 export function firstBallotIsFirstNomination(text: string, source: string): string {
   if (!/\bfirst[- ]ballot\b/i.test(source) || /\b(?:first|inaugural)\s+class\b/i.test(source)) return String(text || "");
   return String(text || "").replace(/(?<![ء-ي])(?:من|في)\s+(?:الدفعة|الاقتراع|الجولة)\s+(?:الأولى|الأول)(?![ء-ي])/g, "من أول ترشيح");
+}
+
+// «Fans shouldn't expect» came out «لا يجب أن تتوقع», which says «they don't have to» (INCIDENTS #1989). Left alone when the source also
+// has a «doesn't have to».
+export function shouldNotIsForbidding(text: string, source: string): string {
+  if (!/\b(?:should|must|ought)(?:n['’]t|\s+not|\s+never)\b/i.test(source) || /\b(?:do|does|did)(?:n['’]t|\s+not)\s+(?:have|need)\s+to\b|\bneed(?:n['’]t|\s+not)\b/i.test(source)) return String(text || "");
+  return String(text || "").replace(/(?<![ء-ي])([وف]?)لا\s+يجب\s+أن(?=\s+[يتن][ء-ي])/g, "$1يجب ألا");
 }
 
 // A «celebrity dead pool» site is a game of guessing which celebrities die next; it came out «متخصص في رصد شائعات الوفيات» (INCIDENTS #1986).
