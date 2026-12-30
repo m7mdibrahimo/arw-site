@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2357053/kevin-nash-wwe-doctor-on-site-diesel": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T02:14:19.886Z"
+ },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -30,9 +35,12 @@
   "at": "2026-12-30T02:13:57.413Z"
  },
  "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Ricky Saints",
   "retry": true,
-  "at": "2026-12-30T01:57:50.054Z"
+  "at": "2026-12-30T02:12:48.945Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T02:12:48.945Z",
+  "checks": "6c299ab8ac"
  },
  "https://www.fightful.com/wrestling/tommy-end-announced-for-hog-repentance": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2398,10 +2406,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T15:46:54.013Z"
- },
- "https://www.ringsidenews.com/john-skyler-re-signs-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T15:38:01.644Z"
  }
 }
