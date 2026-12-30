@@ -3674,6 +3674,18 @@ export function isRosterReferencePage(rawTitle: string): boolean {
     || /^(?:list\s+of\s+)?all\s+current\s+champions$/i.test(title);
 }
 
+/**
+ * A sportsbook's made-up bets on wrestlers («Charlotte Flair's Love Life Becomes Subject of Betting Odds»): Ringside News posted nine
+ * in an hour, each one an advert for the site. Seven were written and then refused for its name; two went out once the copy editor
+ * had taken the name away (INCIDENTS #1987). Odds on the matches of a real card («Final AEW Worlds End 2026 Betting Odds…») are news.
+ */
+export function isNoveltyBettingStory(rawTitle: string, plainText: string): boolean {
+  const title = rawTitle || "";
+  if (!/\b(?:betting\s+(?:odds|markets?)|odds\s+revealed)\b/i.test(title)) return false;
+  return /\bbecomes?\s+(?:the\s+)?subject\s+of\b/i.test(title)
+    || /\bspecial\s+(?:betting\s+)?odds\b/i.test(plainText || "");
+}
+
 // Programmatic safeguard: Ensures that show results titles NEVER spoil the match winners
 export function sanitizeResultsTitleSpoilers(title: string): string {
   if (!title) return title;
@@ -5230,6 +5242,12 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   if (isRosterReferencePage(rawTitle)) {
     console.log(`[Watcher] 📋 Roster reference page: Post #${postId} ("${rawTitle}") skipped — a 100+ name list can't fit the news rewrite format.`);
     noteOutcome(postUrl, "قائمة مصارعين طويلة، مش خبر");
+    return false;
+  }
+
+  if (!options.manual && !options.keepUrl && isNoveltyBettingStory(rawTitle, plainText)) {
+    console.log(`[Watcher] 🎰 Sportsbook advert: Post #${postId} ("${rawTitle}") skipped — made-up bets on a wrestler, not news.`);
+    noteOutcome(postUrl, "إعلان لموقع مراهنات، مش خبر");
     return false;
   }
 

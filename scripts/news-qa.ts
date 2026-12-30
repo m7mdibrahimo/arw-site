@@ -177,6 +177,12 @@ export function predicateOfAnna(text: string): string {
   return String(text || "").replace(new RegExp(`(?<![${AR}])([وف]?[لبك]?[أإ]ن(?:(?:ه|ها|هم|ني|نا)|\\s+(?:(?:اتحاد|شركة|فريق|عرض)\\s+)?[A-Z][A-Za-z]+(?:\\s+[A-Z][A-Za-z]+)?)\\s+(?:غير\\s+)?)(قادر|مستعد|جاهز|واثق|سعيد|مهتم|متحمس|ملتزم)ا(?![${AR}])`, "g"), "$1$2");
 }
 
+/** The repair of a dual verb wrote both names a second time: «وذهب أوينز وأوستن إلى دالاس قبل العرض واتفق أوينز وأوستن على…» →
+ *  «واتفقوا على…» (INCIDENTS #1987). Only the same pair, in the same sentence, after a verb people do. Idempotent. */
+export function repeatedPairToPlural(text: string): string {
+  return String(text || "").replace(new RegExp(`((?<![${AR}])([${AR}]{3,}\\s+و[${AR}]{3,})(?![${AR}])[^.،؛\\n«»"]{0,120}?\\sو)(اتفق|ذهب|قرر|توجه|تحدث|ناقش|عمل|بدأ|عاد|خرج|دخل|وصل|شارك|تبادل|حقق|واصل)\\s+\\2(?![${AR}])`, "g"), "$1$3وا");
+}
+
 /** Any other verb after its particle: «لم ينسجما»، «ليهاجما زيلا فاتو»، «ليقدما أداء» — seven stories in a month had one the lists did
  *  not know (INCIDENTS #1980). Run after corrections.json, whose own rules go first. Names («أن يوشيدا»، «كي تاكيشيتا») start يو/يا or are
  *  in the glossary; «ليغريكا» ends in «ك». Women's sentences are womenSubjunctiveDuals' work, just before it. Idempotent. */
@@ -2094,7 +2100,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
   // the doubled letter after corrections.json: «سسترز أوف سين» has its own rule there (INCIDENTS #1932)
-  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(predicateOfAnna(out)))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(repeatedPairToPlural(predicateOfAnna(out))))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
