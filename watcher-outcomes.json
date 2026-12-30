@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/good-brothers-mlw-departure-tna-wrestling-status-revealed": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T22:39:22.347Z"
+ },
  "https://www.fightful.com/wrestling/wrestling-revolver-debuting-womens-championship-in-early-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2407,13 +2412,5 @@
   "tries": 3,
   "lastTry": "2026-12-23T14:27:29.933Z",
   "checks": "f9d111b873"
- },
- "https://www.fightful.com/wrestling/orange-cassidy-i-feel-that-when-the-continental-classic-is-on-our-television-for-aew-thats-when-we-are-functioning-at-our-highest-level": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-23T14:09:25.460Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T14:09:25.460Z",
-  "checks": "e865414356"
  }
 }
