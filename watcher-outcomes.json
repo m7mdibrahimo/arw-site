@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-30T14:27:28.229Z",
+  "tries": 2,
+  "lastTry": "2026-12-30T14:27:28.229Z",
+  "checks": "b26ad1e86d"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -28,6 +36,14 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-30T14:26:48.235Z"
+ },
+ "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
+  "retry": true,
+  "at": "2026-12-30T14:25:14.531Z",
+  "tries": 3,
+  "lastTry": "2026-12-30T14:25:14.531Z",
+  "checks": "b26ad1e86d"
  },
  "https://www.ringsidenews.com/avery-styles-shuts-down-arik-cannons-claim-he-refused-pay-his-dues-gcw-event": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -69,26 +85,10 @@
   "lastTry": "2026-12-30T14:15:58.119Z",
   "checks": "b26ad1e86d"
  },
- "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-30T14:12:18.991Z",
-  "tries": 1,
-  "lastTry": "2026-12-30T14:12:18.991Z",
-  "checks": "b26ad1e86d"
- },
  "https://www.ringsidenews.com/avery-styles-reveals-hes-under-contract-both-tna-wwe-id": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-30T14:03:58.883Z"
- },
- "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
-  "retry": true,
-  "at": "2026-12-30T13:55:36.671Z",
-  "tries": 2,
-  "lastTry": "2026-12-30T13:55:36.671Z",
-  "checks": "b26ad1e86d"
  },
  "https://www.fightful.com/wrestling/taro-okada-wants-stardom-to-surpass-njpw-believes-stardom-can-now-run-a-tokyo-dome-event": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
