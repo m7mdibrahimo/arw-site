@@ -6140,6 +6140,19 @@ export function humblingIsNotModest(text: string, source: string): string {
     .replace(/(?<![ء-ي])([وفبل]?تجربة)\s+متواضعة(?:\s+(?:كبيرة|جدا|للغاية))?(?![ء-ي])/g, "$1 تعلم التواضع");
 }
 
+// «has made multiple wrestling appearances while sidelined» came out «ظهر في مناسبات قليلة»: the opposite (INCIDENTS #1976).
+export function multipleIsNotFew(text: string, source: string): string {
+  if (!/\b(?:multiple|several|numerous|many)\s+(?:[a-z-]+\s+)?(?:appearances|occasions|times)\b/i.test(source)) return String(text || "");
+  if (/\b(?:few|fewer|handful|rare(?:ly)?|sporadic(?:ally)?|limited|couple|seldom|occasional(?:ly)?|once or twice)\b/i.test(source)) return String(text || "");
+  return String(text || "").replace(/(?<![ء-ي])([وف]?)في\s+(?:مناسبات|مرات)\s+(?:قليلة|نادرة|محدودة)(?![ء-ي])/g, "$1في عدة مناسبات");
+}
+
+// «when you get to national TV» came out «عند الوصول إلى الشاشات الكبرى», which reads as cinema (INCIDENTS #1976).
+export function nationalTvNotBigScreen(text: string, source: string): string {
+  if (!/\bnational\s+(?:tv|television)\b/i.test(source) || /\b(?:big|silver)\s+screens?|\b(?:movies?|films?|cinemas?|hollywood)\b/i.test(source)) return String(text || "");
+  return String(text || "").replace(/(?<![ء-ي])([وفبل]?)(?:الشاشات\s+(?:الكبرى|الكبيرة)|الشاشة\s+الكبيرة)(?![ء-ي])/g, "$1شاشات التلفزيون");
+}
+
 // «It was claimed that Briscoe required and got knee surgery» came out «خضع لعملية جراحية ناجحة» (INCIDENTS #1495):
 // the source never said the surgery went well. When the source has no word of success, «ناجحة» after a surgery goes.
 export function fixUnsourcedSurgerySuccess(text: string, source: string): string {

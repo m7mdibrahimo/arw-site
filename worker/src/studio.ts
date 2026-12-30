@@ -225,9 +225,11 @@ async function endUserSessions(env: StudioEnv, userId: string) {
   const users = await loadUsers(env);
   const u = users.find(x => x.id === userId);
   if (!u) return;
-  u.gen = Date.now();
+  const all = await readIndex(env);
+  // a session opened in this very millisecond ends too (INCIDENTS #1977)
+  u.gen = Math.max(Date.now(), ...all.filter(s => (s.userId || OWNER_ID) === userId).map(s => s.createdAt + 1));
   await saveUsers(env, users);
-  const index = (await readIndex(env)).filter(s => (s.userId || OWNER_ID) !== userId);
+  const index = all.filter(s => (s.userId || OWNER_ID) !== userId);
   await env.PUSH_KV.put(SESSION_INDEX_KEY, JSON.stringify(index));
 }
 /** The signed-in user behind a request, or null (expired, signed out, disabled or deleted). */

@@ -364,6 +364,14 @@ export function editAddsADate(find: string, replace: string, story: string): boo
   return days(replace).length > days(find).length && days(replace).some((d) => !known.has(d));
 }
 
+const MEDICS_AR = /(?<![ء-ي])[وفبلك]{0,2}(?:ال|لل)?(?:(?:فريق|طاقم|جهاز)\s+(?:ال)?طبي|طبيب|أطباء|مسعف(?:ين|ون)?)(?![ء-ي])/;
+const MEDICS_EN = /\b(?:medic(?:s|al(?:ly)?)?|doctors?|dr|physicians?|trainers?|emts?|paramedics?|surgeons?|surger(?:y|ies)|hospitals?|ambulances?|clinics?)\b/i;
+/** «Duct tape me up», said to the referee, was "corrected" to «وقيام الفريق الطبي بلفه بالأشرطة»: the source has no medic at all
+ *  (Darby Allin on Sting's last match, INCIDENTS #1976). An edit never brings doctors into a story whose source has none. */
+export function editInventsMedics(find: string, replace: string, sourceText: string): boolean {
+  return !!sourceText && MEDICS_AR.test(replace) && !MEDICS_AR.test(find) && !MEDICS_EN.test(sourceText);
+}
+
 const DEATH_AR = /(?<![ء-ي])[وفبلك]?(?:ال|لل)?(?:وفاة|وفاته|وفاتها|وفاتهم|توفي|توفيت|متوفى|متوف|متوفي|متوفاة|راحل|راحلة|راحلين|رحيل|رحيله|رحيلها|مات|ماتت|موت|موته|موتها|مصرع|مصرعه|مصرعها|مقتل|مقتله|مقتلها|فقدان|جثمان|جنازة)(?![ء-ي])/;
 const DEATH_EN = /\b(?:deaths?|died|dies|dead|dying|passed away|passing|deceased|killed|funeral|the late|untimely loss)\b(?!\s+match)/i;
 /**
@@ -476,6 +484,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if (!editIsGrounded(find, replace, sourceText)) continue;
     if (editDeniesADeath(find, replace, sourceText, e.en)) continue;
     if (editRenamesInitials(find, replace, sourceText)) continue;
+    if (editInventsMedics(find, replace, sourceText)) continue;
     if (!sourceText && !editStaysClose(find, replace)) continue;
     if (!sourceText && editBorrowsAName(find, replace, `${article.title}\n${article.body}`)) continue;
     // The owner's rule: Paige is «بايج» and Saraya is «سارايا», each exactly as the source says.

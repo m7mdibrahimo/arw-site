@@ -97,6 +97,20 @@ test('login works with the username or the e-mail, sessions end on logout, and w
   } finally { globalThis.fetch = realFetch; }
 });
 
+test('logout-all ends a session opened in the same millisecond', async () => {
+  mockGitHub();
+  const realNow = Date.now, frozen = realNow();
+  try {
+    const e = env();
+    Date.now = () => frozen;
+    await call(e, 'setup', { body: { githubToken: 'good-token-123456', username: 'owner', email: 'o@x.com', password: 'Wrestling2026' } });
+    const s = await call(e, 'login', { body: { login: 'owner', password: 'Wrestling2026' } });
+    assert.equal((await call(e, 'me', { token: s.data.token })).status, 200);
+    await call(e, 'logout-all', { token: s.data.token, body: {} });
+    assert.equal((await call(e, 'me', { token: s.data.token })).status, 401);
+  } finally { Date.now = realNow; globalThis.fetch = realFetch; }
+});
+
 test('writes stay inside the content folders', () => {
   assert.equal(entryPath('shows', '20260927104500-aew-all-out-2026'), 'content/shows/20260927104500-aew-all-out-2026.md');
   assert.equal(entryPath('nostalgia_series', '2026-باد-بلود-1997'), 'content/nostalgia-series/2026-باد-بلود-1997.md');
