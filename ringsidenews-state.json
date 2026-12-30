@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802279583,
-    802279579,
     802279595,
     802279608,
     802279614,
@@ -999,21 +997,56 @@
     802289214,
     802289229,
     802289234,
-    802289239
+    802289239,
+    802289211,
+    802289250
   ],
-  "lastChecked": "2026-12-30T13:06:31.060Z",
+  "lastChecked": "2026-12-30T13:46:37.393Z",
   "feedFailures": 0,
   "waiting": [
     {
-      "title": "Ryback’s Hall of Shame: Death Remarks, Fake-Out Retirements, Failed AEW Teases and a Taco Bell Meltdown",
-      "link": "https://www.ringsidenews.com/rybacks-hall-shame-death-remarks-fake-out-retirements-failed-aew-teases-taco-bell-meltdown/",
-      "guid": "https://www.ringsidenews.com/?p=2289211",
-      "pubDate": "Tue, 29 Dec 2026 22:13:01 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/rybacks-hall-of-shame-death-remarks-fake-out-retirements-failed-aew-teases-and-a-taco-bell-meltdown-13.jpg?x90124",
+      "title": "Avery Styles Reveals He’s Under Contract With Both TNA and WWE ID",
+      "link": "https://www.ringsidenews.com/avery-styles-reveals-hes-under-contract-both-tna-wwe-id/",
+      "guid": "https://www.ringsidenews.com/?p=2289267",
+      "pubDate": "Wed, 30 Dec 2026 13:27:15 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/avery-styles-reveals-hes-under-contract-with-both-tna-and-wwe-id-36.jpg?x90124",
+      "categories": [
+        "TNA Wrestling News",
+        "Avery Styles"
+      ]
+    },
+    {
+      "title": "Karmen Petrovic Stuns in Red Bikini During Cancun Getaway",
+      "link": "https://www.ringsidenews.com/karmen-petrovic-stuns-red-bikini-during-cancun-getaway/",
+      "guid": "https://www.ringsidenews.com/?p=2289245",
+      "pubDate": "Wed, 30 Dec 2026 13:15:04 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/karmen-petrovic-stuns-in-red-bikini-during-cancun-getaway-51.jpg?x90124",
       "categories": [
         "WWE News",
-        "Ryback",
-        "WWE Featured"
+        "WWE Photos",
+        "Karmen Petrovic"
+      ]
+    },
+    {
+      "title": "Fan Accuses Arena Security of Harassing Him and His Little Brother at WWE Live Event in Detroit",
+      "link": "https://www.ringsidenews.com/fan-accuses-arena-security-harassing-him-his-little-brother-wwe-live-event-detroit/",
+      "guid": "https://www.ringsidenews.com/?p=2289260",
+      "pubDate": "Wed, 30 Dec 2026 13:11:12 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/fan-accuses-arena-security-of-harassing-him-and-his-little-brother-at-wwe-live-event-in-detroit-54.jpg?x90124",
+      "categories": [
+        "WWE News"
+      ]
+    },
+    {
+      "title": "Kenny Omega Ready to Bury the Hatchet With Gail Kim but Still Thinks He Was Right",
+      "link": "https://www.ringsidenews.com/kenny-omega-ready-bury-hatchet-gail-kim-still-thinks-he-right/",
+      "guid": "https://www.ringsidenews.com/?p=2289255",
+      "pubDate": "Wed, 30 Dec 2026 13:08:19 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/kenny-omega-ready-to-bury-the-hatchet-with-gail-kim-but-still-thinks-he-was-right-23.jpg?x90124",
+      "categories": [
+        "AEW News",
+        "Gail Kim",
+        "Kenny Omega"
       ]
     }
   ]

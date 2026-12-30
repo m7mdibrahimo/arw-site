@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/fan-accuses-arena-security-harassing-him-his-little-brother-wwe-live-event-detroit": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-30T13:46:37.391Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T13:46:37.391Z",
+  "checks": "b26ad1e86d"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-comments-on-kyle-fletcher-mjf-ladder-brainbuster-spot-at-aew-worlds-end-those-two-failed-trigonometry-there-wasnt-enough-space": {
   "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
   "retry": true,
@@ -37,6 +45,14 @@
   "retry": false,
   "at": "2026-12-30T13:40:42.381Z"
  },
+ "https://www.ringsidenews.com/kenny-omega-ready-bury-hatchet-gail-kim-still-thinks-he-right": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-30T13:40:25.843Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T13:40:25.843Z",
+  "checks": "b26ad1e86d"
+ },
  "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
   "retry": true,
@@ -50,6 +66,14 @@
   "retry": false,
   "at": "2026-12-30T13:33:23.037Z"
  },
+ "https://www.ringsidenews.com/rybacks-hall-shame-death-remarks-fake-out-retirements-failed-aew-teases-taco-bell-meltdown": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T13:31:20.216Z",
+  "tries": 12,
+  "lastTry": "2026-12-30T11:36:17.344Z",
+  "checks": "4d593a25c1"
+ },
  "https://www.ringsidenews.com/disabled-wwe-fan-claims-liv-morgan-impersonators-scammed-him-promise-staying-her-home": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -59,14 +83,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-30T12:11:27.827Z"
- },
- "https://www.ringsidenews.com/rybacks-hall-shame-death-remarks-fake-out-retirements-failed-aew-teases-taco-bell-meltdown": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Vince McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kevin Owens (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Paul Heyman (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-30T11:36:17.344Z",
-  "tries": 12,
-  "lastTry": "2026-12-30T11:36:17.344Z",
-  "checks": "4d593a25c1"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2402,18 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T17:54:50.123Z"
- },
- "https://www.fightful.com/wrestling/watch-aew-revolution-rally-at-sofi-stadium-12-21-26-los-angeles-ca": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T17:54:15.540Z",
-  "tries": 4,
-  "lastTry": "2026-12-21T19:28:20.817Z",
-  "checks": "4279e32787"
- },
- "https://www.fightful.com/wrestling/enzo-amore-dismisses-the-idea-wwe-are-burying-big-cass-i-believe-that-the-best-days-of-big-cass-are-right-in-front-of-us": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T17:50:49.832Z"
  }
 }
