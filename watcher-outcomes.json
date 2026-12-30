@@ -1,13 +1,28 @@
 {
+ "https://www.fightful.com/wrestling/wrestling-revolver-debuting-womens-championship-in-early-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T22:33:51.099Z"
+ },
+ "https://www.fightful.com/wrestling/danhausen-named-pro-wrestling-tees-top-seller-of-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T22:31:56.976Z"
+ },
+ "https://www.fightful.com/wrestling/nxts-lizzy-rain-returns-to-progress-wrestling": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T22:30:12.226Z"
+ },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T22:25:10.389Z"
+  "at": "2026-12-30T22:29:49.456Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T22:25:09.646Z"
+  "at": "2026-12-30T22:29:48.420Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
@@ -2400,20 +2415,5 @@
   "tries": 2,
   "lastTry": "2026-12-23T14:09:25.460Z",
   "checks": "e865414356"
- },
- "https://www.ringsidenews.com/thekla-reveals-japanese-wrestling-fans-sent-her-death-threats-wanted-her-deported": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T14:08:36.642Z"
- },
- "https://www.wrestlinginc.com/2351665/raquel-rodriguez-passing-wwe-bronson-reed-jermaine-haley": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T14:05:34.685Z"
- },
- "https://www.fightful.com/wrestling/orange-cassidy-if-someone-says-they-predicted-aews-success-theyre-wrong": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T13:55:41.393Z"
  }
 }
