@@ -1,5 +1,15 @@
 [
   {
+    "id": 346149,
+    "link": "https://www.fightful.com/wrestling/kenny-omega-reveals-he-had-a-book-deal-on-the-table/",
+    "date": "2026-12-30T12:00:00",
+    "date_gmt": "2026-12-30T17:00:00",
+    "title": {
+      "rendered": "Kenny Omega Reveals He Had A Book Deal On The Table"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30061446/Untitled-Project-1.jpg"
+  },
+  {
     "id": 346178,
     "link": "https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured/",
     "date": "2026-12-30T11:41:52",
@@ -288,15 +298,5 @@
       "rendered": "Tommy End Announced For HOG Repentance"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/29205240/Screenshot-2026-12-29-at-8.43.31-PM.png"
-  },
-  {
-    "id": 346087,
-    "link": "https://www.fightful.com/wrestling/mjf-david-harbour-threw-me-so-many-times-on-violent-night-2-that-my-tailbone-was-in-my-sphincter/",
-    "date": "2026-12-29T19:48:01",
-    "date_gmt": "2026-12-30T00:48:01",
-    "title": {
-      "rendered": "MJF: David Harbour Threw Me So Many Times On &#8216;Violent Night 2&#8217; That My Tailbone Was In My Sphincter"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/01124429/MJF-Violent-Night-e1796147178905.jpg"
   }
 ]
