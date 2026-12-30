@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/charlotte-flairs-love-life-becomes-subject-betting-odds": {
+  "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
+  "retry": false,
+  "at": "2026-12-30T20:33:46.130Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T20:33:46.130Z",
+  "checks": "4b99dd9a33"
+ },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2419,10 +2427,5 @@
   "tries": 2,
   "lastTry": "2026-12-23T00:14:09.790Z",
   "checks": "09ce70af5a"
- },
- "https://www.fightful.com/wrestling/darby-allin-announced-for-andy-williams-memorial-show": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T00:14:02.847Z"
  }
 }
