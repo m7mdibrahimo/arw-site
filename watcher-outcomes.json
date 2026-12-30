@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/judgment-day-breakup-betting-odds-revealed-2027": {
+  "reason": "إعلان لموقع مراهنات، مش خبر",
+  "retry": false,
+  "at": "2026-12-30T23:26:57.001Z"
+ },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2398,10 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T15:38:12.505Z"
- },
- "https://www.ringsidenews.com/karmen-petrovic-calls-out-westjet-airline-loses-her-luggage-during-holiday-travel": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T15:24:31.350Z"
  }
 }
