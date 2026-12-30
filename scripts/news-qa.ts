@@ -998,10 +998,13 @@ function nameInOpening(body: string, where: string): string {
 }
 
 /** «فعالية عرض AEW Revolution الذي أقيم يوم 21 ديسمبر» for "AEW's December 21 Revolution rally" (INCIDENTS #1838): the rally was held to
- *  promote a show that is still months away, so the show itself was never «held» that day. */
+ *  promote a show that is still months away, so the show itself was never «held» that day. And words said later, on a programme, were not
+ *  said at the rally: «وجاءت هذه التصريحات خلال فعالية…» (INCIDENTS #1972). */
 export function rallyIsNotTheShow(text: string, source: string): string {
   if (!/\brally\b/i.test(source)) return text;
-  return text.replace(/(?<![ء-ي])([وبل]?)(?:ال)?فعالية(?: الجماهيرية)? (?:ل)?عرض ((?:[A-Z][\w'’]*)(?: [A-Z\d][\w'’]*){0,4}) (?:الذي أقيم|التي أقيمت)(?![ء-ي])/g, (_m, w, show) => `${w === "ل" ? "لل" : `${w}ال`}فعالية الترويجية لعرض ${show} التي أقيمت`);
+  const onProgramme = /\b(?:appearance|appearing|speaking|spoke|interview) (?:on|with)\b/i.test(source);
+  const said = onProgramme ? text.replace(/(?<![ء-ي])(التصريحات|تصريحاته|تصريحاتها) (?:خلال|في|أثناء) (?=(?:ال)?فعالية (?:الترويج|ترويجية|الترويجية|الجماهيرية|(?:ل)?عرض)(?![ء-ي]))/g, "$1 بعد ") : text;
+  return said.replace(/(?<![ء-ي])([وبل]?)(?:ال)?فعالية(?: الجماهيرية| الترويجية| ترويجية| الترويج)? (?:ل)?عرض ((?:[A-Z][\w'’]*)(?: [A-Z\d][\w'’]*){0,4}) (?:الذي أقيم|التي أقيمت)(?![ء-ي])/g, (_m, w, show) => `${w === "ل" ? "لل" : `${w}ال`}فعالية الترويجية لعرض ${show} التي أقيمت`);
 }
 
 /** «لو كان فينس جالسا في غرفة التحكم» for "if Vince was still sitting at Gorilla" (INCIDENTS #1839): Gorilla is the spot right behind
