@@ -1,8 +1,26 @@
 {
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: بطولة WWE للفرق، المواجهة السابعة: بطولة الولايات المتحدة — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-30T22:41:15.143Z",
+  "tries": 12,
+  "lastTry": "2026-12-30T22:41:15.143Z",
+  "checks": "cd4015436d"
+ },
  "https://www.ringsidenews.com/good-brothers-mlw-departure-tna-wrestling-status-revealed": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-30T22:39:22.347Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T22:39:17.507Z"
+ },
+ "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T22:39:16.794Z"
  },
  "https://www.fightful.com/wrestling/wrestling-revolver-debuting-womens-championship-in-early-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -18,24 +36,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-30T22:30:12.226Z"
- },
- "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T22:29:49.456Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T22:29:48.420Z"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
-  "retry": true,
-  "at": "2026-12-30T22:18:34.780Z",
-  "tries": 11,
-  "lastTry": "2026-12-30T22:18:34.780Z",
-  "checks": "306991c11c"
  },
  "https://www.ringsidenews.com/j-rods-mlw-contract-status-revealed-following-roster-announcement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
