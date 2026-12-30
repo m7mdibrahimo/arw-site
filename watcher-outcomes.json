@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/steve-austin-delivering-another-stone-cold-stunner-becomes-subject-betting-odds": {
+  "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
+  "retry": false,
+  "at": "2026-12-30T20:41:01.993Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T20:41:01.993Z",
+  "checks": "4b99dd9a33"
+ },
  "https://www.ringsidenews.com/charlotte-flairs-love-life-becomes-subject-betting-odds": {
   "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
   "retry": false,
@@ -2419,13 +2427,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T01:06:25.944Z"
- },
- "https://www.ringsidenews.com/blake-monroe-calls-out-wrestlers-who-use-blood-hardcore-matches-just-get-attention": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T00:36:25.077Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T00:14:09.790Z",
-  "checks": "09ce70af5a"
  }
 }
