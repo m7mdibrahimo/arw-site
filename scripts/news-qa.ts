@@ -6121,6 +6121,25 @@ export function fixIwgpWorldTitle(text: string, source: string): string {
   return String(text || "").replace(/(IWGP)\s+العالمي(?:ة)?\s+(للوزن\s+الثقيل)(?![ء-ي])/g, "$1 $2");
 }
 
+// «those two failed trigonometry», said of Kyle Fletcher and MJF in a singles match, came out «فالفريقان فشلا» (INCIDENTS #1975).
+// When the source says «those two / the two / both» and has no word of a team, the pair is «الثنائي», not two teams.
+export function twoPeopleNotTeams(text: string, source: string): string {
+  const t = String(text || "");
+  if (!/\b(?:(?:those|these|the)\s+two|both)\b/i.test(source)) return t;
+  if (/\b(?:tag|teams?|teammates?|trios?|duos?|factions?|stables?|squads?|sides?|pairs?|crews?|brothers|partners?|groups?|units?|clubs?)\b/i.test(source)) return t;
+  return t
+    .replace(/(?<![ء-ي])([وف]{0,2})الفريقان\s+(ي[ء-ي]{2,}|[ء-ي]{2,}[^اويىءئؤآن\s])(?:ان|ا)(?![ء-ي])/g, "$1الثنائي $2")
+    .replace(/(?<![ء-ي])([وف]{0,2})(ال|لل|بال)فريق(?:ان|ين)(?![ء-ي])(?!\s+ال[ء-ي]+(?:ان|ين)(?![ء-ي]))/g, "$1$2ثنائي");
+}
+
+// «a very humbling experience» came out «درس متواضع كبير», which says the lesson itself was modest (INCIDENTS #1975).
+export function humblingIsNotModest(text: string, source: string): string {
+  if (!/\bhumbling\b/i.test(source)) return String(text || "");
+  return String(text || "")
+    .replace(/(?<![ء-ي])((?:[وفبل]|بال|لل|ال)?درس)(ا?)\s+(?:ال)?متواضعا?(?:\s+(?:كبيرا?|جدا|للغاية))?(?![ء-ي])/g, "$1$2 في التواضع")
+    .replace(/(?<![ء-ي])([وفبل]?تجربة)\s+متواضعة(?:\s+(?:كبيرة|جدا|للغاية))?(?![ء-ي])/g, "$1 تعلم التواضع");
+}
+
 // «It was claimed that Briscoe required and got knee surgery» came out «خضع لعملية جراحية ناجحة» (INCIDENTS #1495):
 // the source never said the surgery went well. When the source has no word of success, «ناجحة» after a surgery goes.
 export function fixUnsourcedSurgerySuccess(text: string, source: string): string {
