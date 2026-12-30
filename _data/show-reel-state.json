@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1798606069186,
+    "lastAttempt": 1798606989860,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -6710,7 +6710,8 @@
     "processing": [],
     "reviewPlatforms": [],
     "needsReview": false,
-    "tiktok": true
+    "tiktok": true,
+    "mediaDeleted": true
   },
   "20261210121545-cmll-domingo-familiar-06-12-2026": {
     "publishedAt": 1796899560785,
@@ -7937,14 +7938,27 @@
     "facebook_reel": true,
     "facebook_story": true,
     "instagram_reel": true,
-    "instagram_story": false,
+    "instagram_story": true,
     "title": "عرض الرو 28.12.2026 (تعليق عربي)",
-    "lastAttempt": 1798606072631,
+    "lastAttempt": 1798607034464,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20261230064319-wwe-nxt-29-12-2026": {
+    "publishedAt": 1798607061570,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض ان اكس تي 29.12.2026 مترجم",
+    "lastAttempt": 1798607074560,
     "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
     "processing": [
-      "instagram_story"
+      "instagram_reel"
     ],
     "reviewPlatforms": [],
     "needsReview": false
