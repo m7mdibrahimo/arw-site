@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/dawn-marie-refunds-onlyfans-subscribers-who-complain-she-doesnt-show-enough-skin": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T15:36:23.042Z"
+ },
  "https://www.fightful.com/wrestling/yuya-uemura-if-i-win-iwgp-global-heavyweight-title-one-of-the-names-id-like-to-defend-against-is-joe-hendry": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2422,10 +2427,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T19:20:55.124Z"
- },
- "https://www.fightful.com/wrestling/anthony-bowens-explains-how-authors-of-pain-made-up-for-brutal-2016-wwe-nxt-botch": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T18:53:56.582Z"
  }
 }
