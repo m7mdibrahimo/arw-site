@@ -6705,15 +6705,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال سابادوس دي كوليسيو 05.12.2026 مترجم",
-    "lastAttempt": 1798583425927,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1798599864642,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261210121545-cmll-domingo-familiar-06-12-2026": {
     "publishedAt": 1796899560785,
