@@ -6214,6 +6214,18 @@ export function firstBallotIsFirstNomination(text: string, source: string): stri
   return String(text || "").replace(/(?<![ء-ي])(?:من|في)\s+(?:الدفعة|الاقتراع|الجولة)\s+(?:الأولى|الأول)(?![ء-ي])/g, "من أول ترشيح");
 }
 
+// A «celebrity dead pool» site is a game of guessing which celebrities die next; it came out «متخصص في رصد شائعات الوفيات» (INCIDENTS #1986).
+export function deadPoolIsGuessing(text: string, source: string): string {
+  if (!/\bdead[- ]?pool\b/i.test(source) || !/\b(?:celebrity|website|site)\b/i.test(source)) return String(text || "");
+  return String(text || "").replace(/(?<![ء-ي])(?:رصد|متابعة|نشر|تتبع)\s+(?:شائعات|أخبار)\s+(?:الوفيات|الوفاة|وفيات\s+المشاهير|وفاة\s+المشاهير)(?![ء-ي])/g, "توقع وفيات المشاهير");
+}
+
+// «Their idea of heat» (the crowd's hatred of a heel) came out «لتحقيق العداء» (INCIDENTS #1986).
+export function heatIsCrowdHate(text: string, source: string): string {
+  if (!/\bheat\b/i.test(source)) return String(text || "");
+  return String(text || "").replace(/(?<![ء-ي])لتحقيق\s+(?:العداء|الحرارة|السخونة)(?![ء-ي])/g, "لإثارة كراهية الجماهير");
+}
+
 // «It was claimed that Briscoe required and got knee surgery» came out «خضع لعملية جراحية ناجحة» (INCIDENTS #1495):
 // the source never said the surgery went well. When the source has no word of success, «ناجحة» after a surgery goes.
 export function fixUnsourcedSurgerySuccess(text: string, source: string): string {
