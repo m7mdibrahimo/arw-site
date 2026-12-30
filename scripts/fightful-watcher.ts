@@ -3756,6 +3756,11 @@ export function isListOrReviewArticle(title: string): boolean {
   return /\b\d+\s+(?:things|reasons|takeaways|moments|matches|thoughts|questions|winners|losers|biggest|best|worst|stars|ways|storylines)\b|\bwe (?:hated|loved)\b|\bhated\b.*\bloved\b|\bwinners\b.*\blosers\b|\b(?:grades?|ratings?|ranked|rankings?|report card|power rankings)\b/i.test(title || "");
 }
 
+/** The part of the source Gemini is given to write from. A check that asks for something «missing» must look here too: a 28,000-letter feature was refused 12 times in a day for four names that only came after it (INCIDENTS #1971). */
+export function sourceForWriter(title: string, plainText: string): string {
+  return plainText.slice(0, isListOrReviewArticle(title) ? 16000 : 8000);
+}
+
 // «3 Things We Hated & 3 Things We Loved» puts «Hated: …» / «Loved: …» over every item. The John Cena Classic review
 // came out with one item split in two and the last one («focuses on wrestling») dropped, so the count still looked
 // right (INCIDENTS #1670). The headings go to Gemini as a numbered list, one bullet each.
@@ -4068,7 +4073,7 @@ ${refusedBefore ? `\nمحاولة سابقة لكتابة نفس الخبر ات
 التصنيفات: ${categories.join(", ")}
 تاريخ الحدث: ${arabicDate}
 النص:
-${plainText.slice(0, isListOrReviewArticle(originalTitle) ? 16000 : 8000)}
+${sourceForWriter(originalTitle, plainText)}
 ${jointEnglishRules(sourceUrl)}
 أخرج النتيجة بتنسيق JSON حصراً:
 {
@@ -5725,7 +5730,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     blocking.push({ code: "name_not_in_source", severity: "error", field: "body", message: `اسم مصارع في العنوان أو المتن غير موجود في المصدر: ${en}`, excerpt: en });
   }
   // The wrestler the source is about, swapped for another one it names (Jacy Jayne written «جايد كارغيل», INCIDENTS #1366).
-  for (const en of mainWrestlerMissing(`${draft.title}\n${draft.body}`, `${rawTitle}\n${plainText}`, WRESTLER_NAMES_MAP,
+  for (const en of mainWrestlerMissing(`${draft.title}\n${draft.body}`, `${rawTitle}\n${isShowResultsArticle(rawTitle, plainText) ? plainText : sourceForWriter(rawTitle, plainText)}`, WRESTLER_NAMES_MAP,
     isShowResultsArticle(rawTitle, plainText) ? sourceLines : undefined,
     isListOrReviewArticle(rawTitle) ? itemHeadings(contentHtml, plainText) : undefined)) {
     blocking.push({ code: "main_wrestler_missing", severity: "error", field: "body", message: `المصدر بيتكلم عن ${en} (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر`, excerpt: en });
