@@ -1,4 +1,34 @@
 {
+ "https://www.fightful.com/wrestling/allie-katch-would-like-to-team-up-with-lady-gaga-in-the-ring-she-would-be-an-incredible-high-flyer": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T17:18:57.015Z"
+ },
+ "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T17:17:27.487Z"
+ },
+ "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T17:17:26.626Z"
+ },
+ "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T17:17:26.362Z"
+ },
+ "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T17:17:26.224Z"
+ },
+ "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T17:17:26.086Z"
+ },
  "https://www.fightful.com/wrestling/gleat-results-12-30-26-kota-ibushi-appears-aaas-la-parka-in-action-marigold-wrestlers-featured": {
   "reason": "المراجعة رفضته: فعل مثنى («ليندامان») ممنوع — اجمع الفعل («يخطفون»، «يحضرون»، «ستتواجه») أو كرر الاسم",
   "retry": true,
@@ -6,31 +36,6 @@
   "tries": 3,
   "lastTry": "2026-12-30T17:15:00.452Z",
   "checks": "e2354d3e74"
- },
- "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T17:13:44.148Z"
- },
- "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T17:13:43.107Z"
- },
- "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T17:13:42.820Z"
- },
- "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T17:13:42.652Z"
- },
- "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T17:13:42.482Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-reveals-he-had-a-book-deal-on-the-table": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2422,10 +2427,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T20:49:55.329Z"
- },
- "https://www.ringsidenews.com/wwe-raw-ranks-10-globally-netflix-december-14-2026": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T20:44:22.387Z"
  }
 }
