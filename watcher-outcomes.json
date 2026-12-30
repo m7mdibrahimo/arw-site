@@ -1,4 +1,42 @@
 {
+ "https://www.fightful.com/wrestling/wwe-nxt-results-12-29-2026-last-man-standing-tag-title-match-more": {
+  "reason": "المراجعة رفضته: المواجهة مكتوبة «نزال فردي» وسطر الفائز بالجمع («الفائزون») — النزال فرق، صحح طبيعة المواجهة من سطر المصدر",
+  "retry": true,
+  "at": "2026-12-30T03:12:42.657Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T03:12:42.657Z",
+  "checks": "0feca7b23c"
+ },
+ "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T03:08:48.303Z"
+ },
+ "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T03:08:48.024Z"
+ },
+ "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T03:08:47.857Z"
+ },
+ "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T03:08:47.682Z"
+ },
+ "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T03:08:47.062Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T03:08:46.739Z"
+ },
  "https://www.fightful.com/?p=346089": {
   "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثالثة: نزال فرق، الحدث الرئيسي (نزال الرجل الأخير الصامد) — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
@@ -6,36 +44,6 @@
   "tries": 1,
   "lastTry": "2026-12-30T03:05:44.232Z",
   "checks": "0feca7b23c"
- },
- "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T03:05:13.967Z"
- },
- "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T03:05:13.639Z"
- },
- "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T03:05:13.439Z"
- },
- "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T03:05:13.238Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T03:05:12.499Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T03:05:12.116Z"
  },
  "https://www.ringsidenews.com/rybacks-hall-shame-death-remarks-fake-out-retirements-failed-aew-teases-taco-bell-meltdown": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Vince McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kevin Owens (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Paul Heyman (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
@@ -2404,10 +2412,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T16:17:45.623Z"
- },
- "https://www.fightful.com/wrestling/tna-re-signs-john-skyler": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T16:02:11.346Z"
  }
 }

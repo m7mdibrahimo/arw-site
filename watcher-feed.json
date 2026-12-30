@@ -1,13 +1,23 @@
 [
   {
+    "id": 346098,
+    "link": "https://www.fightful.com/wrestling/nxt-unveils-2026-year-end-award-winners/",
+    "date": "2026-12-29T22:06:59",
+    "date_gmt": "2026-12-30T03:06:59",
+    "title": {
+      "rendered": "NXT Unveils 2026 Year End Award Winners"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/01/27203557/GaapF-cWMAATj0L-678x381-1.jpg"
+  },
+  {
     "id": 346089,
-    "link": "https://www.fightful.com/?p=346089",
+    "link": "https://www.fightful.com/wrestling/wwe-nxt-results-12-29-2026-last-man-standing-tag-title-match-more/",
     "date": "2026-12-29T22:05:00",
     "date_gmt": "2026-12-30T03:05:00",
     "title": {
       "rendered": "WWE NXT Results (12/29/2026): Last Man Standing, Tag Title Match, More"
     },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/29203820/image-500.png?v=20261230023358"
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/29203820/image-500.png"
   },
   {
     "id": 346094,
@@ -288,15 +298,5 @@
       "rendered": "Darby Allin: I Think It&#8217;s Very Crucial That You Stop And Smell The Roses, Life Is Not A Checklist"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/06221841/HHrpibEXEAIbe-8.png"
-  },
-  {
-    "id": 346006,
-    "link": "https://www.fightful.com/wrestling/yuki-kamifuku-confirms-she-suffered-elbow-dislocation-in-final-match/",
-    "date": "2026-12-29T11:48:23",
-    "date_gmt": "2026-12-29T16:48:23",
-    "title": {
-      "rendered": "Yuki Kamifuku Confirms She Suffered Elbow Dislocation In Final Match"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/09/13205117/GuybX3YbcAEumpu-e1789347099240.jpg"
   }
 ]
