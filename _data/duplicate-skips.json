@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/mark-shapiro-says-wwes-profit-margins-will-eventually-match-ufc/": {
-    "matchedFile": "20261207195450-wwe-يعيد-إحياء-المزيد-من-العروض-المحلية-مستخدما-خطط-فينس-مكمان.md",
-    "reason": "الخبر الجديد مأخوذ من نفس المؤتمر (مؤتمر UBS للإعلام والاتصالات) ويتناول تصريحات مارك شابيرو حول هوامش أرباح WWE وUFC، وهو نفس السياق والحدث الذي تم تغطيته في الخبر رقم 0 ورقم 1 ورقم 3 من نفس المؤتمر.",
-    "at": "2026-12-07T18:33:30.537Z"
-  },
   "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date/": {
     "matchedFile": "20261207160720-توماسو-تشامبا-يغيب-عن-عرض-مستقل-قادم-بسبب-كسر-في-أنفه.md",
     "reason": "الخبر الجديد يغطي نفس إعلان غياب توماسو تشامبا عن عرض اتحاد House of Glory يوم 11 ديسمبر بسبب الإصابة، وهو مطابق تماماً لما تم نشره في الخبر رقم [0].",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261230083233-كيني-أوميغا-تخيلوا-لو-أقيم-عرض-يجمع-بين-aew-وwwe-لا-أمانع-الخسارة-أبدا.md",
     "reason": "الخبر الجديد يعيد سرد نفس التصريحات التي أدلى بها كيني أوميغا في برنامج Wrestling Observer Radio بخصوص محاولاته التواصل مع WWE والرفض المتعلق بالفعاليات الخيرية والمشاركات المشتركة، وهي نفس التفاصيل والواقعة المذكورة بالفعل في الخبر رقم [0].",
     "at": "2026-12-30T13:32:10.572Z"
+  },
+  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches/": {
+    "matchedFile": "20261230083233-كيني-أوميغا-تخيلوا-لو-أقيم-عرض-يجمع-بين-aew-وwwe-لا-أمانع-الخسارة-أبدا.md",
+    "reason": "الخبر الجديد مأخوذ من نفس اللقاء (Wrestling Observer Radio) ويتحدث عن نفس الحدث (Wrestle Kingdom 21) وتصريحات كيني أوميغا حول تصدر عرض طوكيو دوم، وقد تم تغطية جوانب أخرى من نفس المقابلة في الخبر المنشور رقم 0.",
+    "at": "2026-12-30T14:02:11.724Z"
   }
 }
