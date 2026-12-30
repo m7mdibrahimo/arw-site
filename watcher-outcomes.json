@@ -1,38 +1,38 @@
 {
- "https://www.wrestlinginc.com/2357053/kevin-nash-wwe-doctor-on-site-diesel": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-30T02:14:19.886Z"
- },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:13:59.316Z"
+  "at": "2026-12-30T02:17:37.426Z"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:13:58.982Z"
+  "at": "2026-12-30T02:17:37.203Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:13:58.749Z"
+  "at": "2026-12-30T02:17:37.071Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:13:58.543Z"
+  "at": "2026-12-30T02:17:36.938Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:13:57.800Z"
+  "at": "2026-12-30T02:17:36.445Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:13:57.413Z"
+  "at": "2026-12-30T02:17:36.192Z"
+ },
+ "https://www.wrestlinginc.com/2357053/kevin-nash-wwe-doctor-on-site-diesel": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T02:14:19.886Z"
  },
  "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Ricky Saints",
