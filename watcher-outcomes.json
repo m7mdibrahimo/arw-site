@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2026-12-30T01:57:50.054Z"
+ },
  "https://www.fightful.com/wrestling/tommy-end-announced-for-hog-repentance": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -33,11 +38,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-30T01:54:37.202Z"
- },
- "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2026-12-30T01:46:58.553Z"
  },
  "https://www.ringsidenews.com/rybacks-hall-shame-death-remarks-fake-out-retirements-failed-aew-teases-taco-bell-meltdown": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Vince McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kevin Owens (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Paul Heyman (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",

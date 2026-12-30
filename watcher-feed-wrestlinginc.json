@@ -1,5 +1,15 @@
 [
   {
+    "id": 2059189840,
+    "link": "https://www.wrestlinginc.com/2359668/ultranueva-retain-wwe-nxt-tag-team-titles/",
+    "date": "Wed, 30 Dec 2026 01:41:38 +0000",
+    "date_gmt": "2026-12-30T01:41:38.000Z",
+    "title": {
+      "rendered": "Ultranueva Retain WWE NXT Tag Team Titles"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/ultranueva-retain-wwe-nxt-tag-team-titles/l-intro-1798594816.jpg"
+  },
+  {
     "id": 3892243791,
     "link": "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results/",
     "date": "Wed, 30 Dec 2026 01:16:49 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE RAW 12/28/2026: 3 Things We Hated & 3 Things We Loved"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-raw-12282026-3-things-we-hated-3-things-we-loved/l-intro-1798519244.jpg"
-  },
-  {
-    "id": 3943508583,
-    "link": "https://www.wrestlinginc.com/2358524/wwe-raw-jacob-fatu-return-month-absence-war-946-bloodline-seth-rollins/",
-    "date": "Tue, 29 Dec 2026 02:34:05 +0000",
-    "date_gmt": "2026-12-29T02:34:05.000Z",
-    "title": {
-      "rendered": "Jacob Fatu Returns After Month-Long Absence, Rejoins War Against 946 On WWE Raw"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/jacob-fatu-returns-after-month-long-absence-rejoins-war-against-946-on-wwe-raw/l-intro-1798511540.jpg"
   }
 ]
