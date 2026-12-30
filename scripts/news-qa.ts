@@ -2169,6 +2169,8 @@ export function titleVagueTopic(title: string): string | null {
   // «بايج تكشف عما أرعبها أكثر من …» / «ما يقال في الكواليس حول إصابة …» copied «Reveals What …» / «What's Being Said …» and
   // kept the answer for the text (INCIDENTS #1950). A colon says it and stays.
   if (/^[^:]*(?<![ء-ي])[يت]?كشفت?\s+(?:عما|عن\s+ما)(?![ء-ي])[^:]*$/.test(t) || /^ما\s+(?:يقال|قيل|يدور|يتردد)(?![ء-ي])[^:]*$/.test(t)) return t;
+  // «حقيقة منشور شون سبيرز الغامض حول اعتزاله» copied «Truth Behind …» and kept the truth for the text (INCIDENTS #1974)
+  if (/^(?:ال)?حقيقة\s+[^:]*$/.test(t)) return t;
   // «خطط WWE الأصلية لفترة احتفاظ آيو سكاي ببطولة …» copied «WWE's Original Plans for …» and kept the plan itself for the
   // text (INCIDENTS #1803). A verb («… انهارت في اللحظة الأخيرة») or a colon gives the news and stays.
   const namedPlans = t.match(/^(?:(?:تقارير|تقرير)\s*:\s*)?((?:ال)?خطط\s[^:]*)$/);
