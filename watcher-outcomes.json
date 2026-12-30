@@ -1,4 +1,19 @@
 {
+ "https://www.fightful.com/wrestling/hiroshi-tanahashi-wishes-kazuchika-okada-tetsuya-naito-wouldve-passed-the-baton-to-next-generation-before-leaving-njpw": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T21:38:33.081Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T21:38:12.057Z"
+ },
+ "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T21:38:11.360Z"
+ },
  "https://www.ringsidenews.com/torrie-wilson-ditches-clothes-christmas-lights-wild-holiday-photo": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -11,16 +26,6 @@
   "tries": 9,
   "lastTry": "2026-12-30T21:34:38.899Z",
   "checks": "306991c11c"
- },
- "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T21:33:22.680Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T21:33:21.661Z"
  },
  "https://www.fightful.com/wrestling/avery-styles-wishes-aj-styles-got-a-retirement-tour": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
@@ -2419,13 +2424,5 @@
   "tries": 9,
   "lastTry": "2026-12-23T06:27:05.783Z",
   "checks": "a1388ed63f"
- },
- "https://www.fightful.com/wrestling/cmll-martes-de-arena-mexico-results-12-22-2026-sky-team-vs-hechicero-angel-de-oro-two-title-matches-more": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-23T04:52:19.517Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T04:52:19.517Z",
-  "checks": "8abb564f74"
  }
 }
