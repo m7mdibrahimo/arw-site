@@ -1,4 +1,28 @@
 {
+ "https://www.ringsidenews.com/avery-styles-shuts-down-arik-cannons-claim-he-refused-pay-his-dues-gcw-event": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T14:24:29.371Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T14:15:11.661Z",
+  "checks": "b26ad1e86d"
+ },
+ "https://www.ringsidenews.com/karmen-petrovic-stuns-red-bikini-during-cancun-getaway": {
+  "reason": "المراجعة رفضته: المصدر بيذكر العرض كوصف للمصارع بس (\"SmackDown star\" = نجم عرض SmackDown)، والخبر كتب إن الكلام أو الحدث حصل في عرض WWE NXT — احذف العرض أو اكتب «نجم عرض SmackDown»",
+  "retry": true,
+  "at": "2026-12-30T14:23:34.946Z",
+  "tries": 2,
+  "lastTry": "2026-12-30T14:23:34.946Z",
+  "checks": "b26ad1e86d"
+ },
+ "https://www.ringsidenews.com/fan-accuses-arena-security-harassing-him-his-little-brother-wwe-live-event-detroit": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T14:23:09.324Z",
+  "tries": 2,
+  "lastTry": "2026-12-30T13:49:28.806Z",
+  "checks": "b26ad1e86d"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -29,20 +53,20 @@
   "retry": false,
   "at": "2026-12-30T14:22:59.375Z"
  },
+ "https://www.ringsidenews.com/kenny-omega-ready-bury-hatchet-gail-kim-still-thinks-he-right": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T14:21:28.684Z",
+  "tries": 2,
+  "lastTry": "2026-12-30T13:49:14.766Z",
+  "checks": "b26ad1e86d"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-comments-on-kyle-fletcher-mjf-ladder-brainbuster-spot-at-aew-worlds-end-those-two-failed-trigonometry-there-wasnt-enough-space": {
   "reason": "المراجعة رفضته: علامة اقتباس اتفتحت ومتقفلتش (أو «» مع \" مخلوطين) — اقفل الاقتباس بنفس العلامة اللي اتفتح بيها",
   "retry": true,
   "at": "2026-12-30T14:15:58.119Z",
   "tries": 4,
   "lastTry": "2026-12-30T14:15:58.119Z",
-  "checks": "b26ad1e86d"
- },
- "https://www.ringsidenews.com/avery-styles-shuts-down-arik-cannons-claim-he-refused-pay-his-dues-gcw-event": {
-  "reason": "المراجعة رفضته: العنوان بيخلص بـ«في عرض WWE» من غير اسم العرض — اسم الاتحاد مش عرض: اكتب العرض («في عرض WWE RAW») أو احذف العبارة",
-  "retry": true,
-  "at": "2026-12-30T14:15:11.661Z",
-  "tries": 1,
-  "lastTry": "2026-12-30T14:15:11.661Z",
   "checks": "b26ad1e86d"
  },
  "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards": {
@@ -58,36 +82,12 @@
   "retry": false,
   "at": "2026-12-30T14:03:58.883Z"
  },
- "https://www.ringsidenews.com/karmen-petrovic-stuns-red-bikini-during-cancun-getaway": {
-  "reason": "المراجعة رفضته: المصدر بيذكر العرض كوصف للمصارع بس (\"SmackDown star\" = نجم عرض SmackDown)، والخبر كتب إن الكلام أو الحدث حصل في عرض WWE NXT — احذف العرض أو اكتب «نجم عرض SmackDown»",
-  "retry": true,
-  "at": "2026-12-30T13:59:29.562Z",
-  "tries": 1,
-  "lastTry": "2026-12-30T13:59:29.562Z",
-  "checks": "b26ad1e86d"
- },
  "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
   "retry": true,
   "at": "2026-12-30T13:55:36.671Z",
   "tries": 2,
   "lastTry": "2026-12-30T13:55:36.671Z",
-  "checks": "b26ad1e86d"
- },
- "https://www.ringsidenews.com/fan-accuses-arena-security-harassing-him-his-little-brother-wwe-live-event-detroit": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-30T13:49:28.806Z",
-  "tries": 2,
-  "lastTry": "2026-12-30T13:49:28.806Z",
-  "checks": "b26ad1e86d"
- },
- "https://www.ringsidenews.com/kenny-omega-ready-bury-hatchet-gail-kim-still-thinks-he-right": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-30T13:49:14.766Z",
-  "tries": 2,
-  "lastTry": "2026-12-30T13:49:14.766Z",
   "checks": "b26ad1e86d"
  },
  "https://www.fightful.com/wrestling/taro-okada-wants-stardom-to-surpass-njpw-believes-stardom-can-now-run-a-tokyo-dome-event": {

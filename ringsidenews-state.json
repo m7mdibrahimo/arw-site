@@ -1,9 +1,5 @@
 {
   "processedIds": [
-    802279608,
-    802279614,
-    802279619,
-    802279618,
     802279639,
     802279630,
     802279642,
@@ -999,22 +995,15 @@
     802289239,
     802289211,
     802289250,
-    802289267
+    802289267,
+    802289255,
+    802289260,
+    802289272,
+    802289277
   ],
-  "lastChecked": "2026-12-30T14:15:11.662Z",
+  "lastChecked": "2026-12-30T14:25:00.260Z",
   "feedFailures": 0,
   "waiting": [
-    {
-      "title": "Avery Styles Shuts Down Arik Cannon’s Claim He Refused to Pay His Dues at GCW Event",
-      "link": "https://www.ringsidenews.com/avery-styles-shuts-down-arik-cannons-claim-he-refused-pay-his-dues-gcw-event/",
-      "guid": "https://www.ringsidenews.com/?p=2289272",
-      "pubDate": "Wed, 30 Dec 2026 13:57:02 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/avery-styles-shuts-down-arik-cannons-claim-he-refused-to-pay-his-dues-at-gcw-event-22.jpg?x90124",
-      "categories": [
-        "Indy Wrestling News",
-        "Avery Styles"
-      ]
-    },
     {
       "title": "Karmen Petrovic Stuns in Red Bikini During Cancun Getaway",
       "link": "https://www.ringsidenews.com/karmen-petrovic-stuns-red-bikini-during-cancun-getaway/",
@@ -1025,28 +1014,6 @@
         "WWE News",
         "WWE Photos",
         "Karmen Petrovic"
-      ]
-    },
-    {
-      "title": "Fan Accuses Arena Security of Harassing Him and His Little Brother at WWE Live Event in Detroit",
-      "link": "https://www.ringsidenews.com/fan-accuses-arena-security-harassing-him-his-little-brother-wwe-live-event-detroit/",
-      "guid": "https://www.ringsidenews.com/?p=2289260",
-      "pubDate": "Wed, 30 Dec 2026 13:11:12 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/fan-accuses-arena-security-of-harassing-him-and-his-little-brother-at-wwe-live-event-in-detroit-54.jpg?x90124",
-      "categories": [
-        "WWE News"
-      ]
-    },
-    {
-      "title": "Kenny Omega Ready to Bury the Hatchet With Gail Kim but Still Thinks He Was Right",
-      "link": "https://www.ringsidenews.com/kenny-omega-ready-bury-hatchet-gail-kim-still-thinks-he-right/",
-      "guid": "https://www.ringsidenews.com/?p=2289255",
-      "pubDate": "Wed, 30 Dec 2026 13:08:19 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/kenny-omega-ready-to-bury-the-hatchet-with-gail-kim-but-still-thinks-he-was-right-23.jpg?x90124",
-      "categories": [
-        "AEW News",
-        "Gail Kim",
-        "Kenny Omega"
       ]
     }
   ]
