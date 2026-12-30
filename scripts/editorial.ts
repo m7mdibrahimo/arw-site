@@ -412,6 +412,21 @@ export function nameMadeArabic(find: string, replace: string): [string, string] 
   return null;
 }
 
+/** «وبعد أيام قليلة، اتصلوا به وأخبروه بأنه سيشارك.» was added right before the story's own «وبعد أيام قليلة وصله الخبر بأن أوستن وافق»
+ *  (Kevin Owens on Steve Austin, INCIDENTS #1988). True when an edit adds a sentence that opens with the same three words as the one next to it. */
+export function editTellsNeighbourTwice(find: string, replace: string, text: string): boolean {
+  const at = text.indexOf(find);
+  if (at === -1) return false;
+  const split = (t: string) => t.split(/[.!؟]/).map(s => s.trim()).filter(s => /[ء-ي]/.test(s));
+  const opening = (s: string) => { const w = s.match(/[ء-ي\d]+/g) || []; return w.length < 3 ? "" : w.slice(0, 3).join(" ").replace(/^[وف](?=[ء-ي]{3})/, ""); };
+  const now = split(replace), had = split(find);
+  if (now.length <= had.length) return false;
+  const before = split(text.slice(0, at).split("\n").pop() || "").pop() || "", after = split(text.slice(at + find.length).split("\n")[0])[0] || "";
+  const old = new Set(had.map(opening));
+  const row = [before, ...now, after].map(opening);
+  return row.some((o, i) => i > 0 && !!o && o === row[i - 1] && !old.has(o));
+}
+
 /**
  * «عن غياب المساءلة الإدارية، منتقدا غياب المساءلة ومشيرا إلى…»: the second look mended a meaning and said the same thing twice in one
  * sentence (INCIDENTS #1958). True when an edit makes a sentence repeat two words it had once. Names and title words may come twice.
@@ -420,6 +435,7 @@ const MAY_REPEAT = /^(?:بطول|لقب|العالم|الوزن|الثقيل|ا�
 export function editRepeatsWords(find: string, replace: string, text: string): boolean {
   const at = text.indexOf(find);
   if (at === -1 || !replace) return false;
+  if (editTellsNeighbourTwice(find, replace, text)) return true;
   const from = Math.max(...[".", "!", "؟", "\n"].map(c => text.lastIndexOf(c, at - 1))) + 1;
   const end = text.slice(at + find.length).search(/[.!؟\n]/);
   const head = text.slice(from, at), tail = end === -1 ? text.slice(at + find.length) : text.slice(at + find.length, at + find.length + end);
