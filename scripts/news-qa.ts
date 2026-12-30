@@ -6106,6 +6106,14 @@ export function fixWelterweightAsLightweight(text: string, source: string): stri
     .replace(/(^|[^ء-ي])([وبف]?)ال?وزن\s+الخفيف(?![ء-ي])/g, "$1$2وزن الويلتر");
 }
 
+// NJPW's top title is «IWGP Heavyweight Championship» again since January 2026, yet «for the IWGP Heavyweight
+// Championship» came out «بطولة IWGP العالمية للوزن الثقيل», the retired belt (INCIDENTS #1967). When the source never
+// says «IWGP World», the invented «العالمية» goes.
+export function fixIwgpWorldTitle(text: string, source: string): string {
+  if (!/\bIWGP\s+Heavyweight\b/i.test(source) || /\bIWGP\s+World\b/i.test(source)) return String(text || "");
+  return String(text || "").replace(/(IWGP)\s+العالمي(?:ة)?\s+(للوزن\s+الثقيل)(?![ء-ي])/g, "$1 $2");
+}
+
 // «It was claimed that Briscoe required and got knee surgery» came out «خضع لعملية جراحية ناجحة» (INCIDENTS #1495):
 // the source never said the surgery went well. When the source has no word of success, «ناجحة» after a surgery goes.
 export function fixUnsourcedSurgerySuccess(text: string, source: string): string {
