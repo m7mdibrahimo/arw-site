@@ -1,33 +1,41 @@
 {
- "https://www.ringsidenews.com/wwe-scrapped-plans-shane-mcmahon-led-faction": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-30T16:31:01.477Z"
+ "https://www.fightful.com/wrestling/kenny-omega-speaks-about-darby-allins-wrestling-style-i-dont-want-him-to-keep-getting-up-until-he-cant": {
+  "reason": "المراجعة رفضته: العنوان بينتهي بكلمة مبتورة مش موجودة في الخبر — الاقتباس اتقطع",
+  "retry": true,
+  "at": "2026-12-30T16:33:53.528Z",
+  "tries": 1,
+  "lastTry": "2026-12-30T16:33:53.528Z",
+  "checks": "e2354d3e74"
  },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T16:29:52.030Z"
+  "at": "2026-12-30T16:32:25.057Z"
  },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T16:29:50.969Z"
+  "at": "2026-12-30T16:32:24.167Z"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T16:29:50.678Z"
+  "at": "2026-12-30T16:32:23.926Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T16:29:50.502Z"
+  "at": "2026-12-30T16:32:23.778Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T16:29:50.327Z"
+  "at": "2026-12-30T16:32:23.634Z"
+ },
+ "https://www.ringsidenews.com/wwe-scrapped-plans-shane-mcmahon-led-faction": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T16:31:01.477Z"
  },
  "https://www.wrestlinginc.com/2360021/aew-njpw-yuya-uemura-house-style-destructive-true-professional-wrestling": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2422,10 +2430,5 @@
   "tries": 2,
   "lastTry": "2026-12-22T19:14:09.438Z",
   "checks": "33485920f3"
- },
- "https://www.fightful.com/wrestling/b-fab-wants-system-of-a-down-to-remix-her-theme-song-for-wrestlemania-i-think-itd-be-an-amazing-mashup": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T19:33:54.694Z"
  }
 }
