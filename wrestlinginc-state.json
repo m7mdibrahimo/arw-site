@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    3672057718,
     4975231554,
     3693630721,
     2936254002,
@@ -999,16 +998,9 @@
     3325563380,
     3122031137,
     2059189840,
-    4727706672
+    4727706672,
+    3892243791
   ],
-  "lastChecked": "2026-12-30T02:14:19.888Z",
-  "waiting": [
-    {
-      "title": "WWE NXT Results 12/29/26 W/ Live Updates: WWE NXT Year-End Awards",
-      "link": "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results/",
-      "guid": "https://www.wrestlinginc.com/2359661/wwe-nxt-12-29-2026-live-results/",
-      "pubDate": "Wed, 30 Dec 2026 01:16:49 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-results-122926-w-live-updates/l-intro-1798593305.jpg"
-    }
-  ]
+  "lastChecked": "2026-12-30T02:34:21.795Z",
+  "waiting": []
 }
