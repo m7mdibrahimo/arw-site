@@ -469,7 +469,8 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     const find = e.find.trim();
     if ((targets.get(`${e.field}\u0000${find}`)?.size || 0) > 1) continue;
     // The site writes without tashkeel/tanween; never let an edit add it ("يوما" → "يوماً", seen live).
-    const replace = DIACRITICS.test(find) ? e.replace.trim() : e.replace.trim().replace(DIACRITICS, "");
+    const clean = DIACRITICS.test(find) ? e.replace.trim() : e.replace.trim().replace(DIACRITICS, "");
+    const replace = e.field === "body" ? keepListMark(find, clean) : clean;
     DIACRITICS.lastIndex = 0;
     if (!find || find === replace || find.length > 400 || replace.length > find.length * 2 + 40) continue;
     if (!editIsGrounded(find, replace, sourceText)) continue;
@@ -808,6 +809,11 @@ export function repairIsSafe(before: string, after: string, codes: string[], sou
   if ((before.match(/[«»]/g) || []).length !== (text.match(/[«»]/g) || []).length) return false;
   return true;
 }
+/** A rewritten list line keeps its «- »: the model sent the sentence back without it and the line fell out of its list (INCIDENTS #1968). */
+export function keepListMark(before: string, after: string): string {
+  const mark = /^\s*(?:[-*•]|\d+[.)])\s+/;
+  return after && !mark.test(after) ? (before.match(mark)?.[0] || "") + after : after;
+}
 /**
  * About 70 stories in eight days were refused by a wording check (a dual verb in one sentence, mostly) and many never went out:
  * asking for the whole text again brought new duals in other places. Only the refused sentences are sent, with the reason.
@@ -837,7 +843,7 @@ ${sourceText.slice(0, 4000)}
     if (!answer) break;
     for (const f of fixed) {
       const p = pieces[Number(f?.id)];
-      const text = applyCorrections(String(f?.text || "").trim());
+      const text = p ? keepListMark(p.text, applyCorrections(String(f?.text || "").trim())) : "";
       if (!p || !repairIsSafe(p.text, text, codes, sourceText)) continue;
       const next = p.field === "title" ? { ...out, title: text } : { ...out, body: out.body.split(p.text).join(text) };
       if (brokenPieces(next, codes).length >= brokenPieces(out, codes).length && round === rounds - 1) continue;
