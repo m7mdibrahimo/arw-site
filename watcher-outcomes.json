@@ -1,28 +1,33 @@
 {
+ "https://www.fightful.com/wrestling/kenny-omega-states-that-njpw-was-initially-unsure-about-him-wrestling-gabe-kidd-theyre-like-why-gabe-kidd": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T15:10:20.010Z"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T14:59:57.803Z"
+  "at": "2026-12-30T15:08:37.562Z"
  },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T14:59:56.700Z"
+  "at": "2026-12-30T15:03:44.276Z"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T14:59:56.421Z"
+  "at": "2026-12-30T15:03:43.943Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T14:59:56.249Z"
+  "at": "2026-12-30T15:03:43.745Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T14:59:56.077Z"
+  "at": "2026-12-30T15:03:43.545Z"
  },
  "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Will Ospreay (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
@@ -2425,10 +2430,5 @@
   "tries": 3,
   "lastTry": "2026-12-22T18:50:47.789Z",
   "checks": "33485920f3"
- },
- "https://www.fightful.com/wrestling/bryan-danielson-says-hell-be-at-aew-revolution-whether-its-on-commentary-or-in-the-ring": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-22T18:43:02.156Z"
  }
 }
