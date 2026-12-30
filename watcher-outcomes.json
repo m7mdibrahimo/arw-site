@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/wwe-scrapped-plans-shane-mcmahon-led-faction": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T16:31:01.477Z"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2422,10 +2427,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-22T19:33:54.694Z"
- },
- "https://www.ringsidenews.com/steve-austin-once-suffered-panic-attack-pressure-headlining-wwe-wrestlemania": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T19:26:19.862Z"
  }
 }
