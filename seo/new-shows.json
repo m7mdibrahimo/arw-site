@@ -13267,7 +13267,7 @@
    "pinged": "2026-12-16T06:16:44.872Z",
    "directAt": "2026-12-16T06:16:44.872Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "inspected": "2026-12-16T13:14:48.576Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
@@ -13929,12 +13929,13 @@
    "firstSeen": "2026-12-16T17:18:32.387Z",
    "lastmod": "2026-12-16",
    "pinged": "before tracking",
-   "inspected": "2026-12-29T22:53:53.603Z",
-   "verdict": "NEUTRAL",
-   "coverage": "تم اكتشاف الصفحة - لم تتم فهرستها حتى الآن",
+   "inspected": "2026-12-30T05:52:51.025Z",
+   "verdict": "PASS",
+   "coverage": "تم إرسال الصفحة وتمت فهرستها",
    "googleCanonical": "",
-   "crawledAt": "",
-   "directAt": "2026-12-24T03:50:46.018Z"
+   "crawledAt": "2026-12-30T02:59:58Z",
+   "directAt": "2026-12-24T03:50:46.018Z",
+   "indexedAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/library/federation/row/guide/": {
    "firstSeen": "2026-12-16T17:18:32.387Z",
@@ -13970,7 +13971,7 @@
    "crawledAt": "2026-12-16T19:54:20Z",
    "indexedAt": "2026-12-16T20:11:51.074Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/live/roh-17-12-2026/": {
    "firstSeen": "2026-12-17T08:08:42.903Z",
@@ -13983,7 +13984,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-17T08:10:34Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-17T09:07:43.812Z"
   },
   "https://arab-wrestling.com/live/tna-17-12-2026/": {
@@ -13997,7 +13998,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-17T08:10:34Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-17T09:07:43.812Z"
   },
   "https://arab-wrestling.com/shows/aew-dynamite-and-collision-16-12-2026/": {
@@ -14011,7 +14012,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-22T01:45:39Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-18T03:59:42.916Z"
   },
   "https://arab-wrestling.com/shows/wwe-evolve-16-12-2026/": {
@@ -14025,7 +14026,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-17T21:40:51Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-17T22:03:44.593Z"
   },
   "https://arab-wrestling.com/shows/wwe-worlds-collide-doomsday-2026/": {
@@ -14039,7 +14040,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T23:03:26Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-17T22:03:44.593Z"
   },
   "https://arab-wrestling.com/shows/wwe-aaa-nxt-worlds-collide-2026/": {
@@ -14053,7 +14054,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T05:10:31Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-17T22:03:44.593Z"
   },
   "https://arab-wrestling.com/shows/cmll-martes-populares-15-12-2026/": {
@@ -14067,7 +14068,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-17T21:40:51Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-17T22:03:44.593Z"
   },
   "https://arab-wrestling.com/shows/cmll-lunes-clasico-14-12-2026/": {
@@ -14081,7 +14082,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-17T21:40:51Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-17T22:03:44.593Z"
   },
   "https://arab-wrestling.com/shows/cmll-domingo-familiar-13-12-2026/": {
@@ -14095,7 +14096,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-17T21:40:51Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-17T22:03:44.593Z"
   },
   "https://arab-wrestling.com/live/smackdown-18-12-2026/": {
@@ -14109,7 +14110,7 @@
    "googleCanonical": "",
    "crawledAt": "",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/shows/wwe-main-event-17-12-2026/": {
    "firstSeen": "2026-12-18T13:44:28.470Z",
@@ -14122,7 +14123,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-25T02:18:41Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-18T14:20:29.099Z"
   },
   "https://arab-wrestling.com/shows/wwe-nxt-15-12-2026-تعليق-عربي/": {
@@ -14136,7 +14137,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-18T13:45:57Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-18T14:20:29.099Z"
   },
   "https://arab-wrestling.com/shows/tna-impact-17-12-2026/": {
@@ -14150,7 +14151,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-25T02:18:40Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-18T14:52:49.500Z"
   },
   "https://arab-wrestling.com/shows/roh-on-honorclub-17-12-2026/": {
@@ -14164,7 +14165,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-22T01:45:28Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-18T14:52:49.500Z"
   },
   "https://arab-wrestling.com/library/the-toni-storm-tapes/": {
@@ -14178,7 +14179,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-18T23:20:58Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-18T23:48:56.990Z"
   },
   "https://arab-wrestling.com/shows/the-toni-storm-tapes-episode-1-mundanities/": {
@@ -14192,7 +14193,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-18T23:18:56Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-18T23:48:56.990Z"
   },
   "https://arab-wrestling.com/shows/the-toni-storm-tapes-episode-2-spirit-of-love/": {
@@ -14206,7 +14207,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-18T23:39:03Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-19T00:10:02.662Z"
   },
   "https://arab-wrestling.com/shows/cmll-martes-de-glamour-15-12-2026/": {
@@ -14220,7 +14221,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-19T00:01:08Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-19T00:48:07.746Z"
   },
   "https://arab-wrestling.com/shows/the-toni-storm-tapes-episode-4-cinema/": {
@@ -14234,7 +14235,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-19T00:01:08Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-19T00:48:07.746Z"
   },
   "https://arab-wrestling.com/shows/the-toni-storm-tapes-episode-3-learning-the-ropes/": {
@@ -14249,7 +14250,7 @@
    "crawledAt": "2026-12-19T00:01:08Z",
    "indexedAt": "2026-12-19T00:00:07.129Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/live/worlds-end-19-12-2026/": {
    "firstSeen": "2026-12-19T05:44:45.919Z",
@@ -14262,7 +14263,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-19T05:45:37Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-19T06:43:45.236Z"
   },
   "https://arab-wrestling.com/shows/wwe-smackdown-18-12-2026/": {
@@ -14301,7 +14302,7 @@
      "position": 22
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-19T11:29:02.351Z"
   },
   "https://arab-wrestling.com/shows/wwe-smackdown-18-12-2026-تعليق-عربي/": {
@@ -14315,7 +14316,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T10:59:37Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-19T12:40:47.452Z"
   },
   "https://arab-wrestling.com/live/collision-19-12-2026/": {
@@ -14329,7 +14330,7 @@
    "googleCanonical": "",
    "crawledAt": "",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/live/njpw-road-to-tokyo-dome-20-12-2026/": {
    "firstSeen": "2026-12-20T02:33:56.753Z",
@@ -14342,7 +14343,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-20T05:39:45Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-20T10:31:03.140Z"
   },
   "https://arab-wrestling.com/shows/aew-best-of-collision-2026/": {
@@ -14356,7 +14357,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-20T04:06:45Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-20T04:32:44.817Z"
   },
   "https://arab-wrestling.com/library/aew-worlds-end/": {
@@ -14370,7 +14371,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-20T17:08:24Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-20T19:28:43.907Z"
   },
   "https://arab-wrestling.com/shows/aew-worlds-end-buy-in-2026/": {
@@ -14384,7 +14385,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-26T08:47:01Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-20T12:30:51.711Z"
   },
   "https://arab-wrestling.com/shows/aaa-guerra-de-titanes-19-12-2026/": {
@@ -14398,7 +14399,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-26T08:47:01Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-20T12:48:20.935Z"
   },
   "https://arab-wrestling.com/shows/aew-worlds-end-2026/": {
@@ -14425,7 +14426,7 @@
      "position": 130
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-20T13:30:45.445Z"
   },
   "https://arab-wrestling.com/live/raw-21-12-2026/": {
@@ -14439,7 +14440,7 @@
    "googleCanonical": "",
    "crawledAt": "",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/live/njpw-road-to-tokyo-dome-21-12-2026/": {
    "firstSeen": "2026-12-21T03:25:00.789Z",
@@ -14452,7 +14453,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-21T03:32:38Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-21T04:24:51.290Z"
   },
   "https://arab-wrestling.com/live/nxt-22-12-2026/": {
@@ -14466,7 +14467,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-22T06:18:48Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-22T11:11:45.356Z"
   },
   "https://arab-wrestling.com/shows/wwe-raw-21-12-2026/": {
@@ -14571,7 +14572,7 @@
      "position": 8
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-22T13:10:50.495Z"
   },
   "https://arab-wrestling.com/shows/wwe-raw-21-12-2026-تعليق-عربي/": {
@@ -14585,7 +14586,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-26T08:47:01Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T00:05:46.804Z"
   },
   "https://arab-wrestling.com/shows/wwe-nxt-22-12-2026/": {
@@ -14593,11 +14594,11 @@
    "lastmod": "2026-12-23",
    "pinged": "2026-12-23T04:32:17.368Z",
    "directAt": "2026-12-23T04:32:17.368Z",
-   "inspected": "2026-12-23T05:03:46.961Z",
+   "inspected": "2026-12-30T05:52:51.025Z",
    "verdict": "PASS",
    "coverage": "تم إرسال الصفحة وتمت فهرستها",
    "googleCanonical": "",
-   "crawledAt": "2026-12-23T04:33:13Z",
+   "crawledAt": "2026-12-26T08:47:00Z",
    "queries": [
     {
      "q": "اكس عرب",
@@ -14624,7 +14625,7 @@
      "position": 118
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T05:03:46.961Z"
   },
   "https://arab-wrestling.com/live/dynamite-23-12-2026/": {
@@ -14638,7 +14639,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T11:01:35Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T11:59:49.204Z"
   },
   "https://arab-wrestling.com/shows/cmll-lunes-clasico-21-12-2026/": {
@@ -14652,7 +14653,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T18:07:33Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T18:39:22.253Z"
   },
   "https://arab-wrestling.com/shows/cmll-domingo-familiar-20-12-2026/": {
@@ -14674,7 +14675,7 @@
      "position": 135
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/shows/cmll-sabados-de-coliseo-19-12-2026/": {
    "firstSeen": "2026-12-23T18:04:59.758Z",
@@ -14687,7 +14688,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T18:01:32Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T18:39:22.253Z"
   },
   "https://arab-wrestling.com/shows/cmll-viernes-espectacular-18-12-2026/": {
@@ -14715,7 +14716,7 @@
      "position": 158
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/library/njpw-road-to-tokyo-dome/": {
    "firstSeen": "2026-12-23T18:22:45.745Z",
@@ -14728,7 +14729,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T18:23:35Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T18:55:46.613Z"
   },
   "https://arab-wrestling.com/shows/njpw-road-to-tokyo-dome-day-3-21-12-2026/": {
@@ -14742,7 +14743,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T18:23:35Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T18:55:46.613Z"
   },
   "https://arab-wrestling.com/shows/njpw-road-to-tokyo-dome-day-2-20-12-2026/": {
@@ -14756,7 +14757,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T18:23:35Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T18:55:46.613Z"
   },
   "https://arab-wrestling.com/shows/gcw-for-all-the-dogs-2026/": {
@@ -14770,7 +14771,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T18:23:35Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T18:55:46.613Z"
   },
   "https://arab-wrestling.com/shows/gcw-highest-in-the-room-5-2026/": {
@@ -14815,7 +14816,7 @@
      "position": 133
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T18:55:46.613Z"
   },
   "https://arab-wrestling.com/shows/mlw-fusion-19-12-2026/": {
@@ -14836,7 +14837,7 @@
      "position": 143
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T18:55:46.613Z"
   },
   "https://arab-wrestling.com/shows/tna-xplosion-18-12-2026/": {
@@ -14869,7 +14870,7 @@
      "position": 138
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T21:53:48.578Z"
   },
   "https://arab-wrestling.com/shows/cmll-martes-populares-22-12-2026/": {
@@ -14883,7 +14884,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-23T21:22:05Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-23T21:53:48.578Z"
   },
   "https://arab-wrestling.com/shows/nwa-powerrr-19-12-2026/": {
@@ -14897,7 +14898,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-24T02:07:27Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-24T02:50:51.103Z"
   },
   "https://arab-wrestling.com/live/roh-24-12-2026/": {
@@ -14911,7 +14912,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-24T09:54:26Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-24T10:49:46.226Z"
   },
   "https://arab-wrestling.com/live/tna-24-12-2026/": {
@@ -14925,7 +14926,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-24T09:50:26Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-24T10:49:46.226Z"
   },
   "https://arab-wrestling.com/shows/aew-dynamite-holiday-bash-23-12-2026/": {
@@ -14964,7 +14965,7 @@
      "position": 29
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-24T13:48:51.601Z"
   },
   "https://arab-wrestling.com/shows/wwe-main-event-23-12-2026/": {
@@ -14991,7 +14992,7 @@
      "position": 7
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-24T13:48:51.601Z"
   },
   "https://arab-wrestling.com/live/smackdown-25-12-2026/": {
@@ -15005,7 +15006,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-25T05:45:40Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-25T06:43:50.723Z"
   },
   "https://arab-wrestling.com/shows/tna-impact-christmas-special-24-12-2026/": {
@@ -15019,7 +15020,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-25T14:03:57Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-25T14:40:46.560Z"
   },
   "https://arab-wrestling.com/shows/roh-on-honorclub-24-12-2026/": {
@@ -15033,7 +15034,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-25T14:03:57Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-25T14:40:46.560Z"
   },
   "https://arab-wrestling.com/shows/the-toni-storm-tapes-episode-5-death/": {
@@ -15047,7 +15048,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-25T23:50:00Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-26T00:35:45.910Z"
   },
   "https://arab-wrestling.com/shows/wwe-smackdown-25-12-2026/": {
@@ -15068,16 +15069,16 @@
      "position": 8
     },
     {
+     "q": "عرض سماك داون الاخير",
+     "clicks": 0,
+     "impressions": 9,
+     "position": 8
+    },
+    {
      "q": "عرض سماك داون",
      "clicks": 4,
      "impressions": 9,
      "position": 8.2
-    },
-    {
-     "q": "عرض سماك داون الاخير",
-     "clicks": 0,
-     "impressions": 8,
-     "position": 8
     },
     {
      "q": "عرض سماك داون الأخير",
@@ -15152,7 +15153,7 @@
      "position": 36
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-26T04:33:49.889Z"
   },
   "https://arab-wrestling.com/live/collision-26-12-2026/": {
@@ -15166,7 +15167,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-26T08:32:59Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-26T09:03:10.447Z"
   },
   "https://arab-wrestling.com/shows/aew-collision-holiday-bash-26-12-2026/": {
@@ -15187,7 +15188,7 @@
      "position": 113
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-27T11:15:41.858Z"
   },
   "https://arab-wrestling.com/library/cmll-funcion-especial-de-navidad/": {
@@ -15201,7 +15202,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-27T11:07:02Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-27T12:18:47.492Z"
   },
   "https://arab-wrestling.com/shows/aaa-guerra-de-titanes-26-12-2026/": {
@@ -15222,7 +15223,7 @@
      "position": 93
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-27T12:18:47.492Z"
   },
   "https://arab-wrestling.com/shows/cmll-funcion-especial-de-navidad-2026/": {
@@ -15243,7 +15244,7 @@
      "position": 98
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-27T12:18:47.492Z"
   },
   "https://arab-wrestling.com/live/raw-28-12-2026/": {
@@ -15257,7 +15258,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-28T01:14:23Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-28T02:12:46.019Z"
   },
   "https://arab-wrestling.com/shows/wwe-smackdown-25-12-2026-تعليق-عربي/": {
@@ -15271,7 +15272,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-28T19:44:57Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-28T20:04:12.363Z"
   },
   "https://arab-wrestling.com/shows/wwe-nxt-22-12-2026-تعليق-عربي/": {
@@ -15285,7 +15286,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-28T19:10:28Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-28T20:04:12.363Z"
   },
   "https://arab-wrestling.com/shows/mlw-fusion-26-12-2026/": {
@@ -15299,7 +15300,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-28T20:50:49Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-28T22:03:48.807Z"
   },
   "https://arab-wrestling.com/shows/cmll-martes-de-glamour-22-12-2026/": {
@@ -15313,7 +15314,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-28T20:50:49Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-28T22:03:48.807Z"
   },
   "https://arab-wrestling.com/shows/nwa-powerrr-26-12-2026/": {
@@ -15327,7 +15328,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-28T20:58:51Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-28T22:03:48.807Z"
   },
   "https://arab-wrestling.com/shows/wwe-raw-28-12-2026/": {
@@ -15354,16 +15355,16 @@
      "position": 9.8
     },
     {
+     "q": "عرب ريسلنغ",
+     "clicks": 0,
+     "impressions": 3,
+     "position": 1
+    },
+    {
      "q": "عرض الرو الأخير 2026",
      "clicks": 0,
      "impressions": 3,
      "position": 6.7
-    },
-    {
-     "q": "عرب ريسلنغ",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 1
     },
     {
      "q": "عرض راو الاخير",
@@ -15414,7 +15415,7 @@
      "position": 10
     }
    ],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-29T07:59:47.914Z"
   },
   "https://arab-wrestling.com/live/nxt-29-12-2026/": {
@@ -15428,7 +15429,7 @@
    "googleCanonical": "",
    "crawledAt": "2026-12-29T10:58:01Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z",
+   "queriesAt": "2026-12-30T05:52:51.025Z",
    "indexedAt": "2026-12-29T11:57:45.141Z"
   },
   "https://arab-wrestling.com/shows/wwe-raw-28-12-2026-تعليق-عربي/": {
@@ -15436,26 +15437,28 @@
    "lastmod": "2026-12-30",
    "pinged": "2026-12-30T04:24:10.614Z",
    "directAt": "2026-12-30T04:24:10.614Z",
-   "inspected": "2026-12-30T04:24:10.614Z",
-   "verdict": "NEUTRAL",
-   "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+   "inspected": "2026-12-30T05:52:51.025Z",
+   "verdict": "PASS",
+   "coverage": "تم إرسال الصفحة وتمت فهرستها",
    "googleCanonical": "",
-   "crawledAt": "",
+   "crawledAt": "2026-12-30T04:25:04Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z",
+   "indexedAt": "2026-12-30T05:52:51.025Z"
   },
   "https://arab-wrestling.com/shows/wwe-nxt-29-12-2026/": {
    "firstSeen": "2026-12-30T04:52:49.916Z",
    "lastmod": "2026-12-30",
    "pinged": "2026-12-30T04:52:49.916Z",
    "directAt": "2026-12-30T04:52:49.916Z",
-   "inspected": "2026-12-30T04:52:49.916Z",
-   "verdict": "NEUTRAL",
-   "coverage": "لم يتعرّف محرّك بحث Google على عنوان URL.",
+   "inspected": "2026-12-30T05:52:51.025Z",
+   "verdict": "PASS",
+   "coverage": "تم إرسال الصفحة وتمت فهرستها",
    "googleCanonical": "",
-   "crawledAt": "",
+   "crawledAt": "2026-12-30T04:53:06Z",
    "queries": [],
-   "queriesAt": "2026-12-30T04:53:23.613Z"
+   "queriesAt": "2026-12-30T05:52:51.025Z",
+   "indexedAt": "2026-12-30T05:52:51.025Z"
   }
  },
  "sitemapPinged": "2026-12-30T04:52:49.916Z",
