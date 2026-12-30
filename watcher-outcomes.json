@@ -1,33 +1,38 @@
 {
+ "https://www.fightful.com/wrestling/sendai-girls-pro-wrestling-announces-fundraising-donations-for-yoshihiro-takayama-shinjiro-otani": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T02:28:14.146Z"
+ },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:17:37.426Z"
+  "at": "2026-12-30T02:27:51.560Z"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:17:37.203Z"
+  "at": "2026-12-30T02:27:51.271Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:17:37.071Z"
+  "at": "2026-12-30T02:27:51.098Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:17:36.938Z"
+  "at": "2026-12-30T02:27:50.918Z"
  },
  "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:17:36.445Z"
+  "at": "2026-12-30T02:27:50.280Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T02:17:36.192Z"
+  "at": "2026-12-30T02:27:49.932Z"
  },
  "https://www.wrestlinginc.com/2357053/kevin-nash-wwe-doctor-on-site-diesel": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2401,10 +2406,5 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-12)",
   "retry": false,
   "at": "2026-12-22T15:47:49.753Z"
- },
- "https://www.fightful.com/wrestling/will-ospreay-apologizes-for-missing-wrestle-kingdom-21": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-22T15:46:54.013Z"
  }
 }
