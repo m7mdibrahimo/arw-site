@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/former-wwe-star-gabbi-tuft-brags-about-reaching-top-084-onlyfans-creators-just-9-days": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T21:53:42.424Z"
+ },
+ "https://www.ringsidenews.com/pat-mcafee-wwe-ring-return-betting-odds-revealed": {
+  "reason": "إعلان لموقع مراهنات، مش خبر",
+  "retry": false,
+  "at": "2026-12-30T21:53:24.471Z"
+ },
  "https://www.fightful.com/wrestling/avery-styles-wishes-aj-styles-got-a-retirement-tour": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -2408,18 +2418,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T12:39:30.980Z"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-12-25-taped-on-12-21": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T11:39:32.695Z"
- },
- "https://www.fightful.com/wrestling/wwe-nxt-results-12-22-2026-kendal-grey-vs-thea-hail-grayson-waller-vs-mason-rook-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-23T11:18:47.273Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T02:50:24.072Z",
-  "checks": "a9b5bee4be"
  }
 }
