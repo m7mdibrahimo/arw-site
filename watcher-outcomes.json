@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/paul-heyman-getting-new-wwe-client-becomes-subject-betting-odds": {
+  "reason": "إعلان لموقع مراهنات، مش خبر",
+  "retry": false,
+  "at": "2026-12-30T23:21:03.572Z"
+ },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2398,10 +2403,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T15:24:31.350Z"
- },
- "https://www.ringsidenews.com/laksmy-undergoes-surgery-following-fatal-car-crash-that-killed-aaa-wrestler-centella": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T14:57:14.526Z"
  }
 }
