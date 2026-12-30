@@ -1,4 +1,29 @@
 {
+ "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T11:37:29.631Z"
+ },
+ "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T11:37:29.413Z"
+ },
+ "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T11:37:29.281Z"
+ },
+ "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T11:37:29.148Z"
+ },
+ "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T11:37:28.651Z"
+ },
  "https://www.ringsidenews.com/rybacks-hall-shame-death-remarks-fake-out-retirements-failed-aew-teases-taco-bell-meltdown": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Vince McMahon (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Kevin Owens (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Paul Heyman (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن John Cena (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -6,31 +31,6 @@
   "tries": 12,
   "lastTry": "2026-12-30T11:36:17.344Z",
   "checks": "4d593a25c1"
- },
- "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T11:34:06.607Z"
- },
- "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T11:34:06.279Z"
- },
- "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T11:34:06.083Z"
- },
- "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T11:34:05.883Z"
- },
- "https://www.fightful.com/wrestling/ric-flair-says-he-no-longer-works-for-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T11:34:05.137Z"
  },
  "https://www.fightful.com/wrestling/wwe-smackdown-spoilers-for-1-1-taped-on-12-28": {
   "reason": "مكرر مع خبر نزل قبل كده",
