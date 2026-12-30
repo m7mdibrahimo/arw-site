@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
+  "retry": true,
+  "at": "2026-12-30T13:55:36.671Z",
+  "tries": 2,
+  "lastTry": "2026-12-30T13:55:36.671Z",
+  "checks": "b26ad1e86d"
+ },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -51,14 +59,6 @@
   "at": "2026-12-30T13:40:25.843Z",
   "tries": 1,
   "lastTry": "2026-12-30T13:40:25.843Z",
-  "checks": "b26ad1e86d"
- },
- "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
-  "retry": true,
-  "at": "2026-12-30T13:37:12.484Z",
-  "tries": 1,
-  "lastTry": "2026-12-30T13:37:12.484Z",
   "checks": "b26ad1e86d"
  },
  "https://www.fightful.com/wrestling/nattie-says-she-would-like-jessie-buckley-to-play-her-in-a-movie": {
