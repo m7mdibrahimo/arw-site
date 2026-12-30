@@ -758,6 +758,15 @@ const wordingErrors = (t: string, codes?: string[]) => {
 /** No dual, no broken word…: a phrase the site itself would accept. */
 export const wordingIsClean = (t: string): boolean => !wordingErrors(t).length;
 export interface BrokenPiece { field: "title" | "body"; text: string; problems: string[] }
+/** Every «, » and " of the text has its pair. */
+export const quotesBalanced = (t: string): boolean => {
+  let depth = 0;
+  for (const ch of t) { if (ch === "«") depth++; else if (ch === "»" && --depth < 0) return false; }
+  return depth === 0 && (t.match(/"/g) || []).length % 2 === 0;
+};
+/** Clean as the site asks; a sentence cut out of a longer quote is not blamed for its half of the marks. */
+const cleanBeside = (before: string, after: string): boolean =>
+  !wordingErrors(after).some(i => i.code !== "unbalanced_quotes" || quotesBalanced(before));
 /** The very sentences a blocking check refuses, each with what is wrong with it. */
 export function brokenPieces(article: ArticleDraft, codes: string[]): BrokenPiece[] {
   const out: BrokenPiece[] = [];
@@ -766,7 +775,9 @@ export function brokenPieces(article: ArticleDraft, codes: string[]): BrokenPiec
   const seen = new Set<string>();
   for (const line of article.body.split("\n")) {
     if (!line.trim() || /^(https?:|<|!\[|#)/.test(line.trim()) || !wordingErrors(line, codes).length) continue;
-    const parts = line.split(/(?<=[.؟!])\s+/).filter(p => wordingErrors(p, codes).length);
+    // a quote of several sentences is open in its first and closed in its last: the marks are judged on the whole paragraph only (INCIDENTS #1973)
+    const inSentence = codes.filter(c => c !== "unbalanced_quotes");
+    const parts = quotesBalanced(line) ? line.split(/(?<=[.؟!])\s+/).filter(p => wordingErrors(p, inSentence).length) : [];
     for (const text of parts.length ? parts : [line]) {
       if (seen.has(text)) continue;
       seen.add(text);
@@ -794,8 +805,32 @@ export function dualVerbsToPlural(text: string, women: string[] = womenOnFile())
   if (out === text) return text;
   out = out.replace(/(?<![ء-ي])([وف]?(?:لم|لن|أن)\s+ي[ء-ي]{2,}[^اويى\s])ا(?![ء-ي])/g, "$1وا")
     .replace(/(?<![ء-ي])([وف]?(?:أن|إن|لأن|لكن)?|[وف]?(?:مستوا|بين|من|ل|ب|مع|عن))هما(?![ء-ي])/g, "$1هم");
-  return wordingErrors(out).length ? text : out;
+  return cleanBeside(text, out) ? out : text;
 }
+/**
+ * Four stories of 30 December stayed refused after both rounds, for a wording that needs no model (INCIDENTS #1973): a quote that runs to
+ * the end of its paragraph and was never closed, «الشقيقين» rewritten as «الأخوين», «نحن شخصان قدما», a headline ending on «في عرض GCW».
+ * Each is taken only when the text then passes the checks.
+ */
+export function closeOpenQuote(paragraph: string): string {
+  const m = /^([^"«»]*[:：]\s*)(["«])([^"«»]{15,}?)([.؟!]?)(\s*)$/.exec(paragraph);
+  // the reporter speaking again after the quote: where it ends is not known
+  if (!m || /(?<![ء-ي])[وف]?(?:أضافت?|أوضحت?|قالت?|أكدت?|تابعت?|أشارت?|ذكرت?|اختتمت?|يذكر أن|يستعد|تستعد)(?![ء-ي])/.test(m[3])) return paragraph;
+  const [mark, end] = m[4] === "." ? ["", "."] : [m[4], "."];
+  return `${m[1]}${m[2]}${m[3]}${mark}${m[2] === "«" ? "»" : '"'}${end}${m[5]}`;
+}
+export function dualPeopleToPlural(text: string): string {
+  const out = text
+    .replace(/(?<![ء-ي])([وف]?(?:ال|لل|بال|كال))(?:أخو|شقيق)(?:ين|ان)(?![ء-ي])(\s+)(?:اللذين|اللذان)(?![ء-ي])/g, "$1إخوة$2الذين")
+    .replace(/(?<![ء-ي])([وف]?(?:ال|لل|بال|كال))(?:أخو|شقيق)(?:ين|ان)(?![ء-ي])/g, "$1إخوة")
+    .replace(/(?<![ء-ي])نحن\s+(?:شخصان|مصارعان|نجمان|رجلان)\s+([ء-ي]{2,}[^اويىءئؤ\s])ا(?=\s)/g, "كل منا $1");
+  return out !== text && cleanBeside(text, out) ? out : text;
+}
+export function promotionEventInTitle(title: string): string {
+  return title.trim().replace(/(?<![ء-ي])(في|خلال|ضمن)\s+(?:عرض|عروض)\s+(WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|GCW|MLW)$/, "$1 أحد عروض $2");
+}
+const withoutModel = (p: BrokenPiece): string => p.field === "title" ? promotionEventInTitle(p.text)
+  : dualVerbsToPlural(dualPeopleToPlural(quotesBalanced(p.text) ? p.text : closeOpenQuote(p.text)));
 const womenOnFile = (): string[] => { try { return JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []; } catch { return []; } };
 /** A rewritten sentence is taken only when it says the same: every number, English word and known name still there, nothing new. */
 export function repairIsSafe(before: string, after: string, codes: string[], sourceText: string): boolean {
@@ -806,7 +841,7 @@ export function repairIsSafe(before: string, after: string, codes: string[], sou
   if (![...latinWords(before), ...numbers(before)].every(t => has.has(t))) return false;
   if (!editIsGrounded(`${before} 2`, text, sourceText)) return false; // «نزالين» → «نزالات (2)»
   if (approvedNames().some(n => before.includes(n) && !text.includes(n))) return false;
-  if ((before.match(/[«»]/g) || []).length !== (text.match(/[«»]/g) || []).length) return false;
+  if (quotesBalanced(before) ? (before.match(/[«»]/g) || []).length !== (text.match(/[«»]/g) || []).length : !quotesBalanced(text)) return false;
   return true;
 }
 /** A rewritten list line keeps its «- »: the model sent the sentence back without it and the line fell out of its list (INCIDENTS #1968). */
@@ -830,7 +865,8 @@ export async function repairWording(article: ArticleDraft, codes: string[], sour
 - نفس المعلومات: كل اسم ورقم وتاريخ وكلمة إنجليزية في الجملة يفضلوا زي ما هم، ومن غير أي معلومة جديدة.
 - ممنوع صيغة المثنى نهائيا (اسم أو فعل أو ضمير). شخصان = جمع («أعلن فلان وفلان أنهم سيشاركون») أو كرر الاسم. «نزالين» = «نزالات» أو اذكر النزالات بأسمائها. «عامين» = «سنتي» ممنوعة، اكتب «24 شهرا» أو اذكر السنين.
 - لو الكلام عن مصارعات بس، الجمع بالمؤنث: «شعورهن بأنهن» مش «شعورهم بأنهم».
-- من غير تشكيل، ومن غير شرح، ونفس علامات «» لو موجودة.
+- من غير تشكيل، ومن غير شرح، ونفس علامات «» لو موجودة. لو السبب علامة اقتباس ما اتقفلتش: اقفلها في آخر كلام المتكلم.
+- «الشقيقين» و«الأخوين» الاتنين مثنى: اكتب «هو وشقيقه» أو «الإخوة». و«نحن شخصان قدما» = «كل منا قدم».
 
 ${pieces.map((p, i) => `[${i}] ${p.field === "title" ? "(عنوان الخبر) " : ""}${p.text}\n    سبب الرفض: ${p.problems.join(" / ")}`).join("\n")}
 
@@ -852,10 +888,10 @@ ${sourceText.slice(0, 4000)}
     }
   }
   for (const p of brokenPieces(out, codes)) {
-    const text = p.field === "body" ? dualVerbsToPlural(p.text) : p.text;
+    const text = withoutModel(p);
     if (text === p.text) continue;
-    out.body = out.body.split(p.text).join(text);
-    repaired.push({ field: "body", find: p.text, replace: text, reason: "فعل مثنى فضل مرفوض فاتجمع من غير الموديل" });
+    if (p.field === "title") out.title = text; else out.body = out.body.split(p.text).join(text);
+    repaired.push({ field: p.field, find: p.text, replace: text, reason: "صياغة فضلت مرفوضة فاتصلحت من غير الموديل" });
   }
   return { article: out, repaired };
 }

@@ -224,6 +224,8 @@ export function fixPeopleDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])([وف]?)كانتا\\s+(س?)ت([${AR}]{3,})ان(?![${AR}])`, "g"), "$1كن $2ي$3ن")
     // «حيث شاهدا إيه جيه ستايلز», «حيث أكدا أن»
     .replace(new RegExp(`(?<=(?<![${AR}])(?:حيث|عندما|بعدما)\\s+)(شاهد|${PEOPLE_PAST_DUALS.replace("دخل|", "")})ا(?=\\s)`, "g"), "$1وا")
+    // «لكن كايل فليتشر وMJF فشلا في حساب المسافة», «في عرض AEW Worlds End: فشلا في…» (INCIDENTS #1973); «يعد فشلا في» is the noun and stays
+    .replace(new RegExp(`(?<=:\\s+["«]?|(?<![${AR}])و(?:[A-Z][A-Za-z.]*|ام جيه اف)\\s+)فشلا(?=\\s+في(?![${AR}]))`, "g"), "فشلوا")
     // «رين يوشينوووتومي تشان»: two names glued over the «و» between them (INCIDENTS #1730)
     .replace(new RegExp(`(?<![${AR}])((?!و)[${AR}][${AR}]+و)وو(?=(?!و)[${AR}]{2})`, "g"), "$1 و")
     // «فريق ذا هارديز يتصدران عرض…»: one team, one verb (INCIDENTS #1730)
