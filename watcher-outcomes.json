@@ -1,23 +1,23 @@
 {
- "https://www.ringsidenews.com/aew-world-continental-championship-betting-odds-revealed-end-2027": {
-  "reason": "إعلان لموقع مراهنات، مش خبر",
-  "retry": false,
-  "at": "2026-12-30T23:08:29.259Z"
- },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T23:08:12.817Z"
+  "at": "2026-12-30T23:10:30.049Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T23:08:11.922Z"
+  "at": "2026-12-30T23:10:29.254Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T23:08:11.182Z"
+  "at": "2026-12-30T23:10:28.584Z"
+ },
+ "https://www.ringsidenews.com/aew-world-continental-championship-betting-odds-revealed-end-2027": {
+  "reason": "إعلان لموقع مراهنات، مش خبر",
+  "retry": false,
+  "at": "2026-12-30T23:08:29.259Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
