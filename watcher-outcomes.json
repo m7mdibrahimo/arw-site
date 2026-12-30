@@ -1,31 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T23:03:41.420Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
+  "retry": true,
+  "at": "2026-12-30T23:03:40.401Z",
+  "tries": 13,
+  "lastTry": "2026-12-30T23:03:40.401Z",
+  "checks": "cd4015436d"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T23:01:47.452Z"
+ },
+ "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T23:01:46.407Z"
+ },
  "https://www.ringsidenews.com/wwe-championship-betting-odds-revealed-end-2027": {
   "reason": "إعلان لموقع مراهنات، مش خبر",
   "retry": false,
   "at": "2026-12-30T23:01:30.788Z"
  },
- "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T22:57:19.924Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T22:57:19.231Z"
- },
  "https://www.fightful.com/wrestling/good-brothers-were-not-under-mlw-contracts": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-30T22:48:44.019Z"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: بطولة WWE للفرق، المواجهة السابعة: بطولة الولايات المتحدة — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-30T22:41:15.143Z",
-  "tries": 12,
-  "lastTry": "2026-12-30T22:41:15.143Z",
-  "checks": "cd4015436d"
  },
  "https://www.ringsidenews.com/good-brothers-mlw-departure-tna-wrestling-status-revealed": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2400,14 +2405,6 @@
   "at": "2026-12-23T14:52:31.792Z",
   "tries": 1,
   "lastTry": "2026-12-23T14:52:31.792Z",
-  "checks": "f9d111b873"
- },
- "https://www.ringsidenews.com/mvp-admits-he-no-respect-tony-atlas-bitter-las-vegas-encounter": {
-  "reason": "المراجعة رفضته: جزء إنجليزي صغير الحروف وسط اسم عربي («كايل ayla Kassidy»، «أناركي in the Arena») — الاسم اتكسر: اكتبه كله بالعربي أو كله بالإنجليزي (INCIDENTS #819، #1265)",
-  "retry": false,
-  "at": "2026-12-23T14:44:43.906Z",
-  "tries": 3,
-  "lastTry": "2026-12-23T14:44:43.906Z",
   "checks": "f9d111b873"
  }
 }
