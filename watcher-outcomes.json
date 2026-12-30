@@ -1,46 +1,46 @@
 {
- "https://www.ringsidenews.com/kayla-braxton-frustrated-raya-matches-who-dont-respond-only-want-friends": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-30T18:40:12.499Z"
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
+  "retry": true,
+  "at": "2026-12-30T18:44:38.325Z",
+  "tries": 2,
+  "lastTry": "2026-12-30T18:44:38.325Z",
+  "checks": "2d0cf29661"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T18:38:10.416Z"
+  "at": "2026-12-30T18:42:03.177Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T18:38:09.402Z"
+  "at": "2026-12-30T18:42:02.163Z"
  },
  "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T18:38:08.164Z"
+  "at": "2026-12-30T18:42:00.937Z"
  },
  "https://www.fightful.com/wrestling/willie-mack-says-hes-still-on-a-per-appearance-deal-with-aew-roh": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T18:38:07.824Z"
+  "at": "2026-12-30T18:42:00.606Z"
  },
  "https://www.fightful.com/wrestling/more-details-on-the-future-of-bayley": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T18:38:07.624Z"
+  "at": "2026-12-30T18:42:00.406Z"
  },
  "https://www.fightful.com/wrestling/ryback-explains-why-he-isnt-wrestling-what-it-would-take-for-him-to-return": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T18:38:07.420Z"
+  "at": "2026-12-30T18:42:00.203Z"
  },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
-  "retry": true,
-  "at": "2026-12-30T18:30:25.788Z",
-  "tries": 1,
-  "lastTry": "2026-12-30T18:30:25.788Z",
-  "checks": "b1cba993f3"
+ "https://www.ringsidenews.com/kayla-braxton-frustrated-raya-matches-who-dont-respond-only-want-friends": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T18:40:12.499Z"
  },
  "https://www.fightful.com/wrestling/the-godfather-undergoing-knee-replacement-surgery": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
