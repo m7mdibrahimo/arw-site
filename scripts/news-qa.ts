@@ -171,6 +171,12 @@ export function fixSubjunctiveDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])(ل|ف|و|ول|ك|لكي|كي)?ي(${WEAK_SUBJ_DUAL_VERBS})يا(?![${AR}])`, "g"), (_m, pre = "", stem: string) => `${pre}ي${stem}وا`);
 }
 
+/** «لا يرى أن اتحاد TNA قادرا على الفوز» → «قادر»: what is said about the noun after «أن/إن» has no «ا». Only right after a pronoun or a
+ *  company name, so «أن يكون قادرا» and «أنه لم يكن مستعدا» stay (INCIDENTS #1982). Idempotent. */
+export function predicateOfAnna(text: string): string {
+  return String(text || "").replace(new RegExp(`(?<![${AR}])([وف]?[لبك]?[أإ]ن(?:(?:ه|ها|هم|ني|نا)|\\s+(?:(?:اتحاد|شركة|فريق|عرض)\\s+)?[A-Z][A-Za-z]+(?:\\s+[A-Z][A-Za-z]+)?)\\s+(?:غير\\s+)?)(قادر|مستعد|جاهز|واثق|سعيد|مهتم|متحمس|ملتزم)ا(?![${AR}])`, "g"), "$1$2");
+}
+
 /** Any other verb after its particle: «لم ينسجما»، «ليهاجما زيلا فاتو»، «ليقدما أداء» — seven stories in a month had one the lists did
  *  not know (INCIDENTS #1980). Run after corrections.json, whose own rules go first. Names («أن يوشيدا»، «كي تاكيشيتا») start يو/يا or are
  *  in the glossary; «ليغريكا» ends in «ك». Women's sentences are womenSubjunctiveDuals' work, just before it. Idempotent. */
@@ -2088,7 +2094,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
   // the doubled letter after corrections.json: «سسترز أوف سين» has its own rule there (INCIDENTS #1932)
-  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(out))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(predicateOfAnna(out)))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
