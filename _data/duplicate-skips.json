@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/house-of-glory-confirms-tommaso-ciampa-will-miss-12-11-event-due-to-injury-note-he-will-feature-at-a-later-date/": {
-    "matchedFile": "20261207160720-توماسو-تشامبا-يغيب-عن-عرض-مستقل-قادم-بسبب-كسر-في-أنفه.md",
-    "reason": "الخبر الجديد يغطي نفس إعلان غياب توماسو تشامبا عن عرض اتحاد House of Glory يوم 11 ديسمبر بسبب الإصابة، وهو مطابق تماماً لما تم نشره في الخبر رقم [0].",
-    "at": "2026-12-07T19:00:25.242Z"
-  },
   "https://www.fightful.com/wrestling/report-mark-shapiro-sent-email-to-tko-staff-praising-efforts-in-saudi-arabia-no-mention-jermaine-haley/": {
     "matchedFile": "20261207175716-مارك-شابيرو-يتجاهل-ذكر-برونسون-ريد-في-رسالة-داخلية-حول-فعاليات-السعودية.md",
     "reason": "الخبر الجديد يتناول نفس رسالة مارك شابيرو وتجاهله لذكر برونسون ريد والتي تم نشرها بالفعل في الخبر رقم [0].",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261230083233-كيني-أوميغا-تخيلوا-لو-أقيم-عرض-يجمع-بين-aew-وwwe-لا-أمانع-الخسارة-أبدا.md",
     "reason": "الخبر الجديد مأخوذ من نفس اللقاء (Wrestling Observer Radio) ويتحدث عن نفس الحدث (Wrestle Kingdom 21) وتصريحات كيني أوميغا حول تصدر عرض طوكيو دوم، وقد تم تغطية جوانب أخرى من نفس المقابلة في الخبر المنشور رقم 0.",
     "at": "2026-12-30T14:02:11.724Z"
+  },
+  "https://www.wrestlinginc.com/2359758/wwe-hofer-kevin-nash-aew-star-f-mark-worlds-end-bump/": {
+    "matchedFile": "20261228174845-كيفن-ناش-يصف-ام-جيه-اف-بالساذج-بسبب-حركة-خطيرة-في-عرض-aew-worlds-end.md",
+    "reason": "الخبر الجديد يعيد سرد نفس تصريحات كيفن ناش من بودكاست Kliq This حول انتقاده لحركة ام جيه اف في عرض Worlds End، وهو نفس الحدث والمضمون الموجود في الخبر رقم 0 من نفس المصدر تقريباً.",
+    "at": "2026-12-30T14:34:42.863Z"
   }
 }
