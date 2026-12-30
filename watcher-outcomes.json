@@ -1,4 +1,12 @@
 {
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
+  "retry": true,
+  "at": "2026-12-30T20:47:10.840Z",
+  "tries": 7,
+  "lastTry": "2026-12-30T20:47:10.840Z",
+  "checks": "4b99dd9a33"
+ },
  "https://www.ringsidenews.com/tom-brady-punching-logan-paul-becomes-subject-wwe-betting-odds": {
   "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
   "retry": false,
@@ -6,6 +14,21 @@
   "tries": 1,
   "lastTry": "2026-12-30T20:46:05.423Z",
   "checks": "4b99dd9a33"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T20:45:45.536Z"
+ },
+ "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T20:45:44.534Z"
+ },
+ "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-30T20:45:43.317Z"
  },
  "https://www.fightful.com/wrestling/heather-reckless-excited-to-be-singles-talent-after-splitting-from-elegance-brand-in-tna": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -20,21 +43,6 @@
   "lastTry": "2026-12-30T20:41:01.993Z",
   "checks": "4b99dd9a33"
  },
- "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T20:34:00.914Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T20:33:59.921Z"
- },
- "https://www.fightful.com/mma/dana-white-says-the-plan-is-for-ufc-to-simulcast-on-tnt-or-tbs-in-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-30T20:33:58.702Z"
- },
  "https://www.ringsidenews.com/charlotte-flairs-love-life-becomes-subject-betting-odds": {
   "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
   "retry": false,
@@ -42,14 +50,6 @@
   "tries": 1,
   "lastTry": "2026-12-30T20:33:46.130Z",
   "checks": "4b99dd9a33"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
-  "retry": true,
-  "at": "2026-12-30T20:17:57.535Z",
-  "tries": 6,
-  "lastTry": "2026-12-30T20:17:57.535Z",
-  "checks": "670226b090"
  },
  "https://www.ringsidenews.com/brock-lesnar-wwe-comeback-betting-odds-revealed-following-retirement": {
   "reason": "المراجعة رفضته: خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر",
