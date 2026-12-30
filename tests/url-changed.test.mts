@@ -29,3 +29,12 @@ test("the sitemap and dateModified use url_changed when it is later than the dat
   assert.match(fs.readFileSync("_includes/post-layout.njk", "utf8"), /"dateModified": \{\{ pd\.modified/);
   assert.match(fs.readFileSync("content/shows/20260927052200-gcw-rock-bottom-2026.md", "utf8"), /^url_changed: 2026-11-09/m);
 });
+
+// INCIDENTS #1985: a headline fix pinned the file name (with its 14-digit stamp) as the address, but a story's address never has the
+// stamp, so the page moved. Two November stories were moved the same way; their old addresses redirect, so they stay.
+test("a story's pinned address never carries the file's time stamp", () => {
+  const settled = ["20261121002537-", "20261121203137-"];
+  const moved = fs.readdirSync("content/news").filter((f) => f.endsWith(".md") && !settled.some((s) => f.startsWith(s))
+    && /^permalink: *"?\/news\/\d{14}-/m.test(fs.readFileSync(`content/news/${f}`, "utf8")));
+  assert.deepEqual(moved, []);
+});
