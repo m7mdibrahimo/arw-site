@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/dominik-mysterio-shaving-his-mullet-mustache-becomes-subject-wwe-betting-odds": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T21:18:34.853Z"
+ },
  "https://www.fightful.com/wrestling/avery-styles-says-he-wouldve-set-up-chairs-if-asked-none-of-it-was-true": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2428,10 +2433,5 @@
   "tries": 7,
   "lastTry": "2026-12-23T02:31:12.022Z",
   "checks": "a9b5bee4be"
- },
- "https://www.ringsidenews.com/undertaker-reacts-aaa-wrestler-centellas-death-following-tragic-car-accident": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T02:36:38.625Z"
  }
 }
