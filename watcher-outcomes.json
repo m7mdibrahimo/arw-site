@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Will Ospreay (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-30T14:56:23.865Z",
+  "tries": 3,
+  "lastTry": "2026-12-30T14:56:23.865Z",
+  "checks": "97101e2b06"
+ },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -49,14 +57,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-30T14:39:10.919Z"
- },
- "https://www.wrestlinginc.com/2358547/wrestling-inc-best-2026-awards": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Maya World (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-30T14:27:28.229Z",
-  "tries": 2,
-  "lastTry": "2026-12-30T14:27:28.229Z",
-  "checks": "b26ad1e86d"
  },
  "https://www.wrestlinginc.com/2357020/wwe-stephanie-mcmahon-andre-giant-childhood-memory-meeting": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: The Undertaker",
