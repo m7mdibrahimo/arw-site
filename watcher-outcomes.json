@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jelly-roll-wwe-premium-live-event-return-betting-odds-revealed": {
+  "reason": "إعلان لموقع مراهنات، مش خبر",
+  "retry": false,
+  "at": "2026-12-30T22:04:57.657Z"
+ },
  "https://www.fightful.com/wrestling/dean-malenko-says-orange-cassidy-grew-on-him-after-he-was-initially-a-little-embarrassed-about-being-in-the-business": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2413,10 +2418,5 @@
   "tries": 3,
   "lastTry": "2026-12-23T13:53:31.735Z",
   "checks": "e865414356"
- },
- "https://www.ringsidenews.com/aj-styles-explains-why-he-no-sympathy-son-avery-during-his-injury": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T13:14:15.053Z"
  }
 }
