@@ -171,6 +171,15 @@ export function fixSubjunctiveDuals(text: string): string {
     .replace(new RegExp(`(?<![${AR}])(ل|ف|و|ول|ك|لكي|كي)?ي(${WEAK_SUBJ_DUAL_VERBS})يا(?![${AR}])`, "g"), (_m, pre = "", stem: string) => `${pre}ي${stem}وا`);
 }
 
+/** Any other verb after its particle: «لم ينسجما»، «ليهاجما زيلا فاتو»، «ليقدما أداء» — seven stories in a month had one the lists did
+ *  not know (INCIDENTS #1980). Run after corrections.json, whose own rules go first. Names («أن يوشيدا»، «كي تاكيشيتا») start يو/يا or are
+ *  in the glossary; «ليغريكا» ends in «ك». Women's sentences are womenSubjunctiveDuals' work, just before it. Idempotent. */
+export function anySubjunctiveDual(text: string): string {
+  return String(text || "")
+    .replace(new RegExp(`(?<![${AR}])((?:[وف]?(?:لم|لن|أن|كي|لكي)\\s+|[وف]?ل))(ي(?:واصل|وافق|(?![وايء])[${AR}]{2,}[بثجحخدذرزسشصضطظعغفقلم]))ا(?![${AR}])`, "g"), (m, pre: string, verb: string) =>
+      dualSkip().has(`${verb}ا`) || dualSkip().has(`ل${verb}ا`) ? m : `${pre}${verb}وا`);
+}
+
 /**
  * Duals about people with one plain plural: «زيلا فاتو وكيلاني جوردان يفوزان» → «يفوزون», «رفع سينا يديهما» → «أيديهم»,
  * «بطلا العالم للفرق» → «أبطال العالم للفرق». They refused the John Cena Classic results in every rewrite (INCIDENTS #1671).
@@ -2079,7 +2088,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
   // the doubled letter after corrections.json: «سسترز أوف سين» has its own rule there (INCIDENTS #1932)
-  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(womenSubjunctiveDuals(out)))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(out))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
