@@ -63,6 +63,39 @@ export function editorialGuideForPrompt(sourceText = ""): string {
 export interface ArticleDraft { title: string; body: string; tags: string[] }
 export interface ProofEdit { field: "title" | "body" | "tags"; find: string; replace: string; reason?: string; confirmed?: "spelling"; en?: string }
 
+// ── Words no other story ever used (INCIDENTS #1963) ──
+// «تمكن من الإهاز على سموكس» (for «الإجهاز») went live: not a word, and no list of known mistakes had it. A word that is in none of
+// the site's other stories is rare (a handful per story) and is where such slips are, so the readers are told to look at each one.
+// Never a block and never an automatic change: most of them are sound words used for the first time.
+let wordsOnSite: { count: Map<string, number>; bodies: Set<string>; glossary: Set<string> } | null = null;
+const arabicWords = (t: string) => [...new Set(t.replace(/[\u064B-\u0652\u0670]/g, "").match(/[\u0621-\u064A]{4,}/g) || [])];
+const wordStem = (w: string) => w.replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة$/, "ه").replace(/^[وف](?=.{4})/, "").replace(/^(?:بال|كال|لل|ال)(?=.{3})/, "");
+const stemsOf = (t: string) => new Set(arabicWords(t).map(wordStem));
+export function strangeWords(title: string, body: string, max = 25): string[] {
+  if (!wordsOnSite) {
+    const dir = path.join(process.cwd(), "content", "news"), count = new Map<string, number>(), bodies = new Set<string>();
+    for (const f of fs.existsSync(dir) ? fs.readdirSync(dir) : []) {
+      if (!f.endsWith(".md")) continue;
+      const m = fs.readFileSync(path.join(dir, f), "utf-8").match(/^---\n([\s\S]*?)\n---\n?([\s\S]*)$/);
+      if (!m) continue;
+      const t = (m[1].match(/^title:.*$/m) || [""])[0];
+      bodies.add(m[2].trim());
+      for (const s of stemsOf(`${t}\n${m[2]}`)) count.set(s, (count.get(s) || 0) + 1);
+    }
+    let names: string[] = [];
+    try { names = Object.values(JSON.parse(fs.readFileSync(path.join(process.cwd(), "scripts", "wrestler-names.json"), "utf-8"))) as string[]; } catch {}
+    wordsOnSite = { count, bodies, glossary: stemsOf(names.join(" ")) };
+  }
+  const { count, bodies, glossary } = wordsOnSite;
+  if (count.size < 5000) return []; // too few stories to say a word is unusual
+  const own = bodies.has(body.trim()) ? 1 : 0; // a published story read again counts itself
+  return arabicWords(`${title}\n${body}`).filter(w => { const s = wordStem(w); return !glossary.has(s) && (count.get(s) || 0) <= own; }).slice(0, max);
+}
+export function strangeWordsHint(title: string, body: string): string {
+  const list = strangeWords(title, body);
+  return list.length ? `\nكلمات في الخبر لم تظهر في أي خبر آخر على الموقع. اقرأ كل واحدة وحدها في جملتها: لو ناقصها حرف أو فيها حرف زائد أو ليست كلمة عربية فصحّحها («الإهاز على خصمه» ← «الإجهاز على خصمه»)، ولو سليمة اتركها كما هي:\n${list.join("، ")}\n` : "";
+}
+
 export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sourceText: string, namesHint: string, issues: QaIssue[]): string {
   const issueLines = issues.map(i => `- [${i.field}] ${i.message}: «${i.excerpt}»`).join("\n");
   return `أنت المدقق اللغوي ورئيس التحرير النهائي لموقع "عرب راسلنج". أمامك خبر مكتوب بالعربية مأخوذ عن مصدر إنجليزي. مهمتك إيجاد كل خطأ فيه وإصلاحه بأقل تعديل ممكن قبل النشر.
@@ -99,7 +132,7 @@ export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sour
 
 ${editorialGuideForPrompt(`${sourceTitle}\n${sourceText}`)}
 ${namesHint ? `\n${namesHint}\n` : ""}
-${issueLines ? `\nمشاكل رصدها الفحص الآلي ويجب إصلاحها:\n${issueLines}\n` : ""}
+${issueLines ? `\nمشاكل رصدها الفحص الآلي ويجب إصلاحها:\n${issueLines}\n` : ""}${strangeWordsHint(article.title, article.body)}
 === المصدر الإنجليزي ===
 ${sourceTitle}
 ${sourceText.slice(0, 7000)}

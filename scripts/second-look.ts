@@ -11,7 +11,7 @@
 import fs from "fs";
 import path from "path";
 import { parse, render, deterministic } from "./fix-articles";
-import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
+import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWordsHint, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
 import { checkArticle } from "./news-qa";
 import { learnCorrections } from "./learn-corrections";
 
@@ -64,7 +64,7 @@ export function reviewPrompt(title: string, body: string, src: { title: string; 
 - لأخطاء meaning بس: "en" = الجملة أو التعبير الإنجليزي من المصدر بالحرف (من كلمتين لـ8 كلمات، من غير أسماء أشخاص)، و"wrong" = ترجمته الغلط في الخبر، و"right" = ترجمته الصح. لو الغلطة مالهاش تعبير إنجليزي محدد سيب التلاتة فاضيين.
 
 ${editorialGuideForPrompt(`${src.title}\n${src.text}`)}
-${names}
+${names}${strangeWordsHint(title, body)}
 === المصدر الإنجليزي ===
 ${src.title}
 ${src.text.slice(0, 9000)}
