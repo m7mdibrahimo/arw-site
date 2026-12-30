@@ -24,3 +24,10 @@ test("a long awards page gives the writer every winner first (#1981)", async () 
   assert.doesNotMatch(line, /Recommended/);
   assert.equal(awardWinners("<h2>Match of the Year: A vs. B</h2><p>An ordinary story.</p>"), "");
 });
+
+test("the writer is told to give each award to its own winner (#1983)", async () => {
+  const { awardWinners, awardsRule } = await import("../scripts/fightful-watcher.ts");
+  const line = awardWinners("<h2>Finisher of the Year: Pac's Black Arrow (tie)</h2><h2>Finisher of the Year: Bronson Reed's Tsunami (tie)</h2><h2>Wrestler of the Year: Will Ospreay</h2>");
+  assert.match(awardsRule(line + "December is drawing to a close"), /كل جائزة/);
+  assert.equal(awardsRule("An ordinary story."), "");
+});

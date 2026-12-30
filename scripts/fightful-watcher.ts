@@ -3789,6 +3789,11 @@ export function awardWinners(html: string): string {
   return own.length >= 3 ? `All the winners: ${own.join("; ")}.\n` : "";
 }
 
+/** Prompt rule for that page: Pac's Black Arrow was written as Will Ospreay's award, and «Wrestler of the Year» was left out (INCIDENTS #1983). */
+export function awardsRule(plainText: string): string {
+  return /^All the winners: /.test(plainText) ? `   - **مقال جوائز سنوية**: أول سطر في المصدر (All the winners) فيه كل الجوائز وأصحابها. اذكر كل جائزة فيه مع صاحبها كما هو مكتوب بالضبط، وابدأ بـ«مصارع العام» و«نزال العام». ممنوع نسب جائزة لشخص غير المكتوب أمامها، و(tie) تعني تعادل اسمين في نفس الجائزة وليس أنهم فريق. الطول المسموح هنا حتى 250 كلمة بدلا من الحد المعتاد.\n` : "";
+}
+
 /**
  * The published report, handed to Gemini when a live results report is updated. Without it the update was written from
  * scratch, came out shorter than the published one and was refused — Dynamite Holiday Bash stayed without its last two
@@ -3998,7 +4003,7 @@ ${timing.isTonight || (timing.isPreview && !timing.isFuture) ? `     - 🚨 **ت
      - **«considered for a visit» / «under consideration» = «كانت زيارته قيد الدراسة»**، ممنوع الترجمة الحرفية «كان تحت الدراسة».
      - **كل اتحاد في العنوان ليه جملة في المتن**: لو المصدر قائمة مقسمة على اتحادات (قائمة إصابات، عقود، أبطال) والعنوان ذكر «WWE وAEW وTNA وNJPW»، اكتب لكل اتحاد منهم جملة واحدة على الأقل باسمه («وفي NJPW، يغيب توموهيرو إيشي…»)؛ ولو مش هتغطي اتحاد شيله من العنوان والمقدمة (حصل فعليا: خبر الإصابات ذكر NJPW في العنوان ومفيش ولا اسم منه في الخبر، INCIDENTS #1514). و«tag team» قبل اسمين = «الثنائي» (مش «ثنائي الفرق»).
      - **الاتحاد مش بطولة**: ممنوع «NJPW بطولة» أو «AEW بطولة» — الاتحاد شركة والبطولة حاجة تانية. جملة المصدر «NJPW is an easy in for them» بتتكتب «الوصول إلى NJPW سهل عليهم» مش «NJPW بطولة سهلة» (حصل فعليا: خبر كالوم نيومان، جولة المراقبة 2026-10-28).
-${isListOrReviewArticle(originalTitle) ? `   - **مقال قائمة/تقييم (List / Review)**: عنوان المصدر يعد القارئ بعدد من النقاط (مثل "3 Things We Hated & 3 We Loved" أو "5 Takeaways")، لذلك يجب أن يغطي المتن **كل نقطة منها بالترتيب** حتى لا يَعِد العنوان بما لا يقدمه الخبر:
+${awardsRule(plainText)}${isListOrReviewArticle(originalTitle) ? `   - **مقال قائمة/تقييم (List / Review)**: عنوان المصدر يعد القارئ بعدد من النقاط (مثل "3 Things We Hated & 3 We Loved" أو "5 Takeaways")، لذلك يجب أن يغطي المتن **كل نقطة منها بالترتيب** حتى لا يَعِد العنوان بما لا يقدمه الخبر:
      - فقرة افتتاحية قصيرة (سطرين) تذكر الحدث.
      - ثم عنوان فرعي بخط عريض لكل قسم (مثل **ما أعجبنا** و**ما لم يعجبنا**)، وتحته كل نقطة في سطر مستقل يبدأ بـ "- " مع جملة أو جملتين تشرح النقطة كما وردت في المصدر بالضبط.
      - الطول المسموح حتى 400 كلمة؛ لا تحذف أي نقطة ولا تضف نقاطاً غير موجودة، ولا تقسم نقطة واحدة إلى نقطتين.${reviewHeadings(plainText).length ? `\n     - بدايات نقاط المصدر بالترتيب (كل واحدة = نقطة واحدة في المتن، لا أكثر ولا أقل):\n${reviewHeadings(plainText).map((h, i) => `       ${i + 1}. ${h}`).join("\n")}` : ""}` : `   - **قاعدة الإيجاز المشوق (Punchy & Concise)**: الزائر يمل بسرعة من النصوص الطويلة؛ اجعل الخبر مختصراً ومكثفاً في **فقرتين إلى 3 فقرات قصيرة فقط** (ما بين 120 إلى 180 كلمة):
