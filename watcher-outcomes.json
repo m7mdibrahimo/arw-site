@@ -17,6 +17,14 @@
   "retry": false,
   "at": "2026-12-30T21:29:12.539Z"
  },
+ "https://www.ringsidenews.com/d-von-dudley-reveals-why-he-turned-down-aew-despite-talks-tony-khan": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Hulk Hogan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2026-12-30T21:27:25.344Z",
+  "tries": 2,
+  "lastTry": "2026-12-30T21:27:25.344Z",
+  "checks": "5b4ffbf31b"
+ },
  "https://www.wrestlinginc.com/2360452/wwe-ricky-morton-health-update-home-hospital": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -56,14 +64,6 @@
   "at": "2026-12-30T21:09:19.886Z",
   "tries": 8,
   "lastTry": "2026-12-30T21:09:19.886Z",
-  "checks": "5b4ffbf31b"
- },
- "https://www.ringsidenews.com/d-von-dudley-reveals-why-he-turned-down-aew-despite-talks-tony-khan": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Hulk Hogan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-30T21:07:02.215Z",
-  "tries": 1,
-  "lastTry": "2026-12-30T21:07:02.215Z",
   "checks": "5b4ffbf31b"
  },
  "https://www.ringsidenews.com/2027-wwe-hall-fame-headliner-betting-odds-revealed": {
