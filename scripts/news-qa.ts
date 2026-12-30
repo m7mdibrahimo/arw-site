@@ -5868,8 +5868,10 @@ export function mainWrestlerMissing(story: string, source: string, glossary: Rec
     if (!new RegExp(`\\b${en}\\b`).test(src)) continue;
     if (finishes !== null && !new RegExp(`\\b${en}\\b`).test(finishes)) continue;
     if (headings?.length && !headings.some(h => new RegExp(`\\b${parts[1]}\\b`).test(h))) continue;
-    // «Usman Nurmagomedov» four times does not make «Umar Nurmagomedov» the subject: other first names don't count.
-    const count = (src.match(new RegExp(`\\b${parts[1]}\\b`, "g")) || []).length
+    // «World Champion», «World Tag Team Champion» are not Maya World: a surname that is also a title word counts only as the full
+    // name (the «Best of 2026» awards were refused six times for a runner-up named twice, INCIDENTS #1981).
+    const count = parts[1] === "World" ? (src.match(new RegExp(`\\b${en}\\b`, "g")) || []).length
+      : (src.match(new RegExp(`\\b${parts[1]}\\b`, "g")) || []).length
       - (src.match(new RegExp(`\\b(?!${parts[0]}\\b)[A-Z][a-z]+ ${parts[1]}\\b`, "g")) || []).length
       - (src.match(new RegExp(`(?<!${parts[0]} )\\b${parts[1]} (?:League|Block|Brand)\\b`, "g")) || []).length; // «Blue League» is not Skye Blue
     if (count < 4) continue;

@@ -3780,6 +3780,16 @@ export function itemHeadings(html: string, plainText: string): string[] {
 }
 
 /**
+ * «Match of the Year: …» headings of a year-end awards page, as one line put before its text. The page is 36,000 letters and
+ * the writer sees the first 8,000, so «Wrestler of the Year» and most of the winners never reached it (INCIDENTS #1981).
+ */
+export function awardWinners(html: string): string {
+  const own = [...String(html || "").matchAll(/<h([2-4])\b[^>]*>([\s\S]*?)<\/h\1>/gi)]
+    .map(m => htmlToPlainText(m[2]).trim()).filter(h => /^[A-Z][^:]{2,40} of the Year:\s+\S/.test(h) && h.length < 140);
+  return own.length >= 3 ? `All the winners: ${own.join("; ")}.\n` : "";
+}
+
+/**
  * The published report, handed to Gemini when a live results report is updated. Without it the update was written from
  * scratch, came out shorter than the published one and was refused — Dynamite Holiday Bash stayed without its last two
  * matches (INCIDENTS #1845).
@@ -5153,7 +5163,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
 
   // Clean plain text for AI
-  let plainText = htmlToPlainText(contentHtml);
+  let plainText = awardWinners(contentHtml) + htmlToPlainText(contentHtml);
   if (isShowResultsArticle(rawTitle, plainText)) {
     const finished = dropUnfinishedLastMatch(plainText, post.modified_gmt);
     if (finished.length < plainText.length) {
