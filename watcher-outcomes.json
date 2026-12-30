@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/good-brothers-were-not-under-mlw-contracts": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T22:48:44.019Z"
+ },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T22:45:06.554Z"
+  "at": "2026-12-30T22:48:17.025Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-30T22:45:05.588Z"
+  "at": "2026-12-30T22:48:16.151Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: بطولة WWE للفرق، المواجهة السابعة: بطولة الولايات المتحدة — اكتب الفائز زي المصدر وبالماضي",
@@ -2404,13 +2409,5 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-14)",
   "retry": false,
   "at": "2026-12-23T14:36:16.750Z"
- },
- "https://www.ringsidenews.com/sombra-del-dragons-death-not-linked-fatal-car-crash-that-killed-aaa-wrestler-centella": {
-  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم، صيغة مثنى (هذان/هذين/إنهما/لأنهما/الرجلان) ممنوعة — قول «هؤلاء/إنهم/لأنهم» أو كرر الاسمين",
-  "retry": true,
-  "at": "2026-12-23T14:27:29.933Z",
-  "tries": 3,
-  "lastTry": "2026-12-23T14:27:29.933Z",
-  "checks": "f9d111b873"
  }
 }
