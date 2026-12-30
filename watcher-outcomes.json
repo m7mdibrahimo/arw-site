@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2360452/wwe-ricky-morton-health-update-home-hospital": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-30T21:26:14.284Z"
+ },
  "https://www.fightful.com/wrestling/avery-styles-wishes-aj-styles-got-a-retirement-tour": {
   "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
   "retry": true,
@@ -2425,10 +2430,5 @@
   "tries": 1,
   "lastTry": "2026-12-23T04:46:03.668Z",
   "checks": "8abb564f74"
- },
- "https://www.ringsidenews.com/paul-walter-hauser-reacts-clint-eastwoods-death-stories-richard-jewell": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T03:49:27.521Z"
  }
 }
