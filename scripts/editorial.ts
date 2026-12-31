@@ -258,6 +258,19 @@ export function editStaysClose(find: string, replace: string): boolean {
   return levenshtein(a, b) <= Math.max(2, Math.ceil(Math.max(a.length, b.length) * 0.34));
 }
 
+/**
+ * The maintenance run has no source, and it «corrected» a fact from the model's memory: «أسس فريق ذا كولينغ» → «انضم إلى فريق ذا كولينغ»
+ * (the source: "He notably started The Culling"), and added «(الأربعاء)» after a date (INCIDENTS #1990). Without the source no edit may
+ * change a fact: not one that says so in its reason, not founding ↔ joining, not a weekday the text didn't have.
+ */
+export function editFromMemory(find: string, replace: string, reason = ""): boolean {
+  if (/معلومة|معلومات|حقيقة|حقائق|تاريخيا|في الواقع|الأسبوعي|لم يؤسس|ليس مؤسس/.test(reason)) return true;
+  const has = (re: RegExp, t: string) => re.test(t);
+  const founded = /(?<![ء-ي])[وف]?(?:أسست?|يؤسس|تؤسس|تأسيس|مؤسسة?)(?![ء-ي])/, joined = /(?<![ء-ي])[وف]?(?:انضمت?|ينضم|تنضم|انضمام)(?:ه|ها|هم)?(?![ء-ي])/;
+  if ((has(founded, find) && !has(founded, replace) && has(joined, replace)) || (has(joined, find) && !has(joined, replace) && has(founded, replace))) return true;
+  return (replace.match(/(?<![ء-ي])(?:الأحد|الاثنين|الإثنين|الثلاثاء|الأربعاء|الخميس|الجمعة|السبت)(?![ء-ي])/g) || []).some(d => !find.replace(/إ/g, "ا").includes(d.replace(/إ/g, "ا")));
+}
+
 /** A one/two-word edit must be a spelling fix, not a different word. Seen live:
  *  «مسترجعا» → «متذمرا» (recalling → complaining), «كودي رودز» → «بينتا»,
  *  «إجماع الحكام» → «الإجماع». Expanding a name («كوفي» → «كوفي كينغستون») and
@@ -513,6 +526,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if (editRenamesInitials(find, replace, sourceText)) continue;
     if (editInventsMedics(find, replace, sourceText)) continue;
     if (!sourceText && !editStaysClose(find, replace)) continue;
+    if (!sourceText && editFromMemory(find, replace, e.reason)) continue;
     if (!sourceText && editBorrowsAName(find, replace, `${article.title}\n${article.body}`)) continue;
     // The owner's rule: Paige is «بايج» and Saraya is «سارايا», each exactly as the source says.
     if ((/بايج/.test(find) && !/بايج/.test(replace) && /سارايا/.test(replace)) || (/سارايا/.test(find) && !/سارايا/.test(replace) && /بايج/.test(replace))) continue;

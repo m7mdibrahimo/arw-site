@@ -23,12 +23,12 @@ test("companies keep the block", () => {
 
 test("a special the source dates itself is not an invented day", () => {
   const now = new Date("2026-12-28T00:00:00Z");
-  const wrong = showOnWrongWeekday("وعادت بايج إلى عرض WWE NXT يوم 4 نوفمبر 2026 لتواجه كيلاني جوردان.", undefined, now);
+  const wrong = showOnWrongWeekday("وعادت بايج إلى عرض WWE NXT يوم 11 نوفمبر 2026 لتواجه كيلاني جوردان.", undefined, now);
   assert.ok(wrong);
-  assert.ok(sourceDatesShow(wrong!, "Paige returned to NXT on November 4, 2026, to challenge Kelani Jordan."));
-  assert.ok(!sourceDatesShow(wrong!, "Paige returned to NXT on November 3, 2026."));
-  assert.ok(!sourceDatesShow(wrong!, "Paige returned to NXT. She spoke on November 4, 2026."));
-  assert.ok(!sourceDatesShow(wrong!, "Paige returned to NXT on November 4, 2025."));
+  assert.ok(sourceDatesShow(wrong!, "Paige returned to NXT on November 11, 2026, to challenge Kelani Jordan."));
+  assert.ok(!sourceDatesShow(wrong!, "Paige returned to NXT on November 10, 2026."));
+  assert.ok(!sourceDatesShow(wrong!, "Paige returned to NXT. She spoke on November 11, 2026."));
+  assert.ok(!sourceDatesShow(wrong!, "Paige returned to NXT on November 11, 2025."));
 });
 
 test("the headline gives the advice itself", () => {

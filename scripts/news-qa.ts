@@ -177,6 +177,29 @@ export function predicateOfAnna(text: string): string {
   return String(text || "").replace(new RegExp(`(?<![${AR}])([وف]?[لبك]?[أإ]ن(?:(?:ه|ها|هم|ني|نا)|\\s+(?:(?:اتحاد|شركة|فريق|عرض)\\s+)?[A-Z][A-Za-z]+(?:\\s+[A-Z][A-Za-z]+)?)\\s+(?:غير\\s+)?)(قادر|مستعد|جاهز|واثق|سعيد|مهتم|متحمس|ملتزم)ا(?![${AR}])`, "g"), "$1$2");
 }
 
+/** «لم تكن WWE وWCW يتنافسن على جماهير المصارعة»: a women's (or men's) plural about two companies → «لم تكن WWE تتنافس مع WCW على…»
+ *  (INCIDENTS #1990). Only when the companies themselves are the subject: «نجوم WWE وAEW يتنافسون» stays. Idempotent. */
+export function rivalPromotionsVerb(text: string): string {
+  const promo = "(?:WWE|WWF|WCW|ECW|AEW|TNA|ROH|NJPW|AAA|CMLL|NWA|GCW|MLW)";
+  return String(text || "").replace(new RegExp(`(?<=(?:^|[.،؛:\\n]\\s*|(?<![${AR}])[وف]?(?:كانت|تكن|تعد|أن|لأن|حيث|بينما|عندما|حين) ))(${promo}) و(${promo}) ([وف]?)(س?)[يت](تنافس|تصارع|تعاون|تواجه)(?:ن|ون|ان)(?![${AR}])`, "g"), "$1 $3$4ت$5 مع $2");
+}
+
+/** «ظهر فيها حذاءه وكرسي تركهن داخل الحلبة» (Shawn Spears, INCIDENTS #1990): what appears is the subject («حذاؤه»), and two things
+ *  left behind take «ها», never a people's pronoun. Idempotent. */
+export function thingsLeftBehind(text: string): string {
+  return String(text || "")
+    .replace(new RegExp(`(?<![${AR}])([وف]?(?:ي|ت)?ظهرت?(?: (?:فيها|فيه))?) حذاءه(?![${AR}])`, "g"), "$1 حذاؤه")
+    .replace(new RegExp(`(?<![${AR}])((?:حذا[ءؤئ]|كرسي|قفاز|قناع|قميص)[${AR}]* و(?:حذا[ءؤئ]|كرسي|قفاز|قناع|قميص)[${AR}]* )ترك(?:هن|هم|هما)(?![${AR}])`, "g"), "$1تركها");
+}
+
+/** «لم يظهر في أي نزال متلفز منذ يوليو 2027» on 30 December 2026: the source's own slip (INCIDENTS #1990). Nothing has lasted «since» a
+ *  month that hasn't come: the impossible year is dropped. */
+export function sinceIsNeverAhead(text: string, now: Date = new Date()): string {
+  const months = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
+  return String(text || "").replace(new RegExp(`(?<![${AR}])(منذ (?:شهر )?(${months.join("|")}))(?: من)?(?: عام)? (20\\d\\d)(?!\\d)`, "g"), (m, kept: string, month: string, year: string) =>
+    +year * 12 + months.indexOf(month) > now.getUTCFullYear() * 12 + now.getUTCMonth() ? kept : m);
+}
+
 /** «إلى جانب نشرت WWE قائمة» → «إلى جانب نشر WWE قائمة»: a preposition takes the noun, never the past verb. «فيما بعد نشرت» and
  *  «من قبل أعلنت» are adverbs and stay (INCIDENTS #1989). Idempotent. */
 const VERB_NOUNS: Record<string, string> = { "نشرت": "نشر", "أعلنت": "إعلان", "كشفت": "كشف", "أكدت": "تأكيد", "قدمت": "تقديم" };
@@ -2107,7 +2130,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
   // the doubled letter after corrections.json: «سسترز أوف سين» has its own rule there (INCIDENTS #1932)
-  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(repeatedPairToPlural(predicateOfAnna(nounAfterPreposition(out)))))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(repeatedPairToPlural(predicateOfAnna(nounAfterPreposition(sinceIsNeverAhead(thingsLeftBehind(rivalPromotionsVerb(out))))))))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
@@ -2808,6 +2831,8 @@ export function weekdayNotInSource(text: string, sourceText: string): string | n
   }
   return null;
 }
+/** Nights a weekly show really aired on another day: the check called these right dates wrong and the copy editor «repaired» them (INCIDENTS #1990). */
+const MOVED_SHOWS: [RegExp, string][] = [[/NXT/i, "2026-11-4"], [/Dynamite/i, "2027-1-1"]];
 /** The excerpt when a weekly show is dated to a day it doesn't air on (this year), else null. */
 export function showOnWrongWeekday(text: string, year?: number, now = new Date()): string | null {
   const re = new RegExp(`(WWE RAW|WWE NXT|AEW Dynamite|TNA iMPACT|WWE SmackDown|AEW Collision)[^.،\\n]{0,40}?(?:يوم|مساء|ليلة|صباح) (\\d{1,2}|ال[\\u0600-\\u06FF]+(?: و?[\\u0600-\\u06FF]+)?) (?:من )?(${AR_MONTHS.join("|")})(?: (20\\d\\d))?`, "gi");
@@ -2818,7 +2843,8 @@ export function showOnWrongWeekday(text: string, year?: number, now = new Date()
     const yr = m[4] ? Number(m[4]) : year ?? nearestYear(Math.max(month, 0), day || 1, now);
     const want = SHOW_WEEKDAY.find(([r]) => r.test(m[1]))?.[1];
     if (!day || day > 31 || month < 0 || want === undefined) continue;
-    if (/Live|المحلي|الحي|جولة|house/i.test(m[0])) continue; // house shows run any night
+    if (/Live|المحلي|الحي|جولة|house|غير (?:ال)?متلفز/i.test(m[0])) continue; // house shows run any night
+    if (MOVED_SHOWS.some(([r, d]) => r.test(m[1]) && d === `${yr}-${month + 1}-${day}`)) continue;
     const actual = new Date(Date.UTC(yr, month, day)).getUTCDay();
     // «عرض AEW Dynamite وAEW Collision … يوم 16 ديسمبر»: one joint night, dated by the first show's day (INCIDENTS #1738)
     const joint = text.slice(0, m.index).match(/(WWE RAW|WWE NXT|AEW Dynamite|TNA iMPACT|WWE SmackDown|AEW Collision)\s+(?:و|&|and)\s*(?:عرض\s+)?$/i);
