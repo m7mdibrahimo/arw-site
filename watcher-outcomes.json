@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/braun-strowman-goes-off-apple-iphone-update-storage-problems": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T16:38:37.908Z"
+ },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2374,10 +2379,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T01:05:56.008Z"
- },
- "https://www.fightful.com/wrestling/paul-walter-hauser-pays-tribute-to-clint-eastwood": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T23:39:28.638Z"
  }
 }
