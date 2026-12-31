@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/ric-flair-responds-claims-he-quit-drinking-alcohol": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T20:54:50.763Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2365,10 +2370,5 @@
   "tries": 9,
   "lastTry": "2026-12-24T04:23:13.871Z",
   "checks": "d2c846c278"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-zilla-fatu-teaming-up-elio-lefleurs-tv-in-ring-return-set-for-first-nxt-of-2027": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T04:13:48.615Z"
  }
 }
