@@ -31416,6 +31416,18 @@
     "renderedAt": 1798741286564
   },
   {
+    "videoUrl": "/videos/reel-20261231203957-tna-xplosion-25-12-2026.mp4",
+    "filename": "reel-20261231203957-tna-xplosion-25-12-2026.mp4",
+    "title": "عرض تي ان ايه اكسبلوجن 25.12.2026 مترجم",
+    "secondaryTitle": "TNA Xplosion 25.12.2026",
+    "description": "عرض تي ان ايه اكسبلوجن مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261231203957-tna-xplosion-25-12-2026",
+    "kind": "show",
+    "slug": "20261231203957-tna-xplosion-25-12-2026",
+    "image": "/content/images/i2a0ps7agd4uof96.jpg",
+    "renderedAt": 1798742784182
+  },
+  {
     "videoUrl": "/videos/reel-20261231203504-aew-best-of-dynamite-30-12-202.mp4",
     "filename": "reel-20261231203504-aew-best-of-dynamite-30-12-202.mp4",
     "title": "عرض داينامايت 30.12.2026 مترجم",
@@ -31425,6 +31437,18 @@
     "kind": "show",
     "slug": "20261231203504-aew-best-of-dynamite-30-12-202",
     "image": "/content/images/vxyr8tm24d4ulgva.jpg",
-    "renderedAt": 1798742463216
+    "renderedAt": 1798742876978
+  },
+  {
+    "videoUrl": "/videos/reel-20261231203809-wwe-nxt-29-12-2026-تعليق-عربي.mp4",
+    "filename": "reel-20261231203809-wwe-nxt-29-12-2026-تعليق-عربي.mp4",
+    "title": "عرض ان اكس تي 29.12.2026 (تعليق عربي)",
+    "secondaryTitle": "WWE NXT 29.12.2026 (تعليق عربي)",
+    "description": "عرض ان اكس تي (تعليق عربي) بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261231203809-wwe-nxt-29-12-2026-تعليق-عربي",
+    "kind": "show",
+    "slug": "20261231203809-wwe-nxt-29-12-2026-تعليق-عربي",
+    "image": "/content/images/73uni5r3kfwgxq0e.jpg",
+    "renderedAt": 1798742966200
   }
 ]
