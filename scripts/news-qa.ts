@@ -1969,6 +1969,18 @@ export function scheduleListDropped(title: string, body: string, source: string)
   return null;
 }
 
+/** «تقرير كواليس سحب نزال بايلي على اللقب من عرض…» for "Backstage Report On … Getting Pulled" (INCIDENTS #2003): four nouns in a row nobody reads at first
+ *  sight. «كواليس إلغاء نزال…» says it; «تقرير كواليس حول …» and «تقرير من الكواليس: …» read well and stay. */
+export function backstageReportTitle(title: string): string {
+  return String(title || "").replace(/^تقرير كواليس (?=(?:سحب|إلغاء|ظهور|غياب|عودة|رحيل|تأجيل|تغيير|إصابة|خسارة|فوز) )/, "كواليس ").replace(/^كواليس سحب (نزال|مواجهة)(?= )/, "كواليس إلغاء $1");
+}
+
+/** "a screwjob finish" is the end of one match: «نهايات مثيرة للجدل» said the whole show was to end that way (Bayley, INCIDENTS #2003). */
+export function oneScrewjobFinish(text: string, source: string): string {
+  if (!/\bscrewjob (?:finish|ending)\b/i.test(String(source || "")) || /\b(?:finishes|endings|screwjobs)\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفبل]?)نهايات (مثيرة للجدل|غير نظيفة|جدلية)(?![ء-ي])/g, "$1نهاية $2");
+}
+
 /** «The Rock Reacts to Clint Eastwood's Death» with a source that says he is mourning: «ينعى …», not «يعلق على وفاة …», which
  *  hides what he said (INCIDENTS #1826). Only when the source calls it mourning or a tribute. */
 export function mournsNotComments(title: string, source: string): string {
