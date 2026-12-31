@@ -2,6 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { checkArticle, splitGluedResult, wrestlerNotInSource } from "../scripts/news-qa.ts";
+import { restoreWinnerLines } from "../scripts/fightful-watcher.ts";
 
 // INCIDENTS #1993: Fightful wrote «Tala Tonga» next to «Tama Tonga», and the right «تالا تونغا» was refused 21 times.
 const pad = " Kevin Owens def. Gunther. Shiloh Hill def. Kit Wilson. Steel Cage Match: Cody Rhodes def. Baron Corbin.".repeat(3);
@@ -30,4 +31,22 @@ test("winner and loser glued together are split by the winner's own line", () =>
   assert.ok(splitGluedResult("هزمت ريو بولين.\n🏆 **الفائزة:** ريو").startsWith("فازت ريو على بولين."));
   for (const ok of ["هزم كيفن أوينز خصمه غونتر.\n\n🏆 **الفائز:** كيفن أوينز", "هزم كيفن أوينز غونتر.\n\n🏆 **الفائز:** غونتر", "هزم كيفن أوينز غونتر.", "هزم تاما تونغا وتالا تونغا.\n🏆 **الفائز:** تاما تونغا"])
     assert.equal(splitGluedResult(ok), ok);
+});
+
+test("a title kept «بعد فوزه على» and «هزم فريق X فريق Y» get their winner line back", () => {
+  const source = [
+    "WWE Tag Team Championship: The MFTs (Tama Tonga & Tala Tonga) (c) def. The Street Profits (Angelo Dawkins & Montez Ford) and The War Raiders (Erik & Ivar)",
+    "Charlotte Flair, Tatum Paxley & Giulia def. Fatal Influence (Jacy Jayne, Fallon Henley & Lainey Reid)",
+    "WWE United States Championship: Damian Priest (c) def. Trick Williams",
+  ].join("\n");
+  const body = "**المواجهة الأولى: بطولة WWE للفرق**\n\nاحتفظ فريق إم إف تي (تاما تونغا وتالا تونغا) باللقب بعد فوزه على فريق ستريت بروفتس (أنجيلو داوكينز ومونتيز فورد) وفريق وار رايدرز (إريك وإيفار).\n\n"
+    + "**المواجهة الثانية: نزال فرق**\n\nهزم فريق شارلوت فلير وتايتوم باكسلي وجوليا فريق فايتال إنفلوينس (جايسي جاين وفالون هينلي ولايني ريد).\n\n"
+    + "**المواجهة الثالثة: بطولة الولايات المتحدة**\n\nاحتفظ داميان بريست باللقب بعد فوزه على تريك ويليامز.\n";
+  const out = restoreWinnerLines(source, body);
+  assert.match(out, /🏆 \*\*الفائزون:\*\* فريق إم إف تي \(تاما تونغا وتالا تونغا\)\n/);
+  assert.match(out, /🏆 \*\*الفائزات:\*\* فريق شارلوت فلير وتايتوم باكسلي وجوليا\n/);
+  assert.match(out, /🏆 \*\*الفائز:\*\* داميان بريست(?:\n|$)/);
+  // the story's winner is the source's loser: nothing is written, the check still refuses it
+  const wrong = "**المواجهة الأولى: بطولة الولايات المتحدة**\n\nاحتفظ تريك ويليامز باللقب بعد فوزه على داميان بريست.\n";
+  assert.equal(restoreWinnerLines(source, wrong), wrong);
 });
