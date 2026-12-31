@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/eric-bischoff-would-rather-chew-off-his-leg-than-attend-aew-revolution": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T13:19:17.942Z"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2371,10 +2376,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T19:28:24.500Z"
- },
- "https://www.ringsidenews.com/chelsea-green-claims-some-people-wwe-werent-happy-about-her-womens-title-win": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T19:16:09.857Z"
  }
 }
