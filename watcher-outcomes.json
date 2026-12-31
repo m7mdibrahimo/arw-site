@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-announces-price-increase-myaew-streaming-service-starting-february-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T19:25:34.185Z"
+ },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2374,13 +2379,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T02:41:59.052Z"
- },
- "https://www.wrestlinginc.com/2354960/aew-dynamite-holiday-bash-december-23-2026-results": {
-  "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: الحدث الرئيسي (Main Event): نزال على بطولة TNT — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-24T02:33:49.764Z",
-  "tries": 2,
-  "lastTry": "2026-12-24T02:33:49.764Z",
-  "checks": "7ae5737fa1"
  }
 }
