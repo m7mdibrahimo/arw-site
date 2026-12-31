@@ -1368,6 +1368,25 @@ export function championCalledRival(text: string, source: string, names: Record<
   return out;
 }
 
+/** «هزم كيفن أوينز غونتر.» above «🏆 **الفائز:** كيفن أوينز» (Nashville results, INCIDENTS #1993): two names with nothing between
+ *  them had the whole report refused (glued_result_names). The winner's line says where the first name ends, so the line becomes
+ *  «فاز كيفن أوينز على غونتر.». Any line whose first name is not exactly the winner stays as it is. */
+export function splitGluedResult(body: string): string {
+  const lines = String(body || "").split("\n");
+  for (let i = 0; i < lines.length; i++) {
+    const m = /^(\s*)(و?)هزم(ت?)\s+([ء-ي]+(?:\s+[ء-ي]+){1,5})(\.?)\s*$/.exec(lines[i]);
+    if (!m) continue;
+    const next = lines.slice(i + 1).find(l => l.trim()) || "";
+    const winner = (/^\s*🏆[^:]*:\**\s*([ء-ي]+(?:\s+[ء-ي]+)*)\s*[.*]*\s*$/u.exec(next) || [])[1];
+    if (!winner || !m[4].startsWith(winner + " ")) continue;
+    const loser = m[4].slice(winner.length).trim();
+    // «هزم X خصمه Y», «هزم X كلا من Y», «هزم X في …» are whole sentences already
+    if (/^(?:(?:خصم|منافس|نظير)[ء-ي]*|المنافس|المنافسة|المصارع|المصارعة|النجم|النجمة|كلا|كل|فريق|على|في|بعد|مع|عن|من|و[ء-ي]+|بال[ء-ي]+)(?=\s|$)/.test(loser)) continue;
+    lines[i] = `${m[1]}${m[2]}فاز${m[3]} ${winner} على ${loser}${m[5]}`;
+  }
+  return lines.join("\n");
+}
+
 /** «ري فيوركس» for Rey Horus in a GCW results report, although the glossary says «ري هوروس» (INCIDENTS #1818). In a «🏆 الفائز»
  *  line, a two-word name with the first name of a glossary wrestler the source names and the story never writes is that wrestler.
  *  Only when the source has that first name with one surname, and the written name is nobody else the source names. */
