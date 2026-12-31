@@ -1,10 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { fightEvents, fightProgram, fightShows, etDate, espnRange, servers, applyManual, publicData, pageFile, arabicTitle, FIGHT_CHANNELS, fightPostDate, fightImage, withFightImages, titleStart } from "../worker/src/live.ts";
+import { fightEvents, fightProgram, fightShows, etDate, espnRange, servers, applyManual, publicData, pageFile, arabicTitle, UFC_CHANNELS, fightPostDate, fightImage, withFightImages, titleStart } from "../worker/src/live.ts";
 
 // Owner 2026-12-11: realfight.top (1max's site for fights) — UFC and other fight cards in «بث مباشر», with its servers,
 // «الاحترافية والدقة». Its pages are behind a robot check the bot never goes around: the times come from ESPN's
-// schedule (each bout's own start), the servers are realfight's own channels ch89/ch90.
+// schedule (each bout's own start), the servers are realfight's own channels: ch87/ch88 for the UFC, ch89/ch90 for boxing (INCIDENTS #2007).
 
 const espn = {
   events: [{
@@ -48,21 +48,21 @@ test("all twelve of realfight's servers from a day before the card: six that pla
   assert.equal(early.links.length, 0);
   assert.deepEqual(early.srcs, []);
   const day = fightShows(evs, {}, Date.parse("2026-12-11T22:00Z"))["ufc-335-2026-12-12"];
-  assert.deepEqual(day.links.slice(0, 6).map((l) => l.u), FIGHT_CHANNELS.map((c) => `https://www.sawlivenow.com/embed/${c}/`));
+  assert.deepEqual(day.links.slice(0, 6).map((l) => l.u), UFC_CHANNELS.map((c) => `https://www.sawlivenow.com/embed/${c}/`));
   assert.deepEqual(day.srcs, ["realfight"]);
   const sv = servers(applyManual({ [day.key]: day }, null)[day.key]);
   assert.equal(sv.length, 12);
   assert.ok(sv.slice(0, 6).every((v) => !v.x), "the six that play here come first");
   assert.ok(sv.slice(6).every((v) => v.x && v.u.startsWith("https://visualnewshub.com/realism.php?")), "then realfight's CatchUp, opening on its own page");
   assert.deepEqual(sv.map((v) => v.q), ["HD", "HD", "SD", "SD", "LQ", "LQ", "HD", "HD", "SD", "SD", "LQ", "LQ"]);
-  // each CatchUp sits where its channel sits: «CatchUp 89 HD» after the in-page order of «ch89_HD»
+  // each CatchUp sits where its channel sits: «CatchUp 87 HD» after the in-page order of «ch87_HD»
   assert.deepEqual(sv.slice(6).map((v) => new URL(v.u).searchParams.get("line")), sv.slice(0, 6).map((v) => "1080" + v.u.match(/ch(\d+_[A-Z]+)/)![1]));
 });
 
 test("a live link 1max's fight page carries is added once; its copy of a channel isn't listed twice", () => {
   const evs = fightEvents(espn, "ufc");
   evs[0].links = [
-    { url: "https://dailypudding.com/category/b.php?live=ch89_SD&meu=89-90", label: "Stream 89 SD", group: "", q: "SD", embed: false },
+    { url: "https://dailypudding.com/category/b.php?live=ch87_SD&meu=87-88", label: "Stream 87 SD", group: "", q: "SD", embed: false },
     { url: "https://www.sawlivenow.com/embed/ch91_HD/", label: "Stream 91 HD", group: "", q: "HD", embed: false },
   ];
   const s = fightShows(evs, {}, Date.parse("2026-12-12T22:30Z"))["ufc-335-2026-12-12"];

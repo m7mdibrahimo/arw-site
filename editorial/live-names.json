@@ -1,0 +1,21 @@
+{
+ "_comment": "أسماء الملاكمين بالعربي لقسم البث المباشر (scripts/live-names.ts). لو اسم محتاج تعديل عدّله هنا والموقع ياخده لوحده",
+ "names": {
+  "Amanda Serrano": "أماندا سيرانو",
+  "Anthony Joshua": "أنتوني جوشوا",
+  "Canelo Alvarez": "كانيلو ألفاريز",
+  "Chris Eubank Jr": "كريس يوبانك جونيور",
+  "Daniel Dubois": "دانيال دوبوا",
+  "David Benavidez": "ديفيد بينافيديز",
+  "Devin Haney": "ديفين هاني",
+  "Dmitry Bivol": "ديمتري بيفول",
+  "Jake Paul": "جيك بول",
+  "Joseph Parker": "جوزيف باركر",
+  "Josh Kelly": "جوش كيلي",
+  "Katie Taylor": "كاتي تايلور",
+  "Kell Brook": "كيل بروك",
+  "Ryan Garcia": "رايان جارسيا",
+  "Teofimo Lopez": "تيوفيمو لوبيز",
+  "Tyson Fury": "تايسون فيوري"
+ }
+}

@@ -6622,6 +6622,11 @@ export async function runWatcher(options: { forceLatest?: boolean; maxCount?: nu
     // Post-execution deduplication guarantee
     deduplicateNewsFiles();
     await englishCatchUp(); // English editions an earlier run could not write (INCIDENTS #354)
+    // The boxers' Arabic names the live section is waiting for (INCIDENTS #2007)
+    if (!options.forceLatest && !runTimeUp() && !geminiQuotaExhausted()) {
+      try { const { liveNames } = await import("./live-names"); await liveNames({ ask: (p) => queryGemini(p, true, 0.1, 1500) }); }
+      catch (e: any) { console.warn("[LiveNames] skipped:", e?.message || e); }
+    }
     // Every published story is read against its source once more, and its mistakes become lessons (INCIDENTS #1945)
     if (!options.forceLatest && !runTimeUp() && !geminiQuotaExhausted() && geminiDayUsed() < 0.7) {
       try { const { secondLook } = await import("./second-look"); await secondLook({ ask: (p) => queryGemini(p, true, 0.1, 4000), source: sourcePage, names: buildNamesGlossaryHint }); }
