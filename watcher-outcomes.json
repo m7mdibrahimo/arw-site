@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/ric-flairs-insane-claim-2401-hour-long-wrestling-draws-doesnt-add": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T04:07:03.393Z"
+ },
+ "https://www.ringsidenews.com/alarming-statistic-about-njpw-strong-womens-championship": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2026-12-31T04:06:49.986Z",
+  "tries": 3,
+  "lastTry": "2026-12-31T04:06:49.986Z",
+  "checks": "99353a37c3"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -33,14 +46,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-31T04:05:10.582Z"
- },
- "https://www.ringsidenews.com/alarming-statistic-about-njpw-strong-womens-championship": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-31T03:51:51.739Z",
-  "tries": 2,
-  "lastTry": "2026-12-31T03:51:51.739Z",
-  "checks": "99353a37c3"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
   "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز",
@@ -2376,14 +2381,6 @@
   "at": "2026-12-23T18:07:23.118Z",
   "tries": 7,
   "lastTry": "2026-12-23T17:57:26.966Z",
-  "checks": "620d8e1b7d"
- },
- "https://www.fightful.com/wrestling/sareee-talks-sareee-ism-chapter-xiii-final-match-with-natsupoi-spark-rush-2027-goals": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T17:50:51.688Z",
-  "tries": 1,
-  "lastTry": "2026-12-23T17:37:56.482Z",
   "checks": "620d8e1b7d"
  }
 }
