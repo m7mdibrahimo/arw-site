@@ -1,33 +1,38 @@
 {
+ "https://www.fightful.com/wrestling/daiki-odashima-becomes-ghc-junior-heavyweight-champion-at-noah-the-new-year-eve-2026": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T09:32:20.372Z"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T09:25:41.391Z"
+  "at": "2026-12-31T09:28:47.575Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T09:25:41.185Z"
+  "at": "2026-12-31T09:28:47.328Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T09:25:41.074Z"
+  "at": "2026-12-31T09:28:47.192Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T09:25:40.940Z"
+  "at": "2026-12-31T09:28:47.031Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T09:25:40.703Z"
+  "at": "2026-12-31T09:28:46.753Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T09:25:39.928Z"
+  "at": "2026-12-31T09:28:45.797Z"
  },
  "https://www.fightful.com/wrestling/dragon-bane-alpha-wolf-capture-ghc-tag-team-titles-at-noah-the-new-year-eve-2026": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2374,10 +2379,5 @@
   "tries": 4,
   "lastTry": "2026-12-23T18:34:02.862Z",
   "checks": "cc8a93fea2"
- },
- "https://www.fightful.com/wrestling/aj-francis-re-signs-with-tna-wrestling-2": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T18:36:11.024Z"
  }
 }
