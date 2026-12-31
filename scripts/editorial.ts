@@ -451,6 +451,16 @@ export function editTellsNeighbourTwice(find: string, replace: string, text: str
   return row.some((o, i) => i > 0 && !!o && o === row[i - 1] && !old.has(o));
 }
 
+/** «موريس الذي [طالب بحسابه على اللقب]» → «موريس الذي [بفرصة المنافسة على اللقب]»: the second look mended the meaning and lost the verb
+ *  (INCIDENTS #1997). True when, right after «الذي/التي/الذين/قد/لم/لن/سوف», an edit puts «بفرصة/للفوز/على/في…» where another word stood. */
+export function editLeavesRelativeBare(find: string, replace: string, text: string): boolean {
+  const at = text.indexOf(find);
+  if (at === -1 || !replace) return false;
+  if (!/(?<![ء-ي])[وف]?(?:الذي|التي|الذين|قد|لم|لن|سوف) $/.test(text.slice(0, at))) return false;
+  const noVerb = /^(?:ب(?:ال)?[ء-ي]{2,}ة|بال[ء-ي]{3,}|لل[ء-ي]{3,}|على|في|من|إلى|عن)(?![ء-ي])/;
+  return noVerb.test(replace) && !noVerb.test(find);
+}
+
 /**
  * «عن غياب المساءلة الإدارية، منتقدا غياب المساءلة ومشيرا إلى…»: the second look mended a meaning and said the same thing twice in one
  * sentence (INCIDENTS #1958). True when an edit makes a sentence repeat two words it had once. Names and title words may come twice.
@@ -459,7 +469,7 @@ const MAY_REPEAT = /^(?:بطول|لقب|العالم|الوزن|الثقيل|ا�
 export function editRepeatsWords(find: string, replace: string, text: string): boolean {
   const at = text.indexOf(find);
   if (at === -1 || !replace) return false;
-  if (editTellsNeighbourTwice(find, replace, text)) return true;
+  if (editTellsNeighbourTwice(find, replace, text) || editLeavesRelativeBare(find, replace, text)) return true;
   const from = Math.max(...[".", "!", "؟", "\n"].map(c => text.lastIndexOf(c, at - 1))) + 1;
   const end = text.slice(at + find.length).search(/[.!؟\n]/);
   const head = text.slice(from, at), tail = end === -1 ? text.slice(at + find.length) : text.slice(at + find.length, at + find.length + end);

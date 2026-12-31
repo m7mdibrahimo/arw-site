@@ -106,7 +106,7 @@ export async function withoutRepetition(edits: Finding[], draft: { title: string
   const textOf = (e: Finding) => (e.field === "title" ? draft.title : draft.body);
   const bad = edits.filter(e => editRepeatsWords(e.find.trim(), e.replace.trim(), textOf(e)));
   if (!bad.length) return edits;
-  const answer = await ask(`أنت محرر لغوي في موقع مصارعة عربي. كل تعديل من دول صحيح في المعنى، لكن الجملة بعده (أو الجملتين ورا بعض) بقت بتقول نفس الكلام مرتين. اكتب "الجديد" تاني من غير الكلام المكرر، بنفس المعنى، ومن غير أي معلومة جديدة، وبحيث يفضل راكب مكان "القديم" في الجملة. فصحى بسيطة، من غير تشكيل، ومن غير صيغة المثنى.
+  const answer = await ask(`أنت محرر لغوي في موقع مصارعة عربي. كل تعديل من دول صحيح في المعنى، لكن الجملة بعده (أو الجملتين ورا بعض) بقت بتقول نفس الكلام مرتين، أو ضاع منها الفعل (زي «الذي بفرصة على اللقب» بدل «الذي طالب بفرصة على اللقب»). اكتب "الجديد" تاني من غير الكلام المكرر وبالفعل كامل، بنفس المعنى، ومن غير أي معلومة جديدة، وبحيث يفضل راكب مكان "القديم" في الجملة. فصحى بسيطة، من غير تشكيل، ومن غير صيغة المثنى.
 
 ${bad.map((e, i) => `[${i}] القديم: ${e.find}\n    الجديد: ${e.replace}\n    الجملة بعد التعديل: ${textOf(e).split(/\n+/).map(p => p.trim()).find(p => p.includes(e.find.trim()))?.replace(e.find.trim(), () => e.replace.trim()) || e.replace}`).join("\n")}
 
