@@ -2,6 +2,27 @@
  "_comment": "ترجمات غلط لقاها المراجع الآلي بعد النشر، وبتتعرض على الموديل لما نفس الجملة الإنجليزية تيجي تاني (scripts/second-look.ts)",
  "lessons": [
   {
+   "en": "after a long battle with cancer",
+   "wrong": "بعد صراع طويل مع مرضه",
+   "right": "بعد صراع طويل مع مرض السرطان",
+   "times": 1,
+   "at": "2026-12-31T20:18:27.666Z"
+  },
+  {
+   "en": "is expected to pursue",
+   "wrong": "يتوقع أن يتحرك لضمه",
+   "right": "من المتوقع أن يسعى إلى ضمه",
+   "times": 1,
+   "at": "2026-12-31T20:18:27.666Z"
+  },
+  {
+   "en": "talents are valued throughout the organization",
+   "wrong": "نظرا للقيم الكبيرة لموهبتها",
+   "right": "لأن موهبتها تحظى بالتقدير في جميع أنحاء الاتحاد",
+   "times": 1,
+   "at": "2026-12-31T20:18:27.666Z"
+  },
+  {
    "en": "suspended for seemingly touching",
    "wrong": "بعد واقعة لمس",
    "right": "بعد أن اتهمه بالإمساك به، وهو ما ينفيه",

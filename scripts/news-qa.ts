@@ -1975,6 +1975,17 @@ export function backstageReportTitle(title: string): string {
   return String(title || "").replace(/^تقرير كواليس (?=(?:سحب|إلغاء|ظهور|غياب|عودة|رحيل|تأجيل|تغيير|إصابة|خسارة|فوز) )/, "كواليس ").replace(/^كواليس سحب (نزال|مواجهة)(?= )/, "كواليس إلغاء $1");
 }
 
+/** «في بطولة King of الكيج» for "at King of the Cage" (Larry Landless, INCIDENTS #2006): an English name whose last word was written in
+ *  Arabic. The source has the whole name; only a name with one word missing after «of the» is put back, anything else stays. */
+export function halfArabicEnglishName(text: string, source: string): string {
+  const src = String(source || "").replace(/\s+/g, " ");
+  return String(text || "").replace(/(?<![A-Za-z])((?:[A-Z][A-Za-z0-9'’-]*[ \t]+)+(?:of|for|in|on|at)(?:[ \t]+the)?|(?:[A-Z][A-Za-z0-9'’-]*[ \t]+)+the)[ \t]+[ء-ي]+(?![ء-ي])/g, (whole, start: string) => {
+    const head = start.replace(/\s+/g, " ").replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    const names = new Set([...src.matchAll(new RegExp(`(?<![A-Za-z])${head}(?: the)? [A-Z][A-Za-z0-9-]*(?! [A-Z])`, "g"))].map(m => m[0]));
+    return names.size === 1 ? [...names][0] : whole;
+  });
+}
+
 /** "a screwjob finish" is the end of one match: «نهايات مثيرة للجدل» said the whole show was to end that way (Bayley, INCIDENTS #2003). */
 export function oneScrewjobFinish(text: string, source: string): string {
   if (!/\bscrewjob (?:finish|ending)\b/i.test(String(source || "")) || /\b(?:finishes|endings|screwjobs)\b/i.test(String(source || ""))) return text;

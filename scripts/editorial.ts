@@ -336,6 +336,9 @@ export function editIsAnImprovement(find: string, replace: string, judged = fals
   // Never undo an approved spelling (seen: "ذا يانغ باكس" → "يانغ باكس").
   // Everyday phrases of corrections.json («تقارير صحفية») are not names: they held back a correction confirmed against the source,
   // «كشفت تقارير صحفية» → «كشف موقع Fightful Select» (INCIDENTS #1989). A judged edit is held to the names glossary only.
+  // …and a whole sentence the source never says goes out with the names in it: only half of «ويبدو أوكادا مستقرا تماما…» could be
+  // removed, and the invented half stayed on the site (INCIDENTS #2006).
+  if (judged && !replace.trim()) return /^[ء-ي][^\n]{20,}[.!؟]$/.test(find.trim());
   if ((judged ? glossaryNames() : approvedNames()).some(n => find.includes(n) && !replace.includes(n))) return false;
   const codes = (t: string) => new Set(checkArticle("عنوان عربي للفحص فقط", t + QA_PROBE_PAD, []).filter(i => i.severity === "error").map(i => i.code));
   const before = codes(find);
@@ -569,6 +572,8 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     const surname = e.field === "body" && sourceText ? surnameRespelled(find, clean, e.reason || "", sourceText) : null;
     const replace = surname ? surname.replace : e.field === "body" ? keepListMark(find, clean) : clean;
     DIACRITICS.lastIndex = 0;
+    // a removal takes a whole sentence out of the body, never the end of one or the opening
+    if (!replace && judged && (e.field !== "body" || !/(?:\n\s*|[.!؟»"]\s+)$/.test(out.body.slice(0, out.body.indexOf(find))))) continue;
     if (!find || find === replace || find.length > 400 || replace.length > find.length * 2 + 40) continue;
     if (!editIsGrounded(find, replace, sourceText)) continue;
     if (editDeniesADeath(find, replace, sourceText, e.en)) continue;
@@ -609,6 +614,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
       whole.lastIndex = 0;
       // «إلى جانب نشر اتحاد WWE» → «إلى جانب نشرت WWE»: right alone, broken after its preposition (INCIDENTS #1989)
       out[e.field] = nounAfterPreposition(out[e.field].replace(whole, () => replace));
+      if (!replace && e.field === "body") out.body = out.body.replace(/\n{3,}/g, "\n\n");
       // A name fixed in the title/body is fixed in the tags too (seen: body
       // «جايدن كول» after the fix, tag still «ايدن كول»).
       if (replace) out.tags = out.tags.map(t => t.replace(new RegExp(whole.source, "gu"), () => replace));

@@ -18853,6 +18853,17 @@
    "right": "$<w>تجاوز حدود ما هو",
    "regex": true,
    "note": "push the limits of what’s expected (خبر ريوهي أويوا، INCIDENTS #2000)"
+  },
+  {
+   "wrong": "(?<a>فإن|أن|إن) اتحاد (?<p>WWE|AEW|TNA) يتوقع أن يتحرك (?<v>لضمه|لضمها|للتعاقد)",
+   "right": "$<a> من المتوقع أن يتحرك $<p> $<v>",
+   "regex": true,
+   "note": "is expected to pursue: الاتحاد مش هو اللي بيتوقع (خبر دراليستيكو، INCIDENTS #2006)"
+  },
+  {
+   "wrong": "نظرا للقيم الكبيرة لموهبتها التي تحظى",
+   "right": "لأن موهبتها تحظى",
+   "note": "her talents are valued (خبر بايلي، INCIDENTS #2006)"
   }
  ]
 }

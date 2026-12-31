@@ -12,7 +12,7 @@ import fs from "fs";
 import path from "path";
 import { parse, render, deterministic } from "./fix-articles";
 import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWordsHint, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
-import { checkArticle } from "./news-qa";
+import { checkArticle, halfArabicEnglishName } from "./news-qa";
 import { learnCorrections } from "./learn-corrections";
 
 export interface Finding extends ProofEdit { kind?: string; en?: string; wrong?: string; right?: string }
@@ -48,7 +48,7 @@ export function reviewPrompt(title: string, body: string, src: { title: string; 
   return `أنت مراجع مستقل في موقع مصارعة عربي. الخبر العربي ده منشور فعلا، ومطلوب منك تقارنه بالمصدر الإنجليزي جملة جملة وتطلع الأخطاء الحقيقية بس.
 
 دور على:
-1. meaning: جملة معناها مختلف عن المصدر (فعل أو صفة أو مدة أو تعبير إنجليزي اتترجم حرفي أو غلط، كلام منسوب لغير صاحبه، اقتباس بين «» فيه جملة المتكلم ماقالهاش في المصدر، كلام اتقال في برنامج أو مقابلة واتكتب إنه اتقال في فعالية أو عرض تاني، عرض لسه جاي اتكتب إنه «أقيم»، حاجة متوقعة اتكتبت كأنها حصلت، افتراض اتكتب كأنه حقيقة: «If I was younger, I would…» = «لو كان أصغر سنا لـ…» مش «كما كان يفعل في بداية مسيرته»، شخص أو جهة مش في المصدر عملت الفعل: «قيام الفريق الطبي بلفه» والمصدر فيه الحكم بس، ترتيب الأحداث غلط: حاجة حصلت قبلها بيومين واتكتبت «بالتزامن مع»، أو حصلت بعدها واتكتبت «وقبلها»، كمية معكوسة: «multiple appearances» = «عدة مناسبات» مش «مناسبات قليلة»، مفرد اتكتب جمع أو خطة لنزال واحد اتكتبت كأنها للعرض كله: «The original plan for the match was a screwjob finish» = «كانت الخطة أن ينتهي النزال بنهاية مثيرة للجدل» مش «خطط العرض تضمنت نهايات»، معلومة مش في المصدر).
+1. meaning: جملة معناها مختلف عن المصدر (فعل أو صفة أو مدة أو تعبير إنجليزي اتترجم حرفي أو غلط، كلام منسوب لغير صاحبه، اقتباس بين «» فيه جملة المتكلم ماقالهاش في المصدر، كلام اتقال في برنامج أو مقابلة واتكتب إنه اتقال في فعالية أو عرض تاني، عرض لسه جاي اتكتب إنه «أقيم»، حاجة متوقعة اتكتبت كأنها حصلت، افتراض اتكتب كأنه حقيقة: «If I was younger, I would…» = «لو كان أصغر سنا لـ…» مش «كما كان يفعل في بداية مسيرته»، شخص أو جهة مش في المصدر عملت الفعل: «قيام الفريق الطبي بلفه» والمصدر فيه الحكم بس، ترتيب الأحداث غلط: حاجة حصلت قبلها بيومين واتكتبت «بالتزامن مع»، أو حصلت بعدها واتكتبت «وقبلها»، كمية معكوسة: «multiple appearances» = «عدة مناسبات» مش «مناسبات قليلة»، مفرد اتكتب جمع أو خطة لنزال واحد اتكتبت كأنها للعرض كله: «The original plan for the match was a screwjob finish» = «كانت الخطة أن ينتهي النزال بنهاية مثيرة للجدل» مش «خطط العرض تضمنت نهايات»، معلومة مش في المصدر: لو الجملة كلها مش في المصدر خلي "replace" فاضي عشان تتشال كلها، وماتسيبش نصها، ومعلومة مهمة اتشالت فبقى الكلام مبهم: «a long battle with cancer» = «صراع طويل مع مرض السرطان» مش «مع مرضه»).
 2. name: اسم مصارع أو عرض أو بطولة غلط أو مكتوب بشكلين.
 3. number: رقم أو تاريخ أو مدة مخالفة للمصدر.
 4. spelling: كلمة فيها غلطة إملائية أو حرف ناقص أو زايد.
@@ -87,7 +87,7 @@ ${src.title}
 ${src.text.slice(0, 9000)}
 
 === التعديلات ===
-${edits.map((e, i) => `[${i}] القديم: ${e.find}\n    الجديد: ${e.replace}${e.en ? `\n    الجملة في المصدر: ${e.en}` : ""}`).join("\n")}
+${edits.map((e, i) => `[${i}] القديم: ${e.find}\n    الجديد: ${e.replace.trim() || "(تتحذف الجملة كلها: yes بس لو مفيش أي جزء منها في المصدر)"}${e.en ? `\n    الجملة في المصدر: ${e.en}` : ""}`).join("\n")}
 
 أعد JSON فقط: {"verdicts":[{"id":0,"ok":"yes|no"}]}`;
 }
@@ -159,6 +159,13 @@ export async function secondLook(tools: Tools, opts: { files?: string[]; limit?:
     // no page, or a page that isn't the story: nothing to compare with — never judged from memory
     if (!src || src.text.length < 200) { console.log(`[SecondLook] ${file}: the source page didn't answer.`); if (Date.now() - p.date > 20 * 3_600_000) done(); continue; }
     const text = `${src.title}\n${src.text}`;
+    // «King of الكيج»: put back from the source before the reading, whatever the reader says (INCIDENTS #2006)
+    const whole = halfArabicEnglishName(p.body, text);
+    if (whole !== p.body) {
+      p.body = whole;
+      if (!opts.dryRun) { fs.writeFileSync(at, render(p, p), "utf-8"); total.fixed++; }
+      console.log(`[SecondLook] ${file}: an English name with an Arabic ending was written whole.`);
+    }
     const answer = await tools.ask(reviewPrompt(p.title, p.body, src, tools.names?.(text) || ""));
     const found = parseProofEdits(answer) as Finding[] | null;
     if (!found) { console.log(`[SecondLook] ${file}: no readable answer — next run.`); break; }
