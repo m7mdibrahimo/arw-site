@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aaa-star-la-catalina-involved-car-accident": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T12:49:10.665Z"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2371,13 +2376,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T18:59:46.767Z"
- },
- "https://www.ringsidenews.com/matt-cardona-gives-sneak-peek-potential-reality-show-filming-chelsea-greens-urine-sample": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T18:39:33.065Z",
-  "tries": 4,
-  "lastTry": "2026-12-23T18:34:02.862Z",
-  "checks": "cc8a93fea2"
  }
 }
