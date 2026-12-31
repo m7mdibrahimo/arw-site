@@ -1001,7 +1001,19 @@
     802289728,
     802289744
   ],
-  "lastChecked": "2026-12-31T22:54:42.749Z",
+  "lastChecked": "2026-12-31T23:05:20.068Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "UFC Moving Directly Into AEW Collision’s Time Slot for Eight Straight Weeks",
+      "link": "https://www.ringsidenews.com/ufc-moving-directly-aew-collisions-time-slot-eight-straight-weeks/",
+      "guid": "https://www.ringsidenews.com/?p=2289759",
+      "pubDate": "Thu, 31 Dec 2026 23:00:58 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/ufc-moving-directly-into-aew-collisions-time-slot-for-eight-straight-weeks-58.jpg?x90124",
+      "categories": [
+        "AEW News",
+        "AEW Featured"
+      ]
+    }
+  ]
 }
