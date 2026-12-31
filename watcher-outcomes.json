@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2357039/wwe-la-knight-eli-drake-nearly-known": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T02:09:56.114Z"
+ },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2386,10 +2391,5 @@
   "tries": 3,
   "lastTry": "2026-12-23T17:15:12.267Z",
   "checks": "57c3443594"
- },
- "https://www.ringsidenews.com/woman-roasted-mjf-goes-private-post-wishing-death-zilla-fatu-resurfaces": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T17:06:13.287Z"
  }
 }
