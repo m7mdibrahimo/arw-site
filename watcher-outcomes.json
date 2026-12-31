@@ -1,38 +1,46 @@
 {
+ "https://www.fightful.com/wrestling/lizzy-rain-talks-progress-wrestling-return-says-it-was-an-absolute-dream": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Nikki Bella",
+  "retry": true,
+  "at": "2026-12-31T15:55:43.421Z",
+  "tries": 1,
+  "lastTry": "2026-12-31T15:55:43.421Z",
+  "checks": "83cb855e04"
+ },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:51:56.740Z"
+  "at": "2026-12-31T15:54:43.632Z"
  },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:51:56.333Z"
+  "at": "2026-12-31T15:54:43.139Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:51:56.138Z"
+  "at": "2026-12-31T15:54:42.906Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:51:56.028Z"
+  "at": "2026-12-31T15:54:42.777Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:51:55.900Z"
+  "at": "2026-12-31T15:54:42.613Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:51:55.682Z"
+  "at": "2026-12-31T15:54:42.346Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:51:54.948Z"
+  "at": "2026-12-31T15:54:41.405Z"
  },
  "https://www.ringsidenews.com/former-wwe-usa-employee-reveals-he-behind-tweet-that-set-off-tony-khans-jinder-mahal-meltdown": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2368,10 +2376,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T22:25:51.823Z"
- },
- "https://www.ringsidenews.com/aew-revolution-ticket-sales-hit-major-slowdown-strong-opening-days": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T22:18:52.319Z"
  }
 }
