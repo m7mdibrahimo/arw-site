@@ -34,6 +34,11 @@
   "retry": false,
   "at": "2026-12-31T15:59:38.237Z"
  },
+ "https://www.ringsidenews.com/david-arquette-shows-rusevs-wrestling-school": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T15:59:07.034Z"
+ },
  "https://www.fightful.com/wrestling/lizzy-rain-talks-progress-wrestling-return-says-it-was-an-absolute-dream": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Nikki Bella",
   "retry": true,
@@ -2371,10 +2376,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T23:09:51.149Z"
- },
- "https://www.fightful.com/wrestling/mjf-says-violent-night-2-producer-high-fived-him-after-tables-n-tacks-match-with-mark-briscoe": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T22:25:51.823Z"
  }
 }
