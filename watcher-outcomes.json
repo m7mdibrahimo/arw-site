@@ -1,4 +1,39 @@
 {
+ "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T16:59:39.824Z"
+ },
+ "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T16:59:39.395Z"
+ },
+ "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T16:59:39.187Z"
+ },
+ "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T16:59:39.077Z"
+ },
+ "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T16:59:38.945Z"
+ },
+ "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T16:59:38.718Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T16:59:37.937Z"
+ },
  "https://www.fightful.com/wrestling/noah-the-new-year-eve-results-12-31-26-new-ghc-heavyweight-champion-jack-morris-returns": {
   "reason": "المراجعة رفضته: العنوان فيه «جاك موريس» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الخامسة: بطولة G-REX، المواجهة التاسعة: بطولة GHC للفرق، المواجهة الحادية عشرة: بطولة GHC للوزن الخفيف — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
@@ -6,41 +41,6 @@
   "tries": 3,
   "lastTry": "2026-12-31T16:57:20.156Z",
   "checks": "7b82a0739a"
- },
- "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T16:56:19.607Z"
- },
- "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T16:56:18.946Z"
- },
- "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T16:56:18.627Z"
- },
- "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T16:56:18.456Z"
- },
- "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T16:56:18.249Z"
- },
- "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T16:56:17.893Z"
- },
- "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T16:56:16.666Z"
  },
  "https://www.fightful.com/wrestling/tetsuya-naito-now-that-ive-lost-the-ghc-heavyweight-title-i-no-longer-have-the-right-to-be-in-a-pro-wrestling-noah-ring": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
