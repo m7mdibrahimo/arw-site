@@ -5497,6 +5497,9 @@ export function dropHeadlineOnlyFeud(title: string, body: string, sourceText: st
     if ([name, ...(TITLE_NAMES?.get(name) || [])].some((n) => source.includes(n.toLowerCase()))) continue;
     const cut = t.replace(new RegExp("\\s+(?:من|بعد|وسط|عقب|إثر)\\s+(?:ال)?(?:أزمة|أزمتها|أزمته|جدل|جدلها|جدله|خلاف|خلافها|خلافه|واقعة|قضية)\\s+(?:(?:مع|حول|بشأن)\\s+)?" + name + "\\s*$"), "");
     if (cut !== t && cut.split(/\s+/).length >= 5) return cut;
+    // «…: تتويج بطل جديد للوزن الثقيل وعودة جاك موريس»: his return too stood in the source's headline alone (INCIDENTS #2001)
+    const back = t.replace(new RegExp("\\s*،?\\s+و(?:عودة|ظهور)\\s+" + name + "\\s*$"), "");
+    if (back !== t && back.split(/\s+/).length >= 5) return back;
   }
   return title;
 }

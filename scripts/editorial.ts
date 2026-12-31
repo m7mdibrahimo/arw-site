@@ -423,6 +423,26 @@ function glossarySpelling(name: string): string {
   try { return JSON.parse(fs.readFileSync(path.join(process.cwd(), "scripts", "wrestler-names.json"), "utf-8"))[name] || ""; } catch { return ""; }
 }
 
+/** The Arabic letters a surname may end with, by the last letter of its English spelling; other endings are silent or too varied to judge. */
+const LAST_SOUND: Record<string, string> = { k: "كق", m: "م", n: "ن", l: "ل", b: "ب", f: "ف" };
+/**
+ * «ستيف استياك» → «ستيف ستاسياد», "the approved form" of Steve Stasiak: no such form was in the glossary, the new spelling ends with a
+ * letter the name does not have, and the bare surname further down kept the old one (Ric Flair's story, INCIDENTS #2001). For an edit that
+ * respells a surname whose English its reason gives and the source has: the glossary's spelling if there is one, else the edit's own with
+ * its last letter put right. `was`/`now` are the surnames, for the rest of the story. null: not such an edit.
+ */
+export function surnameRespelled(find: string, replace: string, reason: string, sourceText: string): { replace: string; was: string; now: string } | null {
+  const a = find.split(/\s+/), b = replace.split(/\s+/);
+  if (a.length !== 2 || b.length !== 2 || a[0] !== b[0] || a[1] === b[1] || ![...a, ...b].every(w => /^[ء-ي]{3,}$/.test(w))) return null;
+  const en = (reason.match(/[A-Z][a-z]+ [A-Z][A-Za-z'’-]+/g) || []).find(n => sourceText.includes(n));
+  if (!en) return null;
+  const known = glossarySpelling(en);
+  if (known) return known.split(/\s+/).length === 2 ? { replace: known, was: a[1], now: known.split(/\s+/)[1] } : null;
+  const sounds = LAST_SOUND[en.slice(-1)];
+  const now = sounds && !sounds.includes(b[1].slice(-1)) && a[1].length > 3 && sounds.includes(a[1].slice(-1)) ? b[1].slice(0, -1) + a[1].slice(-1) : b[1];
+  return { replace: `${b[0]} ${now}`, was: a[1], now };
+}
+
 /** The English name an edit writes in Arabic: «فريق بوبي أورلاندو وRyan O'Neill على …» → «… ورايان أونيل على …» gives [Ryan O'Neill, رايان أونيل]. */
 export function nameMadeArabic(find: string, replace: string): [string, string] | null {
   const latin = find.match(/[A-Z][A-Za-z.'’-]*(?: [A-Z][A-Za-z.'’-]*)+/g) || [];
@@ -546,7 +566,8 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if ((targets.get(`${e.field}\u0000${find}`)?.size || 0) > 1) continue;
     // The site writes without tashkeel/tanween; never let an edit add it ("يوما" → "يوماً", seen live).
     const clean = DIACRITICS.test(find) ? e.replace.trim() : e.replace.trim().replace(DIACRITICS, "");
-    const replace = e.field === "body" ? keepListMark(find, clean) : clean;
+    const surname = e.field === "body" && sourceText ? surnameRespelled(find, clean, e.reason || "", sourceText) : null;
+    const replace = surname ? surname.replace : e.field === "body" ? keepListMark(find, clean) : clean;
     DIACRITICS.lastIndex = 0;
     if (!find || find === replace || find.length > 400 || replace.length > find.length * 2 + 40) continue;
     if (!editIsGrounded(find, replace, sourceText)) continue;
@@ -592,6 +613,11 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
       // «جايدن كول» after the fix, tag still «ايدن كول»).
       if (replace) out.tags = out.tags.map(t => t.replace(new RegExp(whole.source, "gu"), () => replace));
       // … and in the rest of the story: the match's sentence got «رايان أونيل», its winner line kept «وRyan O'Neill» (INCIDENTS #1956).
+      if (surname && surname.was !== surname.now) {
+        const old = new RegExp(`(?<![ء-ي])([وفبلك]?)${surname.was}(?![ء-ي])`, "g");
+        out.body = out.body.replace(old, (_m, joined) => joined + surname.now);
+        out.title = out.title.replace(old, (_m, joined) => joined + surname.now);
+      }
       const name = e.field === "body" ? nameMadeArabic(find, replace) : null;
       if (name) {
         const en = new RegExp(`(?<![A-Za-z0-9])${name[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![A-Za-z0-9])`, "g");

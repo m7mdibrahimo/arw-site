@@ -3028,6 +3028,8 @@ const WINNER_SENTENCES = [
   // «هزم فريق شارلوت فلير وتايتوم باكسلي وجوليا فريق …» and «احتفظ داميان بريست باللقب بعد فوزه على …» (INCIDENTS #1993)
   /(?<![ء-ي])و?(هزم)\s+(فريق\s[^\n.،:()«»]{2,80}?)\s+فريق\s/,
   new RegExp(`(?<![ء-ي])و?(احتفظ|احتفظت)\\s+${SIDE_NAME}\\s+(?:باللقب|بالبطولة|بلقب|بلقبه|بلقبها|بلقبهم|ببطولة|ببطولته|ببطولتها|بألقاب|بالألقاب)(?![ء-ي])[^\\n.()]{0,60}?\\s(?:بعد|إثر)\\s+(?:ال)?(?:فوز|تغلب|انتصار)[ء-ي]*\\s+على\\s`),
+  // «انتزع كايتو إشيدا اللقب من البطل أتسوشي كوتوغي» (NOAH The New Year, INCIDENTS #2001)
+  new RegExp(`(?<![ء-ي])و?(انتزع|انتزعت)\\s+${SIDE_NAME}\\s+(?:اللقب|البطولة|الحزام|الألقاب|لقب|بطولة|ألقاب)(?![ء-ي])[^\\n.()]{0,60}?\\sمن\\s`),
   new RegExp(`(?<![ء-ي])و?(حقق|حققت|تمكن|تمكنت)\\s+${SIDE_NAME}\\s+(?:الفوز\\s+على|من\\s+(?:الفوز\\s+على|هزيمة))\\s`),
 ];
 let WOMEN_NAMES: string[] | null = null;
@@ -3048,7 +3050,7 @@ function winnerFromSourceLine(part: string, end: number, sentence: string, headi
   const after = sentence.slice(verb.index);
   const people = Object.entries(names || {}).filter(([en, ar]) => en && ar && /[ء-ي]/.test(ar) && ar.trim().includes(" ") && after.includes(ar.trim()));
   const line = wins.filter(([w, l]) => people.some(([en]) => inLines([w], [en])) && people.some(([en]) => inLines([l], [en])));
-  if (line.length !== 1) return part;
+  if (line.length !== 1) return winnerByFirstNames(part, end, sentence, heading, wins, names, women);
   let side = line[0][0].replace(/^[^:]*:\s*/, "").replace(/\((?:c|C)\)/g, " ").trim();
   side = (/^[^()]*\(([^()]+)\)\s*$/.exec(side) || [])[1] || side; // «The MFTs (Tama Tonga & Tala Tonga)»
   const who = side.split(/\s*(?:,|&|\band\b)\s*/).map((n) => n.trim()).filter(Boolean).map((n) => (names[n] || "").trim());
@@ -3060,6 +3062,41 @@ function winnerFromSourceLine(part: string, end: number, sentence: string, headi
   const she = /سيدات/.test(heading) || who.every((w) => women.includes(w));
   const label = who.length > 1 ? (she ? "الفائزات" : "الفائزون") : she ? "الفائزة" : "الفائز";
   return `${part.slice(0, end)}\n\n🏆 **${label}:** ${who.join(" و")}${part.slice(end)}`;
+}
+/**
+ * «اتحدت كيلاني جوردان وبيكي لينش لمواجهة ليف مورغان وراكيل رودريغيز وانتهت بفوز كيلاني وبيكي.»: both teams in full, then the winners by
+ * first name (Pittsburgh results, INCIDENTS #2001). Only when one source line has exactly the people of the sentence, and what follows
+ * the winning verb has a first or last name of every winner and none of a loser.
+ */
+function winnerByFirstNames(part: string, end: number, sentence: string, heading: string, wins: string[][], names: Record<string, string>, women: string[]): string {
+  const verb = /(?<![ء-ي])و?(?:بفوز|بانتصار|لصالح)(?![ء-ي])/.exec(sentence);
+  if (!verb) return part;
+  const side = (t: string) => {
+    const s = t.replace(/^[^:]*:\s*/, "").replace(/\((?:c|C)\)/g, " ").replace(/\s+by\s.*$/i, "").trim();
+    return ((/^[^()]*\(([^()]+)\)\s*$/.exec(s) || [])[1] || s).split(/\s*(?:,|&|\band\b)\s*/).map((n) => (names[n.trim()] || "").trim());
+  };
+  const all = wins.map(([w, l]) => [side(w), side(l)]).filter((s) => s.every((x) => x.length && x.every((ar) => ar.includes(" ") && sentence.includes(ar))));
+  // Jordan also beat Morgan alone that night: the line with the most of the sentence's people is this match
+  const most = Math.max(0, ...all.map((s) => s.flat().length));
+  const hits = all.filter((s) => s.flat().length === most);
+  if (hits.length !== 1) return part;
+  const [who, lost] = hits[0];
+  const told = (sentence.slice(verb.index + verb[0].length).match(/[ء-ي]+/g) || []).flatMap((w) => [w, w.replace(/^و/, "")]);
+  const called = (ar: string) => { const w = ar.split(/\s+/); return told.includes(w[0]) || told.includes(w[w.length - 1]); };
+  if (!who.every(called) || lost.some(called)) return part;
+  const she = /سيدات/.test(heading) || who.every((w) => women.includes(w));
+  const label = who.length > 1 ? (she ? "الفائزات" : "الفائزون") : she ? "الفائزة" : "الفائز";
+  return `${part.slice(0, end)}\n\n🏆 **${label}:** ${who.join(" و")}${part.slice(end)}`;
+}
+/** The name alone: «تشين بالنزال بعد تفوقه», «رويس كيز (بصحبة جايدا باركر)» (labelled a woman for her) and «بطل القارات تشاد غيبل» all stood
+ *  on a winner line (INCIDENTS #2001). */
+export function winnerNameOnly(who: string, people: string[]): string {
+  let out = who.replace(/\s*\((?:بصحبة|بمرافقة|برفقة|مع)\s[^)]*\)/g, "").replace(/\s+(?:بالنزال|بالمباراة|بالمواجهة|باللقب|بالبطولة|بعد|إثر|عقب)(?![ء-ي]).*$/, "").trim();
+  if (/^(?:ال)?(?:بطلة?|حاملة?)\s/.test(out)) {
+    const name = people.filter((ar) => out.endsWith(` ${ar}`)).sort((a, b) => b.length - a.length)[0];
+    out = name || out.replace(/^البطلة?\s+/, "");
+  }
+  return out || who;
 }
 /**
  * A results report whose matches say who won in their sentence but carry no «🏆 الفائز» line: Wrestling Open RI of 21 December
@@ -3085,12 +3122,14 @@ export function restoreWinnerLines(sourceLines: string, body: string, names: Rec
     const m = first && WINNER_SENTENCES.map((re) => first[1].match(re)).find(Boolean);
     if (!first) return part;
     if (!m) return winnerFromSourceLine(part, head[0].length + first[0].length, first[1], head[1], wins, names, women);
-    const who = m[2].trim().replace(/^البطلة?\s+/, "");
+    const who = winnerNameOnly(m[2].trim(), people.map(([, ar]) => ar.trim()));
     const ens = known(who);
     const own = wins[matches.indexOf(part)];
     // by its place: the winner is unknown to the glossary, and so is every name on the source's winning side
     const byPlace = !ens.length && sideBySide && !people.some(([en]) => inLines([own[0]], [en]));
-    const line = ens.length ? wins.filter(([w]) => inLines([w], ens)) : byPlace ? [own] : [];
+    let line = ens.length ? wins.filter(([w]) => inLines([w], ens)) : byPlace ? [own] : [];
+    // Kelani Jordan won twice on one night, alone and with Becky Lynch: the match at the report's own place decides (INCIDENTS #2001)
+    if (line.length > 1 && sideBySide && line.includes(own) && people.every(([en, ar]) => !inLines([own[0].replace(/^[^:]*:\s*/, "")], [en]) || who.includes(ar.trim()))) line = [own];
     if (line.length !== 1 || inLines([line[0][1]], ens)) return part;
     const many = /^فريق\s/.test(who) || /&|,|\band\b/.test(line[0][0]);
     const she = /ت$/.test(m[1]) || /سيدات/.test(head[1]) || women.some((w) => who.includes(w));
