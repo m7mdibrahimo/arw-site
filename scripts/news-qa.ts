@@ -6557,7 +6557,8 @@ export function snapTagsToStoryNames(tags: string[], title: string, body: string
   const text = `${title}\n${body}`;
   const used = [...new Set(Object.values(glossary))].filter(v => /^[\u0621-\u064A]+( [\u0621-\u064A]+)+$/.test(v) && text.includes(v));
   // «تakanori Ito»: a word half Arabic, half Latin is no tag (INCIDENTS #1978). «وWWE» is a joined «و», not a mix.
-  return [...new Set(tags.filter(tag => !/[\u0621-\u064A][a-z]|[A-Za-z][\u0621-\u064A]/.test(String(tag || ""))).map(tag => {
+  // «كاي la براكستون»: a small Latin piece between two Arabic words is a broken name too (INCIDENTS #2000).
+  return [...new Set(tags.filter(tag => !/[\u0621-\u064A][a-z]|[A-Za-z][\u0621-\u064A]|[\u0621-\u064A] +[a-z]+ +[\u0621-\u064A]/.test(String(tag || ""))).map(tag => {
     const t = String(tag || "").trim();
     if (!/^[\u0621-\u064A]+( [\u0621-\u064A]+)+$/.test(t) || text.includes(t) || used.includes(t) || Object.values(glossary).includes(t)) return t;
     const flat = normalizeArabic(t).replace(/ /g, "");

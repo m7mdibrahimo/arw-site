@@ -2,6 +2,20 @@
  "_comment": "ترجمات غلط لقاها المراجع الآلي بعد النشر، وبتتعرض على الموديل لما نفس الجملة الإنجليزية تيجي تاني (scripts/second-look.ts)",
  "lessons": [
   {
+   "en": "was right there cheering her on",
+   "wrong": "بمساعدة",
+   "right": "وسط تشجيع من",
+   "times": 1,
+   "at": "2026-12-31T16:23:39.911Z"
+  },
+  {
+   "en": "push the limits of",
+   "wrong": "دفع الحدود",
+   "right": "تجاوز حدود",
+   "times": 1,
+   "at": "2026-12-31T16:23:39.911Z"
+  },
+  {
    "en": "we should be wrestlers before doing",
    "wrong": "الاحترام الحقيقي للمهنة يأتي أولا",
    "right": "أن المصارعين يجب أن يكونوا مصارعين أولا",
