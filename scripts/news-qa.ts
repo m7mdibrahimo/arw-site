@@ -1207,6 +1207,25 @@ export function revealerInTitle(title: string, body: string, names: Record<strin
   return !who || t.includes(who) ? t : `${who} ${open[1] ? "تكشف" : "يكشف"} ${m[1]}`;
 }
 
+/** «الكشف عن المشاركة الأخيرة في نزال السلالم…» for "Final Entrant Revealed for …" (Kelani Jordan, INCIDENTS #1992): it reads as somebody's last match
+ *  and hides the name. The title names the entrant — only when the opening paragraph says exactly one glossary name joined or was chosen. */
+export function finalEntrantNamed(title: string, body: string, names: Record<string, string>): string {
+  const t = String(title || "");
+  const m = t.match(/^(?:كشف|الكشف عن|الإعلان عن|إعلان) (?:هوية |اسم )?(?:المشارك الأخير|المشارك(ة) الأخيرة) في (.+)$/);
+  if (!m) return t;
+  const open = String(body || "").trim().split("\n")[0];
+  const known = Object.values(names).filter((n) => n.includes(" ")).sort((a, b) => b.length - a.length);
+  const who = new Set<string>();
+  for (const j of open.matchAll(/(?<![ء-ي])(?:انضمام|اختيار|إضافة|يختار|اختار) (?:(?:المصارعة?|النجمة?) )?/g)) {
+    const rest = open.slice(j.index! + j[0].length);
+    const n = known.find((k) => rest.startsWith(k) && !/^[ء-ي]/.test(rest.slice(k.length)));
+    if (n) who.add(n);
+  }
+  if (who.size !== 1) return t;
+  const [name] = who;
+  return t.includes(name) ? t : m[1] ? `${name} تكمل قائمة المشاركات في ${m[2]}` : `${name} يكمل قائمة المشاركين في ${m[2]}`;
+}
+
 /** «سيعود إلى الحلبة قريبا» for "I'll be back when I'm back" (Logan Paul, INCIDENTS #1867): the word «قريبا» goes when the source gives no time at all. */
 export function returnSoonNotInSource(text: string, source: string): string {
   if (/\b(?:soon|sooner|shortly|near(?:ly|ing)?|close|closer|imminent|before long|any (?:day|time|week)|(?:next|coming|few|couple(?: of)?) (?:days?|weeks?|months?)|around the corner|not (?:too )?far|very quickly|days|weeks)\b/i.test(source)) return text;
