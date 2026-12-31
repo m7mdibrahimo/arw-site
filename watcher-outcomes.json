@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2361068/wwe-aaa-la-catalina-involved-auto-collision-shares-warning-seat-belts": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T16:43:43.446Z"
+ },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2374,10 +2379,5 @@
   "tries": 4,
   "lastTry": "2026-12-24T00:34:17.372Z",
   "checks": "3ac459828e"
- },
- "https://www.fightful.com/wrestling/wwe-smackdown-12-18-viewership-drops-remains-over-one-million-viewers": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T01:05:56.008Z"
  }
 }
