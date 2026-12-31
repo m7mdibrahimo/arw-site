@@ -511,6 +511,24 @@ export function editMakesWomenMasculine(find: string, replace: string, text: str
     || womenOnFile().some(n => new RegExp(`(?<![ء-ي])[وفبل]?${n.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![ء-ي])`).test(text));
 }
 
+/**
+ * «كان يعلم بما أمره، وكنت أسافر بين الولايات» → «كان يعلم بما أتم السفر بسببه»: a "spelling fix" of one word in Lio Rush's quotation
+ * rewrote the sentence and lost his travels between states (INCIDENTS #1998). True when an edit inside a quotation calls itself a
+ * spelling fix but drops two or more other words that its reason never mentions.
+ */
+export function spellingFixCutsQuote(find: string, replace: string, reason: string, text: string): boolean {
+  if (!/إملائي|مطبعي/.test(reason) || /المصدر|مكرر|تكرار/.test(reason)) return false;
+  const at = text.indexOf(find);
+  if (at === -1) return false;
+  const before = text.slice(text.lastIndexOf("\n", at - 1) + 1, at) + find.slice(0, 1);
+  const quoted = /^>/.test(before) || before.lastIndexOf("«") > before.lastIndexOf("»") || (before.match(/["“”]/g) || []).length % 2 === 1;
+  if (!quoted) return false;
+  const words = (t: string) => (t.match(/[ء-ي]{3,}/g) || []).map(w => normAr(w).replace(/^[وف]?(?:بال|لل|ال|[بلك])?(?=[ء-ي]{3})/, ""));
+  const kept = words(replace), named = words(reason);
+  const near = (w: string, list: string[]) => list.some(k => levenshtein(k, w) <= Math.max(1, Math.floor(Math.max(k.length, w.length) * 0.4)));
+  return words(find).filter(w => !near(w, kept) && !named.includes(w)).length >= 2;
+}
+
 /** `judged`: a second question compared this very edit with the source and agreed, so «ليعنا الله» may become «كان الله في عوننا». */
 export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourceText = "", judged = false): { article: ArticleDraft; applied: ProofEdit[] } {
   const out = { title: article.title, body: article.body, tags: [...article.tags] };
@@ -548,6 +566,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if (e.field !== "tags" && editBreaksShowSentence(find, replace, out[e.field])) continue;
     if (e.field !== "tags" && editRepeatsWords(find, replace, out[e.field])) continue;
     if (editMakesWomenMasculine(find, replace, `${article.title}\n${article.body}`)) continue;
+    if (e.field === "body" && !judged && spellingFixCutsQuote(find, replace, e.reason || "", out.body)) continue;
     if (e.field === "body" && editAddsADate(find, replace, `${article.title}\n${article.body}`)) continue;
     if (e.field !== "tags" && editDropsTheVerb(find, replace, out[e.field])) continue;
     // "يُذكر أن" (it is worth noting) is not "يتذكر" (remembers) — seen in testing.
