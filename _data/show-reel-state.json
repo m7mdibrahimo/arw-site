@@ -6720,15 +6720,12 @@
     "instagram_reel": true,
     "instagram_story": true,
     "title": "عرض سي ام ال ال دومينغو فاميليار 06.12.2026 مترجم",
-    "lastAttempt": 1798673531427,
-    "errors": {
-      "tiktok": "تيك توك لسه بيجهز الفيديو عن طريق Buffer."
-    },
-    "processing": [
-      "tiktok"
-    ],
+    "lastAttempt": 1798689133151,
+    "errors": {},
+    "processing": [],
     "reviewPlatforms": [],
-    "needsReview": false
+    "needsReview": false,
+    "tiktok": true
   },
   "20261210121723-cmll-lunes-clasico-07-12-2026": {
     "publishedAt": 1796899600020,
