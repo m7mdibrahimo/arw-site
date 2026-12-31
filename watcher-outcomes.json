@@ -1,36 +1,41 @@
 {
+ "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T00:34:19.730Z"
+ },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T00:30:10.690Z"
+  "at": "2026-12-31T00:34:19.581Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T00:30:10.494Z"
+  "at": "2026-12-31T00:34:19.327Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال على بطولة WWE للفرق، الحدث الرئيسي (Main Event): نزال داخل القفص الحديدي — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2026-12-31T00:34:18.514Z",
+  "tries": 17,
+  "lastTry": "2026-12-31T00:34:18.514Z",
+  "checks": "1bb5678ad2"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T00:30:09.754Z"
+  "at": "2026-12-31T00:33:47.964Z"
  },
  "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T00:30:09.138Z"
+  "at": "2026-12-31T00:33:47.168Z"
  },
  "https://www.ringsidenews.com/willie-mack-accuses-tna-singling-him-out-xpw-booking-while-other-wrestlers-got-pass": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-31T00:23:07.294Z"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال على بطولة WWE للفرق، المواجهة السابعة: نزال على بطولة الولايات المتحدة — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-31T00:11:49.948Z",
-  "tries": 16,
-  "lastTry": "2026-12-31T00:11:49.948Z",
-  "checks": "a05fa3bef3"
  },
  "https://www.fightful.com/wrestling/allie-katch-tops-2026-qwi-200-aaron-rourke-vipress-dark-sheik-gisele-shaw-indi-hartwell-more-round-out-top-ten": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2389,10 +2394,5 @@
   "tries": 1,
   "lastTry": "2026-12-23T17:03:59.320Z",
   "checks": "57c3443594"
- },
- "https://www.wrestlinginc.com/2355053/wwe-nxt-viewership-ratings-december-15-2026": {
-  "reason": "تقرير مشاهدة لعرض قديم (2026-12-15)",
-  "retry": false,
-  "at": "2026-12-23T16:37:44.544Z"
  }
 }
