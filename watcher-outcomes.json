@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/ufc-moving-directly-aew-collisions-time-slot-eight-straight-weeks": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T23:26:02.045Z",
+  "tries": 1,
+  "lastTry": "2026-12-31T23:05:20.062Z",
+  "checks": "75029a814f"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -38,14 +46,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-31T23:24:57.202Z"
- },
- "https://www.ringsidenews.com/ufc-moving-directly-aew-collisions-time-slot-eight-straight-weeks": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Tony Khan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-31T23:05:20.062Z",
-  "tries": 1,
-  "lastTry": "2026-12-31T23:05:20.062Z",
-  "checks": "75029a814f"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
