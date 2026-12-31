@@ -2,45 +2,45 @@
  "https://www.fightful.com/wrestling/noah-the-new-year-eve-results-12-31-26-new-ghc-heavyweight-champion-jack-morris-returns": {
   "reason": "المراجعة رفضته: العنوان فيه «جاك موريس» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
   "retry": true,
-  "at": "2026-12-31T16:28:38.793Z",
-  "tries": 1,
-  "lastTry": "2026-12-31T16:28:38.793Z",
-  "checks": "83cb855e04"
+  "at": "2026-12-31T16:33:06.042Z",
+  "tries": 2,
+  "lastTry": "2026-12-31T16:33:06.042Z",
+  "checks": "7b82a0739a"
  },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T16:27:26.190Z"
+  "at": "2026-12-31T16:32:25.703Z"
  },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T16:27:25.790Z"
+  "at": "2026-12-31T16:32:25.097Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T16:27:25.601Z"
+  "at": "2026-12-31T16:32:24.810Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T16:27:25.500Z"
+  "at": "2026-12-31T16:32:24.645Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T16:27:25.379Z"
+  "at": "2026-12-31T16:32:24.455Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T16:27:25.166Z"
+  "at": "2026-12-31T16:32:24.125Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T16:27:24.440Z"
+  "at": "2026-12-31T16:32:22.961Z"
  },
  "https://www.fightful.com/wrestling/lizzy-rain-talks-progress-wrestling-return-says-it-was-an-absolute-dream": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
