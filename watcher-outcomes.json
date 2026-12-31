@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/former-wwe-stars-arrested-protecting-randy-orton-fan-attack": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T22:50:27.756Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2356,10 +2361,5 @@
   "tries": 27,
   "lastTry": "2026-12-24T07:16:27.669Z",
   "checks": "37cd757d7e"
- },
- "https://www.fightful.com/wrestling/njpws-oskar-returning-to-wxw-germany-in-2027": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T05:59:34.572Z"
  }
 }
