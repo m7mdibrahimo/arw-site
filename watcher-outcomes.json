@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/willie-mack-accuses-tna-singling-him-out-xpw-booking-while-other-wrestlers-got-pass": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T00:23:07.294Z"
+ },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2389,13 +2394,5 @@
   "reason": "تقرير مشاهدة لعرض قديم (2026-12-15)",
   "retry": false,
   "at": "2026-12-23T16:37:44.544Z"
- },
- "https://www.fightful.com/wrestling/mr-elegance-re-signs-with-tna-wrestling": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T16:30:29.391Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T16:03:29.730Z",
-  "checks": "64d20128be"
  }
 }
