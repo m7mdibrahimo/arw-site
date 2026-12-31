@@ -1,38 +1,43 @@
 {
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-columbus-ga-12-30": {
-  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+ "https://www.fightful.com/wrestling/wwe-wants-to-use-hornswoggle-again-in-the-future": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2026-12-31T19:34:45.710Z"
+  "at": "2026-12-31T19:41:07.482Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-columbus-ga-12-30": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T19:39:03.462Z"
  },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:34:45.212Z"
+  "at": "2026-12-31T19:39:03.054Z"
  },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:34:44.627Z"
+  "at": "2026-12-31T19:39:02.515Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:34:44.343Z"
+  "at": "2026-12-31T19:39:02.212Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:34:44.190Z"
+  "at": "2026-12-31T19:39:02.069Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:34:44.008Z"
+  "at": "2026-12-31T19:39:01.902Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:34:43.692Z"
+  "at": "2026-12-31T19:39:01.613Z"
  },
  "https://www.ringsidenews.com/aew-announces-price-increase-myaew-streaming-service-starting-february-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2374,10 +2379,5 @@
   "tries": 3,
   "lastTry": "2026-12-24T02:44:27.886Z",
   "checks": "7ae5737fa1"
- },
- "https://www.fightful.com/wrestling/gcw-the-collective-expands-to-four-days-during-aew-revolution-weekend": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T03:23:27.221Z"
  }
 }
