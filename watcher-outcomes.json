@@ -2,22 +2,32 @@
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T02:02:59.567Z"
+  "at": "2026-12-31T02:06:39.145Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T02:02:59.422Z"
+  "at": "2026-12-31T02:06:39.040Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T02:02:59.251Z"
+  "at": "2026-12-31T02:06:38.915Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T02:02:58.958Z"
+  "at": "2026-12-31T02:06:38.699Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T02:06:37.879Z"
+ },
+ "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T02:06:37.194Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Talla Tonga",
@@ -26,16 +36,6 @@
   "tries": 21,
   "lastTry": "2026-12-31T02:02:58.039Z",
   "checks": "2d4f2afee0"
- },
- "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T02:02:15.736Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T02:02:14.815Z"
  },
  "https://www.ringsidenews.com/willie-mack-accuses-tna-singling-him-out-xpw-booking-while-other-wrestlers-got-pass": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
