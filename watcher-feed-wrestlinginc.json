@@ -1,5 +1,15 @@
 [
   {
+    "id": 2161342178,
+    "link": "https://www.wrestlinginc.com/2360808/tna-victory-road-2027-announces-tv-special/",
+    "date": "Thu, 31 Dec 2026 14:00:00 +0000",
+    "date_gmt": "2026-12-31T14:00:00.000Z",
+    "title": {
+      "rendered": "TNA Announces Victory Road 2027 As TV Special"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-announces-victory-road-2027-as-tv-special/l-intro-1798711250.jpg"
+  },
+  {
     "id": 5027469327,
     "link": "https://www.wrestlinginc.com/2357042/wwe-matt-hardy-hazing-miz/",
     "date": "Thu, 31 Dec 2026 13:30:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Dave Meltzer & Bryan Alvarez Speculate On Roman Reigns' WWE Return, First Match Back"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/dave-meltzer-bryan-alvarez-speculate-on-roman-reigns-wwe-return-first-match-back/l-intro-1798582575.jpg"
-  },
-  {
-    "id": 3248258326,
-    "link": "https://www.wrestlinginc.com/2359519/wwe-nxt-stalwart-shawn-spears-posts-possible-retirement-announcement/",
-    "date": "Tue, 29 Dec 2026 22:05:23 +0000",
-    "date_gmt": "2026-12-29T22:05:23.000Z",
-    "title": {
-      "rendered": "WWE NXT Stalwart Shawn Spears Posts Possible Retirement Announcement"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-stalwart-shawn-spears-posts-possible-retirement-announcement/l-intro-1798581814.jpg"
   }
 ]
