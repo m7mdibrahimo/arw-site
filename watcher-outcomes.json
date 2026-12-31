@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/alarming-statistic-about-njpw-strong-womens-championship": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، المصدر بيقول إن اللقب اتنقل (recaptured / captured / new champions) والخبر كتبه «تدافع ويندسور عن لقبها سوى مرة واحدة فقط، وذلك أمام سايا إيدا في عرض STARDOM American Dream يوم 17 أبريل، مما ي» كأن الأبطال احتفظوا بيه — اكتب مين انتزع اللقب من مين",
+  "retry": true,
+  "at": "2026-12-31T03:31:33.696Z",
+  "tries": 1,
+  "lastTry": "2026-12-31T03:31:33.696Z",
+  "checks": "99353a37c3"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2377,10 +2385,5 @@
   "tries": 1,
   "lastTry": "2026-12-23T17:37:56.482Z",
   "checks": "620d8e1b7d"
- },
- "https://www.fightful.com/wrestling/vampiro-is-50-50-on-modern-wrestling-i-think-the-industry-has-changed-too-quick": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T17:38:55.579Z"
  }
 }
