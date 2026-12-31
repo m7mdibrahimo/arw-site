@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/tko-announces-long-term-florida-partnership-and-new-state-of-the-art-wwe-peformance-center/": {
-    "matchedFile": "20261208162134-عودة-عرض-wrestlemania-وroyal-rumble-إلى-أورلاندو-ضمن-صفقة-ضخمة-مع-tko.md",
-    "reason": "الخبر الجديد ينقل نفس الإعلان الرسمي عن الشراكة بين TKO وولاية فلوريدا وبناء مركز الأداء الجديد وتفاصيله بنفس المعطيات المذكورة في الخبر رقم [0].",
-    "at": "2026-12-08T14:25:17.321Z"
-  },
   "https://www.ringsidenews.com/triple-h-reacts-wwes-new-100-million-performance-center-announcement/": {
     "matchedFile": "20261208162134-عودة-عرض-wrestlemania-وroyal-rumble-إلى-أورلاندو-ضمن-صفقة-ضخمة-مع-tko.md",
     "reason": "الخبر الجديد يغطي نفس إعلان مركز أداء WWE الجديد بقيمة 100 مليون دولار وتصريحات تريبل إتش بشأنه، وهو نفس الحدث والتفاصيل التي تم تناولها بالفعل في الخبر رقم 1.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20261230181815-إيفري-ستايلز-يؤكد-توقيعه-عقدا-ضمن-برنامج-wwe-id.md",
     "reason": "الخبر الجديد يعالج نفس الحدث والتصريحات تماما التي أدلى بها إيفري ستايلز في بودكاست Talk N' Shop بشأن تعاقده مع برنامج WWE ID وعمله في TNA، وهو مطابق لما ورد في الخبر المنشور رقم 0.",
     "at": "2026-12-31T17:59:43.105Z"
+  },
+  "https://www.ringsidenews.com/reason-marina-shafir-pulled-stardom-new-year-dream-2027/": {
+    "matchedFile": "20261230134508-جيمي-هايتر-تحل-محل-مارينا-شافير-في-نزال-بطولة-iwgp-للسيدات-ضمن-عرض-stardom-new-year-dream-2027.md",
+    "reason": "الخبر الجديد يعالج نفس الحدث تماماً (استبعاد مارينا شافير من عرض STARDOM New Year Dream 2027 وحلول جيمي هايتر مكانها بسبب مشاكل السفر) وهو مغطى بالكامل في الخبر المنشور رقم 0.",
+    "at": "2026-12-31T18:58:05.035Z"
   }
 }
