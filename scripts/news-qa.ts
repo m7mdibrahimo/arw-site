@@ -6036,6 +6036,11 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
   // glossary name with that surname has its first name in the source and this one's first name is not, it
   // counts even once.
   const word = (w: string) => new RegExp(`\\b${w.toLowerCase()}\\b`).test(src);
+  // The source's own spelling of the same man is not a relative: «Tala Tonga» for Talla Tonga, next to Tama Tonga, had the
+  // Nashville results refused 21 times (INCIDENTS #1993). Only a doubled letter may differ, so Tama never passes for Talla.
+  const single = (w: string) => w.toLowerCase().replace(/(.)\1+/g, "$1");
+  const sameManOtherSpelling = (first: string, last: string) =>
+    [...src.matchAll(new RegExp(`\\b([a-z]{3,})\\s+${last.toLowerCase()}\\b`, "g"))].some(m => single(m[1]) === single(first));
   const bySurname = new Map<string, [string, string][]>();
   for (const [en, ar] of Object.entries(glossary)) {
     const parts = en.split(/\s+/);
@@ -6046,7 +6051,8 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
   for (const [en, ar] of Object.entries(glossary)) {
     const parts = en.split(/\s+/);
     const kin = parts.length === 2 ? bySurname.get(parts[1].toLowerCase()) || [] : [];
-    if (named.has(ar) && kin.length > 1 && !word(parts[0]) && kin.some(([first, kar]) => kar !== ar && word(first))) {
+    if (named.has(ar) && kin.length > 1 && !word(parts[0]) && kin.some(([first, kar]) => kar !== ar && word(first))
+      && !kin.some(([first, kar]) => kar === ar && word(first)) && !sameManOtherSpelling(parts[0], parts[1])) {
       // «وداستن رودس»: a one-letter prefix is part of the written word
       const at = text.search(new RegExp(`(?<![ء-ي])(?:[وبلفك])?${ar}(?![ء-ي])`));
       if (at !== -1) { found.push(en); continue; }
