@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/paige-collett-roasts-troll-who-said-he-wouldnt-sniff-her-ass-even-if-she-paid-him": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T18:18:48.361Z"
+ },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2374,10 +2379,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T02:23:12.987Z"
- },
- "https://www.fightful.com/uncategorized/blake-monroe-expected-to-become-creative-priority": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:19:00.198Z"
  }
 }
