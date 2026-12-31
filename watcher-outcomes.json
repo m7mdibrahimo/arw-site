@@ -1,23 +1,43 @@
 {
+ "https://www.fightful.com/wrestling/hog-wrestling-announces-hardy-party-for-aew-revolution-weekend": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T02:32:04.757Z"
+ },
+ "https://www.fightful.com/wrestling/346286-the-usos-d-von-dudley": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T02:30:56.078Z"
+ },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T02:26:50.391Z"
+  "at": "2026-12-31T02:30:13.392Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T02:26:50.217Z"
+  "at": "2026-12-31T02:30:13.258Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T02:26:50.005Z"
+  "at": "2026-12-31T02:30:13.093Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T02:26:49.655Z"
+  "at": "2026-12-31T02:30:12.812Z"
+ },
+ "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T02:30:11.720Z"
+ },
+ "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T02:30:10.841Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
   "reason": "المراجعة رفضته: سطر نتيجة لازق اسم الفائز باسم الخاسر («هزمت ريو بولين») — اكتب «فاز X على Y» أو «هزم X خصمه Y»",
@@ -26,16 +46,6 @@
   "tries": 22,
   "lastTry": "2026-12-31T02:26:48.544Z",
   "checks": "6f8bb32fac"
- },
- "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T02:26:13.047Z"
- },
- "https://www.fightful.com/wrestling/kenny-omega-says-opportunity-to-headline-wrestle-kingdom-21-came-out-of-nowhere-feels-hell-never-be-able-to-repay-njpw-for-trusting-him-in-big-matches": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-31T02:26:11.940Z"
  },
  "https://www.wrestlinginc.com/2357039/wwe-la-knight-eli-drake-nearly-known": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2375,21 +2385,5 @@
   "tries": 5,
   "lastTry": "2026-12-23T17:33:19.266Z",
   "checks": "620d8e1b7d"
- },
- "https://www.wrestlinginc.com/2355403/wwe-raw-john-cena-classic-ratings-viewership-report": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T17:16:58.697Z",
-  "tries": 2,
-  "lastTry": "2026-12-23T16:55:23.171Z",
-  "checks": "57c3443594"
- },
- "https://www.fightful.com/wrestling/orange-cassidy-says-he-has-been-going-through-a-little-bit-of-an-identity-crisis-lately": {
-  "reason": "المراجعة رفضته: اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-23T17:15:12.267Z",
-  "tries": 3,
-  "lastTry": "2026-12-23T17:15:12.267Z",
-  "checks": "57c3443594"
  }
 }
