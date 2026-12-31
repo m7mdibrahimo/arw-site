@@ -29,6 +29,11 @@
   "retry": false,
   "at": "2026-12-31T13:08:14.974Z"
  },
+ "https://www.ringsidenews.com/wwes-backstage-reaction-tyra-mae-steeles-megalomaniacal-thots-rant": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T13:07:01.349Z"
+ },
  "https://www.ringsidenews.com/aaa-star-la-catalina-involved-car-accident": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2371,10 +2376,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T19:16:09.857Z"
- },
- "https://www.ringsidenews.com/krisstas-sister-reveals-multiple-fractures-updates-laksmy-airams-conditions-fatal-car-crash": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T18:59:46.767Z"
  }
 }
