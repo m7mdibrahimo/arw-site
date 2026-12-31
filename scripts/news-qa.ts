@@ -312,6 +312,9 @@ export function fixPeopleDuals(text: string): string {
 export function fixPlainDuals(text: string): string {
   if (!text) return text;
   const noDualAfter = `(?![${AR}])(?!\\s+[${AR}]+(?:ين|ان)(?![${AR}]))`;
+  // «سوى ثلاث مواجهات فقط، انتهت اثنتان منها بتغيير»: the model's repair only swapped one dual for another («مواجهتان منها»)
+  // and refused the NJPW STRONG title story in every try (INCIDENTS #1995). Two of three are most of them.
+  text = text.replace(new RegExp(`((?<![${AR}])[وفبل]?ثلاث(?:ة)?\\s+(?:مواجهات|مباريات|نزالات)(?![${AR}])[^.\\n]{0,80}?[${AR}]\\S*\\s+)(?:اثنتان|اثنان|مواجهتان|مباراتان|نزالان)\\s+منها(?![${AR}])`, "g"), "$1معظمها");
   return text
     // «عرض X وY التمهيديان لعرض Worlds End»، «أقيم العرضان متتاليين»، «حقق العرضان أعلى أرقام لهما»: refused the joint
     // Dynamite/Collision ratings report in every try for 16 hours (INCIDENTS #1848)
@@ -4644,11 +4647,12 @@ const SOURCE_CLAIMS: { label: string; ar: RegExp; en: RegExp; source: RegExp }[]
  * if the champions kept them (Kofi/Full Gear story, INCIDENTS #1335). When the source says the belts changed hands
  * (recaptured / captured / won the … titles / new champions / dethroned / "We are your … Champions") and never says
  * «retain», a story that only says «دافع … أمام» / "defended … against" with no word for the change is refused.
+ * A champion who really kept the belt once («her only successful title defense came against …») is not such a story (INCIDENTS #1995).
  * Returns the phrase.
  */
 export function titleChangeWrittenAsDefense(text: string, source: string, lang: "ar" | "en" = "ar"): string {
   const src = String(source || "");
-  if (/\bretain(?:s|ed|ing)?\b|\bsuccessfully defended\b|\bstill champions?\b/i.test(src)) return "";
+  if (/\bretain(?:s|ed|ing)?\b|\bsuccessfully defended\b|\bsuccessful (?:title |championship )?defen[cs]es?\b|\bstill champions?\b/i.test(src)) return "";
   if (!/\b(?:re)?captur(?:e|es|ed|ing) (?:the |their |his |her )?[^.\n]{0,40}\b(?:titles?|championships?|belts?|gold)\b|\bwon the [^.\n]{0,40}\b(?:titles?|championships?|belts?)\b|\bnew [^.\n]{0,30}\bchampions?\b|\bdethron(?:e|es|ed|ing)\b|\bwe are (?:your|the) [^.\n]{0,40}\bchampions?\b|\btitle change\b/i.test(src)) return "";
   const t = String(text || "").replace(/https?:\/\/\S+/g, " ");
   if (lang === "en") {
