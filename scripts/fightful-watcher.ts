@@ -3038,6 +3038,30 @@ function womenNames(): string[] {
   return WOMEN_NAMES!;
 }
 /**
+ * «دافع داميان بريست عن لقبه بنجاح ضد…», «انتهى النزال بفوز كودي رودز على…»: every try words it another way (Nashville results,
+ * INCIDENTS #1993), so the winner is read from the source's own result line. Only when one line has both sides of the match, the
+ * glossary knows every winner on it, and the first person after the sentence's winning verb is one of them.
+ */
+function winnerFromSourceLine(part: string, end: number, sentence: string, heading: string, wins: string[][], names: Record<string, string>, women: string[]): string {
+  const verb = /(?<![ء-ي])و?(?:فاز|فازت|بفوز|بانتصار|دافع|دافعت|احتفظ|احتفظت|انتصر|انتصرت|نجح|نجحت|حسم|حسمت|حافظ|حافظت)(?![ء-ي])/.exec(sentence);
+  if (!verb || /(?<![ء-ي])(?:خسر|خسرت|خسارة|هزيمة)(?![ء-ي])/.test(sentence)) return part;
+  const after = sentence.slice(verb.index);
+  const people = Object.entries(names || {}).filter(([en, ar]) => en && ar && /[ء-ي]/.test(ar) && ar.trim().includes(" ") && after.includes(ar.trim()));
+  const line = wins.filter(([w, l]) => people.some(([en]) => inLines([w], [en])) && people.some(([en]) => inLines([l], [en])));
+  if (line.length !== 1) return part;
+  let side = line[0][0].replace(/^[^:]*:\s*/, "").replace(/\((?:c|C)\)/g, " ").trim();
+  side = (/^[^()]*\(([^()]+)\)\s*$/.exec(side) || [])[1] || side; // «The MFTs (Tama Tonga & Tala Tonga)»
+  const who = side.split(/\s*(?:,|&|\band\b)\s*/).map((n) => n.trim()).filter(Boolean).map((n) => (names[n] || "").trim());
+  if (!who.length || who.some((ar) => !ar || !after.includes(ar))) return part;
+  const firstPerson = people.map(([, ar]) => ar.trim()).sort((a, b) => after.indexOf(a) - after.indexOf(b) || b.length - a.length)[0];
+  // «فريق إم إف تي (تاما تونغا وتالا تونغا)»: the team is in the glossary too, so it may stand first
+  const firstEn = people.filter(([, ar]) => ar.trim() === firstPerson).map(([en]) => en);
+  if (!who.includes(firstPerson) && (!inLines([line[0][0]], firstEn) || inLines([line[0][1]], firstEn))) return part;
+  const she = /سيدات/.test(heading) || who.every((w) => women.includes(w));
+  const label = who.length > 1 ? (she ? "الفائزات" : "الفائزون") : she ? "الفائزة" : "الفائز";
+  return `${part.slice(0, end)}\n\n🏆 **${label}:** ${who.join(" و")}${part.slice(end)}`;
+}
+/**
  * A results report whose matches say who won in their sentence but carry no «🏆 الفائز» line: Wrestling Open RI of 21 December
  * was refused try after try, though the source is six plain «X def. Y» lines (INCIDENTS #1874). The line is written from
  * the match's own sentence, only when a source result line has that wrestler on its WINNING side; anything less sure stays refused.
@@ -3059,7 +3083,8 @@ export function restoreWinnerLines(sourceLines: string, body: string, names: Rec
     if (!head || /🏆|🤝|النتيجة\s*:|الفائز/.test(part)) return part;
     const first = part.slice(head[0].length).match(/^\s*([^\n]+)/); // the match's sentence; what follows may tell of another match
     const m = first && WINNER_SENTENCES.map((re) => first[1].match(re)).find(Boolean);
-    if (!first || !m) return part;
+    if (!first) return part;
+    if (!m) return winnerFromSourceLine(part, head[0].length + first[0].length, first[1], head[1], wins, names, women);
     const who = m[2].trim().replace(/^البطلة?\s+/, "");
     const ens = known(who);
     const own = wins[matches.indexOf(part)];

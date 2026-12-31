@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { checkArticle, splitGluedResult, wrestlerNotInSource } from "../scripts/news-qa.ts";
+import { checkArticle, fixPeopleDuals, splitGluedResult, wrestlerNotInSource } from "../scripts/news-qa.ts";
 import { restoreWinnerLines } from "../scripts/fightful-watcher.ts";
 
 // INCIDENTS #1993: Fightful wrote «Tala Tonga» next to «Tama Tonga», and the right «تالا تونغا» was refused 21 times.
@@ -49,4 +49,26 @@ test("a title kept «بعد فوزه على» and «هزم فريق X فريق Y
   // the story's winner is the source's loser: nothing is written, the check still refuses it
   const wrong = "**المواجهة الأولى: بطولة الولايات المتحدة**\n\nاحتفظ تريك ويليامز باللقب بعد فوزه على داميان بريست.\n";
   assert.equal(restoreWinnerLines(source, wrong), wrong);
+});
+
+test("the winner comes from the source's result line whatever the sentence's wording", () => {
+  const source = "WWE Tag Team Championship: The MFTs (Tama Tonga & Tala Tonga) (c) def. The Street Profits (Angelo Dawkins & Montez Ford) and The War Raiders (Erik & Ivar)\n"
+    + "WWE United States Championship: Damian Priest (c) def. Trick Williams\nSteel Cage Match: Cody Rhodes def. Baron Corbin";
+  const m = (h: string, t: string) => `**${h}**\n${t}\n\n`;
+  const out = restoreWinnerLines(source, m("المواجهة الأولى: بطولة WWE للفرق", "دافع فريق ذا إم إف تي (تاما تونغا وتالا تونغا) عن لقبهم بنجاح ضد فريق ستريت بروفتس (أنجيلو داوكينز ومونتيز فورد).")
+    + m("المواجهة الثانية: بطولة الولايات المتحدة", "دافع داميان بريست عن لقبه بنجاح ضد تريك ويليامز.")
+    + m("الحدث الرئيسي (Main Event): نزال قفص حديدي", "انتهى النزال بفوز كودي رودز على بارون كوربين."));
+  assert.match(out, /🏆 \*\*الفائزون:\*\* تاما تونغا وتالا تونغا\n/);
+  assert.match(out, /🏆 \*\*الفائز:\*\* داميان بريست\n/);
+  assert.match(out, /🏆 \*\*الفائز:\*\* كودي رودز\n/);
+  // the sentence gives the win to the loser, or tells no result: left for the check
+  for (const t of ["انتهى النزال بفوز بارون كوربين على كودي رودز.", "واجه كودي رودز خصمه بارون كوربين داخل القفص."]) {
+    const b = m("الحدث الرئيسي: نزال قفص حديدي", t);
+    assert.equal(restoreWinnerLines(source, b), b);
+  }
+});
+
+test("«واتخذا القرارات» is a plural", () => {
+  assert.equal(fixPeopleDuals("واتخذا القرارات الصحيحة"), "واتخذوا القرارات الصحيحة");
+  assert.equal(fixPeopleDuals("اختيارا موفقا واستعدادا كبيرا"), "اختيارا موفقا واستعدادا كبيرا");
 });
