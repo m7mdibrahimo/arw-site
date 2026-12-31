@@ -1,43 +1,48 @@
 {
+ "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T20:31:47.554Z"
+ },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T20:27:55.063Z"
+  "at": "2026-12-31T20:31:47.233Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-columbus-ga-12-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T20:27:54.865Z"
+  "at": "2026-12-31T20:31:47.012Z"
  },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T20:27:54.396Z"
+  "at": "2026-12-31T20:31:46.501Z"
  },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T20:27:53.780Z"
+  "at": "2026-12-31T20:31:45.825Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T20:27:53.486Z"
+  "at": "2026-12-31T20:31:45.497Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T20:27:53.328Z"
+  "at": "2026-12-31T20:31:45.323Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T20:27:53.136Z"
+  "at": "2026-12-31T20:31:45.116Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T20:27:52.806Z"
+  "at": "2026-12-31T20:31:44.756Z"
  },
  "https://www.fightful.com/wrestling/ar-fox-named-roh-tv-ironman-for-2026-every-tna-title-change-of-2026-more-fight-size": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2365,13 +2370,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-24T04:13:48.615Z"
- },
- "https://www.wrestlinginc.com/2356076/aew-dynamite-darby-allin-ricochet-earns-narrow-win-retain-tnt-title": {
-  "reason": "المراجعة رفضته: تاريخ العرض مش في يومه الأسبوعي — راجع التاريخ من المصدر",
-  "retry": true,
-  "at": "2026-12-24T03:42:55.981Z",
-  "tries": 4,
-  "lastTry": "2026-12-24T03:42:55.981Z",
-  "checks": "d2c846c278"
  }
 }
