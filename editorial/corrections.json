@@ -2,6 +2,23 @@
  "_comment": "Wrong→right fixes applied to EVERY article (title, body, tags) before publishing, and shown to Gemini as spellings to never use. Add a line here whenever a mistake reaches the site; it is then fixed automatically forever. regex:true entries are regular expressions; all entries only match whole Arabic words.",
  "corrections": [
   {
+   "wrong": "(?<a>[أيتنم]?)عتت(?<b>رف|بر|قد|مد|زم|ذر|زل|دي|دى)(?<c>[ء-ي]*)",
+   "right": "$<a>عت$<b>$<c>",
+   "regex": true,
+   "note": "تاء زيادة: «أعتترف» (خبر نيكي بيلا وسيث رولينز، INCIDENTS #1996)"
+  },
+  {
+   "wrong": "بما فيهم",
+   "right": "بمن فيهم",
+   "note": "«بما» لغير الناس (خبر نيكي بيلا، INCIDENTS #1996)"
+  },
+  {
+   "wrong": "أن يتواجه الثنائي(?= (?:مجددا|في|خلال|ضمن|يوم) )",
+   "right": "أن تقام المواجهة",
+   "regex": true,
+   "note": "خصمين مش فريق: «يتواجه الثنائي» بتتفهم إنهم فريق واحد (رولينز وفاتو، INCIDENTS #1996)"
+  },
+  {
    "wrong": "بقطعية",
    "right": "بشكل قاطع",
    "note": "«يرفض بعض الأمور بقطعية» كلمة مش مستخدمة (خبر كيفن أوينز وأنابيب الإضاءة، INCIDENTS #1987)"

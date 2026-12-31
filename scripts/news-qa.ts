@@ -1022,6 +1022,11 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (!found.size) for (const m of src.matchAll(/(?:^|[.!?]["”]?\s)(?:During|On|In) (?:an?|the)(?: (?:recent|latest|new|newest|most recent))? episode of (?:the |his |her |their )?["“]?((?:[A-Z][\w'’&]*)(?: (?:(?:of|the|and|to|in) )?[A-Z][\w'’&]*){0,5})["”]?(?: with (?:(?:and )?[A-Z][\w'’.-]*,? ?){1,8})?,? ?(?=[A-Z][\w'’.-]* |he |she |the )/g)) {
     if (!/\b(?:Raw|RAW|Smack[Dd]own|Dynamite|Collision|Rampage|Impact|iMPACT|Fusion|Main Event|Evolve|Unreal|Dark Side|Saturday Night|Monday Night|Friday Night|Nitro|Thunder|Netflix)\b/.test(m[1])) found.add(m[1]);
   }
+  // «في تصريحات صحفية» for "She appeared on Amazing Arizonans and shared that…", with the closing "please credit Amazing Arizonans"
+  // (Nikki Bella, INCIDENTS #1996): both lines must give the same name, so a wrestling show she appeared on is never taken
+  if (!found.size) for (const m of src.matchAll(/\bappeared on ((?:[A-Z][\w'’&]*)(?: (?:(?:of|the|and|to|in|with) )?[A-Z][\w'’&]*){0,6})(?= (?:and|where|to)\b|[,.])/g)) {
+    if (src.includes(`please credit ${m[1]} `)) found.add(m[1]);
+  }
   // «في لقاء صحفي» for "Speaking with TribSport while promoting…" or "During an interview with OutKick, Austin…" (INCIDENTS #1842): only a story
   // that already says it was an interview takes the name, so an on-screen talk between two wrestlers is never touched
   if (!found.size) {
@@ -2172,7 +2177,7 @@ export function applyCorrections(text: string, corrections = loadCorrections()):
     if (!c.right) out = out.replace(/(\S) {2,}(?=\S)/g, "$1 ");
   }
   // the doubled letter after corrections.json: «سسترز أوف سين» has its own rule there (INCIDENTS #1932)
-  return fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(repeatedPairToPlural(predicateOfAnna(nounAfterPreposition(sinceIsNeverAhead(thingsLeftBehind(rivalPromotionsVerb(out))))))))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
+  return showYearNotSpan(fixDoubledFirstLetter(fixTrioLabelOfFour(fixDroppedBeforeB(fixPlainDuals(fixPeopleDuals(anySubjunctiveDual(womenSubjunctiveDuals(repeatedPairToPlural(predicateOfAnna(nounAfterPreposition(sinceIsNeverAhead(thingsLeftBehind(rivalPromotionsVerb(out)))))))))))))); // last: corrections.json has its own rules for «الثنائي سيشاركان»
 }
 
 function excerptAround(text: string, index: number, len = 0): string {
@@ -5325,6 +5330,15 @@ export function womenPluralForms(text: string): string {
     .replace(/[^.!؟\n]+/g, (sentence) => sentence.search(dual) < 0 ? sentence : sentence
       .replace(dual, (_m, w, p) => w + parts[p])
       .replace(/(?<![ء-ي])([وفبل]?)(بمفرد|وحد|خسارت|هزيمت|فوز|خلف|وراء)هم(?![ء-ي])/g, "$1$2هن"));
+}
+
+/** «في عرض SummerSlam قبل أربعة وعشرين شهرا» for a spoken "at SummerSlam two years ago", in a story that already says «SummerSlam عام 2025»
+ *  (Nikki Bella, INCIDENTS #1996): the show's own year is the true one. Only when the story gives that show one year. Idempotent. */
+export function showYearNotSpan(text: string): string {
+  return String(text || "").replace(/(?<![A-Za-z])([A-Z][A-Za-z]*(?: [A-Z][A-Za-z]*)*) قبل (?:أربعة وعشرين شهرا|عامين|سنتين)(?![ء-ي])/g, (whole, show: string) => {
+    const years = new Set([...text.matchAll(new RegExp(`(?<![A-Za-z])${show} (?:في |ل)?عام (20\\d\\d)(?!\\d)`, "g"))].map((m) => m[1]));
+    return years.size === 1 ? `${show} عام ${[...years][0]}` : whole;
+  });
 }
 
 /** Two women as the subject of a feminine dual: «قبل أن تتحالفا لاحقا وتفوزا على نيكي وبري بيلا» and «إلا أنهما لم تتواجها» refused
