@@ -1,33 +1,38 @@
 {
+ "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2026-12-31T15:26:57.194Z"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:22:58.816Z"
+  "at": "2026-12-31T15:26:56.581Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:22:58.523Z"
+  "at": "2026-12-31T15:26:56.283Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:22:58.361Z"
+  "at": "2026-12-31T15:26:56.120Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:22:58.172Z"
+  "at": "2026-12-31T15:26:55.931Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:22:57.843Z"
+  "at": "2026-12-31T15:26:55.599Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T15:22:56.711Z"
+  "at": "2026-12-31T15:26:54.475Z"
  },
  "https://www.ringsidenews.com/lio-rush-claims-wwe-wanted-him-pretend-he-couldnt-wrestle-raw": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2368,10 +2373,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T21:56:24.553Z"
- },
- "https://www.ringsidenews.com/logan-paul-accuses-floyd-mayweather-cutting-him-out-secret-10-million-boxing-deal": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T21:39:40.380Z"
  }
 }
