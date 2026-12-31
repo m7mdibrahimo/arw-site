@@ -3100,6 +3100,31 @@ export function restoreWinnerLines(sourceLines: string, body: string, names: Rec
   }).join("");
 }
 
+/**
+ * «**المواجهة الأولى: نزال فردي**» with only «🏆 الفائز: كيفن أوينز.» under it (match_without_text, INCIDENTS #1993): the sentence is
+ * written from the source's result line, «فاز كيفن أوينز على غونتر.». Only when one line has exactly the winners the report names
+ * and the glossary knows every person on both sides; anything less sure stays refused.
+ */
+export function sentenceForBareWinner(sourceLines: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP, women: string[] = womenNames()): string {
+  const side = (t: string): string[] | null => {
+    let rest = t.replace(/\((?:c|C)\)/g, " ").trim();
+    // «The MFTs (Tama Tonga & Tala Tonga)» is its members
+    rest = rest.replace(/[^(),]*\(([^()]+)\)/g, (_m, members) => ` & ${members}`);
+    const list = rest.split(/\s*(?:,|&|\band\b)\s*/).map((n) => n.trim()).filter(Boolean).map((n) => (names[n] || "").trim());
+    return list.length && list.every((ar) => /[ء-ي]/.test(ar)) ? list : null;
+  };
+  const results = String(sourceLines || "").replace(/[‘’ʼ]/g, "'").split(/\n+/)
+    .map((l) => l.split(/\s+def\.\s+/i)).filter((p) => p.length === 2 && p[0].length <= 200)
+    .map(([w, l]) => ({ win: side(w.replace(/^[^:]*:\s*/, "")), lose: side(l) }));
+  return String(body || "").replace(/^(\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*\*\*[ \t]*\n(?:[ \t]*\n)*)([ \t]*🏆[^\n:]*:\**[ \t]*)([^\n]+)/gm, (all, head, label, value) => {
+    const said = String(value).replace(/[.\s*]+$/, "").trim();
+    const hit = results.filter(({ win, lose }) => win && lose && win.join(" و") === said);
+    if (hit.length !== 1) return all;
+    const she = hit[0].win!.every((w) => women.includes(w));
+    return `${head}${she ? "فازت" : "فاز"} ${said} على ${hit[0].lose!.join(" و")}.\n\n${label}${value}`;
+  });
+}
+
 /** «🏆 الفائزون: كايلي أليكسا وباريس فان ديل»: a winner line that names only women takes the feminine label (INCIDENTS #1875). */
 export function womenWinnerLabel(body: string, women: string[] = womenNames()): string {
   const byLength = [...women].sort((a, b) => b.length - a.length);
@@ -5777,6 +5802,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     }
   }
   draft = { ...draft, body: splitGluedResult(draft.body) }; // «هزم كيفن أوينز غونتر.» (INCIDENTS #1993)
+  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: sentenceForBareWinner(sourceLines, restoreWinnerLines(sourceLines, draft.body)) }; // after the copy editor and the rewritten sentences (INCIDENTS #1993)
   // again after the copy editor: it wrote «🏆 الفائز: لم يحدد (بسبب الإصابة)» once the first pass was over (INCIDENTS #1734)
   draft = { ...draft, body: noWinnerLines(draft.body) };
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })

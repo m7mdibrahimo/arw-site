@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { checkArticle, fixPeopleDuals, splitGluedResult, wrestlerNotInSource } from "../scripts/news-qa.ts";
-import { restoreWinnerLines } from "../scripts/fightful-watcher.ts";
+import { restoreWinnerLines, sentenceForBareWinner } from "../scripts/fightful-watcher.ts";
 
 // INCIDENTS #1993: Fightful wrote «Tala Tonga» next to «Tama Tonga», and the right «تالا تونغا» was refused 21 times.
 const pad = " Kevin Owens def. Gunther. Shiloh Hill def. Kit Wilson. Steel Cage Match: Cody Rhodes def. Baron Corbin.".repeat(3);
@@ -71,4 +71,19 @@ test("the winner comes from the source's result line whatever the sentence's wor
 test("«واتخذا القرارات» is a plural", () => {
   assert.equal(fixPeopleDuals("واتخذا القرارات الصحيحة"), "واتخذوا القرارات الصحيحة");
   assert.equal(fixPeopleDuals("اختيارا موفقا واستعدادا كبيرا"), "اختيارا موفقا واستعدادا كبيرا");
+});
+
+test("a match with only its winner line gets its sentence from the source", () => {
+  const source = "Kevin Owens def. Gunther\nCharlotte Flair, Tatum Paxley & Giulia def. Fatal Influence (Jacy Jayne, Fallon Henley & Lainey Reid)\nKit Wilson def. Some Unknown Man";
+  const bare = "**المواجهة الأولى: نزال فردي**\n\n🏆 الفائز: كيفن أوينز.\n\n**المواجهة الثانية: نزال فرق**\n\n🏆 **الفائزات:** شارلوت فلير وتايتوم باكسلي وجوليا\n";
+  const out = sentenceForBareWinner(source, bare);
+  assert.ok(out.includes("نزال فردي**\n\nفاز كيفن أوينز على غونتر.\n\n🏆"));
+  assert.ok(out.includes("فازت شارلوت فلير وتايتوم باكسلي وجوليا على جايسي جاين وفالون هينلي ولايني ريد.\n\n🏆"));
+  assert.ok(!checkArticle("نتائج", out, []).some(i => i.code === "match_without_text"));
+  assert.equal(sentenceForBareWinner(source, out), out);
+  // another winner than the source's, or a loser the glossary doesn't know
+  for (const w of ["غونتر", "كيت ويلسون"]) {
+    const b = `**المواجهة الأولى: نزال فردي**\n\n🏆 **الفائز:** ${w}\n`;
+    assert.equal(sentenceForBareWinner(source, b), b);
+  }
 });
