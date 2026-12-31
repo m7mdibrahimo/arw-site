@@ -1,5 +1,15 @@
 [
   {
+    "id": 5027469327,
+    "link": "https://www.wrestlinginc.com/2357042/wwe-matt-hardy-hazing-miz/",
+    "date": "Thu, 31 Dec 2026 13:30:00 +0000",
+    "date_gmt": "2026-12-31T13:30:00.000Z",
+    "title": {
+      "rendered": "Matt Hardy Recalls The Hazing The Miz Faced In His Early WWE Days"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/matt-hardy-recalls-the-hazing-the-miz-faced-in-his-early-wwe-days/l-intro-1798404735.jpg"
+  },
+  {
     "id": 4007703481,
     "link": "https://www.wrestlinginc.com/2357039/wwe-la-knight-eli-drake-nearly-known/",
     "date": "Thu, 31 Dec 2026 02:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE NXT Stalwart Shawn Spears Posts Possible Retirement Announcement"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-nxt-stalwart-shawn-spears-posts-possible-retirement-announcement/l-intro-1798581814.jpg"
-  },
-  {
-    "id": 4708924171,
-    "link": "https://www.wrestlinginc.com/2359466/wwe-club-rey-mysterio-stream-live-event-final-madison-square-garden-msg-match/",
-    "date": "Tue, 29 Dec 2026 21:20:44 +0000",
-    "date_gmt": "2026-12-29T21:20:44.000Z",
-    "title": {
-      "rendered": "Club WWE To Stream Live Event Featuring Rey Mysterio's Final MSG Match"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/club-wwe-to-stream-live-event-featuring-rey-mysterios-final-msg-match/l-intro-1798579114.jpg"
   }
 ]

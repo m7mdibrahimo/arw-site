@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2357042/wwe-matt-hardy-hazing-miz": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T13:44:24.778Z"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2371,10 +2376,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T20:23:52.594Z"
- },
- "https://www.ringsidenews.com/pimpinela-escarlata-confirmed-safe-false-reports-linking-her-fatal-aaa-wrestler-car-crash": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T19:28:24.500Z"
  }
 }
