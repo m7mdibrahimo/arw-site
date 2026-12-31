@@ -34,6 +34,11 @@
   "retry": false,
   "at": "2026-12-31T15:30:44.788Z"
  },
+ "https://www.ringsidenews.com/former-wwe-usa-employee-reveals-he-behind-tweet-that-set-off-tony-khans-jinder-mahal-meltdown": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T15:27:39.082Z"
+ },
  "https://www.ringsidenews.com/lio-rush-claims-wwe-wanted-him-pretend-he-couldnt-wrestle-raw": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2368,10 +2373,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T22:18:52.319Z"
- },
- "https://www.ringsidenews.com/jessy-venturas-condition-revealed-surviving-fatal-car-crash-that-killed-aaa-wrestler-centella": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-23T21:56:24.553Z"
  }
 }
