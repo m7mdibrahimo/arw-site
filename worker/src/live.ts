@@ -41,7 +41,8 @@ export interface Program { key: string; fed: string; ar: string; dur: number; do
 const PLE: [RegExp, string, string, string][] = [
   [/survivor series/i, "survivor-series", "WWE", "سيرفايفر سيريس"], [/royal rumble/i, "royal-rumble", "WWE", "رويال رامبل"],
   [/wrestle\s*mania/i, "wrestlemania", "WWE", "راسلمانيا"], [/summer\s*slam/i, "summerslam", "WWE", "سمرسلام"],
-  [/crown jewel/i, "crown-jewel", "WWE", "كراون جول"], [/saturday night'?s main event/i, "snme", "WWE", "ساترداي نايتس مين إيفنت"],
+  [/crown jewel/i, "crown-jewel", "WWE", "كراون جول"], [/saturday night['’]?s main event/i, "snme", "WWE", "ساترداي نايتس مين إيفنت"],
+  [/sunday night['’]?s main event/i, "sunday-nights-main-event", "WWE", "صنداي نايتس مين إيفنت"],
   [/elimination chamber/i, "elimination-chamber", "WWE", "إليمنيشن تشامبر"], [/money in the bank/i, "money-in-the-bank", "WWE", "موني إن ذا بانك"],
   [/night of champions/i, "night-of-champions", "WWE", "نايت أوف تشامبيونز"], [/backlash/i, "backlash", "WWE", "باكلاش"],
   [/bad blood/i, "bad-blood", "WWE", "باد بلود"], [/wrestlepalooza/i, "wrestlepalooza", "WWE", "راسلبالوزا"], [/clash in /i, "clash", "WWE", "كلاش"],
@@ -57,6 +58,9 @@ const PLE: [RegExp, string, string, string][] = [
   [/grand slam/i, "grand-slam", "AEW", "جراند سلام"],
   [/bound for glory/i, "bound-for-glory", "TNA", "باوند فور جلوري"], [/destination x/i, "destination-x", "TNA", "ديستنيشن إكس"], [/final resolution/i, "final-resolution", "TNA", "فاينال ريزولوشن"],
   [/hard to kill/i, "hard-to-kill", "TNA", "هارد تو كيل"], [/slammiversary/i, "slammiversary", "TNA", "سلاميفرسري"], [/rebellion/i, "rebellion", "TNA", "ريبيليون"],
+  // TNA's monthly shows, only under TNA's own name: read as the weekly show they had its name and its two hours (INCIDENTS #2005)
+  [/\b(?:tna|impact)\b.*\bgenesis\b/i, "tna-genesis", "TNA", "جينيسيس"], [/\b(?:tna|impact)\b.*\bsacrifice\b/i, "tna-sacrifice", "TNA", "ساكريفايس"],
+  [/\b(?:tna|impact)\b.*\bvictory road\b/i, "tna-victory-road", "TNA", "فيكتوري رود"], [/\b(?:tna|impact)\b.*\bturning point\b/i, "tna-turning-point", "TNA", "تيرننج بوينت"],
   [/final battle/i, "final-battle", "ROH", "فاينال باتل"], [/supercard of honor/i, "supercard-of-honor", "ROH", "سوبركارد أوف أونر"], [/death before dishonor/i, "death-before-dishonor", "ROH", "ديث بيفور ديشونر"],
 ];
 const WEEKLY: [RegExp, Program][] = [
@@ -70,11 +74,22 @@ const WEEKLY: [RegExp, Program][] = [
   [/\btna\b|\bimpact\b/i, { key: "tna", fed: "TNA", ar: "تي ان ايه", dur: 120, dow: 4 }],
   [/\broh\b|ring of honor/i, { key: "roh", fed: "ROH", ar: "ار او اتش", dur: 75 }],
 ];
+/** A one-off show with a name of its own that is neither weekly nor a monthly premium show: named by it, no year added. «عرض إيه
+ *  إي دبليو» alone told no visitor which show it was (owner 2026-12-31: «راجع البثوث في الموقع باسمائها», INCIDENTS #2005) */
+const NAMED: [RegExp, Program][] = [
+  [/halftime havoc/i, { key: "aew-halftime-havoc", fed: "AEW", ar: "هافتايم هافوك", dur: 180 }],
+  [/best of dynamite/i, { key: "best-of-dynamite", fed: "AEW", ar: "أفضل ما في داينامايت", dur: 120 }],
+  [/best of collision/i, { key: "best-of-collision", fed: "AEW", ar: "أفضل ما في كوليجن", dur: 120 }],
+  [/\baew\b.*\bmaximum carnage\b(?!.*(?:dynamite|collision))/i, { key: "aew-maximum-carnage", fed: "AEW", ar: "ماكسيمم كارنج", dur: 180 }],
+];
 const NOT_WRESTLING = /\b(?:ufc|bellator|boxing|mma|pfl|one championship|one fight night|bkfc|ksi|misfits|nfl|nba)\b/i;
-const NOT_LIVE_POST = /\b(?:highlights?|results?|press conference|recap|review|predictions?|post[- ]show|kick[- ]?off only|main event)\b/i;
-const FED = /\b(wwe|aew|nxt|tna|impact|roh|njpw|stardom|mlw|nwa|gcw)\b/i;
+const NOT_LIVE_POST = /\b(?:highlights?|results?|press conference|recap|review|predictions?|post[- ]show|public\s*promo|kick[- ]?off only|main event)\b/i;
+/** «Main Event» is WWE's small weekly show, never listed; «Saturday Night's Main Event» is a big one, and the word dropped it
+ *  every time (INCIDENTS #2005) */
+const BIG_MAIN_EVENT = /\b(?:saturday|sunday)\s+night['’]?s\s+main\s+event\b/gi;
+const FED = /\b(wwe|aew|nxt|tna|impact|roh|njpw|stardom|mlw|nwa|gcw|aaa)\b/i;
 /** A federation's name in Arabic letters, for an event that isn't one of the programs above */
-const FED_AR: Record<string, string> = { WWE: "دبليو دبليو إي", AEW: "إيه إي دبليو", NXT: "إن إكس تي", TNA: "تي ان ايه", ROH: "ار او اتش", NJPW: "ان جيه بي دبليو", STARDOM: "ستاردم", MLW: "إم إل دبليو", NWA: "إن دبليو إيه", GCW: "جي سي دبليو" };
+const FED_AR: Record<string, string> = { WWE: "دبليو دبليو إي", AEW: "إيه إي دبليو", NXT: "إن إكس تي", TNA: "تي ان ايه", ROH: "ار او اتش", NJPW: "ان جيه بي دبليو", STARDOM: "ستاردم", MLW: "إم إل دبليو", NWA: "إن دبليو إيه", GCW: "جي سي دبليو", AAA: "ايه ايه ايه" };
 
 const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
 
@@ -87,7 +102,7 @@ export function decodeEntities(s: string): string {
 const stripTags = (s: string) => decodeEntities(String(s || "").replace(/<[^>]*>/g, " ")).replace(/\s+/g, " ").trim();
 
 /** The show's date (its US date, as the sources write it) from a post title: «11/25/26», «November 25th 2026», «25th November 2026» */
-export function titleDate(title: string): string | null {
+export function titleDate(title: string, now = Date.now()): string | null {
   const t = decodeEntities(title);
   // the date written out, with its whole year, before the short one: a post's short date can be mistyped (INCIDENTS
   // 2026-12-14: «WWE Raw John Cena Classic 2026 Live Adfree 12/14/16 December 14th 2026» read as 2016 and was dropped —
@@ -108,6 +123,13 @@ export function titleDate(title: string): string | null {
   }
   m = t.match(/\b(20\d\d)[ .-](\d{2})[ .-](\d{2})\b/);
   if (m) return iso(Number(m[1]), Number(m[2]), Number(m[3]));
+  // the day and month with no year beside them («AEW Best of Dynamite 2026 Live December 30th», dropped: INCIDENTS #2005): the
+  // year that puts it within ten days of now, or no date at all
+  m = t.match(new RegExp(`\\b(${mon})\\s+(\\d{1,2})(?:st|nd|rd|th)\\b`, "i"));
+  if (m) {
+    const y = new Date(now).getUTCFullYear();
+    for (const yy of [y, y + 1, y - 1]) { const d = iso(yy, MONTHS.indexOf(m[1].toLowerCase()) + 1, Number(m[2])); if (d && Math.abs(Date.parse(d) - now) < 10 * 86_400_000) return d; }
+  }
   return null;
 }
 function iso(y: number, mo: number, d: number): string | null {
@@ -129,12 +151,15 @@ function dayFirst(title: string, date: string, dow: number | undefined, now: num
 export interface ShowId { key: string; date: string; program: Program; name: string; extra?: string[] }
 /** Which show a post is about, or null when it isn't a wrestling show (UFC, highlights, a results story…) */
 export function identify(title: string, now = Date.now()): ShowId | null {
-  const t = decodeEntities(title);
-  if (NOT_WRESTLING.test(t) || NOT_LIVE_POST.test(t)) return null;
-  let date = titleDate(t);
+  // the source's note about its own post, first of all: left in, «v2 December 6th 2026 – NJPW…» was named «v2» and «fix …» got a
+  // second page of its own beside the show's (INCIDENTS #2005)
+  const t = decodeEntities(title).replace(/^\s*(?:v\d\s+)?(?:(?:date|time|link)s?\s+)?(?:fix(?:ed)?|updated?|corrected|correction|v\d)\b\s*[–—:|-]*\s*/i, "");
+  if (NOT_WRESTLING.test(t) || NOT_LIVE_POST.test(t.replace(BIG_MAIN_EVENT, " "))) return null;
+  let date = titleDate(t, now);
   if (!date) return null;
   let program: Program | null = null, weekly: RegExp | null = null;
   for (const [re, key, fed, ar] of PLE) if (re.test(t)) { program = { key, fed, ar, dur: 240, ple: true }; break; }
+  if (!program) for (const [re, p] of NAMED) if (re.test(t)) { program = p; break; }
   if (!program) for (const [re, p] of WEEKLY) if (re.test(t)) { program = p; weekly = re; break; }
   if (!program) {
     // another wrestling event: its own words make its key
@@ -1002,7 +1027,31 @@ export function applyManual(auto: Record<string, Show>, m: Manual | null | undef
     if (o.block?.length) s.block = o.block;
     if (o.rev) s.rev = o.rev;
   }
-  return out;
+  return dropShared(out);
+}
+/** The number of the channel a source's link plays: 83 for «…/embed/ch83_HD/» and for «line=83_FHD» */
+function channelOf(u: string): string {
+  const p = playable(u);
+  if (p) return (p.match(/\/embed\/ch(\d{1,4})_/) || [])[1] || "";
+  const o = outerLink(u);
+  try { return o ? (new URL(o).searchParams.get("line") || "").match(/^(?:1080)?(\d{1,4})_/)?.[1] || "" : ""; } catch { return ""; }
+}
+/** One channel can't carry two shows at once: 1max put its «83 FHD» on both TNA and AEW Halftime Havoc of 31 December, 4 AM
+ *  each, so on one of the two it would play the other show (INCIDENTS #2005). Taken off both, as long as each keeps servers of
+ *  its own that play here; the owner's own links are never touched. */
+export function dropShared(shows: Record<string, EffShow>): Record<string, EffShow> {
+  const list = Object.values(shows).filter((s) => !s.hide && s.links?.length);
+  const chans = new Map(list.map((s) => [s, new Set(s.links.map((l) => channelOf(l.u)).filter(Boolean))] as const));
+  const drop = new Map<EffShow, Set<string>>();
+  for (const a of list) for (const b of list) {
+    if (a === b || a.start >= b.end || b.start >= a.end) continue;
+    for (const c of chans.get(a)!) if (chans.get(b)!.has(c)) drop.set(a, (drop.get(a) || new Set()).add(c));
+  }
+  for (const [s, cs] of drop) {
+    const left = s.links.filter((l) => !cs.has(channelOf(l.u)));
+    if (left.some((l) => l.e || playable(l.u))) s.links = left;
+  }
+  return shows;
 }
 
 /** A show with no picture waits off the site (owner 2026-12-11: «مش عايز حاجة من غير صورة»), until this close to its start;
@@ -1273,7 +1322,8 @@ export function pageFile(s: Show): string {
 }
 /** The page file's format: a page written by an older one is written again (INCIDENTS #1537: the program's name without
  *  its date, for the page's title in the search results) */
-export const PAGE_V = 7;   // 7: the English line without the source's upload words («6AM EarlyAir … Adfree», 2026-12-11)
+export const PAGE_V = 8;   // 8: a one-off show named by its own name (#2005)
+// was 7:   // 7: the English line without the source's upload words («6AM EarlyAir … Adfree», 2026-12-11)
 // was 6:   // 6: every page written once more with the start it shows, kept as pageStart (2026-12-11)
 // was 5:   // 5: an event outside the programs named in Arabic by its federation (owner 2026-11-27)
 // was 4:   // 4: the year in a monthly show's name, the date beside the English name (owner 2026-11-26)
