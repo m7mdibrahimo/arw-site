@@ -13,6 +13,7 @@ test("a name's own question mark at the end of a statement stays the name's", ()
 test("a real Arabic question still ends on the Arabic mark", () => {
   assert.equal(autoFix("هل يعود النجم إلى AEW?"), "هل يعود النجم إلى AEW؟");
   assert.equal(autoFix("متى يقام عرض Night of Champions?"), "متى يقام عرض Night of Champions؟");
+  assert.equal(autoFix("من يفوز في عرض Night of Champions?"), "من يفوز في عرض Night of Champions؟");
   assert.equal(autoFix("ما موعد عرض Saturday Night Main Event?"), "ما موعد عرض Saturday Night Main Event؟");
 });
 
