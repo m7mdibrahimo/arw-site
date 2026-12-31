@@ -31461,19 +31461,19 @@
     "kind": "show",
     "slug": "20261231203809-wwe-nxt-29-12-2026-تعليق-عربي",
     "image": "/content/images/73uni5r3kfwgxq0e.jpg",
-    "renderedAt": 1798744031002
+    "renderedAt": 1798742966200
   },
   {
-    "videoUrl": "/videos/reel-20261231203957-tna-xplosion-25-12-2026.mp4",
-    "filename": "reel-20261231203957-tna-xplosion-25-12-2026.mp4",
-    "title": "عرض تي ان ايه اكسبلوجن 25.12.2026 مترجم",
-    "secondaryTitle": "TNA Xplosion 25.12.2026",
-    "description": "عرض تي ان ايه اكسبلوجن مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261231203957-tna-xplosion-25-12-2026",
+    "videoUrl": "/videos/reel-20261231205012-cmll-martes-de-glamour-29-12-2.mp4",
+    "filename": "reel-20261231205012-cmll-martes-de-glamour-29-12-2.mp4",
+    "title": "عرض سي ام ال ال مارتيس دي غلامور 29.12.2026 مترجم",
+    "secondaryTitle": "CMLL Martes De Glamour 29.12.2026",
+    "description": "عرض سي ام ال ال مارتيس دي غلامور مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261231205012-cmll-martes-de-glamour-29-12-2",
     "kind": "show",
-    "slug": "20261231203957-tna-xplosion-25-12-2026",
-    "image": "/content/images/i2a0ps7agd4uof96.jpg",
-    "renderedAt": 1798744131945
+    "slug": "20261231205012-cmll-martes-de-glamour-29-12-2",
+    "image": "/content/images/s39c4h0gsk2l8krn.jpg",
+    "renderedAt": 1798744543400
   },
   {
     "videoUrl": "/videos/reel-20261231204529-cmll-sabados-de-coliseo-26-12-.mp4",
@@ -31485,6 +31485,18 @@
     "kind": "show",
     "slug": "20261231204529-cmll-sabados-de-coliseo-26-12-",
     "image": "/content/images/jky91nmr8n9uepor.jpg",
-    "renderedAt": 1798744232888
+    "renderedAt": 1798744634340
+  },
+  {
+    "videoUrl": "/videos/reel-20261231204828-cmll-domingo-familiar-27-12-20.mp4",
+    "filename": "reel-20261231204828-cmll-domingo-familiar-27-12-20.mp4",
+    "title": "عرض سي ام ال ال دومينغو فاميليار 27.12.2026 مترجم",
+    "secondaryTitle": "CMLL Domingo Familiar 27.12.2026",
+    "description": "عرض سي ام ال ال دومينغو فاميليار مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20261231204828-cmll-domingo-familiar-27-12-20",
+    "kind": "show",
+    "slug": "20261231204828-cmll-domingo-familiar-27-12-20",
+    "image": "/content/images/5nlugyojll1av4ih.jpg",
+    "renderedAt": 1798744723349
   }
 ]
