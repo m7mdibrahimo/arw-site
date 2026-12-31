@@ -1,7 +1,7 @@
 // INCIDENTS #2001 — NOAH The New Year and the Pittsburgh live event were refused for missing winner lines; «ستيف استياك» became «ستاسياد».
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { alignTitleDateToSource, droppedMatchResults, restoreWinnerLines, winnerNameOnly } from "../scripts/fightful-watcher.ts";
+import { alignTitleDateToSource, droppedMatchResults, restoreWinnerLines, titleChangeByMark, winnerLinesNameOnly, winnerNameOnly } from "../scripts/fightful-watcher.ts";
 import { dropHeadlineOnlyFeud } from "../scripts/news-qa.ts";
 import { applyProofEdits, surnameRespelled } from "../scripts/editorial.ts";
 
@@ -61,4 +61,26 @@ test("a respelled surname takes the glossary's form, or its real last letter, al
   assert.equal(surnameRespelled("بول استياك", "بول ستاسياد", "Paul Stasiak", "Paul Stasiak said")?.replace, "بول ستاسياك");
   assert.equal(surnameRespelled("جون مارتن", "جون مارتين", "John Martin", "John Martin said")?.replace, "جون مارتين");
   assert.equal(surnameRespelled("فاز كيفن", "فاز كيفين", "خطأ إملائي", src), null);
+});
+
+// INCIDENTS #2002 — the same two reports, once out
+test("the champion's mark on the loser means the title changed hands", () => {
+  const src = "GHC200 Championship: Ulka Sasaki def. Tetsuya Endo (c)\nGHC Junior Heavyweight Championship: Daiki Odashima def. Kai Fujimura (c)\nWWE United States Championship: Damian Priest (c) def. Trick Williams";
+  const h = "المواجهة الأولى: بطولة";
+  assert.equal(titleChangeByMark(src, m(h, "دافع أولكا ساساكي عن لقبه بنجاح ضد تيتسويا إندو.")), m(h, "فاز أولكا ساساكي باللقب على حساب تيتسويا إندو."));
+  assert.equal(titleChangeByMark(src, m(h, "احتفظ دايكي أوداشيما بلقبه بعد فوزه على كاي فوجيمورا.")), m(h, "فاز دايكي أوداشيما باللقب على حساب كاي فوجيمورا."));
+  assert.equal(titleChangeByMark(src, m(h, "انتزع داميان بريست اللقب من تريك ويليامز.")), m(h, "احتفظ داميان بريست باللقب على حساب تريك ويليامز."));
+  for (const ok of ["دافع داميان بريست عن لقبه بنجاح ضد تريك ويليامز.", "انتزع أولكا ساساكي اللقب من تيتسويا إندو.", "فاز أولكا ساساكي على تيتسويا إندو."]) assert.equal(titleChangeByMark(src, m(h, ok)), m(h, ok));
+});
+
+test("the writer's own winner line loses the companion", () => {
+  assert.equal(winnerLinesNameOnly("🏆 **الفائزة:** رويس كيز (برفقته جايدا باركر)"), "🏆 **الفائز:** رويس كيز");
+  for (const ok of ["🏆 **الفائز:** جوش هولي (البطل الجديد)", "🏆 **الفائزون:** فريق ذا 946 (كارميلو هايز وكروز مونتانا)"]) assert.equal(winnerLinesNameOnly(ok), ok);
+  assert.equal(winnerLinesNameOnly("🏆 **الفائزة:** كيلاني جوردان"), "🏆 **الفائزة:** كيلاني جوردان");
+});
+
+test("a champion beaten by disqualification keeps the title", () => {
+  const h = "المواجهة الأولى: بطولة WWE بلا منازع";
+  assert.equal(titleChangeByMark("Undisputed WWE Championship: Cody Rhodes def. Sami Zayn (c) via DQ", m(h, "دافع بطل WWE بلا منازع كودي رودز عن لقبه ضد سامي زين، وانتهى النزال بفوز كودي رودز بالاستبعاد.")),
+    m(h, "فاز كودي رودز على سامي زين، وانتهى النزال بفوز كودي رودز بالاستبعاد."));
 });

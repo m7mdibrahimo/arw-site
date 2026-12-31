@@ -3088,15 +3088,63 @@ function winnerByFirstNames(part: string, end: number, sentence: string, heading
   const label = who.length > 1 ? (she ? "الفائزات" : "الفائزون") : she ? "الفائزة" : "الفائز";
   return `${part.slice(0, end)}\n\n🏆 **${label}:** ${who.join(" و")}${part.slice(end)}`;
 }
+const BESIDE_WINNER = /\s*\((?:بصحبة|بصحبته|بصحبتها|بمرافقة|بمرافقته|بمرافقتها|برفقة|برفقته|برفقتها|رفقة|ترافقه|يرافقه|ترافقها|يرافقها|ومعه|ومعها|مع)\s[^)]*\)/g;
 /** The name alone: «تشين بالنزال بعد تفوقه», «رويس كيز (بصحبة جايدا باركر)» (labelled a woman for her) and «بطل القارات تشاد غيبل» all stood
  *  on a winner line (INCIDENTS #2001). */
 export function winnerNameOnly(who: string, people: string[]): string {
-  let out = who.replace(/\s*\((?:بصحبة|بمرافقة|برفقة|مع)\s[^)]*\)/g, "").replace(/\s+(?:بالنزال|بالمباراة|بالمواجهة|باللقب|بالبطولة|بعد|إثر|عقب)(?![ء-ي]).*$/, "").trim();
+  let out = who.replace(BESIDE_WINNER, "").replace(/\s+(?:بالنزال|بالمباراة|بالمواجهة|باللقب|بالبطولة|بعد|إثر|عقب)(?![ء-ي]).*$/, "").trim();
   if (/^(?:ال)?(?:بطلة?|حاملة?)\s/.test(out)) {
     const name = people.filter((ar) => out.endsWith(` ${ar}`)).sort((a, b) => b.length - a.length)[0];
     out = name || out.replace(/^البطلة?\s+/, "");
   }
   return out || who;
+}
+/** «🏆 الفائزة: رويس كيز (برفقته جايدا باركر)»: the writer's own winner lines too carry the winner alone, labelled for him. */
+export function winnerLinesNameOnly(body: string, women: string[] = womenNames()): string {
+  return String(body || "").replace(/^(🏆 \*\*)(الفائزة|الفائز|الفائزون|الفائزات)(:\*\* )([^\n]+)$/gm, (all, a, label, b, who) => {
+    const alone = who.replace(BESIDE_WINNER, "").trim();
+    if (!alone || alone === who.trim()) return all;
+    const him = label === "الفائزة" && women.some((w) => who.includes(w)) && !women.some((w) => alone.includes(w));
+    return `${a}${him ? "الفائز" : label}${b}${alone}`;
+  });
+}
+/**
+ * «دافع أولكا ساساكي عن لقبه بنجاح ضد تيتسويا إندو» for «Ulka Sasaki def. Tetsuya Endo (c)»: the champion's mark stood on the loser, so the
+ * title changed hands (NOAH The New Year, INCIDENTS #2002). The opposite, a champion who won written as taking the belt, is put right too.
+ * Only when one source line has a person of each side in its place and a mark on one side alone.
+ */
+export function titleChangeByMark(sourceLines: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP): string {
+  const wins = String(sourceLines || "").replace(/[‘’ʼ]/g, "'").split(/\n+/).map((l) => l.split(/\bdef\.\s|\bdefeat(?:s|ed)\s/i)).filter((p) => p.length === 2 && p[0].length <= 200);
+  const mark = /\(c\)/i;
+  if (!wins.some((p) => p.some((t) => mark.test(t)))) return body;
+  const people = Object.entries(names || {}).filter(([en, ar]) => en && ar && /^[ء-ي\s]+$/.test(ar) && !/بطول|لقب|نزال|عرض/.test(ar) && ar.trim().length >= 4);
+  const known = (t: string) => people.filter(([, ar]) => new RegExp(`(?<![ء-ي])[وبل]?${ar.trim()}(?![ء-ي])`).test(t)).map(([en]) => en);
+  const BELT = "(?:لقبه|لقبها|لقبهم|لقبهن|ألقابه|ألقابها|ألقابهم|ألقابهن|اللقب|الألقاب|البطولة|بطولته|بطولتها|بطولتهم|بطولتهن)";
+  const kept = [
+    new RegExp(`^(دافع|دافعت)\\s+([^\\n.]{2,110}?)\\s+عن\\s+${BELT}(?:\\s+بنجاح)?\\s+(?:ضد|أمام|بفوزه على|بفوزها على|بفوزهم على|بعد فوزه على|بعد فوزها على|بعد فوزهم على)\\s+([^\\n.،]+)[.،]`),
+    new RegExp(`^(احتفظ|احتفظت|حافظ|حافظت)\\s+([^\\n.]{2,110}?)\\s+(?:ب|على\\s+)(?:${BELT}|لقب|بطولة)\\s+(?:بفوزه على|بفوزها على|بفوزهم على|بعد فوزه على|بعد فوزها على|بعد فوزهم على|أمام|ضد)\\s+([^\\n.،]+)[.،]`),
+  ];
+  const took = /^(انتزع|انتزعت)\s+([^\n.]{2,110}?)\s+(?:اللقب|البطولة|الألقاب|لقب|بطولة)(?:\s[^\n.]{0,50}?)?\s+من\s+([^\n.،]+)[.،]/;
+  const lineOf = (w: string, l: string) => {
+    const a = known(w), b = known(l);
+    const hit = wins.filter(([x, y]) => a.length && b.length && inLines([x], a) && inLines([y], b));
+    return hit.length === 1 ? hit[0] : null;
+  };
+  return String(body || "").replace(/^(\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*\*\*[ \t]*\n\s*)([^\n]+)/gm, (all, head, text) => {
+    const k = kept.map((re) => text.match(re)).find(Boolean), t = k ? null : text.match(took);
+    const m = k || t;
+    const line = m && lineOf(m[2], m[3]);
+    if (!m || !line || mark.test(line[0]) === mark.test(line[1]) || mark.test(line[0]) === !!k) return all;
+    const loser = m[3].replace(/^(?:البطلة?|حامل اللقب|حاملة اللقب)\s+/, "");
+    const she = /ت$/.test(m[1]);
+    const rest = m[0].slice(-1) + text.slice(m[0].length);
+    if (!k) return `${head}${she ? "احتفظت" : "احتفظ"} ${m[2]} باللقب على حساب ${loser}${rest}`;
+    const winner = winnerNameOnly(m[2], people.map(([, ar]) => ar.trim()));
+    // a belt does not change hands on a disqualification or a count-out: «Cody Rhodes def. Sami Zayn (c) via DQ»
+    const cheap = /\b(?:DQ|disqualification)\b/i.test(line[1]) ? "بالاستبعاد" : /count-?\s?out/i.test(line[1]) ? "بالعد خارج الحلبة" : "";
+    if (cheap) return `${head}${she ? "فازت" : "فاز"} ${winner} على ${loser}${text.includes(cheap) ? "" : ` ${cheap}`}${rest}`;
+    return `${head}${she ? "فازت" : "فاز"} ${winner} باللقب على حساب ${loser}${rest}`;
+  });
 }
 /**
  * A results report whose matches say who won in their sentence but carry no «🏆 الفائز» line: Wrestling Open RI of 21 December
@@ -5830,7 +5878,12 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   draft = { ...draft, title: costHerMatch(draft.title, `${rawTitle}\n${plainText}`), body: costHerMatch(draft.body, `${rawTitle}\n${plainText}`) };
   draft = { ...draft, title: adviceInTitle(criedAndTagged(draft.title, `${rawTitle}\n${plainText}`), draft.body), body: criedAndTagged(draft.body, `${rawTitle}\n${plainText}`) };
   // a feud only the source's own headline names (INCIDENTS #1930)
-  draft = { ...draft, title: dropHeadlineOnlyFeud(draft.title, draft.body, plainText) };
+  {
+    const short = dropHeadlineOnlyFeud(draft.title, draft.body, plainText);
+    // a name cut from the headline is no tag either: «جاك موريس» stayed on NOAH's results (INCIDENTS #2002)
+    const cutNames = short === draft.title ? "" : draft.title.replace(short, "");
+    draft = { ...draft, title: short, tags: draft.tags.filter((tag) => !(tag.includes(" ") && cutNames.includes(tag) && !draft.body.includes(tag))) };
+  }
   // Only the refused sentences go back to Gemini, now, instead of the story waiting for a whole new text (INCIDENTS #1945)
   {
     const fix = await repairWording(draft, REPAIRABLE_CODES, `${rawTitle}\n${plainText}`, (p) => queryGemini(p, true, 0.2, 3000));
@@ -5841,7 +5894,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     }
   }
   draft = { ...draft, body: splitGluedResult(draft.body) }; // «هزم كيفن أوينز غونتر.» (INCIDENTS #1993)
-  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: sentenceForBareWinner(sourceLines, restoreWinnerLines(sourceLines, draft.body)) }; // after the copy editor and the rewritten sentences (INCIDENTS #1993)
+  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: winnerLinesNameOnly(sentenceForBareWinner(sourceLines, restoreWinnerLines(sourceLines, titleChangeByMark(sourceLines, draft.body)))) }; // after the copy editor and the rewritten sentences (INCIDENTS #1993)
   // again after the copy editor: it wrote «🏆 الفائز: لم يحدد (بسبب الإصابة)» once the first pass was over (INCIDENTS #1734)
   draft = { ...draft, body: noWinnerLines(draft.body) };
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })
