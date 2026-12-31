@@ -1,33 +1,38 @@
 {
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-columbus-ga-12-30": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2026-12-31T19:34:45.710Z"
+ },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:28:50.260Z"
+  "at": "2026-12-31T19:34:45.212Z"
  },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:28:49.729Z"
+  "at": "2026-12-31T19:34:44.627Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:28:49.475Z"
+  "at": "2026-12-31T19:34:44.343Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:28:49.324Z"
+  "at": "2026-12-31T19:34:44.190Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:28:49.157Z"
+  "at": "2026-12-31T19:34:44.008Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T19:28:48.871Z"
+  "at": "2026-12-31T19:34:43.692Z"
  },
  "https://www.ringsidenews.com/aew-announces-price-increase-myaew-streaming-service-starting-february-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2374,10 +2379,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T03:23:27.221Z"
- },
- "https://www.fightful.com/wrestling/details-on-the-future-of-the-wwe-hall-of-fame": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:41:59.052Z"
  }
 }
