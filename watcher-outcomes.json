@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/lio-rush-claims-wwe-wanted-him-pretend-he-couldnt-wrestle-raw": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T14:42:32.459Z"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2368,13 +2373,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-23T21:39:40.380Z"
- },
- "https://www.ringsidenews.com/mjf-calls-end-ladder-matches-brutal-aew-worlds-end-main-event": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Dave Meltzer (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2026-12-23T21:26:18.700Z",
-  "tries": 1,
-  "lastTry": "2026-12-23T21:26:18.700Z",
-  "checks": "b25c939ef8"
  }
 }
