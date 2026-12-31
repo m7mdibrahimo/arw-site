@@ -1,5 +1,5 @@
 ---
-title: "بث مباشر عرض إيه إي دبليو"
+title: "بث مباشر عرض هافتايم هافوك"
 live_key: "aew-halftime-havoc-31-12-2026"
 program_en: "AEW Halftime Havoc"
 en_date: "31/12/2026"
