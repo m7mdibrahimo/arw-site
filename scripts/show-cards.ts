@@ -157,7 +157,7 @@ export async function runOutsideCards(ask: typeof queryGemini = queryGemini, get
     if (unknown.length && calls <= CALLS_FOR_NEWS && !geminiQuotaExhausted()) {
       let answer: any = null;
       try { answer = JSON.parse(String(await ask(askNames(unknown, mine), true, 0.1, 2000)).replace(/^```(?:json)?\s*|\s*```$/g, "")); } catch { /* the names stay unknown */ }
-      const good = goodNames(unknown, answer);
+      const good = goodNames(unknown, answer, site, mine);
       if (Object.keys(good).length) {
         const again = cardFromPost(post, namesFrom(mine, good, site));
         if (again.card) { out = again; Object.assign(mine, good); fs.writeFileSync(NAMES, JSON.stringify(Object.fromEntries(Object.entries(mine).sort(([a], [b]) => (a < b ? -1 : 1))), null, 1) + "\n"); }
