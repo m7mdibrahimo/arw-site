@@ -5782,7 +5782,10 @@ export function autoFix(text: string): string {
     : line.replace(/[،,][ \t]*$/, ".")).join("\n");
   // «… في AEW?» / «… في حدث Fallout?"»: an Arabic line whose question ends on an English word kept the Latin
   // question mark at the END of the line (four titles, one quote; «What's Your Story? هنا» mid-line stays — INCIDENTS #1439). URLs («watch?v=») are left alone.
-  out = out.split("\n").map(line => !/[\u0621-\u064A]/.test(line) ? line
+  // A statement that ends on a NAME with its own question mark («تعلن انتهاء بودكاست What's Your Story?») is no Arabic question: the mark stays the name's (INCIDENTS #2008).
+  const endsOnAskingName = (line: string) => /(?<![A-Za-z])[A-Z][A-Za-z'’]*(?: [A-Z][A-Za-z'’]*){2,}\?["»”*).]*\s*$/.test(line)
+    && !/(?<![ء-ي])[وف]?(?:هل|كيف|ماذا|لماذا|متى|أين|كم|أي|ما|من هو|من هي|من سيكون)(?![ء-ي])/.test(line);
+  out = out.split("\n").map(line => !/[\u0621-\u064A]/.test(line) || endsOnAskingName(line) ? line
     : line.replace(/(^|\s)(\S*?)\?(?=["»”*).]*\s*$)/g, (m, a: string, w: string) => /:\/\//.test(w) ? m : `${a}${w}؟`)).join("\n");
   // The glossary turns «بـRoman Reigns» into «بـرومان رينز» and leaves the tatweel behind. A tatweel joins a
   // preposition to an ENGLISH name only («بـWWE»); before an Arabic name it is a typo («لـرويس كيس»,
