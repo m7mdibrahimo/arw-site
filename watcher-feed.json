@@ -1,5 +1,15 @@
 [
   {
+    "id": 346301,
+    "link": "https://www.fightful.com/wrestling/ulka-sasaki-wins-ghc200-championship-at-noah-the-new-year-eve-2026/",
+    "date": "2026-12-31T02:37:03",
+    "date_gmt": "2026-12-31T07:37:03",
+    "title": {
+      "rendered": "Ulka Sasaki Wins GHC200 Championship At NOAH The New Year Eve 2026"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31023457/Ulka-Sasaki.jpg"
+  },
+  {
     "id": 346298,
     "link": "https://www.fightful.com/wrestling/eight-person-mixed-tag-match-added-to-1-2-aaa-on-fox/",
     "date": "2026-12-30T23:48:12",
@@ -288,15 +298,5 @@
       "rendered": "Kevin Owens Details Match With Steve Austin Coming Together"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30155922/maxresdefault-168.jpg"
-  },
-  {
-    "id": 346223,
-    "link": "https://www.fightful.com/wrestling/kevin-owens-says-the-only-thing-he-ever-said-no-to-was-light-tubes-never-wanted-to-take-sami-zayns-brainbustah/",
-    "date": "2026-12-30T15:38:06",
-    "date_gmt": "2026-12-30T20:38:06",
-    "title": {
-      "rendered": "Kevin Owens Says The Only Thing He Ever Said No To Was Light Tubes, Never Wanted To Take Sami Zayn&#8217;s Brainbustah"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30153810/maxresdefault-167.jpg"
   }
 ]
