@@ -1,38 +1,46 @@
 {
+ "https://www.fightful.com/wrestling/noah-the-new-year-eve-results-12-31-26-new-ghc-heavyweight-champion-jack-morris-returns": {
+  "reason": "المراجعة رفضته: العنوان فيه «جاك موريس» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان",
+  "retry": true,
+  "at": "2026-12-31T17:19:41.674Z",
+  "tries": 4,
+  "lastTry": "2026-12-31T17:19:41.674Z",
+  "checks": "7b82a0739a"
+ },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T17:15:03.476Z"
+  "at": "2026-12-31T17:18:21.457Z"
  },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T17:15:03.062Z"
+  "at": "2026-12-31T17:18:20.887Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T17:15:02.863Z"
+  "at": "2026-12-31T17:18:20.623Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T17:15:02.746Z"
+  "at": "2026-12-31T17:18:20.476Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T17:15:02.618Z"
+  "at": "2026-12-31T17:18:20.303Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T17:15:02.393Z"
+  "at": "2026-12-31T17:18:20.016Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T17:15:01.620Z"
+  "at": "2026-12-31T17:18:18.963Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-pittsburgh-pa-12-30": {
   "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثالثة: بطولة العالم للسيدات، المواجهة الرابعة — اكتب الفائز زي المصدر وبالماضي",
@@ -40,14 +48,6 @@
   "at": "2026-12-31T17:11:38.306Z",
   "tries": 1,
   "lastTry": "2026-12-31T17:11:38.306Z",
-  "checks": "7b82a0739a"
- },
- "https://www.fightful.com/wrestling/noah-the-new-year-eve-results-12-31-26-new-ghc-heavyweight-champion-jack-morris-returns": {
-  "reason": "المراجعة رفضته: العنوان فيه «جاك موريس» والنص مفيهوش الاسم ده خالص — يا تكتب في النص اللي حصل معاه زي المصدر، يا تشيل الاسم من العنوان، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الخامسة: بطولة G-REX، المواجهة التاسعة: بطولة GHC للفرق، المواجهة الحادية عشرة: بطولة GHC للوزن الخفيف — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-31T16:57:20.156Z",
-  "tries": 3,
-  "lastTry": "2026-12-31T16:57:20.156Z",
   "checks": "7b82a0739a"
  },
  "https://www.fightful.com/wrestling/tetsuya-naito-now-that-ive-lost-the-ghc-heavyweight-title-i-no-longer-have-the-right-to-be-in-a-pro-wrestling-noah-ring": {
