@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/alarming-statistic-about-njpw-strong-womens-championship": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2026-12-31T05:06:20.757Z",
+  "tries": 3,
+  "lastTry": "2026-12-31T04:06:49.986Z",
+  "checks": "99353a37c3"
+ },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -43,14 +51,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-31T04:07:03.393Z"
- },
- "https://www.ringsidenews.com/alarming-statistic-about-njpw-strong-womens-championship": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2026-12-31T04:06:49.986Z",
-  "tries": 3,
-  "lastTry": "2026-12-31T04:06:49.986Z",
-  "checks": "99353a37c3"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-nashville-tn-12-29": {
   "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز",
