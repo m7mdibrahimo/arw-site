@@ -1,33 +1,41 @@
 {
+ "https://www.fightful.com/wrestling/myaew-announces-price-increase-for-new-subscribers": {
+  "reason": "المراجعة رفضته: اسم اليوم مش مطابق للتاريخ — صحح اليوم من التاريخ",
+  "retry": true,
+  "at": "2026-12-31T18:47:53.891Z",
+  "tries": 1,
+  "lastTry": "2026-12-31T18:47:53.891Z",
+  "checks": "1f7c8f5978"
+ },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T18:36:08.082Z"
+  "at": "2026-12-31T18:45:17.762Z"
  },
  "https://www.fightful.com/wrestling/update-on-deonna-purrazzo-and-aew": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T18:36:07.476Z"
+  "at": "2026-12-31T18:45:17.345Z"
  },
  "https://www.fightful.com/wrestling/kelani-jordan-named-final-participant-in-womens-intercontinental-title-ladder-match-on-1-11-wwe-raw": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T18:36:07.188Z"
+  "at": "2026-12-31T18:45:17.144Z"
  },
  "https://www.fightful.com/wrestling/kairi-not-under-contract-with-stardom-as-of-yet": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T18:36:07.029Z"
+  "at": "2026-12-31T18:45:17.035Z"
  },
  "https://www.fightful.com/wrestling/mjfs-sister-alex-expected-to-continue-on-aew-tv": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T18:36:06.841Z"
+  "at": "2026-12-31T18:45:16.907Z"
  },
  "https://www.fightful.com/wrestling/xia-brookside-has-had-talks-with-wwe": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2026-12-31T18:36:06.516Z"
+  "at": "2026-12-31T18:45:16.685Z"
  },
  "https://www.fightful.com/wrestling/mjf-says-kenny-omega-is-right-about-every-match-trying-to-steal-the-show-before-aew-main-events": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2374,10 +2382,5 @@
   "tries": 2,
   "lastTry": "2026-12-24T02:33:49.764Z",
   "checks": "7ae5737fa1"
- },
- "https://www.fightful.com/wrestling/internal-reaction-to-wwe-raw-error": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-24T02:23:12.987Z"
  }
 }
