@@ -1,21 +1,13 @@
 {
- "https://www.wrestlinginc.com/2361799/queen-aminata-dethroned-megan-bayne-aew-new-years-smash-2027": {
-  "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2027-01-01T23:21:53.534Z",
-  "tries": 1,
-  "lastTry": "2027-01-01T23:21:53.534Z",
-  "checks": "c7a4cb64e5"
- },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:20:02.413Z"
+  "at": "2027-01-01T23:24:10.025Z"
  },
  "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:20:02.326Z",
+  "at": "2027-01-01T23:24:09.927Z",
   "tries": 2,
   "lastTry": "2027-01-01T21:45:10.088Z",
   "checks": "f4ec3a9f95"
@@ -23,12 +15,20 @@
  "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:20:02.198Z"
+  "at": "2027-01-01T23:24:09.782Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:20:01.529Z"
+  "at": "2027-01-01T23:24:09.047Z"
+ },
+ "https://www.wrestlinginc.com/2361799/queen-aminata-dethroned-megan-bayne-aew-new-years-smash-2027": {
+  "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2027-01-01T23:21:53.534Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T23:21:53.534Z",
+  "checks": "c7a4cb64e5"
  },
  "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
