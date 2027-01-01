@@ -1,5 +1,25 @@
 [
   {
+    "id": 346517,
+    "link": "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash/",
+    "date": "2027-01-01T16:36:32",
+    "date_gmt": "2027-01-01T21:36:32",
+    "title": {
+      "rendered": "Kyle Fletcher Wins AEW TNT Title On AEW Dynamite New Year&#8217;s Smash"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01163424/Ha-mnOCWkAABoUo.png"
+  },
+  {
+    "id": 346520,
+    "link": "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds/",
+    "date": "2027-01-01T16:35:11",
+    "date_gmt": "2027-01-01T21:35:11",
+    "title": {
+      "rendered": "Braun Strowman: &#8216;I Will Show Up Somewhere Out Of Nowhere And Blow All Your Minds&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/05/01143440/dqadfxfxplye1.jpeg"
+  },
+  {
     "id": 346512,
     "link": "https://www.fightful.com/wrestling/nick-wayne-starts-countdown-to-become-youngest-aew-champion-in-history/",
     "date": "2027-01-01T16:11:28",
@@ -278,25 +298,5 @@
       "rendered": "NOAH The New Year Results (1/1/27): Kaito Kiyomiya&#8217;s First Defense Of GHC Heavyweight Title"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/04/26062200/noalogo.jpeg"
-  },
-  {
-    "id": 346419,
-    "link": "https://www.fightful.com/wrestling/samoa-joe-kyle-fletcher-is-going-to-develop-into-a-big-star-in-this-industry/",
-    "date": "2027-01-01T09:49:55",
-    "date_gmt": "2027-01-01T14:49:55",
-    "title": {
-      "rendered": "Samoa Joe: Kyle Fletcher Is Going To Develop Into A Big Star In This Industry"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/10/14190657/l-intro-1703085185.jpg"
-  },
-  {
-    "id": 346421,
-    "link": "https://www.fightful.com/wrestling/chen-yoshiki-inamura-win-ghc-tag-team-titles-at-noah-the-new-year-2027/",
-    "date": "2027-01-01T09:39:59",
-    "date_gmt": "2027-01-01T14:39:59",
-    "title": {
-      "rendered": "CHEN &amp; Yoshiki Inamura Win GHC Tag Team Titles At NOAH The New Year 2027"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01093104/Ha8piOpbUAEcSvL-e1798813892410.jpg"
   }
 ]
