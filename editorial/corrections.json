@@ -18990,6 +18990,11 @@
    "right": "منساه ستوك",
    "regex": true,
    "note": "Tamyra Mensah Stock (INCIDENTS #2026)"
+  },
+  {
+   "wrong": "يوشيكي إينامورا وتشن",
+   "right": "يوشيكي إينامورا وتشين",
+   "note": "CHEN = تشين (نتائج NOAH، INCIDENTS #2027)"
   }
  ]
 }

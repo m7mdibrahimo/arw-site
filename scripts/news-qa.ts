@@ -6127,6 +6127,24 @@ const PERSON_OTHER_NAMES: Record<string, RegExp> = {
   "Christian Cage": /\bEdge\s*(?:and|&)\s*Christian\b|\bChristian\s*(?:and|&)\s*Edge\b/,
 };
 
+/**
+ * «يويا أويمورا» (Uemura) written for the source's Yuya Aoki: the refused name goes back to the one person in the source with the
+ * same first name, when the story leaves that person out (Otani anniversary results, INCIDENTS #2027). Anything less certain stays refused.
+ */
+export function sameFirstNameRestored(text: string, whole: string, source: string, glossary: Record<string, string>): string {
+  let out = String(text || "");
+  for (const en of wrestlerNotInSource(whole, source, glossary)) {
+    const [first, last, ...more] = en.split(/\s+/);
+    if (!last || more.length || !/^[A-Za-z]{3,}$/.test(first)) continue;
+    const people = new Set([...String(source || "").matchAll(new RegExp(`\\b${first}[ \\t]+([A-Z][A-Za-z'-]+)`, "g"))].map(m => `${first} ${m[1]}`));
+    const [right] = people;
+    const wrongAr = glossary[en], rightAr = glossary[right];
+    if (people.size !== 1 || !wrongAr || !rightAr || wrongAr === rightAr || whole.includes(rightAr)) continue;
+    out = out.replace(new RegExp(`(?<![ء-ي])([وبلفك]?)${wrongAr}(?![ء-ي])`, "g"), `$1${rightAr}`);
+  }
+  return out;
+}
+
 export function wrestlerNotInSource(body: string, source: string, glossary: Record<string, string>): string[] {
   const text = String(body || "").replace(/https?:\/\/\S+/g, " ");
   // "American" is no wrestler: the stem «america» of «El Grande Americano» matched "AAA Latin American Champion La Parka",

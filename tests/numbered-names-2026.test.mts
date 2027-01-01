@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { applyCorrections, checkArticle, somewhatReluctant } from "../scripts/news-qa.ts";
+import fs from "node:fs";
+import { applyCorrections, checkArticle, sameFirstNameRestored, somewhatReluctant, wrestlerNotInSource } from "../scripts/news-qa.ts";
 
 const dual = (body: string) => checkArticle("نتائج عرض NOAH The New Year", body).some(i => i.code === "dual_noun");
 
@@ -20,4 +21,17 @@ test("«somewhat reluctantly» is «بشيء من التردد» (Tamyra Mensah 
   assert.equal(somewhatReluctant(text, "So yes, I retire somewhat reluctantly…"), "مشيرة إلى أنها تعتزل بشيء من التردد.");
   assert.equal(somewhatReluctant(text, "I retire very reluctantly."), text);
   assert.equal(applyCorrections("أكدت تاميرا ميناس ستوك"), "أكدت تاميرا منساه ستوك");
+});
+
+test("Yuya Aoki has his own name, and Yuya Uemura in his place is still refused (Otani anniversary show, INCIDENTS #2027)", () => {
+  const names = JSON.parse(fs.readFileSync("scripts/wrestler-names.json", "utf8"));
+  const src = "Shinjiro Otani 35th Anniversary Show results from Korakuen Hall, with 777 people in attendance to celebrate the career of Otani, who was paralyzed in April 2022.\nDark Match: Tatsuya Hanami, Yumehito Imanari & Yuya Aoki def. Ryuma Sekimo, Takumi Saito & Yutaka Sakuragi";
+  assert.deepEqual(wrestlerNotInSource(`هزم تاتسويا هانامي ويوميهيتو إيماناري و${names["Yuya Aoki"]} فريق ريوما سيكيمو.`, src, names), []);
+  assert.deepEqual(wrestlerNotInSource("هزم تاتسويا هانامي ويويا أويمورا فريق ريوما سيكيمو.", src, names), ["Yuya Uemura"]);
+  const wrong = "هزم تاتسويا هانامي ويويا أويمورا فريق ريوما سيكيمو.";
+  assert.equal(sameFirstNameRestored(wrong, wrong, src, names), "هزم تاتسويا هانامي ويويا أوكي فريق ريوما سيكيمو.");
+  // two people with that first name in the source, or the right one already in the story: no guess
+  assert.equal(sameFirstNameRestored(wrong, wrong, `${src}\nYuya Tanaka def. Takumi Baba`, names), wrong);
+  assert.equal(sameFirstNameRestored(wrong, `${wrong} يويا أوكي`, src, names), wrong);
+  assert.equal(applyCorrections("انتزع يوشيكي إينامورا وتشن البطولة."), "انتزع يوشيكي إينامورا وتشين البطولة.");
 });
