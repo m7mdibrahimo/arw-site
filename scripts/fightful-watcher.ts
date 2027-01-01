@@ -3351,7 +3351,10 @@ export function sourceNamesMissing(sourceText: string, body: string): string[] {
     if (!/[ء-ي]/.test(arabic)) continue;
     try {
       const escaped = english.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-      if (new RegExp(`(?<!\\p{L})${escaped}(?!\\p{L})`, "iu").test(src)) found.push(english);
+      // «a pretty damning way» is an adjective, not the wrestler Pretty: a name the source only writes in small letters is a
+      // plain word, and «حريتي» became «بريتي» in a headline because of it (INCIDENTS #2029).
+      const hits = src.match(new RegExp(`(?<!\\p{L})${escaped}(?!\\p{L})`, "giu")) || [];
+      if (hits.some(h => h !== h.toLowerCase() || english === english.toLowerCase())) found.push(english);
     } catch {}
   }
   // «Robbie» alone is part of «Robbie Eagles» — only whole names count

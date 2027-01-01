@@ -6711,7 +6711,8 @@ export function fixNearGlossaryNames(text: string, names: string[]): string {
           for (let k = 1; k < name.length - 1; k++) if ("\u0627\u0648\u064A".includes(name[k]) && name.slice(0, k) + name.slice(k + 1) === w) return pre + name;
           return all;
         }
-        if (w.length !== name.length) return all;
+        // A misspelled name keeps its first letter; another first letter is another word («حريتي» is not «بريتي», INCIDENTS #2029).
+        if (w.length !== name.length || normalizeArabic(w)[0] !== normalizeArabic(name)[0]) return all;
         let diff = 0;
         for (let k = 0; k < w.length; k++) if (w[k] !== name[k]) diff++;
         return diff === 1 ? pre + name : all;
