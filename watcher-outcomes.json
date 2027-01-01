@@ -1,31 +1,36 @@
 {
+ "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T21:16:09.015Z"
+ },
+ "https://www.fightful.com/wrestling/roh-tv-results-12-31": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Isla Dawn، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
+  "retry": true,
+  "at": "2027-01-01T21:16:08.945Z",
+  "tries": 2,
+  "lastTry": "2027-01-01T21:16:08.945Z",
+  "checks": "5eff952449"
+ },
  "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2027-01-01T21:14:14.419Z"
+ },
+ "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T21:14:11.701Z"
  },
  "https://www.fightful.com/?p=346511": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2027-01-01T21:10:33.708Z"
  },
- "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T21:10:32.828Z"
- },
  "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2027-01-01T21:08:36.020Z"
- },
- "https://www.fightful.com/wrestling/roh-tv-results-12-31": {
-  "reason": "المراجعة رفضته: سطر نتيجة لازق اسم الفائز باسم الخاسر («هزمت ريو بولين») — اكتب «فاز X على Y» أو «هزم X خصمه Y»، آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Isla Dawn، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فردي، المواجهة الرابعة: نزال فردي، المواجهة الخامسة: نزال فرق سداسي، الحدث الرئيسي: بطولة ROH بيور للرجال — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2027-01-01T21:03:11.044Z",
-  "tries": 1,
-  "lastTry": "2027-01-01T21:03:11.044Z",
-  "checks": "5eff952449"
  },
  "https://www.ringsidenews.com/jcw-lunacy-going-two-month-hiatus-until-march-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2350,13 +2355,5 @@
   "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
   "retry": true,
   "at": "2026-12-25T21:34:50.437Z"
- },
- "https://www.ringsidenews.com/nick-wayne-reveals-whether-he-punished-dropping-f-bomb-aew-tv": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-25T21:34:50.081Z",
-  "tries": 2,
-  "lastTry": "2026-12-25T20:54:15.396Z",
-  "checks": "6571fe8baf"
  }
 }
