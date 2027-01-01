@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/bull-buchanan-shares-his-feelings-about-right-to-censor-whether-the-idea-will-work-in-wrestling-now": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T20:21:09.504Z"
+ },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T20:14:58.656Z"
+  "at": "2027-01-01T20:19:59.740Z"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T20:14:57.347Z"
+  "at": "2027-01-01T20:19:58.435Z"
  },
  "https://www.fightful.com/wrestling/bull-buchanan-says-the-parents-television-council-gave-a-few-flowers-to-the-right-to-censor-for-cleaning-up-the-wrestling-industry": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2353,13 +2358,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-25T16:17:36.526Z"
- },
- "https://www.ringsidenews.com/wwes-backstage-reaction-la-hiedra-stephanie-vaquer-controversy": {
-  "reason": "المراجعة رفضته: فعل مثنى (ظهرا/تحالفا مع/التقيا/يتأهلان…) ممنوع — اجمع الفعل (ظهروا، تحالفوا، يتأهلون) أو كرر الاسم",
-  "retry": true,
-  "at": "2026-12-25T15:07:51.089Z",
-  "tries": 2,
-  "lastTry": "2026-12-25T15:07:51.089Z",
-  "checks": "0a1d09ef22"
  }
 }
