@@ -1,4 +1,14 @@
 {
+ "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T20:14:58.656Z"
+ },
+ "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T20:14:57.347Z"
+ },
  "https://www.fightful.com/wrestling/bull-buchanan-says-the-parents-television-council-gave-a-few-flowers-to-the-right-to-censor-for-cleaning-up-the-wrestling-industry": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -6,16 +16,6 @@
   "tries": 1,
   "lastTry": "2027-01-01T19:58:45.308Z",
   "checks": "1e9fc9430b"
- },
- "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T20:10:25.037Z"
- },
- "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T20:10:23.728Z"
  },
  "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Tony Khan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
