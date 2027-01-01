@@ -1505,7 +1505,7 @@ module.exports = function(eleventyConfig) {
         // program's page, whose title only said «WWE RAW مترجم» (INCIDENTS #274).
         const latestHeadline = shows[0] ? String(shows[0].headline || "") : "";
         // A series' headline carries its episode («… الموسم 2 الحلقة 5 مترجم»): the program's name is without it
-        const cleanHead = function(h) { return String(h || "").replace(/\(.*?\)/g, " ").replace(/\d{1,2}[.\/-]\d{1,2}[.\/-]\d{2,4}/g, " ").replace(/\s*مترجم[ةه]?\s*$/, "").replace(/\s*(?:الموسم|موسم)\s*\d+/g, " ").replace(/\s*(?:الحلقة|حلقة)\s*\d+/g, " ").replace(/\s+/g, " ").replace(/\s*[-–—:]+\s*$/, "").trim(); };
+        const cleanHead = function(h) { return String(h || "").replace(/(^|\s)(?:دابيلو|دابليو|دبيلو|ديبليو)(?=\s|$)/g, "$1دبليو").replace(/\(.*?\)/g, " ").replace(/\d{1,2}[.\/-]\d{1,2}[.\/-]\d{2,4}/g, " ").replace(/\s*مترجم[ةه]?\s*$/, "").replace(/\s*(?:الموسم|موسم)\s*\d+/g, " ").replace(/\s*(?:الحلقة|حلقة)\s*\d+/g, " ").replace(/\s+/g, " ").replace(/\s*[-–—:]+\s*$/, "").trim(); };
         // The program's own name, not one show's («عرض بروجريس شابتر 198 وين سبتمبر اندز»): a fixed name where the
         // headlines don't agree, else the latest show's name when it repeats, else the most common one, else the words
         // every headline starts with (minus a trailing number word), else the latest show's
@@ -1526,6 +1526,8 @@ module.exports = function(eleventyConfig) {
           "cmll-aniversario": "عرض سي ام ال ال انيفيرساريو",
           "njpw-tanahashi-jam": "عرض ان جيه بي دبليو تاناهاشي جام",
           "طلبات-الاعضاء-المميزين": "طلبات الأعضاء المميزين",
+          // its two shows wrote «دبليو» and «دابيلو», so the words they share were only «عرض ايه اي» (INCIDENTS #2032)
+          "aew-special-events": "عرض ايه اي دبليو",
         };
         const names = shows.map(function(x) { return cleanHead(x.headline); }).filter(function(n) { return /[\u0600-\u06FF]/.test(n); });
         const freq = {}; names.forEach(function(n) { freq[n] = (freq[n] || 0) + 1; });
@@ -1547,20 +1549,21 @@ module.exports = function(eleventyConfig) {
         // …and a program with Arabic commentary («WWE RAW (تعليق للعربي)») is never «مترجمة»: «عروض الرو بتعليق عربي» (INCIDENTS #1390)
         const arabicCommentary = require("./lib/arabic-commentary.cjs").isArabicCommentary(p.name, p.slug);
         const libWord = arabicCommentary ? " بتعليق عربي" : " مترجمة";
-        const arLibTitle = !/[\u0600-\u06FF]/.test(arName) ? ""
+        // A catch-all section («AEW Special Events») holds one-off shows, so it is never named after the federation alone
+        // («عروض ايه اي دبليو مترجمة» reads as all of AEW) nor after its only show (INCIDENTS #2032)
+        const sectionTitle = require("./lib/section-titles.cjs").sectionTitle(p.slug, p.name);
+        const arLibTitle = sectionTitle ? sectionTitle + libWord
+          : !/[\u0600-\u06FF]/.test(arName) ? ""
           : /^عرض\s/.test(arName) ? arName.replace(/^عرض\s/, "عروض ") + libWord
           : /^(برنامج|مسلسل)\s/.test(arName) ? "حلقات " + arName + libWord
           : "عروض " + arName + libWord;
         // A catch-all section for one-off events is not named after its only show in the head: the title of
         // /library/njpw-special-events/ read «عروض ان جيه بي دبليو تايتشي سكول برو ريسلنج 2 2026» and Google left it
-        // «discovered, not indexed» for 157 hours (INCIDENTS #883). Head and structured data only; the page's H1 keeps arLibTitle.
-        const HEAD_LIB_TITLES = { "njpw-special-events": "عروض ان جيه بي دبليو الخاصة مترجمة", "cmll-ppv": "عروض سي ام ال ال الكبرى مترجمة",
-          // both were «عروض ام ال بي المترجمة»
-          "mlp-mayhem": "عروض ام ال بي مايهم مترجمة", "mlp-special": "عروض ام ال بي الخاصة مترجمة" };
+        // «discovered, not indexed» for 157 hours (INCIDENTS #883). The names are in lib/section-titles.cjs, for the H1 too (INCIDENTS #2032).
         // …and a section named with a «~» subtitle («عروض ان جيه بي دبليو باور ستراجيل ~ سوبر جونيور تاج ليج مترجمة») is named
         // in the head by its program alone, without the tilde (INCIDENTS #1163)
         // a program with Arabic commentary is searched «… بالتعليق العربي»: its head title says that (the H1 keeps «بتعليق عربي», INCIDENTS #1393)
-        const arHeadTitle = HEAD_LIB_TITLES[p.slug] || (/~/.test(arLibTitle) ? arLibTitle.replace(/\s*~[^]*?(?=\s+مترجمة$)/, "") : "") || (arabicCommentary && arLibTitle ? arLibTitle.replace(/ بتعليق عربي$/, " بالتعليق العربي") : "")
+        const arHeadTitle = (sectionTitle ? arLibTitle : "") || (/~/.test(arLibTitle) ? arLibTitle.replace(/\s*~[^]*?(?=\s+مترجمة$)/, "") : "") || (arabicCommentary && arLibTitle ? arLibTitle.replace(/ بتعليق عربي$/, " بالتعليق العربي") : "")
           // …and in the spelling people search («عروض سيرفايفر سيريس», not the headline's «سرفايفر», INCIDENTS #1633)
           || (require("./lib/show-seo.cjs").searchSpelling(arLibTitle) !== arLibTitle ? require("./lib/show-seo.cjs").searchSpelling(arLibTitle) : "");
         // Other spellings people search with (INCIDENTS #275)
@@ -1635,7 +1638,7 @@ module.exports = function(eleventyConfig) {
         const jimBare = jimSaid.replace(/^(?:(?:ان|إن|جيه|جي|بي|دبليو|اي|إي|ايه|إيه|تي|اتش|إتش|ار|آر|او|أو|ام|إم|ال|إل|سي|اس|إس|اكس|إكس)\s+){2,}/, "");
         const jim = jimSaid ? [jimSaid, "عرض " + jimSaid].concat(jimBare !== jimSaid && /[\u0600-\u06FF]{3}/.test(jimBare) ? [jimBare] : []) : [];
         const withGenerated = baseAliases.concat(tildeFree.concat(generated, asked, jim).filter(function(g, i, a) { return baseAliases.indexOf(g) === -1 && a.indexOf(g) === i; }));
-        return { slug: p.slug, name: p.name, aliases: withGenerated, arName: /[\u0600-\u06FF]/.test(arName) ? arName : "", arSearchName: /[\u0600-\u06FF]/.test(searchArName) ? searchArName : "", arLibTitle: arLibTitle, arHeadTitle: arHeadTitle, arabicCommentary: arabicCommentary, federation: federation, shows: shows.slice().sort(require("./lib/newest-show.cjs").byAired(p.name)), count: shows.length, latest: shows[0] || null, newest: require("./lib/newest-show.cjs").newestShow(shows), firstAdded: firstAdded,
+        return { slug: p.slug, name: p.name, aliases: withGenerated, arName: /[\u0600-\u06FF]/.test(arName) ? arName : "", arSearchName: /[\u0600-\u06FF]/.test(searchArName) ? searchArName : "", arLibTitle: arLibTitle, sectionTitle: sectionTitle, arHeadTitle: arHeadTitle, arabicCommentary: arabicCommentary, federation: federation, shows: shows.slice().sort(require("./lib/newest-show.cjs").byAired(p.name)), count: shows.length, latest: shows[0] || null, newest: require("./lib/newest-show.cjs").newestShow(shows), firstAdded: firstAdded,
           promo: (function(x) { return { key: x.key, mark: x.mark, name: x.name, h: x.h, s: x.s, custom: !!x.custom }; })(libraryPromotionOf({
             name: p.name, federation: federation,
             chosen: (shows.find(function(e) { return e.libraryFederation; }) || {}).libraryFederation })) };
@@ -1680,7 +1683,7 @@ module.exports = function(eleventyConfig) {
     const siblingsOf = function(prog) {
       return allProgs.filter(function(p) { return p !== prog && p.promo.key === prog.promo.key; })
         .sort(function(a, b) { return b.latest.timestamp - a.latest.timestamp; }).slice(0, 14)
-        .map(function(p) { return { name: p.name, arName: p.arName, href: "/library/" + p.slug + "/" }; });
+        .map(function(p) { return { name: p.name, arName: p.sectionTitle || p.arName, href: "/library/" + p.slug + "/" }; });
     };
     allProgs.forEach(function(prog) {
       const siblings = siblingsOf(prog);

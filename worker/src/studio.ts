@@ -32,7 +32,8 @@ export function cleanNameFields(text: string): string {
     let v = x[3];
     const q = /^(["']).*\1\s*$/.test(v) ? v.trim()[0] : '';
     if (q) v = v.trim().slice(1, -1);
-    const clean = collapseRepeatedNames(v);
+    // …and «دبليو» has one spelling: two shows of one section that spell it differently break the section's name (INCIDENTS #2032)
+    const clean = collapseRepeatedNames(v).replace(/(^|\s)(?:دابيلو|دابليو|دبيلو|ديبليو)(?=\s|$)/g, '$1دبليو');
     return clean === v ? line : `${x[1]}:${x[2]}${q}${clean}${q}`;
   }).join('\n');
   return text.slice(0, m.index! + 4) + front + text.slice(m.index! + 4 + m[1].length);

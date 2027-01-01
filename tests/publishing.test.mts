@@ -5514,11 +5514,12 @@ test('a recent show whose title was edited keeps a redirect from its file-name a
 
 test('the NJPW Special Events library page is not named after its only show in the head (INCIDENTS #883)', async () => {
   const fs = await import('node:fs');
-  const cfg = fs.readFileSync(new URL('../eleventy.config.js', import.meta.url), 'utf8');
-  assert.match(cfg, /"njpw-special-events": "عروض ان جيه بي دبليو الخاصة مترجمة"/);
+  const { createRequire } = await import('node:module');
+  const { sectionTitle } = createRequire(import.meta.url)('../lib/section-titles.cjs');
+  assert.equal(sectionTitle('njpw-special-events', 'NJPW Special Events'), 'عروض ان جيه بي دبليو الخاصة');
   const tpl = fs.readFileSync(new URL('../pages/library-program.njk', import.meta.url), 'utf8');
   assert.equal((tpl.match(/lp\.prog\.arHeadTitle or lp\.prog\.arLibTitle/g) || []).length, 3);
-  // the visible H1 keeps arLibTitle
+  // the visible H1 is arLibTitle
   assert.match(tpl, /<h1 class="hero-title"><bdi>\{% if lp\.prog\.arLibTitle and lp\.pageNumber == 1 %\}\{\{ lp\.prog\.arLibTitle \}\}/);
 });
 

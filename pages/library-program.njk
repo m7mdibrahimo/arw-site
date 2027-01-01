@@ -445,7 +445,7 @@ eleventyComputed:
 
 <div class="page-head reveal">
   <nav class="lib-crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a><span>‹</span><a href="/library/">مكتبة العروض</a><span>‹</span>{% if lp.prog.promo %}<a href="/library/federation/{{ lp.prog.promo.key }}/"><bdi>{{ lp.prog.promo.mark }}</bdi></a><span>‹</span>{% endif %}<span><bdi>{{ lp.prog.name }}</bdi></span></nav>
-  <h2 style="color:var(--gold);">{% if lp.prog.arName and lp.pageNumber == 1 %}{{ lp.prog.arName }} الأخير {{ "بتعليق عربي" if lp.prog.arabicCommentary else "مترجم" }}{% else %}عروض <bdi>{{ lp.prog.name }}</bdi>{% endif %}</h2>
+  <h2 style="color:var(--gold);">{% if lp.prog.sectionTitle and lp.pageNumber == 1 %}أحدث {{ lp.prog.arLibTitle }}{% elif lp.prog.arName and lp.pageNumber == 1 %}{{ lp.prog.arName }} الأخير {{ "بتعليق عربي" if lp.prog.arabicCommentary else "مترجم" }}{% else %}عروض <bdi>{{ lp.prog.name }}</bdi>{% endif %}</h2>
 </div>
 <section class="content"><div class="wrap"><div class="grid-12">
 {% for item in lp.items %}
