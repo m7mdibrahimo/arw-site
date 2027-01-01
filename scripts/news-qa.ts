@@ -1893,6 +1893,10 @@ export function weeklyNxtNotTour(text: string, source: string): string {
  *  (INCIDENTS #1950). Only when he is the source's one reporter and the story doesn't name him or Fightful. */
 export function sappNamed(text: string, source: string): string {
   const src = String(source || "");
+  // «Speaking with Sean Ross Sapp, Riddle admitted» written «أوضح ريدل في تصريحات صحفية» (INCIDENTS #2016)
+  if (/\b(?:[Ss]peaking|[Tt]alking|[Ss]poke|[Ii]nterview)\s+(?:with|to)\s+(?:Fightful['’]s\s+)?Sean Ross Sapp\b/.test(src) && !/ساب(?![ء-ي])|Sapp|Fightful/.test(text)) {
+    return String(text || "").replace(/(?<![ء-ي])([وف]?)(?:في|خلال)\s+(?:تصريحات\s+صحفية|مقابلة\s+صحفية)(?:\s+(?:حديثة|جديدة))?(?![ء-ي])/, "$1في حديث مع شون روس ساب من موقع Fightful");
+  }
   if (!/\bSean Ross Sapp\s+(?:has\s+)?(?:revealed|reported|reports|noted|said|confirmed|stated)\b/i.test(src) || /ساب(?![ء-ي])|Sapp|Fightful/.test(text)) return text;
   if (/WrestleVotes|PW\s?Insider|Body\s?Slam|Self\s+Made\s+Pro|Wrestling\s+Observer|Meltzer|Alvarez|\bother\s+(?:reports|outlets)\b/i.test(src)) return text;
   const verbs: Record<string, string> = { "كشفت": "كشف", "أفادت": "أفاد", "أكدت": "أكد", "ذكرت": "ذكر", "أوضحت": "أوضح", "أشارت": "أشار" };
