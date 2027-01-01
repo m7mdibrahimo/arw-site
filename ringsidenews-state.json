@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802280453,
-    802280458,
     802280506,
     802280449,
     802280158,
@@ -999,9 +997,11 @@
     802289750,
     802289773,
     802289780,
-    802278271
+    802278271,
+    802288398,
+    802289797
   ],
-  "lastChecked": "2027-01-01T05:37:10.877Z",
+  "lastChecked": "2027-01-01T05:45:16.665Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1013,18 +1013,6 @@
       "categories": [
         "TNA Wrestling News",
         "TNA Bound for Glory"
-      ]
-    },
-    {
-      "title": "Matt Riddle Admits He Was Never One of Triple H’s Favorites in WWE",
-      "link": "https://www.ringsidenews.com/matt-riddle-admits-he-never-one-triple-hs-favorites-wwe/",
-      "guid": "https://www.ringsidenews.com/?p=2288398",
-      "pubDate": "Fri, 01 Jan 2027 05:02:30 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/matt-riddle-admits-he-was-never-one-of-triple-hs-favorites-in-wwe-36.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "Matt Riddle",
-        "Triple H"
       ]
     },
     {

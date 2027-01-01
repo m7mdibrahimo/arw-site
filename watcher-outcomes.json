@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jcw-airs-insane-shooting-angle-during-new-years-eve-broadcast": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T05:45:16.663Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -19,6 +24,11 @@
   "retry": false,
   "at": "2027-01-01T05:45:02.913Z"
  },
+ "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T05:43:34.581Z"
+ },
  "https://www.ringsidenews.com/scrapped-plans-dudley-boyzs-retirement-match-tna-bound-glory": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
   "retry": true,
@@ -26,11 +36,6 @@
   "tries": 2,
   "lastTry": "2027-01-01T05:37:10.874Z",
   "checks": "c45f15705c"
- },
- "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T05:36:54.239Z"
  },
  "https://www.ringsidenews.com/matt-riddle-admits-he-never-one-triple-hs-favorites-wwe": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chief Content Officer",
@@ -2359,10 +2364,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T16:14:34.767Z"
- },
- "https://www.wrestlinginc.com/2356124/wwe-raw-bully-ray-pg-13-chad-gable-ethan-page": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T15:48:04.574Z"
  }
 }
