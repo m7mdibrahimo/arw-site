@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
+  "retry": true,
+  "at": "2027-01-01T16:29:35.335Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T16:29:35.335Z",
+  "checks": "413ff23b6a"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2341,10 +2349,5 @@
   "tries": 3,
   "lastTry": "2026-12-25T03:26:01.333Z",
   "checks": "6e918ddd99"
- },
- "https://www.fightful.com/wrestling/tyler-breeze-makes-roh-debut": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-25T02:44:44.992Z"
  }
 }
