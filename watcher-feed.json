@@ -1,5 +1,15 @@
 [
   {
+    "id": 346396,
+    "link": "https://www.fightful.com/wrestling/tna-world-title-match-aj-francis-celebration-more-set-for-first-thursday-night-impact-of-2027/",
+    "date": "2026-12-31T23:09:50",
+    "date_gmt": "2027-01-01T04:09:50",
+    "title": {
+      "rendered": "TNA World Title Match, AJ Francis Celebration, More Set For First Thursday Night iMPACT Of 2027"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/17233327/HZoBHPcXAAAkUhV-e1797568432532.jpg"
+  },
+  {
     "id": 346393,
     "link": "https://www.fightful.com/wrestling/shinya-aoki-wins-mma-retirement-fight/",
     "date": "2026-12-31T22:52:48",
@@ -288,15 +298,5 @@
       "rendered": "Daiki Odashima Becomes GHC Junior Heavyweight Champion At NOAH The New Year Eve 2026"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31042635/Ha22GaJXkAAMzmH.jpg"
-  },
-  {
-    "id": 346305,
-    "link": "https://www.fightful.com/wrestling/dragon-bane-alpha-wolf-capture-ghc-tag-team-titles-at-noah-the-new-year-eve-2026/",
-    "date": "2026-12-31T03:31:22",
-    "date_gmt": "2026-12-31T08:31:22",
-    "title": {
-      "rendered": "Dragon Bane &amp; Alpha Wolf Capture GHC Tag Team Titles At NOAH The New Year Eve 2026"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31033029/Ha2qcDyaYAA1vkn.jpg"
   }
 ]
