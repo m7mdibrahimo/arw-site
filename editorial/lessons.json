@@ -735,6 +735,27 @@
    "right": "البعض يقلل من شأن هؤلاء الرياضيين",
    "times": 1,
    "at": "2027-01-01T19:18:35.980Z"
+  },
+  {
+   "en": "will make his SmackDown in-ring debut",
+   "wrong": "الظهور الأول داخل الحلبة",
+   "right": "نزاله الأول في SmackDown",
+   "times": 1,
+   "at": "2027-01-01T20:19:24.897Z"
+  },
+  {
+   "en": "ended up putting Axiom down with multiple powerbombs",
+   "wrong": "أنهى النزال بتنفيذ عدة حركات باوربومب",
+   "right": "طرحه أرضا بعدة حركات باوربومب (بعد النزال)",
+   "times": 1,
+   "at": "2027-01-01T20:19:24.897Z"
+  },
+  {
+   "en": "I Quit Match",
+   "wrong": "نزال من نوع استسلم أو انسحب",
+   "right": "نزال بنظام I Quit",
+   "times": 1,
+   "at": "2027-01-01T20:19:24.897Z"
   }
  ]
 }

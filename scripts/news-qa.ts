@@ -6204,7 +6204,9 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
   }
   for (const [en, ar] of Object.entries(glossary)) {
     const parts = en.split(/\s+/);
-    const kin = parts.length === 2 ? bySurname.get(parts[1].toLowerCase()) || [] : [];
+    // A belt has no relatives: «بطولة التلفزيون» for the source's «Knockouts Television Championship» was read as another
+    // «… Championship», and the Elayna Black story was refused 6 times (INCIDENTS #2034).
+    const kin = parts.length === 2 && !/^Championships?$/.test(parts[1]) ? bySurname.get(parts[1].toLowerCase()) || [] : [];
     if (named.has(ar) && kin.length > 1 && !word(parts[0]) && kin.some(([first, kar]) => kar !== ar && word(first))
       && !kin.some(([first, kar]) => kar === ar && word(first)) && !sameManOtherSpelling(parts[0], parts[1])) {
       // «وداستن رودس»: a one-letter prefix is part of the written word
@@ -6215,6 +6217,12 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
     // A job is no wrestler: «المسؤول الإبداعي الأول» for Triple H, whose source never spells the job out, had the Matt
     // Riddle story refused as an invented name (INCIDENTS #2014).
     if (/\bOfficer$/.test(en)) continue;
+    // «ري ميستيريو» written for the source's Rey Fenix on the SmackDown card (INCIDENTS #2034): the rule below skips a first
+    // name of three letters. It counts when the source gives that first name only to another glossary person the story leaves out.
+    if (parts.length === 2 && /^[A-Z][a-z]{2}$/.test(parts[0]) && /^[A-Z][A-Za-z]{3,}$/.test(parts[1]) && /^[ء-ي ]{6,}$/.test(ar)
+      && !src.includes(parts[1].toLowerCase()) && new RegExp(`(?<![ء-ي])[وبلفك]?${ar}(?![ء-ي])`).test(text)
+      && Object.entries(glossary).some(([other, oar]) => oar !== ar && other.startsWith(`${parts[0]} `) && /^[A-Za-z]+ [A-Za-z]{3,}$/.test(other)
+        && !text.includes(oar) && word(other))) { found.push(en); continue; }
     const words = en.split(/\s+/).filter(w => /^[A-Za-z]{4,}$/.test(w));
     if (words.length < 2 || ar.length < 8 || !/^[؀-ۿ ]+$/.test(ar)) continue;
     // A belt with a generic Arabic name: «بطولة الوزن الخفيف» for the source's «Global Cruiserweight Series» was read as the
@@ -6678,6 +6686,9 @@ export function snapTagsToStoryNames(tags: string[], title: string, body: string
   const used = [...new Set(Object.values(glossary))].filter(v => /^[\u0621-\u064A]+( [\u0621-\u064A]+)+$/.test(v) && text.includes(v));
   // «تakanori Ito»: a word half Arabic, half Latin is no tag (INCIDENTS #1978). «وWWE» is a joined «و», not a mix.
   // «كاي la براكستون»: a small Latin piece between two Arabic words is a broken name too (INCIDENTS #2000).
+  // «إي دبليو في»: letters of a promotion no one names in the story are an invented tag (Wrestling Open results, INCIDENTS #2034).
+  const letters = /^(?:إي|ايه|بي|سي|دي|اف|إف|جي|جيه|اتش|آي|اي|كيه|ال|إل|ام|إم|ان|إن|او|أو|كيو|ار|آر|اس|إس|تي|يو|في|دبليو|اكس|إكس|واي|زد)(?: (?:إي|ايه|بي|سي|دي|اف|إف|جي|جيه|اتش|آي|اي|كيه|ال|إل|ام|إم|ان|إن|او|أو|كيو|ار|آر|اس|إس|تي|يو|في|دبليو|اكس|إكس|واي|زد))+$/;
+  tags = tags.filter(tag => !letters.test(String(tag || "").trim()) || text.includes(String(tag).trim()));
   return [...new Set(tags.filter(tag => !/[\u0621-\u064A][a-z]|[A-Za-z][\u0621-\u064A]|[\u0621-\u064A] +[a-z]+ +[\u0621-\u064A]/.test(String(tag || ""))).map(tag => {
     let t = String(tag || "").trim();
     // «وسيما» for CIMA: the joining «و» of the sentence stayed on the tag (INCIDENTS #2028). «ويل أوسبراي» is a name of its own.

@@ -19045,6 +19045,22 @@
    "right": "عرض AEW $<s> $<x>",
    "regex": true,
    "note": "الحلقة الخاصة اسمها من اسم العرض، مش عرض جوه عرض (خبر نيك واين، INCIDENTS #2033)"
+  },
+  {
+   "wrong": "فريق (?<n>Ichiban|ICHIBAN|إتشيبان)(?=،)",
+   "right": "إتشيبان",
+   "regex": true,
+   "note": "Ichiban مصارع واحد مش فريق (نتائج Wrestling Open، INCIDENTS #2034)"
+  },
+  {
+   "wrong": "فريق 23 Hazard",
+   "right": "23 Hazard",
+   "note": "23 Hazard مصارع واحد مش فريق (INCIDENTS #2034)"
+  },
+  {
+   "wrong": "من نوع استسلم أو انسحب",
+   "right": "بنظام I Quit",
+   "note": "I Quit Match (INCIDENTS #2034)"
   }
  ]
 }
