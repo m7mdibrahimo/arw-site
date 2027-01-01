@@ -1,5 +1,15 @@
 [
   {
+    "id": 346495,
+    "link": "https://www.fightful.com/wrestling/shiloh-hill-in-action-gunther-vs-axiom-added-to-1-1-wwe-smackdown/",
+    "date": "2027-01-01T14:44:34",
+    "date_gmt": "2027-01-01T19:44:34",
+    "title": {
+      "rendered": "Shiloh Hill In Action, GUNTHER vs. Axiom Added To 1/1 WWE SmackDown"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/07/08195538/WWE-SmackDown-logo-new-2024-e1726613767434.jpg"
+  },
+  {
     "id": 346496,
     "link": "https://www.fightful.com/wrestling/wrestling-open-the-last-stand-results-12-31/",
     "date": "2027-01-01T14:39:19",
@@ -288,15 +298,5 @@
       "rendered": "AEW Dynamite New Year&#8217;s Smash Preview, Start Time, How To Watch, Location (1/1)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31233839/7522b883-236e-4210-9c13-806c40c8c467.webp"
-  },
-  {
-    "id": 346400,
-    "link": "https://www.fightful.com/wrestling/happy-new-year-from-fightful-2/",
-    "date": "2027-01-01T00:01:00",
-    "date_gmt": "2027-01-01T05:01:00",
-    "title": {
-      "rendered": "Happy New Year From Fightful"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31232106/Screenshot-2026-12-31-at-11.20.53-PM.png"
   }
 ]
