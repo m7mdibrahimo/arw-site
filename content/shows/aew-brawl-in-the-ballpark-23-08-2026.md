@@ -2,7 +2,7 @@
 federation: AEW
 program_name: AEW Special Events
 card_title: name
-title: AEW Brawl in the Ballpark 23.08.2026
+title: AEW Brawl in the Ballpark (2026)
 headline: عرض ايه اي دبليو برول ان ذا بولبارك 23.08.2026 مترجم
 description: عرض ايه اي دبليو برول ان ذا بولبارك مترجم بالكامل مع جميع النزالات والأحداث.
 event_date: 2026-08-23
@@ -31,5 +31,6 @@ downloads:
   - label: تحميل متعدد - بجودة عالية
     url: https://multiup.io/download/0069a9edf42f28350847f6562d53c43c/AEW_Brawl_in_the_Ballpark_2026_1080p.mp4
 layout: post-layout.njk
-edited_at: 2027-01-01T13:51:56.113Z
+url_changed: 2027-01-01T13:52:08.447Z
+edited_at: 2027-01-01T13:52:08.447Z
 ---
