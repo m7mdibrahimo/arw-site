@@ -1,18 +1,23 @@
 {
+ "https://www.fightful.com/wrestling/hayata-makes-surprise-return-from-acl-injury-at-noah-the-new-year-2027-match-ends-via-referee-stoppage": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T14:31:17.044Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T14:23:55.647Z"
+  "at": "2027-01-01T14:30:03.986Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T14:23:55.359Z"
+  "at": "2027-01-01T14:30:03.721Z"
  },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T14:23:54.758Z"
+  "at": "2027-01-01T14:30:03.169Z"
  },
  "https://www.ringsidenews.com/scott-steiner-drops-savage-steiner-math-promo-new-years-resolution-gym-goers": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2349,14 +2354,6 @@
   "at": "2026-12-24T18:41:59.989Z",
   "tries": 2,
   "lastTry": "2026-12-24T18:41:59.989Z",
-  "checks": "e8f776e7e5"
- },
- "https://www.ringsidenews.com/mjf-exposes-men-sliding-his-sisters-dms": {
-  "reason": "المراجعة رفضته: اسم العرض مكرر ورا بعض («خلال عرض AEW Collision في عرض AEW Collision») — اكتبه مرة واحدة",
-  "retry": true,
-  "at": "2026-12-24T18:35:53.463Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T18:35:53.463Z",
   "checks": "e8f776e7e5"
  }
 }
