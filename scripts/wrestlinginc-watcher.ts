@@ -170,6 +170,25 @@ export function isLikelyDuplicateOfRecentCoverage(candidateTitle: string, hoursW
 // nothing the headline promised (e.g. "3 Things We Hated & 3 We Loved" with no
 // things). The full text lives in the page's <article class="news-post">.
 const MIN_FULL_TEXT = 600;
+/**
+ * A live page that is still «active» (the show is on air): its opening presents the matches still to come, and the last match under way has no
+ * result. Gemini gave them winners — Dynamite 1 January 2027 went up with «🏆 الفائز: ام جيه اف» an hour before the main event, and Dragunov's
+ * win before his match ended (INCIDENTS #2037). While it is active, only what has happened is handed on: the opening's first paragraph (show,
+ * hall, city) and the entries up to the last match heading with no bold result under it. Once the page says it has ended it is read in full.
+ */
+export function onlyWhatHappened(article: string): string {
+  const blog = article.search(/<section class="live-blog[^"]*\bactive\b[^"]*"/);
+  if (blog < 0) return article;
+  const opening = article.slice(0, blog).match(/<p[\s>][\s\S]*?<\/p>/i)?.[0] || "";
+  const [top, ...entries] = article.slice(blog).split(/(?=<li class="live-entry)/);
+  const plain = (h: string) => h.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  const startsMatch = (e: string) => [...e.matchAll(/<h[2-6][^>]*class="live-title"[^>]*>([\s\S]*?)<\/h[2-6]>/g)].some(m => /\bvs\b|\b(?:match|battle royal|gauntlet|rumble)\b/i.test(plain(m[1])));
+  const hasResult = (e: string) => [...e.matchAll(/<(strong|b)\b[^>]*>([\s\S]*?)<\/\1>/g)].some(m => /\bwinners?\b[^:]{0,90}:|\bdef\.|\b(?:defeats?|defeated|no contest|draw)\b/i.test(plain(m[2])));
+  const last = entries.map(startsMatch).lastIndexOf(true);
+  const done = last >= 0 && !entries.slice(last).some(hasResult) ? entries.slice(0, last) : entries;
+  return [opening, top, ...done].join("\n");
+}
+
 export function extractWrestlingIncArticle(html: string): string | null {
   const start = html.indexOf('<article class="news-post"');
   if (start === -1) return null;
@@ -181,7 +200,7 @@ export function extractWrestlingIncArticle(html: string): string | null {
     .replace(/<(script|style|noscript|svg|form|button)[\s\S]*?<\/\1>/gi, "")
     .replace(/<p[^>]*>\s*Written by[\s\S]*?<\/p>/gi, "");
   const text = article.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
-  return text.length >= MIN_FULL_TEXT ? article : null;
+  return text.length >= MIN_FULL_TEXT ? onlyWhatHappened(article) : null;
 }
 
 export async function fetchWrestlingIncFullHtml(url: string): Promise<string | null> {
