@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/diamante-accused-taking-payment-without-wrestling-booked-event": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T19:12:30.201Z"
+ },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2347,10 +2352,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-25T13:46:00.664Z"
- },
- "https://www.ringsidenews.com/william-regal-allegedly-frustrated-aew-talent-not-listening-him": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-25T13:24:09.072Z"
  }
 }
