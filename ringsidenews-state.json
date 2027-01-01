@@ -1,8 +1,5 @@
 {
   "processedIds": [
-    802280688,
-    802280693,
-    802278333,
     802280699,
     802280725,
     802280730,
@@ -999,21 +996,12 @@
     802289807,
     802289812,
     802289817,
-    802289826
+    802289826,
+    802289831,
+    802289835,
+    802289840
   ],
-  "lastChecked": "2027-01-01T13:34:21.141Z",
+  "lastChecked": "2027-01-01T13:42:15.166Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "Brie Bella Admits She Doesn’t Have Many Matches Left as Shoulder Injury Drags On",
-      "link": "https://www.ringsidenews.com/brie-bella-admits-she-doesnt-have-many-matches-left-shoulder-injury-drags/",
-      "guid": "https://www.ringsidenews.com/?p=2289831",
-      "pubDate": "Fri, 01 Jan 2027 13:14:14 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2027/01/brie-bella-admits-she-doesnt-have-many-matches-left-as-shoulder-injury-drags-on-03.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "Brie Bella"
-      ]
-    }
-  ]
+  "waiting": []
 }

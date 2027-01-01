@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/scott-steiner-drops-savage-steiner-math-promo-new-years-resolution-gym-goers": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T13:42:15.163Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2353,10 +2358,5 @@
   "tries": 1,
   "lastTry": "2026-12-24T18:35:53.463Z",
   "checks": "e8f776e7e5"
- },
- "https://www.ringsidenews.com/kelly-kelly-addresses-potential-wwe-ring-return-nearly-five-years-away": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T18:35:34.113Z"
  }
 }
