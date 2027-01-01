@@ -1,9 +1,4 @@
 {
-  "https://www.ringsidenews.com/kayla-braxton-claims-wwe-reprimanded-her-responding-racist-homophobic-attacks/": {
-    "matchedFile": "20261209003822-كايلا-براكستون-wwe-عاقبني-لدفاعي-عن-نفسي-ضد-تهديدات-القتل-المستمرة.md",
-    "reason": "الخبر الجديد يتناول نفس التصريحات التي أدلت بها كايلا براكستون حول تعرضها للتوبيخ من WWE بسبب ردها على المسيئين، وهو جوهر الخبر المنشور مسبقاً.",
-    "at": "2026-12-09T20:11:09.575Z"
-  },
   "https://www.wrestlinginc.com/2341396/jacy-jayne-pulled-wwe-live-event-australia-spotted-limping-fatal-influence/": {
     "matchedFile": "20261209174058-استبعاد-جايسي-جاين-من-نزال-في-عرض-wwe-live-بأستراليا-بعد-رصدها-وهي-تعرج.md",
     "reason": "الخبر الجديد يتناول نفس الحدث تماماً (استبعاد جايسي جاين من نزال في عرض WWE Live بأستراليا ورصدها وهي تعرج) والذي سبق تغطيته في الخبر المنشور.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20270101233928-نتائج-عرض-aew-dynamite-1-يناير-2027-مواجهة-ام-جيه-اف-وكونوسوكي-تاكيشيتا-على-بطولة-aew-العالمية.md",
     "reason": "الخبر الجديد يغطي نتيجة مباراة بطولة TBS وتتويج ميجان باين والتي تم ذكرها بالفعل ضمن نتائج عرض AEW Dynamite في الخبر رقم 0.",
     "at": "2027-01-01T23:16:41.463Z"
+  },
+  "https://www.wrestlinginc.com/2361799/queen-aminata-dethroned-megan-bayne-aew-new-years-smash-2027/": {
+    "matchedFile": "20270102021342-ميجان-باين-تفوز-ببطولة-aew-tbs-في-عرض-aew-dynamite-new-years-smash.md",
+    "reason": "الخبر الجديد يغطي نفس نزال فوز ميجان باين ببطولة TBS على حساب كوين أميناتا في عرض AEW New Year's Smash 2027، وهو نفس الحدث والنتيجة المذكورة في الخبر المنشور بالفعل.",
+    "at": "2027-01-01T23:38:42.192Z"
   }
 }
