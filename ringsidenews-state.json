@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802280307,
     802280453,
     802280458,
     802280506,
@@ -999,11 +998,24 @@
     802289766,
     802289750,
     802289773,
-    802289780
+    802289780,
+    802278271
   ],
-  "lastChecked": "2027-01-01T04:57:51.114Z",
+  "lastChecked": "2027-01-01T05:06:50.947Z",
   "feedFailures": 0,
   "waiting": [
+    {
+      "title": "Matt Riddle Admits He Was Never One of Triple H’s Favorites in WWE",
+      "link": "https://www.ringsidenews.com/matt-riddle-admits-he-never-one-triple-hs-favorites-wwe/",
+      "guid": "https://www.ringsidenews.com/?p=2288398",
+      "pubDate": "Fri, 01 Jan 2027 05:02:30 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/matt-riddle-admits-he-was-never-one-of-triple-hs-favorites-in-wwe-36.jpg?x90124",
+      "categories": [
+        "WWE News",
+        "Matt Riddle",
+        "Triple H"
+      ]
+    },
     {
       "title": "AEW Halftime Havoc Results for December 31, 2026: Stadium Stampede Match",
       "link": "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match/",
