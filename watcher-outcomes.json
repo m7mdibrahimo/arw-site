@@ -1,13 +1,21 @@
 {
+ "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results": {
+  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Megan Bayne، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، المصدر بيتكلم عن Death Riders (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثالثة: بطولة TBS، الحدث الرئيسي (Main Event): بطولة AEW العالمية — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2027-01-01T23:29:01.602Z",
+  "tries": 4,
+  "lastTry": "2027-01-01T23:29:01.602Z",
+  "checks": "c7a4cb64e5"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:24:10.025Z"
+  "at": "2027-01-01T23:27:45.744Z"
  },
  "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:24:09.927Z",
+  "at": "2027-01-01T23:27:45.674Z",
   "tries": 2,
   "lastTry": "2027-01-01T21:45:10.088Z",
   "checks": "f4ec3a9f95"
@@ -15,12 +23,12 @@
  "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:24:09.782Z"
+  "at": "2027-01-01T23:27:45.572Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:24:09.047Z"
+  "at": "2027-01-01T23:27:45.053Z"
  },
  "https://www.wrestlinginc.com/2361799/queen-aminata-dethroned-megan-bayne-aew-new-years-smash-2027": {
   "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -34,14 +42,6 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2027-01-01T23:19:21.750Z"
- },
- "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results": {
-  "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Megan Bayne، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، المصدر بيتكلم عن Death Riders (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثالثة: بطولة TBS، الحدث الرئيسي (Main Event): بطولة AEW العالمية — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2027-01-01T23:17:01.101Z",
-  "tries": 3,
-  "lastTry": "2027-01-01T23:17:01.101Z",
-  "checks": "c7a4cb64e5"
  },
  "https://www.ringsidenews.com/darby-allin-steven-borden-seemingly-go-their-separate-ways-during-aew-dynamite": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Schiavone",
