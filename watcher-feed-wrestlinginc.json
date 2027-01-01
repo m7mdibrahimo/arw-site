@@ -1,5 +1,15 @@
 [
   {
+    "id": 4144606849,
+    "link": "https://www.wrestlinginc.com/2361783/ilja-dragunov-retains-aew-national-title-new-years-smash-2027/",
+    "date": "Fri, 01 Jan 2027 22:25:55 +0000",
+    "date_gmt": "2027-01-01T22:25:55.000Z",
+    "title": {
+      "rendered": "Ilja Dragunov Retains AEW National Title At New Year's Smash 2027"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/ilja-dragunov-retains-aew-national-title-at-new-years-smash-2027/l-intro-1798842070.jpg"
+  },
+  {
     "id": 2266648159,
     "link": "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog/",
     "date": "Fri, 01 Jan 2027 22:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "AAA's La Catalina Involved In Auto Collision, Shares Warning About Seat Belts"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/aaas-la-catalina-involved-in-auto-collision-shares-warning-about-seat-belts/l-intro-1798734228.jpg"
-  },
-  {
-    "id": 4056927157,
-    "link": "https://www.wrestlinginc.com/2361063/wwe-ronda-rousey-announces-expecting-third-child/",
-    "date": "Thu, 31 Dec 2026 16:23:33 +0000",
-    "date_gmt": "2026-12-31T16:23:33.000Z",
-    "title": {
-      "rendered": "Former WWE Star Ronda Rousey Announces She's Expecting Third Child"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-star-ronda-rousey-announces-shes-expecting-third-child/l-intro-1798734042.jpg"
   }
 ]
