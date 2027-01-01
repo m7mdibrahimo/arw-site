@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2357048/wwe-chad-gable-otis-details-long-running-friendship": {
+  "reason": "المراجعة رفضته: صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم",
+  "retry": true,
+  "at": "2027-01-01T02:17:31.753Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T02:17:31.753Z",
+  "checks": "47923aa68c"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2356,10 +2364,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T13:13:57.206Z"
- },
- "https://www.fightful.com/wrestling/tna-impact-preview-start-time-how-to-watch-location-12-24": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T13:10:14.463Z"
  }
 }
