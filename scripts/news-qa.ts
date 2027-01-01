@@ -108,6 +108,8 @@ export function fixTimeDuals(text: string): string {
   text = text
     .replace(new RegExp(`(?<![${AR}])(و|ف)?(ل|ب)?(?:(?:نحو|حوالي)\\s+)?${span}\\s+أو\\s+ثلاثة(?:\\s+أيام)?(?![${AR}])`, "g"), (_m, w = "", p = "") => `${w}${p}أيام قليلة`)
     .replace(new RegExp(`(?<![${AR}])((?:و|ف)?(?:ل|ب)?)(يوم|ليلة)\\s+أو\\s+(?:يوم|ليلت)(?:ين|ان)(?![${AR}])`, "g"), "$1$2 أو أكثر");
+  // «five years, two months, and 13 days» became «خمس سنوات وثمانية أسابيع و13 يوما», another span (Nick Wayne, INCIDENTS #2035).
+  text = text.replace(new RegExp(`(?<![${AR}])(?<!أكثر من )((?:و|ف)?(?:ل|ب)?)((?:ثلاث|أربع|خمس|ست|سبع|ثماني|تسع|عشر|\\d+) سنوات) و(?:شهرين|ثمانية أسابيع)(?: و(?:\\d+|[${AR}]+) (?:يوما|أيام))?(?![${AR}])`, "g"), "$1أكثر من $2");
   const adj = Object.keys(DUAL_SPAN_ADJ).join("|");
   // group 1: «لل» / «وال» / «بال»… (definite) or a bare joined letter; group 2: the unit; group 3: an adjective
   const re = new RegExp(`(?<![${AR}])((?:و|ف)?لل|(?:و|ف|ب|ك|وب|فب)?ال|(?:و|ف|ب|ل|ك|وب|ول|فب|فل)?)(شهر|أسبوع|يوم|سنت|(?<!مدير(?:ين|ون)?\\s+(?:ال)?)عام)(?:ين|ان)(?![${AR}])(?!\\s+(?:ونصف|\\d))(?:\\s+(${adj})(?![${AR}]))?`, "g");
@@ -6037,6 +6039,18 @@ export function confusableSwappedFromEnglish(arBody: string, enBody: string, glo
   return out;
 }
 
+/** «Lee Moriarty (c) vs. "Main Man" Oro Annan to retain the title.» is a finished match typed without its «def.»: the ROH report was
+ *  refused on every try, its real main event called out of order and its winner «extra» (INCIDENTS #2035). Only names may stand between
+ *  «vs.» and «to retain», so a preview («… vs. Annan, who hopes to retain») stays as it is. Idempotent. */
+export function retainedMeansDefeated(text: string): string {
+  return String(text || "").replace(/(\(c\)\s+)vs\.?(\s+)([^\n:!?()]{2,80}?)(?=\s+to retain\b)/g, (m, c: string, gap: string, who: string) =>
+    /\b(?:def|vs)\b/i.test(who) || who.split(/\s+/).some(w => /^[a-z]/.test(w) && !/^(?:and|of|the|de|la|von|van|el)$/.test(w)) || /[a-z]{3,}\.\s/.test(who) ? m : `${c}def.${gap}${who}`);
+}
+
+/** The boss of a company is named in passing in its stories («giving Tony Khan a chance»): a faithful story may leave them out, and no
+ *  wrestler is ever written in their place. Only a headline about them needs the name (Russo on Revolution, INCIDENTS #2035). */
+const COMPANY_BOSSES = new Set(["Tony Khan", "Nick Khan", "Vince McMahon", "Dave Meltzer"]);
+
 // A wrestler the source is about (full name + surname 4+ times) missing from the story is a swapped name:
 // «Women's United States Champion Jacy Jayne» written «جايد كارغيل», another wrestler in the same source (INCIDENTS #1366).
 // A play-by-play results page repeats every interviewer, rival talked about and «Blue League» four times: Renee Paquette, Okada,
@@ -6057,6 +6071,7 @@ export function mainWrestlerMissing(story: string, source: string, glossary: Rec
     if (parts.length !== 2 || !parts.every(p => /^[A-Z][A-Za-z']{2,}$/.test(p)) || /^(?:The|El|La|Los|Las|Team|Mr|Big|Bad|Iron)$/.test(parts[0])) continue;
     if (!new RegExp(`\\b${en}\\b`).test(src)) continue;
     if (finishes !== null && !new RegExp(`\\b${en}\\b`).test(finishes)) continue;
+    if (COMPANY_BOSSES.has(en) && !new RegExp(`\\b${parts[1]}\\b`).test(src.split("\n")[0])) continue;
     if (headings?.length && !headings.some(h => new RegExp(`\\b${parts[1]}\\b`).test(h))) continue;
     // «World Champion», «World Tag Team Champion» are not Maya World: a surname that is also a title word counts only as the full
     // name (the «Best of 2026» awards were refused six times for a runner-up named twice, INCIDENTS #1981).
