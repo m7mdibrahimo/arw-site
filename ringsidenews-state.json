@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802280791,
     802280781,
     802280808,
     802280803,
@@ -999,11 +998,25 @@
     802289898,
     802289905,
     802289908,
-    802289912
+    802289912,
+    802289921
   ],
-  "lastChecked": "2027-01-01T19:53:37.415Z",
+  "lastChecked": "2027-01-01T20:01:44.489Z",
   "feedFailures": 0,
   "waiting": [
+    {
+      "title": "Vince Russo Predicts AEW Revolution Will Beat WWE WrestleMania 43",
+      "link": "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43/",
+      "guid": "https://www.ringsidenews.com/?p=2289919",
+      "pubDate": "Fri, 01 Jan 2027 19:58:15 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2027/01/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43-28.jpg?x90124",
+      "categories": [
+        "WWE News",
+        "AEW Revolution",
+        "Vince Russo",
+        "WWE WrestleMania"
+      ]
+    },
     {
       "title": "Elayna Black Flaunts TNA Knockout of the Year Award in Celebratory Video",
       "link": "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video/",
