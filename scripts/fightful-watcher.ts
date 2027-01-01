@@ -2714,9 +2714,10 @@ export function tagInArabic(tag: string): string {
  *  Event, 2 matches / 370 chars, was held back forever by a length threshold). */
 /** How many match finishes a results page reports (Fightful «def.», Ringside «…for the win»). «picked up a victory over»
  *  and «successfully defended their titles» are finishes too: without them the NXT taping report had «2 winners too many»
- *  and was refused in every try (INCIDENTS #1748). */
+ *  and was refused in every try (INCIDENTS #1748). «Winner:» / «Winners:» end in a colon, so they can't sit inside \b…\b:
+ *  the one-match Halftime Havoc report waited seven hours as «no results yet» (INCIDENTS #2020). */
 export function countResultLines(plainText: string): number {
-  return (plainText.match(/\bdef\.|\b(?:defeats?|defeated|beats?|retains?|retained|won|wins|no contest|draw|for the (?:win|victory)|the winners? (?:of|is|are)|winner:|pick(?:s|ed)? up (?:the|an?|another|his|her|their)(?: \w+)? ?(?:win|victory)|gets? the (?:win|pin)|pinfall victory|successfully defend(?:s|ed))\b/gi) || []).length;
+  return (plainText.match(/\bdef\.|\bwinners?\s*:|\b(?:defeats?|defeated|beats?|retains?|retained|won|wins|no contest|draw|for the (?:win|victory)|the winners? (?:of|is|are)|pick(?:s|ed)? up (?:the|an?|another|his|her|their)(?: \w+)? ?(?:win|victory)|gets? the (?:win|pin)|pinfall victory|successfully defend(?:s|ed))\b/gi) || []).length;
 }
 
 export function isEmptyResultsStub(plainText: string, modifiedGmt?: string): boolean {
@@ -2757,7 +2758,7 @@ export function dropUnfinishedLastMatch(plainText: string, modifiedGmt?: string)
   for (const m of text.matchAll(heading)) lastHeading = m.index ?? -1;
   if (lastHeading < 0) return text;
   const tail = text.slice(lastHeading);
-  const resultRe = /\bdef\.|\b(?:defeats?|defeated|retains?|retained|wins|won|no contest|draw|for the (?:win|victory)|the winners? (?:of|is|are)|winner:|picks? up the (?:win|victory)|gets? the (?:win|pin)|pinfall victory|by disqualification|count[- ]?out)\b/i;
+  const resultRe = /\bdef\.|\bwinners?\s*:|\b(?:defeats?|defeated|retains?|retained|wins|won|no contest|draw|for the (?:win|victory)|the winners? (?:of|is|are)|picks? up the (?:win|victory)|gets? the (?:win|pin)|pinfall victory|by disqualification|count[- ]?out)\b/i;
   if (resultRe.test(tail)) return text;
   if (!/\b(?:match (?:starts|begins|gets underway|kicks off)|bell rings|then (?:hits|goes for|sends|grabs|counters))\b/i.test(tail)) return text;
   const head = text.slice(0, lastHeading);
@@ -3296,18 +3297,21 @@ export function extraWinners(sourceText: string, body: string): number {
  * countResultLines, with «def. … to retain the title» counted once: «retain» on a line that already has another
  * outcome word is the same result. Dynamite 11 Nov: «Tommaso Ciampa (c) def. "Speedball" Mike Bailey to retain the
  * title» counted twice, so the ROH tag match — only «vs.» in the source — got an invented winner and 7 winners
- * matched 7 «results» (INCIDENTS #1253).
+ * matched 7 «results» (INCIDENTS #1253). «… for the win. Winner: Punk» is one result too: the «Winner:» lines are
+ * counted apart, and the higher of the two counts is the number of matches (INCIDENTS #2020).
  */
 export function countDistinctResults(plainText: string): number {
+  const winnerLine = /\bwinners?\s*:/gi;
+  const named = (String(plainText || "").match(winnerLine) || []).length;
   let n = 0;
   // sentence by sentence: the page's text often comes as one line, and a «retained» of one match ate another's win (#1748)
-  for (const line of String(plainText || "").split(/\n+|(?<=[.!?])(?<!\b(?:def|vs|jr|sr|mr|mrs|dr|st)\.)\s+(?=[A-Z])/)) {
+  for (const line of String(plainText || "").replace(winnerLine, " ").split(/\n+|(?<=[.!?])(?<!\b(?:def|vs|jr|sr|mr|mrs|dr|st)\.)\s+(?=[A-Z])/)) {
     const all = countResultLines(line);
     if (!all) continue;
     const retains = (line.match(/\b(?:retains?|retained|successfully defend(?:s|ed))\b/gi) || []).length;
     n += all - retains > 0 ? all - retains : 1;
   }
-  return n;
+  return Math.max(n, named);
 }
 
 /**
