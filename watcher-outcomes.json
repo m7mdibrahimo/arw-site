@@ -1,4 +1,14 @@
 {
+ "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T19:38:05.825Z"
+ },
+ "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T19:38:04.270Z"
+ },
  "https://www.fightful.com/wrestling/darby-allin-vs-griff-announced-for-apcs-anniversary-show": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن National Championship (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
   "retry": true,
@@ -6,16 +16,6 @@
   "tries": 1,
   "lastTry": "2027-01-01T19:32:36.969Z",
   "checks": "1e9fc9430b"
- },
- "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T19:29:56.471Z"
- },
- "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T19:29:55.504Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
