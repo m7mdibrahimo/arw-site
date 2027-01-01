@@ -1,5 +1,15 @@
 [
   {
+    "id": 3587657779,
+    "link": "https://www.wrestlinginc.com/2361690/wwe-hornswoggle-backstage-report-future/",
+    "date": "Fri, 01 Jan 2027 17:32:51 +0000",
+    "date_gmt": "2027-01-01T17:32:51.000Z",
+    "title": {
+      "rendered": "Backstage Report On Hornswoggle's WWE Future"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-hornswoggles-wwe-future/l-intro-1798824645.jpg"
+  },
+  {
     "id": 4615960897,
     "link": "https://www.wrestlinginc.com/2361652/wwe-shawn-spears-backstage-report-contract-status-retirement-tease/",
     "date": "Fri, 01 Jan 2027 16:25:14 +0000",
@@ -188,15 +198,5 @@
       "rendered": "LA Knight Reveals He Was Nearly Known As Eli Drake In WWE"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/la-knight-reveals-he-was-nearly-known-as-eli-drake-in-wwe/l-intro-1798403753.jpg"
-  },
-  {
-    "id": 1528000699,
-    "link": "https://www.wrestlinginc.com/2360594/aew-wwe-kenny-omega-new-day-previously-reached-out-wrestling/",
-    "date": "Wed, 30 Dec 2026 22:54:19 +0000",
-    "date_gmt": "2026-12-30T22:54:19.000Z",
-    "title": {
-      "rendered": "AEW's Kenny Omega Says He Previously Reached Out To WWE About Wrestling New Day"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-kenny-omega-says-he-previously-reached-out-to-wwe-about-wrestling-new-day/l-intro-1798670664.jpg"
   }
 ]
