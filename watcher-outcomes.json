@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/allie-katch-talks-returning-to-promoting-with-marry-the-afternoon-show-says-she-put-together-the-card-in-a-month": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T16:40:41.712Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T16:35:49.561Z"
+  "at": "2027-01-01T16:39:50.107Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T16:35:49.306Z"
+  "at": "2027-01-01T16:39:49.822Z"
  },
  "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
@@ -2341,13 +2346,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-25T05:06:45.611Z"
- },
- "https://www.fightful.com/wrestling/roh-tv-results-12-24-roh-six-man-title-bout-headlines": {
-  "reason": "المراجعة رفضته: فائز مش موجود في نتايج المصدر (النزال لسه ما خلصش؟): المواجهة الرابعة: نزال فردي",
-  "retry": true,
-  "at": "2026-12-25T03:26:01.333Z",
-  "tries": 3,
-  "lastTry": "2026-12-25T03:26:01.333Z",
-  "checks": "6e918ddd99"
  }
 }
