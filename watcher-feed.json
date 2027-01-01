@@ -1,5 +1,15 @@
 [
   {
+    "id": 346390,
+    "link": "https://www.fightful.com/wrestling/ice-ribbon-ribbonmania-results-12-31-26-icexinfinity-title-defense-sareee-in-action/",
+    "date": "2026-12-31T22:35:38",
+    "date_gmt": "2027-01-01T03:35:38",
+    "title": {
+      "rendered": "Ice Ribbon &#8216;RibbonMania&#8217; Results (12/31/26): ICExInfinity Title Defense, Sareee In Action"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31222538/iceribbon_ogp.jpg"
+  },
+  {
     "id": 346387,
     "link": "https://www.fightful.com/wrestling/ajpw-new-years-eve-results-12-31-26-yuma-aoyagi-becomes-triple-crown-heavyweight-champion/",
     "date": "2026-12-31T22:23:00",
@@ -288,15 +298,5 @@
       "rendered": "Ulka Sasaki Wins GHC200 Championship At NOAH The New Year Eve 2026"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31023457/Ulka-Sasaki.jpg"
-  },
-  {
-    "id": 346298,
-    "link": "https://www.fightful.com/wrestling/eight-person-mixed-tag-match-added-to-1-2-aaa-on-fox/",
-    "date": "2026-12-30T23:48:12",
-    "date_gmt": "2026-12-31T04:48:12",
-    "title": {
-      "rendered": "Eight-Person Mixed Tag Match Added To 1/2 AAA On FOX"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/30233553/Ha1qyGoXUAAdwxX.jpg"
   }
 ]
