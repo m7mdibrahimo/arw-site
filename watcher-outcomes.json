@@ -1,23 +1,28 @@
 {
- "https://www.fightful.com/wrestling/yuto-koyanagi-wins-noahs-neo-green-boys-tournament-will-head-overseas": {
+ "https://www.fightful.com/wrestling/talent-agency-that-manages-kazuchika-okada-teases-announcement": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2027-01-01T15:12:28.708Z"
+  "at": "2027-01-01T15:17:33.580Z"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T15:12:01.344Z"
+  "at": "2027-01-01T15:17:01.778Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T15:12:01.038Z"
+  "at": "2027-01-01T15:17:01.477Z"
  },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T15:12:00.417Z"
+  "at": "2027-01-01T15:17:00.854Z"
+ },
+ "https://www.fightful.com/wrestling/yuto-koyanagi-wins-noahs-neo-green-boys-tournament-will-head-overseas": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T15:12:28.708Z"
  },
  "https://www.fightful.com/wrestling/noah-the-new-year-results-1-1-27-kaito-kiyomiyas-first-defense-of-ghc-heavyweight-title": {
   "reason": "المراجعة رفضته: مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)",
@@ -2347,10 +2352,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T21:23:37.357Z"
- },
- "https://www.ringsidenews.com/kurt-angle-steals-santa-claus-milk-wild-christmas-post": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T20:38:10.351Z"
  }
 }
