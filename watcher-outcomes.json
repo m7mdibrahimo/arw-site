@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aaa-star-la-catalina-spotted-hospital-wheelchair-surviving-terrifying-car-crash": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T13:17:36.439Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -13,6 +18,11 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2027-01-01T13:13:02.532Z"
+ },
+ "https://www.ringsidenews.com/tyra-mae-steele-announces-retirement-wrestling-backlash-megalomaniacal-thots-rant": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T13:11:10.245Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-columbus-ga-12-30": {
   "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثانية: نزال على بطولة WWE للفرق — اكتب الفائز زي المصدر وبالماضي",
@@ -2354,21 +2364,5 @@
   "tries": 1,
   "lastTry": "2026-12-24T17:28:40.148Z",
   "checks": "58462cff3c"
- },
- "https://www.fightful.com/wrestling/athena-hits-1475-days-as-roh-womens-world-champion-passes-hulk-hogans-1474-day-wwf-title-reign": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T16:16:32.075Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T15:59:51.593Z",
-  "checks": "a26b8b7122"
- },
- "https://www.fightful.com/wrestling/gcw-for-all-the-dogs-results-12-20": {
-  "reason": "المراجعة رفضته: مواجهة تحت عنوانها سطر النتيجة بس من غير جملة النزال (الجملة ضاعت أو اتكتبت فوق العنوان) — كل مواجهة: العنوان، ثم جملة النزال من سطر المصدر، ثم سطر الفائز، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال سكرامبل، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فردي، المواجهة الخامسة: نزال هاردكور — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-24T16:15:29.812Z",
-  "tries": 2,
-  "lastTry": "2026-12-24T16:15:29.812Z",
-  "checks": "a26b8b7122"
  }
 }
