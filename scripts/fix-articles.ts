@@ -47,7 +47,7 @@ export function parse(raw: string): Parsed | null {
   const title = String(data.title ?? "");
   const tags = Array.isArray(data.tags) ? data.tags.map(String) : [];
   const date = new Date(data.date ?? 0).getTime();
-  return { header, body: m[2], title, tags, date, source: `${data.source_url || ""} ${data.source_headline || ""}` };
+  return { header, body: m[2], title, tags, date, source: `${data.source_url || ""} ${data.source_headline || data.source_title || ""}` };
 }
 
 export function render(p: Parsed, next: ArticleDraft): string {
@@ -112,7 +112,8 @@ async function main() {
 
     let draft = deterministic({ title: p.title, body: p.body, tags: p.tags });
     let applied: ProofEdit[] = [];
-    const hasErrors = checkArticle(draft.title, draft.body, draft.tags, { source: p.source }).some(i => i.severity === "error");
+    // A short story is short because its source is: without the source the model could only invent or reword (INCIDENTS #2018).
+    const hasErrors = checkArticle(draft.title, draft.body, draft.tags, { source: p.source }).some(i => i.severity === "error" && i.code !== "body_too_short");
     if (replay) {
       // Re-apply a previous run's AI edits through today's guards (no Gemini call).
       const edits = replay.get(file) || [];

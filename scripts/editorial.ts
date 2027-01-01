@@ -317,6 +317,25 @@ export function editBorrowsAName(find: string, replace: string, text: string): b
   });
 }
 
+/**
+ * «أوزاوا» → «إيزووا» and «تشين» → «أوساوا» on a live results story: the maintenance run, which has no source, «corrected» two right names
+ * «as the source says» (INCIDENTS #2018). Only full names were protected, and these wrestlers go by one word. Without the source a one-word
+ * name of the glossary stays in the text.
+ */
+let oneWordNames: Set<string> | null = null;
+export function editDropsOneWordName(find: string, replace: string): boolean {
+  if (!oneWordNames) {
+    oneWordNames = new Set();
+    try {
+      for (const v of Object.values(JSON.parse(fs.readFileSync(path.join(process.cwd(), "scripts", "wrestler-names.json"), "utf-8"))) as string[]) if (/^[ء-ي]{4,}$/.test(v)) oneWordNames.add(v);
+    } catch {}
+  }
+  const words = (t: string) => t.match(/[ء-ي]+/g) || [];
+  const bare = (w: string) => [w, w.replace(/^[وفبلك]/, "")];
+  const kept = new Set(words(replace).flatMap(bare));
+  return words(find).some(w => bare(w).some(b => oneWordNames!.has(b)) && !bare(w).some(b => kept.has(b)));
+}
+
 export function editIsAnImprovement(find: string, replace: string, judged = false): boolean {
   if (find.replace(DIACRITICS, "") === replace.replace(DIACRITICS, "")) return false;
   // «الراحل» before a known deceased legend is correct — never remove it (seen:
@@ -581,6 +600,7 @@ export function applyProofEdits(article: ArticleDraft, edits: ProofEdit[], sourc
     if (editInventsMedics(find, replace, sourceText)) continue;
     if (!sourceText && !editStaysClose(find, replace)) continue;
     if (!sourceText && editFromMemory(find, replace, e.reason)) continue;
+    if (!sourceText && replace && editDropsOneWordName(find, replace)) continue;
     if (!sourceText && editBorrowsAName(find, replace, `${article.title}\n${article.body}`)) continue;
     // The owner's rule: Paige is «بايج» and Saraya is «سارايا», each exactly as the source says.
     if ((/بايج/.test(find) && !/بايج/.test(replace) && /سارايا/.test(replace)) || (/سارايا/.test(find) && !/سارايا/.test(replace) && /بايج/.test(replace))) continue;

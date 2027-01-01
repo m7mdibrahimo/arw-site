@@ -3561,7 +3561,7 @@ export function sourceGivesDay(source: string, day: number, arMonth: string): bo
   const m = AR_MONTHS.indexOf(arMonth);
   if (m < 0 || !source) return false;
   const en = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"][m];
-  return new RegExp(`\\b${en}[-\\s]+0?${day}(?:st|nd|rd|th)?(?!\\d)|(?<![\\d/])0?${m + 1}/0?${day}(?![\\d])`, "i").test(source);
+  return new RegExp(`\\b${en}[-\\s]+0?${day}(?:st|nd|rd|th)?(?!\\d)|(?<![\\d/])0?${m + 1}/0?${day}(?![\\d])|(?<!\\d)(?<!\\d-)0?${m + 1}-0?${day}-(?:20)?\\d{2}(?!\\d)`, "i").test(source);
 }
 
 /** `source`: the source's address and headline, for an article already published (its full text is gone). */
@@ -5826,7 +5826,7 @@ export function loadNews(newsDir = path.join(process.cwd(), "content", "news")):
   return fs.readdirSync(newsDir).filter(f => f.endsWith(".md")).map(file => {
     const { data, content } = matter(fs.readFileSync(path.join(newsDir, file), "utf-8"));
     return { file, title: String(data.title || ""), body: content, tags: (data.tags || []).map(String),
-      date: data.date ? new Date(data.date).getTime() : 0, sourceUrl: data.source_url, sourceHeadline: data.source_headline ? String(data.source_headline) : undefined, federation: data.federation ? String(data.federation) : undefined };
+      date: data.date ? new Date(data.date).getTime() : 0, sourceUrl: data.source_url, sourceHeadline: data.source_headline || data.source_title ? String(data.source_headline || data.source_title) : undefined, federation: data.federation ? String(data.federation) : undefined };
   });
 }
 
