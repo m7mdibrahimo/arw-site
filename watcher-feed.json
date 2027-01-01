@@ -1,5 +1,25 @@
 [
   {
+    "id": 346473,
+    "link": "https://www.fightful.com/wrestling/hornswoggle-underwent-major-back-surgery-less-than-two-weeks-before-wwe-return/",
+    "date": "2027-01-01T13:30:56",
+    "date_gmt": "2027-01-01T18:30:56",
+    "title": {
+      "rendered": "Hornswoggle Underwent Major Back Surgery Less Than Two Weeks Before WWE Return"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25212935/HabkmVyaAAEm6Cp.jpeg"
+  },
+  {
+    "id": 346476,
+    "link": "https://www.fightful.com/wrestling/blitzkrieg-pro-for-anybody-but-not-everyone-results-12-31/",
+    "date": "2027-01-01T13:28:55",
+    "date_gmt": "2027-01-01T18:28:55",
+    "title": {
+      "rendered": "Blitzkrieg! Pro For Anybody, But Not Everyone Results (12/31)"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01132813/Polish_20261210_134939836.jpg.webp"
+  },
+  {
     "id": 346472,
     "link": "https://www.fightful.com/wrestling/jordynne-grace-launches-ringside-ready-deonna-purrazzo-steve-maclin-ivy-nile-jonathan-gresham-involved/",
     "date": "2027-01-01T13:04:12",
@@ -278,25 +298,5 @@
       "rendered": "AJPW New Year&#8217;s Eve Results (12/31/26): Yuma Aoyagi Becomes Triple Crown Heavyweight Champion"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31221609/Ha4RqM7bwAEy5kS-scaled-e1798773392521.jpg"
-  },
-  {
-    "id": 346383,
-    "link": "https://www.fightful.com/mma/mvp-mma-announces-roster-reshaping/",
-    "date": "2026-12-31T17:36:09",
-    "date_gmt": "2026-12-31T22:36:09",
-    "title": {
-      "rendered": "MVP MMA Announces &#8216;Roster Reshaping&#8217;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31173549/Screenshot-2026-12-31-at-5.35.42-PM.png"
-  },
-  {
-    "id": 346379,
-    "link": "https://www.fightful.com/wrestling/update-on-the-tna-status-of-maggie-lee/",
-    "date": "2026-12-31T16:22:29",
-    "date_gmt": "2026-12-31T21:22:29",
-    "title": {
-      "rendered": "Update On The TNA Status Of Maggie Lee"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31162202/Screenshot-2026-12-31-at-4.21.50-PM.png"
   }
 ]

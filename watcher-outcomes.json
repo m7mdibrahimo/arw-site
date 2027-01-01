@@ -1,18 +1,26 @@
 {
+ "https://www.fightful.com/wrestling/blitzkrieg-pro-for-anybody-but-not-everyone-results-12-31": {
+  "reason": "المراجعة رفضته: المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة السادسة: نزال Jensen Championship Doors على بطولة Jensen — اكتب الفائز زي المصدر وبالماضي",
+  "retry": true,
+  "at": "2027-01-01T18:33:46.340Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T18:33:46.340Z",
+  "checks": "14e188d910"
+ },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T18:28:41.627Z"
+  "at": "2027-01-01T18:32:28.979Z"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T18:28:40.319Z"
+  "at": "2027-01-01T18:32:27.478Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T18:28:40.048Z"
+  "at": "2027-01-01T18:32:27.177Z"
  },
  "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
@@ -2341,10 +2349,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-25T13:21:46.439Z"
- },
- "https://www.fightful.com/wrestling/aew-collision-holiday-bash-spoilers-taped-on-12-23": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T13:14:48.251Z"
  }
 }
