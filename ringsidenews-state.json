@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802280449,
     802280158,
     802280470,
     802280709,
@@ -999,21 +998,10 @@
     802278271,
     802288398,
     802289797,
-    802288403
+    802288403,
+    802289790
   ],
-  "lastChecked": "2027-01-01T10:18:29.142Z",
+  "lastChecked": "2027-01-01T10:39:27.717Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "AEW Halftime Havoc Results for December 31, 2026: Stadium Stampede Match",
-      "link": "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match/",
-      "guid": "https://www.ringsidenews.com/?p=2289790",
-      "pubDate": "Fri, 01 Jan 2027 03:15:45 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aew-halftime-havoc-streaming-details-revealed-for-new-years-eve-50.jpg?x90124",
-      "categories": [
-        "AEW News",
-        "AEW Results"
-      ]
-    }
-  ]
+  "waiting": []
 }
