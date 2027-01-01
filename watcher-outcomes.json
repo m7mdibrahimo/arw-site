@@ -14,6 +14,11 @@
   "retry": false,
   "at": "2027-01-01T13:33:36.720Z"
  },
+ "https://www.ringsidenews.com/airam-reveals-sister-laksmy-still-awaiting-surgery-legal-battle-continues-fatal-car-crash": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T13:26:50.290Z"
+ },
  "https://www.fightful.com/wrestling/aaron-wolf-isnt-looking-to-show-something-to-aew-stars-at-wrestle-kingdom-21-me-and-boltin-dont-need-that": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2353,13 +2358,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T18:35:34.113Z"
- },
- "https://www.ringsidenews.com/aew-collision-holiday-bash-spoilers-december-26-2026": {
-  "reason": "المراجعة رفضته: في التقرير 1 فائز زيادة عن النتايج اللي في المصدر — نزال لسه ما خلصش اتكتبله فائز",
-  "retry": true,
-  "at": "2026-12-24T17:45:54.752Z",
-  "tries": 2,
-  "lastTry": "2026-12-24T17:45:54.752Z",
-  "checks": "58462cff3c"
  }
 }
