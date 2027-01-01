@@ -1,5 +1,25 @@
 [
   {
+    "id": 2913626721,
+    "link": "https://www.wrestlinginc.com/2361799/queen-aminata-dethroned-megan-bayne-aew-new-years-smash-2027/",
+    "date": "Fri, 01 Jan 2027 23:15:50 +0000",
+    "date_gmt": "2027-01-01T23:15:50.000Z",
+    "title": {
+      "rendered": "Queen Aminata Dethroned By Megan Bayne On AEW New Year's Smash 2027"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/queen-aminata-dethroned-by-megan-bayne-on-aew-new-years-smash-2027/l-intro-1798845241.jpg"
+  },
+  {
+    "id": 4846019991,
+    "link": "https://www.wrestlinginc.com/2361795/marina-shafir-challenges-aew-womens-world-champion-steel-cage-rematch/",
+    "date": "Fri, 01 Jan 2027 23:04:30 +0000",
+    "date_gmt": "2027-01-01T23:04:30.000Z",
+    "title": {
+      "rendered": "Marina Shafir Challenges AEW Women's World Champion To Steel Cage Rematch"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/marina-shafir-challenges-aew-womens-world-champion-to-steel-cage-rematch/l-intro-1798844586.jpg"
+  },
+  {
     "id": 4144606849,
     "link": "https://www.wrestlinginc.com/2361783/ilja-dragunov-retains-aew-national-title-new-years-smash-2027/",
     "date": "Fri, 01 Jan 2027 22:25:55 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Avery Styles Confirms He Has WWE ID Deal While Working With TNA"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/avery-styles-confirms-he-has-wwe-id-deal-while-working-with-tna/l-intro-1798739530.jpg"
-  },
-  {
-    "id": 2949756377,
-    "link": "https://www.wrestlinginc.com/2361149/wwe-bayley-backstage-report-title-match-pulled-live-event/",
-    "date": "Thu, 31 Dec 2026 17:22:04 +0000",
-    "date_gmt": "2026-12-31T17:22:04.000Z",
-    "title": {
-      "rendered": "Backstage Report On Bayley Title Match Getting Pulled From WWE Live Event"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-report-on-bayley-title-match-getting-pulled-from-wwe-live-event/l-intro-1798737479.jpg"
-  },
-  {
-    "id": 2558219087,
-    "link": "https://www.wrestlinginc.com/2361068/wwe-aaa-la-catalina-involved-auto-collision-shares-warning-seat-belts/",
-    "date": "Thu, 31 Dec 2026 16:26:02 +0000",
-    "date_gmt": "2026-12-31T16:26:02.000Z",
-    "title": {
-      "rendered": "AAA's La Catalina Involved In Auto Collision, Shares Warning About Seat Belts"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/aaas-la-catalina-involved-in-auto-collision-shares-warning-about-seat-belts/l-intro-1798734228.jpg"
   }
 ]

@@ -1,4 +1,12 @@
 {
+ "https://www.wrestlinginc.com/2361799/queen-aminata-dethroned-megan-bayne-aew-new-years-smash-2027": {
+  "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2027-01-01T23:21:53.534Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T23:21:53.534Z",
+  "checks": "c7a4cb64e5"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -22,6 +30,11 @@
   "retry": false,
   "at": "2027-01-01T23:20:01.529Z"
  },
+ "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T23:19:21.750Z"
+ },
  "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Megan Bayne، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، المصدر بيتكلم عن Death Riders (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الثالثة: بطولة TBS، الحدث الرئيسي (Main Event): بطولة AEW العالمية — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
@@ -29,11 +42,6 @@
   "tries": 3,
   "lastTry": "2027-01-01T23:17:01.101Z",
   "checks": "c7a4cb64e5"
- },
- "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T23:13:56.674Z"
  },
  "https://www.ringsidenews.com/darby-allin-steven-borden-seemingly-go-their-separate-ways-during-aew-dynamite": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Schiavone",
@@ -2353,13 +2361,5 @@
   "tries": 3,
   "lastTry": "2026-12-26T08:15:00.999Z",
   "checks": "1a2d9bb6e3"
- },
- "https://www.fightful.com/wrestling/cody-rhodes-vs-baron-corbin-mens-and-womens-us-title-bouts-more-set-for-1-1-wwe-smackdown": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)، اسم مثنى (ابنيه/شقيقيه/اتحادا/لقبي بطولة/مواجهتي بطولة…) ممنوع — قول «أبنائه/إخوته/اتحاد X واتحاد Y/نزالات/بطولة كذا وبطولة كذا/شركة X وشركة Y»",
-  "retry": true,
-  "at": "2026-12-26T02:43:47.813Z",
-  "tries": 2,
-  "lastTry": "2026-12-26T02:43:47.813Z",
-  "checks": "411e78aab8"
  }
 }
