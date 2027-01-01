@@ -1,5 +1,15 @@
 [
   {
+    "id": 346435,
+    "link": "https://www.fightful.com/wrestling/gcw-network-teased-as-coming-soon/",
+    "date": "2027-01-01T11:11:58",
+    "date_gmt": "2027-01-01T16:11:58",
+    "title": {
+      "rendered": "GCW Network Teased As &#8216;Coming Soon&#8217;"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01111129/Screenshot-2027-01-01-at-11.10.50-AM.png"
+  },
+  {
     "id": 346447,
     "link": "https://www.fightful.com/wrestling/the-godfather-provides-update-after-knee-replacement-surgery/",
     "date": "2027-01-01T11:00:55",
@@ -288,15 +298,5 @@
       "rendered": "Former UFC Referee Larry Landless Passes Away"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31145844/Screenshot-2026-12-31-at-2.57.52-PM.png"
-  },
-  {
-    "id": 346352,
-    "link": "https://www.fightful.com/wrestling/wwe-wants-to-use-hornswoggle-again-in-the-future/",
-    "date": "2026-12-31T14:38:51",
-    "date_gmt": "2026-12-31T19:38:51",
-    "title": {
-      "rendered": "WWE Wants To Use Hornswoggle Again In The Future"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/25212935/HabkmVyaAAEm6Cp.jpeg"
   }
 ]
