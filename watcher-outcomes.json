@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T06:43:29.486Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -18,11 +23,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2027-01-01T06:38:23.791Z"
- },
- "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T06:23:56.257Z"
  },
  "https://www.ringsidenews.com/scrapped-plans-dudley-boyzs-retirement-match-tna-bound-glory": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Christian Cage، اسم مصارع في العنوان أو المتن غير موجود في المصدر: Adam Copeland",
