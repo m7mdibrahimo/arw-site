@@ -1,4 +1,27 @@
 {
+ "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T22:22:05.560Z"
+ },
+ "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T22:22:05.463Z",
+  "tries": 2,
+  "lastTry": "2027-01-01T21:45:10.088Z",
+  "checks": "f4ec3a9f95"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T22:22:05.321Z"
+ },
+ "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T22:22:04.608Z"
+ },
  "https://www.ringsidenews.com/darby-allin-steven-borden-seemingly-go-their-separate-ways-during-aew-dynamite": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Schiavone",
   "retry": true,
@@ -19,29 +42,6 @@
   "tries": 1,
   "lastTry": "2027-01-01T22:17:51.228Z",
   "checks": "dd56801d79"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T22:16:36.676Z"
- },
- "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T22:16:36.589Z",
-  "tries": 2,
-  "lastTry": "2027-01-01T21:45:10.088Z",
-  "checks": "f4ec3a9f95"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T22:16:36.461Z"
- },
- "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T22:16:35.809Z"
  },
  "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
