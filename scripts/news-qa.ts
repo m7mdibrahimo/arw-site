@@ -2747,11 +2747,12 @@ const RULES: Rule[] = [
   // Sportsbook ad copy («UFC 333 odds courtesy of MyBookie») is an advert, not news — never publish a story that promotes a betting site.
   { code: "betting_promo", severity: "error", re: /(?<![A-Za-z])(?:MyBookie|MyBookkie|BetOnline|Bovada|DraftKings|FanDuel|BetMGM|Stake\.com|1xBet)(?![A-Za-z])|برعاية\s+(?:موقع\s+)?(?:مراهنات|رهانات)/gi, message: "خبر ترويجي لموقع مراهنات (MyBookie…) — مش خبر", fields: ["title", "body"] },
   // «2 عرض متتاليين» (the RAW 6pm story): the digit 2 before a singular noun is a dual in disguise, and «متتاليين» is a dual adjective.
+  // Not a count when the same name just came with 1: «كيد ليكوس 1 وكيد ليكوس 2 فريق مانابو سويا» (NOAH results, INCIDENTS #2026).
   // «لن تتمكنا من اللحاق بالعرض» (Hartwell and Brookside, Destination X travel story, INCIDENTS #1335): a feminine dual
   // subjunctive after «لن/أن/كي/لكي» passed every dual check (the lists had only the indicative «تفوزان»). It has no
   // single right form (two women → «لن تتمكنا» must become «لن تتمكن أي منهما» or a plural «لن تتمكن هارتويل وبروكسايد»), so it blocks.
   { code: "dual_form", severity: "error", re: /(?<![ء-ي])(?:لن|أن|ألا|كي|لكي|حتى)\s+ت(?:تمكن|ستطيع|حسم|حقق|فوز|توج|حافظ|حتفظ|صبح|تأهل|واجه|عود|نتزع|ستعيد|نال|كمل|خطف|حصل|خوض|نجح|تغلب|هزم|دافع|نضم|ظهر|شارك|نتصر|خرج|حجز|لحق|صل|حضر|سافر)ا(?![ء-ي])/g, message: "صيغة مثنى مؤنث بعد «لن/أن» (لن تتمكنا/أن تفوزا) ممنوعة — اكتب الجملة بالجمع أو بالمفرد", fields: ["title", "body"] },
-  { code: "dual_noun", severity: "error", re: /(?<![\d.\/:-])2\s+(?:عرض|نزال|لقب|مباراة|مصارع|فريق|حدث|ليلة|مواجهة)(?![ء-ي])|(?<![ء-ي])(?:متتالي(?:ين|ان)|متتاليت(?:ين|ان)|إضافيت(?:ين|ان)|منفصل(?:ين|ان)|مختلف(?:ين|ان)|مقيدت(?:ين|ان)|شديد(?:ين|ان)|شديدت(?:ين|ان)|[وفبل]?(?:ال)?جديد(?:ين|ان)|[وفبل]?(?:ال)?جديدت(?:ين|ان))(?![ء-ي])/g, message: "مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)", fields: ["title", "body"] },
+  { code: "dual_noun", severity: "error", re: /(?<![\d.\/:-])(?<!(?<![ء-ي])\1\s+#?1(?!\d)[^\d\n]{0,40}\s([ء-ي]{3,})\s+#?)2\s+(?:عرض|نزال|لقب|مباراة|مصارع|فريق|حدث|ليلة|مواجهة)(?![ء-ي])|(?<![ء-ي])(?:متتالي(?:ين|ان)|متتاليت(?:ين|ان)|إضافيت(?:ين|ان)|منفصل(?:ين|ان)|مختلف(?:ين|ان)|مقيدت(?:ين|ان)|شديد(?:ين|ان)|شديدت(?:ين|ان)|[وفبل]?(?:ال)?جديد(?:ين|ان)|[وفبل]?(?:ال)?جديدت(?:ين|ان))(?![ء-ي])/g, message: "مثنى مقنّع (2 عرض / متتاليين) ممنوع — اكتب الجملة بشكل تاني (سيقام عدة عروض / عروض متتالية)", fields: ["title", "body"] },
   // «يحقق دخلا كافيا» is income, not «they both entered» (INCIDENTS #1764)
   { code: "dual_form", severity: "error", re: /(?<![ء-ي])(?!دخلا\s+(?:كافيا|كبيرا|ماليا|إضافيا|جيدا|سنويا|شهريا|ضخما|ثابتا|هائلا|أكبر|أعلى|يصل|قدره))(?:اللذان|اللذين|اللتان|اللتين|قاما|واصلا|(?<!جي\s)فازا|حققا|(?:ي|ت|سي|ست)(?:واجه|شارك|ستعد|خوض|نضم|لتق|ظهر|تنافس)ان|قدما(?=\s+(?:دعم|(?!عندما|بعدما|حينما|بينما|مثلما|كلما|ربما|حيثما|طالما)[ء-ي]+ا\s))|(?:ي|ت)(?:فوز|حتفظ|هزم|تغلب|نجح|تعاون|دخل|عود|علن|حصل|خسر|تأهل|نتصر|ستعيد|دافع|توج)ان|(?:ل|[وف])?(?!تدخلا)(?:ت)?(?:احتفظ|تغلب|هزم|نجح|توج|دخل|عاد|تعمد)(?:ا|تا)|(?:فازتا|حققتا|واصلتا)|(?:ال|ب)?بطلت(?:ين|ان)|بطلتا(?=\s)|بطلا\s+(?:العالم|الفرق|الزوجي)|حاملت(?:ي|ا)\s+(?:ال|لقب)|(?:[بلوفك]|وب|ول|فب|فل)?اتحادي(?=\s)|اتحادا(?=(?:\s+[ء-ي]+){1,3}\s+و(?!أن|إن|ان|لم|لا|لن|ما|هو|هي|كان|قد|كل|بين)[ء-ي])|أجريتا|أجرتا|[ء-ي]{2,}تيهما|(?:و|ف)?(?:عرفا|كشفا|شاركا|أكدا|هزما|خسرا|دخلا|عادا|نجحا|حصلا|وصلا)(?=\s)|(?:ال)?(?:نجمان|ثنائيان|مصارعان|فريقان|خصمان|بطلان|طريقيهما)|حياتهما|(?:ل)?صالحهما|(?:ب|و|ف)?(?:بينهما|عليهما|معهما|عنهما|إليهما|فيهما)|خاضا|ارتديا|(?:ي|س)?يرتديان|ليقحما|نفسيهما|مواجهتهما|أنهما|كلاهما|كليهما|كلتاهما|كليكما|كلاكما|[ء-ي]{3,}تهما)(?![ء-ي])/g, message: "صيغة مثنى (اللذان/اللذين/حققا/واصلا/يواجهان/يحتفظان/تفوزان/البطلتين/حاملتي...) ممنوعة — اجمع الفعل والضمير (اللي، حققوا، واصلوا، يواجهون) أو كرر الاسم", fields: ["title", "body"] },
   // Past/present dual verbs the list above missed: «ظهرا للمرة الأولى»، «تحالفا مع»، «تنافسا»، «يتأهلان» (Kofi/Creed story, INCIDENTS #540).
@@ -5458,6 +5459,13 @@ export function moveTakenNotPerformed(text: string, source: string): string {
 }
 
 /** «(بمساعدة جايدا باركر)» for "(w/ Jaida Parker)": she was at ringside, no help is told (INCIDENTS #1925). Idempotent. */
+/** «I retire somewhat reluctantly» is «بشيء من التردد», never «بكثير من التردد» (Tamyra Mensah Stock, INCIDENTS #2026). */
+export function somewhatReluctant(text: string, source: string): string {
+  const src = String(source || "");
+  if (!/\b(?:somewhat|slightly|a (?:little|bit)) (?:reluctant|hesitant)(?:ly)?\b/i.test(src) || /\b(?:very|extremely|deeply) (?:reluctant|hesitant)/i.test(src)) return text;
+  return String(text || "").replace(/(?<![ء-ي])(?:بكثير من|بالكثير من|بقدر كبير من) التردد(?![ء-ي])/g, "بشيء من التردد").replace(/(?<![ء-ي])بتردد (?:كبير|شديد)(?![ء-ي])/g, "بشيء من التردد");
+}
+
 export function withIsAccompanied(text: string, source: string): string {
   if (!/\(\s*(?:w\/|with\s)/i.test(String(source || ""))) return text;
   let out = String(text || "").replace(/\(بمساعدة (?=[ء-ي])/g, "(برفقة ");
