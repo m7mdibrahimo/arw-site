@@ -19017,6 +19017,34 @@
    "right": "$<p>أجهزة إزالة الرجفان",
    "regex": true,
    "note": "AED (خبر جوردين جريس، INCIDENTS #2031)"
+  },
+  {
+   "wrong": "كنت (?<a>أتناه|أتنا|أتنى)",
+   "right": "كنت أتمناه",
+   "regex": true,
+   "note": "ميم ناقصة: «بالقدر الذي كنت أتناه» (خبر هورنسواغل، INCIDENTS #2033)"
+  },
+  {
+   "wrong": "(?<p>ما|بما|مما|عما|الذي|التي) (?!يدعو|يرجو|يشكو|يمحو|يغزو|يكسو|يحدو|يتلو|يعلو|يسمو|يجلو)(?<v>ي[ء-ي]{3,})و(?<o>ه|ها|هم)(?= )",
+   "right": "$<p> $<v>ون$<o>",
+   "regex": true,
+   "note": "نون الفعل ناقصة: «بما يفعلوه» = «بما يفعلونه» (خبر تريفور لي، INCIDENTS #2033)"
+  },
+  {
+   "wrong": "نزال إحسائي",
+   "right": "نزال إقصائي",
+   "note": "Elimination Match (نتائج Blitzkrieg! Pro، INCIDENTS #2033)"
+  },
+  {
+   "wrong": "أوكس أدامز",
+   "right": "أوكس آدامز",
+   "note": "Oxx Adams (INCIDENTS #2033)"
+  },
+  {
+   "wrong": "عرض AEW (?<s>Dynamite|Collision) ضمن عرض (?<x>Holiday Bash|Winter Is Coming|Grand Slam|Fyter Fest|New Year['’]s Smash)",
+   "right": "عرض AEW $<s> $<x>",
+   "regex": true,
+   "note": "الحلقة الخاصة اسمها من اسم العرض، مش عرض جوه عرض (خبر نيك واين، INCIDENTS #2033)"
   }
  ]
 }

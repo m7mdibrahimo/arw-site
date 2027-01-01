@@ -11,7 +11,7 @@
 import fs from "fs";
 import path from "path";
 import { parse, render, deterministic } from "./fix-articles";
-import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWordsHint, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
+import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWords, strangeWordsHint, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
 import { checkArticle, halfArabicEnglishName, somewhatReluctant } from "./news-qa";
 import { learnCorrections } from "./learn-corrections";
 
@@ -65,7 +65,7 @@ export function reviewPrompt(title: string, body: string, src: { title: string; 
 - لأخطاء meaning بس: "en" = الجملة أو التعبير الإنجليزي من المصدر بالحرف (من كلمتين لـ8 كلمات، من غير أسماء أشخاص)، و"wrong" = ترجمته الغلط في الخبر، و"right" = ترجمته الصح. لو الغلطة مالهاش تعبير إنجليزي محدد سيب التلاتة فاضيين.
 
 ${editorialGuideForPrompt(`${src.title}\n${src.text}`)}
-${names}${strangeWordsHint(title, body)}
+${names}${strangeWordsHint(title, body)}${strangeWords(title, body).length ? `لازم ترد على كل كلمة في القايمة دي لوحدها في "words"، واحدة واحدة، حتى لو الخبر كله سليم: "ok" = "yes" لو الكلمة مكتوبة صح، أو "no" ومعاها "right" = الكلمة نفسها بعد تصليح حروفها («كنت أتناه» ← «أتمناه»، «بما يفعلوه» ← «يفعلونه»، «نزال إحسائي» ← «إقصائي»). أسماء الأشخاص "yes".\n` : ""}
 === المصدر الإنجليزي ===
 ${src.title}
 ${src.text.slice(0, 9000)}
@@ -75,7 +75,28 @@ ${src.text.slice(0, 9000)}
 المتن:
 ${body}
 
-أعد JSON فقط: {"edits":[{"field":"title|body","kind":"meaning|name|number|spelling|grammar|headline","find":"","replace":"","en":"","wrong":"","right":"","reason":"سبب مختصر"}]}`;
+أعد JSON فقط: {"edits":[{"field":"title|body","kind":"meaning|name|number|spelling|grammar|headline","find":"","replace":"","en":"","wrong":"","right":"","reason":"سبب مختصر"}],"words":[{"word":"","ok":"yes|no","right":""}]}`;
+}
+
+/** The unusual words were only listed for the reader, and «كنت أتناه» was on the list of a story it called clean (INCIDENTS #2033):
+ *  now each word gets its own answer, and a «no» becomes a spelling correction that the judge and the guards still have to accept. */
+export function wordFindings(raw: string | null, draft: { title: string; body: string }, asked: string[], already: Finding[] = []): Finding[] {
+  let list: any[] = [];
+  try { const j = JSON.parse(String(raw || "").trim().replace(/^```(?:json)?\s*|\s*```$/g, "")); list = Array.isArray(j?.words) ? j.words : []; } catch { return []; }
+  const out: Finding[] = [];
+  for (const w of list) {
+    const word = String(w?.word || "").trim(), right = String(w?.right || "").trim();
+    if (String(w?.ok).toLowerCase() !== "no" || !asked.includes(word) || !/^[ء-ي]{3,}$/.test(right) || right === word) continue;
+    // letters put right, never another word in its place
+    if (right[0] !== word[0] || Math.abs(right.length - word.length) > 2) continue;
+    if (already.some(e => e.find.includes(word)) || out.some(e => e.find.includes(word))) continue;
+    for (const field of ["title", "body"] as const) {
+      // with the word before it, so the judge reads it in its place
+      const m = draft[field].match(new RegExp(`(?<![ء-ي])(?:[ء-ي]+ )?${word}(?![ء-ي])`));
+      if (m) out.push({ field, kind: "spelling", find: m[0], replace: m[0].slice(0, -word.length) + right, reason: "حروف الكلمة" });
+    }
+  }
+  return out;
 }
 
 export function judgePrompt(edits: Finding[], src: { title: string; text: string }): string {
@@ -171,6 +192,7 @@ export async function secondLook(tools: Tools, opts: { files?: string[]; limit?:
     const found = (parseProofEdits(answer) as Finding[] | null)?.map(e => ({ ...e, replace: somewhatReluctant(e.replace, text) })) ?? null;
     if (!found) { console.log(`[SecondLook] ${file}: no readable answer — next run.`); break; }
     total.read++;
+    found.push(...wordFindings(answer, p, strangeWords(p.title, p.body), found));
     const candidates = found.filter(e => e.field !== "tags" && e.find.trim() && e.find.trim() !== e.replace.trim() && !/^https?:\S+$/.test(e.find.trim()) && (e.field === "title" ? p.title : p.body).includes(e.find.trim())).slice(0, 10);
     const confirmed = candidates.length ? agreed(await tools.ask(judgePrompt(candidates, src)), candidates) : [];
     const sure = confirmed.length ? await withoutRepetition(confirmed, p, src, tools.ask) : [];
