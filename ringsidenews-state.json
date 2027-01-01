@@ -1,7 +1,5 @@
 {
   "processedIds": [
-    802280865,
-    802280864,
     802280870,
     802280876,
     802280895,
@@ -999,9 +997,11 @@
     802289962,
     802290040,
     802289988,
-    802290004
+    802290004,
+    802289919,
+    802290083
   ],
-  "lastChecked": "2027-01-01T22:20:44.326Z",
+  "lastChecked": "2027-01-01T22:29:15.104Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1028,19 +1028,6 @@
         "AEW News",
         "AEW Results",
         "AEW Featured"
-      ]
-    },
-    {
-      "title": "Vince Russo Predicts AEW Revolution Will Beat WWE WrestleMania 43",
-      "link": "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43/",
-      "guid": "https://www.ringsidenews.com/?p=2289919",
-      "pubDate": "Fri, 01 Jan 2027 19:58:15 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2027/01/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43-28.jpg?x90124",
-      "categories": [
-        "WWE News",
-        "AEW Revolution",
-        "Vince Russo",
-        "WWE WrestleMania"
       ]
     }
   ]
