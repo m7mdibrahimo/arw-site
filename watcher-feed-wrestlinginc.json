@@ -1,5 +1,15 @@
 [
   {
+    "id": 3095062438,
+    "link": "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results/",
+    "date": "Fri, 01 Jan 2027 20:39:28 +0000",
+    "date_gmt": "2027-01-01T20:39:28.000Z",
+    "title": {
+      "rendered": "AEW Dynamite New Year's Smash 1/1/27 Results W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aew-dynamite-new-years-smash-1127-results-w-live-updates/l-intro-1798836004.jpg"
+  },
+  {
     "id": 3587657779,
     "link": "https://www.wrestlinginc.com/2361690/wwe-hornswoggle-backstage-report-future/",
     "date": "Fri, 01 Jan 2027 17:32:51 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Matt Hardy Recalls The Hazing The Miz Faced In His Early WWE Days"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/matt-hardy-recalls-the-hazing-the-miz-faced-in-his-early-wwe-days/l-intro-1798404735.jpg"
-  },
-  {
-    "id": 4007703481,
-    "link": "https://www.wrestlinginc.com/2357039/wwe-la-knight-eli-drake-nearly-known/",
-    "date": "Thu, 31 Dec 2026 02:00:00 +0000",
-    "date_gmt": "2026-12-31T02:00:00.000Z",
-    "title": {
-      "rendered": "LA Knight Reveals He Was Nearly Known As Eli Drake In WWE"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/la-knight-reveals-he-was-nearly-known-as-eli-drake-in-wwe/l-intro-1798403753.jpg"
   }
 ]

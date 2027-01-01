@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T20:48:13.420Z"
+ },
  "https://www.ringsidenews.com/jcw-lunacy-going-two-month-hiatus-until-march-2027": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -2353,10 +2358,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-25T20:41:12.671Z"
- },
- "https://www.ringsidenews.com/jordynne-grace-shows-off-insane-family-christmas-celebration-amid-wwe-absence": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-25T19:50:48.808Z"
  }
 }
