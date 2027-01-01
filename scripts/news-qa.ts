@@ -6145,6 +6145,9 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
       if (at !== -1) { found.push(en); continue; }
     }
     if (named.has(ar)) continue;
+    // A job is no wrestler: «المسؤول الإبداعي الأول» for Triple H, whose source never spells the job out, had the Matt
+    // Riddle story refused as an invented name (INCIDENTS #2014).
+    if (/\bOfficer$/.test(en)) continue;
     const words = en.split(/\s+/).filter(w => /^[A-Za-z]{4,}$/.test(w));
     if (words.length < 2 || ar.length < 8 || !/^[؀-ۿ ]+$/.test(ar)) continue;
     // A belt with a generic Arabic name: «بطولة الوزن الخفيف» for the source's «Global Cruiserweight Series» was read as the
