@@ -6719,6 +6719,12 @@ export function fixNearGlossaryNames(text: string, names: string[]): string {
       });
       continue;
     }
+    // A short one-word name with the English «g» written the other way («داجا» for Daga «داغا»): the same letters, only ج/غ swapped (INCIDENTS #2031).
+    if (words.length === 1 && /^[\u0621-\u064A]{4}$/.test(name) && /[جغ]/.test(name) && !out.includes(name)) {
+      const other = name.replace(/[جغ]/g, c => (c === "ج" ? "غ" : "ج"));
+      out = out.replace(new RegExp(`(?<![\u0621-\u064A])([وبلفك]?)${other}(?![\u0621-\u064A])`, "g"), `$1${name}`);
+      continue;
+    }
     if (words.length < 2 || !words.every(w => /^[\u0621-\u064A]+$/.test(w)) || out.includes(name)) continue;
     const flat = normalizeArabic(name).replace(/ /g, "");
     const limit = flat.length >= 10 ? 2 : 1;
