@@ -1,5 +1,15 @@
 [
   {
+    "id": 346398,
+    "link": "https://www.fightful.com/wrestling/tna-unveils-2026-year-end-award-winners/",
+    "date": "2026-12-31T23:15:38",
+    "date_gmt": "2027-01-01T04:15:38",
+    "title": {
+      "rendered": "TNA Unveils 2026 Year-End Award Winners"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/07134154/0b70438aee684b20bef7ada08b7bc559-1-8.jpg"
+  },
+  {
     "id": 346396,
     "link": "https://www.fightful.com/wrestling/tna-world-title-match-aj-francis-celebration-more-set-for-first-thursday-night-impact-of-2027/",
     "date": "2026-12-31T23:09:50",
@@ -288,15 +298,5 @@
       "rendered": "Kaito Kiyomiya Ends Tetsuya Naito&#8217;s Reign As GHC Heavyweight Champion At NOAH The New Year Eve 2026"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31054136/Ha3B_ZtXAAAhJej.jpg"
-  },
-  {
-    "id": 346308,
-    "link": "https://www.fightful.com/wrestling/daiki-odashima-becomes-ghc-junior-heavyweight-champion-at-noah-the-new-year-eve-2026/",
-    "date": "2026-12-31T04:26:59",
-    "date_gmt": "2026-12-31T09:26:59",
-    "title": {
-      "rendered": "Daiki Odashima Becomes GHC Junior Heavyweight Champion At NOAH The New Year Eve 2026"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31042635/Ha22GaJXkAAMzmH.jpg"
   }
 ]

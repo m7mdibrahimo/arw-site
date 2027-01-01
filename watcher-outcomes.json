@@ -1,4 +1,29 @@
 {
+ "https://www.fightful.com/wrestling/tna-unveils-2026-year-end-award-winners": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T04:17:11.276Z"
+ },
+ "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T04:16:04.734Z"
+ },
+ "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T04:16:04.484Z"
+ },
+ "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-columbus-ga-12-30": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T04:16:04.308Z"
+ },
+ "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-01T04:16:03.911Z"
+ },
  "https://www.fightful.com/wrestling/tna-world-title-match-aj-francis-celebration-more-set-for-first-thursday-night-impact-of-2027": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Agent Zero",
   "retry": true,
@@ -6,26 +31,6 @@
   "tries": 1,
   "lastTry": "2027-01-01T04:12:58.670Z",
   "checks": "99e60f811c"
- },
- "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T04:12:00.985Z"
- },
- "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T04:12:00.794Z"
- },
- "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-columbus-ga-12-30": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T04:12:00.659Z"
- },
- "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-01T04:12:00.347Z"
  },
  "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
@@ -2362,10 +2367,5 @@
   "tries": 1,
   "lastTry": "2026-12-24T14:12:57.839Z",
   "checks": "a4e566a4fe"
- },
- "https://www.ringsidenews.com/athena-surpasses-hulk-hogans-historic-wwe-championship-reign": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T13:52:39.190Z"
  }
 }
