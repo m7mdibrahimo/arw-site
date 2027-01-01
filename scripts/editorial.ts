@@ -938,11 +938,20 @@ export function dualPeopleToPlural(text: string): string {
     .replace(/(?<![ء-ي])نحن\s+(?:شخصان|مصارعان|نجمان|رجلان)\s+([ء-ي]{2,}[^اويىءئؤ\s])ا(?=\s)/g, "كل منا $1");
   return out !== text && cleanBeside(text, out) ? out : text;
 }
+const DUAL_THINGS: Record<string, string> = { "فريق": "الفرق", "لقب": "الألقاب", "حزام": "الأحزمة", "حدث": "الأحداث", "عرض": "العروض", "نزاع": "النزاعات" };
+/**
+ * «مشاركة فريقين مألوفين» → «مشاركة اثنين من الفرق المألوفة»: the model's repair was not taken and the Dudley Boyz story was
+ * refused in every try (INCIDENTS #2015). Only things, never people: their plural adjective takes one form in every case.
+ */
+export function dualThingsToPlural(text: string): string {
+  return text.replace(/(?<![ء-ي])(?<!(?:هذين|أي|كلا|كلي)\s)([وفبلك]?)(فريق|لقب|حزام|حدث|عرض|نزاع)ين(?![ء-ي])(?!\s+اثنين)((?:\s+(?!ال)[ء-ي]{3,}ين(?![ء-ي])){0,2})/g,
+    (_m, pre: string, noun: string, adjs: string) => `${pre}اثنين من ${DUAL_THINGS[noun]}${adjs.replace(/(\s+)([ء-ي]+)ين(?![ء-ي])/g, (_a, gap: string, stem: string) => `${gap}${stem === "آخر" ? "الأخرى" : `ال${stem}ة`}`)}`);
+}
 export function promotionEventInTitle(title: string): string {
   return title.trim().replace(/(?<![ء-ي])(في|خلال|ضمن)\s+(?:عرض|عروض)\s+(WWE|AEW|TNA|ROH|NJPW|AAA|CMLL|GCW|MLW)$/, "$1 أحد عروض $2");
 }
 const withoutModel = (p: BrokenPiece): string => p.field === "title" ? promotionEventInTitle(p.text)
-  : dualVerbsToPlural(dualPeopleToPlural(quotesBalanced(p.text) ? p.text : closeOpenQuote(p.text)));
+  : dualVerbsToPlural(dualThingsToPlural(dualPeopleToPlural(quotesBalanced(p.text) ? p.text : closeOpenQuote(p.text))));
 const womenOnFile = (): string[] => { try { return JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []; } catch { return []; } };
 /** A rewritten sentence is taken only when it says the same: every number, English word and known name still there, nothing new. */
 export function repairIsSafe(before: string, after: string, codes: string[], sourceText: string): boolean {
@@ -975,7 +984,7 @@ export async function repairWording(article: ArticleDraft, codes: string[], sour
 
 القواعد:
 - نفس المعلومات: كل اسم ورقم وتاريخ وكلمة إنجليزية في الجملة يفضلوا زي ما هم، ومن غير أي معلومة جديدة.
-- ممنوع صيغة المثنى نهائيا (اسم أو فعل أو ضمير). شخصان = جمع («أعلن فلان وفلان أنهم سيشاركون») أو كرر الاسم. «نزالين» = «نزالات» أو اذكر النزالات بأسمائها. «عامين» = «سنتي» ممنوعة، اكتب «24 شهرا» أو اذكر السنين.
+- ممنوع صيغة المثنى نهائيا (اسم أو فعل أو ضمير). شخصان = جمع («أعلن فلان وفلان أنهم سيشاركون») أو كرر الاسم. «نزالين» = «نزالات» أو اذكر النزالات بأسمائها. «فريقين مألوفين» = «اثنين من الفرق المألوفة» أو اكتب اسم كل فريق. «عامين» = «سنتي» ممنوعة، اكتب «24 شهرا» أو اذكر السنين.
 - لو الكلام عن مصارعات بس، الجمع بالمؤنث: «شعورهن بأنهن» مش «شعورهم بأنهم».
 - من غير تشكيل، ومن غير شرح، ونفس علامات «» لو موجودة. لو السبب علامة اقتباس ما اتقفلتش: اقفلها في آخر كلام المتكلم.
 - «الشقيقين» و«الأخوين» الاتنين مثنى: اكتب «هو وشقيقه» أو «الإخوة». و«نحن شخصان قدما» = «كل منا قدم».
