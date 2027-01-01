@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T21:34:38.642Z"
+ },
+ "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2027-01-01T21:34:38.596Z",
+  "tries": 4,
+  "lastTry": "2027-01-01T21:34:38.596Z",
+  "checks": "f4ec3a9f95"
+ },
  "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -22,11 +35,6 @@
   "lastTry": "2027-01-01T21:16:08.945Z",
   "checks": "5eff952449"
  },
- "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T21:14:14.419Z"
- },
  "https://www.fightful.com/?p=346511": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -36,14 +44,6 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2027-01-01T20:47:01.570Z"
- },
- "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Tony Khan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2027-01-01T20:45:52.793Z",
-  "tries": 3,
-  "lastTry": "2027-01-01T20:45:52.793Z",
-  "checks": "5eff952449"
  },
  "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
