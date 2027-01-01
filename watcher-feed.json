@@ -1,5 +1,15 @@
 [
   {
+    "id": 346400,
+    "link": "https://www.fightful.com/wrestling/happy-new-year-from-fightful-2/",
+    "date": "2026-12-31T23:21:23",
+    "date_gmt": "2027-01-01T04:21:23",
+    "title": {
+      "rendered": "Happy New Year From Fightful"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31232106/Screenshot-2026-12-31-at-11.20.53-PM.png"
+  },
+  {
     "id": 346398,
     "link": "https://www.fightful.com/wrestling/tna-unveils-2026-year-end-award-winners/",
     "date": "2026-12-31T23:15:38",
@@ -288,15 +298,5 @@
       "rendered": "Lio Rush Thinks He&#8217;d Be &#8216;Lost In Life&#8217; If He Wasn&#8217;t Doing The Blackheart Character"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/06/18203057/Screenshot-2026-06-18-at-8.23.58-PM.png"
-  },
-  {
-    "id": 346311,
-    "link": "https://www.fightful.com/wrestling/kaito-kiyomiya-ends-tetsuya-naitos-reign-as-ghc-heavyweight-champion-at-noah-the-new-year-eve-2026/",
-    "date": "2026-12-31T05:42:05",
-    "date_gmt": "2026-12-31T10:42:05",
-    "title": {
-      "rendered": "Kaito Kiyomiya Ends Tetsuya Naito&#8217;s Reign As GHC Heavyweight Champion At NOAH The New Year Eve 2026"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31054136/Ha3B_ZtXAAAhJej.jpg"
   }
 ]
