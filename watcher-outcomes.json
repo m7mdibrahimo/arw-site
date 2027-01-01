@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T06:23:56.257Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -26,11 +31,6 @@
   "tries": 3,
   "lastTry": "2027-01-01T06:05:36.063Z",
   "checks": "ba5d47e2fe"
- },
- "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T06:03:38.936Z"
  },
  "https://www.ringsidenews.com/jcw-airs-insane-shooting-angle-during-new-years-eve-broadcast": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
