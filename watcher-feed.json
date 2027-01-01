@@ -1,5 +1,15 @@
 [
   {
+    "id": 346393,
+    "link": "https://www.fightful.com/wrestling/shinya-aoki-wins-mma-retirement-fight/",
+    "date": "2026-12-31T22:52:48",
+    "date_gmt": "2027-01-01T03:52:48",
+    "title": {
+      "rendered": "Shinya Aoki Wins MMA Retirement Fight"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31224215/Ha3MBzxW8AASijU.jpg"
+  },
+  {
     "id": 346390,
     "link": "https://www.fightful.com/wrestling/ice-ribbon-ribbonmania-results-12-31-26-icexinfinity-title-defense-sareee-in-action/",
     "date": "2026-12-31T22:35:38",
@@ -288,15 +298,5 @@
       "rendered": "Dragon Bane &amp; Alpha Wolf Capture GHC Tag Team Titles At NOAH The New Year Eve 2026"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31033029/Ha2qcDyaYAA1vkn.jpg"
-  },
-  {
-    "id": 346301,
-    "link": "https://www.fightful.com/wrestling/ulka-sasaki-wins-ghc200-championship-at-noah-the-new-year-eve-2026/",
-    "date": "2026-12-31T02:37:03",
-    "date_gmt": "2026-12-31T07:37:03",
-    "title": {
-      "rendered": "Ulka Sasaki Wins GHC200 Championship At NOAH The New Year Eve 2026"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31023457/Ulka-Sasaki.jpg"
   }
 ]
