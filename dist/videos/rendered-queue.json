@@ -31584,16 +31584,16 @@
     "renderedAt": 1798761478688
   },
   {
-    "videoUrl": "/videos/reel-20261231205012-cmll-martes-de-glamour-29-12-2.mp4",
-    "filename": "reel-20261231205012-cmll-martes-de-glamour-29-12-2.mp4",
-    "title": "عرض سي ام ال ال مارتيس دي غلامور 29.12.2026 مترجم",
-    "secondaryTitle": "CMLL Martes De Glamour 29.12.2026",
-    "description": "عرض سي ام ال ال مارتيس دي غلامور مترجم بالكامل مع جميع النزالات والأحداث.",
-    "postUrl": "/shows/20261231205012-cmll-martes-de-glamour-29-12-2",
+    "videoUrl": "/videos/reel-20270101050731-wwe-rey-mysterio-last-msg-show.mp4",
+    "filename": "reel-20270101050731-wwe-rey-mysterio-last-msg-show.mp4",
+    "title": "ليلة وداع ري ميستيريو في ماديسون سكوير غاردن 26.12.2026",
+    "secondaryTitle": "WWE Rey Mysterio Last MSG Show 26.12.2026",
+    "description": "ليلة وداع ري ميستيريو في ماديسون سكوير غاردن بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20270101050731-wwe-rey-mysterio-last-msg-show",
     "kind": "show",
-    "slug": "20261231205012-cmll-martes-de-glamour-29-12-2",
-    "image": "/content/images/2jrf6iurour9p5th.jpg",
-    "renderedAt": 1798772795846
+    "slug": "20270101050731-wwe-rey-mysterio-last-msg-show",
+    "image": "/content/images/snx9xtpz2idmr10u.jpg",
+    "renderedAt": 1798773817598
   },
   {
     "videoUrl": "/videos/reel-20261219013102-the-toni-storm-tapes-episode-2.mp4",
@@ -31605,7 +31605,7 @@
     "kind": "show",
     "slug": "20261219013102-the-toni-storm-tapes-episode-2",
     "image": "/content/images/a5do2c9g7wf1j0lh.jpg",
-    "renderedAt": 1798772906831
+    "renderedAt": 1798773919885
   },
   {
     "videoUrl": "/videos/reel-20261219123334-wwe-smackdown-18-12-2026.mp4",
@@ -31617,7 +31617,7 @@
     "kind": "show",
     "slug": "20261219123334-wwe-smackdown-18-12-2026",
     "image": "/content/images/8nanam3vo2b5gyds.jpg",
-    "renderedAt": 1798773017241
+    "renderedAt": 1798774021466
   },
   {
     "videoUrl": "/videos/reel-20261225155247-roh-on-honorclub-24-12-2026.mp4",
@@ -31629,7 +31629,7 @@
     "kind": "show",
     "slug": "20261225155247-roh-on-honorclub-24-12-2026",
     "image": "/content/images/p3jww1h4kmlaicvk.jpg",
-    "renderedAt": 1798773126166
+    "renderedAt": 1798774121972
   },
   {
     "videoUrl": "/videos/reel-20261225155812-tna-impact-christmas-special-2.mp4",
@@ -31641,7 +31641,7 @@
     "kind": "show",
     "slug": "20261225155812-tna-impact-christmas-special-2",
     "image": "/content/images/52i3hme1u6bytckh.jpg",
-    "renderedAt": 1798773233314
+    "renderedAt": 1798774221745
   },
   {
     "videoUrl": "/videos/reel-20261228210543-wwe-smackdown-25-12-2026-تعليق.mp4",
@@ -31653,7 +31653,7 @@
     "kind": "show",
     "slug": "20261228210543-wwe-smackdown-25-12-2026-تعليق",
     "image": "/content/images/fkh47j7t8twj884x.jpg",
-    "renderedAt": 1798773340273
+    "renderedAt": 1798774323528
   },
   {
     "videoUrl": "/videos/reel-20261228224820-nwa-powerrr-26-12-2026.mp4",
@@ -31665,6 +31665,30 @@
     "kind": "show",
     "slug": "20261228224820-nwa-powerrr-26-12-2026",
     "image": "/content/images/g2isivq5lfr52c5z.jpg",
-    "renderedAt": 1798773451493
+    "renderedAt": 1798774426347
+  },
+  {
+    "videoUrl": "/videos/reel-20270101050128-cmll-martes-populares-29-12-20.mp4",
+    "filename": "reel-20270101050128-cmll-martes-populares-29-12-20.mp4",
+    "title": "عرض سي ام ال ال مارتيس بوبيولاريس 29.12.2026 مترجم",
+    "secondaryTitle": "CMLL Martes Populares 29.12.2026",
+    "description": "عرض سي ام ال ال مارتيس بوبيولاريس مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20270101050128-cmll-martes-populares-29-12-20",
+    "kind": "show",
+    "slug": "20270101050128-cmll-martes-populares-29-12-20",
+    "image": "/content/images/ecpyddkb30lk1lyt.jpg",
+    "renderedAt": 1798774528862
+  },
+  {
+    "videoUrl": "/videos/reel-20270101050334-wwe-main-event-30-12-2026.mp4",
+    "filename": "reel-20270101050334-wwe-main-event-30-12-2026.mp4",
+    "title": "عرض مين ايفنت 30.12.2026 مترجم",
+    "secondaryTitle": "WWE Main Event 30.12.2026",
+    "description": "عرض مين ايفنت مترجم بالكامل مع جميع النزالات والأحداث.",
+    "postUrl": "/shows/20270101050334-wwe-main-event-30-12-2026",
+    "kind": "show",
+    "slug": "20270101050334-wwe-main-event-30-12-2026",
+    "image": "/content/images/q6ia8r2y8atd64tu.jpg",
+    "renderedAt": 1798774630399
   }
 ]
