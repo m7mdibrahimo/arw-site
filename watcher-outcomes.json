@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/liv-morgan-scam-accuser-deletes-tweet-fans-accuse-him-creating-fake-liv-morgan-messages": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T02:36:56.548Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2359,10 +2364,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T13:16:18.521Z"
- },
- "https://www.ringsidenews.com/gcw-owner-brett-lauderdale-claims-trillertv-still-charging-subscribers-despite-collapse": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T13:13:57.206Z"
  }
 }
