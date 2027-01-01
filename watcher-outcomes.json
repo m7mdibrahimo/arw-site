@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/darby-allin-steven-borden-seemingly-go-their-separate-ways-during-aew-dynamite": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Schiavone",
+  "retry": true,
+  "at": "2027-01-01T22:47:57.330Z",
+  "tries": 3,
+  "lastTry": "2027-01-01T22:47:57.330Z",
+  "checks": "c7a4cb64e5"
+ },
+ "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027": {
+  "reason": "تقرير نتائج نفس العرض موجود على الموقع، وبيتحدّث لوحده",
+  "retry": false,
+  "at": "2027-01-01T22:46:53.646Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -27,25 +40,12 @@
   "retry": true,
   "at": "2027-01-01T22:34:53.429Z"
  },
- "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T22:28:25.381Z"
- },
  "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results": {
   "reason": "المراجعة رفضته: آخر نزال في المصدر (الحدث الرئيسي) فاز فيه Ilja Dragunov، والتقرير سمّى نزال تاني «الحدث الرئيسي» — رتّب النزالات زي المصدر وخلي آخر نزال فيه هو الحدث الرئيسي، والعنوان يتكلم عنه، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: الحدث الرئيسي (Main Event): بطولة AEW العالمية — اكتب الفائز زي المصدر وبالماضي",
   "retry": true,
   "at": "2027-01-01T22:27:01.265Z",
   "tries": 2,
   "lastTry": "2027-01-01T22:27:01.265Z",
-  "checks": "dd56801d79"
- },
- "https://www.ringsidenews.com/darby-allin-steven-borden-seemingly-go-their-separate-ways-during-aew-dynamite": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Schiavone",
-  "retry": true,
-  "at": "2027-01-01T22:20:44.324Z",
-  "tries": 2,
-  "lastTry": "2027-01-01T22:20:44.324Z",
   "checks": "dd56801d79"
  },
  "https://www.ringsidenews.com/mjf-claims-antisemitic-man-threatened-him-knife-wrestling-show": {

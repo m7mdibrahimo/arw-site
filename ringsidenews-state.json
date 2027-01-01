@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802280870,
     802280876,
     802280895,
     802280920,
@@ -999,9 +998,10 @@
     802289988,
     802290004,
     802289919,
-    802290083
+    802290083,
+    802289581
   ],
-  "lastChecked": "2027-01-01T22:29:15.104Z",
+  "lastChecked": "2027-01-01T22:47:57.332Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1015,19 +1015,6 @@
         "AEW Videos",
         "AEW Featured",
         "Darby Allin"
-      ]
-    },
-    {
-      "title": "AEW Dynamite: New Year’s Smash Results, Highlights and Key Moments for January 1, 2027",
-      "link": "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027/",
-      "guid": "https://www.ringsidenews.com/?p=2289581",
-      "pubDate": "Fri, 01 Jan 2027 20:16:00 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aew-dynamite-new-years-smash-results-highlights-and-key-moments-for-january-1-2027-09.jpg?x90124",
-      "categories": [
-        "AEW Dynamite Results",
-        "AEW News",
-        "AEW Results",
-        "AEW Featured"
       ]
     }
   ]
