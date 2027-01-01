@@ -1195,6 +1195,45 @@ export function nicknameNotTitle(text: string, source: string): string {
   return String(text || "").replace(/(?<![ء-ي])([وفبلك]?)لقب(ا?) جديد(ا?)(?![ء-ي])/g, "$1اسم شهرة جديد$3");
 }
 
+/** «برودي كينج» and then «وسيطر كينغ» two lines later (Dragunov story, INCIDENTS #2038): a surname standing alone takes the letters its full name
+ *  has in the same story. Only ج/غ differ, and never when the other spelling belongs to somebody else the story names («كايلون كينغ»). */
+export function oneSurnameSpelling(body: string, names: string[], title = ""): string {
+  let out = String(body || "");
+  const esc = (t: string) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const has = (n: string) => new RegExp(`(?<![ء-ي])[وفبلك]?${esc(n)}(?![ء-ي])`).test(`${title}\n${out}`);
+  const here = [...new Set(names)].filter((n) => / [ء-ي]*[جغ][ء-ي]*$/.test(n) && has(n));
+  const firsts = new Set(names.filter((n) => n.includes(" ")).map((n) => n.split(" ")[0]));
+  for (const name of here) {
+    const last = name.split(" ").pop()!;
+    if (last.length < 4) continue;
+    const other = last.replace(/[جغ]/g, (c) => (c === "ج" ? "غ" : "ج"));
+    if (here.some((n) => n.split(" ").includes(other)) || names.includes(other)) continue;
+    // right after another first name («إيدي كينغ») it is another person, and then the lone surname may be that person's too
+    const written = [...out.matchAll(new RegExp(`(?<![ء-ي])(?:([ء-ي]+) )?[وفبلك]?${esc(other)}(?![ء-ي])`, "g"))].map((m) => m[1] || "");
+    if (written.some((w) => w !== name.split(" ").slice(-2)[0] && (firsts.has(w) || firsts.has(w.replace(/^[وفبلك]/, ""))))) continue;
+    out = out.replace(new RegExp(`(?<![ء-ي])([وفبلك]?)${esc(other)}(?![ء-ي])`, "g"), (_m, pre: string) => pre + last);
+  }
+  return out;
+}
+
+/** «انتقد خسارتي جيريكو أمام نيك واين» and «بعد هزيمتي شافير أمام موني» for "two losses" (INCIDENTS #2038): the dual before a name is hard to
+ *  read, and looks like «my loss». Outside quotes, and only when the source counts two. */
+export function twoLossesPlain(text: string, source: string): string {
+  if (!/\btwo (?:\w+ ){0,2}(?:losses|defeats)\b|\blost (?:\w+ ){0,4}twice\b/i.test(String(source || ""))) return String(text || "");
+  return String(text || "").split(/(«[^»]*»)/).map((p, i) => i % 2 ? p
+    : p.replace(/(?<![ء-ي])([وفبل]?)(?:خسارتي|هزيمتي) ([ء-ي]+(?: [ء-ي]+){0,2}?) (?=أمام )/g, "$1خسارة $2 مرتين ")).join("");
+}
+
+/** «مينا شيراكاوا ولي موريارتي يدافعون عن لقبهم» reads as one belt they share; each won her and his own match (ROH TV, INCIDENTS #2038). */
+export function ownBeltsInTitle(title: string, body: string): string {
+  const t = String(title || "");
+  const m = t.match(/(?:^|[:،]\s*)([^:،]+?) و([ء-ي][^:،]*?) (?:يدافعون عن |يحتفظون ب)لقبهم(?![ء-ي])/);
+  if (!m) return t;
+  const winners = String(body || "").split("\n").filter((l) => /^🏆/.test(l.trim()));
+  const a = winners.findIndex((l) => l.includes(m[1].trim())), b = winners.findIndex((l) => l.includes(m[2].trim()));
+  return a < 0 || b < 0 || a === b ? t : t.replace("يدافعون عن لقبهم", "يدافعون عن ألقابهم").replace("يحتفظون بلقبهم", "يحتفظون بألقابهم");
+}
+
 /** «وأوضح لي أنه كان مترددا» for "Lee admitted that…" (Dragon Lee, INCIDENTS #1861): the surname alone reads as «to me». Outside quotes,
  *  after a speaking or acting verb, it becomes the full name — only when the story names exactly one person whose surname is «لي». */
 export function fullNameForLee(body: string, names: Record<string, string>): string {

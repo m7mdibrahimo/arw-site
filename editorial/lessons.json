@@ -2,6 +2,20 @@
  "_comment": "ترجمات غلط لقاها المراجع الآلي بعد النشر، وبتتعرض على الموديل لما نفس الجملة الإنجليزية تيجي تاني (scripts/second-look.ts)",
  "lessons": [
   {
+   "en": "expected him to become his sidekick instead",
+   "wrong": "متسائلا عما إذا كان يتوقع منه أن يصبح مساعدا له",
+   "right": "ليسأله عما إذا كان يتوقع منه أن يصبح مساعدا له",
+   "times": 1,
+   "at": "2027-01-01T23:20:03.046Z"
+  },
+  {
+   "en": "landed a stomp from the top rope",
+   "wrong": "لينفذ قفزة استثنائية من أعلى الحبال",
+   "right": "ليقفز على خصمه بقدميه من أعلى الحبال",
+   "times": 1,
+   "at": "2027-01-01T23:20:03.046Z"
+  },
+  {
    "en": "doing some of the company's biggest business",
    "wrong": "يقود أحد أكبر أعمال الشركة",
    "right": "يحقق للشركة أرباحا هائلة",
