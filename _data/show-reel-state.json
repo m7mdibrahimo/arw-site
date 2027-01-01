@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1798813127740,
+    "lastAttempt": 1798813988283,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -8085,9 +8085,9 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ار او اتش اون اونر كلوب 31.12.2026 مترجم",
-    "lastAttempt": 1798813130000,
+    "lastAttempt": 1798814034719,
     "errors": {
-      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+      "instagram_story": "الفيديو ما زال قيد المعالجة؛ ستُستكمل نفس الحاوية لاحقًا."
     },
     "processing": [
       "instagram_story"
@@ -8102,7 +8102,7 @@
     "instagram_reel": false,
     "instagram_story": false,
     "title": "عرض ايه اي دابيلو هاف تايم هافوك 31.12.2026 مترجم",
-    "lastAttempt": 1798813130627,
+    "lastAttempt": 1798814036222,
     "errors": {
       "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
     },
