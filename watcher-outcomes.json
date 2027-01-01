@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/wwe-vs-aew-injury-statistics-challenged-actual-breakdown-exposes-major-flaws": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Tommaso Ciampa (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2027-01-01T23:49:35.252Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T23:49:35.252Z",
+  "checks": "18f46c6e35"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2353,13 +2361,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-26T11:36:09.282Z"
- },
- "https://www.wrestlinginc.com/2356673/wwe-smackdown-december-25-2026-3-things-hated-loved-opinion-review": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-26T09:14:50.505Z",
-  "tries": 3,
-  "lastTry": "2026-12-26T08:15:00.999Z",
-  "checks": "1a2d9bb6e3"
  }
 }
