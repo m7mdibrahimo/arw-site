@@ -1,28 +1,28 @@
 {
- "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T07:42:08.796Z"
- },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T07:39:57.879Z"
+  "at": "2027-01-01T07:49:05.733Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T07:39:57.580Z"
+  "at": "2027-01-01T07:49:05.547Z"
  },
  "https://www.fightful.com/wrestling/wwe-holiday-live-tour-results-from-columbus-ga-12-30": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T07:39:57.375Z"
+  "at": "2027-01-01T07:49:05.414Z"
  },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T07:39:56.909Z"
+  "at": "2027-01-01T07:49:05.117Z"
+ },
+ "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T07:42:08.796Z"
  },
  "https://www.ringsidenews.com/scrapped-plans-dudley-boyzs-retirement-match-tna-bound-glory": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
