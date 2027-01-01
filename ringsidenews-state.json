@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802280506,
     802280449,
     802280158,
     802280470,
@@ -999,22 +998,12 @@
     802289780,
     802278271,
     802288398,
-    802289797
+    802289797,
+    802288403
   ],
-  "lastChecked": "2027-01-01T06:43:29.847Z",
+  "lastChecked": "2027-01-01T07:05:27.274Z",
   "feedFailures": 0,
   "waiting": [
-    {
-      "title": "Scrapped Plans for The Dudley Boyz’s Retirement Match at TNA Bound for Glory",
-      "link": "https://www.ringsidenews.com/scrapped-plans-dudley-boyzs-retirement-match-tna-bound-glory/",
-      "guid": "https://www.ringsidenews.com/?p=2288403",
-      "pubDate": "Fri, 01 Jan 2027 05:13:03 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/scrapped-plans-for-the-dudley-boyzs-retirement-match-at-tna-bound-for-glory-50.jpg?x90124",
-      "categories": [
-        "TNA Wrestling News",
-        "TNA Bound for Glory"
-      ]
-    },
     {
       "title": "AEW Halftime Havoc Results for December 31, 2026: Stadium Stampede Match",
       "link": "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match/",
