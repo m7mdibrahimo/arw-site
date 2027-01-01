@@ -1,13 +1,21 @@
 {
+ "https://www.fightful.com/wrestling/bull-buchanan-says-the-parents-television-council-gave-a-few-flowers-to-the-right-to-censor-for-cleaning-up-the-wrestling-industry": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T20:11:29.267Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T19:58:45.308Z",
+  "checks": "1e9fc9430b"
+ },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T20:06:05.829Z"
+  "at": "2027-01-01T20:10:25.037Z"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T20:06:04.850Z"
+  "at": "2027-01-01T20:10:23.728Z"
  },
  "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Tony Khan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
@@ -15,14 +23,6 @@
   "at": "2027-01-01T20:01:44.485Z",
   "tries": 1,
   "lastTry": "2027-01-01T20:01:44.485Z",
-  "checks": "1e9fc9430b"
- },
- "https://www.fightful.com/wrestling/bull-buchanan-says-the-parents-television-council-gave-a-few-flowers-to-the-right-to-censor-for-cleaning-up-the-wrestling-industry": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Vince McMahon",
-  "retry": true,
-  "at": "2027-01-01T19:58:45.308Z",
-  "tries": 1,
-  "lastTry": "2027-01-01T19:58:45.308Z",
   "checks": "1e9fc9430b"
  },
  "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video": {
