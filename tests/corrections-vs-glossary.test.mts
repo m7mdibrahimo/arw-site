@@ -56,9 +56,9 @@ test("no show, recap or nostalgia tag is a spelling corrections.json would rewri
       try { text = fs.readFileSync(`${dir}/${f}`, "utf-8"); } catch { continue; }
       const tags = ((text.match(/^tags:\n((?:  - .*\n)+)/m) || ["", ""])[1] || "").split("\n").map(l => l.replace(/^\s*-\s*/, "").trim()).filter(Boolean);
       // The show's own name as the owner typed it in its headline («بطولة جون سينا كلاسيك») is how visitors search it,
-      // like #1131 — not a misspelled wrestler (INCIDENTS #1683).
+      // like #1131 — not a misspelled wrestler (INCIDENTS #1683). The arena in the owner’s headline too (INCIDENTS #2012).
       const headline = (text.match(/^headline: *(.*)$/m) || ["", ""])[1];
-      for (const tag of tags) for (const c of wrongOnes) if (tag === c.wrong && !(tag.startsWith("بطولة ") && headline.includes(tag))) bad.push(`${dir}/${f}: «${c.wrong}» (الصح «${c.right}»)`);
+      for (const tag of tags) for (const c of wrongOnes) if (tag === c.wrong && !(/^(?:بطولة|ماديسون سكوير) /.test(tag) && headline.includes(tag))) bad.push(`${dir}/${f}: «${c.wrong}» (الصح «${c.right}»)`);
     }
   }
   assert.deepEqual(bad, []);

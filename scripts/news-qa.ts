@@ -1216,6 +1216,22 @@ export function revealerInTitle(title: string, body: string, names: Record<strin
   return !who || t.includes(who) ? t : `${who} ${open[1] ? "تكشف" : "يكشف"} ${m[1]}`;
 }
 
+/** «تعليق سبيدبول مايك بيلي على انضمام مصارع جديد إلى اتحاد AEW» hides the news itself: who joined (Mustafa Ali, INCIDENTS #2012). The title
+ *  takes the name — only when the story says exactly one glossary name joined, arrived or appeared. */
+export function newcomerNamed(title: string, body: string, names: Record<string, string>): string {
+  const t = String(title || "");
+  const vague = /(?<![ء-ي])((?:انضمام|وصول|ظهور|التعاقد مع|تعاقد [A-Z]+ مع) )(?:مصارعة? جديدة?|نجمة? جديدة?)(?= (?:إلى|في|مع|ل)[ء-ي]*(?: |$))/;
+  if (!vague.test(t)) return t;
+  const known = [...new Set(Object.values(names))].filter((n) => /^[ء-ي]+(?: [ء-ي]+)+$/.test(n)).sort((a, b) => b.length - a.length);
+  const who = new Set<string>();
+  for (const m of String(body || "").matchAll(/(?<![ء-ي])[وفبل]?(?:انضمام|وصول|ظهور|انضم|انضمت) (?:(?:المصارعة?|النجمة?) )?(?=([^\n]{3,60}))/g)) {
+    const n = known.find((k) => m[1].startsWith(k) && !/[ء-ي]/.test(m[1][k.length] || ""));
+    if (n) who.add(n);
+  }
+  const [name] = [...who];
+  return who.size !== 1 || t.includes(name) ? t : t.replace(vague, (_m, pre: string) => pre + name);
+}
+
 /** «الكشف عن المشاركة الأخيرة في نزال السلالم…» for "Final Entrant Revealed for …" (Kelani Jordan, INCIDENTS #1992): it reads as somebody's last match
  *  and hides the name. The title names the entrant — only when the opening paragraph says exactly one glossary name joined or was chosen. */
 export function finalEntrantNamed(title: string, body: string, names: Record<string, string>): string {
@@ -1352,6 +1368,10 @@ export function womensTitleFromSource(text: string, source: string): string {
  *  Championship (SmackDown) is «بطولة WWE للفرق». The 28 December RAW card put the SmackDown belt on Evans and Penta
  *  (INCIDENTS #1806); «WWE World Tag Titles» without «Team» slipped past (INCIDENTS #1816). Only when the source names no tag title but WWE's world one; the women's belt is never touched. */
 export function worldTagTitleFromSource(text: string, source: string): string {
+  // «بطولة WWE للفرق» for "WWE Raw Tag Team Championships", a third belt (Gable and Otis in 2022, INCIDENTS #2012): only when it is the one tag title in the source
+  const brands = new Set([...String(source || "").matchAll(/\b(Raw|SmackDown) Tag(?: Team)? (?:Champion|Title)/gi)].map(m => /raw/i.test(m[1]) ? "RAW" : "SmackDown"));
+  if (brands.size === 1 && !/\bTag(?: Team)? (?:Champion|Title)/i.test(String(source).replace(/\b(?:Raw|SmackDown) Tag(?: Team)? (?:Champion|Title)/gi, "").replace(/(?:we're|they're|were|became|are|as) Tag Team Champions/gi, "")))
+    return text.replace(/(بطول[ةات]+|لقب|ألقاب) WWE للفرق(?! (?:للسيدات|النسائية))(?![ء-ي])/g, `$1 ${[...brands][0]} للفرق`);
   const src = String(source || "").replace(/\bWWE World Tag/gi, "World Tag");
   if (!/\bWWE\b/.test(String(source || ""))) return text;
   const others = src.replace(/(?<!\b(?:AEW|TNA|ROH|MLW|AAA|GCW|NWA|CMLL|Knockouts|Women['’]?s) )\bWorld Tag (?:Team )?(?:Champion|Title)/gi, "");
