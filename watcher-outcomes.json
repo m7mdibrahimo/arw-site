@@ -1,4 +1,14 @@
 {
+ "https://www.ringsidenews.com/mjf-claims-antisemitic-man-threatened-him-knife-wrestling-show": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T21:47:48.364Z"
+ },
+ "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T21:45:53.957Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -21,11 +31,6 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2027-01-01T21:44:41.100Z"
- },
- "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T21:39:54.650Z"
  },
  "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43": {
   "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
@@ -2353,10 +2358,5 @@
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
   "at": "2026-12-26T02:07:41.376Z"
- },
- "https://www.ringsidenews.com/drew-kasper-welcomes-baby-boy-his-wife": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-25T22:21:03.883Z"
  }
 }
