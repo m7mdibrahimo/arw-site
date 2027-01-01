@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/jcw-lunacy-going-two-month-hiatus-until-march-2027": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T20:47:01.570Z"
+ },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -7,7 +12,15 @@
  "https://www.ringsidenews.com/aew-dynamite-new-years-smash-results-highlights-key-moments-january-1-2027": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2027-01-01T20:41:44.152Z"
+  "at": "2027-01-01T20:45:52.842Z"
+ },
+ "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Tony Khan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2027-01-01T20:45:52.793Z",
+  "tries": 3,
+  "lastTry": "2027-01-01T20:45:52.793Z",
+  "checks": "5eff952449"
  },
  "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -15,14 +28,6 @@
   "at": "2027-01-01T20:41:44.027Z",
   "tries": 6,
   "lastTry": "2027-01-01T19:53:37.412Z",
-  "checks": "1e9fc9430b"
- },
- "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Tony Khan (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2027-01-01T20:22:35.237Z",
-  "tries": 2,
-  "lastTry": "2027-01-01T20:22:35.237Z",
   "checks": "1e9fc9430b"
  },
  "https://www.fightful.com/wrestling/bull-buchanan-shares-his-feelings-about-right-to-censor-whether-the-idea-will-work-in-wrestling-now": {
@@ -2353,10 +2358,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-25T19:50:48.808Z"
- },
- "https://www.ringsidenews.com/tyra-mae-steele-trashes-pro-wrestling-smut-rewarding-industry-eight-months-wwe-release": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-25T18:21:22.265Z"
  }
 }
