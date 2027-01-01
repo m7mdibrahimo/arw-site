@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T22:05:37.160Z"
+ },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2353,13 +2358,5 @@
   "tries": 2,
   "lastTry": "2026-12-26T02:43:47.813Z",
   "checks": "411e78aab8"
- },
- "https://www.wrestlinginc.com/2356401/wwe-smackdown-results-december-25-2026-liveblog": {
-  "reason": "المراجعة رفضته: كلام إنجليزي بحروف صغيرة وسط جملة عربية («لـ lucha libre في») — اكتبه بالعربي («اللوتشا ليبري») أو كاسم بحروف كبيرة (INCIDENTS #1604)",
-  "retry": false,
-  "at": "2026-12-26T02:11:49.078Z",
-  "tries": 4,
-  "lastTry": "2026-12-26T02:11:49.078Z",
-  "checks": "12706fdb17"
  }
 }

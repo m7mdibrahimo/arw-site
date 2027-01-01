@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/jacy-jayne-pulled-from-six-woman-tag-match-at-wwe-melbourne-live-event/": {
-    "matchedFile": "20261209174058-استبعاد-جايسي-جاين-من-نزال-في-عرض-wwe-live-بأستراليا-بعد-رصدها-وهي-تعرج.md",
-    "reason": "الخبر الجديد يغطي نفس الواقعة (استبعاد جايسي جاين من نزال في عرض ملبورن يوم 9 ديسمبر) التي تم تغطيتها بالفعل في الخبر رقم 0.",
-    "at": "2026-12-09T15:47:46.334Z"
-  },
   "https://www.fightful.com/wrestling/kayla-becker-kayla-braxton-feels-she-was-scapegoated-by-wwe-during-covid-details-lack-of-support-while-getting-death-threats/": {
     "matchedFile": "20261209003822-كايلا-براكستون-wwe-عاقبني-لدفاعي-عن-نفسي-ضد-تهديدات-القتل-المستمرة.md",
     "reason": "الخبر الجديد يعيد سرد نفس تصريحات كايلا براكستون حول تجربتها مع WWE خلال الجائحة والتهديدات التي تلقتها، وهو ما تم تغطيته بالفعل في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20270102003254-كايل-فليتشر-يفوز-ببطولة-tnt-بعد-تدخل-نيك-واين-ضد-داربي-ألين-في-عرض-aew-dynamite.md",
     "reason": "الخبر الجديد يغطي نفس نتيجة نزال بطولة TNT في عرض AEW Dynamite New Year's Smash المذكور في الخبر المنشور، ولا يقدم تطوراً جديداً أو تفاصيل جوهرية تخرجه عن كونه تكراراً لنفس الحدث.",
     "at": "2027-01-01T21:40:50.573Z"
+  },
+  "https://www.wrestlinginc.com/2361776/kyle-fletcher-kicks-off-new-year-smash-winning-aew-tnt-title/": {
+    "matchedFile": "20270102003254-كايل-فليتشر-يفوز-ببطولة-tnt-بعد-تدخل-نيك-واين-ضد-داربي-ألين-في-عرض-aew-dynamite.md",
+    "reason": "الخبر الجديد يغطي نفس نتيجة نزال فوز كايل فليتشر ببطولة AEW TNT على حساب داربي ألين بتدخل نيك واين في عرض New Year's Smash، وهو مطابقة تامة للخبر المنشور برقم 0 ورقم 1.",
+    "at": "2027-01-01T22:05:37.024Z"
   }
 }

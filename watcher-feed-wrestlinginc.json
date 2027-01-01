@@ -1,5 +1,25 @@
 [
   {
+    "id": 2266648159,
+    "link": "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog/",
+    "date": "Fri, 01 Jan 2027 22:00:00 +0000",
+    "date_gmt": "2027-01-01T22:00:00.000Z",
+    "title": {
+      "rendered": "WWE SmackDown - 1/1/2027 Results W/ Live Updates"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-112027-results-w-live-updates/l-intro-1798838813.jpg"
+  },
+  {
+    "id": 4012878684,
+    "link": "https://www.wrestlinginc.com/2361776/kyle-fletcher-kicks-off-new-year-smash-winning-aew-tnt-title/",
+    "date": "Fri, 01 Jan 2027 21:46:01 +0000",
+    "date_gmt": "2027-01-01T21:46:01.000Z",
+    "title": {
+      "rendered": "Kyle Fletcher Kicks Off New Year's Smash By Winning AEW TNT Title"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/kyle-fletcher-kicks-off-new-years-smash-by-winning-aew-tnt-title/l-intro-1798839870.jpg"
+  },
+  {
     "id": 3095062438,
     "link": "https://www.wrestlinginc.com/2361699/aew-dynamite-new-year-smash-1-1-2027-results/",
     "date": "Fri, 01 Jan 2027 20:39:28 +0000",
@@ -178,25 +198,5 @@
       "rendered": "Former WWE Star Ronda Rousey Announces She's Expecting Third Child"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/former-wwe-star-ronda-rousey-announces-shes-expecting-third-child/l-intro-1798734042.jpg"
-  },
-  {
-    "id": 2161342178,
-    "link": "https://www.wrestlinginc.com/2360808/tna-victory-road-2027-announces-tv-special/",
-    "date": "Thu, 31 Dec 2026 14:00:00 +0000",
-    "date_gmt": "2026-12-31T14:00:00.000Z",
-    "title": {
-      "rendered": "TNA Announces Victory Road 2027 As TV Special"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/tna-announces-victory-road-2027-as-tv-special/l-intro-1798711250.jpg"
-  },
-  {
-    "id": 5027469327,
-    "link": "https://www.wrestlinginc.com/2357042/wwe-matt-hardy-hazing-miz/",
-    "date": "Thu, 31 Dec 2026 13:30:00 +0000",
-    "date_gmt": "2026-12-31T13:30:00.000Z",
-    "title": {
-      "rendered": "Matt Hardy Recalls The Hazing The Miz Faced In His Early WWE Days"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/matt-hardy-recalls-the-hazing-the-miz-faced-in-his-early-wwe-days/l-intro-1798404735.jpg"
   }
 ]
