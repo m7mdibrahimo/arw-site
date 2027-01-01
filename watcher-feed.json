@@ -1,5 +1,15 @@
 [
   {
+    "id": 346511,
+    "link": "https://www.fightful.com/?p=346511",
+    "date": "2027-01-01T16:10:00",
+    "date_gmt": "2027-01-01T21:10:00",
+    "title": {
+      "rendered": "AEW Dynamite New Year&#8217;s Smash Results (1/1/2027): MJF vs. Konosuke Takeshita, Mercedes Mone Appears, More"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/12/31233839/7522b883-236e-4210-9c13-806c40c8c467.webp"
+  },
+  {
     "id": 346508,
     "link": "https://www.fightful.com/wrestling/roh-tv-results-12-31/",
     "date": "2027-01-01T16:00:49",
@@ -288,15 +298,5 @@
       "rendered": "Tamyra Mensah Stock Addresses &#8216;Megalomaniacal Thots&#8217; Comments, States She Is Retired"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/09/07222523/Tyra-Mae-Steele.jpg"
-  },
-  {
-    "id": 346417,
-    "link": "https://www.fightful.com/wrestling/hayata-makes-surprise-return-from-acl-injury-at-noah-the-new-year-2027-match-ends-via-referee-stoppage/",
-    "date": "2027-01-01T09:25:30",
-    "date_gmt": "2027-01-01T14:25:30",
-    "title": {
-      "rendered": "HAYATA Makes Surprise Return From ACL Injury At NOAH The New Year 2027, Match Ends Via Referee Stoppage"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01091644/HAYATA.jpg"
   }
 ]
