@@ -1,4 +1,17 @@
 {
+ "https://www.ringsidenews.com/scrapped-plans-dudley-boyzs-retirement-match-tna-bound-glory": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2027-01-01T05:37:10.874Z",
+  "tries": 2,
+  "lastTry": "2027-01-01T05:37:10.874Z",
+  "checks": "c45f15705c"
+ },
+ "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T05:36:54.239Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -19,14 +32,6 @@
   "retry": false,
   "at": "2027-01-01T05:34:19.205Z"
  },
- "https://www.ringsidenews.com/scrapped-plans-dudley-boyzs-retirement-match-tna-bound-glory": {
-  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
-  "retry": true,
-  "at": "2027-01-01T05:19:00.257Z",
-  "tries": 1,
-  "lastTry": "2027-01-01T05:19:00.257Z",
-  "checks": "2a713ffbd7"
- },
  "https://www.ringsidenews.com/matt-riddle-admits-he-never-one-triple-hs-favorites-wwe": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chief Content Officer",
   "retry": true,
@@ -34,11 +39,6 @@
   "tries": 2,
   "lastTry": "2027-01-01T05:17:57.872Z",
   "checks": "2a713ffbd7"
- },
- "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T05:16:56.355Z"
  },
  "https://www.ringsidenews.com/zelina-vega-accuses-wrestling-media-taking-comments-out-context-rage-bait": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
