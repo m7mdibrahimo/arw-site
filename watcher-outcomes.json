@@ -1,4 +1,20 @@
 {
+ "https://www.ringsidenews.com/scrapped-plans-dudley-boyzs-retirement-match-tna-bound-glory": {
+  "reason": "المراجعة رفضته: اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",
+  "retry": true,
+  "at": "2027-01-01T05:19:00.257Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T05:19:00.257Z",
+  "checks": "2a713ffbd7"
+ },
+ "https://www.ringsidenews.com/matt-riddle-admits-he-never-one-triple-hs-favorites-wwe": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chief Content Officer",
+  "retry": true,
+  "at": "2027-01-01T05:17:57.872Z",
+  "tries": 2,
+  "lastTry": "2027-01-01T05:17:57.872Z",
+  "checks": "2a713ffbd7"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -22,20 +38,12 @@
  "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
-  "at": "2027-01-01T05:11:56.799Z"
+  "at": "2027-01-01T05:16:56.355Z"
  },
  "https://www.ringsidenews.com/zelina-vega-accuses-wrestling-media-taking-comments-out-context-rage-bait": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2027-01-01T05:06:50.944Z"
- },
- "https://www.ringsidenews.com/matt-riddle-admits-he-never-one-triple-hs-favorites-wwe": {
-  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Chief Content Officer",
-  "retry": true,
-  "at": "2027-01-01T05:06:36.275Z",
-  "tries": 1,
-  "lastTry": "2027-01-01T05:06:36.275Z",
-  "checks": "2a713ffbd7"
  },
  "https://www.fightful.com/wrestling/karen-q-wendy-choo-returns-to-roh": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2356,13 +2364,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-24T15:48:04.574Z"
- },
- "https://www.fightful.com/?p=345505": {
-  "reason": "المراجعة رفضته: تقرير نتائج بلا أي نتيجة، أغلب نزالات التقرير من غير سطر «🏆 الفائز»، المصدر فيه نتيجة النزال ده والتقرير كتبه من غير سطر «🏆 الفائز»: المواجهة الأولى: نزال سكرامبل، المواجهة الثانية: نزال فردي، المواجهة الثالثة: نزال فردي، المواجهة الخامسة: نزال هاردكور، المواجهة السادسة: نزال فرق، المواجهة السابعة: نزال فرق، المواجهة الثامنة: نزال فرق، الحدث الرئيسي: نزال هاردكور — اكتب الفائز زي المصدر وبالماضي",
-  "retry": true,
-  "at": "2026-12-24T15:47:24.295Z",
-  "tries": 1,
-  "lastTry": "2026-12-24T15:47:24.295Z",
-  "checks": "a26b8b7122"
  }
 }
