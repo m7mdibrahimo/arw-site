@@ -5459,11 +5459,13 @@ export function moveTakenNotPerformed(text: string, source: string): string {
 
 /** «(بمساعدة جايدا باركر)» for "(w/ Jaida Parker)": she was at ringside, no help is told (INCIDENTS #1925). Idempotent. */
 export function withIsAccompanied(text: string, source: string): string {
-  if (!/\(\s*w\//i.test(String(source || ""))) return text;
+  if (!/\(\s*(?:w\/|with\s)/i.test(String(source || ""))) return text;
   let out = String(text || "").replace(/\(بمساعدة (?=[ء-ي])/g, "(برفقة ");
   // «فاز جوسلين على جيرمين ماربري بمساعدة Benny» for "def. Jermaine Marbury (w/ Benny …)": the loser's companion became the winner's
   // helper (INCIDENTS #1956). Only when the source tells of no help at all.
   if (/\b(?:help|assist|aid|interfer|distract)/i.test(source)) return out;
+  // «دافع فريق إم إف تي عن بطولته بمساعدة هاكو، …» for "The MFTs (c) (with Haku) def. …" (INCIDENTS #2024)
+  out = out.replace(/(?<![ء-ي])بمساعدة (?=[ء-ي]+(?: [ء-ي]+){0,2}،)/g, "برفقة ");
   const losers = /\bdef\.[^\n]*\(\s*w\//i.test(source) && !/\(\s*w\/[^\n]*\bdef\./i.test(source);
   if (losers) out = out.replace(/((?<![ء-ي])فازت? [^.\n]*? على [^.\n()]+?) بمساعدة ([^.\n()،]+)(?=\.)/g, "$1 (برفقة $2)");
   return out;
