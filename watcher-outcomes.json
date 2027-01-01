@@ -1,18 +1,23 @@
 {
+ "https://www.fightful.com/wrestling/satnam-singh-to-be-in-action-at-produces-february-25th-show": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T19:16:32.939Z"
+ },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T19:12:40.943Z"
+  "at": "2027-01-01T19:15:48.987Z"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T19:12:39.620Z"
+  "at": "2027-01-01T19:15:47.705Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T19:12:39.343Z"
+  "at": "2027-01-01T19:15:47.446Z"
  },
  "https://www.ringsidenews.com/diamante-accused-taking-payment-without-wrestling-booked-event": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2347,10 +2352,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-25T14:00:08.850Z"
- },
- "https://www.wrestlinginc.com/2352587/aew-mvp-details-issues-court-bauer-mlw": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-25T13:46:00.664Z"
  }
 }
