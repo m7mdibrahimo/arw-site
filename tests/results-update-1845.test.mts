@@ -14,7 +14,7 @@ test("a live results update is written on top of the published report (#1845)", 
   assert.equal(publishedReportHint(" "), "");
   const src = read("scripts/fightful-watcher.ts");
   assert.ok(src.includes("${publishedReportHint(publishedBody)}"));
-  assert.ok(src.includes("isUpdate, postUrl, publishedBody, refusedReason)"));
+  assert.ok(src.includes("isUpdate, postUrl, publishedBody, refusedReason,"));
 });
 
 test("the updater never reads Fightful's 30-minute-old copy (#1845)", () => {

@@ -3165,8 +3165,11 @@ export function restoreWinnerLines(sourceLines: string, body: string, names: Rec
   // The n-th match of the report is the n-th result line of the source, only when the counts agree and no known name disagrees:
   // Girl Fight (INCIDENTS #1910) lost three winner lines because the glossary has no Ashlyn Alexander, VertVixen or Lili Ruiz.
   const matches = parts.filter((p) => /^\*\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)/.test(p));
-  const sideBySide = matches.length === wins.length && matches.some((p, i) => inLines([wins[i].join(" ")], known(p)))
-    && matches.every((p, i) => { const ens = known(p); return !ens.length || inLines([wins[i].join(" ")], ens); });
+  // Only the match's own sentence tells whose match it is: «تحدت مينا شيراكاوا…», a segment told after it, made the order look wrong
+  // and the ROH TV report was refused again (INCIDENTS #2036).
+  const told = (p: string) => known(p.slice(p.indexOf("\n") + 1).trim().split("\n")[0]);
+  const sideBySide = matches.length === wins.length && matches.some((p, i) => inLines([wins[i].join(" ")], told(p)))
+    && matches.every((p, i) => { const ens = told(p); return !ens.length || inLines([wins[i].join(" ")], ens); });
   return parts.map((part) => {
     const head = part.match(/^\*\*((?:المواجهة|النزال|المباراة|الحدث الرئيسي)[^\n]*)\*\*[ \t]*\n/);
     if (!head || /🏆|🤝|النتيجة\s*:|الفائز/.test(part)) return part;
@@ -3174,9 +3177,11 @@ export function restoreWinnerLines(sourceLines: string, body: string, names: Rec
     const m = first && WINNER_SENTENCES.map((re) => first[1].match(re)).find(Boolean);
     if (!first) return part;
     if (!m) return winnerFromSourceLine(part, head[0].length + first[0].length, first[1], head[1], wins, names, women);
-    const who = winnerNameOnly(m[2].trim(), people.map(([, ar]) => ar.trim()));
-    const ens = known(who);
     const own = wins[matches.indexOf(part)];
+    let who = winnerNameOnly(m[2].trim(), people.map(([, ar]) => ar.trim()));
+    // «فاز بوكر على…» for «Brady Booker def. …»: the source's own winner in full
+    if (!known(who).length && sideBySide) who = people.find(([en, ar]) => inLines([own[0]], [en]) && ar.trim().split(/\s+/).includes(who))?.[1].trim() || who;
+    const ens = known(who);
     // by its place: the winner is unknown to the glossary, and so is every name on the source's winning side
     const byPlace = !ens.length && sideBySide && !people.some(([en]) => inLines([own[0]], [en]));
     let line = ens.length ? wins.filter(([w]) => inLines([w], ens)) : byPlace ? [own] : [];
@@ -4008,7 +4013,8 @@ async function rewriteWithGemini(
   isUpdate: boolean = false,
   sourceUrl: string = "",
   publishedBody: string = "",
-  refusedBefore: string = ""
+  refusedBefore: string = "",
+  sourceLines: string = ""
 ): Promise<RewrittenArticle | null> {
   // 100% Bulletproof detection: Differentiates Full Show Results from Single News articles
   const isResultsPost = isShowResultsArticle(originalTitle, plainText);
@@ -4287,7 +4293,7 @@ ${refusedBefore ? `\nمحاولة سابقة لكتابة نفس الخبر ات
 التصنيفات: ${categories.join(", ")}
 تاريخ الحدث: ${arabicDate}
 النص:
-${sourceForWriter(originalTitle, plainText)}
+${sourceForWriter(originalTitle, sourceLines || plainText)}
 ${jointEnglishRules(sourceUrl)}
 أخرج النتيجة بتنسيق JSON حصراً:
 {
@@ -5563,7 +5569,9 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
   }
   const before = outcomeOf(postUrl)?.reason || "";
   const refusedReason = before.startsWith(REFUSED) ? before.slice(REFUSED.length).trim().slice(0, 900) : "";
-  const rewritten = waiting?.article || await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl, publishedBody, refusedReason);
+  const rewritten = waiting?.article || await rewriteWithGemini(rawTitle, plainText, terms, sourceDate, isUpdate, postUrl, publishedBody, refusedReason,
+    // a results page line by line: in one line «Michael Oku def. Soleil Brady Booker def. Tyler Shoop» gave a wrestler «سوليد برادي» (INCIDENTS #2036)
+    isShowResultsArticle(rawTitle, plainText) && sourceLines.replace(/\s+/g, " ").trim() === plainText.replace(/\s+/g, " ").trim() ? sourceLines : "");
   if (!rewritten || !rewritten.title || !rewritten.body_markdown) {
     console.error(`[Watcher] Failed to rewrite post #${postId} with Gemini.`);
     noteOutcome(postUrl, NO_GEMINI, true, !geminiQuotaExhausted());

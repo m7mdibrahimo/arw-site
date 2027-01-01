@@ -909,7 +909,8 @@ export function brokenPieces(article: ArticleDraft, codes: string[]): BrokenPiec
     if (!line.trim() || /^(https?:|<|!\[|#)/.test(line.trim()) || !wordingErrors(line, codes).length) continue;
     // a quote of several sentences is open in its first and closed in its last: the marks are judged on the whole paragraph only (INCIDENTS #1973)
     const inSentence = codes.filter(c => c !== "unbalanced_quotes");
-    const parts = quotesBalanced(line) ? line.split(/(?<=[.؟!])\s+/).filter(p => wordingErrors(p, inSentence).length) : [];
+    // a quote left in English is translated whole, not by its first sentence (INCIDENTS #2036)
+    const parts = quotesBalanced(line) && !englishQuote(line) ? line.split(/(?<=[.؟!])\s+/).filter(p => wordingErrors(p, inSentence).length) : [];
     for (const text of parts.length ? parts : [line]) {
       if (seen.has(text)) continue;
       seen.add(text);
@@ -973,11 +974,18 @@ export function promotionEventInTitle(title: string): string {
 const withoutModel = (p: BrokenPiece): string => p.field === "title" ? promotionEventInTitle(p.text)
   : dualVerbsToPlural(dualThingsToPlural(dualPeopleToPlural(quotesBalanced(p.text) ? p.text : closeOpenQuote(p.text))));
 const womenOnFile = (): string[] => { try { return JSON.parse(fs.readFileSync(path.join(EDITORIAL_DIR, "women-wrestlers.json"), "utf-8")).names || []; } catch { return []; } };
+const englishQuote = (t: string): boolean => wordingErrors(t, ["english_quote"]).length > 0;
 /** A rewritten sentence is taken only when it says the same: every number, English word and known name still there, nothing new. */
 export function repairIsSafe(before: string, after: string, codes: string[], sourceText: string): boolean {
   const text = after.trim();
   if (!text || text === before.trim() || text.includes("\n") || text.length < before.trim().length * 0.5 || text.length > before.trim().length * 1.7 + 20) return false;
   if (DIACRITICS.test(text)) { DIACRITICS.lastIndex = 0; return false; }
+  // «> Ohhhh to feel alive!!! This old bull…»: its translation can't keep the English words, so no repair of a quote left in English was
+  // ever taken and the story stayed refused (Strowman, INCIDENTS #2036). Arabic now, still a quote, nothing the source doesn't have.
+  if (englishQuote(before)) {
+    const arabic = (text.match(/[ء-ي]/g) || []).length, latin = (text.match(/[A-Za-z]/g) || []).length;
+    return text.startsWith(">") && arabic > latin * 3 && !englishQuote(text) && quotesBalanced(text) && editIsGrounded("", text, sourceText);
+  }
   const has = new Set([...latinWords(text), ...numbers(text)]);
   if (![...latinWords(before), ...numbers(before)].every(t => has.has(t))) return false;
   if (!editIsGrounded(`${before} 2`, text, sourceText)) return false; // «نزالين» → «نزالات (2)»
@@ -1005,6 +1013,7 @@ export async function repairWording(article: ArticleDraft, codes: string[], sour
 القواعد:
 - نفس المعلومات: كل اسم ورقم وتاريخ وكلمة إنجليزية في الجملة يفضلوا زي ما هم، ومن غير أي معلومة جديدة.
 - ممنوع صيغة المثنى نهائيا (اسم أو فعل أو ضمير). شخصان = جمع («أعلن فلان وفلان أنهم سيشاركون») أو كرر الاسم. «نزالين» = «نزالات» أو اذكر النزالات بأسمائها. «فريقين مألوفين» = «اثنين من الفرق المألوفة» أو اكتب اسم كل فريق. «عامين» = «سنتي» ممنوعة، اكتب «24 شهرا» أو اذكر السنين.
+- لو السبب إن الاقتباس مكتوب بالإنجليزي: ترجمه كله للعربي بنفس المعنى ومن غير حذف، وسيب علامة «>» في أوله. ده الاستثناء الوحيد من إبقاء الكلمات الإنجليزية.
 - لو الكلام عن مصارعات بس، الجمع بالمؤنث: «شعورهن بأنهن» مش «شعورهم بأنهم».
 - من غير تشكيل، ومن غير شرح، ونفس علامات «» لو موجودة. لو السبب علامة اقتباس ما اتقفلتش: اقفلها في آخر كلام المتكلم.
 - «الشقيقين» و«الأخوين» الاتنين مثنى: اكتب «هو وشقيقه» أو «الإخوة». و«نحن شخصان قدما» = «كل منا قدم».
