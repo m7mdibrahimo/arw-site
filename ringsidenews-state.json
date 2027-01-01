@@ -1001,7 +1001,19 @@
     802289773,
     802289780
   ],
-  "lastChecked": "2027-01-01T03:15:20.152Z",
+  "lastChecked": "2027-01-01T03:20:00.453Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "AEW Halftime Havoc Results for December 31, 2026: Stadium Stampede Match",
+      "link": "https://www.ringsidenews.com/aew-halftime-havoc-results-december-31-2026-stadium-stampede-match/",
+      "guid": "https://www.ringsidenews.com/?p=2289790",
+      "pubDate": "Fri, 01 Jan 2027 03:15:45 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2026/12/aew-halftime-havoc-streaming-details-revealed-for-new-years-eve-50.jpg?x90124",
+      "categories": [
+        "AEW News",
+        "AEW Results"
+      ]
+    }
+  ]
 }
