@@ -1,18 +1,13 @@
 {
- "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-01T22:55:10.579Z"
- },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T22:51:36.916Z"
+  "at": "2027-01-01T22:58:50.250Z"
  },
  "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T22:51:36.851Z",
+  "at": "2027-01-01T22:58:50.181Z",
   "tries": 2,
   "lastTry": "2027-01-01T21:45:10.088Z",
   "checks": "f4ec3a9f95"
@@ -20,12 +15,17 @@
  "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T22:51:36.756Z"
+  "at": "2027-01-01T22:58:50.080Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T22:51:36.270Z"
+  "at": "2027-01-01T22:58:49.566Z"
+ },
+ "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-01T22:55:10.579Z"
  },
  "https://www.ringsidenews.com/darby-allin-steven-borden-seemingly-go-their-separate-ways-during-aew-dynamite": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Tony Schiavone",
