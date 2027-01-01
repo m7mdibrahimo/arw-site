@@ -1,5 +1,15 @@
 [
   {
+    "id": 802288940,
+    "link": "https://www.ringsidenews.com/wwe-smackdown-spoiler-results-january-1-2027/",
+    "date": "Fri, 01 Jan 2027 20:05:01 +0000",
+    "date_gmt": "2027-01-01T20:05:01.000Z",
+    "title": {
+      "rendered": "WWE SmackDown Spoiler Results for January 1, 2027"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/12/spoiler-wwe-stars-return-after-five-month-absence-during-december-11-smackdown-16.jpg?x90124"
+  },
+  {
     "id": 802289919,
     "link": "https://www.ringsidenews.com/vince-russo-predicts-aew-revolution-will-beat-wwe-wrestlemania-43/",
     "date": "Fri, 01 Jan 2027 19:58:15 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Lainey Reid Mocks Tyra Mae Steele After She Retires From Wrestling"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/lainey-reid-mocks-tyra-mae-steele-after-she-retires-from-wrestling-07.jpg?x90124"
-  },
-  {
-    "id": 802289840,
-    "link": "https://www.ringsidenews.com/scott-steiner-drops-savage-steiner-math-promo-new-years-resolution-gym-goers/",
-    "date": "Fri, 01 Jan 2027 13:32:54 +0000",
-    "date_gmt": "2027-01-01T13:32:54.000Z",
-    "title": {
-      "rendered": "Scott Steiner Drops Savage Steiner Math Promo on New Year’s Resolution Gym-Goers"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/scott-steiner-drops-savage-steiner-math-promo-on-new-years-resolution-gym-goers-21.jpg?x90124"
   }
 ]
