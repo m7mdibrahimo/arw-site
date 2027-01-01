@@ -1,18 +1,23 @@
 {
- "https://www.fightful.com/wrestling/talent-agency-that-manages-kazuchika-okada-teases-announcement": {
+ "https://www.fightful.com/wrestling/samoa-joe-jokes-that-mjf-is-a-better-actor-than-him-no-matter-how-hard-i-try-to-act-like-i-like-him-i-just-cant-do-it": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
-  "at": "2027-01-01T15:17:33.580Z"
+  "at": "2027-01-01T15:22:27.074Z"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T15:17:01.778Z"
+  "at": "2027-01-01T15:21:20.626Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T15:17:01.477Z"
+  "at": "2027-01-01T15:21:20.358Z"
+ },
+ "https://www.fightful.com/wrestling/talent-agency-that-manages-kazuchika-okada-teases-announcement": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T15:17:33.580Z"
  },
  "https://www.fightful.com/wrestling/becky-lynch-goes-viral-for-aaron-rodgers-diss-at-wwe-pittsburgh-live-event": {
   "reason": "مكرر مع خبر نزل قبل كده",
@@ -2347,10 +2352,5 @@
   "tries": 14,
   "lastTry": "2026-12-24T20:37:22.174Z",
   "checks": "80667321da"
- },
- "https://www.fightful.com/wrestling/athena-reacts-to-passing-hulk-hogans-1474-wwf-title-reign": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T21:23:37.357Z"
  }
 }
