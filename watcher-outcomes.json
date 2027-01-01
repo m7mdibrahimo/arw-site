@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mustafa-ali-allegedly-unresolved-issues-tna-before-aew-move": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T17:01:03.981Z"
+ },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2341,10 +2346,5 @@
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
   "at": "2026-12-25T12:55:28.201Z"
- },
- "https://www.fightful.com/wrestling/stardom-president-hoping-kairi-will-continue-appearing-for-the-promotion": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-25T07:33:08.383Z"
  }
 }
