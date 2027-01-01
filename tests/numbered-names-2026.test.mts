@@ -2,6 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { applyCorrections, checkArticle, sameFirstNameRestored, somewhatReluctant, wrestlerNotInSource } from "../scripts/news-qa.ts";
+import { federationIsIndie } from "../scripts/fightful-watcher.ts";
+import { snapTagsToStoryNames } from "../scripts/news-qa.ts";
 
 const dual = (body: string) => checkArticle("نتائج عرض NOAH The New Year", body).some(i => i.code === "dual_noun");
 
@@ -34,4 +36,14 @@ test("Yuya Aoki has his own name, and Yuya Uemura in his place is still refused 
   assert.equal(sameFirstNameRestored(wrong, wrong, `${src}\nYuya Tanaka def. Takumi Baba`, names), wrong);
   assert.equal(sameFirstNameRestored(wrong, `${wrong} يويا أوكي`, src, names), wrong);
   assert.equal(applyCorrections("انتزع يوشيكي إينامورا وتشن البطولة."), "انتزع يوشيكي إينامورا وتشين البطولة.");
+});
+
+test("a stand-alone show is INDIE, and a tag loses the sentence's «و» (Otani anniversary show, INCIDENTS #2028)", () => {
+  const names = JSON.parse(fs.readFileSync("scripts/wrestler-names.json", "utf8"));
+  const title = "Shinjiro Otani 35th Anniversary Show Results (1/1/27): Sareee, CIMA & Hartley Jackson In Action";
+  assert.deepEqual(federationIsIndie("NJPW", ["NJPW", "سيما"], `${title}\nA celebration of Shinjiro Otani.`), { federation: "INDIE", tags: ["سيما"] });
+  assert.equal(federationIsIndie("NJPW", ["NJPW"], "NJPW Road To Results (1/1/27)\nShow.").federation, "NJPW");
+  assert.equal(federationIsIndie("NJPW", ["NJPW"], "Hiroshi Tanahashi talks retirement\nHe spoke.").federation, "NJPW");
+  assert.deepEqual(snapTagsToStoryNames(["وسيما", "ويل أوسبراي", "واردلو"], "عنوان", "فاز سيما.", names), ["سيما", "ويل أوسبراي", "واردلو"]);
+  assert.equal(applyCorrections("هزم تاتسوهانامي ويوميهيتو"), "هزم تاتسويا هانامي ويوميهيتو");
 });

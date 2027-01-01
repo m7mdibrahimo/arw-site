@@ -5190,9 +5190,11 @@ export function federationIsIndie(federation: string, tags: string[], sourceText
   const fed = String(federation || "").toUpperCase();
   if (!PROMOTION_IN_TEXT[fed] || Object.values(PROMOTION_IN_TEXT).some(re => re.test(sourceText))) return { federation, tags };
   const named = String(sourceText || "").match(/\b(?:AAA|CMLL|MLW|GCW|NWA)\b/)?.[0];
-  if (!named) return { federation, tags };
+  // A results report naming no promotion at all is a stand-alone show: Shinjiro Otani's anniversary came out «NJPW» (INCIDENTS #2028)
+  const standAlone = fed === "NJPW" && /^[^\n]*\bResults\b/i.test(String(sourceText || ""));
+  if (!named && !standAlone) return { federation, tags };
   const kept = tags.filter(t => !new RegExp(`(?:^|\\s)${fed}(?:\\s|$)`, "i").test(t));
-  if (!kept.includes(named)) kept.unshift(named);
+  if (named && !kept.includes(named)) kept.unshift(named);
   return { federation: "INDIE", tags: kept };
 }
 
