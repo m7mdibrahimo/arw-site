@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802280781,
     802280808,
     802280803,
     802280826,
@@ -999,9 +998,10 @@
     802289905,
     802289908,
     802289912,
-    802289921
+    802289921,
+    802289876
   ],
-  "lastChecked": "2027-01-01T20:22:35.303Z",
+  "lastChecked": "2027-01-01T20:41:44.154Z",
   "feedFailures": 0,
   "waiting": [
     {
@@ -1028,18 +1028,6 @@
         "AEW Revolution",
         "Vince Russo",
         "WWE WrestleMania"
-      ]
-    },
-    {
-      "title": "Elayna Black Flaunts TNA Knockout of the Year Award in Celebratory Video",
-      "link": "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video/",
-      "guid": "https://www.ringsidenews.com/?p=2289876",
-      "pubDate": "Fri, 01 Jan 2027 16:26:24 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2027/01/elayna-black-flaunts-tna-knockout-of-the-year-award-in-celebratory-video-08.jpg?x90124",
-      "categories": [
-        "TNA Wrestling News",
-        "TNA Wrestling Videos",
-        "Elayna Black"
       ]
     }
   ]
