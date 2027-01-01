@@ -5597,8 +5597,33 @@ export function saidThatStaysInna(text: string): string {
     (m) => /(?<![ء-ي])[ولبكف]?أن/.test(m.slice(0, -4)) ? m : `${m.slice(0, -2)}إن`);
 }
 
+/** «يشهد العرض نزال على بطولة … ونزال على بطولة …» (New Year's Smash guide, INCIDENTS #2019): what the show «يشهد» is an object,
+ *  «نزالا». Only before a word that can't make «نزال» the first half of a name («نزال فرق»، «نزال Royal Rumble» stay). */
+export function matchAsObject(text: string): string {
+  return String(text || "").replace(/(?<![ء-ي])[وف]?(?:س?[يت])?(?:شهد|شهدت|تضمن|تتضمن|يتضمن|ضم|ضمت) (?:العرض|الحدث|الحلقة|الأمسية|الليلة|البطاقة) نزال (?=(?:على|بين|لتحديد|يجمع|جمع) )[^.\n]*/g,
+    (m) => m.replace(/ نزال (?=(?:على|بين|لتحديد|يجمع|جمع) )/, " نزالا ")
+      // after «إضافة إلى نزال» the next one follows «إلى», not the verb
+      .replace(/، ونزال (?=على (?:بطولة|لقب) [^،.]{2,60}? بين )/g, (x, at, all) => /إضافة إلى/.test(all.slice(0, at)) ? x : "، ونزالا "));
+}
+
+/** «ظهور مرتقب للمرسيدس موني» (same story): «لل» is «ل» + «ال», and a name from the glossary has no «ال» */
+export function nameWithoutAl(text: string): string {
+  if (!/(?<![ء-ي])[وف]?لل/.test(String(text || ""))) return text;
+  if (!GLOSSARY_AR) glossaryNamesIn("");
+  const names = new Set(GLOSSARY_AR || []);
+  return text.replace(/(?<![ء-ي])([وف]?)لل([ء-ي]+)((?: [ء-ي]+){1,2})/g, (m, w, first, rest) => {
+    const words = rest.trim().split(" ");
+    for (let n = words.length; n; n--) {
+      const name = [first, ...words.slice(0, n)].join(" ");
+      if (names.has(name) && !names.has(`ال${name}`)) return `${w}ل${first}${rest}`;
+    }
+    return m;
+  });
+}
+
 export function autoFix(text: string): string {
   if (!text) return text;
+  text = nameWithoutAl(matchAsObject(text)); // #2019
   text = saidThatStaysInna(lateAfterRelative(text)); // #1899
   text = dropStrayLatinLetter(text);
   text = text.replace(/[\u200B-\u200F\u202A-\u202E\u2060-\u206F\uFEFF\u00AD]/g, "");
