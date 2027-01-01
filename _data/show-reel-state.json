@@ -6669,7 +6669,7 @@
     "instagram_reel": true,
     "instagram_story": false,
     "title": "عرض ان اكس تي 08.12.2026 (تعليق عربي)",
-    "lastAttempt": 1798774607338,
+    "lastAttempt": 1798775449495,
     "errors": {
       "instagram_story": "An unexpected error has occurred. Please retry your request later.",
       "tiktok": "الفيديو لم يظهر على الموقع بعد؛ سيُعاد إرساله إلى TikTok بعد النشر."
@@ -8034,6 +8034,51 @@
     "instagram_story": true,
     "title": "عرض سي ام ال ال مارتيس دي غلامور 29.12.2026 مترجم",
     "lastAttempt": 1798764265857,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20270101050128-cmll-martes-populares-29-12-2026": {
+    "publishedAt": 1798775477907,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض سي ام ال ال مارتيس بوبيولاريس 29.12.2026 مترجم",
+    "lastAttempt": 1798775488683,
+    "errors": {
+      "instagram_reel": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا.",
+      "instagram_story": "فاصل زمني إلزامي بين منشورات إنستجرام؛ ستتم إعادة المحاولة تلقائيًا."
+    },
+    "processing": [
+      "instagram_reel",
+      "instagram_story"
+    ],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20270101050334-wwe-main-event-30-12-2026": {
+    "publishedAt": 1798775510885,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "عرض مين ايفنت 30.12.2026 مترجم",
+    "lastAttempt": 1798775520443,
+    "errors": {},
+    "processing": [],
+    "reviewPlatforms": [],
+    "needsReview": false
+  },
+  "20270101050731-wwe-rey-mysterio-last-msg-show-26-12-2026": {
+    "publishedAt": 1798775545910,
+    "facebook_reel": true,
+    "facebook_story": true,
+    "instagram_reel": false,
+    "instagram_story": false,
+    "title": "ليلة وداع ري ميستيريو في ماديسون سكوير غاردن 26.12.2026",
+    "lastAttempt": 1798775555526,
     "errors": {},
     "processing": [],
     "reviewPlatforms": [],
