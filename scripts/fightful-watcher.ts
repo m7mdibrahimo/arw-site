@@ -4855,6 +4855,19 @@ export function resultsReportNotACopy(rawTitle: string, matched: Record<string, 
   return !!matched.title;
 }
 
+/** The city of a touring show's report: «WWE Holiday Live Tour Results From Columbus, GA (12/30)» → "columbus", or "". */
+export function tourCity(title: string): string {
+  const t = String(title || "").toLowerCase();
+  const [head, rest] = [t.split(/\bresults?\b/)[0], t.split(/\bresults?\b/).slice(1).join(" ")];
+  if (!/\b(?:live|tour|house show)\b/.test(head)) return "";
+  return (rest.match(/^\s*(?:from|in)\s+([a-z][a-z .'’-]*?)\s*(?:,|\(|$)/)?.[1] || "").replace(/[^a-z]+/g, " ").trim();
+}
+/** WWE runs two towns on one night: the same tour and date in two cities is two shows, each with its own results (INCIDENTS #2022). */
+export function differentTourCities(a: string, b: string): boolean {
+  const [x, y] = [tourCity(a), tourCity(b)];
+  return !!x && !!y && x !== y;
+}
+
 /** "AEW All Out Results 9/26 - Several Titles…" / "AEW All Out 2026 Results (9/26)" → { name: "aew all out", md: "9/26" } */
 export function showResultsKey(title: string): { name: string; md: string } {
   const t = String(title || "").toLowerCase().replace(/&#8217;|’/g, "'");
@@ -4889,7 +4902,9 @@ export function findSameShowResults(rawTitle: string, hoursWindow: number = 30, 
       if (dateMs < cutoff) continue;
       const src = content.match(/^source_title:\s*(.+)$/m);
       if (!src) continue;
-      const other = showResultsKey(JSON.parse(src[1].trim().startsWith('"') ? src[1].trim() : JSON.stringify(src[1].trim())));
+      const otherTitle = JSON.parse(src[1].trim().startsWith('"') ? src[1].trim() : JSON.stringify(src[1].trim()));
+      if (differentTourCities(rawTitle, otherTitle)) continue;
+      const other = showResultsKey(otherTitle);
       // «WWE Raw John Cena Classic» (Wrestling Inc) and «WWE John Cena Classic» (Fightful) on one date are one show: a
       // special's name is compared without the weekly show it aired under (INCIDENTS #1672).
       const special = (n: string) => n.replace(/\b(?:raw|smackdown|nxt|dynamite|collision|impact)\b/g, " ").replace(/\s+/g, " ").trim();
@@ -5713,7 +5728,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
       const matchedSlug = String(matched.source_title || matched.source_headline || "") || String(matched.source_url || "").replace(/[?#].*$/, "").replace(/\/+$/, "").split("/").pop() || "";
       const matchedNews = verdict ? recentNews.find(n => n.file === verdict.file) : undefined;
       const subject = matchedNews ? newSubject(draft, matchedNews) || newMedicalOutcome(draft, matchedNews) : null;
-      if (verdict && ((matchedSlug && clearlyDifferentStories(rawTitle, matchedSlug)) || resultsReportNotACopy(rawTitle, matched))) {
+      if (verdict && ((matchedSlug && clearlyDifferentStories(rawTitle, matchedSlug)) || differentTourCities(rawTitle, String(matched.source_title || "")) || resultsReportNotACopy(rawTitle, matched))) {
         console.log(`[Watcher] ↪️ Gemini called #${postId} a duplicate of ${verdict.file}, but they are different kinds of story / different people — publishing.`);
       } else if (verdict && subject) {
         console.log(`[Watcher] ↪️ Gemini called #${postId} a duplicate of ${verdict.file}, but that story never mentions «${subject}» — publishing.`);

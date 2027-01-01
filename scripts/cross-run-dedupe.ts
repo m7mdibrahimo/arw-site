@@ -57,12 +57,13 @@ type ShowKey = (title: string) => { name: string; md: string };
  * Results (27/10)» two minutes apart (INCIDENTS #910). The same show = the same name, and the same date when both titles
  * carry one (else written within 20 hours of each other).
  */
-export function sameShowResultsAcrossRuns(ours: ResultsReport[], arrived: ResultsReport[], key: ShowKey): CrossRunHit[] {
+export function sameShowResultsAcrossRuns(ours: ResultsReport[], arrived: ResultsReport[], key: ShowKey, otherTown: (a: string, b: string) => boolean = () => false): CrossRunHit[] {
   const hits: CrossRunHit[] = [];
   for (const mine of ours) {
     const k = key(mine.sourceTitle);
     if (!k.name || k.name.split(" ").length < 2) continue;
     const other = arrived.find(a => {
+      if (otherTown(mine.sourceTitle, a.sourceTitle)) return false;
       const o = key(a.sourceTitle);
       return o.name === k.name && (k.md && o.md ? k.md === o.md : Math.abs(mine.date - a.date) < 20 * 3600_000);
     });
@@ -117,10 +118,10 @@ async function main() {
   if (!oursFiles.length || !arrivedFiles.length) return;
   const ours = oursFiles.map(readNews).filter((n): n is NewsFile => !!n);
   const arrived = arrivedFiles.map(readNews).filter((n): n is NewsFile => !!n);
-  const { queryGemini, showResultsKey } = await import("./fightful-watcher");
+  const { queryGemini, showResultsKey, differentTourCities } = await import("./fightful-watcher");
   const oursResults = oursFiles.map(readResults).filter((n): n is ResultsReport => !!n);
   const hits = [
-    ...sameShowResultsAcrossRuns(oursResults, arrivedFiles.map(readResults).filter((n): n is ResultsReport => !!n), showResultsKey),
+    ...sameShowResultsAcrossRuns(oursResults, arrivedFiles.map(readResults).filter((n): n is ResultsReport => !!n), showResultsKey, differentTourCities),
     ...(ours.length && arrived.length ? await crossRunDuplicates(ours, arrived, p => queryGemini(p, true, 0.1)) : []),
   ];
   for (const hit of hits) {
