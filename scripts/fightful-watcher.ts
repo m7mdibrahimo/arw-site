@@ -3033,6 +3033,8 @@ const WINNER_SENTENCES = [
   new RegExp(`(?<![ء-ي])و?(انتزع|انتزعت)\\s+${SIDE_NAME}\\s+(?:اللقب|البطولة|الحزام|الألقاب|لقب|بطولة|ألقاب)(?![ء-ي])[^\\n.()]{0,60}?\\sمن\\s`),
   new RegExp(`(?<![ء-ي])و?(حقق|حققت|تمكن|تمكنت)\\s+${SIDE_NAME}\\s+(?:الفوز\\s+على|من\\s+(?:الفوز\\s+على|هزيمة))\\s`),
 ];
+/** «(c)» and «(with Haku)» on a result line: neither is a name of that side (INCIDENTS #2023). */
+const SIDE_MARKS = /\((?:c|(?:with|w\/)\s[^()]*)\)/gi;
 let WOMEN_NAMES: string[] | null = null;
 function womenNames(): string[] {
   if (!WOMEN_NAMES) {
@@ -3052,7 +3054,7 @@ function winnerFromSourceLine(part: string, end: number, sentence: string, headi
   const people = Object.entries(names || {}).filter(([en, ar]) => en && ar && /[ء-ي]/.test(ar) && ar.trim().includes(" ") && after.includes(ar.trim()));
   const line = wins.filter(([w, l]) => people.some(([en]) => inLines([w], [en])) && people.some(([en]) => inLines([l], [en])));
   if (line.length !== 1) return winnerByFirstNames(part, end, sentence, heading, wins, names, women);
-  let side = line[0][0].replace(/^[^:]*:\s*/, "").replace(/\((?:c|C)\)/g, " ").trim();
+  let side = line[0][0].replace(/^[^:]*:\s*/, "").replace(SIDE_MARKS, " ").trim();
   side = (/^[^()]*\(([^()]+)\)\s*$/.exec(side) || [])[1] || side; // «The MFTs (Tama Tonga & Tala Tonga)»
   const who = side.split(/\s*(?:,|&|\band\b)\s*/).map((n) => n.trim()).filter(Boolean).map((n) => (names[n] || "").trim());
   if (!who.length || who.some((ar) => !ar || !after.includes(ar))) return part;
@@ -3073,7 +3075,7 @@ function winnerByFirstNames(part: string, end: number, sentence: string, heading
   const verb = /(?<![ء-ي])و?(?:بفوز|بانتصار|لصالح)(?![ء-ي])/.exec(sentence);
   if (!verb) return part;
   const side = (t: string) => {
-    const s = t.replace(/^[^:]*:\s*/, "").replace(/\((?:c|C)\)/g, " ").replace(/\s+by\s.*$/i, "").trim();
+    const s = t.replace(/^[^:]*:\s*/, "").replace(SIDE_MARKS, " ").replace(/\s+by\s.*$/i, "").trim();
     return ((/^[^()]*\(([^()]+)\)\s*$/.exec(s) || [])[1] || s).split(/\s*(?:,|&|\band\b)\s*/).map((n) => (names[n.trim()] || "").trim());
   };
   const all = wins.map(([w, l]) => [side(w), side(l)]).filter((s) => s.every((x) => x.length && x.every((ar) => ar.includes(" ") && sentence.includes(ar))));
@@ -3189,13 +3191,34 @@ export function restoreWinnerLines(sourceLines: string, body: string, names: Rec
 }
 
 /**
+ * «🏆 الفائز: دافع داميان بريست (البطل) عن لقبه بنجاح بعد فوزه على تريك ويليامز.»: the match's sentence sat on the winner line, the line
+ * inside the heading's bold, and the whole match came twice (Columbus results, INCIDENTS #2023). The sentence goes back under its
+ * heading, for restoreWinnerLines to write the winner, and a next match told in the very same sentence is dropped.
+ */
+export function sentenceOffWinnerLine(body: string): string {
+  const HEAD = "\\*\\*(?:المواجهة|النزال|المباراة|الحدث الرئيسي)";
+  const open = new RegExp(`^(${HEAD}[^*\\n]*)\\n(?:[ \\t]*\\n)*([ \\t]*🏆[^*\\n]*)\\*\\*[ \\t]*$`, "gm");
+  const bare = new RegExp(`^(${HEAD}[^\\n]*\\*\\*[ \\t]*\\n(?:[ \\t]*\\n)*)[ \\t]*🏆[^\\n:]*:\\**[ \\t]*((?:فاز|فازت|دافع|دافعت|احتفظ|احتفظت|هزم|هزمت|تغلب|تغلبت|انتزع|انتزعت)\\s[^\\n]*?\\s(?:على|من|ضد|أمام|خصمه|خصمها)\\s[^\\n]+)$`, "gm");
+  const text = String(body || "").replace(open, "$1**\n\n$2");
+  const moved: string[] = [];
+  const out = text.replace(bare, (_all, head, sentence) => { moved.push(sentence.trim()); return `${head}${sentence}`; });
+  if (!moved.length) return text;
+  const seen = new Set<string>();
+  return out.split(new RegExp(`^(?=${HEAD})`, "m")).filter((part) => {
+    const first = (part.match(new RegExp(`^${HEAD}[^\\n]*\\n\\s*([^\\n]+)`)) || [])[1]?.trim();
+    if (!first || !moved.includes(first)) return true;
+    return !seen.has(first) && !!seen.add(first);
+  }).join("");
+}
+
+/**
  * «**المواجهة الأولى: نزال فردي**» with only «🏆 الفائز: كيفن أوينز.» under it (match_without_text, INCIDENTS #1993): the sentence is
  * written from the source's result line, «فاز كيفن أوينز على غونتر.». Only when one line has exactly the winners the report names
  * and the glossary knows every person on both sides; anything less sure stays refused.
  */
 export function sentenceForBareWinner(sourceLines: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP, women: string[] = womenNames()): string {
   const side = (t: string): string[] | null => {
-    let rest = t.replace(/\((?:c|C)\)/g, " ").trim();
+    let rest = t.replace(SIDE_MARKS, " ").trim();
     // «The MFTs (Tama Tonga & Tala Tonga)» is its members
     rest = rest.replace(/[^(),]*\(([^()]+)\)/g, (_m, members) => ` & ${members}`);
     const list = rest.split(/\s*(?:,|&|\band\b)\s*/).map((n) => n.trim()).filter(Boolean).map((n) => (names[n] || "").trim());
@@ -5929,7 +5952,7 @@ export async function processPost(post: any, customDate?: Date | string, bypassS
     }
   }
   draft = { ...draft, body: splitGluedResult(draft.body) }; // «هزم كيفن أوينز غونتر.» (INCIDENTS #1993)
-  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: winnerLinesNameOnly(sentenceForBareWinner(sourceLines, restoreWinnerLines(sourceLines, titleChangeByMark(sourceLines, draft.body)))) }; // after the copy editor and the rewritten sentences (INCIDENTS #1993)
+  if (isShowResultsArticle(rawTitle, plainText)) draft = { ...draft, body: winnerLinesNameOnly(sentenceForBareWinner(sourceLines, restoreWinnerLines(sourceLines, titleChangeByMark(sourceLines, sentenceOffWinnerLine(draft.body))))) }; // after the copy editor and the rewritten sentences (INCIDENTS #1993)
   // again after the copy editor: it wrote «🏆 الفائز: لم يحدد (بسبب الإصابة)» once the first pass was over (INCIDENTS #1734)
   draft = { ...draft, body: noWinnerLines(draft.body) };
   const blocking = checkArticle(draft.title, draft.body, draft.tags, { now: new Date() })
