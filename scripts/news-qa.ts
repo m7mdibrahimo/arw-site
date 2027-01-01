@@ -6082,6 +6082,16 @@ const TEAM_OTHER_NAMES: Record<string, RegExp> = {
   "The Usos": /\buso (?:brothers|twins)\b|\bjimmy (?:uso )?(?:and|&) jey uso\b|\bjey (?:uso )?(?:and|&) jimmy uso\b/,
 };
 
+/**
+ * The same man under his WWE name: «Edge and Christian» in the source, «آدم كوبلاند وكريستيان كيج» in the story is right.
+ * The Dudley Boyz story was refused for both (INCIDENTS #2017). Case matters: «the edge of the ring», «a Christian» and
+ * the show names «Over the Edge» / «The Cutting Edge» are not the men.
+ */
+const PERSON_OTHER_NAMES: Record<string, RegExp> = {
+  "Adam Copeland": /(?<!\b(?:[Tt]he|[Cc]utting)\s)\bEdge\b/,
+  "Christian Cage": /\bEdge\s*(?:and|&)\s*Christian\b|\bChristian\s*(?:and|&)\s*Edge\b/,
+};
+
 export function wrestlerNotInSource(body: string, source: string, glossary: Record<string, string>): string[] {
   const text = String(body || "").replace(/https?:\/\/\S+/g, " ");
   // "American" is no wrestler: the stem «america» of «El Grande Americano» matched "AAA Latin American Champion La Parka",
@@ -6174,6 +6184,7 @@ export function wrestlerNotInSource(body: string, source: string, glossary: Reco
     const surname = words[words.length - 1];
     const surnameInSource = src.includes(surname.toLowerCase().slice(0, Math.max(4, surname.length - 2)));
     if (hits < 2 && !(hits === 1 && !surnameInSource)) continue;
+    if (PERSON_OTHER_NAMES[en]?.test(String(source || ""))) continue;
     if (!surnameInSource && firstNameAloneInSource(en, String(source || ""), glossary)) continue;
     found.push(en);
   }
