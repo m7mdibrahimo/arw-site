@@ -1,21 +1,13 @@
 {
- "https://www.ringsidenews.com/wwe-vs-aew-injury-statistics-challenged-actual-breakdown-exposes-major-flaws": {
-  "reason": "المراجعة رفضته: المصدر بيتكلم عن Tommaso Ciampa (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
-  "retry": true,
-  "at": "2027-01-01T23:49:35.252Z",
-  "tries": 1,
-  "lastTry": "2027-01-01T23:49:35.252Z",
-  "checks": "18f46c6e35"
- },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:45:20.140Z"
+  "at": "2027-01-01T23:50:45.640Z"
  },
  "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:45:20.054Z",
+  "at": "2027-01-01T23:50:45.545Z",
   "tries": 2,
   "lastTry": "2027-01-01T21:45:10.088Z",
   "checks": "f4ec3a9f95"
@@ -23,12 +15,20 @@
  "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:45:19.927Z"
+  "at": "2027-01-01T23:50:45.408Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T23:45:19.268Z"
+  "at": "2027-01-01T23:50:44.709Z"
+ },
+ "https://www.ringsidenews.com/wwe-vs-aew-injury-statistics-challenged-actual-breakdown-exposes-major-flaws": {
+  "reason": "المراجعة رفضته: المصدر بيتكلم عن Tommaso Ciampa (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
+  "retry": true,
+  "at": "2027-01-01T23:49:35.252Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T23:49:35.252Z",
+  "checks": "18f46c6e35"
  },
  "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
