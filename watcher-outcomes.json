@@ -1,13 +1,18 @@
 {
+ "https://www.fightful.com/wrestling/the-godfather-provides-update-after-knee-replacement-surgery": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-01T16:04:35.558Z"
+ },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T16:00:26.814Z"
+  "at": "2027-01-01T16:03:32.782Z"
  },
  "https://www.fightful.com/wrestling/346350-wwe-rey-mysterio": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T16:00:26.607Z"
+  "at": "2027-01-01T16:03:32.586Z"
  },
  "https://www.ringsidenews.com/rusev-cj-perry-share-video-their-baby-boys-first-heartbeat": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2343,14 +2348,6 @@
   "at": "2026-12-24T23:29:41.572Z",
   "tries": 2,
   "lastTry": "2026-12-24T23:08:56.424Z",
-  "checks": "1d808613dd"
- },
- "https://www.ringsidenews.com/d-von-dudley-claims-he-could-still-wrestle-54-despite-retirement": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-24T23:24:19.303Z",
-  "tries": 2,
-  "lastTry": "2026-12-24T22:46:08.380Z",
   "checks": "1d808613dd"
  }
 }
