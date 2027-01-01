@@ -1,13 +1,21 @@
 {
+ "https://www.fightful.com/wrestling/bull-buchanan-says-the-parents-television-council-gave-a-few-flowers-to-the-right-to-censor-for-cleaning-up-the-wrestling-industry": {
+  "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: Vince McMahon",
+  "retry": true,
+  "at": "2027-01-01T19:58:45.308Z",
+  "tries": 1,
+  "lastTry": "2027-01-01T19:58:45.308Z",
+  "checks": "1e9fc9430b"
+ },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T19:54:19.534Z"
+  "at": "2027-01-01T19:57:39.727Z"
  },
  "https://www.fightful.com/wrestling/stephanie-mcmahon-announces-final-episode-of-whats-your-story-podcast": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-01T19:54:18.514Z"
+  "at": "2027-01-01T19:57:38.413Z"
  },
  "https://www.ringsidenews.com/elayna-black-flaunts-tna-knockout-year-award-celebratory-video": {
   "reason": "المراجعة رفضته: اسم مصارع في العنوان أو المتن غير موجود في المصدر: TV Championship",
@@ -2350,10 +2358,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-25T14:35:53.346Z"
- },
- "https://www.fightful.com/wrestling/mustafa-ali-ive-earned-my-spot-in-aew-it-wasnt-handed-or-granted": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2026-12-25T14:22:34.025Z"
  }
 }
