@@ -3229,7 +3229,14 @@ export function womenWinnerLabel(body: string, women: string[] = womenNames()): 
 export function womenPromotionLabels(title: string, body: string): string {
   const t = String(title || "");
   if (!/\b(?:Stardom|Marigold|TJPW|Tokyo Joshi|Sendai Girls|Ice Ribbon|SHIMMER|Girl Fight)\b/i.test(t) || /\b(?:NJPW|New Japan|AEW|WWE|TNA|ROH|CMLL|AAA|NOAH|DDT)\b/i.test(t)) return body;
-  return String(body || "").replace(/^(🏆 \*\*)(الفائزون|الفائز)(?=:\*\* )/gm, (_m, a, label) => `${a}${label === "الفائز" ? "الفائزة" : "الفائزات"}`);
+  const text = String(body || "");
+  // Ice Ribbon had a man against a woman: a writer who says «فازت» of the women and «فاز شوجي إيشيكاوا على…» of him means a man (INCIDENTS #2013)
+  const tellsApart = /^فازت\s/m.test(text);
+  return text.replace(/^(🏆 \*\*)(الفائزون|الفائز)(?=:\*\* )/gm, (all, a, label, at: number) => {
+    const before = text.slice(0, at).trimEnd().split("\n").pop() || "";
+    if (label === "الفائز" && tellsApart && /^فاز\s/.test(before)) return all;
+    return `${a}${label === "الفائز" ? "الفائزة" : "الفائزات"}`;
+  });
 }
 
 export function droppedMatchResults(sourceText: string, body: string, names: Record<string, string> = WRESTLER_NAMES_MAP): string[] {
@@ -3363,6 +3370,11 @@ export function duplicateTitleDateSuffix(source: string, body: string, iso: stri
  */
 export function yearOfShow(m: number, d: number, source: string, postDate: string): number | null {
   const posted = Date.parse(postDate);
+  // «(12/31/26)» posted on 1 January: the year written with the day is the show's, never the publish day's (INCIDENTS #2013)
+  const own = String(source || "").match(/\((\d{1,2})\/(\d{1,2})\/(?:20)?(\d{2})\)/);
+  if (own && +own[1] === m + 1) return 2000 + +own[3];
+  const named = String(source || "").toLowerCase().match(new RegExp(`\\b${EN_MONTHS[m]}[-\\s]+\\d{1,2}(?:st|nd|rd|th)?,?[-\\s]+(20\\d{2})\\b`));
+  if (named) return +named[1];
   if (!posted || /(?<!\d)20\d{2}(?!\d)|\(\d{1,2}\/\d{1,2}\/\d{2}\)/.test(String(source || ""))) return null;
   const y = new Date(posted).getUTCFullYear();
   const away = (year: number) => Math.abs(Date.UTC(year, m, d) - posted);
@@ -3971,7 +3983,11 @@ async function rewriteWithGemini(
   const isResultsPost = isShowResultsArticle(originalTitle, plainText);
   console.log(`[Watcher] Article classification: "${originalTitle}" -> [${isResultsPost ? "SHOW_RESULTS (نتائج عرض)" : "NEWS_ARTICLE (خبر صحفي)"}]${isUpdate ? " [REWRITE_UPDATE (تحديث)]" : ""}`);
 
-  const arabicDate = getArabicDateFormatted(postDate);
+  // A report names the show's own day, not the day it was posted: a 31 December show was offered to the writer as «1 يناير 2027» (INCIDENTS #2013)
+  const showSource = `${sourceUrl} ${decodeHtmlEntities(originalTitle)}`;
+  const showDay = isResultsPost ? sourceShowMonthDay(showSource) : null;
+  const postedDate = getArabicDateFormatted(postDate);
+  const arabicDate = showDay ? `${showDay.d} ${AR_MONTHS[showDay.m]} ${yearOfShow(showDay.m, showDay.d, showSource, postDate || "") ?? postedDate.slice(-4)}` : postedDate;
   const timing = analyzeShowTiming(originalTitle, postDate);
   const namesGlossaryHint = buildNamesGlossaryHint(`${originalTitle}\n${plainText}`);
 
