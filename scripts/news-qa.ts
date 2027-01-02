@@ -1543,6 +1543,13 @@ export function oneOnTwoNotTripleThreat(body: string, source: string, names: Rec
       ? sec.replace(/^(\*\*[^*\n]*?)نزال ثلاثي(?=[^*\n]*\*\*)/, "$1نزال غير متكافئ") : sec).join("");
 }
 
+/** «رفض ألديس وضعه في نزال فردي ضد ذا ميز وكيت ويلسون» for "refused to put him in a handicap situation" (SmackDown card, INCIDENTS #2042):
+ *  one against two people is no singles match. Only when the source itself says handicap. */
+export function handicapNotSingles(text: string, source: string): string {
+  if (!/\bhandicap\b/i.test(String(source || ""))) return text;
+  return String(text || "").replace(/(?<![ء-ي])([وفبل]?)نزال فردي(?= ضد (?:خصمين|اثنين|شخصين|مصارعين|ثنائي|فريق|[^.،؛\n]{2,25} و(?=[A-Zء-ي])))/g, "$1نزال غير متكافئ");
+}
+
 /** «شون دين وريتشان إكس أو» for Christyan XO (Collision spoilers, INCIDENTS #1860): inside a team's brackets, a name with a
  *  glossary wrestler's exact surname and a garbled first name (at most half its letters off) takes the glossary spelling.
  *  Only when the source names him, the story never writes him, and nobody else the source names has that surname. */
