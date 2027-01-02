@@ -1,23 +1,18 @@
 {
- "https://www.ringsidenews.com/trish-stratus-kicks-off-2027-stunning-first-crush-calendar-photo": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2027-01-02T00:17:21.769Z"
- },
  "https://www.fightful.com/wrestling/mercedes-mone-to-defend-aew-womens-title-against-marina-shafir-in-cage-match-on-1-6-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T00:16:18.819Z"
+  "at": "2027-01-02T00:18:52.107Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T00:16:18.566Z"
+  "at": "2027-01-02T00:18:51.853Z"
  },
  "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T00:16:18.492Z",
+  "at": "2027-01-02T00:18:51.779Z",
   "tries": 2,
   "lastTry": "2027-01-01T21:45:10.088Z",
   "checks": "f4ec3a9f95"
@@ -25,12 +20,17 @@
  "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T00:16:18.386Z"
+  "at": "2027-01-02T00:18:51.671Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T00:16:17.830Z"
+  "at": "2027-01-02T00:18:51.117Z"
+ },
+ "https://www.ringsidenews.com/trish-stratus-kicks-off-2027-stunning-first-crush-calendar-photo": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-02T00:17:21.769Z"
  },
  "https://www.ringsidenews.com/wwe-vs-aew-injury-statistics-challenged-actual-breakdown-exposes-major-flaws": {
   "reason": "المراجعة رفضته: المصدر بيتكلم عن Tommaso Ciampa (اسمه متكرر فيه) والخبر مفيهوش الاسم ده خالص — غالبا اتكتب اسم مصارع تاني مكانه، اكتب الاسم زي المصدر",
