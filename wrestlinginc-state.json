@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    1718441224,
     2160666914,
     4055074679,
     3894426976,
@@ -999,16 +998,9 @@
     5132476631,
     3619325321,
     1009421521,
-    4188195790
+    4188195790,
+    2266648159
   ],
-  "lastChecked": "2027-01-02T02:05:36.888Z",
-  "waiting": [
-    {
-      "title": "WWE SmackDown - 1/1/2027 Results W/ Live Updates",
-      "link": "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog/",
-      "guid": "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog/",
-      "pubDate": "Fri, 01 Jan 2027 22:00:00 +0000",
-      "thumbnail": "https://www.wrestlinginc.com/img/gallery/wwe-smackdown-112027-results-w-live-updates/l-intro-1798838813.jpg"
-    }
-  ]
+  "lastChecked": "2027-01-02T02:13:04.777Z",
+  "waiting": []
 }
