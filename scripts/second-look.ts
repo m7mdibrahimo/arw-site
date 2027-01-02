@@ -11,7 +11,7 @@
 import fs from "fs";
 import path from "path";
 import { parse, render, deterministic } from "./fix-articles";
-import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWords, strangeWordsHint, missingPercentsHint, editorialGuideForPrompt, sourceForReader, wordingIsClean, type ProofEdit } from "./editorial";
+import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWords, strangeWordsHint, missingPercentsHint, untoldRepliesHint, editorialGuideForPrompt, sourceForReader, wordingIsClean, type ProofEdit } from "./editorial";
 import { checkArticle, halfArabicEnglishName, somewhatReluctant } from "./news-qa";
 import { learnCorrections } from "./learn-corrections";
 
@@ -69,7 +69,7 @@ export function reviewPrompt(title: string, body: string, src: { title: string; 
 - لأخطاء meaning بس: "en" = الجملة أو التعبير الإنجليزي من المصدر بالحرف (من كلمتين لـ8 كلمات، من غير أسماء أشخاص)، و"wrong" = ترجمته الغلط في الخبر، و"right" = ترجمته الصح. لو الغلطة مالهاش تعبير إنجليزي محدد سيب التلاتة فاضيين.
 
 ${editorialGuideForPrompt(`${src.title}\n${src.text}`)}
-${names}${missingPercentsHint(body, `${src.title}\n${src.text}`)}${strangeWordsHint(title, body)}${strangeWords(title, body).length ? `لازم ترد على كل كلمة في القايمة دي لوحدها في "words"، واحدة واحدة، حتى لو الخبر كله سليم: "ok" = "yes" لو الكلمة مكتوبة صح، أو "no" ومعاها "right" = الكلمة نفسها بعد تصليح حروفها («كنت أتناه» ← «أتمناه»، «بما يفعلوه» ← «يفعلونه»، «نزال إحسائي» ← «إقصائي»). أسماء الأشخاص "yes".\n` : ""}
+${names}${missingPercentsHint(body, `${src.title}\n${src.text}`)}${untoldRepliesHint(body, src.text)}${strangeWordsHint(title, body)}${strangeWords(title, body).length ? `لازم ترد على كل كلمة في القايمة دي لوحدها في "words"، واحدة واحدة، حتى لو الخبر كله سليم: "ok" = "yes" لو الكلمة مكتوبة صح، أو "no" ومعاها "right" = الكلمة نفسها بعد تصليح حروفها («كنت أتناه» ← «أتمناه»، «بما يفعلوه» ← «يفعلونه»، «نزال إحسائي» ← «إقصائي»). أسماء الأشخاص "yes".\n` : ""}
 === المصدر الإنجليزي ===
 ${src.title}
 ${sourceForReader(src.text)}

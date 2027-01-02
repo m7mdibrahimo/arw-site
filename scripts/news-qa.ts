@@ -1008,6 +1008,14 @@ export function nameTheProgramme(body: string, sourceText: string | undefined | 
   if (casts.size === 1 && !/Fightful|Ringside|Wrestling Inc|WrestleTalk|Sapp/i.test([...casts][0]) && !body.includes([...casts][0])) {
     const named = body.replace(/(?<![ء-ي])أحد (?:برامج البودكاست|البودكاستات)(?![ء-ي])/, () => `بودكاست ${[...casts][0]}`);
     if (named !== body) return named;
+    // «وفي تصريحات صحفية» for "During his appearance on Rick Rubin's Tetragrammaton podcast, MJF…" (INCIDENTS #2046): only when the sentence opens
+    // with where he spoke, and the host before the podcast's own name is dropped
+    const cast = [...casts][0], opener = src.match(/(?:^|[.!?]["”]?\s)(?:Speaking|While speaking|Appearing|While appearing|(?:During|In) (?:an?|his|her|their) (?:(?:new|recent|latest) )?(?:appearance|interview|guest appearance)) (?:on|with) [^.!?,]{3,80}? [Pp]odcast\b/);
+    const own = cast.replace(/^(?:[A-Z][\w.-]*\s+){1,3}?[A-Z]?[\w.-]*['’]s\s+(?=[A-Z])/, "");
+    if (opener && opener[0].includes(cast) && !/\b(?:WWE|AEW|TNA|NXT|ROH)\b/.test(own) && !body.includes(own) && !/(?<![ء-ي])(?:برنامج|بودكاست|إذاعة)(?![ء-ي])/.test(body)) {
+      const said = body.replace(/(?<![ء-ي])(و?)في تصريحات صحفية(?: (?:جديدة|حديثة|أخيرة))?(?= ?[،.]| عن(?![ء-ي])| [أإ]ن(?:ه|ها|هم)?(?![ء-ي]))/, (_m, w) => `${w}في بودكاست ${own}`);
+      if (said !== body) return said;
+    }
   }
   const found = new Set([...src.matchAll(/\b(?:interview|[Ss]peaking|spoke|appear(?:ed|ance|ing)|guest|talk(?:ed|ing))\b(?:(?![.!?]\s)[^"“”]){0,60}?\b(?:on|with)\s+((?:[Tt]he )?(?:[A-Z][\w'’&]* ){1,4}(?:Show|Podcast|Radio))\b/g)]
     .map((m) => m[1].replace(/^the /, "The ")));
@@ -1541,6 +1549,12 @@ export function oneOnTwoNotTripleThreat(body: string, source: string, names: Rec
   return String(body || "").split(/(?=^\*\*)/m).map(sec =>
     bouts.some(b => sec.includes(b.one) && b.rivals.some(r => sec.includes(r)))
       ? sec.replace(/^(\*\*[^*\n]*?)نزال ثلاثي(?=[^*\n]*\*\*)/, "$1نزال غير متكافئ") : sec).join("");
+}
+
+/** «…، مما زاد من حماس الجماهير.» closing a sentence when the source says nothing of the kind (Britt Baker, INCIDENTS #2046): filler. */
+export function dropFanExcitement(body: string, source: string): string {
+  if (/\b(?:excit\w*|hyp(?:e|ed|ing)|buzz\w*|thrill\w*|pump(?:ed)?|fired up|eager\w*|enthusias\w*|anticipat\w*|frenzy|wild|popped|erupted|cheer\w*|electric)\b/i.test(String(source || ""))) return body;
+  return String(body || "").replace(/\s*،\s*(?:مما|ما|وهو ما|الأمر الذي) (?:زاد|رفع|أشعل|أثار)(?: من)? (?:حماس|حماسة) (?:الجماهير|الجمهور|المشجعين|المتابعين|عشاق المصارعة)(?=\s*(?:\.|\n|$))/g, "");
 }
 
 /** «رفض ألديس وضعه في نزال فردي ضد ذا ميز وكيت ويلسون» for "refused to put him in a handicap situation" (SmackDown card, INCIDENTS #2042):

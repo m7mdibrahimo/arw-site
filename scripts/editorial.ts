@@ -63,6 +63,16 @@ export const missingPercentsHint = (body: string, sourceText: string): string =>
   const list = missingPercents(body, sourceText);
   return list.length ? `\nنسب في المصدر مش موجودة في الخبر: ${list.map(n => `${n}%`).join("، ")}. لو الخبر بيقول إن مراجعة أو رد وصل لأرقام تانية من غير ما يقولها، الجملة مبهمة: حط فيها أهم رقمين من المصدر. لو مش مهمة للخبر سيبها.\n` : "";
 };
+/** «لترد بكلمات حاسمة أكدت عدم وجود نية للعودة» while the source gives the four words she wrote (Mercedes Moné, INCIDENTS #2046):
+ *  a reply that is described and never told. */
+export function untoldReplies(body: string): string[] {
+  return (body.match(/[^.\n]*(?<![ء-ي])(?:بكلمات|بكلمة|بعبارة|بجملة|برد|ردا) (?:حاسمة?|قوية?|ساخرة?|قاسية?|مقتضبة?|نارية?|لاذعة?)(?![ء-ي])[^.\n]*/g) || [])
+    .filter(s => !/["«“:]/.test(s)).map(s => s.trim()).slice(0, 3);
+}
+export const untoldRepliesHint = (body: string, sourceText: string): string => {
+  const list = /["“]/.test(sourceText) ? untoldReplies(body) : [];
+  return list.length ? `\nجمل بتوصف الرد من غير ما تقوله: ${list.map(s => `«${s}»`).join("، ")}. لو المصدر ناقل الرد نفسه، الجملة مبهمة: اكتب الرد بمعناه («My least favorite match» = «ردت بأنه أقل نزال تفضله») بدل وصفه.\n` : "";
+};
 
 export function editorialGuideForPrompt(sourceText = ""): string {
   let guide = "";
@@ -160,7 +170,7 @@ export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sour
 
 ${editorialGuideForPrompt(`${sourceTitle}\n${sourceText}`)}
 ${namesHint ? `\n${namesHint}\n` : ""}
-${issueLines ? `\nمشاكل رصدها الفحص الآلي ويجب إصلاحها:\n${issueLines}\n` : ""}${strangeWordsHint(article.title, article.body)}${missingPercentsHint(article.body, sourceText)}
+${issueLines ? `\nمشاكل رصدها الفحص الآلي ويجب إصلاحها:\n${issueLines}\n` : ""}${strangeWordsHint(article.title, article.body)}${missingPercentsHint(article.body, sourceText)}${untoldRepliesHint(article.body, sourceText)}
 === المصدر الإنجليزي ===
 ${sourceTitle}
 ${sourceForReader(sourceText)}
