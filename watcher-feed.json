@@ -1,5 +1,15 @@
 [
   {
+    "id": 346614,
+    "link": "https://www.fightful.com/wrestling/ajpw-new-years-wars-results-1-2-27-ren-ayabe-wins-battle-royal-tag-title-bout-takes-place/",
+    "date": "2027-01-02T01:21:33",
+    "date_gmt": "2027-01-02T06:21:33",
+    "title": {
+      "rendered": "AJPW New Year&#8217;s Wars Results (1/2/27): Ren Ayabe Wins Battle Royal, Tag Title Bout Takes Place"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2020/11/28014847/ajpw_logo_1.jpg"
+  },
+  {
     "id": 346612,
     "link": "https://www.fightful.com/wrestling/wwe-house-show-results-1-1-27-tiffany-stratton-vs-tatum-paxley-for-wwe-womens-title/",
     "date": "2027-01-02T01:07:22",
@@ -288,15 +298,5 @@
       "rendered": "Wrestling Open: The Last Stand Results (12/31)"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01143852/HautcvRXcAA5JCW.jpg.webp"
-  },
-  {
-    "id": 346493,
-    "link": "https://www.fightful.com/wrestling/darby-allin-vs-griff-announced-for-apcs-anniversary-show/",
-    "date": "2027-01-01T14:27:02",
-    "date_gmt": "2027-01-01T19:27:02",
-    "title": {
-      "rendered": "Darby Allin vs. Griff Announced For APC&#8217;s Anniversary Show"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/15080528/Screenshot-2026-08-15-130459.png"
   }
 ]
