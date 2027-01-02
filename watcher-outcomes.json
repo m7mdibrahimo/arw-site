@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/trish-stratus-kicks-off-2027-stunning-first-crush-calendar-photo": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-02T00:17:21.769Z"
+ },
  "https://www.fightful.com/wrestling/mercedes-mone-to-defend-aew-womens-title-against-marina-shafir-in-cage-match-on-1-6-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2356,10 +2361,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-26T11:46:32.769Z"
- },
- "https://www.ringsidenews.com/wwe-nxt-star-dion-lennox-gets-engaged-longtime-girlfriend": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-26T11:39:13.219Z"
  }
 }
