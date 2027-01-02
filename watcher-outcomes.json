@@ -1,4 +1,12 @@
 {
+ "https://www.ringsidenews.com/vince-mcmahons-new-investigation-discovery-docuseries-release-schedule-revealed": {
+  "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
+  "retry": false,
+  "at": "2027-01-02T01:59:02.367Z",
+  "tries": 1,
+  "lastTry": "2027-01-02T01:59:02.367Z",
+  "checks": "08fe464927"
+ },
  "https://www.fightful.com/wrestling/drew-mcintyre-releases-statement-addressing-online-impersonation-scams": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2356,13 +2364,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-26T12:54:29.412Z"
- },
- "https://www.ringsidenews.com/gail-kim-calls-out-deeply-ingrained-misogyny-fan-uses-her-husbands-wealth-justify-low-tna-pay": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-26T12:25:59.189Z",
-  "tries": 2,
-  "lastTry": "2026-12-26T11:57:53.134Z",
-  "checks": "1a2d9bb6e3"
  }
 }

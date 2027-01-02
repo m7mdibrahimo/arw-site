@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/aew-continental-classic-night-seven-recap/": {
-    "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
-    "reason": "الخبر الجديد هو نفس تقرير النتائج لليلة السابعة من بطولة AEW Continental Classic في عرض Dynamite Winter Is Coming المنشور بالفعل تحت الرقم 0، حيث يغطي نفس النزالات والنتائج.",
-    "at": "2026-12-10T09:20:17.016Z"
-  },
   "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-results-12-9-mixed-mayhem-in-mexico-continental-classic/": {
     "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
     "reason": "الخبر الجديد يغطي نفس نتائج عرض AEW Dynamite وتحديداً نتائج بطولة Continental Classic ونزال الفرق في نفس الععرض (9 ديسمبر) والتي تم تغطيتها في الخبر رقم 3.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20270102034932-درو-ماكنتاير-يحذر-من-المحتالين-عبر-الإنترنت-بعد-حادثة-شرطة-طالت-عائلته.md",
     "reason": "الخبر الجديد يعيد نفس تفاصيل بيان درو ماكنتاير للرد على انتحال الشخصية والتهديدات التي طالت عائلته والتي تم تغطيتها بالفعل في الخبر المنشور.",
     "at": "2027-01-02T01:27:46.586Z"
+  },
+  "https://www.ringsidenews.com/miz-kit-wilson-attack-shiloh-hill-wwe-smackdown-debut-match/": {
+    "matchedFile": "20270102044811-شايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown.md",
+    "reason": "الخبر الجديد يغطي نفس الحدث (نزال شايلو هيل ضد كيت ويلسون وهجوم ذا ميز وويلسون عليه) الذي تم تغطيته بالفعل في الخبر المنشور.",
+    "at": "2027-01-02T01:58:44.780Z"
   }
 }
