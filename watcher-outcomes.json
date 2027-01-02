@@ -1,23 +1,28 @@
 {
+ "https://www.fightful.com/wrestling/mjf-the-nwo-really-fucked-my-generations-brains-up-because-they-were-cool": {
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-02T03:43:23.964Z"
+ },
  "https://www.fightful.com/wrestling/drew-mcintyre-releases-statement-addressing-online-impersonation-scams": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T03:39:10.816Z"
+  "at": "2027-01-02T03:43:00.140Z"
  },
  "https://www.fightful.com/wrestling/mercedes-mone-to-defend-aew-womens-title-against-marina-shafir-in-cage-match-on-1-6-aew-dynamite": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T03:39:10.553Z"
+  "at": "2027-01-02T03:42:59.920Z"
  },
  "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T03:39:10.199Z"
+  "at": "2027-01-02T03:42:59.618Z"
  },
  "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T03:39:10.098Z",
+  "at": "2027-01-02T03:42:59.531Z",
   "tries": 2,
   "lastTry": "2027-01-01T21:45:10.088Z",
   "checks": "f4ec3a9f95"
@@ -25,12 +30,12 @@
  "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T03:39:09.949Z"
+  "at": "2027-01-02T03:42:59.405Z"
  },
  "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
-  "at": "2027-01-02T03:39:09.188Z"
+  "at": "2027-01-02T03:42:58.758Z"
  },
  "https://www.fightful.com/wrestling/dragon-bane-alpha-wolf-bid-farewell-to-pro-wrestling-noah": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
@@ -2362,10 +2367,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-26T14:11:53.766Z"
- },
- "https://www.fightful.com/wrestling/the-great-khali-explains-who-suggested-he-use-a-chop-to-the-head-and-the-vice-grip-as-finishers": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-26T14:03:46.873Z"
  }
 }
