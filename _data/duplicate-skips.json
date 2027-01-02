@@ -1,9 +1,4 @@
 {
-  "https://www.wrestlinginc.com/2338949/aew-dynamite-winter-is-coming-december-9-2026-results/": {
-    "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
-    "reason": "الخبر الجديد يغطي نفس نتائج نزالات بطولة Continental Classic وعرض AEW Dynamite (9 ديسمبر 2026) التي تم نشرها بالفعل في الخبر رقم 1.",
-    "at": "2026-12-10T08:28:34.235Z"
-  },
   "https://www.ringsidenews.com/aew-dynamite-winter-coming-results-highlights-key-moments-december-9-2026/": {
     "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
     "reason": "الخبر الجديد يغطي نتائج عرض AEW Dynamite (تحديداً نزال الفرق المختلط وبطولة Continental Classic) الذي أقيم في 9/10 ديسمبر 2026، وهو نفس الحدث والنتائج المغطاة بالفعل في الخبر رقم 0.",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20270101233928-نتائج-عرض-aew-dynamite-1-يناير-2027-مواجهة-ام-جيه-اف-وكونوسوكي-تاكيشيتا-على-بطولة-aew-العالمية.md",
     "reason": "الخبر الجديد يغطي تفاصيل نزال احتفاظ ام جيه اف ببطولة AEW العالمية ضد كونوسوكي تاكيشيتا في عرض New Year's Smash 2027، وهو نفس الحدث والنزال الرئيسي الذي تم تغطيته بالفعل في تقرير نتائج العرض المنشور برقم 0.",
     "at": "2027-01-02T00:04:33.760Z"
+  },
+  "https://www.ringsidenews.com/mjf-sends-death-threat-andrade-el-idolo-he-kisses-his-sisters-hand-aew-dynamite/": {
+    "matchedFile": "20270102024432-أندرادي-إل-إيدولو-يوقع-عقد-aew-dynasty-ويثير-شجارا-مع-ام-جيه-اف-بعد-تقبيل-يد-شقيقته-في-عرض-aew-dynamite.md",
+    "reason": "الخبر الجديد يغطي نفس واقعة تقبيل يد شقيقة ام جيه اف والشجار الذي تلاها في عرض AEW Dynamite، والتي تم نشرها بالفعل في الخبر رقم 0.",
+    "at": "2027-01-02T00:10:42.122Z"
   }
 }
