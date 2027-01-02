@@ -1,5 +1,15 @@
 [
   {
+    "id": 802290310,
+    "link": "https://www.ringsidenews.com/two-championship-matches-announced-january-8-wwe-smackdown/",
+    "date": "Sat, 02 Jan 2027 03:32:06 +0000",
+    "date_gmt": "2027-01-02T03:32:06.000Z",
+    "title": {
+      "rendered": "Two Championship Matches Announced for January 8 WWE SmackDown"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2026/06/title-match-revealed-for-june-26-wwe-smackdown-in-london-23.jpg?x90124"
+  },
+  {
     "id": 802290305,
     "link": "https://www.ringsidenews.com/triple-h-reacts-charlotte-flairs-wwe-womens-united-states-championship-victory/",
     "date": "Sat, 02 Jan 2027 03:16:47 +0000",
@@ -138,15 +148,5 @@
       "rendered": "Chris Jericho Returns to AEW Dynamite and Receives Offer to Join Shane Taylor Promotions"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/chris-jericho-returns-to-aew-dynamite-and-receives-offer-to-join-shane-taylor-promotions-27.jpg?x90124"
-  },
-  {
-    "id": 802290083,
-    "link": "https://www.ringsidenews.com/mercedes-mone-announces-new-multi-year-aew-contract-claims-its-biggest-womens-wrestling-history/",
-    "date": "Fri, 01 Jan 2027 22:22:58 +0000",
-    "date_gmt": "2027-01-01T22:22:58.000Z",
-    "title": {
-      "rendered": "Mercedes Moné Announces New Multi-Year AEW Contract and Claims It’s the Biggest in Women’s Wrestling History"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/mercedes-mone-announces-new-multi-year-aew-contract-and-claims-its-the-biggest-in-womens-wrestling-history-47.jpg?x90124"
   }
 ]
