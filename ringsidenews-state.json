@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802281013,
     802281001,
     802281018,
     802281033,
@@ -999,9 +998,21 @@
     802290320,
     802290331,
     802290346,
-    802290342
+    802290342,
+    802290359
   ],
-  "lastChecked": "2027-01-02T12:54:02.443Z",
+  "lastChecked": "2027-01-02T13:10:18.117Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "AAA Lucha Libre on FOX Preview for January 2, 2027: Confirmed Matches, Start Time and How to Watch",
+      "link": "https://www.ringsidenews.com/aaa-lucha-libre-fox-preview-january-2-2027-confirmed-matches-start-time-how-watch/",
+      "guid": "https://www.ringsidenews.com/?p=2290364",
+      "pubDate": "Sat, 02 Jan 2027 13:04:19 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2027/01/aaa-lucha-libre-on-fox-preview-for-january-2-2027-confirmed-matches-start-time-and-how-to-watch-48.jpg?x90124",
+      "categories": [
+        "AAA News"
+      ]
+    }
+  ]
 }
