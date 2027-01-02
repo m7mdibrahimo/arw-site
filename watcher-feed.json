@@ -1,5 +1,15 @@
 [
   {
+    "id": 346562,
+    "link": "https://www.fightful.com/wrestling/shiloh-hill-defeats-kit-wilson-in-his-wwe-smackdown-in-ring-debut/",
+    "date": "2027-01-01T20:48:11",
+    "date_gmt": "2027-01-02T01:48:11",
+    "title": {
+      "rendered": "Shiloh Hill Defeats Kit Wilson In His WWE SmackDown In-Ring Debut"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01204734/Ha_hyXTbIAAbHzi.jpg"
+  },
+  {
     "id": 346558,
     "link": "https://www.fightful.com/wrestling/drew-mcintyre-releases-statement-addressing-online-impersonation-scams/",
     "date": "2027-01-01T20:23:54",
@@ -288,15 +298,5 @@
       "rendered": "Allie Katch Talks Returning To Promoting With Marry The Afternoon Show, Says She Put Together The Card In A Month"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01113759/maxresdefault.jpg"
-  },
-  {
-    "id": 346435,
-    "link": "https://www.fightful.com/wrestling/gcw-network-teased-as-coming-soon/",
-    "date": "2027-01-01T11:11:58",
-    "date_gmt": "2027-01-01T16:11:58",
-    "title": {
-      "rendered": "GCW Network Teased As &#8216;Coming Soon&#8217;"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01111129/Screenshot-2027-01-01-at-11.10.50-AM.png"
   }
 ]
