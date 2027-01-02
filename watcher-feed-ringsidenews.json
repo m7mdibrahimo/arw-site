@@ -1,5 +1,15 @@
 [
   {
+    "id": 802290295,
+    "link": "https://www.ringsidenews.com/charlotte-flair-captures-wwe-womens-united-states-championship-smackdown/",
+    "date": "Sat, 02 Jan 2027 02:33:39 +0000",
+    "date_gmt": "2027-01-02T02:33:39.000Z",
+    "title": {
+      "rendered": "Charlotte Flair Captures WWE Women’s United States Championship on SmackDown"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/charlotte-flair-captures-wwe-womens-united-states-championship-on-smackdown-48.jpg?x90124"
+  },
+  {
     "id": 802290291,
     "link": "https://www.ringsidenews.com/michael-coles-ric-flair-mention-wwe-smackdown-blows-backstage-narrative/",
     "date": "Sat, 02 Jan 2027 02:21:44 +0000",
@@ -138,15 +148,5 @@
       "rendered": "MJF Says Seth Rollins Is WWE’s Gatekeeper and Wants a Match With Him"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/mjf-says-seth-rollins-is-wwes-gatekeeper-and-wants-a-match-with-him-42.jpg?x90124"
-  },
-  {
-    "id": 802289988,
-    "link": "https://www.ringsidenews.com/mjf-claims-antisemitic-man-threatened-him-knife-wrestling-show/",
-    "date": "Fri, 01 Jan 2027 21:45:05 +0000",
-    "date_gmt": "2027-01-01T21:45:05.000Z",
-    "title": {
-      "rendered": "MJF Claims Antisemitic Man Threatened Him With a Knife After Wrestling Show"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/mjf-claims-antisemitic-man-threatened-him-with-a-knife-after-wrestling-show-01.jpg?x90124"
   }
 ]
