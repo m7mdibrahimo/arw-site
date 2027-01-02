@@ -1,5 +1,15 @@
 [
   {
+    "id": 346612,
+    "link": "https://www.fightful.com/wrestling/wwe-house-show-results-1-1-27-tiffany-stratton-vs-tatum-paxley-for-wwe-womens-title/",
+    "date": "2027-01-02T01:07:22",
+    "date_gmt": "2027-01-02T06:07:22",
+    "title": {
+      "rendered": "WWE House Show Results (1/1/27): Tiffany Stratton vs. Tatum Paxley For WWE Women&#8217;s Title"
+    },
+    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2025/06/25190119/wwe_110.png?v=20270102060722"
+  },
+  {
     "id": 346609,
     "link": "https://www.fightful.com/wrestling/wwe-smackdown-results-1-1-2027-jacy-jayne-vs-charlotte-flair-cody-rhodes-shiloh-hill-more/",
     "date": "2027-01-01T23:25:00",
@@ -288,15 +298,5 @@
       "rendered": "Darby Allin vs. Griff Announced For APC&#8217;s Anniversary Show"
     },
     "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2026/08/15080528/Screenshot-2026-08-15-130459.png"
-  },
-  {
-    "id": 346490,
-    "link": "https://www.fightful.com/wrestling/satnam-singh-to-be-in-action-at-produces-february-25th-show/",
-    "date": "2027-01-01T14:13:01",
-    "date_gmt": "2027-01-01T19:13:01",
-    "title": {
-      "rendered": "Satnam Singh To Be In Action At PRODUCE&#8217;s February 25th Show"
-    },
-    "featured_image": "https://d1fcaprh3kb5t7.cloudfront.net/wp-content/uploads/2027/01/01140354/Satnam-Singh-e1798830247887.jpg"
   }
 ]
