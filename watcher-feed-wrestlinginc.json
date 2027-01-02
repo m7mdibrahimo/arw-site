@@ -1,5 +1,15 @@
 [
   {
+    "id": 1178021400,
+    "link": "https://www.wrestlinginc.com/2361829/street-profits-earn-wwe-tag-team-title-shot/",
+    "date": "Sat, 02 Jan 2027 03:31:06 +0000",
+    "date_gmt": "2027-01-02T03:31:06.000Z",
+    "title": {
+      "rendered": "Street Profits Earn WWE Tag Team Title Shot"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/street-profits-earn-wwe-tag-team-title-shot/l-intro-1798860436.jpg"
+  },
+  {
     "id": 4295893831,
     "link": "https://www.wrestlinginc.com/2361822/charlotte-flair-dethrones-jacy-jayne-new-years-day-wwe-smackdown/",
     "date": "Sat, 02 Jan 2027 02:46:06 +0000",
@@ -188,15 +198,5 @@
       "rendered": "WWE Reportedly Considering Former Stars For Rey Mysterio Retirement Tour"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwe-reportedly-considering-former-stars-for-rey-mysterio-retirement-tour/l-intro-1798763260.jpg"
-  },
-  {
-    "id": 4219066605,
-    "link": "https://www.wrestlinginc.com/2361463/aew-revolution-2027-kenny-omega-bryan-danielson-talks-possibility-wrestling/",
-    "date": "Thu, 31 Dec 2026 23:15:12 +0000",
-    "date_gmt": "2026-12-31T23:15:12.000Z",
-    "title": {
-      "rendered": "Kenny Omega Talks Possibility Of Wrestling Bryan Danielson At AEW Revolution 2027"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/kenny-omega-talks-possibility-of-wrestling-bryan-danielson-at-aew-revolution-2027/l-intro-1798758829.jpg"
   }
 ]
