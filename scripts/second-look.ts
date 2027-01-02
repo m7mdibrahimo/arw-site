@@ -11,7 +11,7 @@
 import fs from "fs";
 import path from "path";
 import { parse, render, deterministic } from "./fix-articles";
-import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWords, strangeWordsHint, missingPercentsHint, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
+import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWords, strangeWordsHint, missingPercentsHint, editorialGuideForPrompt, sourceForReader, wordingIsClean, type ProofEdit } from "./editorial";
 import { checkArticle, halfArabicEnglishName, somewhatReluctant } from "./news-qa";
 import { learnCorrections } from "./learn-corrections";
 
@@ -72,7 +72,7 @@ ${editorialGuideForPrompt(`${src.title}\n${src.text}`)}
 ${names}${missingPercentsHint(body, `${src.title}\n${src.text}`)}${strangeWordsHint(title, body)}${strangeWords(title, body).length ? `لازم ترد على كل كلمة في القايمة دي لوحدها في "words"، واحدة واحدة، حتى لو الخبر كله سليم: "ok" = "yes" لو الكلمة مكتوبة صح، أو "no" ومعاها "right" = الكلمة نفسها بعد تصليح حروفها («كنت أتناه» ← «أتمناه»، «بما يفعلوه» ← «يفعلونه»، «نزال إحسائي» ← «إقصائي»). أسماء الأشخاص "yes".\n` : ""}
 === المصدر الإنجليزي ===
 ${src.title}
-${src.text.slice(0, 9000)}
+${sourceForReader(src.text)}
 
 === الخبر المنشور ===
 العنوان: ${title}
@@ -110,7 +110,7 @@ export function judgePrompt(edits: Finding[], src: { title: string; text: string
 
 === المصدر ===
 ${src.title}
-${src.text.slice(0, 9000)}
+${sourceForReader(src.text)}
 
 === التعديلات ===
 ${edits.map((e, i) => `[${i}] القديم: ${e.find}\n    الجديد: ${e.replace.trim() || "(تتحذف الجملة كلها: yes بس لو مفيش أي جزء منها في المصدر)"}${e.en ? `\n    الجملة في المصدر: ${e.en}` : ""}`).join("\n")}

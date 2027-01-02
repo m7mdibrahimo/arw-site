@@ -114,6 +114,11 @@ export function strangeWordsHint(title: string, body: string): string {
   return list.length ? `\nكلمات في الخبر لم تظهر في أي خبر آخر على الموقع. اقرأ كل واحدة وحدها في جملتها: لو ناقصها حرف أو فيها حرف زائد أو ليست كلمة عربية فصحّحها («الإهاز على خصمه» ← «الإجهاز على خصمه»)، ولو سليمة اتركها كما هي:\n${list.join("، ")}\n` : "";
 }
 
+/** What the proofreader, the second look and its judge read of the source: never less than the writer was given. They had 7,000 and
+ *  9,000 letters of a 17,000-letter column, so an invented reason in its second half passed them both (INCIDENTS #2045). */
+export const SOURCE_LETTERS = 24_000;
+export const sourceForReader = (text: string): string => text.slice(0, SOURCE_LETTERS);
+
 export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sourceText: string, namesHint: string, issues: QaIssue[]): string {
   const issueLines = issues.map(i => `- [${i.field}] ${i.message}: «${i.excerpt}»`).join("\n");
   return `أنت المدقق اللغوي ورئيس التحرير النهائي لموقع "عرب راسلنج". أمامك خبر مكتوب بالعربية مأخوذ عن مصدر إنجليزي. مهمتك إيجاد كل خطأ فيه وإصلاحه بأقل تعديل ممكن قبل النشر.
@@ -158,7 +163,7 @@ ${namesHint ? `\n${namesHint}\n` : ""}
 ${issueLines ? `\nمشاكل رصدها الفحص الآلي ويجب إصلاحها:\n${issueLines}\n` : ""}${strangeWordsHint(article.title, article.body)}${missingPercentsHint(article.body, sourceText)}
 === المصدر الإنجليزي ===
 ${sourceTitle}
-${sourceText.slice(0, 7000)}
+${sourceForReader(sourceText)}
 
 === الخبر العربي المطلوب مراجعته ===
 العنوان: ${article.title}

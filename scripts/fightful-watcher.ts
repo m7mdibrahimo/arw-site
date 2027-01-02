@@ -13,6 +13,7 @@ import {
   editorialGuideForPrompt, proofreadPrompt, parseProofEdits, applyProofEdits, repairWording, findDuplicateCandidates,
   duplicatePrompt, parseDuplicateAnswer, newSubject, newMedicalOutcome, sameDeathStory, isKnownDuplicate, recordDuplicate, logProofEdits,
   type ArticleDraft, type ProofEdit,
+  SOURCE_LETTERS,
 } from "./editorial";
 
 // Load environment variables if .env exists
@@ -3958,7 +3959,7 @@ export function isListOrReviewArticle(title: string): boolean {
 
 /** The part of the source Gemini is given to write from. A check that asks for something «missing» must look here too: a 28,000-letter feature was refused 12 times in a day for four names that only came after it (INCIDENTS #1971). */
 export function sourceForWriter(title: string, plainText: string): string {
-  return plainText.slice(0, isListOrReviewArticle(title) ? 16000 : 8000);
+  return plainText.slice(0, isListOrReviewArticle(title) ? SOURCE_LETTERS : 8000);
 }
 
 // «3 Things We Hated & 3 Things We Loved» puts «Hated: …» / «Loved: …» over every item. The John Cena Classic review
