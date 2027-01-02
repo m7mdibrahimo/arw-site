@@ -47,17 +47,35 @@ export function lessonsForSource(sourceText: string, max = 25): string {
   return hits.length ? `\n## جمل في المصدر ده اتترجمت غلط قبل كده (لا تكرر الغلط)\n${hits.map(l => `- "${l.en}" ← ✅ ${l.right} (❌ ${l.wrong})`).join("\n")}\n` : "";
 }
 
+/** «Instead of giving the usual PSA to stop listening to scammers, I'm asking…» was told as if he had asked for exactly that
+ *  (INCIDENTS #2040): what the source says was NOT done is put before the writer and every reader of the story. */
+export function notDoneInSource(sourceText: string, max = 5): string[] {
+  const text = sourceText.replace(/[‘’ʼ]/g, "'").replace(/\s+/g, " ");
+  return [...new Set((text.match(/\b(?:instead of|rather than) [a-z]+ing\b[^.,;!?"“”]{3,140}/gi) || []).map(m => m.trim()))].slice(0, max);
+}
+/** Percentages of the source a story about figures leaves out: «the review found flaws» without the review's own numbers (INCIDENTS #2040). */
+export function missingPercents(body: string, sourceText: string): string[] {
+  const of = (t: string) => [...new Set([...t.matchAll(/(?<![\d.])(\d+(?:\.\d+)?) ?(?:%|percent\b|per cent\b|بالمئة|بالمائة|في المئة|في المائة)/g)].map(m => m[1]))];
+  const told = of(body);
+  return told.length < 2 ? [] : of(sourceText).filter(n => !told.includes(n)).slice(0, 8);
+}
+export const missingPercentsHint = (body: string, sourceText: string): string => {
+  const list = missingPercents(body, sourceText);
+  return list.length ? `\nنسب في المصدر مش موجودة في الخبر: ${list.map(n => `${n}%`).join("، ")}. لو الخبر بيقول إن مراجعة أو رد وصل لأرقام تانية من غير ما يقولها، الجملة مبهمة: حط فيها أهم رقمين من المصدر. لو مش مهمة للخبر سيبها.\n` : "";
+};
+
 export function editorialGuideForPrompt(sourceText = ""): string {
   let guide = "";
   try {
     guide = fs.readFileSync(path.join(EDITORIAL_DIR, "style-guide.md"), "utf-8");
   } catch {}
+  const notDone = notDoneInSource(sourceText);
   const corrections = loadCorrections();
   const never = corrections.filter(c => !c.regex).map(c => `- ❌ ${c.wrong} ← ✅ ${c.right}`);
   // Pattern rules (mostly show/federation names) are applied automatically after
   // writing, but Gemini should also learn the approved form itself.
   const approved = [...new Set(corrections.filter(c => c.regex && c.right && (/[A-Za-z]/.test(c.right) || c.right.includes(" "))).map(c => c.right))];
-  return `${guide}\n\n## صيغ ممنوعة وتصحيحها (أخطاء وصلت للموقع من قبل — لا تكررها أبداً)\n${never.join("\n")}\n\n## أسماء تُكتب دائماً بهذه الصيغة بالضبط (لا تعرّبها ولا تغيّرها)\n${approved.join("، ")}\n${lessonsForSource(sourceText)}`;
+  return `${guide}\n\n## صيغ ممنوعة وتصحيحها (أخطاء وصلت للموقع من قبل — لا تكررها أبداً)\n${never.join("\n")}\n\n## أسماء تُكتب دائماً بهذه الصيغة بالضبط (لا تعرّبها ولا تغيّرها)\n${approved.join("، ")}\n${lessonsForSource(sourceText)}${notDone.length ? `\n## حاجات المصدر بيقول إنها ماحصلتش (ممنوع تتكتب كأنها حصلت؛ اكتبها «بدلا من…» أو سيبها)\n${notDone.map(x => `- "${x}"`).join("\n")}\n` : ""}`;
 }
 
 export interface ArticleDraft { title: string; body: string; tags: string[] }
@@ -122,6 +140,7 @@ export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sour
 19. النفي المزدوج بيقلب المعنى: «لا تمنع تجنب المساءلة» معناها عكس المقصود (الصح «لا تعفيه من المساءلة»)، و«لا يعفيه من قبول احتكاك» معناها إنه لازم يقبله (الصح «لا يعني أن عليه قبول احتكاك»). اقرأ كل جملة فيها «لا» مع «يمنع/يعفي/تجنب» وتأكد إن معناها هو معنى المصدر.
 20. حرف الجر قبل اسم المصارع مايتحذفش: «لم يتفق مسبقا مع ذا أندرتيكر»، «نصيحة تلقاها من أندرتيكر» — راجع أي فعل (اتفق، تلقى، اتحد، تعاون) جنبه اسم «ذا …» مباشرة. والفعل مايبقاش فيه ضمير زيادة: «آخر من أنفذ عليه الحركة» مش «أنفذها عليه حركة» (INCIDENTS #1400).
 21. صاحب السؤال بعد «prompting»: «Taylor explained that…, prompting Jericho to question whether…» = تايلور أوضح، وجيريكو هو اللي تساءل («ليتساءل جيريكو عما إذا»). ممنوع «أوضح تايلور…، متسائلا» لأنها بتنسب السؤال لتايلور (INCIDENTS #2038).
+22. أي جملة تضيفها أو تصلحها لازم تقول معلومة من المصدر: ممنوع جملة حشو زي «وتوبعت البيانات لحساب النسب بدقة أكبر»؛ اكتب الأرقام نفسها (INCIDENTS #2040).
 
 قواعد التعديل:
 - لا تعيد كتابة الخبر؛ أصلح الخطأ فقط، واستبدل الكلمة الثقيلة أو الجملة غير الواضحة بأبسط صياغة لنفس المعنى.
@@ -133,7 +152,7 @@ export function proofreadPrompt(article: ArticleDraft, sourceTitle: string, sour
 
 ${editorialGuideForPrompt(`${sourceTitle}\n${sourceText}`)}
 ${namesHint ? `\n${namesHint}\n` : ""}
-${issueLines ? `\nمشاكل رصدها الفحص الآلي ويجب إصلاحها:\n${issueLines}\n` : ""}${strangeWordsHint(article.title, article.body)}
+${issueLines ? `\nمشاكل رصدها الفحص الآلي ويجب إصلاحها:\n${issueLines}\n` : ""}${strangeWordsHint(article.title, article.body)}${missingPercentsHint(article.body, sourceText)}
 === المصدر الإنجليزي ===
 ${sourceTitle}
 ${sourceText.slice(0, 7000)}

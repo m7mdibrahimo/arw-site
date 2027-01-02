@@ -11,7 +11,7 @@
 import fs from "fs";
 import path from "path";
 import { parse, render, deterministic } from "./fix-articles";
-import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWords, strangeWordsHint, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
+import { applyProofEdits, editDeniesADeath, editRepeatsWords, parseProofEdits, logProofEdits, saveLessons, strangeWords, strangeWordsHint, missingPercentsHint, editorialGuideForPrompt, wordingIsClean, type ProofEdit } from "./editorial";
 import { checkArticle, halfArabicEnglishName, somewhatReluctant } from "./news-qa";
 import { learnCorrections } from "./learn-corrections";
 
@@ -53,7 +53,7 @@ export function reviewPrompt(title: string, body: string, src: { title: string; 
 3. number: رقم أو تاريخ أو مدة مخالفة للمصدر.
 4. spelling: كلمة فيها غلطة إملائية أو حرف ناقص أو زايد.
 5. grammar: تذكير وتأنيث (كلام عن مصارعات بس بضمير مذكر: «شعورهم بأنهم» ← «شعورهن بأنهن»، والعكس غلط: «دافع الثنائي مايكا وهاناكو عن لقبهن» صحيحة لأنهن مصارعات)، أو ضمير ناس لشركات أو حاجات («حذاءه وكرسي تركهن» ← «تركها»)، أو جملة ناقصة، أو فعل من غير ما حد يعرف مين صاحبه («خلال ظهور في برنامج كذا، كشف عن…» ← اسم المتكلم من المصدر)، أو جملة مش مفهومة.
-   اقرأ كل جملة عربي لوحدها كأنك زائر مش شايف المصدر: لو مش مفهوم مين عمل إيه («اقتربت الحلقة الأخيرة من العرض»، «توجه المشجع للتركيز على كيز»، «الحب هو القوة المستوحاة من عبارة فلان»، «قمنا بتنظيف هؤلاء الأشخاص»، «فالعن نفسك واخرج»، «ويمكن للمتابعة مشاهدته» والمقصود «للمتابعين»، «بدأ المصارعون مسيرتهم المشتركة» والمقصود غيبل وأوتيس بس: اكتب الاسمين) فهي غلطة، حتى لو كلماتها قريبة من المصدر.
+   اقرأ كل جملة عربي لوحدها كأنك زائر مش شايف المصدر: لو مش مفهوم مين عمل إيه («اقتربت الحلقة الأخيرة من العرض»، «توجه المشجع للتركيز على كيز»، «الحب هو القوة المستوحاة من عبارة فلان»، «قمنا بتنظيف هؤلاء الأشخاص»، «فالعن نفسك واخرج»، «وتوبعت البيانات لحساب النسب بدقة أكبر»، «ويمكن للمتابعة مشاهدته» والمقصود «للمتابعين»، «بدأ المصارعون مسيرتهم المشتركة» والمقصود غيبل وأوتيس بس: اكتب الاسمين) فهي غلطة، حتى لو كلماتها قريبة من المصدر.
 6. headline: العنوان مبهم أو مخبي الخبر نفسه («تفاصيل عدم رغبة…» والسبب نفسه في المصدر، «انضمام مصارع جديد» والاسم معروف في المصدر) أو بيقول حاجة النص مابيقولهاش.
 
 القواعد:
@@ -66,7 +66,7 @@ export function reviewPrompt(title: string, body: string, src: { title: string; 
 - لأخطاء meaning بس: "en" = الجملة أو التعبير الإنجليزي من المصدر بالحرف (من كلمتين لـ8 كلمات، من غير أسماء أشخاص)، و"wrong" = ترجمته الغلط في الخبر، و"right" = ترجمته الصح. لو الغلطة مالهاش تعبير إنجليزي محدد سيب التلاتة فاضيين.
 
 ${editorialGuideForPrompt(`${src.title}\n${src.text}`)}
-${names}${strangeWordsHint(title, body)}${strangeWords(title, body).length ? `لازم ترد على كل كلمة في القايمة دي لوحدها في "words"، واحدة واحدة، حتى لو الخبر كله سليم: "ok" = "yes" لو الكلمة مكتوبة صح، أو "no" ومعاها "right" = الكلمة نفسها بعد تصليح حروفها («كنت أتناه» ← «أتمناه»، «بما يفعلوه» ← «يفعلونه»، «نزال إحسائي» ← «إقصائي»). أسماء الأشخاص "yes".\n` : ""}
+${names}${missingPercentsHint(body, `${src.title}\n${src.text}`)}${strangeWordsHint(title, body)}${strangeWords(title, body).length ? `لازم ترد على كل كلمة في القايمة دي لوحدها في "words"، واحدة واحدة، حتى لو الخبر كله سليم: "ok" = "yes" لو الكلمة مكتوبة صح، أو "no" ومعاها "right" = الكلمة نفسها بعد تصليح حروفها («كنت أتناه» ← «أتمناه»، «بما يفعلوه» ← «يفعلونه»، «نزال إحسائي» ← «إقصائي»). أسماء الأشخاص "yes".\n` : ""}
 === المصدر الإنجليزي ===
 ${src.title}
 ${src.text.slice(0, 9000)}
