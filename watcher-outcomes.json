@@ -33,9 +33,9 @@
   "at": "2027-01-02T13:26:45.960Z"
  },
  "https://www.ringsidenews.com/aaa-lucha-libre-fox-preview-january-2-2027-confirmed-matches-start-time-how-watch": {
-  "reason": "المراجعة رفضته: المصدر بيقول إن اللقب اتنقل (recaptured / captured / new champions) والخبر كتبه «يدافع ري فينيكس عن بطولة AAA العالمية للكروزرويت أمام جاك كارتويل، الذي تأهل بعد فوزه بنزال خماسي حاسم في عرض Gue» كأن الأبطال احتفظوا بيه — اكتب مين انتزع اللقب من مين",
-  "retry": true,
-  "at": "2027-01-02T13:10:18.114Z",
+  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
+  "retry": false,
+  "at": "2027-01-02T13:25:38.066Z",
   "tries": 1,
   "lastTry": "2027-01-02T13:10:18.114Z",
   "checks": "a797fb7efa"
