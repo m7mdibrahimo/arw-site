@@ -1,9 +1,4 @@
 {
-  "https://www.fightful.com/wrestling/aew-dynamite-winter-is-coming-results-12-9-mixed-mayhem-in-mexico-continental-classic/": {
-    "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
-    "reason": "الخبر الجديد يغطي نفس نتائج عرض AEW Dynamite وتحديداً نتائج بطولة Continental Classic ونزال الفرق في نفس الععرض (9 ديسمبر) والتي تم تغطيتها في الخبر رقم 3.",
-    "at": "2026-12-10T09:51:27.017Z"
-  },
   "https://www.fightful.com/wrestling/aew-continental-classic-2026-standings-and-results-archive/": {
     "matchedFile": "20261210065631-تحديثات-بطولة-continental-classic-لعام-2026-الليلة-السابعة.md",
     "reason": "الخبر الجديد يعيد تغطية نتائج وتحديثات بطولة Continental Classic لعام 2026 وترتيب المجموعات بعد عرض 9 ديسمبر، وهو نفس الحدث والمحتوى المغطى في الخبر المنشور رقم [0].",
@@ -2498,5 +2493,10 @@
     "matchedFile": "20270102044811-شايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown.md",
     "reason": "الخبر الجديد يغطي نفس الحدث (نزال شايلو هيل ضد كيت ويلسون وهجوم ذا ميز وويلسون عليه) الذي تم تغطيته بالفعل في الخبر المنشور.",
     "at": "2027-01-02T01:58:44.780Z"
+  },
+  "https://www.wrestlinginc.com/2357149/wwe-aew-mvp-impact-vince-mcmahon-return/": {
+    "matchedFile": "20261223164346-ام-في-بي-يعتقد-أن-بعض-الأشخاص-في-wwe-يرحبون-بعودة-فينس-مكمان.md",
+    "reason": "الخبر الجديد يعتمد بالكامل على نفس المقابلة في بودكاست Marking Out التي استند إليها الخبر رقم 2، ويناقش نفس النقاط (تأثير TKO، قضية جانيل غرانت، ورأي ام في بي في عودة مكمان).",
+    "at": "2027-01-02T02:05:36.885Z"
   }
 }

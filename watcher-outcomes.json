@@ -1,4 +1,9 @@
 {
+ "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
+  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
+  "retry": true,
+  "at": "2027-01-02T02:05:20.936Z"
+ },
  "https://www.fightful.com/wrestling/raider-defeats-pendulo-for-his-mask-at-1-1-cmll-show": {
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
@@ -47,11 +52,6 @@
   "tries": 1,
   "lastTry": "2027-01-02T01:59:02.367Z",
   "checks": "08fe464927"
- },
- "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
-  "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
-  "retry": true,
-  "at": "2027-01-02T01:50:05.026Z"
  },
  "https://www.ringsidenews.com/wwe-officially-confirms-smackdowns-return-three-hour-format": {
   "reason": "المراجعة رفضته: نفس العبارة (٣ كلمات) مكررة في نفس الجملة — اكتبها مرة واحدة، اسم مثنى (نزالين//مواجهتين/لقبين…) ممنوع — قول «نزالات» أو «نزال فرق ونزال سيدات» أو العدد (2)",

@@ -1,5 +1,15 @@
 [
   {
+    "id": 4188195790,
+    "link": "https://www.wrestlinginc.com/2357149/wwe-aew-mvp-impact-vince-mcmahon-return/",
+    "date": "Sat, 02 Jan 2027 02:00:00 +0000",
+    "date_gmt": "2027-01-02T02:00:00.000Z",
+    "title": {
+      "rendered": "AEW's MVP Assesses Potential Impact If Vince McMahon Returned To WWE"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/aews-mvp-assesses-potential-impact-if-vince-mcmahon-returned-to-wwe/l-intro-1798448258.jpg"
+  },
+  {
     "id": 1009421521,
     "link": "https://www.wrestlinginc.com/2361819/damian-priest-retains-wwe-us-title-new-years-day-defense/",
     "date": "Sat, 02 Jan 2027 01:36:25 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Backstage Update On Kazuchika Okada's AEW Status"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-kazuchika-okadas-aew-status/l-intro-1798754659.jpg"
-  },
-  {
-    "id": 4110904013,
-    "link": "https://www.wrestlinginc.com/2361384/wwe-bayley-expected-make-best-effort-re-sign/",
-    "date": "Thu, 31 Dec 2026 21:04:56 +0000",
-    "date_gmt": "2026-12-31T21:04:56.000Z",
-    "title": {
-      "rendered": "Report: WWE Expected To Make 'Best Effort' To Re-Sign Bayley"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/report-wwe-expected-to-make-best-effort-to-re-sign-bayley/l-intro-1798750942.jpg"
   }
 ]
