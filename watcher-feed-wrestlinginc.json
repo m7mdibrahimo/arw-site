@@ -1,5 +1,15 @@
 [
   {
+    "id": 5132476631,
+    "link": "https://www.wrestlinginc.com/2361804/mjf-retains-aew-world-championship-close-new-years-smash-2027/",
+    "date": "Fri, 01 Jan 2027 23:53:23 +0000",
+    "date_gmt": "2027-01-01T23:53:23.000Z",
+    "title": {
+      "rendered": "MJF Retains AEW World Championship To Close New Year's Smash"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/mjf-retains-aew-world-championship-to-close-new-years-smash/l-intro-1798847483.jpg"
+  },
+  {
     "id": 2913626721,
     "link": "https://www.wrestlinginc.com/2361799/queen-aminata-dethroned-megan-bayne-aew-new-years-smash-2027/",
     "date": "Fri, 01 Jan 2027 23:15:50 +0000",
@@ -17,7 +27,7 @@
     "title": {
       "rendered": "Marina Shafir Challenges AEW Women's World Champion To Steel Cage Rematch"
     },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/marina-shafir-challenges-aew-womens-world-champion-to-steel-cage-rematch/l-intro-1798844586.jpg"
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/marina-shafir-challenges-aew-womens-world-champion-to-steel-cage-rematch/l-intro-1798846960.jpg"
   },
   {
     "id": 4144606849,
@@ -188,15 +198,5 @@
       "rendered": "WWE's Titus O'Neil Says Vince McMahon Is Not Racist, But Is 'F***ing Crazy'"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/wwes-titus-oneil-says-vince-mcmahon-is-not-racist-but-is-fing-crazy/l-intro-1798742616.jpg"
-  },
-  {
-    "id": 3744751676,
-    "link": "https://www.wrestlinginc.com/2361188/tna-wwe-id-avery-styles-confirms-deal-working/",
-    "date": "Thu, 31 Dec 2026 17:53:52 +0000",
-    "date_gmt": "2026-12-31T17:53:52.000Z",
-    "title": {
-      "rendered": "Avery Styles Confirms He Has WWE ID Deal While Working With TNA"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/avery-styles-confirms-he-has-wwe-id-deal-while-working-with-tna/l-intro-1798739530.jpg"
   }
 ]
