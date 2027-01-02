@@ -1,4 +1,37 @@
 {
+ "https://www.fightful.com/wrestling/drew-mcintyre-releases-statement-addressing-online-impersonation-scams": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-02T02:07:53.390Z"
+ },
+ "https://www.fightful.com/wrestling/mercedes-mone-to-defend-aew-womens-title-against-marina-shafir-in-cage-match-on-1-6-aew-dynamite": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-02T02:07:53.211Z"
+ },
+ "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-02T02:07:52.967Z"
+ },
+ "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-02T02:07:52.896Z",
+  "tries": 2,
+  "lastTry": "2027-01-01T21:45:10.088Z",
+  "checks": "f4ec3a9f95"
+ },
+ "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-02T02:07:52.792Z"
+ },
+ "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
+  "reason": "مكرر مع خبر نزل قبل كده",
+  "retry": false,
+  "at": "2027-01-02T02:07:52.248Z"
+ },
  "https://www.wrestlinginc.com/2361772/wwe-smackdown-january-1-2027-liveblog": {
   "reason": "تقرير النتائج لسه متنزلش كامل في المصدر، هيتحاول تاني",
   "retry": true,
@@ -11,39 +44,6 @@
   "tries": 1,
   "lastTry": "2027-01-02T02:00:18.232Z",
   "checks": "08fe464927"
- },
- "https://www.fightful.com/wrestling/drew-mcintyre-releases-statement-addressing-online-impersonation-scams": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-02T02:03:29.443Z"
- },
- "https://www.fightful.com/wrestling/mercedes-mone-to-defend-aew-womens-title-against-marina-shafir-in-cage-match-on-1-6-aew-dynamite": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-02T02:03:29.219Z"
- },
- "https://www.fightful.com/wrestling/kyle-fletcher-wins-aew-tnt-title-on-aew-dynamite-new-years-smash": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-02T02:03:28.915Z"
- },
- "https://www.fightful.com/wrestling/braun-strowman-i-will-show-up-somewhere-out-of-nowhere-and-blow-all-your-minds": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-02T02:03:28.828Z",
-  "tries": 2,
-  "lastTry": "2027-01-01T21:45:10.088Z",
-  "checks": "f4ec3a9f95"
- },
- "https://www.fightful.com/wrestling/aew-dynamite-new-years-smash-results-1-1-2027-mjf-vs-konosuke-takeshita-mercedes-mone-appears-more": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-02T02:03:28.698Z"
- },
- "https://www.fightful.com/wrestling/watch-aew-halftime-havoc-at-the-onion-holiday-bowl": {
-  "reason": "مكرر مع خبر نزل قبل كده",
-  "retry": false,
-  "at": "2027-01-02T02:03:28.041Z"
  },
  "https://www.ringsidenews.com/vince-mcmahons-new-investigation-discovery-docuseries-release-schedule-revealed": {
   "reason": "المراجعة رفضته: الخبر يصف شخصاً بالراحل/المتوفى والمصدر لا يذكر أي وفاة",
