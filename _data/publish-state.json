@@ -397,7 +397,8 @@
     "httpsarab-wrestlingcomnewsدرو-ماكنتاير-يحذر-من-المحتالين-عبر-الإنترنت-بعد-حادثة-شرطة-طالت-عائلته": 1798851337808,
     "live-start:smackdown-01-01-2027": 1798851629995,
     "https___arab-wrestling_com_news______-___-____-___-______-__-___-____-__-__-______-___-wwe-smackdown_": 1798854543175,
-    "httpsarab-wrestlingcomnewsشايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown": 1798854746592
+    "httpsarab-wrestlingcomnewsشايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown": 1798854746592,
+    "httpsarab-wrestlingcomnewsداميان-بريست-يحتفظ-ببطولة-الولايات-المتحدة-في-عرض-wwe-smackdown": 1798854993370
   },
   "facebook": {
     "https___arab-wrestling_com_news______-___-____-__-______-___-wwe-smackdown-______-___-______": 1798250924842,
@@ -794,7 +795,8 @@
     "httpsarab-wrestlingcomnewsدرو-ماكنتاير-يحذر-من-المحتالين-عبر-الإنترنت-بعد-حادثة-شرطة-طالت-عائلته": 1798851349190,
     "live-start:smackdown-01-01-2027": 1798851644437,
     "https___arab-wrestling_com_news______-___-____-___-______-__-___-____-__-__-______-___-wwe-smackdown_": 1798854543175,
-    "httpsarab-wrestlingcomnewsشايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown": 1798854746592
+    "httpsarab-wrestlingcomnewsشايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown": 1798854746592,
+    "httpsarab-wrestlingcomnewsداميان-بريست-يحتفظ-ببطولة-الولايات-المتحدة-في-عرض-wwe-smackdown": 1798854993370
   },
   "instagram": {
     "https___arab-wrestling_com_news______-___-____-__-______-___-wwe-smackdown-______-___-______": 1798250924842,
@@ -1160,7 +1162,8 @@
     "httpsarab-wrestlingcomnewsدرو-ماكنتاير-يحذر-من-المحتالين-عبر-الإنترنت-بعد-حادثة-شرطة-طالت-عائلته": 1798851402077,
     "live-start:smackdown-01-01-2027": 1798851668759,
     "https___arab-wrestling_com_news______-___-____-___-______-__-___-____-__-__-______-___-wwe-smackdown_": 1798854543175,
-    "httpsarab-wrestlingcomnewsشايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown": 1798854746592
+    "httpsarab-wrestlingcomnewsشايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown": 1798854746592,
+    "httpsarab-wrestlingcomnewsداميان-بريست-يحتفظ-ببطولة-الولايات-المتحدة-في-عرض-wwe-smackdown": 1798854993370
   },
   "x": {
     "https___arab-wrestling_com_news______-___-____-__-______-___-wwe-smackdown-______-___-______": 1798250924842,
@@ -1261,7 +1264,8 @@
     "httpsarab-wrestlingcomnewsداربي-ألين-وستيفن-بوردن-يفترقون-ظاهريا-خلال-عرض-aew-dynamite": 1798847006174,
     "live-start:smackdown-01-01-2027": 1798851688368,
     "https___arab-wrestling_com_news______-___-____-___-______-__-___-____-__-__-______-___-wwe-smackdown_": 1798854543175,
-    "httpsarab-wrestlingcomnewsشايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown": 1798854746592
+    "httpsarab-wrestlingcomnewsشايلو-هيل-يهزم-كيت-ويلسون-في-أول-ظهور-له-في-نزالات-عرض-wwe-smackdown": 1798854746592,
+    "httpsarab-wrestlingcomnewsداميان-بريست-يحتفظ-ببطولة-الولايات-المتحدة-في-عرض-wwe-smackdown": 1798854993370
   },
   "cooldowns": {
     "facebook": 1789639159562,
@@ -2654,6 +2658,15 @@
       "reason": "return",
       "why": "title",
       "note": "المنشور يكشف نتيجة نزال شايلو هيل وكيت ويلسون وظهوره الأول في عرض WWE SmackDown الذي أقيم في آخر 6 ساعات."
+    },
+    "httpsarab-wrestlingcomnewsداميان-بريست-يحتفظ-ببطولة-الولايات-المتحدة-في-عرض-wwe-smackdown": {
+      "at": 1798854993370,
+      "title": "داميان بريست يحتفظ ببطولة الولايات المتحدة في عرض WWE SmackDown",
+      "url": "/news/داميان-بريست-يحتفظ-ببطولة-الولايات-المتحدة-في-عرض-wwe-smackdown/",
+      "image": "/content/images/i65hwwdy8y44ruaq.jpg",
+      "reason": "result",
+      "why": "title",
+      "note": "الخبر يكشف نتيجة نزال احتفاظ داميان بريست باللقب في عرض WWE SmackDown الذي أقيم ضمن آخر 6 ساعات."
     }
   },
   "byFile": {
