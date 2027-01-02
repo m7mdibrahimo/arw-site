@@ -1001,7 +1001,18 @@
     802290218,
     802290269
   ],
-  "lastChecked": "2027-01-02T01:31:32.531Z",
+  "lastChecked": "2027-01-02T01:40:15.823Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "WWE Officially Confirms SmackDown’s Return to Three-Hour Format",
+      "link": "https://www.ringsidenews.com/wwe-officially-confirms-smackdowns-return-three-hour-format/",
+      "guid": "https://www.ringsidenews.com/?p=2290273",
+      "pubDate": "Sat, 02 Jan 2027 01:35:23 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2027/01/wwe-officially-confirms-smackdowns-return-to-three-hour-format-23.jpg?x90124",
+      "categories": [
+        "WWE News"
+      ]
+    }
+  ]
 }

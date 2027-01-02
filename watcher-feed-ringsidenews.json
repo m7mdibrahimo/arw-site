@@ -1,5 +1,15 @@
 [
   {
+    "id": 802290273,
+    "link": "https://www.ringsidenews.com/wwe-officially-confirms-smackdowns-return-three-hour-format/",
+    "date": "Sat, 02 Jan 2027 01:35:23 +0000",
+    "date_gmt": "2027-01-02T01:35:23.000Z",
+    "title": {
+      "rendered": "WWE Officially Confirms SmackDown’s Return to Three-Hour Format"
+    },
+    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/wwe-officially-confirms-smackdowns-return-to-three-hour-format-23.jpg?x90124"
+  },
+  {
     "id": 802290269,
     "link": "https://www.ringsidenews.com/drew-mcintyre-issues-warning-online-scammers-police-incident-involving-his-family/",
     "date": "Sat, 02 Jan 2027 00:49:32 +0000",
@@ -138,15 +148,5 @@
       "rendered": "MJF Claims Former WWE Stars Got Preferential Treatment in AEW"
     },
     "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/mjf-claims-former-wwe-stars-got-preferential-treatment-in-aew-33.jpg?x90124"
-  },
-  {
-    "id": 802289946,
-    "link": "https://www.ringsidenews.com/mjf-says-cm-punk-not-good-person-despite-their-history/",
-    "date": "Fri, 01 Jan 2027 21:04:49 +0000",
-    "date_gmt": "2027-01-01T21:04:49.000Z",
-    "title": {
-      "rendered": "MJF Says CM Punk Is Not a Good Person Despite Their History"
-    },
-    "featured_image": "https://www.ringsidenews.com/wp-content/uploads/2027/01/mjf-says-cm-punk-is-not-a-good-person-despite-their-history-36.jpg?x90124"
   }
 ]
