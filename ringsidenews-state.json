@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802280889,
     802280956,
     802280885,
     802280937,
@@ -999,24 +998,10 @@
     802290039,
     802290219,
     802290256,
-    802290263
+    802290263,
+    802290218
   ],
-  "lastChecked": "2027-01-02T00:17:21.772Z",
+  "lastChecked": "2027-01-02T00:38:35.278Z",
   "feedFailures": 0,
-  "waiting": [
-    {
-      "title": "WWE vs. AEW Injury Statistics Challenged as Actual Breakdown Exposes Major Flaws",
-      "link": "https://www.ringsidenews.com/wwe-vs-aew-injury-statistics-challenged-actual-breakdown-exposes-major-flaws/",
-      "guid": "https://www.ringsidenews.com/?p=2290218",
-      "pubDate": "Fri, 01 Jan 2027 23:47:15 +0000",
-      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2027/01/wwe-vs-aew-injury-statistics-challenged-as-actual-breakdown-exposes-major-flaws-50.jpg?x90124",
-      "categories": [
-        "AEW News",
-        "WWE Exclusive News",
-        "WWE News",
-        "AEW Featured",
-        "WWE Featured"
-      ]
-    }
-  ]
+  "waiting": []
 }
