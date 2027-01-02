@@ -1,5 +1,15 @@
 [
   {
+    "id": 4295893831,
+    "link": "https://www.wrestlinginc.com/2361822/charlotte-flair-dethrones-jacy-jayne-new-years-day-wwe-smackdown/",
+    "date": "Sat, 02 Jan 2027 02:46:06 +0000",
+    "date_gmt": "2027-01-02T02:46:06.000Z",
+    "title": {
+      "rendered": "Charlotte Flair Dethrones Jacy Jayne On New Year's Day WWE SmackDown"
+    },
+    "featured_image": "https://www.wrestlinginc.com/img/gallery/charlotte-flair-dethrones-jacy-jayne-on-new-years-day-wwe-smackdown/l-intro-1798857783.jpg"
+  },
+  {
     "id": 4188195790,
     "link": "https://www.wrestlinginc.com/2357149/wwe-aew-mvp-impact-vince-mcmahon-return/",
     "date": "Sat, 02 Jan 2027 02:00:00 +0000",
@@ -188,15 +198,5 @@
       "rendered": "Kenny Omega Talks Possibility Of Wrestling Bryan Danielson At AEW Revolution 2027"
     },
     "featured_image": "https://www.wrestlinginc.com/img/gallery/kenny-omega-talks-possibility-of-wrestling-bryan-danielson-at-aew-revolution-2027/l-intro-1798758829.jpg"
-  },
-  {
-    "id": 3060578391,
-    "link": "https://www.wrestlinginc.com/2361428/aew-kazuchika-okada-backstage-update-status/",
-    "date": "Thu, 31 Dec 2026 22:06:46 +0000",
-    "date_gmt": "2026-12-31T22:06:46.000Z",
-    "title": {
-      "rendered": "Backstage Update On Kazuchika Okada's AEW Status"
-    },
-    "featured_image": "https://www.wrestlinginc.com/img/gallery/backstage-update-on-kazuchika-okadas-aew-status/l-intro-1798754659.jpg"
   }
 ]
