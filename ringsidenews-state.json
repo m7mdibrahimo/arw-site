@@ -1,6 +1,5 @@
 {
   "processedIds": [
-    802281053,
     802281059,
     802281007,
     802281013,
@@ -999,9 +998,22 @@
     802290305,
     802290310,
     802290315,
-    802290320
+    802290320,
+    802290331
   ],
-  "lastChecked": "2027-01-02T12:41:10.887Z",
+  "lastChecked": "2027-01-02T12:46:02.039Z",
   "feedFailures": 0,
-  "waiting": []
+  "waiting": [
+    {
+      "title": "Mercedes Moné Responds to WWE Return Demands Just Hours After Announcing New AEW Contract",
+      "link": "https://www.ringsidenews.com/mercedes-mone-responds-wwe-return-demands-just-hours-announcing-new-aew-contract/",
+      "guid": "https://www.ringsidenews.com/?p=2290346",
+      "pubDate": "Sat, 02 Jan 2027 12:43:22 +0000",
+      "thumbnail": "https://www.ringsidenews.com/wp-content/uploads/2027/01/mercedes-mone-has-savage-response-to-fan-hoping-for-her-wwe-royal-rumble-return-09.jpg?x90124",
+      "categories": [
+        "WWE News",
+        "Mercedes Moné"
+      ]
+    }
+  ]
 }

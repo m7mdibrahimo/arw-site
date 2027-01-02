@@ -1,4 +1,9 @@
 {
+ "https://www.ringsidenews.com/mercedes-mone-responds-wwe-return-demands-just-hours-announcing-new-aew-contract": {
+  "reason": "المصدر لسه مضافش صورة للخبر؛ هيتحاول تاني لما الصورة تنزل",
+  "retry": true,
+  "at": "2027-01-02T12:46:02.037Z"
+ },
  "https://www.fightful.com/wrestling/drew-mcintyre-releases-statement-addressing-online-impersonation-scams": {
   "reason": "مكرر مع خبر نزل قبل كده",
   "retry": false,
@@ -2365,10 +2370,5 @@
   "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
   "retry": false,
   "at": "2026-12-26T15:56:02.903Z"
- },
- "https://www.fightful.com/wrestling/lucha-libre-aaa-guerra-de-titanes-preview-start-time-how-to-watch-location-12-26": {
-  "reason": "خبر مش مهم كفاية: الموقع بينشر الأخبار المهمة بس",
-  "retry": false,
-  "at": "2026-12-26T15:37:38.783Z"
  }
 }
