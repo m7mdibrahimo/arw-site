@@ -317,6 +317,12 @@ export function fixPlainDuals(text: string): string {
   // «سوى ثلاث مواجهات فقط، انتهت اثنتان منها بتغيير»: the model's repair only swapped one dual for another («مواجهتان منها»)
   // and refused the NJPW STRONG title story in every try (INCIDENTS #1995). Two of three are most of them.
   text = text.replace(new RegExp(`((?<![${AR}])[وفبل]?ثلاث(?:ة)?\\s+(?:مواجهات|مباريات|نزالات)(?![${AR}])[^.\\n]{0,80}?[${AR}]\\S*\\s+)(?:اثنتان|اثنان|مواجهتان|مباراتان|نزالان)\\s+منها(?![${AR}])`, "g"), "$1معظمها");
+  // «إقامة مواجهتين جديدتين» was refused, and its repair went live as «إقامة 2 من المواجهات الجديدة» (Collision card, INCIDENTS #2039)
+  text = text
+    .replace(new RegExp(`(?<![${AR}])([وفبل]?)(مواجه|مبارا|نزال)ت?ين\\s+(جديد|قوي|مهم|كبير|مميز|فردي|حاسم|إضافي|مختلف|مرتقب|منفصل|رئيسي|ناري|مثير)ت?ين${noDualAfter}`, "g"),
+      (_m, pre: string, n: string, adj: string) => `${pre}${n === "مواجه" ? "مواجهات" : n === "مبارا" ? "مباريات" : "نزالات"} ${adj}ة`)
+    .replace(new RegExp(`(?<![\\d.,٫/:-]|[${AR}])2\\s+من\\s+ال(مواجهات|مباريات|نزالات|عروض|بطولات|ألقاب)\\s+ال([${AR}]+ة)(?![${AR}])`, "g"), "$1 $2")
+    .replace(new RegExp(`(?<![\\d.,٫/:-]|[${AR}])2\\s+من\\s+(?=ال(?:مواجهات|مباريات|نزالات|عروض|بطولات|ألقاب)(?![${AR}]))`, "g"), "اثنين من ");
   return text
     // «عرض X وY التمهيديان لعرض Worlds End»، «أقيم العرضان متتاليين»، «حقق العرضان أعلى أرقام لهما»: refused the joint
     // Dynamite/Collision ratings report in every try for 16 hours (INCIDENTS #1848)
@@ -5330,6 +5336,25 @@ export function teasedByHimselfNotReports(body: string, source: string): string 
 
 /** The same Arabic quote twice, inside the text and again as a «> "…"» block under it (Tommy Dreamer on Joe Hendry, INCIDENTS #1891):
  *  the block goes when its whole text already stands in the paragraphs. Idempotent. */
+/** «كما أعلنت مرسيدس موني توقيع عقد جديد…» came back word for word two matches after «وأعلنت مرسيدس موني…» (Dynamite results, INCIDENTS
+ *  #2039). A whole sentence of ten words or more told again goes, the first stays; quotes, headings and winner lines are left alone. */
+export function dropRepeatedSentence(body: string): string {
+  const seen = new Set<string>();
+  return String(body || "").split("\n").map(line => {
+    if (!line.trim() || /^\s*(?:\*\*|[-*>#|]|🏆|🤝|https?:|<)/.test(line)) return line;
+    const parts = line.split(/(?<=[.!؟])(\s+)/);
+    let dropped = false, out = "";
+    for (let i = 0; i < parts.length; i += 2) {
+      const key = parts[i].trim().replace(/^(?:كما\s+|و(?=[ء-ي]))/, "").replace(/[.!؟،]/g, "").replace(/\s+/g, " ");
+      const whole = /[.!؟]$/.test(parts[i].trim()) && !/[«»"“”]/.test(key) && key.split(" ").length >= 10;
+      if (whole && seen.has(key)) { dropped = true; continue; }
+      if (whole) seen.add(key);
+      out += parts[i] + (parts[i + 1] || "");
+    }
+    return dropped ? out.trimEnd() : line;
+  }).join("\n").replace(/\n{3,}/g, "\n\n");
+}
+
 export function dropRepeatedArabicQuote(body: string): string {
   const flat = (s: string) => s.replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   const lines = String(body || "").split("\n");
@@ -5763,6 +5788,7 @@ export function autoFix(text: string): string {
     seenLines.add(key);
     return true;
   }).join("\n").replace(/(\n-{3,}[ \t]*)(?:\n[ \t]*)*\n-{3,}[ \t]*(?=\n)/g, "$1").replace(/\n{3,}/g, "\n\n");
+  out = dropRepeatedSentence(out);
   out = headUnheadedMatches(out);
   // A prose paragraph that stops with no full stop before the next one: «…إلى اليابان للتعلم واكتساب الخبرات» then a blank
   // line (Hyperactive story, INCIDENTS #1216). Only a long Arabic sentence ending on a letter — never a heading, a list,

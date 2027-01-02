@@ -21,7 +21,7 @@ test("duals that refused sound stories in every try are reworded (#1724)", () =>
 });
 
 test("a dual with a dual word after it stays with the check (#1724)", () => {
-  for (const t of ["أضاف الاتحاد مواجهتين حاسمتين للعرض.", "ظهر النجمان الشهيران في العرض."]) {
+  for (const t of ["أضاف الاتحاد مواجهتين طويلتين للعرض.", "ظهر النجمان الشهيران في العرض."]) {
     assert.equal(fixPlainDuals(fixPeopleDuals(t)), t);
     assert.ok(duals(t).length > 0);
   }
